@@ -45,7 +45,7 @@ async function LessonLoader({
 
   const supabase = await createClient();
 
-  const [lessonRes, progressRes] = await Promise.all([
+  const [lessonRes, progressRes, localizationRes] = await Promise.all([
     supabase
       .from("lessons")
       .select("id, content")
@@ -56,6 +56,13 @@ async function LessonLoader({
       .select("status, current_step")
       .eq("lesson_id", lessonId)
       .maybeSingle(),
+    supabase
+      .from("content_localizations")
+      .select("content")
+      .eq("entity_type", "lesson")
+      .eq("entity_id", lessonId)
+      .eq("lang", "hr")
+      .maybeSingle(),
   ]);
 
   if (lessonRes.error || !lessonRes.data) {
@@ -63,12 +70,29 @@ async function LessonLoader({
   }
 
   const lesson = normalizeLessonContent(lessonRes.data.content);
+  let initialLocalizedLesson = null;
+  if (localizationRes.data?.content) {
+    try {
+      initialLocalizedLesson = normalizeLessonContent(
+        localizationRes.data.content
+      );
+    } catch {
+      initialLocalizedLesson = null;
+    }
+  }
+
   const resumeStep =
     progressRes.data?.status === "in_progress"
       ? progressRes.data.current_step
       : 1;
 
-  return <LessonPlayer lesson={lesson} initialStep={resumeStep} />;
+  return (
+    <LessonPlayer
+      lesson={lesson}
+      initialStep={resumeStep}
+      initialLocalizedLesson={initialLocalizedLesson}
+    />
+  );
 }
 
 export default function LessonPage({

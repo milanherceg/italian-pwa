@@ -47,6 +47,7 @@ export const en: Translations = {
     retry: "Retry",
     loading: "Loading…",
     preparingCroatian: "Preparing Croatian translation…",
+    translationFailed: "Translation failed — try again",
     all: "All",
     words: "words",
     min: "min",

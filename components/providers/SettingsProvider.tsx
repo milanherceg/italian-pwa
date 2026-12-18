@@ -94,16 +94,17 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
   React.useEffect(() => {
     let active = true;
 
-    async function hydrate() {
-      await Promise.resolve();
-      if (!active) return;
+    // Synchronously hydrate from localStorage on client mount before any async
+    // Supabase auth call so consumers never lock onto 'en' before 'hr' loads.
+    const immediateLocal = readLocalSettings();
+    setSettings(immediateLocal);
+    setThemePreference(immediateLocal.theme);
+    setHydrated(true);
 
+    async function hydrate() {
       if (!isSupabaseConfigured()) {
-        const local = readLocalSettings();
-        setSettings(local);
-        setThemePreference(local.theme);
+        if (!active) return;
         setIsAuthenticated(true);
-        setHydrated(true);
         setRemoteHydrated(true);
         return;
       }
@@ -119,10 +120,11 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
         userIdRef.current = userId;
         setIsAuthenticated(Boolean(userId));
 
-        const local = readLocalSettings(userId);
-        setSettings(local);
-        setThemePreference(local.theme);
-        setHydrated(true);
+        if (userId) {
+          const userLocal = readLocalSettings(userId);
+          setSettings(userLocal);
+          setThemePreference(userLocal.theme);
+        }
 
         if (!userId) {
           setRemoteHydrated(true);

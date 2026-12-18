@@ -89,7 +89,7 @@ const LEVEL_ORDER: Record<CefrLevel, number> = {
 };
 
 export function ReaderLibraryClient() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const supabaseReady = isSupabaseConfigured();
 
   const [selectedFilter, setSelectedFilter] =
@@ -100,12 +100,14 @@ export function ReaderLibraryClient() {
     loading: boolean;
     error: string | null;
     stories: EnrichedStoryCard[];
+    hrTopicTags: Record<string, string>;
   }>({
     loading: supabaseReady,
     error: null,
     stories: [],
+    hrTopicTags: {},
   });
-  const { loading, error, stories } = library;
+  const { loading, error, stories, hrTopicTags } = library;
 
   const fetchReaderLibrary = React.useCallback(async () => {
     if (!supabaseReady) return;
@@ -118,17 +120,35 @@ export function ReaderLibraryClient() {
       } = await supabase.auth.getUser();
       const currentUserId = authUser?.id ?? null;
 
-      const [storiesRes, progressRes, knownRes, srsRes] = await Promise.all([
-        supabase.from("stories").select("*").order("id", { ascending: true }),
-        supabase.from("story_progress").select("*"),
-        supabase.from("known_words").select("lemma"),
-        supabase.from("srs_cards").select("lemma"),
-      ]);
+      const [storiesRes, progressRes, knownRes, srsRes, locRes] =
+        await Promise.all([
+          supabase.from("stories").select("*").order("id", { ascending: true }),
+          supabase.from("story_progress").select("*"),
+          supabase.from("known_words").select("lemma"),
+          supabase.from("srs_cards").select("lemma"),
+          supabase
+            .from("content_localizations")
+            .select("entity_id, content")
+            .eq("entity_type", "story")
+            .eq("lang", "hr"),
+        ]);
 
       if (storiesRes.error) throw new Error(storiesRes.error.message);
       if (progressRes.error) throw new Error(progressRes.error.message);
       if (knownRes.error) throw new Error(knownRes.error.message);
       if (srsRes.error) throw new Error(srsRes.error.message);
+
+      const nextHrTopicTags: Record<string, string> = {};
+      for (const row of locRes.data ?? []) {
+        const content = row.content as { topicTag?: unknown } | null;
+        if (
+          content &&
+          typeof content.topicTag === "string" &&
+          content.topicTag.trim().length > 0
+        ) {
+          nextHrTopicTags[row.entity_id] = content.topicTag.trim();
+        }
+      }
 
       const progressMap = new Map<string, StoryProgressRow>();
       for (const row of progressRes.data ?? []) {
@@ -221,6 +241,7 @@ export function ReaderLibraryClient() {
         loading: false,
         error: null,
         stories: enriched,
+        hrTopicTags: nextHrTopicTags,
       });
     } catch (err) {
       console.error("[reader] Failed to fetch library:", err);
@@ -387,6 +408,16 @@ export function ReaderLibraryClient() {
           {visibleStories.map((story) => {
             const statusMeta = STATUS_DISPLAY[story.status];
             const StatusIcon = statusMeta.icon;
+            const statusLabel =
+              story.status === "unread"
+                ? t.reader.unread
+                : story.status === "in_progress"
+                  ? t.reader.inProgress
+                  : t.reader.finished;
+            const localizedTopicTag =
+              lang === "hr"
+                ? hrTopicTags[story.id] || story.topicTag
+                : story.topicTag;
             const estMinutes = Math.max(1, Math.round(story.wordCount / 90));
 
             return (
@@ -410,7 +441,7 @@ export function ReaderLibraryClient() {
                         type="button"
                         onClick={(e) => void handleDeleteImported(e, story.id)}
                         disabled={deletingId === story.id}
-                        aria-label={`Delete imported story ${story.title}`}
+                        aria-label={`${t.reader.deleteStoryAria} ${story.title}`}
                         className="absolute right-2.5 top-2.5 inline-flex size-9 items-center justify-center rounded-full border border-border/80 bg-card/90 text-muted-foreground shadow-xs backdrop-blur-sm transition-colors hover:border-destructive/50 hover:text-destructive"
                       >
                         <Trash2 aria-hidden="true" className="size-4" />
@@ -421,7 +452,7 @@ export function ReaderLibraryClient() {
                   <CardHeader className="gap-2">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-                        {story.topicTag}
+                        {localizedTopicTag}
                       </span>
 
                       <Badge
@@ -429,7 +460,7 @@ export function ReaderLibraryClient() {
                         className="inline-flex items-center gap-1"
                       >
                         <StatusIcon aria-hidden="true" className="size-3" />
-                        <span>{statusMeta.label}</span>
+                        <span>{statusLabel}</span>
                       </Badge>
                     </div>
 
@@ -444,11 +475,21 @@ export function ReaderLibraryClient() {
                       <Badge variant="accent">{story.cefrLevel}</Badge>
                       <span className="inline-flex items-center gap-1">
                         <Clock aria-hidden="true" className="size-3" />
-                        {story.wordCount} words · ~{estMinutes} min
+                        {story.wordCount} {t.common.words} · ~{estMinutes}{" "}
+                        {t.common.min}
                       </span>
-                      <span className="capitalize">· {story.register}</span>
+                      <span className="capitalize">
+                        ·{" "}
+                        {story.register === "informal"
+                          ? t.reader.registerInformal
+                          : story.register === "formal"
+                            ? t.reader.registerFormal
+                            : t.reader.registerNeutral}
+                      </span>
                       {story.quizScore !== null && (
-                        <span>· Quiz {story.quizScore}%</span>
+                        <span>
+                          · {t.reader.quizLabel} {story.quizScore}%
+                        </span>
                       )}
                     </CardDescription>
                   </CardHeader>
@@ -460,14 +501,16 @@ export function ReaderLibraryClient() {
                     />
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
                       <span className="font-medium text-foreground/90">
-                        {story.percentKnown}% known
+                        {story.percentKnown}% {t.reader.knownPercent}
                       </span>
                       <span>
                         {story.learningCount > 0
-                          ? `${story.learningCount} learning · `
+                          ? `${story.learningCount} ${t.reader.learningCount} · `
                           : ""}
-                        {story.newWordsCount} new word
-                        {story.newWordsCount === 1 ? "" : "s"}
+                        {story.newWordsCount}{" "}
+                        {story.newWordsCount === 1
+                          ? t.reader.newWordSingular
+                          : t.reader.newWordPlural}
                       </span>
                     </div>
                   </CardContent>

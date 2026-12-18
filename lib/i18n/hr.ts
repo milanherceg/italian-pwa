@@ -47,6 +47,7 @@ export const hr: Translations = {
     retry: "Pokušaj ponovno",
     loading: "Učitavanje…",
     preparingCroatian: "Priprema hrvatskog prijevoda…",
+    translationFailed: "Prijevod nije uspio — pokušaj ponovno",
     all: "Sve",
     words: "riječi",
     min: "min",

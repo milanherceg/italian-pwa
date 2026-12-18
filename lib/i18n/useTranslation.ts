@@ -11,15 +11,19 @@ export function useTranslation(): {
   t: Translations;
   lang: NativeLanguage;
   locale: "hr-HR" | "en-US";
+  hydrated: boolean;
+  isHydrated: boolean;
 } {
-  const { settings } = useSettings();
+  const { settings, hydrated } = useSettings();
   const lang: NativeLanguage = settings.nativeLanguage === "hr" ? "hr" : "en";
   return React.useMemo(
     () => ({
       t: lang === "hr" ? hr : en,
       lang,
       locale: lang === "hr" ? "hr-HR" : "en-US",
+      hydrated,
+      isHydrated: hydrated,
     }),
-    [lang]
+    [lang, hydrated]
   );
 }

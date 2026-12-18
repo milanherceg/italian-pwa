@@ -95,17 +95,17 @@ export function TodayDashboardClient({
   > | null>(null);
 
   React.useEffect(() => {
-    if (lang !== "hr" || hrModules) return;
-    let active = true;
-    fetchLocalizedModulesBatch("hr")
+    if (!hydrated || lang !== "hr" || hrModules) return;
+    const controller = new AbortController();
+    fetchLocalizedModulesBatch("hr", { signal: controller.signal })
       .then((items) => {
-        if (active) setHrModules(items);
+        if (!controller.signal.aborted) setHrModules(items);
       })
       .catch(() => {});
     return () => {
-      active = false;
+      controller.abort();
     };
-  }, [lang, hrModules]);
+  }, [hydrated, lang, hrModules]);
 
   const [state, setState] = React.useState<DashboardState>({
     loading: supabaseReady,

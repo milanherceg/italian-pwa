@@ -62,7 +62,10 @@ export function getSettingsStorageKey(userId?: string | null): string {
 export function readLocalSettings(userId?: string | null): AppSettings {
   if (typeof window === "undefined") return DEFAULT_APP_SETTINGS;
   try {
-    const raw = window.localStorage.getItem(getSettingsStorageKey(userId));
+    const raw =
+      (userId
+        ? window.localStorage.getItem(getSettingsStorageKey(userId))
+        : null) ?? window.localStorage.getItem(SETTINGS_STORAGE_KEY);
     if (!raw) return DEFAULT_APP_SETTINGS;
     return parseAppSettings(JSON.parse(raw));
   } catch {
@@ -76,10 +79,12 @@ export function writeLocalSettings(
 ): void {
   if (typeof window === "undefined") return;
   try {
-    window.localStorage.setItem(
-      getSettingsStorageKey(userId),
-      JSON.stringify(settings)
-    );
+    const serialized = JSON.stringify(settings);
+    window.localStorage.setItem(getSettingsStorageKey(userId), serialized);
+    // Keep base key in sync so initial mount before auth resolves has the latest language/theme.
+    if (userId) {
+      window.localStorage.setItem(SETTINGS_STORAGE_KEY, serialized);
+    }
   } catch {
     // Ignore storage errors
   }

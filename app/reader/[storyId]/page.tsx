@@ -41,20 +41,28 @@ async function StoryReaderLoader({
 
   const supabase = await createClient();
 
-  const [storyRes, progressRes, knownRes, srsRes] = await Promise.all([
-    supabase
-      .from("stories")
-      .select("id, word_count, source_type, cover_image, content")
-      .eq("id", storyId)
-      .maybeSingle(),
-    supabase
-      .from("story_progress")
-      .select("last_sentence_index, quiz_score")
-      .eq("story_id", storyId)
-      .maybeSingle(),
-    supabase.from("known_words").select("lemma"),
-    supabase.from("srs_cards").select("lemma"),
-  ]);
+  const [storyRes, progressRes, knownRes, srsRes, localizationRes] =
+    await Promise.all([
+      supabase
+        .from("stories")
+        .select("id, word_count, source_type, cover_image, content")
+        .eq("id", storyId)
+        .maybeSingle(),
+      supabase
+        .from("story_progress")
+        .select("last_sentence_index, quiz_score")
+        .eq("story_id", storyId)
+        .maybeSingle(),
+      supabase.from("known_words").select("lemma"),
+      supabase.from("srs_cards").select("lemma"),
+      supabase
+        .from("content_localizations")
+        .select("content")
+        .eq("entity_type", "story")
+        .eq("entity_id", storyId)
+        .eq("lang", "hr")
+        .maybeSingle(),
+    ]);
 
   if (storyRes.error || !storyRes.data) {
     notFound();
@@ -83,6 +91,13 @@ async function StoryReaderLoader({
       ? "/images/stories/imported.svg"
       : `/images/stories/${story.storyId}.svg`);
 
+  const parsedLocalized = localizationRes.data?.content
+    ? StorySchema.safeParse(localizationRes.data.content)
+    : null;
+  const initialLocalizedStory = parsedLocalized?.success
+    ? parsedLocalized.data
+    : null;
+
   return (
     <InteractiveReaderClient
       story={story}
@@ -92,6 +107,7 @@ async function StoryReaderLoader({
       initialQuizScore={progressRes.data?.quiz_score ?? null}
       initialKnownLemmas={knownLemmas}
       initialLearningLemmas={learningLemmas}
+      initialLocalizedStory={initialLocalizedStory}
     />
   );
 }

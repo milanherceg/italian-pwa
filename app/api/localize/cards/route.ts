@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import * as z from "zod";
-import { GEMINI_MODELS, generateStructured } from "@/lib/gemini";
+import { translateFlatStringMap } from "@/lib/localization/translate-content";
 import { NATIVE_LANGUAGES } from "@/lib/settings";
 import { createClient } from "@/lib/supabase/server";
 
@@ -9,15 +9,6 @@ export const maxDuration = 60;
 const LocalizeCardsRequestSchema = z.object({
   cardIds: z.array(z.string().uuid()).min(1).max(20),
   lang: z.enum(NATIVE_LANGUAGES),
-});
-
-const LocalizeCardsOutputSchema = z.object({
-  items: z.array(
-    z.object({
-      id: z.string(),
-      translation: z.string(),
-    })
-  ),
 });
 
 export async function POST(request: Request) {
@@ -34,7 +25,10 @@ export async function POST(request: Request) {
     const parsed = LocalizeCardsRequestSchema.safeParse(rawBody);
     if (!parsed.success) {
       return NextResponse.json(
-        { error: parsed.error.issues[0]?.message ?? "Invalid card localize request." },
+        {
+          error:
+            parsed.error.issues[0]?.message ?? "Invalid card localize request.",
+        },
         { status: 400 }
       );
     }
@@ -56,62 +50,59 @@ export async function POST(request: Request) {
       return !existing || !existing[lang]?.trim();
     });
 
+    // Skip calling Gemini if all due cards already have back_translations[lang]
     if (missing.length === 0) {
       return NextResponse.json({ translations: {} });
     }
 
-    const targetLanguageLabel =
-      lang === "hr" ? "natural, concise adult Croatian" : "natural, concise English";
+    const sourceMap: Record<string, string> = {};
+    const indexToCard = new Map<
+      string,
+      { id: string; existing: Record<string, string> }
+    >();
 
-    const sourceItems = missing.map((row) => {
-      const existing = row.back_translations as Record<string, string> | null;
+    missing.forEach((row, idx) => {
+      const existing =
+        (row.back_translations as Record<string, string> | null) ?? {};
       const sourceText =
-        existing?.[lang === "hr" ? "en" : "hr"] ?? row.back_english;
-      return {
-        id: row.id,
-        frontItalian: row.front_italian,
-        sourceBack: sourceText,
-      };
+        existing[lang === "hr" ? "en" : "hr"] ?? row.back_english;
+      const key = String(idx);
+      sourceMap[key] = sourceText;
+      indexToCard.set(key, { id: row.id, existing });
     });
 
-    const { data: translated } = await generateStructured({
-      model: GEMINI_MODELS.DEFAULT,
-      thinkingLevel: "low",
-      store: false,
-      systemInstruction: `You translate Italian flashcard back-side explanations into ${targetLanguageLabel}.
-Rules:
-- Keep any target Italian answer prefix before an em dash ('—') 100% untouched (e.g., 'sono arrivato — ...').
-- Translate ONLY the meaning/grammar gloss into ${targetLanguageLabel}.
-- Keep every id unchanged.`,
-      prompt: `Translate these flashcard meanings:\n${JSON.stringify(sourceItems)}`,
-      schema: LocalizeCardsOutputSchema,
+    const translatedMap = await translateFlatStringMap(sourceMap, {
+      targetLang: lang,
+      extraInstruction:
+        "These are Italian flashcard back-side explanations. Keep any target Italian answer prefix before an em dash ('—') 100% untouched (e.g., 'sono arrivato — ...'). Translate ONLY the meaning/grammar gloss.",
     });
 
     const translations: Record<string, string> = {};
-    const existingById = new Map(
-      missing.map((r) => [
-        r.id,
-        (r.back_translations as Record<string, string> | null) ?? {},
-      ])
-    );
 
     await Promise.all(
-      translated.items.map(async (item) => {
-        const cleanText = item.translation.trim();
-        if (!cleanText || !existingById.has(item.id)) return;
-        translations[item.id] = cleanText;
+      Array.from(indexToCard.entries()).map(async ([key, meta]) => {
+        const cleanText = translatedMap[key]?.trim();
+        if (!cleanText) return;
+        translations[meta.id] = cleanText;
 
         const merged = {
-          ...existingById.get(item.id)!,
+          ...meta.existing,
           [lang]: cleanText,
         };
 
         // Strictly update ONLY back_translations — never modify FSRS scheduling fields.
-        await supabase
+        const { error: updateError } = await supabase
           .from("srs_cards")
           .update({ back_translations: merged })
-          .eq("id", item.id)
+          .eq("id", meta.id)
           .eq("user_id", user.id);
+
+        if (updateError) {
+          console.error(
+            `[api/localize/cards] Failed to update card ${meta.id}:`,
+            updateError.message
+          );
+        }
       })
     );
 
@@ -119,6 +110,7 @@ Rules:
   } catch (err) {
     const message =
       err instanceof Error ? err.message : "Failed to translate SRS cards.";
+    console.error("[api/localize/cards] Error:", message, err);
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }

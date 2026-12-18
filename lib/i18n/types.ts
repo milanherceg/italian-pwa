@@ -51,6 +51,7 @@ export interface Translations {
     retry: string;
     loading: string;
     preparingCroatian: string;
+    translationFailed: string;
     all: string;
     words: string;
     min: string;

@@ -3,6 +3,7 @@
 import * as React from "react";
 import { useRouter } from "next/navigation";
 import {
+  AlertCircle,
   ArrowLeft,
   BookmarkCheck,
   BookmarkPlus,
@@ -22,7 +23,10 @@ import { Button } from "@/components/ui/button";
 import { Drawer } from "@/components/ui/drawer";
 import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
 import { useTranslation } from "@/lib/i18n/useTranslation";
-import { fetchLocalizedStory } from "@/lib/localize-client";
+import {
+  fetchLocalizedStory,
+  seedStoryCache,
+} from "@/lib/localize-client";
 import {
   normalizeLemma,
   type Story,
@@ -52,6 +56,7 @@ interface InteractiveReaderClientProps {
   initialQuizScore: number | null;
   initialKnownLemmas: string[];
   initialLearningLemmas: string[];
+  initialLocalizedStory?: Story | null;
 }
 
 interface SelectedTokenContext {
@@ -140,38 +145,62 @@ export function InteractiveReaderClient({
   initialQuizScore,
   initialKnownLemmas,
   initialLearningLemmas,
+  initialLocalizedStory = null,
 }: InteractiveReaderClientProps) {
   const router = useRouter();
   const { settings } = useSettings();
-  const { t, lang } = useTranslation();
+  const { t, lang, hydrated } = useTranslation();
 
-  const [localizedStory, setLocalizedStory] = React.useState<Story | null>(null);
+  const [localizedStory, setLocalizedStory] = React.useState<Story | null>(
+    initialLocalizedStory
+  );
   const [translatingStory, setTranslatingStory] = React.useState(false);
+  const [translationError, setTranslationError] = React.useState(false);
+  const [retryNonce, setRetryNonce] = React.useState(0);
 
   React.useEffect(() => {
+    if (initialLocalizedStory) {
+      seedStoryCache("hr", initialLocalizedStory);
+    }
+  }, [initialLocalizedStory]);
+
+  React.useEffect(() => {
+    if (!hydrated) return;
     if (lang !== "hr") {
       setTranslatingStory(false);
+      setTranslationError(false);
       return;
     }
-    if (localizedStory?.storyId === story.storyId) return;
+    if (localizedStory?.storyId === story.storyId) {
+      setTranslatingStory(false);
+      setTranslationError(false);
+      return;
+    }
 
-    let active = true;
+    const controller = new AbortController();
     setTranslatingStory(true);
-    fetchLocalizedStory(story.storyId, "hr")
+    setTranslationError(false);
+
+    fetchLocalizedStory(story.storyId, "hr", controller.signal)
       .then((tr) => {
-        if (active) setLocalizedStory(tr);
+        if (!controller.signal.aborted) {
+          setLocalizedStory(tr);
+          setTranslationError(false);
+        }
       })
-      .catch(() => {
-        // Keep base English story if localization fails
+      .catch((err) => {
+        if (controller.signal.aborted) return;
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        setTranslationError(true);
       })
       .finally(() => {
-        if (active) setTranslatingStory(false);
+        if (!controller.signal.aborted) setTranslatingStory(false);
       });
 
     return () => {
-      active = false;
+      controller.abort();
     };
-  }, [lang, story.storyId, localizedStory?.storyId]);
+  }, [hydrated, lang, story.storyId, localizedStory?.storyId, retryNonce]);
 
   const activeStory =
     lang === "hr" && localizedStory?.storyId === story.storyId
@@ -612,6 +641,25 @@ export function InteractiveReaderClient({
                     className="size-3.5 animate-spin text-primary"
                   />
                   <span>{t.reader.translatingHint}</span>
+                </div>
+              )}
+
+              {translationError && !translatingStory && lang === "hr" && (
+                <div
+                  role="alert"
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-destructive/40 bg-destructive/5 px-3.5 py-2 text-xs text-destructive"
+                >
+                  <div className="flex items-center gap-2">
+                    <AlertCircle aria-hidden="true" className="size-4 shrink-0" />
+                    <span>{t.common.translationFailed}</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setRetryNonce((n) => n + 1)}
+                    className="rounded-lg border border-destructive/40 bg-card px-2.5 py-1 font-medium text-foreground transition-colors hover:bg-secondary"
+                  >
+                    {t.common.retry}
+                  </button>
                 </div>
               )}
 

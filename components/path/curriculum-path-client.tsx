@@ -3,19 +3,23 @@
 import * as React from "react";
 import Link from "next/link";
 import {
+  AlertCircle,
   CheckCircle2,
   ChevronDown,
   Circle,
   Clock,
+  Loader2,
   PlayCircle,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { useTranslation } from "@/lib/i18n/useTranslation";
-import { fetchLocalizedModulesBatch } from "@/lib/localize-client";
+import {
+  fetchLocalizedModulesBatch,
+  seedModuleBatchCache,
+} from "@/lib/localize-client";
 import type { LocalizedModuleOverlay } from "@/lib/schemas/localize";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
-import { Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export type LessonStatus = "not_started" | "in_progress" | "completed";
@@ -45,6 +49,7 @@ export interface PathModuleItem {
 interface CurriculumPathClientProps {
   modules: PathModuleItem[];
   initialLevel?: CefrLevel;
+  initialHrOverlays?: Record<string, LocalizedModuleOverlay>;
 }
 
 const STATUS_META: Record<
@@ -75,34 +80,78 @@ const STATUS_META: Record<
 export function CurriculumPathClient({
   modules,
   initialLevel = "A1",
+  initialHrOverlays,
 }: CurriculumPathClientProps) {
-  const { t, lang } = useTranslation();
+  const { t, lang, hydrated } = useTranslation();
   const [selectedLevel, setSelectedLevel] =
     React.useState<CefrLevel>(initialLevel);
   const [hrOverlays, setHrOverlays] = React.useState<Record<
     string,
     LocalizedModuleOverlay
-  > | null>(null);
+  > | null>(() =>
+    initialHrOverlays && Object.keys(initialHrOverlays).length > 0
+      ? initialHrOverlays
+      : null
+  );
   const [translating, setTranslating] = React.useState(false);
+  const [translationError, setTranslationError] = React.useState(false);
+  const [retryNonce, setRetryNonce] = React.useState(0);
+
+  const expectedIds = React.useMemo(
+    () => modules.map((m) => m.id),
+    [modules]
+  );
 
   React.useEffect(() => {
-    if (lang !== "hr" || hrOverlays) return;
-    let active = true;
+    if (initialHrOverlays && Object.keys(initialHrOverlays).length > 0) {
+      seedModuleBatchCache("hr", initialHrOverlays);
+    }
+  }, [initialHrOverlays]);
+
+  React.useEffect(() => {
+    if (!hydrated) return;
+    if (lang !== "hr") {
+      setTranslating(false);
+      setTranslationError(false);
+      return;
+    }
+
+    const hasAll =
+      hrOverlays !== null &&
+      expectedIds.every((id) => Boolean(hrOverlays[id]));
+    if (hasAll) {
+      setTranslating(false);
+      setTranslationError(false);
+      return;
+    }
+
+    const controller = new AbortController();
     setTranslating(true);
-    fetchLocalizedModulesBatch("hr")
+    setTranslationError(false);
+
+    fetchLocalizedModulesBatch("hr", {
+      expectedIds,
+      signal: controller.signal,
+    })
       .then((items) => {
-        if (active) setHrOverlays(items);
+        if (!controller.signal.aborted) {
+          setHrOverlays(items);
+          setTranslationError(false);
+        }
       })
-      .catch(() => {
-        // Keep base English curriculum if localization fails
+      .catch((err) => {
+        if (controller.signal.aborted) return;
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        setTranslationError(true);
       })
       .finally(() => {
-        if (active) setTranslating(false);
+        if (!controller.signal.aborted) setTranslating(false);
       });
+
     return () => {
-      active = false;
+      controller.abort();
     };
-  }, [lang, hrOverlays]);
+  }, [hydrated, lang, hrOverlays, expectedIds, retryNonce]);
 
   const localizedModules = React.useMemo(() => {
     if (lang !== "hr" || !hrOverlays) return modules;
@@ -196,6 +245,25 @@ export function CurriculumPathClient({
         <div className="flex items-center gap-2 self-start rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground shadow-xs">
           <Loader2 aria-hidden="true" className="size-3.5 animate-spin text-primary" />
           <span>{t.path.translatingHint}</span>
+        </div>
+      )}
+
+      {translationError && !translating && lang === "hr" && (
+        <div
+          role="alert"
+          className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-destructive/40 bg-destructive/5 px-3.5 py-2 text-xs text-destructive"
+        >
+          <div className="flex items-center gap-2">
+            <AlertCircle aria-hidden="true" className="size-4 shrink-0" />
+            <span>{t.common.translationFailed}</span>
+          </div>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="rounded-lg border border-destructive/40 bg-card px-2.5 py-1 font-medium text-foreground transition-colors hover:bg-secondary"
+          >
+            {t.common.retry}
+          </button>
         </div>
       )}
 

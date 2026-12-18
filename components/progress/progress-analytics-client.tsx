@@ -176,7 +176,7 @@ export function ProgressAnalyticsClient() {
                   aria-pressed={isSelected}
                   onClick={() => setTimeframe(option)}
                   className={cn(
-                    "flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2.5 text-xs transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                    "flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2.5 text-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                     isSelected
                       ? "bg-card font-semibold text-primary shadow-xs"
                       : "font-medium text-muted-foreground hover:text-foreground"
@@ -211,12 +211,12 @@ export function ProgressAnalyticsClient() {
             <SkillProfileCard skills={analytics.skills} />
           </div>
 
-          <div className="grid grid-cols-2 gap-4 lg:col-span-5 lg:grid-cols-1">
-            <Card className="justify-between gap-2 p-5 hover:border-primary/30">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-5 lg:grid-cols-1">
+            <Card className="justify-between gap-2 p-4 hover:border-primary/30 sm:p-5">
               <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                 Known Lemmas
               </span>
-              <span className="font-serif text-4xl font-semibold tabular-nums tracking-tight text-foreground sm:text-5xl">
+              <span className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-5xl">
                 {analytics.knownLemmaCount.toLocaleString("en-US")}
               </span>
               <span className="text-xs text-muted-foreground">
@@ -224,11 +224,11 @@ export function ProgressAnalyticsClient() {
                 {analytics.vocabulary.target.toLocaleString("en-US")}
               </span>
             </Card>
-            <Card className="justify-between gap-2 p-5 hover:border-primary/30">
+            <Card className="justify-between gap-2 p-4 hover:border-primary/30 sm:p-5">
               <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                 Text Coverage
               </span>
-              <span className="font-serif text-4xl font-semibold tabular-nums tracking-tight text-foreground sm:text-5xl">
+              <span className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-5xl">
                 {analytics.textCoveragePercent}%
               </span>
               <span className="text-xs text-muted-foreground">

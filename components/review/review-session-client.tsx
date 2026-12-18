@@ -428,9 +428,9 @@ export function ReviewSessionClient({
         </div>
       </header>
 
-      {/* Main Session Body */}
-      <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-6 sm:px-6 lg:py-8">
-        <div className="mx-auto flex w-full max-w-3xl flex-col gap-4 pb-8">
+      {/* Main Session Body (Centered within dvh) */}
+      <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-4 sm:px-6 lg:py-8">
+        <div className="mx-auto flex min-h-full w-full max-w-3xl flex-col justify-center gap-4">
           {syncError && (
             <Card
               role="alert"
@@ -544,110 +544,6 @@ export function ReviewSessionClient({
                   )}
                 </CardContent>
               )}
-
-              {!isRevealed ? (
-                <CardFooter>
-                  <Button
-                    size="lg"
-                    onClick={handleReveal}
-                    className="w-full"
-                  >
-                    <Eye aria-hidden="true" />
-                    <span>{t.reviewSession.showAnswer}</span>
-                    <kbd className="ml-1 hidden rounded border border-primary-foreground/30 bg-primary-foreground/15 px-1.5 py-0.5 font-mono text-[10px] lg:inline-flex">
-                      Space
-                    </kbd>
-                  </Button>
-                </CardFooter>
-              ) : (
-                previewIntervals && (
-                  <CardFooter className="flex flex-col gap-2 pt-1">
-                    <div className="grid w-full grid-cols-4 gap-2">
-                      {(
-                        [
-                          {
-                            grade: Rating.Again,
-                            label: "Again",
-                            interval: previewIntervals.again,
-                            highlight: false,
-                          },
-                          {
-                            grade: Rating.Hard,
-                            label: "Hard",
-                            interval: previewIntervals.hard,
-                            highlight: false,
-                          },
-                          {
-                            grade: Rating.Good,
-                            label: "Good",
-                            interval: previewIntervals.good,
-                            highlight: true,
-                          },
-                          {
-                            grade: Rating.Easy,
-                            label: "Easy",
-                            interval: previewIntervals.easy,
-                            highlight: false,
-                          },
-                        ] as const
-                      ).map(({ grade, label, interval, highlight }) => {
-                        const isThisLoading = submittingGrade === grade;
-                        return (
-                          <Button
-                            key={label}
-                            variant={highlight ? "default" : "outline"}
-                            disabled={submittingGrade !== null}
-                            onClick={() => void handleGrade(grade)}
-                            className={cn(
-                              "flex min-h-14 flex-col items-center justify-center gap-0.5 px-2 py-2",
-                              grade === Rating.Again &&
-                                !highlight &&
-                                "hover:border-destructive/50 hover:text-destructive"
-                            )}
-                          >
-                            {isThisLoading ? (
-                              <Loader2
-                                aria-hidden="true"
-                                className="size-4 animate-spin"
-                              />
-                            ) : (
-                              <>
-                                <span className="inline-flex items-center gap-1 text-xs font-semibold">
-                                  <span>{label}</span>
-                                  <kbd
-                                    className={cn(
-                                      "hidden rounded border px-1 py-0 font-mono text-[9px] lg:inline-flex",
-                                      highlight
-                                        ? "border-primary-foreground/35 bg-primary-foreground/15 text-primary-foreground"
-                                        : "border-border bg-secondary text-muted-foreground"
-                                    )}
-                                  >
-                                    {grade}
-                                  </kbd>
-                                </span>
-                                <span
-                                  className={cn(
-                                    "font-mono text-[11px]",
-                                    highlight
-                                      ? "text-primary-foreground/85"
-                                      : "text-muted-foreground"
-                                  )}
-                                >
-                                  {interval}
-                                </span>
-                              </>
-                            )}
-                          </Button>
-                        );
-                      })}
-                    </div>
-                    <p className="text-center text-[11px] text-muted-foreground">
-                      Selecting <strong>Again</strong> requeues this card in the
-                      current session until recalled.
-                    </p>
-                  </CardFooter>
-                )
-              )}
             </Card>
           ) : (
             /* Session Completion / Empty Due Queue Screen */
@@ -692,6 +588,117 @@ export function ReviewSessionClient({
           )}
         </div>
       </div>
+
+      {/* Bottom Action Dock: Reveal or 4-Column FSRS Rating Buttons */}
+      {!loading && currentCard && (
+        <footer
+          className="shrink-0 border-t border-black/5 bg-[#F8F7F4]/85 px-4 pt-3 backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#141413]/85"
+          style={{
+            paddingBottom:
+              "max(0.875rem, calc(env(safe-area-inset-bottom, 0px) + 0.5rem))",
+          }}
+        >
+          <div className="mx-auto flex w-full max-w-3xl flex-col gap-2">
+            {!isRevealed ? (
+              <Button size="lg" onClick={handleReveal} className="w-full">
+                <Eye aria-hidden="true" />
+                <span>{t.reviewSession.showAnswer}</span>
+                <kbd className="ml-1 hidden rounded border border-primary-foreground/30 bg-primary-foreground/15 px-1.5 py-0.5 font-mono text-[10px] lg:inline-flex">
+                  Space
+                </kbd>
+              </Button>
+            ) : (
+              previewIntervals && (
+                <>
+                  <div className="grid w-full grid-cols-4 gap-2">
+                    {(
+                      [
+                        {
+                          grade: Rating.Again,
+                          label: "Again",
+                          interval: previewIntervals.again,
+                          highlight: false,
+                        },
+                        {
+                          grade: Rating.Hard,
+                          label: "Hard",
+                          interval: previewIntervals.hard,
+                          highlight: false,
+                        },
+                        {
+                          grade: Rating.Good,
+                          label: "Good",
+                          interval: previewIntervals.good,
+                          highlight: true,
+                        },
+                        {
+                          grade: Rating.Easy,
+                          label: "Easy",
+                          interval: previewIntervals.easy,
+                          highlight: false,
+                        },
+                      ] as const
+                    ).map(({ grade, label, interval, highlight }) => {
+                      const isThisLoading = submittingGrade === grade;
+                      return (
+                        <Button
+                          key={label}
+                          variant={highlight ? "default" : "outline"}
+                          disabled={submittingGrade !== null}
+                          onClick={() => void handleGrade(grade)}
+                          className={cn(
+                            "flex min-h-14 flex-col items-center justify-center gap-0.5 px-1.5 py-2",
+                            grade === Rating.Again &&
+                              !highlight &&
+                              "hover:border-destructive/50 hover:text-destructive"
+                          )}
+                        >
+                          {isThisLoading ? (
+                            <Loader2
+                              aria-hidden="true"
+                              className="size-4 animate-spin"
+                            />
+                          ) : (
+                            <>
+                              <span className="inline-flex items-center gap-1 text-xs font-semibold">
+                                <span>{label}</span>
+                                <kbd
+                                  className={cn(
+                                    "hidden rounded border px-1 py-0 font-mono text-[9px] lg:inline-flex",
+                                    highlight
+                                      ? "border-primary-foreground/35 bg-primary-foreground/15 text-primary-foreground"
+                                      : "border-border bg-secondary text-muted-foreground"
+                                  )}
+                                >
+                                  {grade}
+                                </kbd>
+                              </span>
+                              <span
+                                className={cn(
+                                  "font-mono text-[11px]",
+                                  highlight
+                                    ? "text-primary-foreground/85"
+                                    : "text-muted-foreground"
+                                )}
+                              >
+                                {interval}
+                              </span>
+                            </>
+                          )}
+                        </Button>
+                      );
+                    })}
+                  </div>
+                  <p className="text-center text-[11px] text-muted-foreground">
+                    Selecting <strong>Again</strong> requeues this card in the
+                    current session until recalled.
+                  </p>
+                </>
+              )
+            )}
+          </div>
+        </footer>
+      )}
     </div>
   );
 }

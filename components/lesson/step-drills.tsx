@@ -271,7 +271,7 @@ export function StepDrills({
 
       {/* Tap Mode vs Type Mode */}
       {mode === "tap" ? (
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-2.5">
           {currentDrill.options.map((option, optIdx) => {
             const isOptionCorrect =
               normalizeForComparison(option, isTolerant) ===
@@ -289,7 +289,7 @@ export function StepDrills({
                 disabled={isAnswered}
                 onClick={() => submitAnswer(option)}
                 className={cn(
-                  "flex min-h-12 items-center justify-center gap-2 rounded-xl border px-3.5 py-3 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  "flex min-h-12 items-center justify-center gap-2 rounded-xl border px-3.5 py-3 text-sm font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                   !isAnswered &&
                     "border-border bg-card text-foreground hover:border-primary/50 hover:bg-accent/40",
                   isAnswered &&
@@ -333,7 +333,7 @@ export function StepDrills({
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}
-            className="min-h-12 w-full rounded-xl border border-border bg-card px-4 py-2.5 text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-60"
+            className="min-h-12 w-full rounded-xl border border-border bg-card px-4 py-2.5 text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-60 lg:text-sm"
           />
 
           <ItalianAccentBar

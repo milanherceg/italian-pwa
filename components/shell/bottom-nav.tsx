@@ -9,14 +9,27 @@ import {
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { cn } from "@/lib/utils";
 
+function isFocusedStudyRoute(pathname: string): boolean {
+  return (
+    pathname.startsWith("/lesson/") ||
+    pathname.startsWith("/review/session") ||
+    pathname.startsWith("/review/verbs") ||
+    /^\/reader\/[^/]+/.test(pathname)
+  );
+}
+
 export function BottomNav() {
   const pathname = usePathname();
   const dueCount = useDueReviewsCount();
   const { t } = useTranslation();
 
+  if (isFocusedStudyRoute(pathname)) {
+    return null;
+  }
+
   return (
     <div
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-black/5 bg-[#F8F7F4]/75 shadow-[0_-8px_30px_rgba(28,31,29,0.06)] backdrop-blur-xl backdrop-saturate-150 md:hidden dark:border-white/10 dark:bg-[#141413]/75 dark:shadow-[0_-8px_30px_rgba(0,0,0,0.35)]"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-black/5 bg-white/85 shadow-[0_-8px_30px_rgba(28,31,29,0.06)] backdrop-blur-xl backdrop-saturate-150 lg:hidden dark:border-white/10 dark:bg-zinc-950/85 dark:shadow-[0_-8px_30px_rgba(0,0,0,0.35)]"
       style={{
         paddingBottom: "env(safe-area-inset-bottom, 0px)",
         paddingLeft: "env(safe-area-inset-left, 0px)",
@@ -40,7 +53,7 @@ export function BottomNav() {
               prefetch={false}
               aria-current={isActive ? "page" : undefined}
               className={cn(
-                "group relative flex min-h-11 min-w-11 flex-col items-center justify-center gap-1 rounded-xl px-1 text-[11px] leading-none transition-all duration-150 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset",
+                "group relative flex min-h-11 min-w-11 flex-col items-center justify-center gap-1 rounded-xl px-1 text-[11px] leading-none transition-all duration-150 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset",
                 isActive
                   ? "font-semibold text-primary"
                   : "font-medium text-muted-foreground hover:text-foreground"
@@ -68,7 +81,7 @@ export function BottomNav() {
                   </span>
                 )}
               </span>
-              <span>{label}</span>
+              <span className="max-w-full truncate">{label}</span>
             </Link>
           );
         })}

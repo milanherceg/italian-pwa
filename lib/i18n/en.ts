@@ -124,6 +124,7 @@ export const en: Translations = {
       "Configure .env.local with your Supabase URL and key to load your daily dashboard.",
     loadError: "Unable to load today’s dashboard.",
     upcomingLabel: "upcoming",
+    winterBadge: "Buone feste",
   },
   path: {
     filterAria: "Filter curriculum by CEFR level",
@@ -463,6 +464,9 @@ export const en: Translations = {
     themeDescription: "Match your device setting or pin light/dark mode.",
     keyboardHintsLabel: "Show desktop keyboard hints",
     keyboardHintsDescription: "Displays subtle shortcut badges on desktop screens.",
+    winterAtmosphereLabel: "Winter atmosphere",
+    winterAtmosphereDescription:
+      "Subtle drifting snow and warm seasonal accents.",
     dataDescription:
       "Export your Supabase learning history, clear cache, reset preferences, or sign out.",
     exportBackup: "Download JSON Backup",

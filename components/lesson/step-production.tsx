@@ -171,7 +171,7 @@ export function StepProduction({
           disabled={evaluating || completing}
           onChange={(e) => setUserResponse(e.target.value)}
           placeholder={`Write ${productionTask.targetSentencesCount} sentences in Italian...`}
-          className="w-full rounded-xl border border-border bg-card p-3.5 text-base leading-relaxed text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-60"
+          className="w-full rounded-xl border border-border bg-card p-3.5 text-base leading-relaxed text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-60 lg:text-sm"
         />
 
         <ItalianAccentBar

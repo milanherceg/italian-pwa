@@ -56,7 +56,7 @@ export function AudioButton({
             : "Play Italian audio at normal speed"
         }
         className={cn(
-          "inline-flex size-11 items-center justify-center rounded-lg border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+          "inline-flex size-11 items-center justify-center rounded-lg border transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
           activeRate === 1.0
             ? "border-primary bg-primary text-primary-foreground"
             : "border-border bg-card text-foreground hover:bg-accent hover:text-accent-foreground"
@@ -79,7 +79,7 @@ export function AudioButton({
               : "Play Italian audio at 0.75x speed"
           }
           className={cn(
-            "inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border px-2 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+            "inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border px-2 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
             activeRate === 0.75
               ? "border-primary bg-primary text-primary-foreground"
               : "border-border bg-secondary/70 text-muted-foreground hover:bg-accent hover:text-accent-foreground"

@@ -4,6 +4,7 @@ import { Inter, Newsreader } from "next/font/google";
 import { LanguageOnboarding } from "@/components/features/onboarding/LanguageOnboarding";
 import { QuickLookupModal } from "@/components/features/reference/QuickLookupModal";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
+import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
 import "./globals.css";
 
 const inter = Inter({
@@ -70,8 +71,9 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: COLOR_SCHEME_INIT_SCRIPT }}
         />
       </head>
-      <body className="min-h-dvh bg-background text-foreground selection:bg-accent selection:text-accent-foreground">
+      <body className="min-h-dvh overflow-x-clip bg-background text-foreground selection:bg-accent selection:text-accent-foreground">
         <SettingsProvider>
+          <WinterAtmosphere />
           {children}
           <Suspense fallback={null}>
             <LanguageOnboarding />

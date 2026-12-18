@@ -3,8 +3,9 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { LogOut, Search, Settings } from "lucide-react";
+import { LogOut, Search, Settings, Snowflake } from "lucide-react";
 import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { useSettings } from "@/components/providers/SettingsProvider";
 import {
   APP_TABS,
   useDueReviewsCount,
@@ -20,6 +21,8 @@ export function DesktopSidebar() {
   const router = useRouter();
   const dueCount = useDueReviewsCount();
   const { t } = useTranslation();
+  const { settings, hydrated } = useSettings();
+  const showWinter = hydrated && settings.winterAtmosphere;
   const [signingOut, setSigningOut] = React.useState(false);
 
   const handleSignOut = async () => {
@@ -37,25 +40,39 @@ export function DesktopSidebar() {
   return (
     <aside
       aria-label={t.nav.workspaceNav}
-      className="sticky top-0 hidden h-dvh shrink-0 flex-col justify-between border-r border-border/80 bg-card/85 backdrop-blur-xl md:flex md:w-20 lg:w-64"
+      className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col justify-between border-r border-border/80 bg-card/85 backdrop-blur-xl lg:flex"
     >
+      {showWinter && (
+        <div
+          aria-hidden="true"
+          className="winter-hairline absolute inset-x-0 top-0 h-[1.5px]"
+        />
+      )}
       {/* Top Editorial Brand Mark + Navigation */}
-      <div className="flex flex-col gap-6 p-3.5 lg:p-5">
+      <div className="flex flex-col gap-6 p-5">
         <Link
           href="/today"
           prefetch={false}
-          className="group flex items-center gap-2.5 rounded-xl px-2 py-1.5 transition-colors hover:bg-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:justify-center lg:justify-start"
+          className="group flex items-center justify-start gap-2.5 rounded-xl px-2 py-1.5 transition-colors hover:bg-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 font-serif text-lg font-semibold italic text-primary ring-1 ring-primary/15">
             I
           </span>
-          <div className="hidden min-w-0 flex-col lg:flex">
+          <div className="flex min-w-0 flex-col">
             <span className="inline-flex items-center gap-1.5 font-serif text-xl font-semibold tracking-tight text-foreground">
               Italiano
-              <span
-                aria-hidden="true"
-                className="size-1.5 rounded-full bg-primary"
-              />
+              {showWinter ? (
+                <Snowflake
+                  aria-hidden="true"
+                  className="size-3.5 text-amber-600/75 dark:text-amber-300/80"
+                  strokeWidth={2}
+                />
+              ) : (
+                <span
+                  aria-hidden="true"
+                  className="size-1.5 rounded-full bg-primary"
+                />
+              )}
             </span>
             <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
               Studio · CEFR A1–B2

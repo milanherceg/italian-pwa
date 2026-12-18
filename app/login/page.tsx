@@ -52,7 +52,7 @@ export default function LoginPage() {
 
   return (
     <div
-      className="flex min-h-dvh flex-col items-center justify-center bg-background px-4 py-10 text-foreground"
+      className="flex min-h-dvh flex-col items-center justify-center bg-background px-5 py-10 text-foreground"
       style={{
         paddingTop: "max(2.5rem, env(safe-area-inset-top, 0px))",
         paddingBottom: "max(2.5rem, env(safe-area-inset-bottom, 0px))",
@@ -115,7 +115,7 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="tu@esempio.it"
-                  className="min-h-11 w-full rounded-xl border border-border bg-background px-3.5 text-sm text-foreground placeholder:text-muted-foreground/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="min-h-11 w-full rounded-xl border border-border bg-background px-3.5 text-base text-foreground placeholder:text-muted-foreground/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:text-sm"
                 />
               </div>
 
@@ -135,7 +135,7 @@ export default function LoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="min-h-11 w-full rounded-xl border border-border bg-background px-3.5 text-sm text-foreground placeholder:text-muted-foreground/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="min-h-11 w-full rounded-xl border border-border bg-background px-3.5 text-base text-foreground placeholder:text-muted-foreground/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:text-sm"
                 />
               </div>
 

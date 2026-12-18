@@ -102,6 +102,7 @@ export interface Translations {
     configureSupabase: string;
     loadError: string;
     upcomingLabel: string;
+    winterBadge: string;
   };
   path: {
     filterAria: string;
@@ -424,6 +425,8 @@ export interface Translations {
     themeDescription: string;
     keyboardHintsLabel: string;
     keyboardHintsDescription: string;
+    winterAtmosphereLabel: string;
+    winterAtmosphereDescription: string;
     dataDescription: string;
     exportBackup: string;
     clearCache: string;

@@ -539,7 +539,7 @@ export function InteractiveReaderClient({
                     aria-pressed={active}
                     onClick={() => setTranslationMode(mode.id)}
                     className={cn(
-                      "min-h-8 min-w-15 rounded-md px-2.5 text-xs transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                      "min-h-9 min-w-14 rounded-md px-2.5 text-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-8 sm:min-w-15",
                       active
                         ? "bg-card font-semibold text-primary shadow-xs"
                         : "font-medium text-muted-foreground hover:text-foreground"

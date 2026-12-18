@@ -71,7 +71,7 @@ export function LanguageOnboarding() {
       role="dialog"
       aria-modal="true"
       aria-labelledby="onboarding-title"
-      className="fixed inset-0 z-50 flex h-dvh flex-col items-center justify-center overflow-y-auto bg-background px-4 py-8 text-foreground"
+      className="fixed inset-0 z-50 flex min-h-dvh flex-col items-center justify-center overflow-y-auto bg-background px-5 py-8 text-foreground"
       style={{
         paddingTop: "max(2rem, env(safe-area-inset-top, 0px))",
         paddingBottom: "max(2rem, env(safe-area-inset-bottom, 0px))",

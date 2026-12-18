@@ -124,6 +124,7 @@ export const hr: Translations = {
       "Postavi .env.local sa Supabase podacima za učitavanje dnevnog pregleda.",
     loadError: "Nije moguće učitati današnji pregled.",
     upcomingLabel: "nadolazi",
+    winterBadge: "Zimski ritam učenja",
   },
   path: {
     filterAria: "Filtriraj tečaj po CEFR razini",
@@ -465,6 +466,9 @@ export const hr: Translations = {
     themeDescription: "Prati postavku uređaja ili odaberi svijetlu/tamnu temu.",
     keyboardHintsLabel: "Prikaži tipkovničke prečace",
     keyboardHintsDescription: "Prikazuje suptilne oznake prečaca na većim zaslonima.",
+    winterAtmosphereLabel: "Zimski ugođaj",
+    winterAtmosphereDescription:
+      "Suptilni zimski ugođaj s laganim snijegom i toplim naglascima.",
     dataDescription:
       "Preuzmi sigurnosnu kopiju, očisti predmemoriju, vrati postavke ili se odjavi.",
     exportBackup: "Preuzmi JSON sigurnosnu kopiju",

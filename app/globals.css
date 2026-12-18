@@ -76,11 +76,13 @@
 }
 
 html {
+  overflow-x: clip;
   scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
   -webkit-tap-highlight-color: transparent;
 }
 
 body {
+  overflow-x: clip;
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
@@ -137,4 +139,39 @@ summary {
 
 summary::-webkit-details-marker {
   display: none;
+}
+
+@keyframes winter-snow-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0);
+  }
+  50% {
+    transform: translate3d(var(--snow-drift, 14px), 50vh, 0);
+  }
+  100% {
+    transform: translate3d(calc(var(--snow-drift, 14px) * -0.5), 110vh, 0);
+  }
+}
+
+.winter-snowflake {
+  will-change: transform;
+  animation: winter-snow-fall var(--snow-duration, 18s) linear var(--snow-delay, 0s) infinite;
+}
+
+.winter-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 175, 55, 0.28) 25%,
+    rgba(191, 219, 254, 0.45) 50%,
+    rgba(212, 175, 55, 0.28) 75%,
+    transparent 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-snowflake {
+    animation: none;
+    display: none;
+  }
 }

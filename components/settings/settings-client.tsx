@@ -134,7 +134,7 @@ function SegmentedRow<T extends string | number>({
               aria-pressed={active}
               onClick={() => onChange(opt.value)}
               className={cn(
-                "min-h-10 flex-1 rounded-lg px-2.5 text-xs transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                "min-h-11 min-w-[4.25rem] flex-1 whitespace-nowrap rounded-lg px-2.5 text-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                 active
                   ? "bg-card font-semibold text-primary shadow-xs"
                   : "font-medium text-muted-foreground hover:text-foreground"
@@ -488,7 +488,7 @@ export function SettingsClient() {
                           e.target.value || null
                         )
                       }
-                      className="min-h-11 flex-1 rounded-xl border border-input bg-background px-3 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                      className="min-h-11 flex-1 rounded-xl border border-input bg-background px-3 text-base text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:text-sm"
                     >
                       <option value="">{t.settings.voiceDefault}</option>
                       {voices.map((voice) => (
@@ -570,6 +570,13 @@ export function SettingsClient() {
                   description={t.settings.keyboardHintsDescription}
                   checked={settings.showKeyboardHints}
                   onChange={(v) => updateSetting("showKeyboardHints", v)}
+                />
+
+                <ToggleSwitch
+                  label={t.settings.winterAtmosphereLabel}
+                  description={t.settings.winterAtmosphereDescription}
+                  checked={settings.winterAtmosphere}
+                  onChange={(v) => updateSetting("winterAtmosphere", v)}
                 />
               </CardContent>
             </Card>

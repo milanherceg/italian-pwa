@@ -238,7 +238,7 @@ export function ImportStoryModal({
               value={text}
               onChange={(e) => setText(e.target.value)}
               placeholder={t.importModal.textPlaceholder}
-              className="w-full rounded-xl border border-input bg-background p-3 text-sm leading-relaxed text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="w-full rounded-xl border border-input bg-background p-3 text-base leading-relaxed text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:text-sm"
             />
           </div>
         ) : (
@@ -357,7 +357,7 @@ export function ImportStoryModal({
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               placeholder={t.importModal.titlePlaceholder}
-              className="min-h-11 w-full rounded-xl border border-input bg-background px-3 text-sm text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="min-h-11 w-full rounded-xl border border-input bg-background px-3 text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:text-sm"
             />
           </div>
         </div>

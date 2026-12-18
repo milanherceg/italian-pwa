@@ -297,11 +297,11 @@ export function ReaderLibraryClient() {
   return (
     <div className="flex flex-col gap-4">
       {/* Horizontal CEFR Filter Chips + Import Trigger */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5">
+      <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
         <div
           role="group"
           aria-label={t.reader.filterAria}
-          className="flex items-center gap-1.5 overflow-x-auto pb-0.5"
+          className="flex min-w-0 items-center gap-1.5 overflow-x-auto pb-0.5 [scrollbar-width:none]"
         >
           {FILTER_OPTIONS.map((opt) => {
             const active = selectedFilter === opt.value;
@@ -318,7 +318,7 @@ export function ReaderLibraryClient() {
                 aria-pressed={active}
                 onClick={() => setSelectedFilter(opt.value)}
                 className={cn(
-                  "inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border px-4 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  "inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border px-4 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                   active
                     ? "border-primary bg-primary font-semibold text-primary-foreground shadow-xs"
                     : "border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground"
@@ -333,7 +333,7 @@ export function ReaderLibraryClient() {
         <Button
           size="default"
           onClick={() => setImportOpen(true)}
-          className="shrink-0"
+          className="w-full shrink-0 sm:w-auto"
         >
           <Plus aria-hidden="true" />
           <span>{t.reader.importButton}</span>

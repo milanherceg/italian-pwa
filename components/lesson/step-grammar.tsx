@@ -37,7 +37,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
         </CardHeader>
         {grammarNote.patternFormula && (
           <CardContent>
-            <div className="rounded-lg border border-primary/20 bg-accent/60 px-3.5 py-2.5 font-mono text-xs font-medium text-primary">
+            <div className="overflow-x-auto rounded-lg border border-primary/20 bg-accent/60 px-3.5 py-2.5 font-mono text-xs font-medium text-primary">
               {grammarNote.patternFormula}
             </div>
           </CardContent>
@@ -46,35 +46,37 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
 
       {/* Pattern Table */}
       {grammarNote.patternTable.length > 0 && (
-        <Card className="p-0 overflow-hidden">
+        <Card className="overflow-hidden p-0">
           <div className="border-b border-border/80 bg-secondary/55 px-4 py-2.5">
             <h2 className="text-xs font-semibold uppercase tracking-[0.07em] text-muted-foreground">
               Pattern Reference
             </h2>
           </div>
-          <div className="divide-y divide-border/70">
-            {grammarNote.patternTable.map((row, idx) => (
-              <div
-                key={`${row.cue}-${idx}`}
-                className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] gap-3 px-4 py-3 text-xs"
-              >
-                <div className="flex flex-col gap-0.5">
-                  <span className="text-muted-foreground">{row.cue}</span>
-                  <span
-                    lang="it"
-                    className="font-semibold text-sm text-primary"
-                  >
-                    {row.form}
-                  </span>
-                </div>
+          <div className="overflow-x-auto">
+            <div className="min-w-[280px] divide-y divide-border/70">
+              {grammarNote.patternTable.map((row, idx) => (
                 <div
-                  lang="it"
-                  className="self-center text-foreground/90 leading-relaxed"
+                  key={`${row.cue}-${idx}`}
+                  className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] gap-3 px-4 py-3 text-xs"
                 >
-                  {row.example}
+                  <div className="flex min-w-0 flex-col gap-0.5">
+                    <span className="text-muted-foreground">{row.cue}</span>
+                    <span
+                      lang="it"
+                      className="text-sm font-semibold text-primary"
+                    >
+                      {row.form}
+                    </span>
+                  </div>
+                  <div
+                    lang="it"
+                    className="min-w-0 self-center leading-relaxed text-foreground/90"
+                  >
+                    {row.example}
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </Card>
       )}

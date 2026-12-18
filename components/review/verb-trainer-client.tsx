@@ -447,7 +447,7 @@ export function VerbTrainerClient() {
                     autoComplete="off"
                     autoCapitalize="none"
                     spellCheck={false}
-                    className="min-h-12 w-full rounded-xl border border-input bg-background px-4 text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-70"
+                    className="min-h-12 w-full rounded-xl border border-input bg-background px-4 text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-70 lg:text-sm"
                   />
 
                   {!checkedResult && (

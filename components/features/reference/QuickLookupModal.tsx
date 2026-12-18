@@ -162,7 +162,7 @@ export function QuickLookupModal() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t.lookup.placeholder}
-            className="min-h-10 flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
+            className="min-h-10 flex-1 bg-transparent text-base text-foreground placeholder:text-muted-foreground focus:outline-none lg:text-sm"
           />
           <Button type="submit" size="sm" disabled={loading || !query.trim()}>
             {loading ? <Loader2 className="animate-spin" /> : t.lookup.lookupButton}
@@ -171,7 +171,7 @@ export function QuickLookupModal() {
             type="button"
             onClick={() => setOpen(false)}
             aria-label={t.lookup.closeAria}
-            className="inline-flex size-9 shrink-0 items-center justify-center rounded-lg text-muted-foreground hover:bg-secondary hover:text-foreground"
+            className="inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-muted-foreground hover:bg-secondary hover:text-foreground"
           >
             <X aria-hidden="true" className="size-4" />
           </button>

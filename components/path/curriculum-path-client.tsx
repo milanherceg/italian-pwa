@@ -150,7 +150,7 @@ export function CurriculumPathClient({
   return (
     <div className="flex flex-col gap-5">
       {/* Sticky Glassmorphic 4-option CEFR Segmented Control */}
-      <div className="sticky top-3 z-20 rounded-2xl border border-black/5 bg-[#F8F7F4]/80 p-1.5 shadow-sm backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#1C1B1A]/80">
+      <div className="sticky top-[calc(3.5rem+env(safe-area-inset-top,0px)+0.5rem)] z-20 rounded-2xl border border-black/5 bg-[#F8F7F4]/85 p-1.5 shadow-sm backdrop-blur-xl backdrop-saturate-150 lg:top-3 dark:border-white/10 dark:bg-[#1C1B1A]/85">
         <div
           role="group"
           aria-label={t.path.filterAria}
@@ -273,7 +273,7 @@ export function CurriculumPathClient({
                           <li key={lesson.id}>
                             <Link
                               href={`/lesson/${encodeURIComponent(lesson.id)}`}
-                              className="flex min-h-14 items-start justify-between gap-3 rounded-lg border border-border/75 bg-background/65 p-3.5 transition-colors hover:border-primary/40 hover:bg-accent/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                              className="flex min-h-14 items-start justify-between gap-2.5 rounded-lg border border-border/75 bg-background/65 p-3 transition-all hover:border-primary/40 hover:bg-accent/35 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:gap-3 sm:p-3.5"
                             >
                               <div className="flex min-w-0 flex-1 items-start gap-2.5">
                                 <StatusIcon

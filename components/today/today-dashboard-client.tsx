@@ -12,6 +12,7 @@ import {
   Circle,
   Clock,
   Layers,
+  Snowflake,
   Sparkles,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -85,8 +86,9 @@ export function TodayDashboardClient({
   geminiReady,
 }: TodayDashboardClientProps) {
   const supabaseReady = isSupabaseConfigured();
-  const { settings } = useSettings();
+  const { settings, hydrated } = useSettings();
   const { t, lang } = useTranslation();
+  const showWinter = hydrated && settings.winterAtmosphere;
   const [hrModules, setHrModules] = React.useState<Record<
     string,
     LocalizedModuleOverlay
@@ -378,18 +380,30 @@ export function TodayDashboardClient({
       {/* 12-Column Desktop Bento Grid */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:gap-5">
         {/* Top Row Left: 7-col Hero Next Lesson & Daily Focus */}
-        <Card className="relative justify-between overflow-hidden border-primary/20 bg-gradient-to-br from-card via-card to-accent/50 p-6 lg:col-span-7">
+        <Card
+          className={cn(
+            "relative justify-between overflow-hidden border-primary/20 bg-gradient-to-br from-card via-card to-accent/50 p-5 sm:p-6 lg:col-span-7",
+            showWinter &&
+              "ring-1 ring-amber-500/20 shadow-[0_6px_28px_rgba(212,175,55,0.08)] dark:ring-amber-300/15 dark:shadow-[0_6px_28px_rgba(251,191,36,0.05)]"
+          )}
+        >
           <div className="flex flex-col gap-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="inline-flex items-center gap-2">
-                <span className="inline-flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+              <div className="inline-flex min-w-0 items-center gap-2">
+                <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
                   <Sparkles aria-hidden="true" className="size-4" />
                 </span>
-                <span className="text-xs font-semibold uppercase tracking-[0.1em] text-primary">
+                <span className="truncate text-xs font-semibold uppercase tracking-[0.1em] text-primary">
                   {t.today.nextLesson} · {localizedNextLesson?.id ?? t.nav.path}
                 </span>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                {showWinter && (
+                  <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/25 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-800 dark:border-amber-300/25 dark:bg-amber-300/10 dark:text-amber-200">
+                    <Snowflake aria-hidden="true" className="size-3" />
+                    {t.today.winterBadge}
+                  </span>
+                )}
                 {localizedNextLesson && (
                   <Badge variant="accent">CEFR {localizedNextLesson.cefrLevel}</Badge>
                 )}
@@ -415,7 +429,7 @@ export function TodayDashboardClient({
 
           <div className="mt-6 flex flex-col gap-4 border-t border-border/70 pt-4">
             <div className="flex flex-col gap-2">
-              <div className="flex items-center justify-between text-xs">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs">
                 <span className="font-medium text-foreground">
                   {t.today.dailyGoal} · {state.minutesToday}/{dailyGoalMinutes} {t.common.min}
                 </span>
@@ -429,11 +443,11 @@ export function TodayDashboardClient({
               />
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
               <Link
                 href={lessonHref}
                 prefetch={false}
-                className="flex-1 sm:flex-none"
+                className="w-full sm:w-auto"
               >
                 <Button size="lg" className="w-full justify-between gap-4 sm:w-auto">
                   <span>
@@ -444,8 +458,8 @@ export function TodayDashboardClient({
                   <ArrowRight aria-hidden="true" />
                 </Button>
               </Link>
-              <Link href="/path" prefetch={false}>
-                <Button variant="outline" size="lg">
+              <Link href="/path" prefetch={false} className="w-full sm:w-auto">
+                <Button variant="outline" size="lg" className="w-full sm:w-auto">
                   {t.nav.path}
                 </Button>
               </Link>
@@ -573,7 +587,7 @@ export function TodayDashboardClient({
             </Badge>
           </div>
 
-          <div className="grid grid-cols-7 gap-1.5 py-2">
+          <div className="grid grid-cols-7 gap-1 py-2 sm:gap-1.5">
             {state.weekSlots.map((slot) => {
               const isActive = state.activeDates.has(slot.dateStr);
 
@@ -597,7 +611,7 @@ export function TodayDashboardClient({
                       isActive ? "Active study day" : "No activity recorded"
                     }`}
                     className={cn(
-                      "flex size-9 items-center justify-center rounded-full text-xs transition-colors",
+                      "flex size-8 items-center justify-center rounded-full text-xs transition-colors sm:size-9",
                       isActive
                         ? "bg-primary font-semibold text-primary-foreground shadow-xs"
                         : slot.isToday

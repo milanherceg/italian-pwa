@@ -72,7 +72,6 @@ export function StepProduction({
           prompt: productionTask.prompt,
           targetStructures: productionTask.targetStructures,
           userResponse: trimmed,
-          nativeLanguage: lang,
         }),
       });
 
@@ -105,8 +104,7 @@ export function StepProduction({
 
     try {
       const inserted = await saveRepairClozeCardsToSrs(
-        evaluation.repairClozeCards,
-        lang
+        evaluation.repairClozeCards
       );
       setRepairsSavedCount(inserted);
     } catch (err) {

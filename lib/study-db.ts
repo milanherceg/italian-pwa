@@ -2,7 +2,6 @@ import { getLocalDateString } from "@/lib/date";
 import { createNewSrsCardDefaults } from "@/lib/fsrs";
 import type { RepairClozeCard } from "@/lib/schemas/evaluate";
 import { normalizeLemma } from "@/lib/schemas/story";
-import type { NativeLanguage } from "@/lib/settings";
 import { createClient } from "@/lib/supabase/client";
 
 async function requireAuthUserId(
@@ -25,10 +24,8 @@ export interface SaveVocabularyTokenInput {
   lemma: string;
   frontItalian: string;
   backEnglish: string;
-  backTranslation?: string;
   contextSentence?: string;
   grammarTag?: string;
-  nativeLanguage?: NativeLanguage;
 }
 
 export async function saveVocabularyCardToSrs(
@@ -37,11 +34,6 @@ export async function saveVocabularyCardToSrs(
   const supabase = createClient();
   const userId = await requireAuthUserId(supabase);
   const defaults = createNewSrsCardDefaults(new Date());
-  const lang = input.nativeLanguage ?? "en";
-  const backTranslations: Record<string, string> =
-    input.backTranslation && lang !== "en"
-      ? { en: input.backEnglish, [lang]: input.backTranslation }
-      : { [lang]: input.backEnglish };
 
   const { error } = await supabase.from("srs_cards").insert({
     user_id: userId,
@@ -49,7 +41,6 @@ export async function saveVocabularyCardToSrs(
     lemma: input.lemma,
     front_italian: input.frontItalian,
     back_english: input.backEnglish,
-    back_translations: backTranslations,
     context_sentence: input.contextSentence,
     grammar_tag: input.grammarTag ?? null,
     due: defaults.due,
@@ -68,8 +59,7 @@ export async function saveVocabularyCardToSrs(
 }
 
 export async function saveRepairClozeCardsToSrs(
-  cards: readonly RepairClozeCard[],
-  nativeLanguage: NativeLanguage = "en"
+  cards: readonly RepairClozeCard[]
 ): Promise<number> {
   if (cards.length === 0) {
     return 0;
@@ -85,7 +75,6 @@ export async function saveRepairClozeCardsToSrs(
     lemma: card.lemma,
     front_italian: card.frontItalian,
     back_english: card.backEnglish,
-    back_translations: { [nativeLanguage]: card.backEnglish },
     context_sentence: card.contextSentence,
     grammar_tag: card.grammarTag,
     due: defaults.due,
@@ -263,11 +252,7 @@ export async function seedStarterSrsDeck(): Promise<number> {
       card_type: "vocabulary" as const,
       lemma: "vorrei",
       front_italian: "vorrei",
-      back_english: "I would like (polite conditional of volere)",
-      back_translations: {
-        en: "I would like (polite conditional of volere)",
-        hr: "želio/la bih (uljudni kondicional glagola volere)",
-      },
+      back_english: "želio/la bih (uljudni kondicional glagola volere)",
       context_sentence: "Buongiorno, vorrei un caffè macchiato, per favore.",
       grammar_tag: "polite_requests",
     },
@@ -275,11 +260,7 @@ export async function seedStarterSrsDeck(): Promise<number> {
       card_type: "cloze" as const,
       lemma: "acqua",
       front_italian: "Per me ___ acqua naturale al banco, grazie.",
-      back_english: "un' — feminine vowel elision before acqua",
-      back_translations: {
-        en: "un' — feminine vowel elision before acqua",
-        hr: "un' — elizija ženskog neodređenog člana ispred acqua",
-      },
+      back_english: "un' — elizija ženskog neodređenog člana ispred acqua",
       context_sentence: "Per me un'acqua naturale al banco, grazie.",
       grammar_tag: "singular_articles",
     },
@@ -287,23 +268,15 @@ export async function seedStarterSrsDeck(): Promise<number> {
       card_type: "vocabulary" as const,
       lemma: "il binario",
       front_italian: "il binario",
-      back_english: "the train platform / track",
-      back_translations: {
-        en: "the train platform / track",
-        hr: "peron / željeznički kolosijek",
-      },
+      back_english: "peron / željeznički kolosijek",
       context_sentence: "Il treno regionale parte dal binario quattro.",
       grammar_tag: "travel_lexicon",
     },
     {
       card_type: "mistake_repair" as const,
       lemma: "aspettare",
-      front_italian: "Mentre ___ il treno, ho letto le notizie. (1st sg. past)",
-      back_english: "aspettavo — ongoing background action after mentre (imperfetto)",
-      back_translations: {
-        en: "aspettavo — ongoing background action after mentre (imperfetto)",
-        hr: "aspettavo — trajna radnja u pozadini nakon mentre (imperfetto)",
-      },
+      front_italian: "Mentre ___ il treno, ho letto le notizie. (1. l. jd. prošlo)",
+      back_english: "aspettavo — trajna radnja u pozadini nakon mentre (imperfetto)",
       context_sentence: "Mentre aspettavo il treno, ho letto le notizie.",
       grammar_tag: "imperfetto",
     },
@@ -311,11 +284,7 @@ export async function seedStarterSrsDeck(): Promise<number> {
       card_type: "mistake_repair" as const,
       lemma: "arrivare",
       front_italian: "Elena ___ in ufficio alle nove e venti. (passato prossimo)",
-      back_english: "è arrivata — motion verb with essere + feminine singular -a",
-      back_translations: {
-        en: "è arrivata — motion verb with essere + feminine singular -a",
-        hr: "è arrivata — glagol kretanja uz essere + ženski rod jednine -a",
-      },
+      back_english: "è arrivata — glagol kretanja uz essere + ženski rod jednine -a",
       context_sentence: "Elena è arrivata in ufficio alle nove e venti.",
       grammar_tag: "essere_vs_avere",
     },
@@ -343,10 +312,8 @@ export interface SaveReaderTokenToSrsInput {
   lemma: string;
   surface: string;
   contextualMeaning: string;
-  englishMeaning?: string;
   contextSentence: string;
   grammarNote?: string;
-  nativeLanguage?: NativeLanguage;
 }
 
 /**
@@ -377,21 +344,13 @@ export async function saveReaderTokenToSrs(
   }
 
   const defaults = createNewSrsCardDefaults(new Date());
-  const lang = input.nativeLanguage ?? "en";
   const meaning = input.contextualMeaning.trim();
-  const englishMeaning = input.englishMeaning?.trim();
-  const backEnglish = englishMeaning || meaning;
-  const backTranslations: Record<string, string> =
-    englishMeaning && lang !== "en"
-      ? { en: englishMeaning, [lang]: meaning }
-      : { [lang]: meaning };
   const { error: insertError } = await supabase.from("srs_cards").insert({
     user_id: userId,
     card_type: "vocabulary",
     lemma: normLemma || input.surface.trim().toLowerCase(),
     front_italian: input.surface.trim(),
-    back_english: backEnglish,
-    back_translations: backTranslations,
+    back_english: meaning,
     context_sentence: input.contextSentence.trim(),
     grammar_tag: input.grammarNote?.trim() || null,
     due: defaults.due,

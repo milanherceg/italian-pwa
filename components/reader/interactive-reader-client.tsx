@@ -24,10 +24,6 @@ import { Drawer } from "@/components/ui/drawer";
 import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import {
-  fetchLocalizedStory,
-  seedStoryCache,
-} from "@/lib/localize-client";
-import {
   normalizeLemma,
   type Story,
   type StorySentence,
@@ -56,7 +52,6 @@ interface InteractiveReaderClientProps {
   initialQuizScore: number | null;
   initialKnownLemmas: string[];
   initialLearningLemmas: string[];
-  initialLocalizedStory?: Story | null;
 }
 
 interface SelectedTokenContext {
@@ -145,67 +140,11 @@ export function InteractiveReaderClient({
   initialQuizScore,
   initialKnownLemmas,
   initialLearningLemmas,
-  initialLocalizedStory = null,
 }: InteractiveReaderClientProps) {
   const router = useRouter();
   const { settings } = useSettings();
-  const { t, lang, hydrated } = useTranslation();
-
-  const [localizedStory, setLocalizedStory] = React.useState<Story | null>(
-    initialLocalizedStory
-  );
-  const [translatingStory, setTranslatingStory] = React.useState(false);
-  const [translationError, setTranslationError] = React.useState(false);
-  const [retryNonce, setRetryNonce] = React.useState(0);
-
-  React.useEffect(() => {
-    if (initialLocalizedStory) {
-      seedStoryCache("hr", initialLocalizedStory);
-    }
-  }, [initialLocalizedStory]);
-
-  React.useEffect(() => {
-    if (!hydrated) return;
-    if (lang !== "hr") {
-      setTranslatingStory(false);
-      setTranslationError(false);
-      return;
-    }
-    if (localizedStory?.storyId === story.storyId) {
-      setTranslatingStory(false);
-      setTranslationError(false);
-      return;
-    }
-
-    const controller = new AbortController();
-    setTranslatingStory(true);
-    setTranslationError(false);
-
-    fetchLocalizedStory(story.storyId, "hr", controller.signal)
-      .then((tr) => {
-        if (!controller.signal.aborted) {
-          setLocalizedStory(tr);
-          setTranslationError(false);
-        }
-      })
-      .catch((err) => {
-        if (controller.signal.aborted) return;
-        if (err instanceof DOMException && err.name === "AbortError") return;
-        setTranslationError(true);
-      })
-      .finally(() => {
-        if (!controller.signal.aborted) setTranslatingStory(false);
-      });
-
-    return () => {
-      controller.abort();
-    };
-  }, [hydrated, lang, story.storyId, localizedStory?.storyId, retryNonce]);
-
-  const activeStory =
-    lang === "hr" && localizedStory?.storyId === story.storyId
-      ? localizedStory
-      : story;
+  const { t } = useTranslation();
+  const activeStory = story;
 
   const maxIndex = Math.max(0, activeStory.sentences.length - 1);
   const clampedStart = Math.min(maxIndex, Math.max(0, initialSentenceIndex));
@@ -472,22 +411,12 @@ export function InteractiveReaderClient({
     setLearningLemmas((prev) => new Set(prev).add(selectedNormLemma));
 
     try {
-      const baseSentence = story.sentences[selectedToken.sentence.index];
-      const baseToken = baseSentence?.tokens.find(
-        (tok) =>
-          tok.surface.toLowerCase() ===
-            selectedToken.token.surface.toLowerCase() ||
-          normalizeLemma(tok.lemma || tok.surface) === selectedNormLemma
-      );
-
       await saveReaderTokenToSrs({
         lemma: selectedNormLemma,
         surface: selectedToken.token.surface,
         contextualMeaning: selectedToken.token.contextualMeaning,
-        englishMeaning: baseToken?.contextualMeaning,
         contextSentence: selectedToken.sentence.italian,
         grammarNote: selectedToken.token.grammarNote,
-        nativeLanguage: lang,
       });
     } catch (err) {
       setLearningLemmas(prevLearning);
@@ -642,35 +571,6 @@ export function InteractiveReaderClient({
                   {story.title}
                 </h2>
               </header>
-
-              {translatingStory && (
-                <div className="inline-flex items-center gap-2 self-start rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground shadow-xs">
-                  <Loader2
-                    aria-hidden="true"
-                    className="size-3.5 animate-spin text-primary"
-                  />
-                  <span>{t.reader.translatingHint}</span>
-                </div>
-              )}
-
-              {translationError && !translatingStory && lang === "hr" && (
-                <div
-                  role="alert"
-                  className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-destructive/40 bg-destructive/5 px-3.5 py-2 text-xs text-destructive"
-                >
-                  <div className="flex items-center gap-2">
-                    <AlertCircle aria-hidden="true" className="size-4 shrink-0" />
-                    <span>{t.common.translationFailed}</span>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => setRetryNonce((n) => n + 1)}
-                    className="rounded-lg border border-destructive/40 bg-card px-2.5 py-1 font-medium text-foreground transition-colors hover:bg-secondary"
-                  >
-                    {t.common.retry}
-                  </button>
-                </div>
-              )}
 
               {activeStory.sentences.map((sentence) => {
                 const isActive = activeSentenceIndex === sentence.index;

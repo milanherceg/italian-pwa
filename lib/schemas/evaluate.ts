@@ -1,5 +1,4 @@
 import * as z from "zod";
-import { NATIVE_LANGUAGES } from "@/lib/settings";
 import { CEFR_LEVELS } from "@/lib/types";
 
 export const EvaluateRequestSchema = z.object({
@@ -7,8 +6,7 @@ export const EvaluateRequestSchema = z.object({
   cefrLevel: z.enum(CEFR_LEVELS),
   prompt: z.string().min(1),
   targetStructures: z.array(z.string()),
-  userResponse: z.string().trim().min(2, "Please write at least a few words in Italian."),
-  nativeLanguage: z.enum(NATIVE_LANGUAGES).optional().default("en"),
+  userResponse: z.string().trim().min(2, "Napiši barem nekoliko riječi na talijanskom."),
 });
 
 export type EvaluateRequest = z.infer<typeof EvaluateRequestSchema>;
@@ -22,10 +20,10 @@ export const EvaluationMistakeSchema = z.object({
     .describe("Corrected Italian word or phrase."),
   category: z
     .string()
-    .describe("Concise grammar/lexicon label in English, e.g. 'Article elision', 'Auxiliary choice'."),
+    .describe("Concise grammar/lexicon label in Croatian, e.g. 'Elizija člana', 'Izbor pomoćnog glagola'."),
   explanation: z
     .string()
-    .describe("1-sentence constructive explanation in English."),
+    .describe("1-sentence constructive explanation in Croatian."),
 });
 
 export const RepairClozeCardSchema = z.object({
@@ -35,12 +33,12 @@ export const RepairClozeCardSchema = z.object({
   frontItalian: z
     .string()
     .describe(
-      "Italian cloze sentence containing '___' where the repaired form belongs (plus a brief infinitive/English hint in parentheses if needed for disambiguation)."
+      "Italian cloze sentence containing '___' where the repaired form belongs (plus a brief infinitive/Croatian hint in parentheses if needed for disambiguation)."
     ),
   backEnglish: z
     .string()
     .describe(
-      "Target Italian answer followed by a concise English gloss, e.g. 'sono arrivato — I arrived (essere + masc. sg.)'."
+      "Target Italian answer followed by a concise Croatian gloss, e.g. 'sono arrivato — stigao sam (essere + m. jd.)'."
     ),
   contextSentence: z
     .string()
@@ -71,7 +69,7 @@ export const EvaluationResponseSchema = z.object({
   shortFeedback: z
     .string()
     .describe(
-      "1–2 sentence adult-oriented coaching summary in English highlighting strengths and the primary improvement."
+      "1–2 sentence adult-oriented coaching summary in Croatian highlighting strengths and the primary improvement."
     ),
   mistakes: z
     .array(EvaluationMistakeSchema)

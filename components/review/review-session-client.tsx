@@ -58,9 +58,7 @@ export function ReviewSessionClient({
 }) {
   const router = useRouter();
   const { settings } = useSettings();
-  const { t, lang, hydrated } = useTranslation();
-  const [translatingCards, setTranslatingCards] = React.useState(false);
-  const attemptedCardIdsRef = React.useRef<Set<string>>(new Set());
+  const { t } = useTranslation();
 
   const cardTypeLabels: Record<SessionSrsCard["card_type"], string> = {
     vocabulary: t.reviewSession.typeVocabulary,
@@ -165,67 +163,6 @@ export function ReviewSessionClient({
   }, [filterCardType, filterTagsKey]);
 
   const currentCard = queue[0] ?? null;
-
-  // Lazy-translate up to 20 due cards missing back_translations[lang] without touching FSRS fields
-  React.useEffect(() => {
-    if (!hydrated || loading || queue.length === 0) return;
-
-    const missingIds = queue
-      .filter(
-        (c) =>
-          !c.back_translations?.[lang]?.trim() &&
-          !attemptedCardIdsRef.current.has(`${lang}:${c.id}`)
-      )
-      .slice(0, 20)
-      .map((c) => c.id);
-
-    if (missingIds.length === 0) {
-      return;
-    }
-
-    let cancelled = false;
-    for (const id of missingIds) {
-      attemptedCardIdsRef.current.add(`${lang}:${id}`);
-    }
-    setTranslatingCards(true);
-
-    void fetch("/api/localize/cards", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ cardIds: missingIds, lang }),
-    })
-      .then(async (res) => {
-        if (!res.ok) return;
-        const data = (await res.json()) as {
-          translations?: Record<string, string>;
-        };
-        const map = data.translations;
-        if (!map || cancelled || Object.keys(map).length === 0) return;
-        setQueue((prev) =>
-          prev.map((card) => {
-            const tr = map[card.id];
-            if (!tr) return card;
-            return {
-              ...card,
-              back_translations: {
-                ...(card.back_translations ?? {}),
-                [lang]: tr,
-              },
-            };
-          })
-        );
-      })
-      .catch(() => {
-        // Silently fall back to back_english
-      })
-      .finally(() => {
-        if (!cancelled) setTranslatingCards(false);
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [hydrated, loading, queue, lang]);
 
   const handleReveal = React.useCallback(() => {
     if (!currentCard || isRevealed) return;
@@ -411,13 +348,13 @@ export function ReviewSessionClient({
                 {isTargeted
                   ? "Quick Refresh"
                   : filterCardType
-                    ? `${CARD_TYPE_LABELS[filterCardType]} Review`
-                    : "FSRS Review Session"}
+                    ? `Ponavljanje: ${CARD_TYPE_LABELS[filterCardType]}`
+                    : "FSRS ponavljanje"}
               </div>
               <div className="text-[11px] text-muted-foreground">
                 {loading
-                  ? "Loading due queue..."
-                  : `${queue.length} remaining · ${graduatedCount} cleared`}
+                  ? "Učitavanje kartica..."
+                  : `${queue.length} preostalo · ${graduatedCount} riješeno`}
               </div>
             </div>
 
@@ -426,7 +363,7 @@ export function ReviewSessionClient({
 
           <Progress
             value={loading ? 0 : progressPercent}
-            label="Review session completion"
+            label="Napredak sesije ponavljanja"
           />
         </div>
       </header>
@@ -446,7 +383,7 @@ export function ReviewSessionClient({
                 />
                 <div className="min-w-0 flex-1 text-xs">
                   <p className="font-semibold text-destructive">
-                    Supabase Sync Error
+                    Greška pri sinkronizaciji
                   </p>
                   <p className="mt-1 leading-relaxed text-foreground/90">
                     {syncError}
@@ -469,12 +406,6 @@ export function ReviewSessionClient({
                     {currentCard.grammar_tag && (
                       <Badge variant="secondary">
                         {currentCard.grammar_tag}
-                      </Badge>
-                    )}
-                    {translatingCards && (
-                      <Badge variant="secondary" className="gap-1">
-                        <Loader2 aria-hidden="true" className="size-3 animate-spin" />
-                        {t.reviewSession.translatingCards}
                       </Badge>
                     )}
                   </div>
@@ -502,8 +433,8 @@ export function ReviewSessionClient({
                 {!isRevealed && (
                   <CardDescription className="text-xs">
                     {currentCard.front_italian.includes("___")
-                      ? "Recall the missing Italian form before revealing."
-                      : "Recall the English meaning and usage before revealing."}
+                      ? "Prisjeti se talijanskog oblika koji nedostaje prije otkrivanja."
+                      : "Prisjeti se hrvatskog značenja i upotrebe prije otkrivanja."}
                   </CardDescription>
                 )}
               </CardHeader>
@@ -512,17 +443,16 @@ export function ReviewSessionClient({
                 <CardContent className="flex flex-col gap-3.5 border-t border-border/80 pt-4">
                   <div>
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
-                      Answer
+                      Odgovor
                     </span>
                     <p className="mt-1 text-base font-semibold leading-snug text-foreground">
-                      {currentCard.back_translations?.[lang] ||
-                        currentCard.back_english}
+                      {currentCard.back_english}
                     </p>
                   </div>
 
                   {currentCard.lemma && (
                     <div className="rounded-lg bg-secondary/65 px-3 py-2 text-xs text-muted-foreground">
-                      Lemma:{" "}
+                      Osnovni oblik:{" "}
                       <strong lang="it" className="text-foreground">
                         {currentCard.lemma}
                       </strong>
@@ -533,7 +463,7 @@ export function ReviewSessionClient({
                     <div className="flex items-start justify-between gap-3 rounded-xl border border-border/80 bg-background p-3.5">
                       <div className="min-w-0 flex-1">
                         <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                          Context Sentence
+                          Primjer u rečenici
                         </span>
                         <p
                           lang="it"
@@ -558,15 +488,15 @@ export function ReviewSessionClient({
               <CardHeader className="items-center">
                 <CardTitle className="text-lg">
                   {totalReviewsSubmitted > 0
-                    ? "Session Complete"
-                    : "All Caught Up"}
+                    ? "Sesija završena"
+                    : "Sve je ponovljeno"}
                 </CardTitle>
                 <CardDescription className="max-w-xs text-xs">
                   {totalReviewsSubmitted > 0
-                    ? `You completed ${totalReviewsSubmitted} review${totalReviewsSubmitted === 1 ? "" : "s"} across ${graduatedCount} due card${graduatedCount === 1 ? "" : "s"}${againCount > 0 ? ` (${againCount} reinforced after Again)` : ""}.`
+                    ? `Obrađeno ${totalReviewsSubmitted} ponavljanja za ${graduatedCount} kartica${againCount > 0 ? ` (${againCount} ponovno utvrđeno)` : ""}.`
                     : isTargeted
-                      ? "No repair cards found for these grammar structures yet."
-                      : "There are 0 cards due right now. Save vocabulary or repair cards during lessons to grow your queue."}
+                      ? "Još nema kartica za ispravak za ove gramatičke strukture."
+                      : "Trenutno nema kartica za ponavljanje. Spremi riječi iz priča ili lekcija za proširenje špila."}
                 </CardDescription>
               </CardHeader>
 
@@ -576,7 +506,7 @@ export function ReviewSessionClient({
                   onClick={() => navigateOut("/today")}
                   className="w-full"
                 >
-                  Return to Today
+                  Povratak na Danas
                 </Button>
                 <Button
                   variant="outline"
@@ -584,7 +514,7 @@ export function ReviewSessionClient({
                   className="w-full"
                 >
                   <RotateCcw aria-hidden="true" />
-                  <span>{isTargeted ? "Back to Analytics" : "Back to Review Overview"}</span>
+                  <span>{isTargeted ? "Natrag na statistiku" : "Natrag na pregled"}</span>
                 </Button>
               </CardFooter>
             </Card>

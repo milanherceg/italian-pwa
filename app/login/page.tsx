@@ -11,7 +11,6 @@ import {
   UserPlus,
 } from "lucide-react";
 import { PinInput } from "@/components/auth/PinInput";
-import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -38,8 +37,7 @@ type PinMode = "signin" | "signup";
 
 export default function LoginPage() {
   const router = useRouter();
-  const { t, lang } = useTranslation();
-  const { updateSetting } = useSettings();
+  const { t } = useTranslation();
 
   const [authMethod, setAuthMethod] = React.useState<AuthMethod>("pin");
   const [pinMode, setPinMode] = React.useState<PinMode>("signin");
@@ -175,34 +173,6 @@ export default function LoginPage() {
         paddingBottom: "max(2.5rem, env(safe-area-inset-bottom, 0px))",
       }}
     >
-      {/* Subtle Language Switcher */}
-      <div
-        className="absolute right-4 top-4 flex items-center rounded-full border border-border/80 bg-card/80 p-0.5 shadow-xs backdrop-blur-xs"
-        style={{
-          top: "max(1rem, env(safe-area-inset-top, 0px))",
-        }}
-      >
-        {(["hr", "en"] as const).map((code) => {
-          const active = lang === code;
-          return (
-            <button
-              key={code}
-              type="button"
-              aria-pressed={active}
-              onClick={() => updateSetting("nativeLanguage", code)}
-              className={cn(
-                "min-h-8 min-w-9 rounded-full px-2.5 text-xs font-semibold uppercase tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                active
-                  ? "bg-primary text-primary-foreground"
-                  : "text-muted-foreground hover:text-foreground"
-              )}
-            >
-              {code}
-            </button>
-          );
-        })}
-      </div>
-
       <div className="flex w-full max-w-sm flex-col gap-5">
         {/* Editorial Brand Mark */}
         <div className="flex flex-col items-center gap-2 text-center">

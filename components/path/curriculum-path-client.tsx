@@ -10,7 +10,6 @@ import {
   ChevronDown,
   Circle,
   Clock,
-  Loader2,
   Lock,
   PlayCircle,
   X,
@@ -22,10 +21,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import {
-  fetchLocalizedModulesBatch,
-  seedModuleBatchCache,
-} from "@/lib/localize-client";
-import {
   getLevelCompletion,
   getNextCefrLevel,
   getPreviousCefrLevel,
@@ -33,7 +28,6 @@ import {
   isLevelUnlocked,
   type LevelCountsMap,
 } from "@/lib/progression";
-import type { LocalizedModuleOverlay } from "@/lib/schemas/localize";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -65,7 +59,6 @@ interface CurriculumPathClientProps {
   modules: PathModuleItem[];
   initialLevel?: CefrLevel;
   lockedNoticeLevel?: CefrLevel | null;
-  initialHrOverlays?: Record<string, LocalizedModuleOverlay>;
 }
 
 const STATUS_META: Record<
@@ -97,105 +90,13 @@ export function CurriculumPathClient({
   modules,
   initialLevel = "A1",
   lockedNoticeLevel = null,
-  initialHrOverlays,
 }: CurriculumPathClientProps) {
-  const { t, lang, hydrated } = useTranslation();
+  const { t } = useTranslation();
   const { settings } = useSettings();
   const [selectedLevel, setSelectedLevel] =
     React.useState<CefrLevel>(initialLevel);
   const [dismissedLockedNotice, setDismissedLockedNotice] =
     React.useState(false);
-  const [hrOverlays, setHrOverlays] = React.useState<Record<
-    string,
-    LocalizedModuleOverlay
-  > | null>(() =>
-    initialHrOverlays && Object.keys(initialHrOverlays).length > 0
-      ? initialHrOverlays
-      : null
-  );
-  const [translating, setTranslating] = React.useState(false);
-  const [translationError, setTranslationError] = React.useState(false);
-  const [retryNonce, setRetryNonce] = React.useState(0);
-
-  const expectedIds = React.useMemo(
-    () => modules.map((m) => m.id),
-    [modules]
-  );
-
-  React.useEffect(() => {
-    if (initialHrOverlays && Object.keys(initialHrOverlays).length > 0) {
-      seedModuleBatchCache("hr", initialHrOverlays);
-    }
-  }, [initialHrOverlays]);
-
-  React.useEffect(() => {
-    if (!hydrated) return;
-    if (lang !== "hr") {
-      setTranslating(false);
-      setTranslationError(false);
-      return;
-    }
-
-    const hasAll =
-      hrOverlays !== null &&
-      expectedIds.every((id) => Boolean(hrOverlays[id]));
-    if (hasAll) {
-      setTranslating(false);
-      setTranslationError(false);
-      return;
-    }
-
-    const controller = new AbortController();
-    setTranslating(true);
-    setTranslationError(false);
-
-    fetchLocalizedModulesBatch("hr", {
-      expectedIds,
-      signal: controller.signal,
-    })
-      .then((items) => {
-        if (!controller.signal.aborted) {
-          setHrOverlays(items);
-          setTranslationError(false);
-        }
-      })
-      .catch((err) => {
-        if (controller.signal.aborted) return;
-        if (err instanceof DOMException && err.name === "AbortError") return;
-        setTranslationError(true);
-      })
-      .finally(() => {
-        if (!controller.signal.aborted) setTranslating(false);
-      });
-
-    return () => {
-      controller.abort();
-    };
-  }, [hydrated, lang, hrOverlays, expectedIds, retryNonce]);
-
-  const localizedModules = React.useMemo(() => {
-    if (lang !== "hr" || !hrOverlays) return modules;
-    return modules.map((mod) => {
-      const ov = hrOverlays[mod.id];
-      if (!ov) return mod;
-      const lessonOvById = new Map(ov.lessons.map((l) => [l.id, l]));
-      return {
-        ...mod,
-        title: ov.title || mod.title,
-        grammarFocus: ov.grammarFocus || mod.grammarFocus,
-        lexicalFocus: ov.lexicalFocus || mod.lexicalFocus,
-        lessons: mod.lessons.map((lesson) => {
-          const lov = lessonOvById.get(lesson.id);
-          if (!lov) return lesson;
-          return {
-            ...lesson,
-            title: lov.title || lesson.title,
-            objective: lov.objective || lesson.objective,
-          };
-        }),
-      };
-    });
-  }, [modules, lang, hrOverlays]);
 
   const statusLabels: Record<LessonStatus, string> = {
     not_started: t.path.notStarted,
@@ -204,8 +105,8 @@ export function CurriculumPathClient({
   };
 
   const filteredModules = React.useMemo(
-    () => localizedModules.filter((mod) => mod.cefrLevel === selectedLevel),
-    [localizedModules, selectedLevel]
+    () => modules.filter((mod) => mod.cefrLevel === selectedLevel),
+    [modules, selectedLevel]
   );
 
   const countByLevel = React.useMemo(() => {
@@ -321,32 +222,6 @@ export function CurriculumPathClient({
           })}
         </div>
       </div>
-
-      {translating && (
-        <div className="flex items-center gap-2 self-start rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground shadow-xs">
-          <Loader2 aria-hidden="true" className="size-3.5 animate-spin text-primary" />
-          <span>{t.path.translatingHint}</span>
-        </div>
-      )}
-
-      {translationError && !translating && lang === "hr" && (
-        <div
-          role="alert"
-          className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-destructive/40 bg-destructive/5 px-3.5 py-2 text-xs text-destructive"
-        >
-          <div className="flex items-center gap-2">
-            <AlertCircle aria-hidden="true" className="size-4 shrink-0" />
-            <span>{t.common.translationFailed}</span>
-          </div>
-          <button
-            type="button"
-            onClick={() => setRetryNonce((n) => n + 1)}
-            className="rounded-lg border border-destructive/40 bg-card px-2.5 py-1 font-medium text-foreground transition-colors hover:bg-secondary"
-          >
-            {t.common.retry}
-          </button>
-        </div>
-      )}
 
       {/* Locked Level Card OR Unlocked Module Accordion Cards */}
       {!isSelectedUnlocked && prevLevel && prevCompletion ? (

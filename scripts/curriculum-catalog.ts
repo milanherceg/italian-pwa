@@ -32,452 +32,452 @@ export const CURRICULUM_MODULES: readonly CurriculumModule[] = [
     id: "A1.01",
     cefr_level: "A1",
     order_index: 1,
-    title: "Greetings & Introductions",
+    title: "Pozdravi i predstavljanje",
     grammar_focus:
-      "Present indicative of essere and avere; subject pronouns (io, tu, Lei, noi, voi, loro); informal tu vs. formal Lei register",
+      "Prezent indikativa glagola essere i avere; osobne zamjenice (io, tu, Lei, noi, voi, loro); neformalni registar tu naspram formalnog Lei",
     lexical_focus:
-      "Greetings, farewells, names, nationalities, professions, basic polite expressions",
+      "Pozdravi, opraštanja, imena, nacionalnosti, zanimanja, osnovni uljudni izrazi",
     grammar_tags: ["essere", "avere", "subject_pronouns", "tu_vs_lei"],
   },
   {
     id: "A1.02",
     cefr_level: "A1",
     order_index: 2,
-    title: "At the Cafe & Restaurant",
+    title: "U kafiću i restoranu",
     grammar_focus:
-      "Definite and indefinite articles (il, lo, la, l', i, gli, le; un, uno, una, un'); noun gender and plural formation; polite request vorrei",
+      "Određeni i neodređeni članovi (il, lo, la, l', i, gli, le; un, uno, una, un'); rod i množina imenica; uljudna zamolba vorrei",
     lexical_focus:
-      "Coffee bar culture, pastries, drinks, restaurant dishes, ordering al banco and al tavolo, asking for the bill",
+      "Kultura kafića, peciva, pića, jela u restoranu, naručivanje al banco i al tavolo, traženje računa",
     grammar_tags: ["articles", "noun_gender_number", "vorrei", "polite_requests"],
   },
   {
     id: "A1.03",
     cefr_level: "A1",
     order_index: 3,
-    title: "Numbers, Time & Calendar",
+    title: "Brojevi, vrijeme i kalendar",
     grammar_focus:
-      "Cardinal numbers (0–1000+); telling time (che ore sono / alle + time); basic prepositions a, in, di for time, dates, and origin",
+      "Glavni brojevi (0–1000+); kazivanje vremena (che ore sono / alle + sat); osnovni prijedlozi a, in, di za vrijeme, datume i podrijetlo",
     lexical_focus:
-      "Days of the week, months, seasons, dates, appointments, opening hours, ages",
+      "Dani u tjednu, mjeseci, godišnja doba, datumi, dogovori, radno vrijeme, godine starosti",
     grammar_tags: ["numbers", "telling_time", "prepositions_a_in_di"],
   },
   {
     id: "A1.04",
     cefr_level: "A1",
     order_index: 4,
-    title: "Daily Routine",
+    title: "Svakodnevna rutina",
     grammar_focus:
-      "Present indicative of regular -are, -ere, and -ire verbs (including -isc- verbs like capire/finire); basic negation with non",
+      "Prezent indikativa pravilnih glagola na -are, -ere i -ire (uključujući glagole s -isc- poput capire/finire); osnovna negacija s non",
     lexical_focus:
-      "Everyday actions, work and study routines, meals, morning and evening habits, time-of-day expressions",
+      "Svakodnevne radnje, radna i studijska rutina, obroci, jutarnje i večernje navike, dijelovi dana",
     grammar_tags: ["present_regular_are", "present_regular_ere", "present_regular_ire", "negation"],
   },
   {
     id: "A1.05",
     cefr_level: "A1",
     order_index: 5,
-    title: "Family & Descriptions",
+    title: "Obitelj i opisi",
     grammar_focus:
-      "Qualifying adjectives and gender/number agreement (-o/-a/-i/-e and -e/-i); possessive adjectives (mio, tuo, suo) and family-member article omission",
+      "Opisni pridjevi i slaganje u rodu i broju (-o/-a/-i/-e i -e/-i); posvojni pridjevi (mio, tuo, suo) i izostavljanje člana uz članove obitelji",
     lexical_focus:
-      "Family members, physical appearance, personality traits, age, relationships",
+      "Članovi obitelji, fizički izgled, osobine ličnosti, dob, međuljudski odnosi",
     grammar_tags: ["adjective_agreement", "possessives", "family_articles"],
   },
   {
     id: "A1.06",
     cefr_level: "A1",
     order_index: 6,
-    title: "Navigating the City",
+    title: "Snalaženje u gradu",
     grammar_focus:
-      "High-frequency irregular verbs andare, venire, and fare; existential c'è / ci sono; prepositions of place (davanti a, vicino a, tra, su)",
+      "Učestali nepravilni glagoli andare, venire i fare; egzistencijalno c'è / ci sono; prijedlozi mjesta (davanti a, vicino a, tra, su)",
     lexical_focus:
-      "City landmarks, streets, public transit, asking and giving directions, neighborhood places",
+      "Gradske znamenitosti, ulice, javni prijevoz, traženje i davanje uputa, mjesta u kvartu",
     grammar_tags: ["andare_venire_fare", "ce_ci_sono", "place_prepositions"],
   },
   {
     id: "A1.07",
     cefr_level: "A1",
     order_index: 7,
-    title: "Shopping & Prices",
+    title: "Kupovina i cijene",
     grammar_focus:
-      "Demonstratives questo and quello (with articulated forms quel, quell', quei, quegli, quelle); adjective position and color agreement; quantifiers (molto, poco, troppo)",
+      "Pokazne zamjenice i pridjevi questo i quello (s oblicima quel, quell', quei, quegli, quelle); položaj pridjeva i slaganje boja; kvantifikatori (molto, poco, troppo)",
     lexical_focus:
-      "Clothing, sizes, colors, market produce, weights and quantities, asking prices and paying",
+      "Odjeća, veličine, boje, proizvodi na tržnici, težine i količine, pitanja za cijenu i plaćanje",
     grammar_tags: ["demonstratives", "colors_agreement", "quantifiers"],
   },
   {
     id: "A1.08",
     cefr_level: "A1",
     order_index: 8,
-    title: "Free Time & Interests",
+    title: "Slobodno vrijeme i interesi",
     grammar_focus:
-      "Verb piacere (mi piace / mi piacciono, ti piace); adverbs of frequency (sempre, spesso, qualche volta, mai); key irregular present verbs (uscire, bere, dire)",
+      "Glagol piacere (mi piace / mi piacciono, ti piace); prilozi učestalosti (sempre, spesso, qualche volta, mai); ključni nepravilni glagoli u prezentu (uscire, bere, dire)",
     lexical_focus:
-      "Hobbies, sports, music, cinema, weekend activities, expressing likes and dislikes",
+      "Hobiji, sport, glazba, kino, aktivnosti vikendom, izražavanje sviđanja i nesviđanja",
     grammar_tags: ["piacere", "adverbs_frequency", "irregular_present"],
   },
   {
     id: "A1.09",
     cefr_level: "A1",
     order_index: 9,
-    title: "Plans & Obligations",
+    title: "Planovi i obaveze",
     grammar_focus:
-      "Modal verbs potere, volere, dovere, and sapere + infinitive; making invitations, accepting, and politely declining",
+      "Modalni glagoli potere, volere, dovere i sapere + infinitiv; upućivanje poziva, prihvaćanje i uljudno odbijanje",
     lexical_focus:
-      "Scheduling meetups, work obligations, weekend plans, abilities and skills, excuses",
+      "Dogovaranje susreta, poslovne obaveze, planovi za vikend, sposobnosti i vještine, isprike",
     grammar_tags: ["modal_verbs", "potere_volere_dovere", "sapere_vs_potere"],
   },
   {
     id: "A1.10",
     cefr_level: "A1",
     order_index: 10,
-    title: "Home, Weather & Seasons",
+    title: "Dom, vrijeme i godišnja doba",
     grammar_focus:
-      "Basic reflexive verbs in the present tense (alzarsi, lavarsi, vestirsi, addormentarsi); impersonal weather expressions (fa caldo, piove, c'è il sole)",
+      "Osnovni povratni glagoli u prezentu (alzarsi, lavarsi, vestirsi, addormentarsi); bezlični vremenski izrazi (fa caldo, piove, c'è il sole)",
     lexical_focus:
-      "Rooms and furniture, household chores, weather conditions, seasonal clothing",
+      "Prostorije i namještaj, kućanski poslovi, vremenske prilike, sezonska odjeća",
     grammar_tags: ["reflexive_present", "weather_expressions", "home_prepositions"],
   },
 
   // =========================================================================
-  // CEFR A2 (10 modules: A2.01 – A2.10)
+  // CEFR A2 (10 modula: A2.01 – A2.10)
   // =========================================================================
   {
     id: "A2.01",
     cefr_level: "A2",
     order_index: 11,
-    title: "Last Weekend",
+    title: "Prošli vikend",
     grammar_focus:
-      "Passato prossimo with auxiliary avere; regular past participles (-ato, -uto, -ito) and high-frequency irregular participles (fatto, detto, visto, preso, scritto, letto)",
+      "Passato prossimo s pomoćnim glagolom avere; pravilni participi prošli (-ato, -uto, -ito) i česti nepravilni participi (fatto, detto, visto, preso, scritto, letto)",
     lexical_focus:
-      "Weekend events, past time markers (ieri, l'altro ieri, la settimana scorsa, fa), leisure activities",
+      "Događaji za vikend, vremenske oznake za prošlost (ieri, l'altro ieri, la settimana scorsa, fa), slobodne aktivnosti",
     grammar_tags: ["passato_prossimo_avere", "irregular_participles", "past_time_markers"],
   },
   {
     id: "A2.02",
     cefr_level: "A2",
     order_index: 12,
-    title: "Past Travel & Movement",
+    title: "Prošla putovanja i kretanje",
     grammar_focus:
-      "Passato prossimo with auxiliary essere (andare, venire, partire, arrivare, tornare, rimanere, stare); past participle gender/number agreement (-o/-a/-i/-e)",
+      "Passato prossimo s pomoćnim glagolom essere (andare, venire, partire, arrivare, tornare, rimanere, stare); slaganje participa u rodu i broju (-o/-a/-i/-e)",
     lexical_focus:
-      "Train and air travel, hotel stays, itineraries, sightseeing, trips and vacations",
+      "Putovanja vlakom i avionom, boravak u hotelu, itinerari, razgledavanje, izleti i godišnji odmori",
     grammar_tags: ["passato_prossimo_essere", "participle_agreement", "verbs_of_motion"],
   },
   {
     id: "A2.03",
     cefr_level: "A2",
     order_index: 13,
-    title: "Childhood & Habits",
+    title: "Djetinjstvo i navike",
     grammar_focus:
-      "Imperfetto indicative formation (regular -avo/-evo/-ivo and irregular ero, facevo, dicevo, bevevo); expressing habitual past actions and background states",
+      "Tvorba indikativa imperfetta (pravilni -avo/-evo/-ivo i nepravilni ero, facevo, dicevo, bevevo); izražavanje uobičajenih prošlih radnji i pozadinskih stanja",
     lexical_focus:
-      "Childhood memories, school days, past routines, nostalgia, describing people and places in the past",
+      "Uspomene iz djetinjstva, školski dani, prošle navike, nostalgija, opisivanje ljudi i mjesta u prošlosti",
     grammar_tags: ["imperfetto", "habitual_past", "past_descriptions"],
   },
   {
     id: "A2.04",
     cefr_level: "A2",
     order_index: 14,
-    title: "Telling Past Stories",
+    title: "Pripovijedanje prošlih događaja",
     grammar_focus:
-      "Aspectual contrast between passato prossimo (completed/interrupting events) and imperfetto (ongoing background, weather, simultaneous states); connectors mentre, quando, all'improvviso",
+      "Aspektualna razlika između passato prossimo (svršeni/prekidni događaji) i imperfetto (trajna pozadina, vrijeme, istovremena stanja); veznici mentre, quando, all'improvviso",
     lexical_focus:
-      "Commuting incidents, unexpected events, storytelling sequence, cause and reaction",
+      "Nezgode na putu do posla, neočekivani događaji, slijed pripovijedanja, uzrok i reakcija",
     grammar_tags: ["passato_prossimo_vs_imperfetto", "narrative_connectors"],
   },
   {
     id: "A2.05",
     cefr_level: "A2",
     order_index: 15,
-    title: "Health & Body",
+    title: "Zdravlje i tijelo",
     grammar_focus:
-      "Reflexive verbs in passato prossimo (always with essere + agreement); progressive construction stare + gerund (-ando/-endo) for ongoing actions",
+      "Povratni glagoli u passato prossimo (uvijek uz essere + slaganje); trajna konstrukcija stare + gerund (-ando/-endo) za radnje u tijeku",
     lexical_focus:
-      "Parts of the body, symptoms, pharmacy and doctor visits, wellness, remedies",
+      "Dijelovi tijela, simptomi, posjeti ljekarni i liječniku, dobrobit, lijekovi",
     grammar_tags: ["reflexive_passato_prossimo", "stare_gerundio", "health_vocabulary"],
   },
   {
     id: "A2.06",
     cefr_level: "A2",
     order_index: 16,
-    title: "Food, Shopping & Recipes",
+    title: "Hrana, kupovina i recepti",
     grammar_focus:
-      "Direct object pronouns (lo, la, li, le, mi, ti, ci, vi) and elision/agreement before passato prossimo (l'ho comprata); partitive articles (del, della, dei, delle)",
+      "Izravne objektne zamjenice (lo, la, li, le, mi, ti, ci, vi) i elizija/slaganje ispred passato prossimo (l'ho comprata); partitivni članovi (del, della, dei, delle)",
     lexical_focus:
-      "Italian groceries, cooking verbs, quantities, recipes, specialty food shops",
+      "Talijanske namirnice, glagoli kuhanja, količine, recepti, specijalizirane trgovine hranom",
     grammar_tags: ["direct_object_pronouns", "partitive_articles", "pronoun_agreement"],
   },
   {
     id: "A2.07",
     cefr_level: "A2",
     order_index: 17,
-    title: "Work & Office Communication",
+    title: "Posao i uredska komunikacija",
     grammar_focus:
-      "Indirect object pronouns (mi, ti, gli, le, ci, vi, gli/loro) with verbs like chiedere, dire, mandare, rispondere; formal Lei/Le in emails and calls",
+      "Neizravne objektne zamjenice (mi, ti, gli, le, ci, vi, gli/loro) uz glagole chiedere, dire, mandare, rispondere; formalno Lei/Le u e-mailovima i pozivima",
     lexical_focus:
-      "Office tasks, emails, meetings, deadlines, colleagues, scheduling calls",
+      "Uredski zadaci, e-mailovi, sastanci, rokovi, kolege, zakazivanje poziva",
     grammar_tags: ["indirect_object_pronouns", "formal_lei_pronouns", "work_communication"],
   },
   {
     id: "A2.08",
     cefr_level: "A2",
     order_index: 18,
-    title: "Housing & Renting",
+    title: "Stanovanje i najam",
     grammar_focus:
-      "Comparatives of equality, superiority, and inferiority (più... di/che, meno... di/che, tanto... quanto); relative and absolute superlatives (il più..., -issimo); irregulars migliore/peggiore",
+      "Komparativi jednakosti, nadmoćnosti i podređenosti (più... di/che, meno... di/che, tanto... quanto); relativni i apsolutni superlativ (il più..., -issimo); nepravilni migliore/peggiore",
     lexical_focus:
-      "Apartments, rental contracts, utilities, neighborhoods, comparing amenities and prices",
+      "Stanovi, ugovori o najmu, režije, kvartovi, usporedba sadržaja i cijena",
     grammar_tags: ["comparatives", "superlatives", "irregular_comparatives"],
   },
   {
     id: "A2.09",
     cefr_level: "A2",
     order_index: 19,
-    title: "Future Plans & Predictions",
+    title: "Planovi za budućnost i predviđanja",
     grammar_focus:
-      "Futuro semplice formation (regular and key irregular stems: sarò, avrò, farò, andrò, potrò, dovrò, vorrò, verrò); future for plans, promises, and probability",
+      "Tvorba futuro semplice (pravilne i ključne nepravilne osnove: sarò, avrò, farò, andrò, potrò, dovrò, vorrò, verrò); futur za planove, obećanja i vjerojatnost",
     lexical_focus:
-      "Career goals, upcoming trips, weather forecasts, life milestones, time expressions (tra/fra, prossimo)",
+      "Karijerni ciljevi, nadolazeća putovanja, vremenska prognoza, životne prekretnice, vremenski izrazi (tra/fra, prossimo)",
     grammar_tags: ["futuro_semplice", "irregular_future_stems", "future_probability"],
   },
   {
     id: "A2.10",
     cefr_level: "A2",
     order_index: 20,
-    title: "Advice, Directions & Everyday Fixes",
+    title: "Savjeti, upute i sitni popravci",
     grammar_focus:
-      "Informal imperative (tu, noi, voi) including negative tu (non + infinitive) and irregulars (va', fa', da', di', sta'); common indefinite pronouns (qualcuno, qualcosa, nessuno, niente)",
+      "Neformalni imperativ (tu, noi, voi) uključujući niječni tu (non + infinitiv) i nepravilne oblike (va', fa', da', di', sta'); česte neodređene zamjenice (qualcuno, qualcosa, nessuno, niente)",
     lexical_focus:
-      "Step-by-step instructions, troubleshooting at home, giving advice, recipes and directions",
+      "Upute korak po korak, rješavanje problema kod kuće, davanje savjeta, recepti i smjerovi",
     grammar_tags: ["imperative_informal", "negative_imperative", "indefinite_pronouns"],
   },
 
   // =========================================================================
-  // CEFR B1 (10 modules: B1.01 – B1.10)
+  // CEFR B1 (10 modula: B1.01 – B1.10)
   // =========================================================================
   {
     id: "B1.01",
     cefr_level: "B1",
     order_index: 21,
-    title: "Wishes, Politeness & Advice",
+    title: "Želje, uljudnost i savjeti",
     grammar_focus:
-      "Condizionale presente (regular and irregular stems: vorrei, potrei, dovrei, sarei, avrei, farei); softening requests, expressing wishes, and giving polite advice",
+      "Condizionale presente (pravilne i nepravilne osnove: vorrei, potrei, dovrei, sarei, avrei, farei); ublažavanje zahtjeva, izražavanje želja i davanje uljudnih savjeta",
     lexical_focus:
-      "Customer service, hospitality, diplomatic requests, personal preferences, recommendations",
+      "Korisnička služba, ugostiteljstvo, diplomatski zahtjevi, osobne preferencije, preporuke",
     grammar_tags: ["condizionale_presente", "polite_softening", "modal_conditional"],
   },
   {
     id: "B1.02",
     cefr_level: "B1",
     order_index: 22,
-    title: "Missed Opportunities",
+    title: "Propuštene prilike",
     grammar_focus:
-      "Condizionale passato (avrei/sarei + past participle); expressing past regrets, unfulfilled intentions, and future-in-the-past (ha detto che sarebbe venuto)",
+      "Condizionale passato (avrei/sarei + particip prošli); izražavanje žaljenja za prošlošću, neostvarenih namjera i budućnosti u prošlosti (ha detto che sarebbe venuto)",
     lexical_focus:
-      "Regrets, missed trains/flights, hindsight, reporting past promises and expectations",
+      "Žaljenja, propušteni vlakovi/letovi, naknadna pamet, prenošenje prošlih obećanja i očekivanja",
     grammar_tags: ["condizionale_passato", "future_in_the_past", "regrets"],
   },
   {
     id: "B1.03",
     cefr_level: "B1",
     order_index: 23,
-    title: "Earlier Past Events",
+    title: "Pretprošli događaji",
     grammar_focus:
-      "Trapassato prossimo (avevo/ero + past participle); sequencing an earlier past action prior to a passato prossimo or imperfetto event",
+      "Trapassato prossimo (avevo/ero + particip prošli); nizanje ranije prošle radnje koja prethodi događaju u passato prossimo ili imperfetto",
     lexical_focus:
-      "Narratives, misunderstandings, travel mishaps, time expressions (già, appena, prima che/dopo che, fino a quel momento)",
+      "Pripovijesti, nesporazumi, nezgode na putovanjima, vremenski izrazi (già, appena, prima che/dopo che, fino a quel momento)",
     grammar_tags: ["trapassato_prossimo", "past_time_sequencing"],
   },
   {
     id: "B1.04",
     cefr_level: "B1",
     order_index: 24,
-    title: "Natural Pronoun Flow",
+    title: "Prirodan red zamjenica",
     grammar_focus:
-      "Combined (double) object pronouns (me lo, te la, glielo/gliela, ce li, ve ne) before conjugated verbs and attached to infinitives/imperatives",
+      "Sastavljene (dvostruke) objektne zamjenice (me lo, te la, glielo/gliela, ce li, ve ne) ispred spregnutih glagola i spojene s infinitivom/imperativom",
     lexical_focus:
-      "Lending, borrowing, explaining, sending files, everyday favors and exchanges",
+      "Posuđivanje, objašnjavanje, slanje datoteka, svakodnevne usluge i razmjene",
     grammar_tags: ["combined_pronouns", "glielo_forms", "pronoun_placement"],
   },
   {
     id: "B1.05",
     cefr_level: "B1",
     order_index: 25,
-    title: "Mastering ci & ne",
+    title: "Ovladavanje česticama ci i ne",
     grammar_focus:
-      "Locative and idiomatic ci (andarci, pensarci, crederci); partitive and prepositional ne (parlarne, averne abbastanza); volerci vs. metterci and andarsene",
+      "Mjesno i idiomatsko ci (andarci, pensarci, crederci); partitivno i prijedložno ne (parlarne, averne abbastanza); volerci naspram metterci te andarsene",
     lexical_focus:
-      "Commute duration, quantities, recipes, opinions, leaving/departing, idiomatic conversation",
+      "Trajanje putovanja, količine, recepti, mišljenja, odlaženje, idiomatski razgovor",
     grammar_tags: ["pronoun_ci", "pronoun_ne", "volerci_vs_metterci", "andarsene"],
   },
   {
     id: "B1.06",
     cefr_level: "B1",
     order_index: 26,
-    title: "Expressing Opinions",
+    title: "Izražavanje mišljenja",
     grammar_focus:
-      "Introduction to congiuntivo presente (regular -are/-ere/-ire and irregulars sia, abbia, faccia, vada, possa, voglia); opinion triggers (penso che, credo che, secondo me + indicative contrast)",
+      "Uvod u congiuntivo presente (pravilni -are/-ere/-ire i nepravilni sia, abbia, faccia, vada, possa, voglia); okidači mišljenja (penso che, credo che, secondo me + kontrast s indikativom)",
     lexical_focus:
-      "Sharing viewpoints, agreeing and disagreeing politely, workplace and lifestyle opinions",
+      "Dijeljenje stavova, uljudno slaganje i neslaganje, mišljenja o poslu i načinu života",
     grammar_tags: ["congiuntivo_presente", "opinion_triggers", "che_subjunctive"],
   },
   {
     id: "B1.07",
     cefr_level: "B1",
     order_index: 27,
-    title: "Emotions, Doubt & Necessity",
+    title: "Emocije, sumnja i nužnost",
     grammar_focus:
-      "Congiuntivo presente and congiuntivo passato (abbia/sia + past participle) after verbs of emotion, doubt, hope, and impersonal necessity (bisogna che, spero che, dubito che); di + infinitive for same subject",
+      "Congiuntivo presente i congiuntivo passato (abbia/sia + particip prošli) nakon glagola emocija, sumnje, nade i bezlične nužnosti (bisogna che, spero che, dubito che); di + infinitiv za isti subjekt",
     lexical_focus:
-      "Feelings, expectations, uncertainty, urgent needs, reactions to news",
+      "Osjećaji, očekivanja, nesigurnost, hitne potrebe, reakcije na vijesti",
     grammar_tags: ["congiuntivo_passato", "subjunctive_triggers", "same_subject_infinitive"],
   },
   {
     id: "B1.08",
     cefr_level: "B1",
     order_index: 28,
-    title: "Media, Cinema & Culture",
+    title: "Mediji, kino i kultura",
     grammar_focus:
-      "Relative pronouns che, cui (con cui, di cui, in cui), il quale / la quale, and chi; distinguishing subject/object che from prepositional cui",
+      "Odnosne zamjenice che, cui (con cui, di cui, in cui), il quale / la quale i chi; razlikovanje subjektnog/objektnog che od prijedložnog cui",
     lexical_focus:
-      "Films, books, journalism, exhibitions, cultural reviews, describing plots and artists",
+      "Filmovi, knjige, novinarstvo, izložbe, kulturne recenzije, opisivanje radnje i umjetnika",
     grammar_tags: ["relative_pronouns", "che_vs_cui", "il_quale_chi"],
   },
   {
     id: "B1.09",
     cefr_level: "B1",
     order_index: 29,
-    title: "Work, Tech & Instructions",
+    title: "Posao, tehnologija i upute",
     grammar_focus:
-      "Formal imperative (Lei/Loro) using subjunctive forms with attached/preceding pronouns (mi dica, lo compili, non si preoccupi); causal and consecutive connectors (siccome, poiché, dato che, quindi)",
+      "Formalni imperativ (Lei/Loro) pomoću oblika konjunktiva sa spojenim/prethodnim zamjenicama (mi dica, lo compili, non si preoccupi); uzročni i posljedični veznici (siccome, poiché, dato che, quindi)",
     lexical_focus:
-      "Customer support, software troubleshooting, formal requests, procedures, workplace coordination",
+      "Korisnička podrška, rješavanje softverskih problema, formalni zahtjevi, procedure, koordinacija na poslu",
     grammar_tags: ["formal_imperative", "imperative_with_pronouns", "causal_connectors"],
   },
   {
     id: "B1.10",
     cefr_level: "B1",
     order_index: 30,
-    title: "Italian Society & Discussion",
+    title: "Talijansko društvo i rasprava",
     grammar_focus:
-      "Present-tense reported speech (dice che, chiede se, consiglia di + infinitive); structuring arguments with discourse markers (da un lato... dall'altro, inoltre, tuttavia, in conclusione)",
+      "Neupravni govor u prezentu (dice che, chiede se, consiglia di + infinitiv); strukturiranje argumenata diskursnim oznakama (da un lato... dall'altro, inoltre, tuttavia, in conclusione)",
     lexical_focus:
-      "Urban life, remote work, education, sustainability, civic topics, summarizing others' views",
+      "Gradski život, rad na daljinu, obrazovanje, održivost, društvene teme, sažimanje tuđih stavova",
     grammar_tags: ["reported_speech_present", "discourse_markers", "argument_structure"],
   },
 
   // =========================================================================
-  // CEFR B2 (10 modules: B2.01 – B2.10)
+  // CEFR B2 (10 modula: B2.01 – B2.10)
   // =========================================================================
   {
     id: "B2.01",
     cefr_level: "B2",
     order_index: 31,
-    title: "Past Doubts & Wishes",
+    title: "Prošle sumnje i želje",
     grammar_focus:
-      "Congiuntivo imperfetto (parlassi, fossi, avessi, facessi, stessi) and congiuntivo trapassato (avessi/fossi + participle); past wishes (magari avessi...), doubts, and counter-factuals",
+      "Congiuntivo imperfetto (parlassi, fossi, avessi, facessi, stessi) i congiuntivo trapassato (avessi/fossi + particip); prošle želje (magari avessi...), sumnje i protučinjenični iskazi",
     lexical_focus:
-      "Hypothetical reflections, regrets, past expectations, nuanced emotional reactions",
+      "Hipotetska promišljanja, žaljenja, prošla očekivanja, nijansirane emocionalne reakcije",
     grammar_tags: ["congiuntivo_imperfetto", "congiuntivo_trapassato", "magari_wishes"],
   },
   {
     id: "B2.02",
     cefr_level: "B2",
     order_index: 32,
-    title: "Hypotheticals",
+    title: "Pogodbene rečenice",
     grammar_focus:
-      "Periodo ipotetico of type 1 (reality: se + indicative), type 2 (possibility: se + congiuntivo imperfetto + condizionale presente), and type 3 (irreality: se + congiuntivo trapassato + condizionale passato)",
+      "Periodo ipotetico 1. tipa (stvarnost: se + indikativ), 2. tipa (mogućnost: se + congiuntivo imperfetto + condizionale presente) i 3. tipa (nestvarnost: se + congiuntivo trapassato + condizionale passato)",
     lexical_focus:
-      "Decision-making, alternative outcomes, life choices, strategic scenarios, risk",
+      "Donošenje odluka, alternativni ishodi, životni izbori, strateški scenariji, rizik",
     grammar_tags: ["periodo_ipotetico_1", "periodo_ipotetico_2", "periodo_ipotetico_3"],
   },
   {
     id: "B2.03",
     cefr_level: "B2",
     order_index: 33,
-    title: "Sequence of Tenses",
+    title: "Slaganje vremena",
     grammar_focus:
-      "Concordanza dei tempi in the subjunctive: choosing between congiuntivo presente, passato, imperfetto, and trapassato based on main-clause tense (present/future vs. past/conditional) and anteriority/simultaneity",
+      "Concordanza dei tempi u konjunktivu: odabir između congiuntivo presente, passato, imperfetto i trapassato prema vremenu glavne rečenice (prezent/futur naspram prošlost/kondicional) i prijevremenosti/istovremenosti",
     lexical_focus:
-      "Academic and professional reporting, interviews, editorial commentary, timelines",
+      "Akademsko i profesionalno izvještavanje, intervjui, urednički komentari, vremenske crte",
     grammar_tags: ["concordanza_dei_tempi", "subjunctive_tense_matching"],
   },
   {
     id: "B2.04",
     cefr_level: "B2",
     order_index: 34,
-    title: "News & Formal Italian",
+    title: "Vijesti i formalni talijanski",
     grammar_focus:
-      "Passive voice with essere, venire (dynamic action), and andare (necessity/obligation); si passivante and impersonal si in journalistic and institutional Italian",
+      "Pasiv s glagolima essere, venire (dinamična radnja) i andare (nužnost/obaveza); si passivante i bezlični si u novinarskom i institucionalnom talijanskom",
     lexical_focus:
-      "News headlines, public policy, announcements, regulations, formal press register",
+      "Novinski naslovi, javne politike, obavijesti, propisi, formalni novinarski registar",
     grammar_tags: ["passive_essere_venire_andare", "si_passivante", "formal_register"],
   },
   {
     id: "B2.05",
     cefr_level: "B2",
     order_index: 35,
-    title: "Literature & Storytelling",
+    title: "Književnost i pripovijedanje",
     grammar_focus:
-      "Passato remoto recognition and core irregular narrative verbs (fu, ebbe, fece, disse, vide, venne, prese, scrisse, nacque); contrasting literary passato remoto with conversational passato prossimo",
+      "Prepoznavanje passato remoto i temeljnih nepravilnih pripovjednih glagola (fu, ebbe, fece, disse, vide, venne, prese, scrisse, nacque); kontrast književnog passato remoto i razgovornog passato prossimo",
     lexical_focus:
-      "Historical narratives, biographies, Italian literature, regional storytelling",
+      "Povijesne pripovijesti, biografije, talijanska književnost, regionalno pripovijedanje",
     grammar_tags: ["passato_remoto", "irregular_passato_remoto", "literary_narrative"],
   },
   {
     id: "B2.06",
     cefr_level: "B2",
     order_index: 36,
-    title: "Business & Formal Negotiation",
+    title: "Poslovanje i formalno pregovaranje",
     grammar_focus:
-      "Futuro anteriore (avrò/sarò + participle) for completed future milestones and past conjecture; formal hedging, polite disagreement, and diplomatic business phrasing",
+      "Futuro anteriore (avrò/sarò + particip) za dovršene buduće prekretnice i pretpostavke o prošlosti; formalno ublažavanje, uljudno neslaganje i diplomatsko poslovno izražavanje",
     lexical_focus:
-      "Contracts, proposals, project timelines, negotiation, executive correspondence",
+      "Ugovori, prijedlozi, projektni rokovi, pregovaranje, poslovna korespondencija",
     grammar_tags: ["futuro_anteriore", "epistemic_future", "business_hedging"],
   },
   {
     id: "B2.07",
     cefr_level: "B2",
     order_index: 37,
-    title: "Concise Expression",
+    title: "Sažeto izražavanje",
     grammar_focus:
-      "Implicit subordinate clauses: gerund (pur essendo, avendo finito), absolute past participle (finita la riunione), and infinitive constructions (prima di partire, per aver detto)",
+      "Implicitne zavisne rečenice: gerund (pur essendo, avendo finito), apsolutni particip prošli (finita la riunione) i infinitivne konstrukcije (prima di partire, per aver detto)",
     lexical_focus:
-      "Written synthesis, executive summaries, formal essays, compact spoken transitions",
+      "Pisana sinteza, sažeci za upravu, formalni eseji, zbijeni govorni prijelazi",
     grammar_tags: ["implicit_clauses", "gerund_clauses", "participle_clauses"],
   },
   {
     id: "B2.08",
     cefr_level: "B2",
     order_index: 38,
-    title: "Idioms & Pronominal Verbs",
+    title: "Idiomi i pronominalni glagoli",
     grammar_focus:
-      "High-frequency pronominal verbs (farcela, cavarsela, fregarsene, andarsene, darci dentro, prendersela, starci) and their clitic behavior across tenses",
+      "Učestali pronominalni glagoli (farcela, cavarsela, fregarsene, andarsene, darci dentro, prendersela, starci) i ponašanje njihovih enklitika kroz vremena",
     lexical_focus:
-      "Colloquial adult Italian, resilience, problem-solving, humor, informal banter",
+      "Kolokvijalni talijanski za odrasle, snalažljivost, rješavanje problema, humor, neformalno zadirkivanje",
     grammar_tags: ["pronominal_verbs", "verbi_procomplementari", "idiomatic_clitics"],
   },
   {
     id: "B2.09",
     cefr_level: "B2",
     order_index: 39,
-    title: "Society, Ecology & Public Debate",
+    title: "Društvo, ekologija i javna rasprava",
     grammar_focus:
-      "Advanced subordinating conjunctions requiring the subjunctive: concessive (benché, nonostante, sebbene, malgrado), final (affinché), conditional (purché, a patto che), and modal (senza che)",
+      "Napredni zavisni veznici koji zahtijevaju konjunktiv: dopusni (benché, nonostante, sebbene, malgrado), namjerni (affinché), pogodbeni (purché, a patto che) i načinski (senza che)",
     lexical_focus:
-      "Climate policy, civic engagement, urban sustainability, ethics, public debate",
+      "Klimatska politika, građanski angažman, urbana održivost, etika, javna rasprava",
     grammar_tags: ["advanced_conjunctions", "concessive_subjunctive", "purché_affinché"],
   },
   {
     id: "B2.10",
     cefr_level: "B2",
     order_index: 40,
-    title: "Nuanced Debate & Reported Speech",
+    title: "Nijansirana rasprava i neupravni govor",
     grammar_focus:
-      "Past-tense reported speech (backshifting tenses, pronouns, and time/place deictics: oggi → quel giorno, qui → lì); pragmatic particles (mica, pure, magari, appunto, cioè) and irony",
+      "Neupravni govor u prošlosti (pomak vremena, zamjenica te mjesnih i vremenskih deiktika: oggi → quel giorno, qui → lì); pragmatične čestice (mica, pure, magari, appunto, cioè) i ironija",
     lexical_focus:
-      "Debate, media analysis, paraphrasing complex positions, subtle disagreement and irony",
+      "Rasprava, medijska analiza, parafraziranje složenih stavova, suptilno neslaganje i ironija",
     grammar_tags: ["reported_speech_past", "pragmatic_particles", "register_nuance"],
   },
 ];

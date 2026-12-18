@@ -324,10 +324,10 @@ export function ReviewHubClient() {
                     <span className="font-mono text-[11px] text-muted-foreground">
                       {isCardDue ? (
                         <span className="font-semibold text-primary">
-                          Due now
+                          Sada
                         </span>
                       ) : (
-                        `in ${formatIntervalMs(dueMs)}`
+                        `za ${formatIntervalMs(dueMs)}`
                       )}
                     </span>
                   </div>
@@ -338,7 +338,7 @@ export function ReviewHubClient() {
                     {card.front_italian}
                   </p>
                   <p className="text-xs text-muted-foreground">
-                    {card.back_translations?.[lang] || card.back_english}
+                    {card.back_english}
                   </p>
                 </Card>
               );

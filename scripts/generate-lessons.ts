@@ -26,7 +26,7 @@ const DEFAULT_DELAY_MS = 4500;
 const MAX_RETRIES = 3; // Up to 3 retries (4 total attempts)
 const BASE_BACKOFF_MS = 4000;
 
-type LessonTypeKey = "Grammar" | "Vocabulary" | "Practice" | "Conversation";
+type LessonTypeKey = "Gramatika" | "Rječnik" | "Vježba" | "Razgovor";
 
 interface LessonSpec {
   lessonId: string;
@@ -73,16 +73,18 @@ const LESSON_JSON_SCHEMA = sanitizeJsonSchema(
   z.toJSONSchema(LessonSchema) as JsonSchemaObject
 );
 
-const SYSTEM_INSTRUCTION = `You are an expert Italian curriculum designer creating rigorous, minimalist, adult-oriented Italian lessons (CEFR A1–B2) with an English interface.
+const SYSTEM_INSTRUCTION = `You are an expert Italian curriculum designer creating rigorous, minimalist, adult-oriented Italian lessons (CEFR A1–B2) natively for adult Croatian speakers.
 
 Strict authoring rules:
 1. Return valid JSON adhering strictly to the provided JSON Schema.
-2. All learner explanations, grammar notes, prompts, and instructions must be written in clear, concise English; all Italian examples, dialogues, and drill sentences must use authentic, idiomatic contemporary Italian with proper accents.
-3. Every single item in clozeDrills MUST include the literal three-underscore blank "___" inside sentenceWithBlank, and replacing "___" with answer must yield a grammatically impeccable Italian sentence.
-4. Every clozeDrill.distractors array MUST contain exactly 3 plausible Italian distractors (same part of speech/domain) and MUST NEVER include clozeDrill.answer (even with different capitalization).
-5. Every verbDrill.contextSentenceWithBlank MUST contain "___" where conjugatedAnswer belongs, and verbDrill.distractors MUST contain exactly 3 plausible wrong conjugations and NEVER include conjugatedAnswer.
-6. Every dialogue line's keyTokens[].surface MUST be an exact substring appearing verbatim in that line's italian text.
-7. meta.title MUST begin with the exact requested English prefix ("Grammar: ", "Vocabulary: ", "Practice: ", or "Conversation: ") followed by a concise, specific topic.`;
+2. ALL learner-facing explanations, meta.objective, grammarNote (conciseRule, patternFormula explanations, patternTable notes, commonTraps, example translations), vocabulary definitions/usageNotes/translations, dialogue line translations, EVERY keyToken's contextualMeaning and grammarNote, drill explanations/hints, activeRecallDrills prompts (Croatian cue -> Italian answer), and productionTask instructions/feedback tips MUST be written in natural, idiomatic adult Croatian.
+3. Leverage helpful Croatian–Italian comparisons naturally in grammarNote (e.g., grammatical gender, reflexive verbs with si/se, verb aspect such as svršeni vs. nesvršeni glagoli for passato prossimo vs. imperfetto, pro-drop subject pronouns) where they clarify Italian for a Croatian speaker.
+4. ALL target Italian text—dialogue italian lines, keyTokens[].surface, keyTokens[].lemma, clozeDrills[].sentenceWithBlank, answer, distractors, verbDrills[].contextSentenceWithBlank, conjugatedAnswer, distractors, and activeRecallDrills[].targetItalian—MUST be authentic, CEFR-graded contemporary Italian with proper accents.
+5. Every single item in clozeDrills MUST include the literal three-underscore blank "___" inside sentenceWithBlank, and replacing "___" with answer must yield a grammatically impeccable Italian sentence.
+6. Every clozeDrill.distractors array MUST contain exactly 3 plausible Italian distractors (same part of speech/domain) and MUST NEVER include clozeDrill.answer (even with different capitalization).
+7. Every verbDrill.contextSentenceWithBlank MUST contain "___" where conjugatedAnswer belongs, and verbDrill.distractors MUST contain exactly 3 plausible wrong conjugations and NEVER include conjugatedAnswer.
+8. Every dialogue line's keyTokens[].surface MUST be an exact substring appearing verbatim in that line's italian text.
+9. meta.title MUST begin with the exact requested Croatian prefix ("Gramatika: ", "Rječnik: ", "Vježba: ", or "Razgovor: ") followed by a concise, specific Croatian topic.`;
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -206,69 +208,69 @@ function buildLessonSpecs(
         lessonId: `${mod.id}.L1`,
         module: mod,
         orderIndex: 1,
-        type: "Grammar",
-        titlePrefix: "Grammar: ",
+        type: "Gramatika",
+        titlePrefix: "Gramatika: ",
         estimatedMinutes: 15,
-        pedagogicalBrief: `Lesson Role: L1 — CORE GRAMMAR
-- meta.title MUST start with "Grammar: " followed by the specific grammatical focus (e.g. "Grammar: Essere, Avere & Subject Pronouns").
-- grammarNote: Provide a thorough, crystal-clear grammar explanation in conciseRule, a compact patternFormula, 4 to 6 structured conjugation/pattern rows in patternTable, 2 to 3 common learner traps in commonTraps, and 3 to 4 illustrative examples.
-- vocabulary: 6 to 8 core lexical items needed to practice the grammar cleanly.
-- dialogue: Concise illustrative dialogue (6 to 8 lines) highlighting the target grammatical structure naturally, with 1 to 3 clickable keyTokens per line.
-- clozeDrills: 4 to 5 structural cloze drills targeting the module's grammar rules.
+        pedagogicalBrief: `Lesson Role: L1 — TEMELJNA GRAMATIKA
+- meta.title MUST start with "Gramatika: " followed by the specific grammatical focus in Croatian (e.g. "Gramatika: Glagoli essere, avere i osobne zamjenice").
+- grammarNote: Provide a thorough, crystal-clear Croatian explanation in conciseRule (using natural Croatian–Italian comparisons where helpful), a compact patternFormula, 4 to 6 structured conjugation/pattern rows in patternTable, 2 to 3 common learner traps in commonTraps (in Croatian), and 3 to 4 illustrative examples with Croatian translations.
+- vocabulary: 6 to 8 core lexical items needed to practice the grammar cleanly (with Croatian translations & usageNotes).
+- dialogue: Concise illustrative dialogue (6 to 8 Italian lines with Croatian translations) highlighting the target grammatical structure naturally, with 1 to 3 clickable keyTokens per line (contextualMeaning and grammarNote in Croatian).
+- clozeDrills: 4 to 5 structural cloze drills targeting the module's grammar rules (explanations/hints in Croatian, Italian sentences/answers/distractors).
 - verbDrills: 4 to 5 contextual verb conjugation drills targeting the module's core forms.
-- activeRecallDrills: 3 to 4 grammar-focused English-to-Italian spoken recall drills (spokenPauseSeconds: 5 to 7).
-- productionTask: Targeted sentence-building prompt asking the learner to apply the module's core grammar structures.`,
+- activeRecallDrills: 3 to 4 grammar-focused Croatian-to-Italian spoken recall drills (prompt in Croatian -> targetItalian in Italian, spokenPauseSeconds: 5 to 7).
+- productionTask: Targeted sentence-building prompt in Croatian asking the learner to apply the module's core grammar structures.`,
       },
       {
         lessonId: `${mod.id}.L2`,
         module: mod,
         orderIndex: 2,
-        type: "Vocabulary",
-        titlePrefix: "Vocabulary: ",
+        type: "Rječnik",
+        titlePrefix: "Rječnik: ",
         estimatedMinutes: 14,
-        pedagogicalBrief: `Lesson Role: L2 — LEXICON & COLLOCATIONS
-- meta.title MUST start with "Vocabulary: " followed by the specific lexical theme (e.g. "Vocabulary: Ordering at the Bar & Table").
-- grammarNote: Focus on lexical usage notes, high-frequency collocations, register tips (tu vs. Lei / formal vs. colloquial), and false friends in commonTraps; use patternTable (4 to 6 rows) for collocation patterns, word families, or register contrasts.
-- vocabulary: 7 to 8 high-value, adult-relevant Italian words/phrases with clear usageNotes and authentic examples.
-- dialogue: Vocabulary-rich dialogue (6 to 8 lines) packed with 2 to 3 high-value clickable keyTokens per line (surface, lemma, partOfSpeech, contextualMeaning, grammarNote) worth saving to SRS.
-- clozeDrills: 4 to 5 contextual word-choice and collocation cloze drills.
+        pedagogicalBrief: `Lesson Role: L2 — LEKSIK I KOLOKACIJE
+- meta.title MUST start with "Rječnik: " followed by the specific lexical theme in Croatian (e.g. "Rječnik: Naručivanje u kafiću i restoranu").
+- grammarNote: Focus on lexical usage notes in Croatian, high-frequency collocations, register tips (tu vs. Lei / formalno vs. neformalno), and false friends (lažni prijatelji) in commonTraps; use patternTable (4 to 6 rows) for collocation patterns, word families, or register contrasts.
+- vocabulary: 7 to 8 high-value, adult-relevant Italian words/phrases with clear Croatian usageNotes and authentic examples.
+- dialogue: Vocabulary-rich Italian dialogue (6 to 8 lines with Croatian translations) packed with 2 to 3 high-value clickable keyTokens per line (surface & lemma in Italian; contextualMeaning & grammarNote in Croatian) worth saving to SRS.
+- clozeDrills: 4 to 5 contextual word-choice and collocation cloze drills (explanations in Croatian).
 - verbDrills: 4 contextual verb drills pairing the module's core verbs with the new vocabulary.
-- activeRecallDrills: 3 to 4 lexical active recall prompts testing high-frequency phrases (spokenPauseSeconds: 5 to 7).
-- productionTask: Writing task requiring the learner to use 4 to 5 target vocabulary items naturally in context.`,
+- activeRecallDrills: 3 to 4 lexical active recall prompts in Croatian testing high-frequency Italian phrases (spokenPauseSeconds: 5 to 7).
+- productionTask: Writing task in Croatian requiring the learner to use 4 to 5 target vocabulary items naturally in context.`,
       },
       {
         lessonId: `${mod.id}.L3`,
         module: mod,
         orderIndex: 3,
-        type: "Practice",
-        titlePrefix: "Practice: ",
+        type: "Vježba",
+        titlePrefix: "Vježba: ",
         estimatedMinutes: 16,
-        pedagogicalBrief: `Lesson Role: L3 — INTEGRATED DRILL & CONTRASTIVE PRACTICE
-- meta.title MUST start with "Practice: " followed by the integrated skill focus.
-- grammarNote: Concise cheat-sheet recap combining the module's grammar (L1) and key lexical rules (L2), highlighting contrastive edge cases and common mistakes in commonTraps.
-- vocabulary: 6 reinforcement/nuance items (including connectors, particles, or contrastive pairs).
-- dialogue: Short, focused contextual warmup dialogue (6 lines) weaving together L1 grammar and L2 vocabulary.
-- clozeDrills: 5 intensive mixed cloze drills testing grammar + vocabulary together with tricky distractors.
+        pedagogicalBrief: `Lesson Role: L3 — INTEGRIRANA VJEŽBA I KONTRASTIVNA PRAKSA
+- meta.title MUST start with "Vježba: " followed by the integrated skill focus in Croatian.
+- grammarNote: Concise Croatian cheat-sheet recap combining the module's grammar (L1) and key lexical rules (L2), highlighting contrastive edge cases (Croatian vs. Italian) and common mistakes in commonTraps.
+- vocabulary: 6 reinforcement/nuance items (including connectors, particles, or contrastive pairs) with Croatian explanations.
+- dialogue: Short, focused contextual warmup dialogue (6 Italian lines with Croatian translations) weaving together L1 grammar and L2 vocabulary.
+- clozeDrills: 5 intensive mixed cloze drills testing grammar + vocabulary together with tricky Italian distractors and Croatian explanations.
 - verbDrills: 5 intensive verb drills covering irregulars, agreement, or tense/mood contrasts.
-- activeRecallDrills: 4 mixed English-to-Italian recall drills requiring simultaneous grammar and vocabulary accuracy (spokenPauseSeconds: 5 to 7).
-- productionTask: Practical rewrite or situational response task combining target grammar and vocabulary.`,
+- activeRecallDrills: 4 mixed Croatian-to-Italian recall drills requiring simultaneous grammar and vocabulary accuracy (spokenPauseSeconds: 5 to 7).
+- productionTask: Practical rewrite or situational response task in Croatian combining target grammar and vocabulary.`,
       },
       {
         lessonId: `${mod.id}.L4`,
         module: mod,
         orderIndex: 4,
-        type: "Conversation",
-        titlePrefix: "Conversation: ",
+        type: "Razgovor",
+        titlePrefix: "Razgovor: ",
         estimatedMinutes: 18,
-        pedagogicalBrief: `Lesson Role: L4 — REAL-WORLD CONVERSATION & PRAGMATICS
-- meta.title MUST start with "Conversation: " followed by the real-world communicative scenario.
-- grammarNote: Focus on pragmatics, conversational fillers, turn-taking, and natural spoken-Italian phrasing (patternTable: 4 to 6 spoken discourse patterns; commonTraps: literal-translation traps in speech).
-- vocabulary: 6 to 8 conversational expressions, fillers, and pragmatic phrases used in real Italian interaction.
-- dialogue: Longer, authentic multi-turn real-world dialogue (8 to 10 lines) ideal for listening and shadowing, with natural pacing and 1 to 3 keyTokens per line.
-- clozeDrills: 4 to 5 conversational-response cloze drills (choosing the most natural reply or discourse marker).
+        pedagogicalBrief: `Lesson Role: L4 — STVARNI RAZGOVOR I PRAGMATIKA
+- meta.title MUST start with "Razgovor: " followed by the real-world communicative scenario in Croatian.
+- grammarNote: Focus in Croatian on pragmatics, conversational fillers, turn-taking, and natural spoken-Italian phrasing (patternTable: 4 to 6 spoken discourse patterns; commonTraps: literal-translation traps from Croatian in speech).
+- vocabulary: 6 to 8 conversational expressions, fillers, and pragmatic phrases used in real Italian interaction, explained in Croatian.
+- dialogue: Longer, authentic multi-turn real-world Italian dialogue (8 to 10 lines with Croatian translations) ideal for listening and shadowing, with natural pacing and 1 to 3 keyTokens per line.
+- clozeDrills: 4 to 5 conversational-response cloze drills (choosing the most natural Italian reply or discourse marker; explanations in Croatian).
 - verbDrills: 4 spoken-context verb drills drawn from realistic conversational turns.
-- activeRecallDrills: 3 to 4 spoken-cue active recall drills simulating fast conversational turns (spokenPauseSeconds: 5 to 6).
-- productionTask: Realistic open-ended roleplay prompt tailored for speaking or free writing, with a natural exemplar response.`,
+- activeRecallDrills: 3 to 4 Croatian-cue active recall drills simulating fast conversational turns in Italian (spokenPauseSeconds: 5 to 6).
+- productionTask: Realistic open-ended roleplay prompt in Croatian tailored for speaking or free writing, with a natural Italian exemplar response.`,
       },
     ];
 
@@ -276,6 +278,33 @@ function buildLessonSpecs(
   }
 
   return specs;
+}
+
+class DailyQuotaExhaustedError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "DailyQuotaExhaustedError";
+  }
+}
+
+function parseDailyQuotaError(err: unknown): string | null {
+  const msg = err instanceof Error ? err.message : String(err);
+  const is429 = /\b429\b|RESOURCE_EXHAUSTED|quota/i.test(msg);
+  if (!is429) return null;
+
+  const isPerDay = /PerDay/i.test(msg);
+  const delayMatch = msg.match(/retryDelay["']?\s*[:=]\s*["']?(\d+(?:\.\d+)?)s/i)
+    ?? msg.match(/retry in\s+(\d+(?:\.\d+)?)s/i);
+  const delaySeconds = delayMatch ? Number.parseFloat(delayMatch[1]) : 0;
+
+  if (isPerDay || delaySeconds > 60) {
+    const resetHint = delaySeconds > 0
+      ? `Quota resets in ~${Math.ceil(delaySeconds / 60)} min (${Math.round(delaySeconds)}s).`
+      : "Daily quota (PerDay) reached; resets at midnight Pacific Time.";
+    return resetHint;
+  }
+
+  return null;
 }
 
 function isRetryableError(err: unknown): boolean {
@@ -294,7 +323,7 @@ function normalizeGeneratedLesson(lesson: Lesson, spec: LessonSpec): Lesson {
 
   const normalizedTitle = hasPrefix
     ? `${expectedTitlePrefix}${trimmedTitle.slice(expectedTitlePrefix.length).trim()}`
-    : `${expectedTitlePrefix}${trimmedTitle.replace(/^(grammar|vocabulary|practice|conversation)\s*:\s*/i, "")}`;
+    : `${expectedTitlePrefix}${trimmedTitle.replace(/^(gramatika|rječnik|vježba|razgovor|grammar|vocabulary|practice|conversation)\s*:\s*/i, "")}`;
 
   const normalizedTags =
     lesson.meta.grammarTags.length >= 2
@@ -381,6 +410,13 @@ ${spec.pedagogicalBrief}${retryNote}`;
 
       return lesson;
     } catch (err) {
+      const dailyQuotaHint = parseDailyQuotaError(err);
+      if (dailyQuotaHint) {
+        throw new DailyQuotaExhaustedError(
+          `Daily Gemini quota exhausted (${dailyQuotaHint}). Aborting batch immediately.`
+        );
+      }
+
       lastError = err;
       const hasMoreAttempts = attempt <= MAX_RETRIES;
       if (!hasMoreAttempts) break;
@@ -553,6 +589,10 @@ async function main() {
         usedApiCall = true;
         madeApiCallPreviously = true;
       } catch (err) {
+        if (err instanceof DailyQuotaExhaustedError) {
+          console.log(`ABORTED (${err.message})`);
+          throw err;
+        }
         madeApiCallPreviously = true;
         failedCount++;
         console.log(

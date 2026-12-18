@@ -1,7 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
-import { LanguageOnboarding } from "@/components/features/onboarding/LanguageOnboarding";
 import { QuickLookupModal } from "@/components/features/reference/QuickLookupModal";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
 import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s · Italiano Studio",
   },
   description:
-    "Editorial Italian study PWA (CEFR A1–B2) with graded reading, FSRS spaced repetition, and Gemini structured coaching.",
+    "Učenje talijanskog jezika (CEFR A1–B2) s prilagođenim pričama, FSRS ponavljanjem i pametnim vježbama.",
   applicationName: "Italiano Studio",
   appleWebApp: {
     capable: true,
@@ -64,7 +63,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="hr"
       suppressHydrationWarning
       className={`${inter.variable} ${newsreader.variable} antialiased`}
     >
@@ -78,9 +77,6 @@ export default function RootLayout({
         <SettingsProvider>
           <WinterAtmosphere />
           {children}
-          <Suspense fallback={null}>
-            <LanguageOnboarding />
-          </Suspense>
           <QuickLookupModal />
         </SettingsProvider>
       </body>

@@ -8,19 +8,15 @@ import { createClient } from "@/lib/supabase/server";
 
 export const maxDuration = 60;
 
-function buildEvaluatorSystemInstruction(nativeLanguage: "en" | "hr"): string {
-  const explanationLang =
-    nativeLanguage === "hr" ? "natural, concise adult Croatian" : "English";
-  return `You are a precise, encouraging Italian language coach evaluating an adult learner's written Italian production task.
+const EVALUATOR_SYSTEM_INSTRUCTION = `You are a precise, encouraging Italian language coach evaluating an adult Croatian-speaking learner's written Italian production task.
 
 Evaluation rules:
 1. Evaluate fairly against the stated CEFR level (A1–B2), prompt, and targetStructures.
 2. Layer 1 ('grammaticallyCorrected'): Keep the learner's sentence structure and word choices as closely as possible, fixing only genuine grammar, agreement, preposition, article, or accent mistakes. ALWAYS strictly in Italian.
 3. Layer 2 ('naturalItalian'): Offer an idiomatic, natural native phrasing appropriate to the target register and CEFR level. ALWAYS strictly in Italian.
-4. Write 'shortFeedback', every 'mistakes[].category', and every 'mistakes[].explanation' in ${explanationLang}.
+4. Write 'shortFeedback', every 'mistakes[].category', and every 'mistakes[].explanation' in natural, concise adult Croatian.
 5. Keep 'mistakes[].originalSpan' and 'mistakes[].correction' strictly in Italian. Populate 'mistakes' only for genuine grammatical, lexical, or orthographic/accent errors (return [] if grammatically sound).
-6. Always generate 1 to 3 high-utility 'repairClozeCards' where 'frontItalian' contains literally '___' and the Italian cloze sentence is strictly in Italian (any parenthetical disambiguation hint must be in ${explanationLang}). Write the explanatory gloss in 'backEnglish' in ${explanationLang} after the Italian answer (e.g. 'sono arrivato — ...').`;
-}
+6. Always generate 1 to 3 high-utility 'repairClozeCards' where 'frontItalian' contains literally '___' and the Italian cloze sentence is strictly in Italian (any parenthetical disambiguation hint must be in natural, concise adult Croatian). Write the explanatory gloss in 'backEnglish' in natural, concise adult Croatian after the Italian answer (e.g. 'sono arrivato — stigao sam (essere + m. jd.)').`;
 
 export async function POST(request: Request) {
   try {
@@ -52,12 +48,11 @@ export async function POST(request: Request) {
       prompt,
       targetStructures,
       userResponse,
-      nativeLanguage,
     } = parsedRequest.data;
 
     const evaluationPrompt = `Lesson ID: ${lessonId}
 Target CEFR Level: ${cefrLevel}
-Learner Base Language: ${nativeLanguage === "hr" ? "Croatian (hr)" : "English (en)"}
+Learner Base Language: Croatian (hr)
 Task Prompt: ${prompt}
 Target Structures to Look For:
 ${targetStructures.map((item, idx) => `${idx + 1}. ${item}`).join("\n")}
@@ -75,7 +70,7 @@ Evaluate this response and return structured JSON.`;
       model: GEMINI_MODELS.DEFAULT,
       thinkingLevel: "low",
       store: false,
-      systemInstruction: buildEvaluatorSystemInstruction(nativeLanguage),
+      systemInstruction: EVALUATOR_SYSTEM_INSTRUCTION,
       prompt: evaluationPrompt,
       schema: EvaluationResponseSchema,
     });

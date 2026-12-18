@@ -8,17 +8,13 @@ import { createClient } from "@/lib/supabase/server";
 
 export const maxDuration = 60;
 
-function buildVerbDrillSystemInstruction(nativeLanguage: "en" | "hr"): string {
-  const explanationLang =
-    nativeLanguage === "hr" ? "natural, concise adult Croatian" : "English";
-  return `You are an expert Italian verb morphology coach designing contextual fill-in-the-blank verb conjugation drills for adult learners.
+const VERB_DRILL_SYSTEM_INSTRUCTION = `You are an expert Italian verb morphology coach designing contextual fill-in-the-blank verb conjugation drills for adult Croatian-speaking learners.
 
 Strict rules:
 1. Generate the exact requested number of distinct drills matching the requested CEFR level and selected tense/focus areas.
 2. Every 'sentenceWithBlank' MUST contain literally '___' (three underscores) where the conjugated verb form goes, and must provide enough context (time markers, subject, mood trigger) that only the target answer fits naturally. Keep Italian sentences strictly in Italian.
 3. 'answer' must be the exact Italian verb form (e.g. "sono andato", "andavo", "faccia", "vorrei").
-4. Write 'englishTranslation' (the translation of the completed sentence) and 'shortRule' (1 crisp sentence explaining the ending, auxiliary, or mood trigger) in ${explanationLang}.`;
-}
+4. Write 'englishTranslation' (the Croatian translation of the completed sentence) and 'shortRule' (1 crisp sentence explaining the ending, auxiliary, or mood trigger) in natural, concise adult Croatian.`;
 
 export async function POST(request: Request) {
   try {
@@ -39,17 +35,17 @@ export async function POST(request: Request) {
       );
     }
 
-    const { tenses, cefrLevel, count, nativeLanguage } = parsed.data;
+    const { tenses, cefrLevel, count } = parsed.data;
 
     const { data } = await generateStructured({
       model: GEMINI_MODELS.DEFAULT,
       thinkingLevel: "low",
       store: false,
-      systemInstruction: buildVerbDrillSystemInstruction(nativeLanguage),
+      systemInstruction: VERB_DRILL_SYSTEM_INSTRUCTION,
       prompt: `Generate exactly ${count} Italian verb conjugation drills at CEFR ${cefrLevel}.
 Distribute them across these requested focus areas: ${tenses.join(", ")}.
 Ensure varied subjects (io, tu, lui/lei, noi, voi, loro) and natural adult-oriented sentences.
-Write translations and rules in ${nativeLanguage === "hr" ? "Croatian" : "English"}.`,
+Write translations and rules in Croatian.`,
       schema: VerbDrillResponseSchema,
     });
 

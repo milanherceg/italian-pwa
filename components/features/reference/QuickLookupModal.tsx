@@ -103,7 +103,7 @@ export function QuickLookupModal() {
       const res = await fetch("/api/reference", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ query: trimmed, nativeLanguage: lang }),
+        body: JSON.stringify({ query: trimmed }),
       });
       const data = (await res.json()) as ReferenceEntry & { error?: string };
       if (!res.ok) {
@@ -128,7 +128,6 @@ export function QuickLookupModal() {
         backEnglish: result.verb.englishMeaning,
         contextSentence: firstExample,
         grammarTag: `aux_${result.verb.auxiliary.replace(/[^a-z]/g, "_")}`,
-        nativeLanguage: lang,
       });
       setSavedVerb(true);
     } catch (err) {

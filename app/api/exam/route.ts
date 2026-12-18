@@ -10,14 +10,8 @@ import { createClient } from "@/lib/supabase/server";
 
 export const maxDuration = 60;
 
-function buildExamSystemInstruction(
-  level: string,
-  nativeLanguage: "en" | "hr"
-): string {
-  const langLabel =
-    nativeLanguage === "hr" ? "natural, idiomatic adult Croatian" : "English";
-
-  return `You are an expert Italian CEFR examiner designing a balanced ${EXAM_QUESTION_COUNT}-question Level Mastery Exam for CEFR ${level}.
+function buildExamSystemInstruction(level: string): string {
+  return `You are an expert Italian CEFR examiner designing a balanced ${EXAM_QUESTION_COUNT}-question Level Mastery Exam for CEFR ${level} for adult Croatian speakers.
 
 Strict rules:
 1. Generate EXACTLY ${EXAM_QUESTION_COUNT} questions:
@@ -25,7 +19,7 @@ Strict rules:
    - Last 4 questions: type = "cloze" (short Italian fill-in-the-blank questions with options = [] and italianSentence containing literally '___' where the learner types the missing Italian word/verb/expression).
 2. Strictly match CEFR ${level} grammar and vocabulary based on the curriculum modules provided. Do not test structures from higher levels.
 3. Keep all 'italianSentence', 'options', 'correctAnswer', and 'acceptableAnswers' strictly in Italian.
-4. Write all 'prompt', 'topic', and 'explanation' fields in ${langLabel}.
+4. Write all 'prompt', 'topic', and 'explanation' fields in natural, idiomatic adult Croatian.
 5. For 'multiple_choice', 'correctAnswer' MUST match one of the 4 'options' verbatim.
 6. For 'cloze', 'italianSentence' MUST contain literally '___' (three underscores) and provide enough context that only 'correctAnswer' (or 'acceptableAnswers') fits naturally.`;
 }
@@ -78,7 +72,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const { level, nativeLanguage } = parsed.data;
+    const { level } = parsed.data;
 
     const { data: modulesData, error: modulesError } = await supabase
       .from("modules")
@@ -107,14 +101,14 @@ export async function POST(request: Request) {
       model: GEMINI_MODELS.FAST,
       thinkingLevel: "low",
       store: false,
-      systemInstruction: buildExamSystemInstruction(level, nativeLanguage),
+      systemInstruction: buildExamSystemInstruction(level),
       prompt: `Create a ${EXAM_QUESTION_COUNT}-question CEFR ${level} Level Mastery Exam covering these curriculum modules:
 ${moduleSummary}
 
 Requirements:
 - 6 multiple_choice questions (contextual grammar & vocabulary, 4 options each)
 - 4 cloze questions (short Italian fill-in-the-blank with '___')
-- Instructions, topics, and explanations in ${nativeLanguage === "hr" ? "Croatian" : "English"}.`,
+- Instructions, topics, and explanations in Croatian.`,
       schema: ExamResponseSchema,
     });
 

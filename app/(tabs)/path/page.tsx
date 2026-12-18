@@ -8,10 +8,6 @@ import {
 } from "@/components/path/curriculum-path-client";
 import { PageHeader } from "@/components/shell/page-header";
 import { Card } from "@/components/ui/card";
-import {
-  LocalizedModuleOverlaySchema,
-  type LocalizedModuleOverlay,
-} from "@/lib/schemas/localize";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/server";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
@@ -57,27 +53,21 @@ async function CurriculumPathData({
 
   const supabase = await createClient();
 
-  const [modulesRes, lessonsRes, progressRes, localizationsRes] =
-    await Promise.all([
-      supabase
-        .from("modules")
-        .select("id, cefr_level, order_index, title, grammar_focus, lexical_focus")
-        .order("order_index", { ascending: true }),
-      supabase
-        .from("lessons")
-        .select(
-          "id, module_id, cefr_level, order_index, title, objective, estimated_minutes"
-        )
-        .order("order_index", { ascending: true }),
-      supabase
-        .from("lesson_progress")
-        .select("lesson_id, status, last_score"),
-      supabase
-        .from("content_localizations")
-        .select("entity_id, content")
-        .eq("entity_type", "module")
-        .eq("lang", "hr"),
-    ]);
+  const [modulesRes, lessonsRes, progressRes] = await Promise.all([
+    supabase
+      .from("modules")
+      .select("id, cefr_level, order_index, title, grammar_focus, lexical_focus")
+      .order("order_index", { ascending: true }),
+    supabase
+      .from("lessons")
+      .select(
+        "id, module_id, cefr_level, order_index, title, objective, estimated_minutes"
+      )
+      .order("order_index", { ascending: true }),
+    supabase
+      .from("lesson_progress")
+      .select("lesson_id, status, last_score"),
+  ]);
 
   if (modulesRes.error) {
     return (
@@ -139,20 +129,11 @@ async function CurriculumPathData({
   const initialLevel: CefrLevel =
     requestedLevel ?? activeModule?.cefrLevel ?? "A1";
 
-  const initialHrOverlays: Record<string, LocalizedModuleOverlay> = {};
-  for (const row of localizationsRes.data ?? []) {
-    const valid = LocalizedModuleOverlaySchema.safeParse(row.content);
-    if (valid.success) {
-      initialHrOverlays[row.entity_id] = valid.data;
-    }
-  }
-
   return (
     <CurriculumPathClient
       modules={modules}
       initialLevel={initialLevel}
       lockedNoticeLevel={lockedNoticeLevel}
-      initialHrOverlays={initialHrOverlays}
     />
   );
 }

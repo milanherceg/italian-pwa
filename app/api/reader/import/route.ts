@@ -12,22 +12,17 @@ import {
   StorySchema,
 } from "@/lib/schemas/story";
 import { createClient } from "@/lib/supabase/server";
-import { NATIVE_LANGUAGES, type NativeLanguage } from "@/lib/settings";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 
 export const maxDuration = 60;
 
 const ImportJsonSchema = z.object({
-  text: z.string().trim().min(10, "Please paste at least a short sentence or paragraph.").max(12000),
+  text: z.string().trim().min(10, "Unesi barem kratku rečenicu ili odlomak.").max(12000),
   targetLevel: z.enum(CEFR_LEVELS),
   title: z.string().trim().max(120).optional(),
-  nativeLanguage: z.enum(NATIVE_LANGUAGES).optional().default("en"),
 });
 
-function buildImportSystemInstruction(nativeLanguage: NativeLanguage): string {
-  const explanationLang =
-    nativeLanguage === "hr" ? "natural, concise adult Croatian" : "English";
-  return `You are an expert Italian language editor and graded-reader author.
+const IMPORT_SYSTEM_INSTRUCTION = `You are an expert Italian language editor and graded-reader author for adult Croatian speakers.
 
 Your task is to turn user-provided text or a photographed page/sign/menu/article into an interactive Italian graded-reader story JSON matching the provided schema.
 
@@ -36,10 +31,9 @@ Strict rules:
 2. Detect the source language:
    - If the source text is NOT Italian (for example Croatian, English, German, French, etc.), translate and naturally adapt it into authentic, idiomatic Italian matched strictly to the requested CEFR level.
    - If the source text is ALREADY Italian, preserve the original Italian text faithfully (fixing only obvious OCR typos or broken line-wraps).
-3. Segment the Italian text cleanly into sequential sentences[] (0-based index). Write every 'sentences[].english' translation slot in ${explanationLang}.
-4. For EVERY sentence, populate tokens[] generously (4 to 9 content words per sentence). Each token.surface MUST appear verbatim as a substring inside sentence.italian, and token.lemma MUST be the lowercase dictionary base form without leading articles. Write 'tokens[].contextualMeaning' and 'tokens[].grammarNote' in ${explanationLang}.
-5. Write 'topicTag' and all 2 to 3 comprehensionQuestions[] ('question', 'options', 'explanationEnglish') in ${explanationLang}.`;
-}
+3. Segment the Italian text cleanly into sequential sentences[] (0-based index). Write every 'sentences[].englishTranslation' translation slot in natural, concise adult Croatian.
+4. For EVERY sentence, populate tokens[] generously (4 to 9 content words per sentence). Each token.surface MUST appear verbatim as a substring inside sentence.italian, and token.lemma MUST be the lowercase dictionary base form without leading articles. Write 'tokens[].contextualMeaning' and 'tokens[].grammarNote' in natural, concise adult Croatian.
+5. Write 'topicTag' and all 2 to 3 comprehensionQuestions[] ('question', 'options', 'explanationEnglish') in natural, concise adult Croatian.`;
 
 export async function POST(request: Request) {
   try {
@@ -54,7 +48,6 @@ export async function POST(request: Request) {
     const contentType = request.headers.get("content-type") ?? "";
     let textInput = "";
     let targetLevel: CefrLevel = "A2";
-    let nativeLanguage: NativeLanguage = "en";
     let customTitle = "";
     let imageBase64: string | null = null;
     let imageMimeType = "image/jpeg";
@@ -70,8 +63,6 @@ export async function POST(request: Request) {
         );
       }
       targetLevel = parsedLevel.data;
-      const rawLang = String(formData.get("nativeLanguage") ?? "en");
-      nativeLanguage = rawLang === "hr" ? "hr" : "en";
       customTitle = String(formData.get("title") ?? "").trim();
       textInput = String(formData.get("text") ?? "").trim();
 
@@ -108,18 +99,11 @@ export async function POST(request: Request) {
       }
       textInput = parsed.data.text;
       targetLevel = parsed.data.targetLevel;
-      nativeLanguage = parsed.data.nativeLanguage;
       customTitle = parsed.data.title ?? "";
     }
 
     const newStoryId = `IMP.${randomUUID().slice(0, 8).toUpperCase()}`;
-    const topicTag = imageBase64
-      ? nativeLanguage === "hr"
-        ? "Uvoz fotografijom"
-        : "Photo Import"
-      : nativeLanguage === "hr"
-        ? "Uvezeni tekst"
-        : "Imported Text";
+    const topicTag = imageBase64 ? "Uvoz fotografijom" : "Uvezeni tekst";
 
     const promptText = `Create a graded-reader story JSON with these exact identifiers:
 - storyId: "${newStoryId}"
@@ -157,7 +141,7 @@ Include 2 to 3 comprehensionQuestions[].`;
       model: GEMINI_MODELS.DEFAULT,
       thinkingLevel: "low",
       store: false,
-      systemInstruction: buildImportSystemInstruction(nativeLanguage),
+      systemInstruction: IMPORT_SYSTEM_INSTRUCTION,
       prompt: promptInput,
       schema: StorySchema,
     });
@@ -193,18 +177,6 @@ Include 2 to 3 comprehensionQuestions[].`;
 
     if (insertError) {
       throw new Error(`Failed to save imported story: ${insertError.message}`);
-    }
-
-    if (nativeLanguage === "hr") {
-      await supabase.from("content_localizations").upsert(
-        {
-          entity_type: "story",
-          entity_id: newStoryId,
-          lang: "hr",
-          content: story as unknown as Record<string, unknown>,
-        },
-        { onConflict: "entity_type,entity_id,lang" }
-      );
     }
 
     return NextResponse.json({

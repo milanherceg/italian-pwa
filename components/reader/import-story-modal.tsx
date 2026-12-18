@@ -139,7 +139,6 @@ export function ImportStoryModal({
         const formData = new FormData();
         formData.append("image", compressedBlob, "import.jpg");
         formData.append("targetLevel", targetLevel);
-        formData.append("nativeLanguage", lang);
         if (title.trim()) formData.append("title", title.trim());
         response = await fetch("/api/reader/import", {
           method: "POST",
@@ -152,7 +151,6 @@ export function ImportStoryModal({
           body: JSON.stringify({
             text: text.trim(),
             targetLevel,
-            nativeLanguage: lang,
             ...(title.trim() ? { title: title.trim() } : {}),
           }),
         });

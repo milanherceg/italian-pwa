@@ -351,27 +351,6 @@ export interface Database {
         };
         Relationships: [];
       };
-      content_localizations: {
-        Row: {
-          entity_type: "module" | "lesson" | "story";
-          entity_id: string;
-          lang: "en" | "hr";
-          content: Record<string, unknown>;
-          created_at: string | null;
-        };
-        Insert: {
-          entity_type: "module" | "lesson" | "story";
-          entity_id: string;
-          lang: "en" | "hr";
-          content: Record<string, unknown>;
-          created_at?: string | null;
-        };
-        Update: {
-          content?: Record<string, unknown>;
-          created_at?: string | null;
-        };
-        Relationships: [];
-      };
     };
     Views: Record<string, never>;
     Functions: Record<string, never>;

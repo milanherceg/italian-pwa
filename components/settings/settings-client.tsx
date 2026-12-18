@@ -465,21 +465,6 @@ export function SettingsClient({
                 </CardDescription>
               </CardHeader>
               <CardContent className="flex flex-col gap-5">
-                <div className="flex flex-col gap-2 rounded-xl border border-primary/25 bg-accent/25 p-3.5">
-                  <SegmentedRow
-                    label={t.settings.baseLanguageLabel}
-                    description={t.settings.baseLanguageDescription}
-                    value={settings.nativeLanguage}
-                    options={[
-                      { value: "hr", label: "Hrvatski" },
-                      { value: "en", label: "English" },
-                    ]}
-                    onChange={(v) => updateSetting("nativeLanguage", v)}
-                  />
-                  <p className="text-[11px] leading-relaxed text-muted-foreground">
-                    {t.settings.baseLanguagePreservedNote}
-                  </p>
-                </div>
                 <SegmentedRow
                   label={t.settings.activeLevelLabel}
                   description={t.settings.activeLevelDescription}

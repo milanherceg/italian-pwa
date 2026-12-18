@@ -222,7 +222,6 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
     if (debounceRef.current) window.clearTimeout(debounceRef.current);
     const resetValues: AppSettings = {
       ...DEFAULT_APP_SETTINGS,
-      onboardingCompleted: true,
     };
     setSettings(resetValues);
     writeLocalSettings(resetValues, userIdRef.current);

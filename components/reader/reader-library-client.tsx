@@ -100,14 +100,12 @@ export function ReaderLibraryClient() {
     loading: boolean;
     error: string | null;
     stories: EnrichedStoryCard[];
-    hrTopicTags: Record<string, string>;
   }>({
     loading: supabaseReady,
     error: null,
     stories: [],
-    hrTopicTags: {},
   });
-  const { loading, error, stories, hrTopicTags } = library;
+  const { loading, error, stories } = library;
 
   const fetchReaderLibrary = React.useCallback(async () => {
     if (!supabaseReady) return;
@@ -120,35 +118,17 @@ export function ReaderLibraryClient() {
       } = await supabase.auth.getUser();
       const currentUserId = authUser?.id ?? null;
 
-      const [storiesRes, progressRes, knownRes, srsRes, locRes] =
-        await Promise.all([
-          supabase.from("stories").select("*").order("id", { ascending: true }),
-          supabase.from("story_progress").select("*"),
-          supabase.from("known_words").select("lemma"),
-          supabase.from("srs_cards").select("lemma"),
-          supabase
-            .from("content_localizations")
-            .select("entity_id, content")
-            .eq("entity_type", "story")
-            .eq("lang", "hr"),
-        ]);
+      const [storiesRes, progressRes, knownRes, srsRes] = await Promise.all([
+        supabase.from("stories").select("*").order("id", { ascending: true }),
+        supabase.from("story_progress").select("*"),
+        supabase.from("known_words").select("lemma"),
+        supabase.from("srs_cards").select("lemma"),
+      ]);
 
       if (storiesRes.error) throw new Error(storiesRes.error.message);
       if (progressRes.error) throw new Error(progressRes.error.message);
       if (knownRes.error) throw new Error(knownRes.error.message);
       if (srsRes.error) throw new Error(srsRes.error.message);
-
-      const nextHrTopicTags: Record<string, string> = {};
-      for (const row of locRes.data ?? []) {
-        const content = row.content as { topicTag?: unknown } | null;
-        if (
-          content &&
-          typeof content.topicTag === "string" &&
-          content.topicTag.trim().length > 0
-        ) {
-          nextHrTopicTags[row.entity_id] = content.topicTag.trim();
-        }
-      }
 
       const progressMap = new Map<string, StoryProgressRow>();
       for (const row of progressRes.data ?? []) {
@@ -241,7 +221,6 @@ export function ReaderLibraryClient() {
         loading: false,
         error: null,
         stories: enriched,
-        hrTopicTags: nextHrTopicTags,
       });
     } catch (err) {
       console.error("[reader] Failed to fetch library:", err);
@@ -414,10 +393,7 @@ export function ReaderLibraryClient() {
                 : story.status === "in_progress"
                   ? t.reader.inProgress
                   : t.reader.finished;
-            const localizedTopicTag =
-              lang === "hr"
-                ? hrTopicTags[story.id] || story.topicTag
-                : story.topicTag;
+            const localizedTopicTag = story.topicTag;
             const estMinutes = Math.max(1, Math.round(story.wordCount / 90));
 
             return (

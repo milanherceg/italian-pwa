@@ -9,21 +9,17 @@ import { createClient } from "@/lib/supabase/server";
 
 export const maxDuration = 60;
 
-function buildReferenceSystemInstruction(nativeLanguage: "en" | "hr"): string {
-  const explanationLang =
-    nativeLanguage === "hr" ? "natural, concise adult Croatian" : "English";
-  return `You are a crisp, authoritative Italian reference dictionary & grammar guide for adult learners.
-Write ALL meanings, irregular notes, grammar titles, explanations, comparison table labels/notes, common traps, and sentence translations (the 'english' field) in ${explanationLang}.
+const REFERENCE_SYSTEM_INSTRUCTION = `You are a crisp, authoritative Italian reference dictionary & grammar guide for adult Croatian-speaking learners.
+Write ALL meanings, irregular notes, grammar titles, explanations, comparison table labels/notes, common traps, and sentence translations (the 'english' field) in natural, concise adult Croatian.
 Keep ALL Italian verbs, conjugations, example Italian sentences, and Italian comparison phrases strictly in Italian.
 
 Determine whether the user's query is:
-1. A specific Italian verb (or English/Croatian verb infinitive like "to go" / "ići" -> "andare", or an inflected form like "sarei" -> "essere"):
+1. A specific Italian verb (or Croatian/English verb infinitive like "ići" / "to go" -> "andare", or an inflected form like "sarei" -> "essere"):
    - Set entryType: "verb", populate 'verb' (and set 'grammar' to null).
-   - Provide infinitive, englishMeaning (in ${explanationLang}), auxiliary ("essere", "avere", or "essere / avere"), concise irregularNote in ${explanationLang} (or null if regular), ALL 6 conjugation tables ("Presente", "Passato Prossimo", "Imperfetto", "Futuro Semplice", "Condizionale Presente", "Congiuntivo Presente") with io/tu/luiLei/noi/voi/loro forms, and 2 authentic Italian example sentences translated into ${explanationLang}.
+   - Provide infinitive, englishMeaning (in natural, concise adult Croatian), auxiliary ("essere", "avere", or "essere / avere"), concise irregularNote in Croatian (or null if regular), ALL 6 conjugation tables ("Presente", "Passato Prossimo", "Imperfetto", "Futuro Semplice", "Condizionale Presente", "Congiuntivo Presente") with io/tu/luiLei/noi/voi/loro forms, and 2 authentic Italian example sentences translated into Croatian.
 2. A grammar topic, preposition, pronoun, or construction (e.g. "ci vs ne", "congiuntivo", "da vs per", "passato prossimo vs imperfetto"):
    - Set entryType: "grammar", populate 'grammar' (and set 'verb' to null).
-   - Provide title, concise explanation (max 120 words), a compact comparisonTable (2–5 rows), commonTrap in ${explanationLang}, and 3 authentic Italian example sentences translated into ${explanationLang}.`;
-}
+   - Provide title, concise explanation (max 120 words) in Croatian, a compact comparisonTable (2–5 rows), commonTrap in Croatian, and 3 authentic Italian example sentences translated into Croatian.`;
 
 export async function POST(request: Request) {
   try {
@@ -44,9 +40,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const nativeLanguage = parsed.data.nativeLanguage;
-    const rawQueryKey = parsed.data.query.trim().toLowerCase();
-    const queryKey = `${nativeLanguage}:${rawQueryKey}`;
+    const queryKey = parsed.data.query.trim().toLowerCase();
 
     if (isSupabaseConfigured()) {
       const { data: cached } = await supabase
@@ -70,8 +64,8 @@ export async function POST(request: Request) {
       model: GEMINI_MODELS.DEFAULT,
       thinkingLevel: "low",
       store: false,
-      systemInstruction: buildReferenceSystemInstruction(nativeLanguage),
-      prompt: `Look up this Italian verb or grammar query (respond in ${nativeLanguage === "hr" ? "Croatian" : "English"}): "${parsed.data.query}"`,
+      systemInstruction: REFERENCE_SYSTEM_INSTRUCTION,
+      prompt: `Look up this Italian verb or grammar query (respond in Croatian): "${parsed.data.query}"`,
       schema: ReferenceEntrySchema,
     });
 

@@ -43,7 +43,7 @@ const STORY_BLUEPRINTS: readonly StoryBlueprint[] = [
     targetWordRange: [95, 130],
     targetSentenceRange: [9, 12],
     validationWordBounds: [90, 140],
-    topicTag: "Favola",
+    topicTag: "Basna",
     register: "neutral",
     brief: `
 Adaptation of Aesop's classic fable ("La volpe e l'uva").
@@ -57,7 +57,7 @@ Plot: A hungry fox walks through a sunny vineyard on a warm afternoon and spots 
     targetWordRange: [95, 130],
     targetSentenceRange: [9, 12],
     validationWordBounds: [90, 140],
-    topicTag: "Favola",
+    topicTag: "Basna",
     register: "neutral",
     brief: `
 Adaptation of Aesop's classic fable ("La cicala e la formica").
@@ -71,7 +71,7 @@ Plot: All summer long, the cicada sings happily in the warm sun while the small 
     targetWordRange: [170, 215],
     targetSentenceRange: [13, 16],
     validationWordBounds: [160, 230],
-    topicTag: "Classico Italiano",
+    topicTag: "Talijanski klasik",
     register: "neutral",
     brief: `
 Faithful A2 adaptation of Chapter 1 of Carlo Collodi's "Le avventure di Pinocchio".
@@ -85,7 +85,7 @@ Plot: Once upon a time, the old carpenter Mastro Antonio (called Mastro Ciliegia
     targetWordRange: [170, 215],
     targetSentenceRange: [13, 16],
     validationWordBounds: [160, 230],
-    topicTag: "Fiaba Italiana",
+    topicTag: "Talijanska bajka",
     register: "neutral",
     brief: `
 Faithful A2 adaptation of the traditional Italian folktale "Giovannino senza paura" (collected by Italo Calvino).
@@ -99,7 +99,7 @@ Plot: A fearless boy named Giovannino traveled the world seeking to discover wha
     targetWordRange: [265, 320],
     targetSentenceRange: [16, 20],
     validationWordBounds: [250, 340],
-    topicTag: "Classico Italiano",
+    topicTag: "Talijanski klasik",
     register: "neutral",
     brief: `
 Faithful B1 adaptation of the iconic encounter between Pinocchio, the Fox, and the Cat from Carlo Collodi's "Le avventure di Pinocchio".
@@ -113,7 +113,7 @@ Plot: Proudly carrying four gold coins given to him by Mangiafoco to bring home 
     targetWordRange: [265, 320],
     targetSentenceRange: [16, 20],
     validationWordBounds: [250, 340],
-    topicTag: "Novella Italiana",
+    topicTag: "Talijanska novela",
     register: "neutral",
     brief: `
 Faithful B1 adaptation of Luigi Pirandello's famous Sicilian short story "La giara".
@@ -127,7 +127,7 @@ Plot: Don Lollò Zirafa, a litigious Sicilian landowner obsessed with his olive 
     targetWordRange: [340, 395],
     targetSentenceRange: [17, 21],
     validationWordBounds: [320, 420],
-    topicTag: "Classico Italiano",
+    topicTag: "Talijanski klasik",
     register: "neutral",
     brief: `
 Faithful B2 adaptation of Giovanni Boccaccio's Decameron tale "Andreuccio da Perugia" (Day II, Story 5).
@@ -141,7 +141,7 @@ Plot: A naive young horse dealer named Andreuccio traveled from Perugia to Naple
     targetWordRange: [345, 400],
     targetSentenceRange: [19, 23],
     validationWordBounds: [320, 420],
-    topicTag: "Letteratura Italiana",
+    topicTag: "Talijanska književnost",
     register: "formal",
     brief: `
 Faithful B2 adaptation of the opening scene of Alessandro Manzoni's "I promessi sposi" (Chapter 1: Don Abbondio's walk and encounter with the bravi).
@@ -175,14 +175,15 @@ const STORY_JSON_SCHEMA = sanitizeJsonSchema(
   z.toJSONSchema(StorySchema) as JsonSchemaObject
 );
 
-const SYSTEM_INSTRUCTION = `You are an acclaimed Italian graded-reader author writing faithful, engaging CEFR-graded adaptations (A1–B2) of classic literature, folktales, and fables with English glosses.
+const SYSTEM_INSTRUCTION = `You are an acclaimed Italian graded-reader author writing faithful, engaging CEFR-graded adaptations (A1–B2) of classic literature, folktales, and fables with native Croatian glosses and translations.
 
 Strict authoring rules:
 1. Return valid JSON matching the provided JSON Schema.
 2. Use the EXACT storyId, cefrLevel, title, topicTag, and register requested.
 3. Hit the requested Italian word-count target closely across sentences[].italian.
-4. For EVERY sentence in sentences[], populate tokens[] generously (5 to 9 tokens per sentence) covering almost all content words (verbs, nouns, adjectives, key adverbs/connectors). Each token.surface MUST appear verbatim as a substring inside sentence.italian, and token.lemma MUST be the lowercase dictionary base form without leading articles (e.g., 'camminare', 'volpe', 'uva').
-5. Provide 3 to 4 thoughtful comprehensionQuestions in English, each with 4 options, an accurate 0-based correctIndex (0..3), and a concise explanationEnglish.`;
+4. Write ALL non-Italian fields—sentences[].englishTranslation (natural Croatian sentence translation), EVERY token.contextualMeaning (Croatian meaning, e.g. "ljeto", "mrav"), token.grammarNote (concise Croatian grammar note), and ALL comprehensionQuestions[] (question, 4 options, and explanationEnglish)—directly in natural, idiomatic adult Croatian.
+5. For EVERY sentence in sentences[], populate tokens[] generously (5 to 9 tokens per sentence) covering almost all content words (verbs, nouns, adjectives, key adverbs/connectors). Each token.surface MUST appear verbatim as a substring inside sentence.italian, and token.lemma MUST be the lowercase Italian dictionary base form without leading articles (e.g., 'camminare', 'volpe', 'uva').
+6. Provide 3 to 4 thoughtful comprehensionQuestions in Croatian, each with 4 Croatian options, an accurate 0-based correctIndex (0..3), and a concise Croatian explanation in explanationEnglish.`;
 
 function isTransientCapacityError(err: unknown): boolean {
   const msg = err instanceof Error ? err.message : String(err);
@@ -230,7 +231,7 @@ async function generateSingleStory(
 Story brief:
 ${blueprint.brief.trim()}
 
-Ensure every sentence has 5–9 rich tokens[] matching exact substrings in sentence.italian, and include 4 comprehensionQuestions.${retryNote}`;
+Ensure every sentence has 5–9 rich tokens[] matching exact substrings in sentence.italian with Croatian contextualMeaning & grammarNote, Croatian sentence translations in englishTranslation, and 4 comprehensionQuestions in Croatian.${retryNote}`;
 
     const callModel = async (modelId: string) => {
       const isGemini4 = modelId.startsWith("gemini-4-");
@@ -439,24 +440,15 @@ async function main() {
 
   if (shouldReset) {
     console.log(
-      "Clearing old stories & story_progress (preserving known_words and srs_cards)..."
+      "Clearing old shared classic stories (user_id IS NULL, preserving user-imported stories, known_words, and srs_cards)..."
     );
-    const { error: delProgError } = await supabase
-      .from("story_progress")
-      .delete()
-      .neq("story_id", "");
-    if (delProgError) {
-      throw new Error(
-        `Failed to clear story_progress: ${delProgError.message}`
-      );
-    }
     const { error: delStoriesError } = await supabase
       .from("stories")
       .delete()
-      .neq("id", "");
+      .is("user_id", null);
     if (delStoriesError) {
       throw new Error(
-        `Failed to clear old stories: ${delStoriesError.message}`
+        `Failed to clear old shared stories: ${delStoriesError.message}`
       );
     }
   }

@@ -18,24 +18,15 @@ export interface WeekDaySlot {
   isFuture: boolean;
 }
 
-import type { NativeLanguage } from "@/lib/settings";
-
-const SHORT_LABELS: Record<NativeLanguage, readonly string[]> = {
-  en: ["M", "T", "W", "T", "F", "S", "S"],
-  hr: ["P", "U", "S", "Č", "P", "S", "N"],
-};
-const DAY_NAMES: Record<NativeLanguage, readonly string[]> = {
-  en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
-  hr: ["Pon", "Uto", "Sri", "Čet", "Pet", "Sub", "Ned"],
-};
+const SHORT_LABELS = ["P", "U", "S", "Č", "P", "S", "N"] as const;
+const DAY_NAMES = ["Pon", "Uto", "Sri", "Čet", "Pet", "Sub", "Ned"] as const;
 
 /**
  * Returns the 7 Monday–Sunday slots for the current local week using the same
  * `YYYY-MM-DD` local date format stored in `public.daily_activity.activity_date`.
  */
 export function getCurrentLocalWeekSlots(
-  now: Date = new Date(),
-  lang: NativeLanguage = "en"
+  now: Date = new Date()
 ): WeekDaySlot[] {
   const todayStr = getLocalDateString(now);
   // JS getDay(): 0 = Sunday, 1 = Monday, ..., 6 = Saturday -> convert to 0 = Monday .. 6 = Sunday
@@ -51,10 +42,7 @@ export function getCurrentLocalWeekSlots(
     0
   );
 
-  const shortLabels = SHORT_LABELS[lang];
-  const dayNames = DAY_NAMES[lang];
-
-  return shortLabels.map((shortLabel, idx) => {
+  return SHORT_LABELS.map((shortLabel, idx) => {
     const slotDate = new Date(
       monday.getFullYear(),
       monday.getMonth(),
@@ -68,7 +56,7 @@ export function getCurrentLocalWeekSlots(
     return {
       dateStr,
       shortLabel,
-      dayName: dayNames[idx]!,
+      dayName: DAY_NAMES[idx]!,
       isToday: dateStr === todayStr,
       isFuture: dateStr > todayStr,
     };

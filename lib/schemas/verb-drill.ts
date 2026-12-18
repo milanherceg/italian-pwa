@@ -1,5 +1,4 @@
 import * as z from "zod";
-import { NATIVE_LANGUAGES } from "@/lib/settings";
 import { CEFR_LEVELS } from "@/lib/types";
 
 export const VERB_TENSE_OPTIONS = [
@@ -14,10 +13,9 @@ export const VERB_TENSE_OPTIONS = [
 ] as const;
 
 export const VerbDrillRequestSchema = z.object({
-  tenses: z.array(z.string().min(1)).min(1, "Select at least one tense."),
+  tenses: z.array(z.string().min(1)).min(1, "Odaberi barem jedno vrijeme."),
   cefrLevel: z.enum(CEFR_LEVELS),
   count: z.union([z.literal(5), z.literal(10)]),
-  nativeLanguage: z.enum(NATIVE_LANGUAGES).optional().default("en"),
 });
 
 export const VerbDrillItemSchema = z.object({

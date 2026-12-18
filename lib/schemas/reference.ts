@@ -1,13 +1,11 @@
 import * as z from "zod";
-import { NATIVE_LANGUAGES } from "@/lib/settings";
 
 export const ReferenceRequestSchema = z.object({
   query: z
     .string()
     .trim()
-    .min(1, "Enter an Italian verb or grammar topic.")
+    .min(1, "Unesi talijanski glagol ili gramatičku temu.")
     .max(120),
-  nativeLanguage: z.enum(NATIVE_LANGUAGES).optional().default("en"),
 });
 
 export const VerbTenseTableSchema = z.object({

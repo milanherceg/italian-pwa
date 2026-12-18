@@ -1,9 +1,6 @@
 import * as z from "zod";
 import { CEFR_LEVELS } from "@/lib/types";
 
-export const NATIVE_LANGUAGES = ["en", "hr"] as const;
-export type NativeLanguage = (typeof NATIVE_LANGUAGES)[number];
-
 export const DAILY_GOAL_OPTIONS = [10, 15, 20, 30, 45, 60] as const;
 export const FSRS_RETENTION_OPTIONS = [0.85, 0.9, 0.92, 0.95] as const;
 export const DAILY_NEW_LIMIT_OPTIONS = [10, 20, 30, 999] as const;
@@ -11,10 +8,6 @@ export const DAILY_REVIEW_LIMIT_OPTIONS = [50, 100, 200, 999] as const;
 export const PLAYBACK_SPEED_OPTIONS = [0.75, 0.85, 1.0, 1.15] as const;
 
 export const AppSettingsSchema = z.object({
-  // Language & Onboarding
-  nativeLanguage: z.enum(NATIVE_LANGUAGES).default("en"),
-  onboardingCompleted: z.boolean().default(false),
-
   // Learning
   activeCefrLevel: z.enum(CEFR_LEVELS).default("A2"),
   passedLevels: z.array(z.enum(CEFR_LEVELS)).default([]),

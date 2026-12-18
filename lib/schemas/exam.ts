@@ -1,5 +1,4 @@
 import * as z from "zod";
-import { NATIVE_LANGUAGES } from "@/lib/settings";
 import { CEFR_LEVELS } from "@/lib/types";
 
 export const EXAM_QUESTION_COUNT = 10;
@@ -8,7 +7,6 @@ export const EXAM_PASS_PERCENT = 80;
 
 export const ExamRequestSchema = z.object({
   level: z.enum(CEFR_LEVELS),
-  nativeLanguage: z.enum(NATIVE_LANGUAGES).optional().default("en"),
 });
 
 export const ExamQuestionSchema = z.object({
@@ -20,7 +18,7 @@ export const ExamQuestionSchema = z.object({
   prompt: z
     .string()
     .describe(
-      "Question or instruction in the learner's nativeLanguage (e.g. 'Choose the correct form to complete the sentence')."
+      "Question or instruction in Croatian (e.g. 'Odaberi točan oblik za dopunu rečenice')."
     ),
   italianSentence: z
     .string()
@@ -45,7 +43,7 @@ export const ExamQuestionSchema = z.object({
   explanation: z
     .string()
     .describe(
-      "Concise 1-2 sentence explanation of the grammar/vocabulary rule in nativeLanguage."
+      "Concise 1-2 sentence explanation of the grammar/vocabulary rule in Croatian."
     ),
 });
 

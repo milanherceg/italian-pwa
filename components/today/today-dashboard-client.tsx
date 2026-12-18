@@ -33,8 +33,6 @@ import {
   type WeekDaySlot,
 } from "@/lib/date";
 import { useTranslation } from "@/lib/i18n/useTranslation";
-import { fetchLocalizedModulesBatch } from "@/lib/localize-client";
-import type { LocalizedModuleOverlay } from "@/lib/schemas/localize";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 import type { CefrLevel } from "@/lib/types";
@@ -88,25 +86,8 @@ export function TodayDashboardClient({
 }: TodayDashboardClientProps) {
   const supabaseReady = isSupabaseConfigured();
   const { settings, hydrated } = useSettings();
-  const { t, lang } = useTranslation();
+  const { t } = useTranslation();
   const showWinter = hydrated && settings.winterAtmosphere;
-  const [hrModules, setHrModules] = React.useState<Record<
-    string,
-    LocalizedModuleOverlay
-  > | null>(null);
-
-  React.useEffect(() => {
-    if (!hydrated || lang !== "hr" || hrModules) return;
-    const controller = new AbortController();
-    fetchLocalizedModulesBatch("hr", { signal: controller.signal })
-      .then((items) => {
-        if (!controller.signal.aborted) setHrModules(items);
-      })
-      .catch(() => {});
-    return () => {
-      controller.abort();
-    };
-  }, [hydrated, lang, hrModules]);
 
   const [state, setState] = React.useState<DashboardState>({
     loading: supabaseReady,
@@ -128,7 +109,7 @@ export function TodayDashboardClient({
       await Promise.resolve();
       setState((prev) => ({
         ...prev,
-        weekSlots: getCurrentLocalWeekSlots(new Date(), lang),
+        weekSlots: getCurrentLocalWeekSlots(new Date()),
       }));
       return;
     }
@@ -138,7 +119,7 @@ export function TodayDashboardClient({
       const now = new Date();
       const nowIso = now.toISOString();
       const todayStr = getLocalDateString(now);
-      const weekSlots = getCurrentLocalWeekSlots(now, lang);
+      const weekSlots = getCurrentLocalWeekSlots(now);
 
       const thirtyDaysAgo = new Date(
         now.getFullYear(),
@@ -309,10 +290,10 @@ export function TodayDashboardClient({
         error:
           err instanceof Error
             ? err.message
-            : "Failed to load today's progress.",
+            : "Učitavanje današnjeg napretka nije uspjelo.",
       }));
     }
-  }, [supabaseReady, lang]);
+  }, [supabaseReady]);
 
   React.useEffect(() => {
     void fetchFreshDashboard();
@@ -339,22 +320,7 @@ export function TodayDashboardClient({
     state.activeDates.has(s.dateStr)
   ).length;
 
-  const localizedNextLesson = React.useMemo(() => {
-    if (!state.nextLesson || lang !== "hr" || !hrModules) {
-      return state.nextLesson;
-    }
-    for (const mod of Object.values(hrModules)) {
-      const found = mod.lessons.find((l) => l.id === state.nextLesson!.id);
-      if (found) {
-        return {
-          ...state.nextLesson,
-          title: found.title || state.nextLesson.title,
-          objective: found.objective || state.nextLesson.objective,
-        };
-      }
-    }
-    return state.nextLesson;
-  }, [state.nextLesson, lang, hrModules]);
+  const localizedNextLesson = state.nextLesson;
 
   const lessonHref = localizedNextLesson
     ? `/lesson/${encodeURIComponent(localizedNextLesson.id)}`
@@ -490,18 +456,18 @@ export function TodayDashboardClient({
                 {state.loading ? "–" : state.dueReviewsCount}
               </span>
               <span className="text-sm font-medium text-muted-foreground">
-                {state.dueReviewsCount === 1 ? "card due" : "cards due"}
+                {state.dueReviewsCount === 1 ? "kartica za ponavljanje" : "kartica za ponavljanje"}
               </span>
             </div>
 
             <CardDescription>
               {state.loading
-                ? "Checking your FSRS review queue..."
+                ? "Provjera FSRS reda čekanja..."
                 : state.dueReviewsCount > 0
-                  ? "90% target retention. Cards rated Again stay in-session until recalled."
+                  ? "90% ciljana zapamćenost. Kartice označene s Ponovno ostaju u sesiji."
                   : state.reviewsToday > 0
-                    ? `All caught up for now — ${state.reviewsToday} review${state.reviewsToday === 1 ? "" : "s"} completed today.`
-                    : "Save words from stories or repair cards from lessons to build your deck."}
+                    ? `Sve je ponovljeno — danas obrađeno ${state.reviewsToday} kartica.`
+                    : "Spremi riječi iz priča ili kartice iz lekcija za svoj špil."}
             </CardDescription>
           </CardHeader>
 

@@ -141,25 +141,13 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
     setSaving(true);
     setSaveError(null);
     try {
-      const localizedMeaning = `${selectedToken.token.contextualMeaning} (${selectedToken.token.partOfSpeech})`;
-      const baseLine = baseDialogue?.lines[selectedToken.lineIndex];
-      const baseToken = baseLine?.keyTokens.find(
-        (tok) =>
-          tok.surface.toLowerCase() ===
-            selectedToken.token.surface.toLowerCase() ||
-          tok.lemma.toLowerCase() === selectedToken.token.lemma.toLowerCase()
-      );
-      const englishMeaning = baseToken
-        ? `${baseToken.contextualMeaning} (${baseToken.partOfSpeech})`
-        : localizedMeaning;
+      const meaning = `${selectedToken.token.contextualMeaning} (${selectedToken.token.partOfSpeech})`;
 
       await saveVocabularyCardToSrs({
         lemma: selectedToken.token.lemma,
         frontItalian: selectedToken.token.surface,
-        backEnglish: englishMeaning,
-        backTranslation: lang !== "en" ? localizedMeaning : undefined,
+        backEnglish: meaning,
         contextSentence: selectedToken.contextSentence,
-        nativeLanguage: lang,
       });
       setSavedKeys((prev) => ({ ...prev, [tokenStorageKey]: true }));
     } catch (err) {

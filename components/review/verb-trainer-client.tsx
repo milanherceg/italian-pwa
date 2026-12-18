@@ -131,7 +131,6 @@ export function VerbTrainerClient() {
           tenses: selectedTenses,
           cefrLevel,
           count: drillCount,
-          nativeLanguage: lang,
         }),
       });
       const data = (await res.json()) as {
@@ -217,7 +216,6 @@ export function VerbTrainerClient() {
         grammarTag: currentDrill.targetTense
           .toLowerCase()
           .replace(/[^a-z0-9]+/g, "_"),
-        nativeLanguage: lang,
       });
       setSavedIndices((prev) => ({ ...prev, [currentIdx]: true }));
     } finally {

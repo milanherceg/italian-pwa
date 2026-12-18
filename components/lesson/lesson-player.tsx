@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { useRouter } from "next/navigation";
-import { AlertCircle, ArrowLeft, ArrowRight, Loader2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { StepDialogue } from "@/components/lesson/step-dialogue";
 import { StepDrills } from "@/components/lesson/step-drills";
 import { StepGrammar } from "@/components/lesson/step-grammar";
@@ -11,10 +11,6 @@ import { StepRecall } from "@/components/lesson/step-recall";
 import { Button } from "@/components/ui/button";
 import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
 import { useTranslation } from "@/lib/i18n/useTranslation";
-import {
-  fetchLocalizedLesson,
-  seedLessonCache,
-} from "@/lib/localize-client";
 import type { Lesson } from "@/lib/schemas/lesson";
 import {
   completeLessonAndIncrementActivity,
@@ -34,73 +30,16 @@ const STEP_TITLES = [
 interface LessonPlayerProps {
   lesson: Lesson;
   initialStep?: number;
-  initialLocalizedLesson?: Lesson | null;
 }
 
 export function LessonPlayer({
   lesson,
   initialStep = 1,
-  initialLocalizedLesson = null,
 }: LessonPlayerProps) {
   const router = useRouter();
-  const { t, lang, hydrated } = useTranslation();
+  const { t } = useTranslation();
   const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
-
-  const [localizedLesson, setLocalizedLesson] = React.useState<Lesson | null>(
-    initialLocalizedLesson
-  );
-  const [translating, setTranslating] = React.useState(false);
-  const [translationError, setTranslationError] = React.useState(false);
-  const [retryNonce, setRetryNonce] = React.useState(0);
-
-  React.useEffect(() => {
-    if (initialLocalizedLesson) {
-      seedLessonCache("hr", initialLocalizedLesson);
-    }
-  }, [initialLocalizedLesson]);
-
-  React.useEffect(() => {
-    if (!hydrated) return;
-    if (lang !== "hr") {
-      setTranslating(false);
-      setTranslationError(false);
-      return;
-    }
-    if (localizedLesson?.meta.lessonId === lesson.meta.lessonId) {
-      setTranslating(false);
-      setTranslationError(false);
-      return;
-    }
-
-    const controller = new AbortController();
-    setTranslating(true);
-    setTranslationError(false);
-
-    fetchLocalizedLesson(lesson.meta.lessonId, "hr", controller.signal)
-      .then((tr) => {
-        if (!controller.signal.aborted) {
-          setLocalizedLesson(tr);
-          setTranslationError(false);
-        }
-      })
-      .catch((err) => {
-        if (controller.signal.aborted) return;
-        if (err instanceof DOMException && err.name === "AbortError") return;
-        setTranslationError(true);
-      })
-      .finally(() => {
-        if (!controller.signal.aborted) setTranslating(false);
-      });
-
-    return () => {
-      controller.abort();
-    };
-  }, [hydrated, lang, lesson.meta.lessonId, localizedLesson?.meta.lessonId, retryNonce]);
-
-  const activeLesson =
-    lang === "hr" && localizedLesson?.meta.lessonId === lesson.meta.lessonId
-      ? localizedLesson
-      : lesson;
+  const activeLesson = lesson;
 
   const stepTitles = [
     t.lesson.stepGrammar,
@@ -286,35 +225,6 @@ export function LessonPlayer({
         className="flex-1 overflow-y-auto overscroll-contain px-4 py-6 sm:px-6 lg:py-8"
       >
         <div className="mx-auto w-full max-w-3xl pb-8">
-          {translating && (
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground shadow-xs">
-              <Loader2
-                aria-hidden="true"
-                className="size-3.5 animate-spin text-primary"
-              />
-              <span>{t.lesson.translatingHint}</span>
-            </div>
-          )}
-
-          {translationError && !translating && lang === "hr" && (
-            <div
-              role="alert"
-              className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-destructive/40 bg-destructive/5 px-3.5 py-2 text-xs text-destructive"
-            >
-              <div className="flex items-center gap-2">
-                <AlertCircle aria-hidden="true" className="size-4 shrink-0" />
-                <span>{t.common.translationFailed}</span>
-              </div>
-              <button
-                type="button"
-                onClick={() => setRetryNonce((n) => n + 1)}
-                className="rounded-lg border border-destructive/40 bg-card px-2.5 py-1 font-medium text-foreground transition-colors hover:bg-secondary"
-              >
-                {t.common.retry}
-              </button>
-            </div>
-          )}
-
           {step === 1 && <StepGrammar grammarNote={activeLesson.grammarNote} />}
 
           {step === 2 && (

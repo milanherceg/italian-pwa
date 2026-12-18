@@ -121,7 +121,7 @@ export function LevelExamClient({ level }: { level: CefrLevel }) {
         const res = await fetch("/api/exam", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ level, nativeLanguage: lang }),
+          body: JSON.stringify({ level }),
           signal: controller.signal,
         });
 

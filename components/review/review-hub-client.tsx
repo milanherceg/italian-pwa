@@ -43,7 +43,7 @@ interface DeckState {
 }
 
 export function ReviewHubClient() {
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const supabaseReady = isSupabaseConfigured();
 
   const [seeding, setSeeding] = React.useState(false);
@@ -338,7 +338,7 @@ export function ReviewHubClient() {
                     {card.front_italian}
                   </p>
                   <p className="text-xs text-muted-foreground">
-                    {card.back_english}
+                    {card.back_translations?.[lang] || card.back_english}
                   </p>
                 </Card>
               );

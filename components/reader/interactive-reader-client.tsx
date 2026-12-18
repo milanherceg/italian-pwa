@@ -472,10 +472,19 @@ export function InteractiveReaderClient({
     setLearningLemmas((prev) => new Set(prev).add(selectedNormLemma));
 
     try {
+      const baseSentence = story.sentences[selectedToken.sentence.index];
+      const baseToken = baseSentence?.tokens.find(
+        (tok) =>
+          tok.surface.toLowerCase() ===
+            selectedToken.token.surface.toLowerCase() ||
+          normalizeLemma(tok.lemma || tok.surface) === selectedNormLemma
+      );
+
       await saveReaderTokenToSrs({
         lemma: selectedNormLemma,
         surface: selectedToken.token.surface,
         contextualMeaning: selectedToken.token.contextualMeaning,
+        englishMeaning: baseToken?.contextualMeaning,
         contextSentence: selectedToken.sentence.italian,
         grammarNote: selectedToken.token.grammarNote,
         nativeLanguage: lang,
@@ -622,7 +631,7 @@ export function InteractiveReaderClient({
               )}
               <header className="mb-2 border-b border-border/60 pb-4">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                  <span>{story.topicTag}</span>
+                  <span>{activeStory.topicTag}</span>
                   <span>·</span>
                   <span>CEFR {story.cefrLevel}</span>
                 </div>
@@ -880,15 +889,15 @@ export function InteractiveReaderClient({
             </div>
 
             {/* Active Sentence Context Card */}
-            {story.sentences[activeSentenceIndex] && (
+            {activeStory.sentences[activeSentenceIndex] && (
               <div className="rounded-2xl border border-border/80 bg-card/85 p-5">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
                     Sentence {activeSentenceIndex + 1} of{" "}
-                    {story.sentences.length}
+                    {activeStory.sentences.length}
                   </span>
                   <AudioButton
-                    text={story.sentences[activeSentenceIndex]!.italian}
+                    text={activeStory.sentences[activeSentenceIndex]!.italian}
                     showSlowButton={false}
                   />
                 </div>
@@ -896,10 +905,10 @@ export function InteractiveReaderClient({
                   lang="it"
                   className="mt-2.5 font-serif text-base leading-relaxed text-foreground"
                 >
-                  {story.sentences[activeSentenceIndex]!.italian}
+                  {activeStory.sentences[activeSentenceIndex]!.italian}
                 </p>
                 <p className="mt-2 border-t border-border/60 pt-2.5 text-xs leading-relaxed text-muted-foreground">
-                  {story.sentences[activeSentenceIndex]!.english}
+                  {activeStory.sentences[activeSentenceIndex]!.english}
                 </p>
               </div>
             )}

@@ -58,9 +58,9 @@ export function ReviewSessionClient({
 }) {
   const router = useRouter();
   const { settings } = useSettings();
-  const { t, lang } = useTranslation();
+  const { t, lang, hydrated } = useTranslation();
   const [translatingCards, setTranslatingCards] = React.useState(false);
-  const translatedLangRef = React.useRef<string>("");
+  const attemptedCardIdsRef = React.useRef<Set<string>>(new Set());
 
   const cardTypeLabels: Record<SessionSrsCard["card_type"], string> = {
     vocabulary: t.reviewSession.typeVocabulary,
@@ -168,22 +168,25 @@ export function ReviewSessionClient({
 
   // Lazy-translate up to 20 due cards missing back_translations[lang] without touching FSRS fields
   React.useEffect(() => {
-    if (loading || queue.length === 0) return;
-    const batchKey = `${lang}:${queue.map((c) => c.id).slice(0, 20).join(",")}`;
-    if (translatedLangRef.current === batchKey) return;
+    if (!hydrated || loading || queue.length === 0) return;
 
     const missingIds = queue
-      .filter((c) => !c.back_translations?.[lang]?.trim())
+      .filter(
+        (c) =>
+          !c.back_translations?.[lang]?.trim() &&
+          !attemptedCardIdsRef.current.has(`${lang}:${c.id}`)
+      )
       .slice(0, 20)
       .map((c) => c.id);
 
     if (missingIds.length === 0) {
-      translatedLangRef.current = batchKey;
       return;
     }
 
     let cancelled = false;
-    translatedLangRef.current = batchKey;
+    for (const id of missingIds) {
+      attemptedCardIdsRef.current.add(`${lang}:${id}`);
+    }
     setTranslatingCards(true);
 
     void fetch("/api/localize/cards", {
@@ -222,7 +225,7 @@ export function ReviewSessionClient({
     return () => {
       cancelled = true;
     };
-  }, [loading, queue, lang]);
+  }, [hydrated, loading, queue, lang]);
 
   const handleReveal = React.useCallback(() => {
     if (!currentCard || isRevealed) return;

@@ -317,7 +317,12 @@ export function LessonPlayer({
 
           {step === 1 && <StepGrammar grammarNote={activeLesson.grammarNote} />}
 
-          {step === 2 && <StepDialogue dialogue={activeLesson.dialogue} />}
+          {step === 2 && (
+            <StepDialogue
+              dialogue={activeLesson.dialogue}
+              baseDialogue={lesson.dialogue}
+            />
+          )}
 
           {step === 3 && (
             <StepDrills

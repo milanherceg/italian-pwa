@@ -47,6 +47,12 @@ export function QuickLookupModal() {
   const [savingVerb, setSavingVerb] = React.useState(false);
 
   React.useEffect(() => {
+    setResult(null);
+    setError(null);
+    setSavedVerb(false);
+  }, [lang]);
+
+  React.useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();

@@ -25,6 +25,7 @@ export interface SaveVocabularyTokenInput {
   lemma: string;
   frontItalian: string;
   backEnglish: string;
+  backTranslation?: string;
   contextSentence?: string;
   grammarTag?: string;
   nativeLanguage?: NativeLanguage;
@@ -37,6 +38,10 @@ export async function saveVocabularyCardToSrs(
   const userId = await requireAuthUserId(supabase);
   const defaults = createNewSrsCardDefaults(new Date());
   const lang = input.nativeLanguage ?? "en";
+  const backTranslations: Record<string, string> =
+    input.backTranslation && lang !== "en"
+      ? { en: input.backEnglish, [lang]: input.backTranslation }
+      : { [lang]: input.backEnglish };
 
   const { error } = await supabase.from("srs_cards").insert({
     user_id: userId,
@@ -44,7 +49,7 @@ export async function saveVocabularyCardToSrs(
     lemma: input.lemma,
     front_italian: input.frontItalian,
     back_english: input.backEnglish,
-    back_translations: { [lang]: input.backEnglish },
+    back_translations: backTranslations,
     context_sentence: input.contextSentence,
     grammar_tag: input.grammarTag ?? null,
     due: defaults.due,
@@ -338,6 +343,7 @@ export interface SaveReaderTokenToSrsInput {
   lemma: string;
   surface: string;
   contextualMeaning: string;
+  englishMeaning?: string;
   contextSentence: string;
   grammarNote?: string;
   nativeLanguage?: NativeLanguage;
@@ -373,13 +379,19 @@ export async function saveReaderTokenToSrs(
   const defaults = createNewSrsCardDefaults(new Date());
   const lang = input.nativeLanguage ?? "en";
   const meaning = input.contextualMeaning.trim();
+  const englishMeaning = input.englishMeaning?.trim();
+  const backEnglish = englishMeaning || meaning;
+  const backTranslations: Record<string, string> =
+    englishMeaning && lang !== "en"
+      ? { en: englishMeaning, [lang]: meaning }
+      : { [lang]: meaning };
   const { error: insertError } = await supabase.from("srs_cards").insert({
     user_id: userId,
     card_type: "vocabulary",
     lemma: normLemma || input.surface.trim().toLowerCase(),
     front_italian: input.surface.trim(),
-    back_english: meaning,
-    back_translations: { [lang]: meaning },
+    back_english: backEnglish,
+    back_translations: backTranslations,
     context_sentence: input.contextSentence.trim(),
     grammar_tag: input.grammarNote?.trim() || null,
     due: defaults.due,

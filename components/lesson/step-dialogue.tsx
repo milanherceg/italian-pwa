@@ -17,11 +17,13 @@ import { saveVocabularyCardToSrs } from "@/lib/study-db";
 
 interface StepDialogueProps {
   dialogue: Lesson["dialogue"];
+  baseDialogue?: Lesson["dialogue"];
 }
 
 interface ActiveTokenSelection {
   token: DialogueKeyToken;
   contextSentence: string;
+  lineIndex: number;
 }
 
 type TextSegment =
@@ -96,7 +98,7 @@ function segmentLineWithTokens(
   return segments;
 }
 
-export function StepDialogue({ dialogue }: StepDialogueProps) {
+export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
   const { t, lang } = useTranslation();
   const [revealedLines, setRevealedLines] = React.useState<
     Record<number, boolean>
@@ -139,10 +141,23 @@ export function StepDialogue({ dialogue }: StepDialogueProps) {
     setSaving(true);
     setSaveError(null);
     try {
+      const localizedMeaning = `${selectedToken.token.contextualMeaning} (${selectedToken.token.partOfSpeech})`;
+      const baseLine = baseDialogue?.lines[selectedToken.lineIndex];
+      const baseToken = baseLine?.keyTokens.find(
+        (tok) =>
+          tok.surface.toLowerCase() ===
+            selectedToken.token.surface.toLowerCase() ||
+          tok.lemma.toLowerCase() === selectedToken.token.lemma.toLowerCase()
+      );
+      const englishMeaning = baseToken
+        ? `${baseToken.contextualMeaning} (${baseToken.partOfSpeech})`
+        : localizedMeaning;
+
       await saveVocabularyCardToSrs({
         lemma: selectedToken.token.lemma,
         frontItalian: selectedToken.token.surface,
-        backEnglish: `${selectedToken.token.contextualMeaning} (${selectedToken.token.partOfSpeech})`,
+        backEnglish: englishMeaning,
+        backTranslation: lang !== "en" ? localizedMeaning : undefined,
         contextSentence: selectedToken.contextSentence,
         nativeLanguage: lang,
       });
@@ -228,6 +243,7 @@ export function StepDialogue({ dialogue }: StepDialogueProps) {
                             setSelectedToken({
                               token: seg.token,
                               contextSentence: line.italian,
+                              lineIndex: idx,
                             });
                           }}
                           className="mx-0.5 inline min-h-0 min-w-0 rounded-md bg-accent/70 px-1.5 py-0.5 font-medium text-primary underline decoration-primary/60 decoration-dotted underline-offset-4 transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"

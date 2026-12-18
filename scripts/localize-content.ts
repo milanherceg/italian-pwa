@@ -2,6 +2,7 @@ import path from "node:path";
 import dotenv from "dotenv";
 import { createClient } from "@supabase/supabase-js";
 import {
+  translateFlatStringMap,
   translateLessonContent,
   translateModulesBatch,
   translateStoryContent,
@@ -22,6 +23,7 @@ interface CliOptions {
   modules: boolean;
   lessons: boolean;
   stories: boolean;
+  cards: boolean;
   level: CefrLevel | null;
   moduleId: string | null;
   force: boolean;
@@ -40,6 +42,7 @@ Usage:
   npx tsx scripts/localize-content.ts --modules
   npx tsx scripts/localize-content.ts --lessons [--level=A1] [--module=A1.01]
   npx tsx scripts/localize-content.ts --stories
+  npx tsx scripts/localize-content.ts --cards
   npx tsx scripts/localize-content.ts --all
 
 Options:
@@ -48,7 +51,8 @@ Options:
   --level=A1|A2|B1|B2  Filter --lessons by CEFR level
   --module=A1.01    Filter --lessons by module ID
   --stories         Translate shared classic stories (user_id IS NULL)
-  --all             Run --modules, --lessons, and --stories in sequence
+  --cards           Batch-translate srs_cards missing back_translations.hr
+  --all             Run --modules, --lessons, --stories, and --cards in sequence
   --force           Overwrite existing 'hr' entries (default: skip cached)
   --repair          Overwrite broken or untranslated 'hr' entries
   --delay=3000      Delay in ms between Gemini calls (default: ${DEFAULT_DELAY_MS})
@@ -65,6 +69,7 @@ function parseCliOptions(): CliOptions {
   const modules = runAll || process.argv.includes("--modules");
   const lessons = runAll || process.argv.includes("--lessons");
   const stories = runAll || process.argv.includes("--stories");
+  const cards = runAll || process.argv.includes("--cards");
   const force = process.argv.includes("--force");
   const repair = process.argv.includes("--repair");
 
@@ -94,10 +99,10 @@ function parseCliOptions(): CliOptions {
     delayMs = parsed;
   }
 
-  if (!modules && !lessons && !stories) {
+  if (!modules && !lessons && !stories && !cards) {
     printUsage();
     throw new Error(
-      "Specify at least one target flag: --modules, --lessons, --stories, or --all."
+      "Specify at least one target flag: --modules, --lessons, --stories, --cards, or --all."
     );
   }
 
@@ -105,6 +110,7 @@ function parseCliOptions(): CliOptions {
     modules,
     lessons,
     stories,
+    cards,
     level,
     moduleId,
     force,
@@ -159,6 +165,36 @@ function isLessonBrokenOrUntranslated(
     ) {
       return true;
     }
+
+    const baseVocab = base.vocabulary.filter((v) => v.english.trim().length >= 4);
+    if (baseVocab.length >= 3) {
+      const identicalVocab = baseVocab.filter((v, idx) => {
+        const tr = norm.vocabulary[idx]?.english ?? "";
+        return tr.trim().toLowerCase() === v.english.trim().toLowerCase();
+      }).length;
+      if (identicalVocab / baseVocab.length > 0.6) {
+        return true;
+      }
+    }
+
+    const baseTokens = base.dialogue.lines.flatMap((l) =>
+      l.keyTokens.map((t) => t.contextualMeaning)
+    );
+    const normTokens = norm.dialogue.lines.flatMap((l) =>
+      l.keyTokens.map((t) => t.contextualMeaning)
+    );
+    const longToks = baseTokens
+      .map((m, idx) => ({ base: m.trim(), tr: (normTokens[idx] ?? "").trim() }))
+      .filter((pair) => pair.base.length >= 4);
+    if (longToks.length >= 4) {
+      const identicalToks = longToks.filter(
+        (p) => p.base.toLowerCase() === p.tr.toLowerCase()
+      ).length;
+      if (identicalToks / longToks.length > 0.6) {
+        return true;
+      }
+    }
+
     return false;
   } catch {
     return true;
@@ -176,6 +212,25 @@ function isStoryBrokenOrUntranslated(cached: unknown, base: Story): boolean {
   ) {
     return true;
   }
+
+  const baseTokens = base.sentences.flatMap((s) =>
+    s.tokens.map((t) => t.contextualMeaning)
+  );
+  const trTokens = parsed.data.sentences.flatMap((s) =>
+    s.tokens.map((t) => t.contextualMeaning)
+  );
+  const longToks = baseTokens
+    .map((m, idx) => ({ base: m.trim(), tr: (trTokens[idx] ?? "").trim() }))
+    .filter((pair) => pair.base.length >= 4);
+  if (longToks.length >= 5) {
+    const identicalToks = longToks.filter(
+      (p) => p.base.toLowerCase() === p.tr.toLowerCase()
+    ).length;
+    if (identicalToks / longToks.length > 0.6) {
+      return true;
+    }
+  }
+
   return false;
 }
 
@@ -468,6 +523,98 @@ async function localizeStories(
   }
 }
 
+async function localizeCards(
+  supabase: ReturnType<typeof createClient<Database>>,
+  options: CliOptions
+): Promise<void> {
+  console.log("\n=== Localizing SRS Cards (hr) ===");
+  const { data: rows, error } = await supabase
+    .from("srs_cards")
+    .select("id, back_english, back_translations")
+    .order("created_at", { ascending: true });
+
+  if (error) {
+    throw new Error(error.message);
+  }
+
+  const candidates = (rows ?? []).filter((row) => {
+    const backEn = row.back_english?.trim() ?? "";
+    if (!backEn) return false;
+    if (options.force) return true;
+    const existing = row.back_translations as Record<string, string> | null;
+    const hrVal = existing?.[TARGET_LANG]?.trim() ?? "";
+    if (!hrVal) return true;
+    if (
+      options.repair &&
+      backEn.length >= 4 &&
+      hrVal.toLowerCase() === backEn.toLowerCase()
+    ) {
+      return true;
+    }
+    return false;
+  });
+
+  if (candidates.length === 0) {
+    console.log(
+      `All ${rows?.length ?? 0} SRS cards already have back_translations.hr. Skipping.`
+    );
+    return;
+  }
+
+  console.log(
+    `Translating ${candidates.length}/${rows?.length ?? 0} SRS cards -> hr...`
+  );
+
+  const startedAt = Date.now();
+  const sourceMap: Record<string, string> = {};
+  candidates.forEach((row, idx) => {
+    const existing =
+      (row.back_translations as Record<string, string> | null) ?? {};
+    sourceMap[String(idx)] = existing.en?.trim() || row.back_english;
+  });
+
+  const translatedMap = await translateFlatStringMap(sourceMap, {
+    targetLang: TARGET_LANG,
+    chunkSize: 50,
+    delayMs: Math.min(options.delayMs, 1500),
+    extraInstruction:
+      "These are Italian flashcard back-side explanations. Keep any target Italian answer prefix before an em dash ('—') 100% untouched (e.g., 'sono arrivato — ...'). Translate ONLY the meaning/grammar gloss.",
+  });
+
+  let updatedCount = 0;
+  for (let idx = 0; idx < candidates.length; idx += 1) {
+    const row = candidates[idx];
+    const cleanText = translatedMap[String(idx)]?.trim();
+    if (!cleanText) continue;
+
+    const existing =
+      (row.back_translations as Record<string, string> | null) ?? {};
+    const merged = {
+      ...existing,
+      [TARGET_LANG]: cleanText,
+    };
+
+    // Strictly update ONLY back_translations — never modify FSRS scheduling fields.
+    const { error: updateError } = await supabase
+      .from("srs_cards")
+      .update({ back_translations: merged })
+      .eq("id", row.id);
+
+    if (updateError) {
+      console.error(
+        `[cards] Failed to update card ${row.id}:`,
+        updateError.message
+      );
+    } else {
+      updatedCount += 1;
+    }
+  }
+
+  console.log(
+    `[cards] Localized ${updatedCount}/${candidates.length} SRS cards -> hr... OK (${formatDuration(Date.now() - startedAt)})`
+  );
+}
+
 async function main(): Promise<void> {
   const options = parseCliOptions();
 
@@ -499,6 +646,9 @@ async function main(): Promise<void> {
   }
   if (options.stories) {
     await localizeStories(supabase, options);
+  }
+  if (options.cards) {
+    await localizeCards(supabase, options);
   }
 
   console.log("\n✓ Localization batch finished.");

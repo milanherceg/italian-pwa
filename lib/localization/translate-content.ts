@@ -124,9 +124,10 @@ async function callGeminiTranslateChunk(
       : "natural, concise adult English";
 
   const systemInstruction = `You are a precise, native ${targetLang === "hr" ? "Croatian" : "English"} translator and Italian pedagogy editor.
-Translate the string values of the provided JSON object into ${targetLabel}.
+Translate EVERY string value of the provided JSON object into ${targetLabel}, including single-word vocabulary glosses (e.g. "summer" -> "ljeto", "ant" -> "mrav"), short phrases, topic tags, and grammatical labels/notes (e.g. "feminine noun" -> "imenica ženskog roda", "present indicative, 3rd sg." -> "prezent indikativa, 3. l. jd.").
 CRITICAL RULES:
 - Return ONLY a JSON object with the EXACT SAME numeric string keys as the input.
+- Do NOT leave English words or grammar labels untranslated when translating to Croatian.
 - Preserve markdown formatting (bold, italics, backticks) if present.
 - NEVER translate Italian words, phrases, or examples inside quotes or italics, and NEVER alter blanks ('___').
 - Use idiomatic adult phrasing (no literal or robotic wording).${extraInstruction ? `\n- ${extraInstruction}` : ""}`;
@@ -174,23 +175,42 @@ function assertNotUntranslated(
   targetLang: NativeLanguage
 ): void {
   if (targetLang !== "hr") return;
-  const longEntries = Object.entries(source).filter(
-    ([, val]) => val.trim().length >= 18
-  );
-  if (longEntries.length < 5) return;
+  const entries = Object.entries(source);
+  const longEntries = entries.filter(([, val]) => val.trim().length >= 18);
+  if (longEntries.length >= 5) {
+    let identicalCount = 0;
+    for (const [key, srcVal] of longEntries) {
+      const trVal = translated[key] ?? "";
+      if (trVal.trim().toLowerCase() === srcVal.trim().toLowerCase()) {
+        identicalCount += 1;
+      }
+    }
 
-  let identicalCount = 0;
-  for (const [key, srcVal] of longEntries) {
-    const trVal = translated[key] ?? "";
-    if (trVal.trim().toLowerCase() === srcVal.trim().toLowerCase()) {
-      identicalCount += 1;
+    if (identicalCount / longEntries.length > 0.8) {
+      throw new Error(
+        `Translation verification failed: ${identicalCount}/${longEntries.length} long strings remained identical to English.`
+      );
     }
   }
 
-  if (identicalCount / longEntries.length > 0.8) {
-    throw new Error(
-      `Translation verification failed: ${identicalCount}/${longEntries.length} long strings remained identical to English.`
-    );
+  const wordEntries = entries.filter(([, val]) => {
+    const trimmed = val.trim();
+    return trimmed.length >= 4 && /[a-z]/i.test(trimmed);
+  });
+  if (wordEntries.length >= 10) {
+    let identicalWords = 0;
+    for (const [key, srcVal] of wordEntries) {
+      const trVal = translated[key] ?? "";
+      if (trVal.trim().toLowerCase() === srcVal.trim().toLowerCase()) {
+        identicalWords += 1;
+      }
+    }
+
+    if (identicalWords / wordEntries.length > 0.75) {
+      throw new Error(
+        `Translation verification failed: ${identicalWords}/${wordEntries.length} strings remained identical to English.`
+      );
+    }
   }
 }
 

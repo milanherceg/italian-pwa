@@ -1,0 +1,504 @@
+{
+  "meta": {
+    "lessonId": "A2.03.L1",
+    "moduleId": "A2.03",
+    "cefrLevel": "A2",
+    "orderIndex": 1,
+    "title": "A Delayed Morning Train: Background vs. Event",
+    "objective": "Narrate past commuting incidents by contrasting background conditions and ongoing actions (imperfetto) with specific completed events (passato prossimo), while choosing accurately between avere and essere.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "imperfetto",
+      "passato_prossimo",
+      "background_vs_event",
+      "essere_vs_avere"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Imperfetto vs. Passato Prossimo: Scene vs. Event",
+    "conciseRule": "Use the imperfetto for ongoing background states, weather, habitual past routines, or an action in progress (especially after 'mentre'). Use the passato prossimo for bounded, completed events that interrupt the scene or advance the timeline. Motion and state-change verbs (arrivare, partire, uscire, fermarsi) take 'essere' with gender/number agreement; transitive verbs (prendere, perdere, aspettare) take 'avere'.",
+    "patternFormula": "Mentre + [Imperfetto: -vo / -vi / -va]  →  [Passato Prossimo: avere/essere + participio]",
+    "patternTable": [
+      {
+        "cue": "Background / Weather",
+        "form": "Imperfetto",
+        "example": "Pioveva forte e il binario era affollato."
+      },
+      {
+        "cue": "Action in progress",
+        "form": "mentre + Imperfetto",
+        "example": "Mentre aspettavo il treno..."
+      },
+      {
+        "cue": "Interrupting event (avere)",
+        "form": "ho / abbiamo + participio",
+        "example": "...ho sentito l'annuncio / abbiamo preso il bus."
+      },
+      {
+        "cue": "Motion event (essere)",
+        "form": "sono / è + -o/-a/-i/-e",
+        "example": "Elena è arrivata · il treno è partito"
+      },
+      {
+        "cue": "Habitual vs. Today",
+        "form": "di solito + Imp. / oggi + P.P.",
+        "example": "Di solito prendevo il treno, oggi ho preso il taxi."
+      }
+    ],
+    "commonTraps": [
+      "Using passato prossimo after 'mentre' for an ongoing backdrop—'mentre' (while) almost always pairs with the imperfetto ('mentre aspettavo', not 'mentre ho aspettato').",
+      "Forgetting past participle agreement with 'essere' verbs: a female speaker writes 'sono arrivata' / 'sono uscita', whereas 'avere' verbs ('ho preso') do not change for subject gender.",
+      "Adding 'per' after 'aspettare': 'aspettare' already means 'to wait for' ('aspettavo il treno', not 'aspettavo per il treno')."
+    ],
+    "examples": [
+      {
+        "italian": "Pioveva forte quando sono uscito di casa.",
+        "english": "It was raining hard when I left home.",
+        "highlight": "Pioveva ... sono uscito"
+      },
+      {
+        "italian": "Mentre aspettavo il treno, ho letto le email di lavoro.",
+        "english": "While I was waiting for the train, I read my work emails.",
+        "highlight": "aspettavo ... ho letto"
+      },
+      {
+        "italian": "Il treno era pieno, ma siamo arrivati a Milano in orario.",
+        "english": "The train was full, but we arrived in Milan on time.",
+        "highlight": "era ... siamo arrivati"
+      },
+      {
+        "italian": "Di solito prendevo il regionale delle otto, ma stamattina ho preso il taxi.",
+        "english": "Usually I used to take the eight o'clock regional train, but this morning I took a taxi.",
+        "highlight": "prendevo ... ho preso"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "treno regionale",
+      "italian": "il treno regionale",
+      "english": "the regional train",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Often shortened to 'il regionale' in commuter speech.",
+      "exampleItalian": "Prendo il treno regionale ogni mattina per andare a Milano.",
+      "exampleEnglish": "I take the regional train every morning to go to Milan."
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "the delay",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used in 'essere in ritardo' (to be late) and 'avere X minuti di ritardo' (to be delayed by X minutes).",
+      "exampleItalian": "Il treno ha venti minuti di ritardo.",
+      "exampleEnglish": "The train has a twenty-minute delay."
+    },
+    {
+      "lemma": "binario",
+      "italian": "il binario",
+      "english": "the platform / track",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Plural is 'i binari' (drops the final duplicate -i).",
+      "exampleItalian": "Il treno per Torino parte dal binario quattro.",
+      "exampleEnglish": "The train for Turin departs from platform four."
+    },
+    {
+      "lemma": "aspettare",
+      "italian": "aspettare",
+      "english": "to wait (for)",
+      "partOfSpeech": "verb",
+      "usageNote": "Takes a direct object without 'per' and uses 'avere' in compound tenses.",
+      "exampleItalian": "Ho aspettato l'autobus per quindici minuti.",
+      "exampleEnglish": "I waited for the bus for fifteen minutes."
+    },
+    {
+      "lemma": "perdere",
+      "italian": "perdere",
+      "english": "to miss / to lose",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular past participle 'perso'; standard verb for missing transport or connections.",
+      "exampleItalian": "Stamattina ho perso la coincidenza.",
+      "exampleEnglish": "This morning I missed my connection."
+    },
+    {
+      "lemma": "annuncio",
+      "italian": "l'annuncio",
+      "english": "the announcement",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Elides to 'l'annuncio' in the singular; plural is 'gli annunci'.",
+      "exampleItalian": "Abbiamo sentito l'annuncio del ritardo in stazione.",
+      "exampleEnglish": "We heard the delay announcement at the station."
+    },
+    {
+      "lemma": "affollato",
+      "italian": "affollato",
+      "english": "crowded",
+      "partOfSpeech": "adjective",
+      "usageNote": "Agrees in gender and number with the noun it modifies.",
+      "exampleItalian": "La stazione era molto affollata alle otto.",
+      "exampleEnglish": "The station was very crowded at eight o'clock."
+    }
+  ],
+  "dialogue": {
+    "setting": "Two colleagues, Marco and Elena, meet by the coffee machine in their Milan office after a disrupted rainy commute.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "italian": "Ciao Marco! Sei arrivato adesso? Stamattina c'era un traffico incredibile.",
+        "english": "Hi Marco! Did you just arrive? This morning there was incredible traffic.",
+        "note": "'Sei arrivato' is a completed event; 'c'era' sets the background.",
+        "keyTokens": [
+          {
+            "surface": "Sei arrivato",
+            "lemma": "arrivare",
+            "partOfSpeech": "verb (passato prossimo, 2nd sg. masc.)",
+            "contextualMeaning": "did you arrive / have you arrived",
+            "grammarNote": "Motion verb taking 'essere'; agrees with masculine singular Marco (-o)."
+          },
+          {
+            "surface": "c'era",
+            "lemma": "esserci",
+            "partOfSpeech": "verb (imperfetto, 3rd sg.)",
+            "contextualMeaning": "there was",
+            "grammarNote": "Imperfetto of 'c'è', used to describe background conditions."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, sono arrivato cinque minuti fa. Di solito prendo il treno regionale, ma oggi ha avuto trenta minuti di ritardo.",
+        "english": "Yes, I arrived five minutes ago. Usually I take the regional train, but today it had a thirty-minute delay.",
+        "note": "'Ha avuto' marks today's specific delay as a bounded event.",
+        "keyTokens": [
+          {
+            "surface": "Di solito",
+            "lemma": "di solito",
+            "partOfSpeech": "adverbial phrase",
+            "contextualMeaning": "usually / normally",
+            "grammarNote": "Signals a habitual routine (present tense for current habits, imperfetto for past habits)."
+          },
+          {
+            "surface": "ritardo",
+            "lemma": "ritardo",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "delay / lateness",
+            "grammarNote": "Used with 'avere' for train delays ('avere trenta minuti di ritardo')."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Che sfortuna! Pioveva quando sei uscito di casa?",
+        "english": "What bad luck! Was it raining when you left home?",
+        "note": "Weather in the background takes the imperfetto ('pioveva').",
+        "keyTokens": [
+          {
+            "surface": "Pioveva",
+            "lemma": "piovere",
+            "partOfSpeech": "verb (imperfetto, 3rd sg.)",
+            "contextualMeaning": "was it raining",
+            "grammarNote": "Ongoing weather condition framing the moment of departure."
+          },
+          {
+            "surface": "sei uscito",
+            "lemma": "uscire",
+            "partOfSpeech": "verb (passato prossimo, 2nd sg. masc.)",
+            "contextualMeaning": "you went out / you left",
+            "grammarNote": "Single completed departure taking 'essere' + 'di casa'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, pioveva forte e il binario era affollato. Mentre aspettavo l'annuncio, ho perso la coincidenza.",
+        "english": "Yes, it was raining hard and the platform was crowded. While I was waiting for the announcement, I missed my connection.",
+        "note": "'Mentre aspettavo' (ongoing) is interrupted by 'ho perso' (completed).",
+        "keyTokens": [
+          {
+            "surface": "il binario",
+            "lemma": "binario",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "the train platform / track",
+            "grammarNote": "Masculine singular noun; plural 'i binari'."
+          },
+          {
+            "surface": "aspettavo",
+            "lemma": "aspettare",
+            "partOfSpeech": "verb (imperfetto, 1st sg.)",
+            "contextualMeaning": "I was waiting for",
+            "grammarNote": "Imperfetto after 'mentre' establishes the ongoing action interrupted by 'ho perso'."
+          },
+          {
+            "surface": "ho perso",
+            "lemma": "perdere",
+            "partOfSpeech": "verb (passato prossimo, 1st sg.)",
+            "contextualMeaning": "I missed",
+            "grammarNote": "Completed event with 'avere' and irregular past participle 'perso'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Anch'io ho avuto problemi. Mentre camminavo verso la stazione, la metropolitana si è fermata per un guasto.",
+        "english": "I had problems too. While I was walking toward the station, the subway stopped because of a breakdown.",
+        "note": "Reflexive verbs like 'fermarsi' always take 'essere' in compound tenses.",
+        "keyTokens": [
+          {
+            "surface": "camminavo",
+            "lemma": "camminare",
+            "partOfSpeech": "verb (imperfetto, 1st sg.)",
+            "contextualMeaning": "I was walking",
+            "grammarNote": "Ongoing movement in progress when the subway breakdown occurred."
+          },
+          {
+            "surface": "si è fermata",
+            "lemma": "fermarsi",
+            "partOfSpeech": "reflexive verb (passato prossimo, 3rd sg. fem.)",
+            "contextualMeaning": "it stopped",
+            "grammarNote": "Reflexive verbs always use 'essere', agreeing with feminine 'la metropolitana' (-a)."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Allora come sei venuta in ufficio?",
+        "english": "So how did you come to the office?",
+        "note": "'Sei venuta' agrees with Elena (feminine singular).",
+        "keyTokens": [
+          {
+            "surface": "sei venuta",
+            "lemma": "venire",
+            "partOfSpeech": "verb (passato prossimo, 2nd sg. fem.)",
+            "contextualMeaning": "did you come",
+            "grammarNote": "Irregular participle 'venuto/a' conjugated with 'essere', matching feminine singular Elena."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Ho aspettato dieci minuti, poi ho preso un autobus fino a Porta Venezia.",
+        "english": "I waited ten minutes, then I took a bus to Porta Venezia.",
+        "note": "Two bounded, sequential events both take the passato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "Ho aspettato",
+            "lemma": "aspettare",
+            "partOfSpeech": "verb (passato prossimo, 1st sg.)",
+            "contextualMeaning": "I waited",
+            "grammarNote": "Even though waiting lasted ten minutes, the bounded duration is over, so passato prossimo is used."
+          },
+          {
+            "surface": "ho preso",
+            "lemma": "prendere",
+            "partOfSpeech": "verb (passato prossimo, 1st sg.)",
+            "contextualMeaning": "I took",
+            "grammarNote": "Irregular past participle 'preso' with auxiliary 'avere'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Mentre ___ il treno al binario quattro, ho sentito l'annuncio del ritardo.",
+      "answer": "aspettavo",
+      "distractors": [
+        "ho aspettato",
+        "aspetterò",
+        "aspetto"
+      ],
+      "englishTranslation": "While I was waiting for the train at platform four, I heard the delay announcement.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "'Mentre' + an ongoing action interrupted by 'ho sentito' requires the imperfetto ('aspettavo')."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Stamattina faceva molto freddo e ___ senza pausa fino alle nove.",
+      "answer": "pioveva",
+      "distractors": [
+        "è piovuta",
+        "piove",
+        "pioverà"
+      ],
+      "englishTranslation": "This morning it was very cold and it was raining nonstop until nine o'clock.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Continuous background weather framing the morning uses the imperfetto ('pioveva')."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Elena ___ in ufficio alle nove e mezza a causa dello sciopero.",
+      "answer": "è arrivata",
+      "distractors": [
+        "arrivava",
+        "ha arrivato",
+        "è arrivato"
+      ],
+      "englishTranslation": "Elena arrived at the office at nine-thirty because of the strike.",
+      "grammarTag": "essere_vs_avere",
+      "explanationEnglish": "'Arrivare' is a completed motion event taking 'essere' with feminine agreement for Elena ('è arrivata')."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Il treno era troppo affollato, quindi noi ___ il regionale successivo.",
+      "answer": "abbiamo preso",
+      "distractors": [
+        "prendevamo",
+        "siamo presi",
+        "abbiamo prenduto"
+      ],
+      "englishTranslation": "The train was too crowded, so we took the next regional train.",
+      "grammarTag": "passato_prossimo",
+      "explanationEnglish": "Taking the next train is a completed decision advancing the narrative ('abbiamo preso')."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Quando ___ di casa stamattina, il cielo era già completamente grigio.",
+      "answer": "sono uscito",
+      "distractors": [
+        "uscivo",
+        "ho uscito",
+        "esco"
+      ],
+      "englishTranslation": "When I left home this morning, the sky was already completely gray.",
+      "grammarTag": "background_vs_event",
+      "explanationEnglish": "Leaving home is a punctual completed event ('sono uscito') against the background sky ('era')."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "imperfetto",
+      "person": "loro",
+      "contextSentenceWithBlank": "I binari ___ molto affollati per il ritardo del treno.",
+      "conjugatedAnswer": "erano",
+      "distractors": [
+        "era",
+        "sono stati",
+        "saranno"
+      ],
+      "englishTranslation": "The platforms were very crowded because of the train delay.",
+      "explanationEnglish": "Third-person plural of irregular 'essere' in the imperfetto is 'erano'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "aspettare",
+      "tense": "imperfetto",
+      "person": "io",
+      "contextSentenceWithBlank": "Mentre ___ l'autobus, ho controllato l'orario sul telefono.",
+      "conjugatedAnswer": "aspettavo",
+      "distractors": [
+        "ho aspettato",
+        "aspettava",
+        "aspettavamo"
+      ],
+      "englishTranslation": "While I was waiting for the bus, I checked the schedule on my phone.",
+      "explanationEnglish": "First-person singular imperfetto of -are verbs ends in -avo ('aspettavo')."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "partire",
+      "tense": "passato prossimo",
+      "person": "lui (il treno)",
+      "contextSentenceWithBlank": "Finalmente il treno ___ dal binario due alle otto e venti.",
+      "conjugatedAnswer": "è partito",
+      "distractors": [
+        "ha partito",
+        "partiva",
+        "è partita"
+      ],
+      "englishTranslation": "Finally the train departed from platform two at eight-twenty.",
+      "explanationEnglish": "'Partire' uses 'essere' and masculine singular agreement for 'il treno' ('è partito')."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "perdere",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "A causa del traffico, ___ la coincidenza per Milano Centrale.",
+      "conjugatedAnswer": "abbiamo perso",
+      "distractors": [
+        "siamo persi",
+        "perdevamo",
+        "avete perso"
+      ],
+      "englishTranslation": "Because of the traffic, we missed the connection for Milan Central.",
+      "explanationEnglish": "'Perdere' takes 'avere' plus irregular participle 'perso' ('abbiamo perso')."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "arrivare",
+      "tense": "passato prossimo",
+      "person": "tu (femminile)",
+      "contextSentenceWithBlank": "Scusa Giulia, a che ora ___ in ufficio stamattina?",
+      "conjugatedAnswer": "sei arrivata",
+      "distractors": [
+        "hai arrivato",
+        "sei arrivato",
+        "arrivavi"
+      ],
+      "englishTranslation": "Sorry Giulia, what time did you arrive at the office this morning?",
+      "explanationEnglish": "'Arrivare' takes 'essere' and feminine singular '-a' to agree with Giulia ('sei arrivata')."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "It was raining when I left home.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Pioveva quando sono uscito di casa.",
+      "acceptableVariants": [
+        "Pioveva quando sono uscita di casa.",
+        "Quando sono uscito di casa pioveva."
+      ],
+      "keyGrammarPoint": "Imperfetto ('pioveva') for weather background + passato prossimo with 'essere' ('sono uscito/a')"
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "While I was waiting for the regional train, I read the news.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Mentre aspettavo il treno regionale, ho letto le notizie.",
+      "acceptableVariants": [
+        "Mentre io aspettavo il treno regionale, ho letto le notizie.",
+        "Ho letto le notizie mentre aspettavo il treno regionale."
+      ],
+      "keyGrammarPoint": "'Mentre' + imperfetto ('aspettavo') interrupted by passato prossimo ('ho letto')"
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "The station was crowded, so we took a taxi.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La stazione era affollata, quindi abbiamo preso un taxi.",
+      "acceptableVariants": [
+        "La stazione era affollata, perciò abbiamo preso un taxi.",
+        "Siccome la stazione era affollata, abbiamo preso un taxi."
+      ],
+      "keyGrammarPoint": "Background description ('era affollata') vs. resulting completed action ('abbiamo preso')"
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "The train had a twenty-minute delay, and I arrived late.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Il treno ha avuto venti minuti di ritardo e sono arrivato in ritardo.",
+      "acceptableVariants": [
+        "Il treno ha avuto venti minuti di ritardo e sono arrivata in ritardo.",
+        "Il treno aveva venti minuti di ritardo e sono arrivato tardi."
+      ],
+      "keyGrammarPoint": "'Avere un ritardo' ('ha avuto') + 'arrivare' with 'essere' ('sono arrivato/a')"
+    }
+  ],
+  "productionTask": {
+    "prompt": "You arrive twenty minutes late to a morning team meeting in Milan due to a transit delay. Write 3–4 Italian sentences explaining what the weather or station was like (imperfetto), what you were doing while waiting ('mentre' + imperfetto), and what happened / how you got to the office (passato prossimo with both 'avere' and 'essere').",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Imperfetto for background weather or station state (e.g., pioveva, era affollata)",
+      "'Mentre' + imperfetto clause paired with a passato prossimo event",
+      "Passato prossimo verb with 'avere' (e.g., ho aspettato, ho preso, ho perso)",
+      "Passato prossimo verb with 'essere' and proper gender agreement (e.g., sono arrivato/a, è partito)"
+    ],
+    "modelResponseItalian": "Scusa il ritardo! Stamattina pioveva molto e la stazione era davvero affollata. Mentre aspettavo il treno regionale, ho sentito l'annuncio di un guasto sulla linea. Alla fine ho preso la metropolitana e sono arrivato in ufficio alle nove e venti.",
+    "modelResponseEnglish": "Sorry for the delay! This morning it was raining a lot and the station was really crowded. While I was waiting for the regional train, I heard the announcement of a breakdown on the line. In the end I took the subway and arrived at the office at nine-twenty."
+  }
+}

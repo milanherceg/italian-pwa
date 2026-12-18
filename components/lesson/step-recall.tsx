@@ -1,0 +1,197 @@
+"use client";
+
+import * as React from "react";
+import { Check, Eye, RotateCcw } from "lucide-react";
+import { AudioButton } from "@/components/lesson/audio-button";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Progress } from "@/components/ui/progress";
+import type { ActiveRecallDrill } from "@/lib/schemas/lesson";
+import { speakItalian, stopItalianSpeech } from "@/lib/tts";
+
+interface StepRecallProps {
+  drills: readonly ActiveRecallDrill[];
+  onAllRecallsCompleted: (recallScore: number) => void;
+}
+
+export function StepRecall({
+  drills,
+  onAllRecallsCompleted,
+}: StepRecallProps) {
+  const [currentIndex, setCurrentIndex] = React.useState(0);
+  const current = drills[currentIndex];
+  const initialSeconds = current?.spokenPauseSeconds ?? 6;
+
+  const [secondsLeft, setSecondsLeft] = React.useState(initialSeconds);
+  const [revealed, setRevealed] = React.useState(false);
+  const [nailedCount, setNailedCount] = React.useState(0);
+
+  const revealAndSpeak = React.useCallback((italianText: string) => {
+    setSecondsLeft(0);
+    setRevealed(true);
+    speakItalian(italianText, { rate: 1.0 });
+  }, []);
+
+  React.useEffect(() => {
+    if (!current || revealed || secondsLeft <= 0) return;
+
+    const timer = window.setTimeout(() => {
+      if (secondsLeft <= 1) {
+        revealAndSpeak(current.targetItalian);
+      } else {
+        setSecondsLeft((prev) => prev - 1);
+      }
+    }, 1000);
+
+    return () => window.clearTimeout(timer);
+  }, [secondsLeft, revealed, current, revealAndSpeak]);
+
+  if (!current) {
+    return null;
+  }
+
+  const totalPause = Math.max(1, current.spokenPauseSeconds);
+  const elapsedPercent = Math.min(
+    100,
+    Math.round(((totalPause - secondsLeft) / totalPause) * 100)
+  );
+
+  const handleGrade = (nailed: boolean) => {
+    stopItalianSpeech();
+    const updatedNailed = nailed ? nailedCount + 1 : nailedCount;
+    if (nailed) {
+      setNailedCount(updatedNailed);
+    }
+
+    const nextIndex = currentIndex + 1;
+    if (nextIndex < drills.length) {
+      const nextDuration = drills[nextIndex]?.spokenPauseSeconds ?? 6;
+      setCurrentIndex(nextIndex);
+      setSecondsLeft(nextDuration);
+      setRevealed(false);
+    } else {
+      const score = Math.round((updatedNailed / drills.length) * 100);
+      onAllRecallsCompleted(score);
+    }
+  };
+
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between gap-2">
+        <div>
+          <span className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
+            Step 4 · Active Recall
+          </span>
+          <h1 className="mt-1 text-xl font-semibold tracking-tight text-foreground">
+            Prompt {currentIndex + 1} of {drills.length}
+          </h1>
+        </div>
+        <Badge variant="secondary">Speak Aloud</Badge>
+      </div>
+
+      {/* English Cue Card */}
+      <Card>
+        <CardHeader>
+          <span className="text-xs font-medium text-muted-foreground">
+            Express in Italian:
+          </span>
+          <CardTitle className="text-lg leading-snug">
+            “{current.englishCue}”
+          </CardTitle>
+          {current.keyGrammarPoint && (
+            <CardDescription className="text-xs">
+              Focus: {current.keyGrammarPoint}
+            </CardDescription>
+          )}
+        </CardHeader>
+
+        <CardContent>
+          {!revealed ? (
+            <div className="flex flex-col gap-3 rounded-xl border border-border/80 bg-secondary/50 p-4">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-medium text-foreground">
+                  Say it out loud before reveal...
+                </span>
+                <span className="font-mono text-sm font-semibold text-primary">
+                  {secondsLeft}s
+                </span>
+              </div>
+              <Progress
+                value={elapsedPercent}
+                label="Spoken recall pause countdown"
+              />
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => revealAndSpeak(current.targetItalian)}
+                className="w-full"
+              >
+                <Eye aria-hidden="true" />
+                <span>Reveal Answer Now</span>
+              </Button>
+            </div>
+          ) : (
+            <div className="flex flex-col gap-3 rounded-xl border border-primary/35 bg-accent/55 p-4">
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0 flex-1">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                    Target Italian
+                  </span>
+                  <p
+                    lang="it"
+                    className="mt-1 text-base font-semibold leading-snug text-foreground"
+                  >
+                    {current.targetItalian}
+                  </p>
+                </div>
+                <AudioButton text={current.targetItalian} />
+              </div>
+
+              {current.acceptableVariants.length > 0 && (
+                <div className="border-t border-primary/15 pt-2.5 text-xs text-muted-foreground">
+                  <span className="font-medium text-foreground/85">
+                    Also natural:
+                  </span>{" "}
+                  <span lang="it">
+                    {current.acceptableVariants.join(" · ")}
+                  </span>
+                </div>
+              )}
+            </div>
+          )}
+        </CardContent>
+      </Card>
+
+      {/* Self-Grade Controls */}
+      {revealed && (
+        <div className="grid grid-cols-2 gap-3">
+          <Button
+            variant="outline"
+            size="lg"
+            onClick={() => handleGrade(false)}
+            className="w-full"
+          >
+            <RotateCcw aria-hidden="true" />
+            <span>Missed it</span>
+          </Button>
+          <Button
+            variant="default"
+            size="lg"
+            onClick={() => handleGrade(true)}
+            className="w-full"
+          >
+            <Check aria-hidden="true" />
+            <span>Nailed it</span>
+          </Button>
+        </div>
+      )}
+    </div>
+  );
+}

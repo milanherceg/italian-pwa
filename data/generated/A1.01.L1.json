@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "lessonId": "A1.01.L1",
+    "moduleId": "A1.01",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "First Introductions & Ordering at the Counter",
+    "objective": "Introduce yourself, distinguish between formal (Lei) and informal (tu) address, and order coffee and pastries politely at an Italian bar counter using 'essere' and singular articles.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "present_essere",
+      "formal_vs_informal",
+      "singular_articles",
+      "polite_requests"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "The Verb 'Essere' (To Be) & Polite Bar Requests",
+    "conciseRule": "In Italian, 'essere' changes form for every person, so subject pronouns (io, tu, noi) are normally omitted unless emphasizing contrast. With strangers or service staff, use polite 'Lei' paired with third-person singular 'è'. At the bar counter, pair 'vorrei' (I would like) or 'prendo' (I'll have) with the matching singular indefinite article.",
+    "patternFormula": "(Subject) + essere [sono / sei / è / siamo / siete / sono] + origin ('di' + city) or role",
+    "patternTable": [
+      {
+        "cue": "io (1st sg.)",
+        "form": "sono",
+        "example": "Sono Elena, sono di Firenze."
+      },
+      {
+        "cue": "tu (informal 2nd sg.)",
+        "form": "sei",
+        "example": "Ciao Marco, sei di Roma?"
+      },
+      {
+        "cue": "Lei (formal) / lui / lei",
+        "form": "è",
+        "example": "Scusi, Lei è di Bologna?"
+      },
+      {
+        "cue": "noi (1st pl.)",
+        "form": "siamo",
+        "example": "Siamo al banco vicino alla cassa."
+      },
+      {
+        "cue": "Masculine / Feminine article",
+        "form": "un / una / un'",
+        "example": "un caffè · una brioche · un'acqua"
+      }
+    ],
+    "commonTraps": [
+      "Using 'tu sei' with strangers, baristas, or new clients—default to 'Lei è' until invited to use 'tu'.",
+      "Adding an apostrophe to masculine 'un' before a vowel: write 'un espresso' (masculine), never 'un'espresso'. Reserve 'un'' for feminine nouns starting with a vowel ('un'acqua').",
+      "Forgetting the grave accent on 'è' (is): without the accent, 'e' means 'and'."
+    ],
+    "examples": [
+      {
+        "italian": "Sono Elena, sono di Firenze.",
+        "english": "I am Elena, I am from Florence.",
+        "highlight": "Sono"
+      },
+      {
+        "italian": "Scusi, Lei è il signor Conti?",
+        "english": "Excuse me, are you Mr. Conti?",
+        "highlight": "Lei è"
+      },
+      {
+        "italian": "Vorrei un caffè macchiato e un cornetto, per favore.",
+        "english": "I would like a macchiato and a croissant, please.",
+        "highlight": "Vorrei un"
+      },
+      {
+        "italian": "Prendo un'acqua naturale al banco.",
+        "english": "I'll have a still water at the counter.",
+        "highlight": "un'acqua"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "caffè",
+      "italian": "il caffè",
+      "english": "espresso / coffee",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Invariable in the plural (i caffè). Ordering 'un caffè' in Italy always means a single espresso.",
+      "exampleItalian": "Prendo un caffè al banco.",
+      "exampleEnglish": "I'll have an espresso at the counter."
+    },
+    {
+      "lemma": "cornetto",
+      "italian": "il cornetto",
+      "english": "Italian croissant",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Standard breakfast pastry across central and southern Italy; in the north you will also hear 'la brioche'.",
+      "exampleItalian": "Vorrei un cornetto alla crema, per favore.",
+      "exampleEnglish": "I would like a custard-filled croissant, please."
+    },
+    {
+      "lemma": "acqua",
+      "italian": "l'acqua",
+      "english": "water",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Takes elided l' (definite) or un' (indefinite) because it is feminine and begins with a vowel.",
+      "exampleItalian": "Per me un'acqua frizzante, grazie.",
+      "exampleEnglish": "A sparkling water for me, thank you."
+    },
+    {
+      "lemma": "banco",
+      "italian": "il banco",
+      "english": "bar counter",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used in 'al banco' (standing at the counter), where coffee costs less than seated table service.",
+      "exampleItalian": "Siamo al banco vicino alla cassa.",
+      "exampleEnglish": "We are at the counter near the register."
+    },
+    {
+      "lemma": "volere",
+      "italian": "vorrei",
+      "english": "I would like",
+      "partOfSpeech": "verb (conditional of volere)",
+      "usageNote": "The go-to polite expression for ordering food or drinks.",
+      "exampleItalian": "Buongiorno, vorrei un cappuccino.",
+      "exampleEnglish": "Good morning, I would like a cappuccino."
+    },
+    {
+      "lemma": "prendere",
+      "italian": "prendere",
+      "english": "to take / to have (food or drink)",
+      "partOfSpeech": "verb",
+      "usageNote": "Present indicative 'prendo' is a natural everyday alternative to 'vorrei' when ordering.",
+      "exampleItalian": "Io prendo un tè caldo.",
+      "exampleEnglish": "I'll have a hot tea."
+    },
+    {
+      "lemma": "piacere",
+      "italian": "piacere",
+      "english": "nice to meet you",
+      "partOfSpeech": "noun / interjection",
+      "usageNote": "Used immediately upon exchanging names in both formal and informal settings.",
+      "exampleItalian": "Sono Marco, piacere!",
+      "exampleEnglish": "I'm Marco, nice to meet you!"
+    }
+  ],
+  "dialogue": {
+    "setting": "It is 8:30 AM at a neighborhood espresso bar in Bologna. Two professionals, Matteo and Chiara, briefly introduce themselves while ordering standing at the counter.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Barista",
+        "italian": "Buongiorno! Cosa desidera?",
+        "english": "Good morning! What would you like?",
+        "note": "'Cosa desidera?' uses the formal 'Lei' conjugation of desiderare.",
+        "keyTokens": [
+          {
+            "surface": "desidera",
+            "lemma": "desiderare",
+            "partOfSpeech": "verb (3rd sg. / formal Lei)",
+            "contextualMeaning": "would you like / do you wish",
+            "grammarNote": "Standard formal prompt from service staff addressing a customer as 'Lei'."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Buongiorno. Vorrei un caffè macchiato e un cornetto, per favore.",
+        "english": "Good morning. I would like a macchiato and a croissant, please.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "verb (1st sg. conditional)",
+            "contextualMeaning": "I would like",
+            "grammarNote": "Conditional of 'volere'; softens a request much more politely than 'voglio' (I want)."
+          },
+          {
+            "surface": "cornetto",
+            "lemma": "cornetto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "Italian breakfast croissant",
+            "grammarNote": "Masculine singular noun taking 'un' / 'il'; plural is 'i cornetti'."
+          }
+        ]
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Per me un espresso e un'acqua naturale al banco, grazie.",
+        "english": "For me an espresso and a still water at the counter, thanks.",
+        "note": "'Per me...' is a concise way to place your order right after someone else.",
+        "keyTokens": [
+          {
+            "surface": "un'acqua",
+            "lemma": "acqua",
+            "partOfSpeech": "feminine noun with elided article",
+            "contextualMeaning": "a (bottle/glass of) water",
+            "grammarNote": "'Una' elides to 'un'' before feminine nouns starting with a vowel."
+          },
+          {
+            "surface": "al banco",
+            "lemma": "banco",
+            "partOfSpeech": "prepositional phrase (a + il)",
+            "contextualMeaning": "standing at the bar counter",
+            "grammarNote": "Contraction of 'a + il banco', the customary fast Italian coffee style."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Scusi, Lei è il nuovo architetto dello studio?",
+        "english": "Excuse me, are you the new architect from the firm?",
+        "note": "Chiara pairs 'Scusi' with 'Lei è' for polite professional distance.",
+        "keyTokens": [
+          {
+            "surface": "Scusi",
+            "lemma": "scusare",
+            "partOfSpeech": "polite imperative (Lei)",
+            "contextualMeaning": "excuse me (formal)",
+            "grammarNote": "Formal counterpart to informal 'scusa'; used to get a stranger's or colleague's attention."
+          },
+          {
+            "surface": "Lei è",
+            "lemma": "essere",
+            "partOfSpeech": "formal pronoun + verb",
+            "contextualMeaning": "you are (formal)",
+            "grammarNote": "Formal 'Lei' always takes third-person singular verbs ('è'), regardless of the listener's gender."
+          }
+        ]
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Sì, sono Matteo Ferri. Piacere! E Lei?",
+        "english": "Yes, I am Matteo Ferri. Nice to meet you! And you?",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "Piacere",
+            "lemma": "piacere",
+            "partOfSpeech": "interjection / noun",
+            "contextualMeaning": "pleasure / nice to meet you",
+            "grammarNote": "Works identically in formal and informal introductions."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Piacere, sono Chiara Bellini. Sono di Bologna, ma lavoro qui da poco.",
+        "english": "Nice to meet you, I'm Chiara Bellini. I'm from Bologna, but I've only worked here recently.",
+        "note": "'Essere di' + city expresses hometown or origin.",
+        "keyTokens": [
+          {
+            "surface": "Sono di",
+            "lemma": "essere",
+            "partOfSpeech": "verb + preposition",
+            "contextualMeaning": "I am from",
+            "grammarNote": "Pair 'essere di' directly with a city name (no article) to state where you are from."
+          },
+          {
+            "surface": "da poco",
+            "lemma": "da poco",
+            "partOfSpeech": "adverbial phrase",
+            "contextualMeaning": "for a short time / recently",
+            "grammarNote": "Used with the present tense in Italian for an action that started recently and continues now."
+          }
+        ]
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Io invece sono di Torino. Siamo colleghi, allora!",
+        "english": "I'm from Turin, on the other hand. We're colleagues, then!",
+        "note": "'Io' is included explicitly here only to contrast with Chiara.",
+        "keyTokens": [
+          {
+            "surface": "invece",
+            "lemma": "invece",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "on the other hand / instead",
+            "grammarNote": "High-frequency conversational connector for contrasting personal details."
+          },
+          {
+            "surface": "Siamo",
+            "lemma": "essere",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "we are",
+            "grammarNote": "First-person plural of 'essere' (noi siamo), with pronoun omitted."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno, ___ Marco Rossi, il nuovo consulente.",
+      "answer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "Good morning, I am Marco Rossi, the new consultant.",
+      "grammarTag": "present_essere",
+      "explanationEnglish": "First-person singular ('io') of 'essere' is 'sono'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Scusi, ___ è di Bologna?",
+      "answer": "Lei",
+      "distractors": [
+        "tu",
+        "noi",
+        "voi"
+      ],
+      "englishTranslation": "Excuse me, are you from Bologna?",
+      "grammarTag": "formal_vs_informal",
+      "explanationEnglish": "Formal singular address uses 'Lei' with the third-person verb 'è'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Vorrei ___ caffè macchiato, per favore.",
+      "answer": "un",
+      "distractors": [
+        "una",
+        "uno",
+        "un'"
+      ],
+      "englishTranslation": "I would like a macchiato, please.",
+      "grammarTag": "singular_articles",
+      "explanationEnglish": "'Caffè' is masculine and begins with a standard consonant, so it takes 'un'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Per me ___ acqua naturale al banco, grazie.",
+      "answer": "un'",
+      "distractors": [
+        "un",
+        "una",
+        "uno"
+      ],
+      "englishTranslation": "For me a still water at the counter, thanks.",
+      "grammarTag": "singular_articles",
+      "explanationEnglish": "'Acqua' is feminine and begins with a vowel, so 'una' elides to 'un''."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Noi ___ al bar vicino alla stazione.",
+      "answer": "siamo",
+      "distractors": [
+        "sono",
+        "siete",
+        "è"
+      ],
+      "englishTranslation": "We are at the bar near the station.",
+      "grammarTag": "present_essere",
+      "explanationEnglish": "The first-person plural ('noi') form of 'essere' is 'siamo'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ di Milano, ma lavoro a Bologna.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "I am from Milan, but I work in Bologna.",
+      "explanationEnglish": "The 'io' form of irregular 'essere' is 'sono'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signora, ___ di Firenze?",
+      "conjugatedAnswer": "è",
+      "distractors": [
+        "sei",
+        "siete",
+        "sono"
+      ],
+      "englishTranslation": "Madam, are you from Florence?",
+      "explanationEnglish": "Formal 'Lei' takes third-person singular 'è' (always accented)."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Ciao Giulia, ___ al bar adesso?",
+      "conjugatedAnswer": "sei",
+      "distractors": [
+        "è",
+        "sono",
+        "siete"
+      ],
+      "englishTranslation": "Hi Giulia, are you at the bar right now?",
+      "explanationEnglish": "Informal 'tu' (signaled by 'Ciao Giulia') takes 'sei'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "Buongiorno, ___ un cappuccino e un cornetto.",
+      "conjugatedAnswer": "vorrei",
+      "distractors": [
+        "vorresti",
+        "voglio",
+        "volete"
+      ],
+      "englishTranslation": "Good morning, I would like a cappuccino and a croissant.",
+      "explanationEnglish": "'Vorrei' is the polite conditional first-person singular of 'volere'."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "prendere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un espresso al banco, grazie.",
+      "conjugatedAnswer": "prendo",
+      "distractors": [
+        "prendi",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "I'll have an espresso at the counter, thanks.",
+      "explanationEnglish": "Regular -ere verb: drop -ere and add -o for 'io' ('prendo')."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Good morning, I would like an espresso and a croissant, please.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Buongiorno, vorrei un caffè e un cornetto, per favore.",
+      "acceptableVariants": [
+        "Buongiorno, vorrei un espresso e un cornetto, per favore.",
+        "Buongiorno, prendo un caffè e un cornetto, per favore."
+      ],
+      "keyGrammarPoint": "Polite request with 'vorrei' + masculine indefinite article 'un'"
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Excuse me, are you from Bologna?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Scusi, Lei è di Bologna?",
+      "acceptableVariants": [
+        "Scusi, è di Bologna?"
+      ],
+      "keyGrammarPoint": "Formal address using 'Scusi' and 'Lei è di' + city"
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Nice to meet you, I am Laura and I am from Rome.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Piacere, sono Laura e sono di Roma.",
+      "acceptableVariants": [
+        "Piacere, io sono Laura e sono di Roma."
+      ],
+      "keyGrammarPoint": "First-person 'essere' ('sono') for identity and origin ('di' + city)"
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "I'll have a still water at the counter, thanks.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Prendo un'acqua naturale al banco, grazie.",
+      "acceptableVariants": [
+        "Io prendo un'acqua naturale al banco, grazie.",
+        "Vorrei un'acqua naturale al banco, grazie."
+      ],
+      "keyGrammarPoint": "Elided feminine article 'un'' before 'acqua' and location phrase 'al banco'"
+    }
+  ],
+  "productionTask": {
+    "prompt": "You are standing at the counter of an espresso bar in Bologna before a morning meeting. In 3–4 Italian sentences, greet the barista and order a coffee and water or pastry at the counter, then politely introduce yourself (name + hometown) to a new colleague standing beside you using formal 'Lei'.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Polite bar order with 'vorrei' or 'prendo' + 'al banco'",
+      "Accurate singular articles (e.g., 'un caffè', 'un cornetto', 'un'acqua')",
+      "Self-introduction with 'sono' + 'di' + city",
+      "Polite question or greeting using formal 'Scusi' / 'Lei è'"
+    ],
+    "modelResponseItalian": "Buongiorno, vorrei un caffè e un cornetto al banco, per favore. Scusi, Lei è il signor Bianchi? Piacere, sono Elena Moretti e sono di Milano. Prendo anche un'acqua naturale, grazie.",
+    "modelResponseEnglish": "Good morning, I would like an espresso and a croissant at the counter, please. Excuse me, are you Mr. Bianchi? Nice to meet you, I am Elena Moretti and I am from Milan. I'll also have a still water, thank you."
+  }
+}

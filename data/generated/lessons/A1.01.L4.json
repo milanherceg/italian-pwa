@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "lessonId": "A1.01.L4",
+    "moduleId": "A1.01",
+    "cefrLevel": "A1",
+    "orderIndex": 4,
+    "title": "Conversation: Meeting Someone New at a Professional Event",
+    "objective": "Navigate formal and informal introductions, use conversational fillers, and apply tu vs. Lei correctly in a real-world networking scenario.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "essere",
+      "avere",
+      "subject_pronouns",
+      "tu_vs_lei"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Pragmatic Shifts: Managing Register and Conversational Turn-Taking in Italian",
+    "conciseRule": "In professional and unfamiliar Italian social contexts, always initiate conversations using the polite 'Lei' form rather than 'tu'. Use natural conversational fillers like 'scusi', 'allora', and 'piacere' to soften requests and maintain a smooth conversational rhythm.",
+    "patternFormula": "Polite Address: Scusi + Polite Verb (Lei) | Informal Address: Ciao + Familiar Verb (tu)",
+    "patternTable": [
+      {
+        "cue": "Polite Introduction",
+        "form": "Lei è / Ha",
+        "example": "Scusi, Lei è il signor Rossi?"
+      },
+      {
+        "cue": "Informal Introduction",
+        "form": "tu sei / hai",
+        "example": "Ciao, tu sei di Roma?"
+      },
+      {
+        "cue": "Attention Getter (Formal)",
+        "form": "Scusi",
+        "example": "Scusi, un'informazione."
+      },
+      {
+        "cue": "Discourse Marker",
+        "form": "Allora",
+        "example": "Allora, come va il lavoro?"
+      },
+      {
+        "cue": "Agreement / Filler",
+        "form": "Ah, capisco",
+        "example": "Ah, capisco perfettamente."
+      }
+    ],
+    "commonTraps": [
+      "Using the informal 'tu' with strangers or older individuals in professional settings, which sounds overly presumptuous in Italy.",
+      "Translating English 'How are you?' literally as 'Come sei?' instead of the correct Italian formula 'Come sta?' (formal) or 'Come stai?' (informal).",
+      "Omitting polite openers like 'Scusi' when approaching someone new, which can appear abrupt."
+    ],
+    "examples": [
+      {
+        "italian": "Scusi, Lei è il dottor Bianchi?",
+        "english": "Excuse me, are you Dr. Bianchi?",
+        "highlight": "Scusi, Lei è"
+      },
+      {
+        "italian": "Piacere di conoscerLa, signore.",
+        "english": "Pleased to meet you, sir.",
+        "highlight": "conoscerLa"
+      },
+      {
+        "italian": "Allora, di dov'è Lei esattamente?",
+        "english": "So, where are you from exactly?",
+        "highlight": "Allora, di dov'è"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "scusi",
+      "italian": "scusi",
+      "english": "excuse me (formal)",
+      "partOfSpeech": "verb / interjection",
+      "usageNote": "Used to get the attention of a stranger or someone to whom you speak with 'Lei'.",
+      "exampleItalian": "Scusi, questo posto è libero?",
+      "exampleEnglish": "Excuse me, is this seat free?"
+    },
+    {
+      "lemma": "allora",
+      "italian": "allora",
+      "english": "so / well then",
+      "partOfSpeech": "adverb",
+      "usageNote": "Extremely common conversational filler used to transition topics or start a sentence.",
+      "exampleItalian": "Allora, che lavoro fa?",
+      "exampleEnglish": "So, what work do you do?"
+    },
+    {
+      "lemma": "piacere",
+      "italian": "il piacere",
+      "english": "pleasure / nice to meet you",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used alone or in full phrases when shaking hands upon meeting someone.",
+      "exampleItalian": "Piacere, Marco Rossi.",
+      "exampleEnglish": "Pleased to meet you, Marco Rossi."
+    },
+    {
+      "lemma": "capisco",
+      "italian": "capisco",
+      "english": "I understand",
+      "partOfSpeech": "verb",
+      "usageNote": "Indicates active listening during a conversation.",
+      "exampleItalian": "Ah, capisco, lavori nel marketing.",
+      "exampleEnglish": "Ah, I understand, you work in marketing."
+    },
+    {
+      "lemma": "veramente",
+      "italian": "veramente",
+      "english": "really / actually",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used to emphasize a point or soften a clarification.",
+      "exampleItalian": "Sono veramente felice di essere qui.",
+      "exampleEnglish": "I am really happy to be here."
+    },
+    {
+      "lemma": "anche",
+      "italian": "anche",
+      "english": "also / too",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed right before the word it modifies or at the clause level.",
+      "exampleItalian": "Anch'io lavoro a Milano.",
+      "exampleEnglish": "I also work in Milan."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Dottor Ferri meet near the entrance of a business conference in Milan.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Scusi, Lei è il dottor Ferri?",
+        "english": "Excuse me, are you Dr. Ferri?",
+        "note": "Marco uses 'Scusi' and 'Lei' to maintain proper professional register.",
+        "keyTokens": [
+          {
+            "surface": "Scusi",
+            "lemma": "scusare",
+            "partOfSpeech": "verb (formal imperative)",
+            "contextualMeaning": "excuse me",
+            "grammarNote": "Formal imperative of scusare addressed to Lei."
+          },
+          {
+            "surface": "Lei",
+            "lemma": "lei",
+            "partOfSpeech": "pronoun",
+            "contextualMeaning": "you (formal)",
+            "grammarNote": "Capitalized to denote formal second-person address."
+          }
+        ]
+      },
+      {
+        "speaker": "Ferri",
+        "italian": "Sì, sono io. Piacere di conoscerLa.",
+        "english": "Yes, that's me. Pleased to meet you.",
+        "note": "Note the attached polite pronoun '-La' in 'conoscerLa'.",
+        "keyTokens": [
+          {
+            "surface": "Piacere",
+            "lemma": "piacere",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "pleasure",
+            "grammarNote": "Standard shorthand greeting meaning 'nice to meet you'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Il piacere è mio. Io sono Marco Neri.",
+        "english": "The pleasure is mine. I am Marco Neri.",
+        "note": "Standard polite response to a greeting.",
+        "keyTokens": [
+          {
+            "surface": "mio",
+            "lemma": "mio",
+            "partOfSpeech": "possessive adjective",
+            "contextualMeaning": "mine",
+            "grammarNote": "Agrees with the masculine noun 'piacere'."
+          }
+        ]
+      },
+      {
+        "speaker": "Ferri",
+        "italian": "Allora, signor Neri, Lei è di Milano?",
+        "english": "So, Mr. Neri, are you from Milan?",
+        "note": "Ferri uses 'Allora' to open the conversational inquiry.",
+        "keyTokens": [
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "so",
+            "grammarNote": "Common conversational filler."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "No, non sono di qui. Io sono di Bologna, ma abito a Roma.",
+        "english": "No, I am not from here. I am from Bologna, but I live in Rome.",
+        "note": "Contrasting origin and current residence.",
+        "keyTokens": [
+          {
+            "surface": "di qui",
+            "lemma": "di qui",
+            "partOfSpeech": "adverbial phrase",
+            "contextualMeaning": "from here",
+            "grammarNote": "Refers to the current location."
+          }
+        ]
+      },
+      {
+        "speaker": "Ferri",
+        "italian": "Ah, capisco. E ha molta esperienza in questo settore?",
+        "english": "Ah, I understand. And do you have a lot of experience in this sector?",
+        "note": "Switching to the verb 'avere' in formal second person ('ha').",
+        "keyTokens": [
+          {
+            "surface": "capisco",
+            "lemma": "capire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I understand",
+            "grammarNote": "Used to signal active comprehension."
+          },
+          {
+            "surface": "ha",
+            "lemma": "avere",
+            "partOfSpeech": "verb (3rd sg. present / formal Lei)",
+            "contextualMeaning": "you have",
+            "grammarNote": "Third-person singular conjugation used for formal Lei."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, ho lavorato per cinque anni nel campo digitale.",
+        "english": "Yes, I have worked for five years in the digital field.",
+        "note": "Passing smoothly into professional background.",
+        "keyTokens": [
+          {
+            "surface": "ho",
+            "lemma": "avere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I have",
+            "grammarNote": "First person singular of avere."
+          }
+        ]
+      },
+      {
+        "speaker": "Ferri",
+        "italian": "Ottimo! Allora buon proseguimento di conferenza.",
+        "english": "Excellent! Well then, enjoy the rest of the conference.",
+        "note": "A polite professional closing line.",
+        "keyTokens": [
+          {
+            "surface": "Ottimo",
+            "lemma": "ottimo",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "excellent",
+            "grammarNote": "Superlative form of buono."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___, Lei è il direttore della fiera?",
+      "answer": "Scusi",
+      "distractors": [
+        "Ciao",
+        "Prego",
+        "Grazie"
+      ],
+      "englishTranslation": "Excuse me, are you the director of the fair?",
+      "grammarTag": "register",
+      "explanationEnglish": "Use 'Scusi' when addressing a stranger formally at the start of a conversation."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "___, signor Rossi, di dov'è esattamente?",
+      "answer": "Allora",
+      "distractors": [
+        "Per favore",
+        "Ecco",
+        "Magari"
+      ],
+      "englishTranslation": "So, Mr. Rossi, where are you from exactly?",
+      "grammarTag": "discourse_markers",
+      "explanationEnglish": "'Allora' is the ideal conversational filler to transition into a question."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il piacere è ___.",
+      "answer": "mio",
+      "distractors": [
+        "tuo",
+        "suo",
+        "nostro"
+      ],
+      "englishTranslation": "The pleasure is mine.",
+      "grammarTag": "pronouns_possessive",
+      "explanationEnglish": "When replying to 'Il piacere di conoscerLa', the standard polite response is 'Il piacere è mio'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ah, capisco perfettamente. Anche ___ sono di Roma.",
+      "answer": "io",
+      "distractors": [
+        "tu",
+        "Lei",
+        "noi"
+      ],
+      "englishTranslation": "Ah, I understand completely. I am also from Rome.",
+      "grammarTag": "subject_pronouns",
+      "explanationEnglish": "The subject pronoun 'io' matches the first-person verb form 'sono'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Scusi, signora, ___ Lei la nuova responsabile?",
+      "conjugatedAnswer": "è",
+      "distractors": [
+        "sei",
+        "sono",
+        "siete"
+      ],
+      "englishTranslation": "Excuse me, ma'am, are you the new manager?",
+      "explanationEnglish": "Formal 'Lei' takes the third-person singular verb form 'è'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Dottor Neri, ___ un minuto per parlare?",
+      "conjugatedAnswer": "ha",
+      "distractors": [
+        "hai",
+        "ho",
+        "avete"
+      ],
+      "englishTranslation": "Dr. Neri, do you have a minute to talk?",
+      "explanationEnglish": "Formal 'Lei' takes the third-person singular verb 'ha' for avere."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Buongiorno, io ___ Marco Bianchi del settore marketing.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "Good morning, I am Marco Bianchi from the marketing department.",
+      "explanationEnglish": "The first-person singular pronoun 'io' requires the verb form 'sono'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Scusi, ___ una domanda sulla conferenza.",
+      "conjugatedAnswer": "ho",
+      "distractors": [
+        "ha",
+        "hai",
+        "avete"
+      ],
+      "englishTranslation": "Excuse me, I have a question about the conference.",
+      "explanationEnglish": "The first-person singular form of avere is 'ho'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Excuse me, are you Mr. Verdi?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Scusi, Lei è il signor Verdi?",
+      "acceptableVariants": [
+        "Scusi, è Lei il signor Verdi?"
+      ],
+      "keyGrammarPoint": "Use 'Scusi' and 'Lei è' for formal address."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "So, where are you from?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Allora, di dov'è?",
+      "acceptableVariants": [
+        "Allora, di dove è Lei?"
+      ],
+      "keyGrammarPoint": "Use 'allora' as a conversational starter and 'è' for formal inquiry."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Pleased to meet you. The pleasure is mine.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Piacere di conoscerLa. Il piacere è mio.",
+      "acceptableVariants": [
+        "Piacere. Il piacere è mio."
+      ],
+      "keyGrammarPoint": "Formal polite formula with attached pronoun '-La'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are attending an international business seminar in Milan. Write a short 3-sentence introduction addressing a professional colleague for the first time using the formal 'Lei' register, stating your name, your origin, and asking a polite question.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "Scusi / Formal greeting",
+      "Verb essere / avere with Lei",
+      "Conversational filler (allora)"
+    ],
+    "modelResponseItalian": "Scusi, Lei è il nuovo direttore? Allora, io sono Anna Rossi e vengo da Firenze. Ha un attimo per parlare?",
+    "modelResponseEnglish": "Excuse me, are you the new director? So, I am Anna Rossi and I come from Florence. Do you have a moment to talk?"
+  }
+}

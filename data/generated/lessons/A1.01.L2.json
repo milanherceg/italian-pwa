@@ -1,0 +1,431 @@
+{
+  "meta": {
+    "lessonId": "A1.01.L2",
+    "moduleId": "A1.01",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Professional Introductions & Nationalities",
+    "objective": "Learn essential vocabulary for stating name, profession, and nationality while navigating the informal tu and formal Lei registers.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "essere",
+      "avere",
+      "subject_pronouns",
+      "tu_vs_lei"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Navigating Register: Informal tu vs. Formal Lei",
+    "conciseRule": "In Italian, choosing between the informal 'tu' and formal 'Lei' is crucial for adult communication. Use 'tu' with friends, peers, and children, and 'Lei' (capitalized in writing, conjugated in the third-person feminine) with strangers, professionals, and superiors.",
+    "patternFormula": "Subject Pronoun + Verb (essere/avere) + Noun / Adjective of Nationality / Profession",
+    "patternTable": [
+      {
+        "cue": "Informal Peer (tu)",
+        "form": "tu sei / tu hai",
+        "example": "Tu sei di Roma?"
+      },
+      {
+        "cue": "Formal Superior (Lei)",
+        "form": "Lei è / Lei ha",
+        "example": "Lei è di Roma, dottore?"
+      },
+      {
+        "cue": "Nationalities (Male)",
+        "form": "-o / -ista",
+        "example": "Sono italiano / turista."
+      },
+      {
+        "cue": "Nationalities (Female)",
+        "form": "-a / -ista",
+        "example": "Sono italiana / turista."
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to capitalize 'Lei' when writing formally, which changes it to the third-person pronoun 'she'.",
+      "Translating English profession articles directly (e.g., saying 'sono un medico' vs 'sono medico'—both are used, but dropping the indefinite article with professions after essere is very common in Italian)."
+    ],
+    "examples": [
+      {
+        "italian": "Buongiorno, Lei è il signor Rossi?",
+        "english": "Good morning, are you Mr. Rossi?",
+        "highlight": "Lei è"
+      },
+      {
+        "italian": "Ciao Marco, sei di Milano?",
+        "english": "Hi Marco, are you from Milan?",
+        "highlight": "sei"
+      },
+      {
+        "italian": "Piacere, ho trent'anni.",
+        "english": "Nice to meet you, I am thirty years old.",
+        "highlight": "ho"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "piacere",
+      "italian": "piacere",
+      "english": "nice to meet you / pleasure",
+      "partOfSpeech": "interjection / masculine noun",
+      "usageNote": "Used alone as a standard greeting when meeting someone new.",
+      "exampleItalian": "Piacere, mi chiamo Elena.",
+      "exampleEnglish": "Nice to meet you, my name is Elena."
+    },
+    {
+      "lemma": "essere",
+      "italian": "essere",
+      "english": "to be",
+      "partOfSpeech": "verb",
+      "usageNote": "Essential auxiliary and stative verb used for origins, traits, and professions.",
+      "exampleItalian": "Io sono ingegnere.",
+      "exampleEnglish": "I am an engineer."
+    },
+    {
+      "lemma": "avere",
+      "italian": "avere",
+      "english": "to have",
+      "partOfSpeech": "verb",
+      "usageNote": "Used to state age (e.g., ho vent'anni) and possess items.",
+      "exampleItalian": "Quanti anni hai?",
+      "exampleEnglish": "How old are you?"
+    },
+    {
+      "lemma": "straniero",
+      "italian": "straniero",
+      "english": "foreign / foreigner",
+      "partOfSpeech": "adjective / masculine noun",
+      "usageNote": "Agrees in gender and number: straniera (f.sg.), stranieri (m.pl.).",
+      "exampleItalian": "Lui è uno studente straniero.",
+      "exampleEnglish": "He is a foreign student."
+    },
+    {
+      "lemma": "collega",
+      "italian": "il collega",
+      "english": "colleague",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Feminine form is 'la collega' in the singular.",
+      "exampleItalian": "Lei è una mia collega.",
+      "exampleEnglish": "She is a colleague of mine."
+    },
+    {
+      "lemma": "impiegato",
+      "italian": "l'impiegato",
+      "english": "office worker / employee",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Feminine form is 'l'impiegata'.",
+      "exampleItalian": "Marco è un impiegato bravo.",
+      "exampleEnglish": "Marco is a skilled office worker."
+    },
+    {
+      "lemma": "signore",
+      "italian": "il signore",
+      "english": "sir / Mr. / gentleman",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Truncates to 'signor' before a proper last name (e.g., signor Rossi).",
+      "exampleItalian": "Buongiorno, signor Bianchi.",
+      "exampleEnglish": "Good morning, Mr. Bianchi."
+    },
+    {
+      "lemma": "avvocato",
+      "italian": "l'avvocato",
+      "english": "lawyer",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Can refer to both male and female practitioners in formal legal settings, though 'avvocata' is increasingly used.",
+      "exampleItalian": "L'avvocato Rossi è in ufficio.",
+      "exampleEnglish": "Lawyer Rossi is in the office."
+    }
+  ],
+  "dialogue": {
+    "setting": "At a corporate conference check-in desk, two professionals meet formally before switching to a more relaxed tone.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Direttore",
+        "italian": "Buongiorno, Lei è il nuovo collega straniero?",
+        "english": "Good morning, are you the new foreign colleague?",
+        "note": "The director uses the formal 'Lei' and polite profession terminology.",
+        "keyTokens": [
+          {
+            "surface": "Lei",
+            "lemma": "Lei",
+            "partOfSpeech": "pronoun (formal 3rd sg.)",
+            "contextualMeaning": "you (formal)",
+            "grammarNote": "Capitalized formal subject pronoun."
+          },
+          {
+            "surface": "collega",
+            "lemma": "collega",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "colleague",
+            "grammarNote": "Refers to a professional coworker."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno! Sì, sono io, sono impiegato qui.",
+        "english": "Good morning! Yes, that's me, I am an employee here.",
+        "note": "Marco responds using 'sono' (essere).",
+        "keyTokens": [
+          {
+            "surface": "sono",
+            "lemma": "essere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I am",
+            "grammarNote": "First-person singular of essere."
+          },
+          {
+            "surface": "impiegato",
+            "lemma": "impiegato",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "employee",
+            "grammarNote": "Standard term for an office worker."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Piacere, mi chiamo Giovanni Verdi. Lei quanti anni ha?",
+        "english": "Pleased to meet you, my name is Giovanni Verdi. How old are you?",
+        "note": "Age is expressed with 'avere' in Italian, not 'essere'.",
+        "keyTokens": [
+          {
+            "surface": "Piacere",
+            "lemma": "piacere",
+            "partOfSpeech": "interjection",
+            "contextualMeaning": "pleased to meet you",
+            "grammarNote": "Standard greeting formula."
+          },
+          {
+            "surface": "ha",
+            "lemma": "avere",
+            "partOfSpeech": "verb (3rd sg. formal present)",
+            "contextualMeaning": "you have",
+            "grammarNote": "Third-person singular form used with 'Lei'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ho trentacinque anni, signore.",
+        "english": "I am thirty-five years old, sir.",
+        "note": "Use of 'avere' followed by the number and 'anni'.",
+        "keyTokens": [
+          {
+            "surface": "Ho",
+            "lemma": "avere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I have",
+            "grammarNote": "First-person singular of avere."
+          },
+          {
+            "surface": "signore",
+            "lemma": "signore",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "sir",
+            "grammarNote": "Respectful address for an adult male."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Bene! Adesso possiamo darci del tu. Sei pronto?",
+        "english": "Great! Now we can use 'tu' with each other. Are you ready?",
+        "note": "Darci del tu means switching to the informal register.",
+        "keyTokens": [
+          {
+            "surface": "darci del tu",
+            "lemma": "dare del tu",
+            "partOfSpeech": "idiomatic verb phrase",
+            "contextualMeaning": "to address each other informally",
+            "grammarNote": "Common cultural milestone in Italian workplaces."
+          },
+          {
+            "surface": "Sei",
+            "lemma": "essere",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you are",
+            "grammarNote": "Informal second-person singular of essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente, sono prontissimo!",
+        "english": "Certainly, I am very ready!",
+        "note": "Use of the elative suffix -issimo for emphasis.",
+        "keyTokens": [
+          {
+            "surface": "prontissimo",
+            "lemma": "pronto",
+            "partOfSpeech": "adjective (superlative)",
+            "contextualMeaning": "very ready",
+            "grammarNote": "Absolute superlative formed with -issimo."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno, signor Bianchi, Lei ___ il nuovo avvocato?",
+      "answer": "è",
+      "distractors": [
+        "sei",
+        "ho",
+        "ha"
+      ],
+      "englishTranslation": "Good morning, Mr. Bianchi, are you the new lawyer?",
+      "grammarTag": "essere",
+      "explanationEnglish": "The formal pronoun 'Lei' requires the third-person singular form 'è'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Piacere, io sono un impiegato ___, vengo dalla Francia.",
+      "answer": "straniero",
+      "distractors": [
+        "italiano",
+        "romano",
+        "giovane"
+      ],
+      "englishTranslation": "Nice to meet you, I am a foreign employee, I come from France.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Coming from France makes someone a 'straniero' (foreign) employee in Italy."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Scusi, signore, quanti anni ___?",
+      "answer": "ha",
+      "distractors": [
+        "hai",
+        "è",
+        "avete"
+      ],
+      "englishTranslation": "Excuse me, sir, how old are you?",
+      "grammarTag": "avere",
+      "explanationEnglish": "Asking age in the formal 'Lei' register uses the third-person verb 'ha'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Lei e la mia nuova ___ in ufficio.",
+      "answer": "collega",
+      "distractors": [
+        "straniero",
+        "avvocato",
+        "signore"
+      ],
+      "englishTranslation": "She is my new colleague at the office.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "The feminine noun 'collega' correctly pairs with the feminine subject 'Lei'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signora Rossi, ___ di Roma?",
+      "conjugatedAnswer": "è",
+      "distractors": [
+        "sei",
+        "sono",
+        "siamo"
+      ],
+      "englishTranslation": "Mrs. Rossi, are you from Rome?",
+      "explanationEnglish": "The formal address 'Signora Rossi' pairs with the polite 'Lei' verb form 'è'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ trent'anni e lavoro a Milano.",
+      "conjugatedAnswer": "ho",
+      "distractors": [
+        "hai",
+        "ha",
+        "ho azzerato"
+      ],
+      "englishTranslation": "I am thirty years old and I work in Milan.",
+      "explanationEnglish": "First-person singular of avere is 'ho'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ un collega molto bravo.",
+      "conjugatedAnswer": "sei",
+      "distractors": [
+        "è",
+        "sono",
+        "siete"
+      ],
+      "englishTranslation": "You are a very good colleague.",
+      "explanationEnglish": "Second-person informal singular of essere is 'sei'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Dottore, ___ un minuto per me?",
+      "conjugatedAnswer": "ha",
+      "distractors": [
+        "hai",
+        "ho",
+        "avete"
+      ],
+      "englishTranslation": "Doctor, do you have a minute for me?",
+      "explanationEnglish": "Formal 'Lei' takes the third-person form 'ha'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Nice to meet you, my name is Marco.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Piacere, mi chiamo Marco.",
+      "acceptableVariants": [
+        "Piacere, io sono Marco."
+      ],
+      "keyGrammarPoint": "Standard introductory phrase."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Excuse me, sir, are you a foreign lawyer?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Scusi, signore, Lei è un avvocato straniero?",
+      "acceptableVariants": [
+        "Scusi, signore, è un avvocato straniero?"
+      ],
+      "keyGrammarPoint": "Formal register with 'Lei' and noun-adjective agreement."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "I am thirty years old and I am an employee.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ho trent'anni e sono impiegato.",
+      "acceptableVariants": [
+        "Ho trent'anni e sono un impiegato."
+      ],
+      "keyGrammarPoint": "Combining avere for age and essere for profession."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are meeting a new professional acquaintance at a conference in Rome. Write a short introduction stating your name, your age, your profession, and whether you are a local or a foreign colleague.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "essere / avere conjugation",
+      "formal vs informal register",
+      "profession vocabulary",
+      "nationality / foreign status"
+    ],
+    "modelResponseItalian": "Buongiorno! Piacere, mi chiamo Anna. Ho trent'anni e sono un avvocato straniero. E Lei chi è?",
+    "modelResponseEnglish": "Good morning! Pleased to meet you, my name is Anna. I am thirty years old and I am a foreign lawyer. And who are you?"
+  }
+}

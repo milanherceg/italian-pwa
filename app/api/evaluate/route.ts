@@ -69,7 +69,7 @@ ${userResponse}
 
 Evaluate this response and return structured JSON.`;
 
-    // Note: Uses gemini-4-hydrogen (current @google/genai replacement for deprecated gemini-2.5-flash)
+    // Note: Uses gemini-4-hydrogen (current @google/genai replacement for deprecated gemini-3.5-flash-lite)
     // with thinkingLevel: "low" for fast, low-variance interactive feedback.
     const { data } = await generateStructured({
       model: GEMINI_MODELS.DEFAULT,

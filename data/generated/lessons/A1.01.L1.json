@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "lessonId": "A1.01.L1",
+    "moduleId": "A1.01",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Essere, Avere & Subject Pronouns",
+    "objective": "Master the present indicative conjugation of essere and avere, core subject pronouns, and the distinction between informal tu and formal Lei.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "essere",
+      "avere",
+      "subject_pronouns",
+      "tu_vs_lei"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Core Verbs Essere & Avere with Subject Pronouns",
+    "conciseRule": "Italian subject pronouns are frequently omitted because verb endings indicate the person. Use 'tu' for informal interactions with friends, peers, and children, and 'Lei' (capitalized) for formal situations with strangers or superiors. 'Essere' (to be) and 'avere' (to have) are irregular verbs that serve as the foundation for Italian sentence structure.",
+    "patternFormula": "[Pronoun (optional)] + [Conjugated Essere/Avere] + [Complement]",
+    "patternTable": [
+      {
+        "cue": "io (I)",
+        "form": "sono / ho",
+        "example": "Io sono Marco e ho trent'anni."
+      },
+      {
+        "cue": "tu (you - informal)",
+        "form": "sei / hai",
+        "example": "Tu sei italiano? Hai una penna?"
+      },
+      {
+        "cue": "Lei (you - formal)",
+        "form": "è / ha",
+        "example": "Lei è il dottor Rossi? Ha un documento?"
+      },
+      {
+        "cue": "noi (we)",
+        "form": "siamo / abbiamo",
+        "example": "Noi siamo di Roma e abbiamo fame."
+      },
+      {
+        "cue": "voi (you all - plural)",
+        "form": "siete / avete",
+        "example": "Voi siete studenti? Avete le chiavi?"
+      },
+      {
+        "cue": "loro (they)",
+        "form": "sono / hanno",
+        "example": "Loro sono simpatici e hanno tempo."
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to capitalize 'Lei' when addressing someone formally, which confuses it with the third-person feminine pronoun 'lei' (she).",
+      "Using the informal 'tu' in professional settings where Italian speakers expect the polite 'Lei'.",
+      "Confusing the forms of 'essere' and 'avere' in compound tenses later on, or mixing up 'sono' (I am / they are) with 'ho' (I have)."
+    ],
+    "examples": [
+      {
+        "italian": "Io sono di Milano e ho venticinque anni.",
+        "english": "I am from Milan and I am twenty-five years old.",
+        "highlight": "sono ... ho"
+      },
+      {
+        "italian": "Lei è la direttrice? Ha un appuntamento?",
+        "english": "Are you the manager (formal)? Do you have an appointment?",
+        "highlight": "è ... Ha"
+      },
+      {
+        "italian": "Noi siamo pronti e abbiamo i biglietti.",
+        "english": "We are ready and we have the tickets.",
+        "highlight": "siamo ... abbiamo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "essere",
+      "italian": "essere",
+      "english": "to be",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular auxiliary verb used for identity, origin, and states.",
+      "exampleItalian": "Io sono felice oggi.",
+      "exampleEnglish": "I am happy today."
+    },
+    {
+      "lemma": "avere",
+      "italian": "avere",
+      "english": "to have",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular auxiliary verb used for possession and age.",
+      "exampleItalian": "Tu hai una macchina nuova.",
+      "exampleEnglish": "You have a new car."
+    },
+    {
+      "lemma": "studente",
+      "italian": "lo studente",
+      "english": "student",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Takes the article 'lo' in the singular masculine.",
+      "exampleItalian": "Marco è uno studente serio.",
+      "exampleEnglish": "Marco is a serious student."
+    },
+    {
+      "lemma": "nome",
+      "italian": "il nome",
+      "english": "name",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used when asking or stating someone's given name.",
+      "exampleItalian": "Qual è il tuo nome?",
+      "exampleEnglish": "What is your name?"
+    },
+    {
+      "lemma": "tempo",
+      "italian": "il tempo",
+      "english": "time / weather",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used with 'avere' to express having time (ho tempo).",
+      "exampleItalian": "Non ho tempo adesso.",
+      "exampleEnglish": "I don't have time right now."
+    },
+    {
+      "lemma": "signore",
+      "italian": "il signore",
+      "english": "gentleman / Mr.",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Truncated to 'Signor' before a proper name.",
+      "exampleItalian": "Buongiorno, signore.",
+      "exampleEnglish": "Good morning, sir."
+    }
+  ],
+  "dialogue": {
+    "setting": "At a hotel front desk, a receptionist greets a new guest formally.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Addetto",
+        "italian": "Buongiorno, signore. Lei è il signor Bianchi?",
+        "english": "Good morning, sir. Are you Mr. Bianchi?",
+        "note": "Notice the polite pronoun 'Lei' and the matching verb 'è'.",
+        "keyTokens": [
+          {
+            "surface": "Lei",
+            "lemma": "Lei",
+            "partOfSpeech": "pronoun (2nd person formal)",
+            "contextualMeaning": "you (formal)",
+            "grammarNote": "Always capitalized in formal correspondence."
+          },
+          {
+            "surface": "è",
+            "lemma": "essere",
+            "partOfSpeech": "verb (3rd sg. present indicative)",
+            "contextualMeaning": "are",
+            "grammarNote": "Agrees with the formal subject Lei."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Sì, esatto. Io sono Marco Bianchi.",
+        "english": "Yes, exactly. I am Marco Bianchi.",
+        "note": "Subject pronoun 'io' added for emphasis.",
+        "keyTokens": [
+          {
+            "surface": "sono",
+            "lemma": "essere",
+            "partOfSpeech": "verb (1st sg. present indicative)",
+            "contextualMeaning": "am",
+            "grammarNote": "First person singular of essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Addetto",
+        "italian": "Piacere. Ha la prenotazione?",
+        "english": "Nice to meet you. Do you have the reservation?",
+        "note": "Uses 'Ha' (3rd person singular) to address the customer formally.",
+        "keyTokens": [
+          {
+            "surface": "Ha",
+            "lemma": "avere",
+            "partOfSpeech": "verb (3rd sg. present indicative)",
+            "contextualMeaning": "have",
+            "grammarNote": "Corresponds to the formal Lei."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Sì, ho una prenotazione per due notti.",
+        "english": "Yes, I have a reservation for two nights.",
+        "note": "First person form 'ho' of avere.",
+        "keyTokens": [
+          {
+            "surface": "ho",
+            "lemma": "avere",
+            "partOfSpeech": "verb (1st sg. present indicative)",
+            "contextualMeaning": "have",
+            "grammarNote": "H is silent in pronunciation."
+          }
+        ]
+      },
+      {
+        "speaker": "Addetto",
+        "italian": "Perfetto. Voi siete in arrivo da Roma?",
+        "english": "Perfect. Are you arriving from Rome?",
+        "note": "Switching to plural 'voi' if traveling with someone.",
+        "keyTokens": [
+          {
+            "surface": "siete",
+            "lemma": "essere",
+            "partOfSpeech": "verb (2nd pl. present indicative)",
+            "contextualMeaning": "are",
+            "grammarNote": "Plural informal/general you."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "No, io sono solo.",
+        "english": "No, I am alone.",
+        "note": "Returning to singular first person.",
+        "keyTokens": [
+          {
+            "surface": "sono",
+            "lemma": "essere",
+            "partOfSpeech": "verb (1st sg. present indicative)",
+            "contextualMeaning": "am",
+            "grammarNote": "First person singular."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Maria ___ una studentessa molto brava.",
+      "answer": "è",
+      "distractors": [
+        "sono",
+        "sei",
+        "siamo"
+      ],
+      "englishTranslation": "Maria is a very good student.",
+      "grammarTag": "essere",
+      "explanationEnglish": "The third-person singular form of essere for a singular feminine subject (Maria) is 'è'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Noi ___ italiani e abitiamo a Firenze.",
+      "answer": "siamo",
+      "distractors": [
+        "siete",
+        "sono",
+        "sei"
+      ],
+      "englishTranslation": "We are Italian and live in Florence.",
+      "grammarTag": "essere",
+      "explanationEnglish": "The first-person plural pronoun 'noi' requires the verb form 'siamo'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Scusi, Lei ___ il passaporto?",
+      "answer": "ha",
+      "distractors": [
+        "hai",
+        "ho",
+        "avete"
+      ],
+      "englishTranslation": "Excuse me, do you (formal) have the passport?",
+      "grammarTag": "avere",
+      "explanationEnglish": "The formal address 'Lei' takes the third-person singular verb conjugation 'ha'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Tu ___ quanti anni?",
+      "answer": "hai",
+      "distractors": [
+        "ho",
+        "ha",
+        "abbiamo"
+      ],
+      "englishTranslation": "How old are you? (Literal: You have how many years?)",
+      "grammarTag": "avere",
+      "explanationEnglish": "The informal second-person subject 'tu' pairs with the verb form 'hai'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ di Milano.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "I am from Milan.",
+      "explanationEnglish": "The first person singular of essere is 'sono'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ una domanda?",
+      "conjugatedAnswer": "hai",
+      "distractors": [
+        "ho",
+        "ha",
+        "avete"
+      ],
+      "englishTranslation": "Do you have a question?",
+      "explanationEnglish": "The second person singular informal of avere is 'hai'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Voi ___ pronti per partire?",
+      "conjugatedAnswer": "siete",
+      "distractors": [
+        "sono",
+        "siamo",
+        "sei"
+      ],
+      "englishTranslation": "Are you all ready to leave?",
+      "explanationEnglish": "The second person plural of essere is 'siete'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ molta sete.",
+      "conjugatedAnswer": "hanno",
+      "distractors": [
+        "abbiamo",
+        "avete",
+        "ha"
+      ],
+      "englishTranslation": "They are very thirsty. (Literal: They have much thirst.)",
+      "explanationEnglish": "The third person plural of avere is 'hanno'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I am a student and I am from Rome.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Io sono uno studente e sono di Roma.",
+      "acceptableVariants": [
+        "Sono uno studente e sono di Roma."
+      ],
+      "keyGrammarPoint": "First-person singular of essere with origin."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Do you (formal) have a pen?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Lei ha una penna?",
+      "acceptableVariants": [
+        "Ha una penna?"
+      ],
+      "keyGrammarPoint": "Formal second-person address using Lei and avere."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We are Italian and we have time.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Noi siamo italiani e abbiamo tempo.",
+      "acceptableVariants": [
+        "Siamo italiani e abbiamo tempo."
+      ],
+      "keyGrammarPoint": "First-person plural forms of essere and avere."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short self-introduction in Italian. State your name, where you are from, your profession or status, and something you have (e.g. time, a car, a dog). Write 3 to 4 sentences.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "First-person singular of essere (sono)",
+      "First-person singular of avere (ho)",
+      "Appropriate subject pronoun usage or omission"
+    ],
+    "modelResponseItalian": "Buongiorno! Io sono Marco e sono di Bologna. Sono un ingegnere e lavoro in centro. Ho una macchina nuova e ho molto tempo libero nel fine settimana.",
+    "modelResponseEnglish": "Good morning! I am Marco and I am from Bologna. I am an engineer and I work downtown. I have a new car and I have a lot of free time on the weekend."
+  }
+}

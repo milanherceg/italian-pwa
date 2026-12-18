@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "lessonId": "A1.07.L2",
+    "moduleId": "A1.07",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Clothing, Sizes, and Colors",
+    "objective": "Learn essential clothing vocabulary, colors with adjective agreement, and common shopping collocations.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "demonstratives",
+      "colors_agreement",
+      "quantifiers"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Color Agreement and Shopping Collocations",
+    "conciseRule": "Adjectives of color must agree in gender and number with the noun they modify, generally following the noun in Italian. Colors ending in -e (like verde or blu) have a single form for both masculine and feminine singular.",
+    "patternFormula": "Noun (masculine/feminine, singular/plural) + Color Adjective (agreeing in gender/number)",
+    "patternTable": [
+      {
+        "cue": "Masculine singular noun",
+        "form": "-o changes to -a, or invariant",
+        "example": "il maglione rosso / il cappotto blu"
+      },
+      {
+        "cue": "Feminine singular noun",
+        "form": "-a changes to -e, or invariant",
+        "example": "la camicia rossa / la giacca verde"
+      },
+      {
+        "cue": "Masculine plural noun",
+        "form": "-i changes, or invariant",
+        "example": "i pantaloni rossi / i pantaloni blu"
+      },
+      {
+        "cue": "Feminine plural noun",
+        "form": "-e changes, or invariant",
+        "example": "le scarpe rosse / le scarpe verdi"
+      },
+      {
+        "cue": "Compound/Loan colors",
+        "form": "Invariant across all forms",
+        "example": "le scarpe marrone / la giacca rosa"
+      }
+    ],
+    "commonTraps": [
+      "Placing colors before the noun (English style), e.g., saying 'rosso cappotto' instead of 'cappotto rosso'.",
+      "Changing colors like 'blu', 'marrone', or 'rosa' to match gender or plural, whereas many are invariant or follow specific rules."
+    ],
+    "examples": [
+      {
+        "italian": "Cerco una camicia bianca.",
+        "english": "I am looking for a white shirt.",
+        "highlight": "bianca"
+      },
+      {
+        "italian": "Quanto costa quel maglione blu?",
+        "english": "How much does that blue sweater cost?",
+        "highlight": "blu"
+      },
+      {
+        "italian": "Queste scarpe nere sono comode.",
+        "english": "These black shoes are comfortable.",
+        "highlight": "nere"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "camicia",
+      "italian": "la camicia",
+      "english": "shirt",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Refers typically to a button-down shirt.",
+      "exampleItalian": "Vorrei provare questa camicia azzurra.",
+      "exampleEnglish": "I would like to try on this light blue shirt."
+    },
+    {
+      "lemma": "pantaloni",
+      "italian": "i pantaloni",
+      "english": "trousers / pants",
+      "partOfSpeech": "masculine plural noun",
+      "usageNote": "Always used in the plural form in Italian.",
+      "exampleItalian": "Dove sono i camerini per i pantaloni?",
+      "exampleEnglish": "Where are the fitting rooms for the trousers?"
+    },
+    {
+      "lemma": "maglione",
+      "italian": "il maglione",
+      "english": "sweater / jumper",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used for thicker knitted sweaters.",
+      "exampleItalian": "Questo maglione di lana è molto caldo.",
+      "exampleEnglish": "This wool sweater is very warm."
+    },
+    {
+      "lemma": "scarpa",
+      "italian": "la scarpa",
+      "english": "shoe",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Usually used in the plural 'le scarpe' when shopping.",
+      "exampleItalian": "Cerco un paio di scarpe eleganti.",
+      "exampleEnglish": "I am looking for a pair of elegant shoes."
+    },
+    {
+      "lemma": "taglia",
+      "italian": "la taglia",
+      "english": "size (clothing)",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Use 'misura' for shoes or rings.",
+      "exampleItalian": "Che taglia portate di solito?",
+      "exampleEnglish": "What size do you usually wear?"
+    },
+    {
+      "lemma": "camerino",
+      "italian": "il camerino",
+      "english": "fitting room",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Essential vocabulary when shopping for clothes.",
+      "exampleItalian": "Posso usare il camerino laggiù?",
+      "exampleEnglish": "Can I use the fitting room over there?"
+    },
+    {
+      "lemma": "sconto",
+      "italian": "lo sconto",
+      "english": "discount",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Often asked during sales periods (i saldi).",
+      "exampleItalian": "C'è uno sconto su questo articolo?",
+      "exampleEnglish": "Is there a discount on this item?"
+    }
+  ],
+  "dialogue": {
+    "setting": "A customer is browsing in a clothing boutique and asking a shop assistant for assistance with sizes and colors.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Commesso",
+        "italian": "Buongiorno! Posso aiutarla?",
+        "english": "Good morning! Can I help you?",
+        "note": "Standard polite greeting in Italian retail.",
+        "keyTokens": [
+          {
+            "surface": "Posso",
+            "lemma": "potere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I can",
+            "grammarNote": "Modal verb potere followed by an infinitive."
+          },
+          {
+            "surface": "aiutarla",
+            "lemma": "aiutare",
+            "partOfSpeech": "verb + pronoun",
+            "contextualMeaning": "help you (formal)",
+            "grammarNote": "Infinitive with attached formal direct object pronoun."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Sì, cerco questo maglione in un'altra taglia.",
+        "english": "Yes, I am looking for this sweater in another size.",
+        "note": "Expressing an immediate shopping need.",
+        "keyTokens": [
+          {
+            "surface": "cerco",
+            "lemma": "cercare",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I am looking for",
+            "grammarNote": "Regular -are verb present tense."
+          },
+          {
+            "surface": "taglia",
+            "lemma": "taglia",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "size",
+            "grammarNote": "Refers to clothing measurements."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Certo. Che taglia porta? La M o la L?",
+        "english": "Sure. What size do you wear? Medium or Large?",
+        "note": "Asking for specific size preferences.",
+        "keyTokens": [
+          {
+            "surface": "porta",
+            "lemma": "portare",
+            "partOfSpeech": "verb (3rd sg. present / formal you)",
+            "contextualMeaning": "do you wear",
+            "grammarNote": "Formal Lei conjugation of portare."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Porto la M. E preferisco il colore blu.",
+        "english": "I wear a Medium. And I prefer the blue color.",
+        "note": "Stating size and color preference.",
+        "keyTokens": [
+          {
+            "surface": "Porto",
+            "lemma": "portare",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I wear",
+            "grammarNote": "Standard verb used for clothing sizes."
+          },
+          {
+            "surface": "blu",
+            "lemma": "blu",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "blue",
+            "grammarNote": "Invariant color adjective."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Ecco un bel maglione blu in taglia M. Vuole provarlo?",
+        "english": "Here is a nice blue sweater in size M. Would you like to try it on?",
+        "note": "Offering an item and suggesting a fitting room trial.",
+        "keyTokens": [
+          {
+            "surface": "provarlo",
+            "lemma": "provare",
+            "partOfSpeech": "verb + pronoun",
+            "contextualMeaning": "try it on",
+            "grammarNote": "Infinitive with attached direct object pronoun."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Volentieri. Dove sono i camerini?",
+        "english": "Gladly. Where are the fitting rooms?",
+        "note": "Accepting the offer and asking for directions.",
+        "keyTokens": [
+          {
+            "surface": "camerini",
+            "lemma": "camerino",
+            "partOfSpeech": "masculine noun (plural)",
+            "contextualMeaning": "fitting rooms",
+            "grammarNote": "Plural noun for changing rooms."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Vorrei comprare questa camicia ___.",
+      "answer": "bianca",
+      "distractors": [
+        "bianco",
+        "bianchi",
+        "bianche"
+      ],
+      "englishTranslation": "I would like to buy this white shirt.",
+      "grammarTag": "colors_agreement",
+      "explanationEnglish": "Camicia is a feminine singular noun, so the color adjective must be feminine singular (bianca)."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Che ___ porti di pantaloni?",
+      "answer": "taglia",
+      "distractors": [
+        "colore",
+        "prezzo",
+        "sconto"
+      ],
+      "englishTranslation": "What size do you wear in trousers?",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Taglia is the correct noun used when asking about clothing sizes."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "I pantaloni neri sono nel ___.",
+      "answer": "camerino",
+      "distractors": [
+        "mercato",
+        "negozio",
+        "prezzo"
+      ],
+      "englishTranslation": "The black trousers are in the fitting room.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Camerino refers specifically to the fitting room in a clothing store."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Questo negozio fa uno ___ del venti percento.",
+      "answer": "sconto",
+      "distractors": [
+        "taglia",
+        "camerino",
+        "maglione"
+      ],
+      "englishTranslation": "This store offers a twenty percent discount.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Sconto is the Italian word for discount."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "cercare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un vestito nuovo per la festa.",
+      "conjugatedAnswer": "cerco",
+      "distractors": [
+        "cerchi",
+        "cerca",
+        "cerchiamo"
+      ],
+      "englishTranslation": "I am looking for a new dress for the party.",
+      "explanationEnglish": "The first-person singular (io) of cercare adds an 'h' orthographically, yielding cerco."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "portare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu che taglia ___ di scarpe?",
+      "conjugatedAnswer": "porti",
+      "distractors": [
+        "porto",
+        "porta",
+        "portiamo"
+      ],
+      "englishTranslation": "What shoe size do you wear?",
+      "explanationEnglish": "The second-person singular (tu) ending for regular -are verbs is -i."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Quanto ___ pagare per questa giacca?",
+      "conjugatedAnswer": "vuole",
+      "distractors": [
+        "voglio",
+        "vuoi",
+        "vogliamo"
+      ],
+      "englishTranslation": "How much would you (formal) like to pay for this jacket?",
+      "explanationEnglish": "The formal third-person singular (Lei) form of volere is vuole."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "provare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi vogliamo ___ questi pantaloni.",
+      "conjugatedAnswer": "provare",
+      "distractors": [
+        "proviamo",
+        "provano",
+        "prove"
+      ],
+      "englishTranslation": "We want to try on these trousers.",
+      "explanationEnglish": "After the modal verb volere, the main verb remains in the infinitive form (provare)."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I am looking for a blue sweater.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Cerco un maglione blu.",
+      "acceptableVariants": [
+        "Sto cercando un maglione blu"
+      ],
+      "keyGrammarPoint": "Using cercare with an invariant color adjective."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "What size do you wear?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Che taglia porti?",
+      "acceptableVariants": [
+        "Che taglia Lei porta?"
+      ],
+      "keyGrammarPoint": "Collocation of portare with taglia."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Where are the fitting rooms?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Dove sono i camerini?",
+      "acceptableVariants": [
+        "Mi scusi, dove sono i camerini?"
+      ],
+      "keyGrammarPoint": "Plural noun and plural copula verb sono."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are at a clothing store in Italy. Write a short message or statement explaining that you are looking for a red shirt, you need size M, and you want to know where the fitting rooms are.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "cercare + clothing item",
+      "color agreement",
+      "asking for size and fitting rooms"
+    ],
+    "modelResponseItalian": "Buongiorno! Cerco una camicia rossa in taglia M. Dove sono i camerini? Vorrei provarla.",
+    "modelResponseEnglish": "Good morning! I am looking for a red shirt in size M. Where are the fitting rooms? I would like to try it on."
+  }
+}

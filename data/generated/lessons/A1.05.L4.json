@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "lessonId": "A1.05.L4",
+    "moduleId": "A1.05",
+    "cefrLevel": "A1",
+    "orderIndex": 4,
+    "title": "Conversation: Talking About Your Family and Relatives",
+    "objective": "Practice real-world conversation skills for describing family members, using appropriate possessives, adjective agreement, and natural spoken fillers.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "adjective_agreement",
+      "possessives",
+      "family_articles"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Natural Conversational Flow and Family Talk",
+    "conciseRule": "When speaking casually in Italian, remember to omit the definite article before singular, unmodified family members like 'mio padre' or 'tua sorella'. Adjectives must match the gender and number of the noun they describe (-o/-a/-i/-e). Use natural conversational fillers like 'ma sai', 'cioè', and 'veramente' to sound like a native speaker.",
+    "patternFormula": "[Fillers / Discourse Markers] + [Possessive without article] + [Family Noun] + [Adjective]",
+    "patternTable": [
+      {
+        "cue": "Expressing surprise or transition",
+        "form": "Ma sai che...",
+        "example": "Ma sai che tua sorella è molto simpatica?"
+      },
+      {
+        "cue": "Clarifying or reformulating",
+        "form": "Cioè...",
+        "example": "Cioè, mio fratello lavora a Roma."
+      },
+      {
+        "cue": "Singular family member",
+        "form": "mio / tuo / suo + noun (no article)",
+        "example": "Mio padre è alto."
+      },
+      {
+        "cue": "Plural family member",
+        "form": "i miei / i tuoi / i suoi + plural noun (with article)",
+        "example": "I miei genitori sono simpatici."
+      }
+    ],
+    "commonTraps": [
+      "Adding an article before singular family members (e.g., saying 'il mio padre' instead of 'mio padre').",
+      "Forgetting to change the adjective ending for feminine plural nouns (e.g., saying 'le sorelle alto' instead of 'le sorelle alte')."
+    ],
+    "examples": [
+      {
+        "italian": "Mio fratello Marco è molto alto e simpatico.",
+        "english": "My brother Marco is very tall and nice.",
+        "highlight": "Mio fratello"
+      },
+      {
+        "italian": "Sai, mia madre ha i capelli castani.",
+        "english": "You know, my mother has brown hair.",
+        "highlight": "mia madre"
+      },
+      {
+        "italian": "I miei genitori abitano a Milano.",
+        "english": "My parents live in Milan.",
+        "highlight": "I miei genitori"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "ma sai",
+      "italian": "ma sai",
+      "english": "you know / guess what",
+      "partOfSpeech": "phrase",
+      "usageNote": "Used to introduce a new topic or share interesting information casually.",
+      "exampleItalian": "Ma sai che tua figlia è bravissima?",
+      "exampleEnglish": "You know that your daughter is very good?"
+    },
+    {
+      "lemma": "cioè",
+      "italian": "cioè",
+      "english": "I mean / that is",
+      "partOfSpeech": "adverb",
+      "usageNote": "Extremely common filler used when explaining or clarifying a previous statement.",
+      "exampleItalian": "Mio zio è medico, cioè lavora all'ospedale.",
+      "exampleEnglish": "My uncle is a doctor, I mean he works at the hospital."
+    },
+    {
+      "lemma": "veramente",
+      "italian": "veramente",
+      "english": "really / truly",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed before adjectives or verbs to emphasize truth or intensity.",
+      "exampleItalian": "I tuoi nipoti sono veramente vivaci!",
+      "exampleEnglish": "Your grandchildren are really lively!"
+    },
+    {
+      "lemma": "magari",
+      "italian": "magari",
+      "english": "maybe / I wish / if only",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used in conversation to express strong desire or a tentative possibility.",
+      "exampleItalian": "Magari avessi una sorella maggiore!",
+      "exampleEnglish": "I wish I had an older sister!"
+    },
+    {
+      "lemma": "secondo me",
+      "italian": "secondo me",
+      "english": "in my opinion",
+      "partOfSpeech": "phrase",
+      "usageNote": "Standard phrase to introduce personal opinions in dialogue.",
+      "exampleItalian": "Secondo me, tuo cugino assomiglia a te.",
+      "exampleEnglish": "In my opinion, your cousin looks like you."
+    },
+    {
+      "lemma": "allora",
+      "italian": "allora",
+      "english": "so / then",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used to open conversations, ask follow-up questions, or conclude.",
+      "exampleItalian": "Allora, mi racconti della tua famiglia?",
+      "exampleEnglish": "So, will you tell me about your family?"
+    }
+  ],
+  "dialogue": {
+    "setting": "Two colleagues chatting during a coffee break about their respective families.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Luca",
+        "italian": "Allora, Anna, come sta la tua famiglia?",
+        "english": "So, Anna, how is your family?",
+        "note": "Use 'allora' to kick off a casual conversation.",
+        "keyTokens": [
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "so",
+            "grammarNote": "Common conversational opener."
+          },
+          {
+            "surface": "famiglia",
+            "lemma": "famiglia",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "family",
+            "grammarNote": "Singular feminine noun."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Tutti bene, grazie! Ma sai che mio fratello si è trasferito?",
+        "english": "Everyone is well, thanks! But you know that my brother has moved?",
+        "note": "Notice 'mio fratello' has no definite article.",
+        "keyTokens": [
+          {
+            "surface": "Ma sai",
+            "lemma": "ma sai",
+            "partOfSpeech": "phrase",
+            "contextualMeaning": "you know",
+            "grammarNote": "Conversational prompt to share news."
+          },
+          {
+            "surface": "mio fratello",
+            "lemma": "fratello",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "my brother",
+            "grammarNote": "Singular family member omits the article."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Ah davvero? Cioè, a Roma o all'estero?",
+        "english": "Oh really? I mean, in Rome or abroad?",
+        "note": "Cioè is used here to ask for clarification.",
+        "keyTokens": [
+          {
+            "surface": "davvero",
+            "lemma": "davvero",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "really",
+            "grammarNote": "Expresses genuine surprise."
+          },
+          {
+            "surface": "Cioè",
+            "lemma": "cioè",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "I mean",
+            "grammarNote": "Used to prompt specific details."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "A Londra! Secondo me, lui è molto coraggioso.",
+        "english": "In London! In my opinion, he is very brave.",
+        "note": "Adjective agreement: coraggioso matches singular masculine 'lui'.",
+        "keyTokens": [
+          {
+            "surface": "Secondo me",
+            "lemma": "secondo me",
+            "partOfSpeech": "phrase",
+            "contextualMeaning": "in my opinion",
+            "grammarNote": "Introduces a personal assessment."
+          },
+          {
+            "surface": "coraggioso",
+            "lemma": "coraggioso",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "brave",
+            "grammarNote": "Masculine singular adjective."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Veramente! E tua sorella invece? Vive ancora a Firenze?",
+        "english": "Truly! And your sister instead? Does she still live in Florence?",
+        "note": "Invece indicates a shift to another topic/person.",
+        "keyTokens": [
+          {
+            "surface": "Veramente",
+            "lemma": "veramente",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "truly",
+            "grammarNote": "Strong agreement marker."
+          },
+          {
+            "surface": "tua sorella",
+            "lemma": "sorella",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "your sister",
+            "grammarNote": "Singular family member without article."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Sì, e le sue figlie sono diventate grandissime!",
+        "english": "Yes, and her daughters have grown huge!",
+        "note": "Plural possessive 'le sue' requires the article.",
+        "keyTokens": [
+          {
+            "surface": "le sue figlie",
+            "lemma": "figlia",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "her daughters",
+            "grammarNote": "Plural possessive takes the definite article."
+          },
+          {
+            "surface": "grandissime",
+            "lemma": "grande",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "very big",
+            "grammarNote": "Absolute superlative feminine plural form."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ che tuo marito lavora nel centro di Milano?",
+      "answer": "Ma sai",
+      "distractors": [
+        "Per favore",
+        "Buon giorno",
+        "A presto"
+      ],
+      "englishTranslation": "You know that your husband works in the center of Milan?",
+      "grammarTag": "conversational_fillers",
+      "explanationEnglish": "'Ma sai' is the natural conversational filler to ask if someone knows a piece of news."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "___ padre è un uomo molto tranquillo e gentile.",
+      "answer": "Mio",
+      "distractors": [
+        "Il mio",
+        "Un mio",
+        "Lo mio"
+      ],
+      "englishTranslation": "My father is a very calm and kind man.",
+      "grammarTag": "family_articles",
+      "explanationEnglish": "Singular, unmodified family members in Italian drop the definite article before the possessive."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___ me, i tuoi figli sono molto educati.",
+      "answer": "Secondo",
+      "distractors": [
+        "Intorno",
+        "Tramite",
+        "Durante"
+      ],
+      "englishTranslation": "In my opinion, your children are very polite.",
+      "grammarTag": "pragmatic_phrases",
+      "explanationEnglish": "'Secondo me' is the standard Italian expression for 'in my opinion'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "I miei genitori sono simpatici, ___, sono sempre allegri.",
+      "answer": "cioè",
+      "distractors": [
+        "ma",
+        "mentre",
+        "anche"
+      ],
+      "englishTranslation": "My parents are nice, I mean, they are always cheerful.",
+      "grammarTag": "conversational_fillers",
+      "explanationEnglish": "'Cioè' is used to rephrase or explain a previous statement."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ molto simile a tua madre.",
+      "conjugatedAnswer": "sei",
+      "distractors": [
+        "è",
+        "sono",
+        "siete"
+      ],
+      "englishTranslation": "You are very similar to your mother.",
+      "explanationEnglish": "The second-person singular (tu) of 'essere' is 'sei'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Mia sorella ___ i capelli castani e lunghi.",
+      "conjugatedAnswer": "ha",
+      "distractors": [
+        "ho",
+        "hanno",
+        "avete"
+      ],
+      "englishTranslation": "My sister has brown, long hair.",
+      "explanationEnglish": "Third-person singular for 'mia sorella' uses 'ha'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "lavorare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei genitori ___ a Roma.",
+      "conjugatedAnswer": "lavorano",
+      "distractors": [
+        "lavora",
+        "lavoriamo",
+        "lavorate"
+      ],
+      "englishTranslation": "My parents work in Rome.",
+      "explanationEnglish": "Plural subject 'i miei genitori' requires the third-person plural ending '-ano'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "chiamarsi",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ Marco e mio fratello si chiama Luca.",
+      "conjugatedAnswer": "mi chiamo",
+      "distractors": [
+        "ti chiami",
+        "si chiama",
+        "ci chiamiamo"
+      ],
+      "englishTranslation": "I am called Marco and my brother is called Luca.",
+      "explanationEnglish": "First-person singular reflexive verb uses 'mi chiamo'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "You know that my sister is very tall?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Ma sai che mia sorella è molto alta?",
+      "acceptableVariants": [
+        "Sai che mia sorella è altissima?"
+      ],
+      "keyGrammarPoint": "Possessive without article for singular family member + feminine adjective agreement (-a)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "In my opinion, your cousin is really nice.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Secondo me, tuo cugino è veramente simpatico.",
+      "acceptableVariants": [
+        "Per me tuo cugino è davvero simpatico."
+      ],
+      "keyGrammarPoint": "Using 'secondo me' and masculine singular agreement (-o)."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "So, how are your parents?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Allora, come stanno i tuoi genitori?",
+      "acceptableVariants": [
+        "Quindi come stanno i tuoi genitori?"
+      ],
+      "keyGrammarPoint": "Using conversational filler 'allora' and plural possessive article 'i tuoi'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are talking to a new friend at a social gathering. Introduce two members of your family (e.g., a sibling and a parent), describing their appearance or personality using the correct adjectives and possessives without articles.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Singular family possessives without articles (mio/mia)",
+      "Adjective gender and number agreement (-o/-a/-i/-e)",
+      "Conversational openers and fillers (allora, secondo me, cioè)"
+    ],
+    "modelResponseItalian": "Allora, ti parlo della mia famiglia! Secondo me, mio fratello è molto simpatico e ha i capelli scuri. Invece, mia madre è una persona tranquilla e gentile. Vivono tutti e due a Torino.",
+    "modelResponseEnglish": "So, I'll tell you about my family! In my opinion, my brother is very nice and has dark hair. Instead, my mother is a calm and kind person. They both live in Turin."
+  }
+}

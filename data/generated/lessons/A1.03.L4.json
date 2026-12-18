@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "lessonId": "A1.03.L4",
+    "moduleId": "A1.03",
+    "cefrLevel": "A1",
+    "orderIndex": 4,
+    "title": "Conversation: Booking an Appointment and Asking for Time",
+    "objective": "Practice real-world spoken interactions for scheduling, asking the time, and using natural Italian conversational fillers and pragmatic markers.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "numbers",
+      "telling_time",
+      "prepositions_a_in_di"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Conversational Pragmatics and Spoken Turn-Taking",
+    "conciseRule": "When speaking Italian in daily life, conversations rely heavily on polite introductory markers, softeners like 'allora' or 'sì, certo', and precise time prepositions. Using exact structures rather than literal English translations makes your Italian sound significantly more natural.",
+    "patternFormula": "Filler / Softener + Core Request (e.g., 'Scusi, a che ora...') + Polite Closing ('Grazie!').",
+    "patternTable": [
+      {
+        "cue": "Getting attention politely",
+        "form": "Scusi / Mi scusi",
+        "example": "Scusi, a che ora apre il negozio?"
+      },
+      {
+        "cue": "Conversational pause / filler",
+        "form": "Allora / Dunque",
+        "example": "Allora, ci vediamo alle dieci."
+      },
+      {
+        "cue": "Affirming with enthusiasm",
+        "form": "Sì, certo / Perfetto",
+        "example": "Perfetto, a domani!"
+      },
+      {
+        "cue": "Expressing time of an event",
+        "form": "Alle + [ora]",
+        "example": "Ci incontriamo alle tre e mezza."
+      },
+      {
+        "cue": "Expressing months or years",
+        "form": "A + [mese] / In + [anno]",
+        "example": "Arrivo a marzo in Italia."
+      }
+    ],
+    "commonTraps": [
+      "Translating 'at what time' literally as 'a che tempo' instead of the correct Italian expression 'a che ora'.",
+      "Omitting the mandatory feminine article 'le' when stating hours past one o'clock (e.g., saying 'sono tre' instead of 'sono le tre').",
+      "Forgetting to use 'alle' for exact clock times, confusing it with 'a' used for cities."
+    ],
+    "examples": [
+      {
+        "italian": "Scusi, a che ora apre l'ufficio domani?",
+        "english": "Excuse me, what time does the office open tomorrow?",
+        "highlight": "a che ora"
+      },
+      {
+        "italian": "Allora, ci vediamo martedì alle quattro.",
+        "english": "So, we'll see each other Tuesday at four.",
+        "highlight": "Allora"
+      },
+      {
+        "italian": "Perfetto, grazie mille per l'aiuto.",
+        "english": "Perfect, thank you very much for the help.",
+        "highlight": "Perfetto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "allora",
+      "italian": "allora",
+      "english": "so / well (conversation filler)",
+      "partOfSpeech": "adverb",
+      "usageNote": "Extremely common at the beginning of sentences to transition topics or start a reply.",
+      "exampleItalian": "Allora, andiamo?",
+      "exampleEnglish": "So, shall we go?"
+    },
+    {
+      "lemma": "scusi",
+      "italian": "scusi",
+      "english": "excuse me (formal)",
+      "partOfSpeech": "verb",
+      "usageNote": "Used to get the attention of strangers, service staff, or in formal settings.",
+      "exampleItalian": "Scusi, che ore sono?",
+      "exampleEnglish": "Excuse me, what time is it?"
+    },
+    {
+      "lemma": "perfetto",
+      "italian": "perfetto",
+      "english": "perfect",
+      "partOfSpeech": "adjective",
+      "usageNote": "Used frequently to confirm plans or agree on a time.",
+      "exampleItalian": "Perfetto, a lunedì!",
+      "exampleEnglish": "Perfect, see you Monday!"
+    },
+    {
+      "lemma": "appuntamento",
+      "italian": "l'appuntamento",
+      "english": "appointment",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Takes the preposition 'per' or 'con' depending on context.",
+      "exampleItalian": "Ho un appuntamento alle dieci.",
+      "exampleEnglish": "I have an appointment at ten."
+    },
+    {
+      "lemma": "orario",
+      "italian": "l'orario",
+      "english": "schedule / timetable / hours",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Refers to opening hours of businesses or transport schedules.",
+      "exampleItalian": "Qual è l'orario di apertura?",
+      "exampleEnglish": "What are the opening hours?"
+    },
+    {
+      "lemma": "domani",
+      "italian": "domani",
+      "english": "tomorrow",
+      "partOfSpeech": "adverb",
+      "usageNote": "Often paired with expressions like 'a domani' (see you tomorrow).",
+      "exampleItalian": "Ci vediamo domani.",
+      "exampleEnglish": "We'll see each other tomorrow."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco enters a local dental clinic to schedule an appointment with the receptionist, Giulia.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno! Scusi, vorrei prendere un appuntamento.",
+        "english": "Good morning! Excuse me, I would like to book an appointment.",
+        "note": "Using 'vorrei' (I would like) is a polite way to make a request in Italian.",
+        "keyTokens": [
+          {
+            "surface": "Scusi",
+            "lemma": "scusare",
+            "partOfSpeech": "verb (formal imperative)",
+            "contextualMeaning": "excuse me",
+            "grammarNote": "Formal imperative form of scusare used with strangers."
+          },
+          {
+            "surface": "appuntamento",
+            "lemma": "appuntamento",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "appointment",
+            "grammarNote": "Direct object of the verb prendere."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Buongiorno. Certo, con piacere. Quando preferisce?",
+        "english": "Good morning. Certainly, with pleasure. When do you prefer?",
+        "note": "Certo is a friendly, affirmative response.",
+        "keyTokens": [
+          {
+            "surface": "Certo",
+            "lemma": "certo",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "certainly",
+            "grammarNote": "Standard affirmative conversational filler."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Allora, per me va bene giovedì mattina.",
+        "english": "Well, Thursday morning works for me.",
+        "note": "'Va bene' is the universal Italian phrase for 'that's fine / works for me'.",
+        "keyTokens": [
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "well / so",
+            "grammarNote": "Used here as a soft conversational opener."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Vediamo... Giovedì abbiamo libero alle dieci e mezza.",
+        "english": "Let's see... Thursday we are free at ten thirty.",
+        "note": "Notice 'alle dieci e mezza' combining the preposition 'a' and article 'le'.",
+        "keyTokens": [
+          {
+            "surface": "libero",
+            "lemma": "libero",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "free / available",
+            "grammarNote": "Predicate adjective agreeing with the clinic availability."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto! Alle dieci e mezza è ideale per me.",
+        "english": "Perfect! At ten thirty is ideal for me.",
+        "note": "Reiterating the time for confirmation.",
+        "keyTokens": [
+          {
+            "surface": "Perfetto",
+            "lemma": "perfetto",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "perfect",
+            "grammarNote": "Exclamatory agreement marker."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ottimo. Allora giovedì alle dieci e mezza. Ha bisogno di altro?",
+        "english": "Great. So Thursday at ten thirty. Do you need anything else?",
+        "note": "'Di altro' translates to 'else anything' in Italian structure.",
+        "keyTokens": [
+          {
+            "surface": "Ottimo",
+            "lemma": "ottimo",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "great / excellent",
+            "grammarNote": "Superlative adjective used enthusiastically."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "No, grazie mille. Arrivederci!",
+        "english": "No, thank you very much. Goodbye!",
+        "note": "Standard polite closing formula.",
+        "keyTokens": [
+          {
+            "surface": "grazie mille",
+            "lemma": "grazie mille",
+            "partOfSpeech": "expression",
+            "contextualMeaning": "thanks a lot",
+            "grammarNote": "Common intensified gratitude expression."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Di nulla, buona giornata!",
+        "english": "You're welcome, have a good day!",
+        "note": "'Di nulla' is a standard polite reply to 'grazie'.",
+        "keyTokens": [
+          {
+            "surface": "buona giornata",
+            "lemma": "buona giornata",
+            "partOfSpeech": "expression",
+            "contextualMeaning": "have a good day",
+            "grammarNote": "Used specifically for daytime farewells."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___, a che ora parte il treno per Milano?",
+      "answer": "Scusi",
+      "distractors": [
+        "Prego",
+        "Grazie",
+        "Buonanotte"
+      ],
+      "englishTranslation": "Excuse me, what time does the train for Milan leave?",
+      "grammarTag": "pragmatics",
+      "explanationEnglish": "'Scusi' is the correct polite formal expression to get someone's attention before asking a question."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "___, ci vediamo domani mattina alle nove.",
+      "answer": "Allora",
+      "distractors": [
+        "Perché",
+        "Dove",
+        "Mentre"
+      ],
+      "englishTranslation": "So, we'll see each other tomorrow morning at nine.",
+      "grammarTag": "conversational_fillers",
+      "explanationEnglish": "'Allora' is used as a conversational filler to summarize and conclude plans."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "L'appuntamento è fissato ___ martedì alle quindici.",
+      "answer": "per",
+      "distractors": [
+        "in",
+        "su",
+        "tra"
+      ],
+      "englishTranslation": "The appointment is scheduled for Tuesday at three PM.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "'Per' is used to designate a scheduled time or appointment for a specific day."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "— Ti va bene alle otto? — ___, a domani!",
+      "answer": "Perfetto",
+      "distractors": [
+        "Dispiace",
+        "Forse",
+        "Mai"
+      ],
+      "englishTranslation": "— Does eight o'clock work for you? — Perfect, see you tomorrow!",
+      "grammarTag": "pragmatics",
+      "explanationEnglish": "'Perfetto' is the natural enthusiastic response to confirm an agreed time."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "aprire",
+      "tense": "presente indicativo",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "A che ora ___ la farmacia?",
+      "conjugatedAnswer": "apre",
+      "distractors": [
+        "aprono",
+        "apriamo",
+        "apri"
+      ],
+      "englishTranslation": "What time does the pharmacy open?",
+      "explanationEnglish": "The subject 'la farmacia' is singular third-person (lei), taking the regular -ire verb ending 'apre'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Scusi, io ___ prenotare un tavolo per due.",
+      "conjugatedAnswer": "vorrei",
+      "distractors": [
+        "voglio",
+        "vuole",
+        "vogliamo"
+      ],
+      "englishTranslation": "Excuse me, I would like to book a table for two.",
+      "explanationEnglish": "'Vorrei' (conditional of volere) is the polite modal form used for requests in service interactions."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "A che ora ___ disponibili domani?",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "è",
+        "siamo",
+        "siete"
+      ],
+      "englishTranslation": "What time are you all available tomorrow?",
+      "explanationEnglish": "The plural pronoun/implied subject requires the third-person plural form 'sono'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "incontrarsi",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "___ al bar centrale alle quattro.",
+      "conjugatedAnswer": "Ci incontriamo",
+      "distractors": [
+        "Mi incontro",
+        "Si incontrano",
+        "Vi incontrate"
+      ],
+      "englishTranslation": "We'll meet at the central cafe at four.",
+      "explanationEnglish": "The first-person plural reflexive verb requires 'ci' followed by 'incontriamo'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Excuse me, what time is it?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Scusi, che ore sono?",
+      "acceptableVariants": [
+        "Mi scusi, che ora è?"
+      ],
+      "keyGrammarPoint": "Asking time politely using 'scusi' and 'che ore sono'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "So, we'll see each other on Friday at ten.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Allora, ci vediamo venerdì alle dieci.",
+      "acceptableVariants": [
+        "Dunque, ci incontriamo venerdì alle dieci."
+      ],
+      "keyGrammarPoint": "Using 'allora' filler, reflexive verb 'ci vediamo', and 'alle + time'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Perfect, thank you and have a good day!",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Perfetto, grazie e buona giornata!",
+      "acceptableVariants": [
+        "Ottimo, grazie mille e buona giornata!"
+      ],
+      "keyGrammarPoint": "Combining confirmation, gratitude, and daytime farewell."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are calling a reception desk to arrange a meeting. Write 4-5 sentences in Italian greeting the receptionist, asking what time they are free tomorrow, confirming an appointment at 3:30 PM, and politely closing the conversation.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Polite opening with 'Scusi' or 'Buongiorno'",
+      "Asking for time/availability using 'A che ora' or 'quando'",
+      "Specifying exact time with 'alle' (e.g., alle tre e mezza)",
+      "Polite closing with 'Grazie' and 'Buona giornata'"
+    ],
+    "modelResponseItalian": "Buongiorno! Scusi, vorrei prendere un appuntamento per domani. A che ora siete liberi? Per me va bene alle tre e mezza del pomeriggio. Perfetto, grazie mille e buona giornata!",
+    "modelResponseEnglish": "Good morning! Excuse me, I would like to book an appointment for tomorrow. What time are you free? Three thirty in the afternoon works for me. Perfect, thank you very much and have a good day!"
+  }
+}

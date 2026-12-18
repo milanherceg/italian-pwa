@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "lessonId": "A1.10.L2",
+    "moduleId": "A1.10",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Home, Weather & Seasonal Routines",
+    "objective": "Master high-frequency household vocabulary, weather expressions, and daily routine collocations in natural conversational contexts.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "reflexive_present",
+      "weather_expressions",
+      "home_prepositions"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "High-Frequency Collocations: Home and Weather",
+    "conciseRule": "In Italian, everyday actions and environmental descriptions rely on fixed collocations rather than literal translation. Reflexive verbs like alzarsi require matching reflexive pronouns (mi, ti, si), while weather phrases often use impersonal verbs (piove, nevica) or 'fa' and 'c'è'. Pay attention to prepositions of place when describing where items are located in the home.",
+    "patternFormula": "Reflexive Pronoun + Conjugated Verb | Impersonal Weather Expression | Preposition + Definite Article + Noun",
+    "patternTable": [
+      {
+        "cue": "Daily Routine (io)",
+        "form": "mi + verb (-o)",
+        "example": "Mi sveglio presto la mattina."
+      },
+      {
+        "cue": "Weather (Temperature)",
+        "form": "fa + adjective",
+        "example": "Oggi fa molto caldo."
+      },
+      {
+        "cue": "Weather (Condition)",
+        "form": "c'è + noun",
+        "example": "C'è il sole in giardino."
+      },
+      {
+        "cue": "Home Location",
+        "form": "in + room / sul + furniture",
+        "example": "Il libro è sul tavolo."
+      },
+      {
+        "cue": "Daily Routine (tu)",
+        "form": "ti + verb (-i)",
+        "example": "A che ora ti vesti?"
+      }
+    ],
+    "commonTraps": [
+      "Translating weather conditions literally using 'essere' (e.g., saying 'sono freddo' instead of 'fa freddo' when talking about the weather).",
+      "Forgetting to change the reflexive pronoun to match the subject (e.g., using 'mi vesti' instead of 'ti vesti' for 'you get dressed').",
+      "Confusing 'in' and 'a' with room names; rooms inside the house take 'in' (in cucina, in camera da letto)."
+    ],
+    "examples": [
+      {
+        "italian": "Tutti i giorni mi alzo alle sette.",
+        "english": "Every day I get up at seven o'clock.",
+        "highlight": "mi alzo"
+      },
+      {
+        "italian": "Nel pomeriggio fa bel tempo e c'è il sole.",
+        "english": "In the afternoon the weather is nice and it's sunny.",
+        "highlight": "fa bel tempo"
+      },
+      {
+        "italian": "I vestiti sono nell'armadio in camera da letto.",
+        "english": "The clothes are in the wardrobe in the bedroom.",
+        "highlight": "nell'armadio"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "alzarsi",
+      "italian": "alzarsi",
+      "english": "to get up",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "A core reflexive verb used for morning routines; drops final 'e' before adding reflexive pronouns.",
+      "exampleItalian": "La mattina mi alzo sempre alle sette.",
+      "exampleEnglish": "In the morning I always get up at seven."
+    },
+    {
+      "lemma": "armadio",
+      "italian": "l'armadio",
+      "english": "wardrobe / closet",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Takes the masculine article 'l'' before the vowel, combining to form 'nell'armadio'.",
+      "exampleItalian": "Metto i cappotti nell'armadio.",
+      "exampleEnglish": "I put the coats in the wardrobe."
+    },
+    {
+      "lemma": "cucina",
+      "italian": "la cucina",
+      "english": "kitchen",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Used with the preposition 'in' (in cucina) to indicate location within the home.",
+      "exampleItalian": "Prepariamo la cena in cucina.",
+      "exampleEnglish": "We prepare dinner in the kitchen."
+    },
+    {
+      "lemma": "tempo",
+      "italian": "il tempo",
+      "english": "weather / time",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used in weather collocations such as 'fa bel tempo' (the weather is nice).",
+      "exampleItalian": "Oggi il tempo è magnifico.",
+      "exampleEnglish": "Today the weather is magnificent."
+    },
+    {
+      "lemma": "piovere",
+      "italian": "piovere",
+      "english": "to rain",
+      "partOfSpeech": "impersonal verb",
+      "usageNote": "Typically used only in the third-person singular ('piove') when describing weather.",
+      "exampleItalian": "Prendi l'ombrello perché piove.",
+      "exampleEnglish": "Take the umbrella because it's raining."
+    },
+    {
+      "lemma": "divano",
+      "italian": "il divano",
+      "english": "sofa / couch",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Combines with preposition 'su' to form 'sul divano' (on the sofa).",
+      "exampleItalian": "Il gatto dorme sul divano.",
+      "exampleEnglish": "The cat is sleeping on the sofa."
+    },
+    {
+      "lemma": "cappotto",
+      "italian": "il cappotto",
+      "english": "coat",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Essential seasonal clothing vocabulary for cold weather.",
+      "exampleItalian": "Fa freddo, indosso il cappotto pesante.",
+      "exampleEnglish": "It's cold, I'm wearing the heavy coat."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia are discussing their morning routine and checking the weather before stepping out.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Giulia",
+        "italian": "Buongiorno Marco! A che ora ti sei svegliato stamattina?",
+        "english": "Good morning Marco! What time did you wake up this morning?",
+        "note": "Uses the informal 'ti' for a close friend or family member.",
+        "keyTokens": [
+          {
+            "surface": "ti sei svegliato",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "verb (reflexive past)",
+            "contextualMeaning": "you woke up",
+            "grammarNote": "Reflexive verb in the past tense taking 'essere' as auxiliary."
+          },
+          {
+            "surface": "stamattina",
+            "lemma": "stamattina",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "this morning",
+            "grammarNote": "Common time adverb formed from 'questa + mattina'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Mi sono alzato presto, verso le sei e mezza.",
+        "english": "I got up early, around half past six.",
+        "note": "Standard response using the first-person reflexive past.",
+        "keyTokens": [
+          {
+            "surface": "Mi sono alzato",
+            "lemma": "alzarsi",
+            "partOfSpeech": "verb (reflexive past)",
+            "contextualMeaning": "I got up",
+            "grammarNote": "Reflexive structure requiring 'mi' and past participle 'alzato'."
+          },
+          {
+            "surface": "presto",
+            "lemma": "presto",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "early",
+            "grammarNote": "Adverb of time; antonym of 'tardi' (late)."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Com'è il tempo fuori? Guarda dalla finestra della cucina.",
+        "english": "What's the weather like outside? Look out the kitchen window.",
+        "note": "Combining weather inquiry with a home vocabulary location.",
+        "keyTokens": [
+          {
+            "surface": "Com'è",
+            "lemma": "come essere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "how is / what is like",
+            "grammarNote": " contraction of 'come è'."
+          },
+          {
+            "surface": "cucina",
+            "lemma": "cucina",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "kitchen",
+            "grammarNote": "Room noun preceded by 'della' (of the)."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Brutto tempo. Piove forte e fa freddo.",
+        "english": "Bad weather. It's raining hard and it's cold.",
+        "note": "Impersonal verbs used to describe weather conditions.",
+        "keyTokens": [
+          {
+            "surface": "Piove",
+            "lemma": "piovere",
+            "partOfSpeech": "verb (impersonal)",
+            "contextualMeaning": "it is raining",
+            "grammarNote": "3rd person singular present of piovere."
+          },
+          {
+            "surface": "fa freddo",
+            "lemma": "fare freddo",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "it is cold",
+            "grammarNote": "Idiomatic weather expression using 'fare'."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Allora dobbiamo indossare il cappotto pesante.",
+        "english": "Then we need to wear the heavy coat.",
+        "note": "Modal verb 'dovere' followed by an infinitive.",
+        "keyTokens": [
+          {
+            "surface": "dobbiamo",
+            "lemma": "dovere",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "we must / have to",
+            "grammarNote": "Modal verb expressing necessity."
+          },
+          {
+            "surface": "cappotto",
+            "lemma": "cappotto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "coat",
+            "grammarNote": "Direct object of the verb indossare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, i cappotti sono nell'armadio all'ingresso.",
+        "english": "Yes, the coats are in the wardrobe in the hallway.",
+        "note": "Prepositional contraction 'nell'' for location inside an object.",
+        "keyTokens": [
+          {
+            "surface": "armadio",
+            "lemma": "armadio",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "wardrobe",
+            "grammarNote": "Combines with 'in' + 'il' to form 'nell''."
+          },
+          {
+            "surface": "ingresso",
+            "lemma": "ingresso",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "hallway / entrance",
+            "grammarNote": "Preceded by 'all'' (a + lo)."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "La mattina ___ presto per andare al lavoro.",
+      "answer": "mi alzo",
+      "distractors": [
+        "ti alzo",
+        "si alza",
+        "mi alzi"
+      ],
+      "englishTranslation": "In the morning I get up early to go to work.",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "The subject 'io' requires the first-person singular reflexive pronoun 'mi' and verb form 'alzo'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Oggi fa molto freddo e fuori ___.",
+      "answer": "piove",
+      "distractors": [
+        "piovono",
+        "piovere",
+        "piovevo"
+      ],
+      "englishTranslation": "Today it is very cold and it is raining outside.",
+      "grammarTag": "weather_expressions",
+      "explanationEnglish": "Impersonal weather actions take the third-person singular present form 'piove'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "I vestiti puliti sono dentro ___ in camera da letto.",
+      "answer": "l'armadio",
+      "distractors": [
+        "il divano",
+        "la cucina",
+        "la finestra"
+      ],
+      "englishTranslation": "The clean clothes are inside the wardrobe in the bedroom.",
+      "grammarTag": "home_prepositions",
+      "explanationEnglish": "Clothes are typically stored inside 'l'armadio' (the wardrobe)."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Nel pomeriggio c'è il sole e fa bel ___.",
+      "answer": "tempo",
+      "distractors": [
+        "freddo",
+        "pioggia",
+        "stagione"
+      ],
+      "englishTranslation": "In the afternoon it is sunny and the weather is nice.",
+      "grammarTag": "weather_expressions",
+      "explanationEnglish": "The standard collocation for nice weather is 'fare bel tempo'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "alzarsi",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Tutti i giorni ___ alle sette in punto.",
+      "conjugatedAnswer": "mi alzo",
+      "distractors": [
+        "ti alzi",
+        "si alza",
+        "ci alziamo"
+      ],
+      "englishTranslation": "Every day I get up at seven o'clock sharp.",
+      "explanationEnglish": "The subject 'io' pairs with the reflexive pronoun 'mi' and the 1st person singular ending '-o'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "vestirsi",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "A che ora ___ prima di uscire di casa?",
+      "conjugatedAnswer": "ti vesti",
+      "distractors": [
+        "mi vesto",
+        "si veste",
+        "vi vestite"
+      ],
+      "englishTranslation": "What time do you get dressed before leaving the house?",
+      "explanationEnglish": "The subject 'tu' requires the reflexive pronoun 'ti' and the 2nd person singular ending '-i'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "piovere",
+      "tense": "presente indicativo",
+      "person": "lui/lei (impersonal)",
+      "contextSentenceWithBlank": "Prendi l'ombrello perché adesso ___ forte.",
+      "conjugatedAnswer": "piove",
+      "distractors": [
+        "piovono",
+        "piovevo",
+        "piovuto"
+      ],
+      "englishTranslation": "Take the umbrella because it is raining hard now.",
+      "explanationEnglish": "Impersonal verbs like 'piovere' only take the 3rd person singular form in the present tense."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "fare",
+      "tense": "presente indicativo",
+      "person": "impersonal (weather)",
+      "contextSentenceWithBlank": "D'inverno in montagna ___ sempre molto freddo.",
+      "conjugatedAnswer": "fa",
+      "distractors": [
+        "fanno",
+        "faccio",
+        "fate"
+      ],
+      "englishTranslation": "In winter in the mountains it is always very cold.",
+      "explanationEnglish": "Weather conditions use the impersonal 3rd person singular 'fa' (from fare)."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "In the morning I get up early.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La mattina mi alzo presto.",
+      "acceptableVariants": [
+        "Mi alzo presto la mattina."
+      ],
+      "keyGrammarPoint": "Reflexive verb 'alzarsi' in the 1st person singular."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Today the weather is nice and it's sunny.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Oggi fa bel tempo e c'è il sole.",
+      "acceptableVariants": [
+        "C'è il sole e fa bel tempo oggi."
+      ],
+      "keyGrammarPoint": "Impersonal weather collocations 'fa bel tempo' and 'c'è il sole'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "The coats are in the wardrobe.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "I cappotti sono nell'armadio.",
+      "acceptableVariants": [
+        "I cappotti si trovano nell'armadio."
+      ],
+      "keyGrammarPoint": "Prepositional contraction 'in + il' resulting in 'nell''."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short paragraph in Italian describing your typical morning routine and the current weather outside your home. Mention what you wear and where items are stored.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Reflexive verbs in the present tense (e.g., mi alzo, mi vesto)",
+      "Weather expressions (e.g., fa freddo, piove, c'è il sole)",
+      "Home vocabulary and prepositions (e.g., in cucina, nell'armadio, sul divano)"
+    ],
+    "modelResponseItalian": "La mattina mi alzo presto alle sette. Fuori fa freddo e c'è il sole in giardino. Prendo il mio cappotto pesante che è nell'armadio in camera da letto. Poi vado in cucina per fare colazione.",
+    "modelResponseEnglish": "In the morning I get up early at seven. Outside it is cold and it's sunny in the garden. I take my heavy coat which is in the wardrobe in the bedroom. Then I go into the kitchen to have breakfast."
+  }
+}

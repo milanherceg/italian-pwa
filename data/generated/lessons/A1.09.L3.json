@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "lessonId": "A1.09.L3",
+    "moduleId": "A1.09",
+    "cefrLevel": "A1",
+    "orderIndex": 3,
+    "title": "Practice: Modal Verbs and Everyday Planning",
+    "objective": "Consolidate the use of Italian modal verbs (potere, volere, dovere, sapere) combined with infinitives to express abilities, obligations, and plans.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "modal_verbs",
+      "potere_volere_dovere",
+      "sapere_vs_potere"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Mastering Italian Modal Verbs and Infinitive Complements",
+    "conciseRule": "Modal verbs (potere, volere, dovere, sapere) are followed directly by an infinitive without any prepositions. Use 'potere' for permission/possibility, 'volere' for desire, 'dovere' for obligation, and 'sapere' for learned skills or knowing a fact.",
+    "patternFormula": "Modal Verb (conjugated) + Infinitive Verb",
+    "patternTable": [
+      {
+        "cue": "io / volere",
+        "form": "voglio",
+        "example": "Voglio studiare italiano."
+      },
+      {
+        "cue": "tu / potere",
+        "form": "puoi",
+        "example": "Puoi venire stasera?"
+      },
+      {
+        "cue": "lui/lei / dovere",
+        "form": "deve",
+        "example": "Marco deve lavorare tardi."
+      },
+      {
+        "cue": "noi / sapere",
+        "form": "sappiamo",
+        "example": "Sappiamo nuotare bene."
+      }
+    ],
+    "commonTraps": [
+      "Do not insert 'a' or 'di' between the modal verb and the following infinitive (e.g., say 'voglio mangiare', NOT 'voglio a mangiare').",
+      "Do not confuse 'sapere' (learned skill + infinitive) with 'potere' (physical capability or permission)."
+    ],
+    "examples": [
+      {
+        "italian": "Non posso uscire perché devo finire un progetto.",
+        "english": "I cannot go out because I have to finish a project.",
+        "highlight": "posso uscire"
+      },
+      {
+        "italian": "Vuoi venire al cinema con noi domani?",
+        "english": "Do you want to come to the cinema with us tomorrow?",
+        "highlight": "Vuoi venire"
+      },
+      {
+        "italian": "Sai parlare lo spagnolo?",
+        "english": "Do you know how to speak Spanish?",
+        "highlight": "Sai parlare"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "impegno",
+      "italian": "l'impegno",
+      "english": "commitment / appointment",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used frequently to talk about scheduled obligations or conflicts.",
+      "exampleItalian": "Mi dispiace, ho già un impegno.",
+      "exampleEnglish": "I'm sorry, I already have a commitment."
+    },
+    {
+      "lemma": "libero",
+      "italian": "libero",
+      "english": "free / available",
+      "partOfSpeech": "adjective",
+      "usageNote": "Agrees in gender and number (libera, liberi, libere).",
+      "exampleItalian": "Sei libero sabato prossimo?",
+      "exampleEnglish": "Are you free next Saturday?"
+    },
+    {
+      "lemma": "magari",
+      "italian": "magari",
+      "english": "maybe / I wish / if only",
+      "partOfSpeech": "adverb",
+      "usageNote": "Expresses enthusiastic agreement or strong desire in conversational contexts.",
+      "exampleItalian": "Magari! Vorrei tanto venire con voi.",
+      "exampleEnglish": "I wish! I would really love to come with you."
+    },
+    {
+      "lemma": "purtroppo",
+      "italian": "purtroppo",
+      "english": "unfortunately",
+      "partOfSpeech": "adverb",
+      "usageNote": "Common sentence starter for delivering bad news or declining invitations.",
+      "exampleItalian": "Purtroppo non posso accettare.",
+      "exampleEnglish": "Unfortunately I cannot accept."
+    },
+    {
+      "lemma": "volentieri",
+      "italian": "volentieri",
+      "english": "gladly / with pleasure",
+      "partOfSpeech": "adverb",
+      "usageNote": "The standard polite response to accept an invitation.",
+      "exampleItalian": "Accetto volentieri il tuo invito.",
+      "exampleEnglish": "I gladly accept your invitation."
+    },
+    {
+      "lemma": "disdire",
+      "italian": "disdire",
+      "english": "to cancel",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular third-conjugation verb used for plans and reservations.",
+      "exampleItalian": "Devo disdire la prenotazione.",
+      "exampleEnglish": "I have to cancel the reservation."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco calls Giulia to invite her to a weekend dinner, but she has a scheduling conflict.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Giulia! Vuoi venire a cena fuori sabato sera?",
+        "english": "Hi Giulia! Do you want to come out for dinner Saturday night?",
+        "note": "Using the modal 'vuoi' + infinitive 'venire' for a direct invitation.",
+        "keyTokens": [
+          {
+            "surface": "Vuoi venire",
+            "lemma": "volere venire",
+            "partOfSpeech": "modal + infinitive",
+            "contextualMeaning": "Do you want to come",
+            "grammarNote": "Volere conjugated in 2nd person singular followed directly by infinitive."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ciao Marco! Volentieri, ma purtroppo devo lavorare fino tardi.",
+        "english": "Hi Marco! I'd love to, but unfortunately I have to work until late.",
+        "note": "Contrasting an enthusiastic acceptance with an obligation using 'deve'.",
+        "keyTokens": [
+          {
+            "surface": "devo lavorare",
+            "lemma": "dovere lavorare",
+            "partOfSpeech": "modal + infinitive",
+            "contextualMeaning": "I have to work",
+            "grammarNote": "Dovere indicates a strict obligation."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ah, capisco. E domenica? Sei libera?",
+        "english": "Ah, I understand. And Sunday? Are you free?",
+        "note": "Shifting the schedule to find another slot.",
+        "keyTokens": [
+          {
+            "surface": "libera",
+            "lemma": "libero",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "free",
+            "grammarNote": "Feminine singular adjective agreeing with Giulia."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Sì, domenica posso! A che ora vogliamo prenotare?",
+        "english": "Yes, Sunday I can! What time do we want to book?",
+        "note": "Using 'posso' to indicate capability/availability.",
+        "keyTokens": [
+          {
+            "surface": "posso",
+            "lemma": "potere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I can",
+            "grammarNote": "Potere indicates availability here."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Per me le otto vanno benissimo. Sai guidare tu?",
+        "english": "Eight o'clock works great for me. Do you know how to drive?",
+        "note": "Introducing 'sai' to check a learned skill.",
+        "keyTokens": [
+          {
+            "surface": "Sai guidare",
+            "lemma": "sapere guidare",
+            "partOfSpeech": "modal + infinitive",
+            "contextualMeaning": "Do you know how to drive",
+            "grammarNote": "Sapere is used here for acquired abilities."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Certamente! Allora a domenica.",
+        "english": "Certainly! See you Sunday then.",
+        "note": "Closing the plan successfully.",
+        "keyTokens": [
+          {
+            "surface": "Certamente",
+            "lemma": "certamente",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "certainly",
+            "grammarNote": "Affirmative adverb used for confirmation."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Non ___ venire alla festa perché ho un impegno di lavoro.",
+      "answer": "posso",
+      "distractors": [
+        "devo",
+        "voglio",
+        "sappiamo"
+      ],
+      "englishTranslation": "I cannot come to the party because I have a work commitment.",
+      "grammarTag": "modal_verbs",
+      "explanationEnglish": "Use 'posso' (I can) to express inability due to a scheduling conflict."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Domani tu ___ studiare per l'esame di italiano.",
+      "answer": "devi",
+      "distractors": [
+        "puoi",
+        "vuoi",
+        "sai"
+      ],
+      "englishTranslation": "Tomorrow you have to study for the Italian exam.",
+      "grammarTag": "potere_volere_dovere",
+      "explanationEnglish": "Use 'devi' (you must/have to) for obligations."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Purtroppo non ___ parlare il giapponese.",
+      "answer": "sappiamo",
+      "distractors": [
+        "posso",
+        "vogliamo",
+        "devono"
+      ],
+      "englishTranslation": "Unfortunately we don't know how to speak Japanese.",
+      "grammarTag": "sapere_vs_potere",
+      "explanationEnglish": "Use 'sapere' when referring to a learned skill or knowledge of how to do something."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ragazzi, ___ ordinare una pizza?",
+      "answer": "volete",
+      "distractors": [
+        "dovete",
+        "potete",
+        "sapete"
+      ],
+      "englishTranslation": "Guys, do you want to order a pizza?",
+      "grammarTag": "modal_verbs",
+      "explanationEnglish": "Use 'volete' (you all want) to ask about preferences or desires."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Sei ___ sabato prossimo per andare al mare?",
+      "answer": "libero",
+      "distractors": [
+        "impegno",
+        "purtroppo",
+        "volentieri"
+      ],
+      "englishTranslation": "Are you free next Saturday to go to the beach?",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "'Libero' is the correct adjective to ask if someone is available."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "potere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Scusa ma stasera non ___ uscire con voi.",
+      "conjugatedAnswer": "posso",
+      "distractors": [
+        "puoi",
+        "potete",
+        "possono"
+      ],
+      "englishTranslation": "Sorry, but tonight I cannot go out with you guys.",
+      "explanationEnglish": "The first-person singular present of 'potere' is 'posso'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ prenotare un tavolo per quattro.",
+      "conjugatedAnswer": "vogliamo",
+      "distractors": [
+        "voliamo",
+        "volete",
+        "vogliono"
+      ],
+      "englishTranslation": "We want to book a table for four.",
+      "explanationEnglish": "The first-person plural present of 'volere' is 'vogliamo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dovere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I bambini ___ andare a letto presto.",
+      "conjugatedAnswer": "devono",
+      "distractors": [
+        "dovono",
+        "debbono",
+        "devete"
+      ],
+      "englishTranslation": "The children have to go to bed early.",
+      "explanationEnglish": "The third-person plural present of 'dovere' is 'devono'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "sapere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ nuotare molto bene?",
+      "conjugatedAnswer": "sai",
+      "distractors": [
+        "sape",
+        "sappi",
+        "sanno"
+      ],
+      "englishTranslation": "Do you know how to swim very well?",
+      "explanationEnglish": "The second-person singular present of 'sapere' is 'sai'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I want to eat a pizza tonight.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Voglio mangiare una pizza stasera.",
+      "acceptableVariants": [
+        "Stasera voglio mangiare una pizza."
+      ],
+      "keyGrammarPoint": "Modal verb 'volere' followed directly by an infinitive."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Unfortunately I cannot come because I have to work.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Purtroppo non posso venire perché devo lavorare.",
+      "acceptableVariants": [
+        "Non posso venire purtroppo perché devo lavorare."
+      ],
+      "keyGrammarPoint": "Combining 'potere' and 'dovere' with infinitives."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Are you free this weekend?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Sei libero questo weekend?",
+      "acceptableVariants": [
+        "Sei libera questo fine settimana?",
+        "Sei libero questo fine settimana?"
+      ],
+      "keyGrammarPoint": "Use of adjective 'libero' for availability."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Do you know how to speak Italian?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Sai parlare l'italiano?",
+      "acceptableVariants": [
+        "Sai parlare italiano?"
+      ],
+      "keyGrammarPoint": "Use of 'sapere' for acquired skills."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short message to a friend declining an invitation to dinner due to a work commitment, but propose an alternative day when you are free.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "purtroppo + modal verb (potere/dovere)",
+      "expressing an alternative with un impegno or libero",
+      "making a new proposal with an invitation"
+    ],
+    "modelResponseItalian": "Ciao Marco! Purtroppo non posso venire a cena giovedì perché devo finire un progetto importante. Però sono libero sabato sera. Voi volete uscire insieme?",
+    "modelResponseEnglish": "Hi Marco! Unfortunately I cannot come to dinner on Thursday because I have to finish an important project. However, I am free Saturday night. Do you want to go out together?"
+  }
+}

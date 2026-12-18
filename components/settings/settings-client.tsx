@@ -3,21 +3,27 @@
 import * as React from "react";
 import { useRouter } from "next/navigation";
 import {
+  AlertCircle,
   BookOpen,
   Check,
   Database,
   Download,
   GraduationCap,
+  KeyRound,
   Layers,
   Loader2,
   Lock,
   LogOut,
   Palette,
   RotateCcw,
+  ShieldCheck,
+  Smartphone,
   Trash2,
   Volume2,
 } from "lucide-react";
+import { PinInput } from "@/components/auth/PinInput";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { IosInstallSheet } from "@/components/pwa/IosInstallSheet";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -29,7 +35,14 @@ import {
 } from "@/components/ui/card";
 import { Drawer } from "@/components/ui/drawer";
 import { signOutAndCleanup } from "@/lib/auth";
+import {
+  changePin,
+  extractPinUsername,
+  isPinAccount,
+  isValidPin,
+} from "@/lib/auth/pin-auth";
 import { getLocalDateString } from "@/lib/date";
+import { usePwaInstall } from "@/lib/hooks/usePwaInstall";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { isLevelUnlocked, type LevelCountsMap } from "@/lib/progression";
 import {
@@ -168,9 +181,22 @@ export function SettingsClient({
   countsByLevel?: LevelCountsMap;
 }) {
   const router = useRouter();
-  const { t } = useTranslation();
+  const { t, lang } = useTranslation();
   const { settings, saveStatus, updateSetting, resetToDefaults } = useSettings();
+  const pwaInstall = usePwaInstall();
   const [signingOut, setSigningOut] = React.useState(false);
+  const [userEmail, setUserEmail] = React.useState<string | null>(null);
+  const [iosSheetOpen, setIosSheetOpen] = React.useState(false);
+
+  // Change PIN modal state
+  const [changePinOpen, setChangePinOpen] = React.useState(false);
+  const [newPin, setNewPin] = React.useState("");
+  const [confirmNewPin, setConfirmNewPin] = React.useState("");
+  const [changingPin, setChangingPin] = React.useState(false);
+  const [changePinError, setChangePinError] = React.useState<string | null>(
+    null
+  );
+  const [pinChangedSuccess, setPinChangedSuccess] = React.useState(false);
 
   const sectionItems = [
     { id: "learning", label: t.settings.sectionLearning, icon: GraduationCap },
@@ -201,6 +227,84 @@ export function SettingsClient({
   const [cacheCleared, setCacheCleared] = React.useState(false);
   const [resetConfirmOpen, setResetConfirmOpen] = React.useState(false);
   const [dataError, setDataError] = React.useState<string | null>(null);
+
+  React.useEffect(() => {
+    if (!isSupabaseConfigured()) return;
+    let active = true;
+    const supabase = createClient();
+    supabase.auth
+      .getUser()
+      .then(({ data }) => {
+        if (active) {
+          setUserEmail(data.user?.email ?? null);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const pinAccount = isPinAccount(userEmail);
+  const pinUsername = extractPinUsername(userEmail);
+
+  const handleOpenChangePin = () => {
+    setNewPin("");
+    setConfirmNewPin("");
+    setChangePinError(null);
+    setPinChangedSuccess(false);
+    setChangePinOpen(true);
+  };
+
+  const handleChangePinSubmit = async (
+    event: React.FormEvent<HTMLFormElement>
+  ) => {
+    event.preventDefault();
+    if (changingPin) return;
+
+    setChangePinError(null);
+    if (!isValidPin(newPin) || !isValidPin(confirmNewPin)) {
+      setChangePinError(t.auth.errorIncompletePin);
+      return;
+    }
+    if (newPin !== confirmNewPin) {
+      setChangePinError(t.auth.errorPinMismatch);
+      return;
+    }
+
+    setChangingPin(true);
+    try {
+      const result = await changePin(newPin);
+      if (!result.ok) {
+        setChangePinError(
+          result.errorCode === "rate_limit"
+            ? t.auth.errorRateLimit
+            : result.errorCode === "network"
+              ? t.auth.errorNetwork
+              : t.auth.errorGeneric
+        );
+        setChangingPin(false);
+        return;
+      }
+      setChangingPin(false);
+      setChangePinOpen(false);
+      setPinChangedSuccess(true);
+      window.setTimeout(() => setPinChangedSuccess(false), 4000);
+    } catch {
+      setChangePinError(t.auth.errorGeneric);
+      setChangingPin(false);
+    }
+  };
+
+  const handlePwaInstallAction = async () => {
+    if (pwaInstall.canPromptNative) {
+      await pwaInstall.triggerNativeInstall();
+      return;
+    }
+    if (pwaInstall.isIos) {
+      setIosSheetOpen(true);
+    }
+  };
 
   React.useEffect(() => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
@@ -605,6 +709,41 @@ export function SettingsClient({
                   checked={settings.winterAtmosphere}
                   onChange={(v) => updateSetting("winterAtmosphere", v)}
                 />
+
+                {/* PWA Install Row */}
+                <div className="flex flex-col gap-3 border-t border-border/60 pt-4 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex items-start gap-3">
+                    <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                      <Smartphone aria-hidden="true" className="size-4" />
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <span className="text-sm font-medium text-foreground">
+                        {t.pwa.settingsInstallLabel}
+                      </span>
+                      <p className="mt-0.5 text-xs text-muted-foreground">
+                        {pwaInstall.isInstalled || pwaInstall.canInstall
+                          ? t.pwa.settingsInstallDescription
+                          : t.pwa.settingsDesktopHint}
+                      </p>
+                    </div>
+                  </div>
+                  {pwaInstall.isInstalled ? (
+                    <Badge variant="accent" className="self-start sm:self-center">
+                      {t.pwa.settingsInstalledBadge}
+                    </Badge>
+                  ) : pwaInstall.canInstall ? (
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => void handlePwaInstallAction()}
+                      className="min-h-11 shrink-0"
+                    >
+                      <Download aria-hidden="true" className="size-4" />
+                      <span>{t.pwa.settingsInstallAction}</span>
+                    </Button>
+                  ) : null}
+                </div>
               </CardContent>
             </Card>
           </section>
@@ -619,6 +758,55 @@ export function SettingsClient({
                 </CardDescription>
               </CardHeader>
               <CardContent className="flex flex-col gap-3">
+                {userEmail && (
+                  <div className="flex flex-col gap-3 rounded-xl border border-border/80 bg-secondary/50 p-3.5 sm:flex-row sm:items-center sm:justify-between">
+                    <div className="min-w-0 flex-1">
+                      {pinAccount && pinUsername ? (
+                        <>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="text-sm font-semibold text-foreground">
+                              {t.auth.profileLabel}: {pinUsername}
+                            </span>
+                            <Badge variant="accent" className="gap-1 text-[11px]">
+                              <ShieldCheck
+                                aria-hidden="true"
+                                className="size-3"
+                              />
+                              <span>{t.auth.pinSyncBadge}</span>
+                            </Badge>
+                          </div>
+                          {pinChangedSuccess && (
+                            <p
+                              role="status"
+                              className="mt-1.5 inline-flex items-center gap-1 text-xs font-medium text-primary"
+                            >
+                              <Check aria-hidden="true" className="size-3.5" />
+                              <span>{t.auth.pinChangedSuccess}</span>
+                            </p>
+                          )}
+                        </>
+                      ) : (
+                        <span className="text-sm font-medium text-foreground">
+                          {userEmail}
+                        </span>
+                      )}
+                    </div>
+
+                    {pinAccount && (
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="sm"
+                        onClick={handleOpenChangePin}
+                        className="min-h-11 shrink-0"
+                      >
+                        <KeyRound aria-hidden="true" className="size-4" />
+                        <span>{t.auth.changePinButton}</span>
+                      </Button>
+                    )}
+                  </div>
+                )}
+
                 {dataError && (
                   <p className="text-xs text-destructive" role="alert">
                     {dataError}
@@ -713,6 +901,93 @@ export function SettingsClient({
           </Button>
         </div>
       </Drawer>
+
+      {/* Change PIN Drawer */}
+      <Drawer
+        open={changePinOpen}
+        onOpenChange={setChangePinOpen}
+        title={t.auth.changePinTitle}
+        subtitle={t.auth.changePinSubtitle}
+        titleLang={lang}
+      >
+        <form
+          onSubmit={handleChangePinSubmit}
+          className="flex flex-col gap-4"
+          noValidate
+        >
+          {changePinError && (
+            <div
+              role="alert"
+              className="flex items-start gap-2 rounded-xl border border-destructive/30 bg-destructive/10 px-3 py-2.5 text-xs text-destructive"
+            >
+              <AlertCircle
+                aria-hidden="true"
+                className="mt-0.5 size-4 shrink-0"
+              />
+              <span>{changePinError}</span>
+            </div>
+          )}
+
+          <PinInput
+            id="settings-new-pin"
+            value={newPin}
+            onChange={(val) => {
+              setNewPin(val);
+              if (changePinError) setChangePinError(null);
+            }}
+            label={t.auth.newPinLabel}
+            showPinLabel={t.auth.showPin}
+            hidePinLabel={t.auth.hidePin}
+            digitAriaTemplate={t.auth.pinDigitAria}
+            autoComplete="new-password"
+            disabled={changingPin}
+          />
+
+          <PinInput
+            id="settings-confirm-new-pin"
+            value={confirmNewPin}
+            onChange={(val) => {
+              setConfirmNewPin(val);
+              if (changePinError) setChangePinError(null);
+            }}
+            label={t.auth.confirmNewPinLabel}
+            showPinLabel={t.auth.showPin}
+            hidePinLabel={t.auth.hidePin}
+            digitAriaTemplate={t.auth.pinDigitAria}
+            autoComplete="new-password"
+            disabled={changingPin}
+          />
+
+          <div className="mt-1 flex flex-col gap-2.5">
+            <Button
+              type="submit"
+              size="lg"
+              disabled={changingPin}
+              className="min-h-12 w-full"
+            >
+              {changingPin ? (
+                <>
+                  <Loader2 aria-hidden="true" className="animate-spin" />
+                  <span>{t.auth.savingNewPinButton}</span>
+                </>
+              ) : (
+                <span>{t.auth.saveNewPinButton}</span>
+              )}
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setChangePinOpen(false)}
+              disabled={changingPin}
+              className="min-h-11 w-full"
+            >
+              {t.common.cancel}
+            </Button>
+          </div>
+        </form>
+      </Drawer>
+
+      <IosInstallSheet open={iosSheetOpen} onOpenChange={setIosSheetOpen} />
     </div>
   );
 }

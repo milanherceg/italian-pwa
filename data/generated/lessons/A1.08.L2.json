@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "lessonId": "A1.08.L2",
+    "moduleId": "A1.08",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Hobbies and Leisure Collocations",
+    "objective": "Learn how to combine high-frequency verbs, adverbs of frequency, and hobbies to express personal interests naturally in conversational Italian.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "piacere",
+      "adverbs_frequency",
+      "irregular_present"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Expressing Preferences and Frequency in Daily Life",
+    "conciseRule": "When talking about hobbies, use 'mi piace' followed by a singular noun or infinitive verb, and 'mi piacciono' for plural nouns. Pair these expressions with adverbs of frequency like sempre, spesso, or mai to describe your routine accurately.",
+    "patternFormula": "[Mi piace / Mi piacciono] + [noun / infinitive] + [adverb of frequency]",
+    "patternTable": [
+      {
+        "cue": "Singular Noun / Verb",
+        "form": "mi piace",
+        "example": "Mi piace il cinema."
+      },
+      {
+        "cue": "Plural Noun",
+        "form": "mi piacciono",
+        "example": "Mi piacciono i libri gialli."
+      },
+      {
+        "cue": "High frequency",
+        "form": "sempre / spesso",
+        "example": "Esco sempre il sabato sera."
+      },
+      {
+        "cue": "Low / Zero frequency",
+        "form": "qualche volta / mai",
+        "example": "Non bevo mai il caffè la sera."
+      }
+    ],
+    "commonTraps": [
+      "Using 'mi piace' with plural nouns instead of switching to 'mi piacciono'.",
+      "Placing the adverb of frequency at the very end of the sentence instead of right before or after the main verb.",
+      "Translating 'mai' as 'never' without remembering that in Italian it requires a negative particle like 'non' when placed after the verb."
+    ],
+    "examples": [
+      {
+        "italian": "Mi piace molto ascoltare la musica rock.",
+        "english": "I really like listening to rock music.",
+        "highlight": "Mi piace"
+      },
+      {
+        "italian": "Nel tempo libero vado spesso al cinema con gli amici.",
+        "english": "In my free time I often go to the cinema with friends.",
+        "highlight": "spesso"
+      },
+      {
+        "italian": "Non gioco mai a calcio durante la settimana.",
+        "english": "I never play soccer during the week.",
+        "highlight": "mai"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "tempo libero",
+      "italian": "il tempo libero",
+      "english": "free time",
+      "partOfSpeech": "masculine noun phrase",
+      "usageNote": "Essential phrase used when asking or talking about hobbies and weekend plans.",
+      "exampleItalian": "Che cosa fai nel tuo tempo libero?",
+      "exampleEnglish": "What do you do in your free time?"
+    },
+    {
+      "lemma": "uscire",
+      "italian": "uscire",
+      "english": "to go out",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular third-conjugation verb (esco, esci, esce, usciamo, uscite, escono).",
+      "exampleItalian": "Il venerdì sera mi piace uscire con i colleghi.",
+      "exampleEnglish": "On Friday evenings I like to go out with colleagues."
+    },
+    {
+      "lemma": "bere",
+      "italian": "bere",
+      "english": "to drink",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular verb with stem bev- (bevo, bevi, beve, beviamo, bevete, bevono).",
+      "exampleItalian": "Nel tempo libero mi piace bere un bicchiere di vino.",
+      "exampleEnglish": "In my free time I like to drink a glass of wine."
+    },
+    {
+      "lemma": "dire",
+      "italian": "dire",
+      "english": "to say / to tell",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular verb (dico, dici, dice, diciamo, dite, dicono).",
+      "exampleItalian": "Cosa ne pensi? Dimmi la verità.",
+      "exampleEnglish": "What do you think about it? Tell me the truth."
+    },
+    {
+      "lemma": "spesso",
+      "italian": "spesso",
+      "english": "often",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed before the main verb or after conjugated auxiliary verbs.",
+      "exampleItalian": "Vado spesso a correre la mattina presto.",
+      "exampleEnglish": "I often go running early in the morning."
+    },
+    {
+      "lemma": "qualche volta",
+      "italian": "qualche volta",
+      "english": "sometimes",
+      "partOfSpeech": "adverbial phrase",
+      "usageNote": "Followed by a singular noun when meaning 'some time', but as an adverb it means 'sometimes'.",
+      "exampleItalian": "Qualche volta cucino la pizza a casa.",
+      "exampleEnglish": "Sometimes I bake pizza at home."
+    },
+    {
+      "lemma": "mai",
+      "italian": "mai",
+      "english": "never",
+      "partOfSpeech": "adverb",
+      "usageNote": "Requires 'non' before the verb unless it stands alone in response to a question.",
+      "exampleItalian": "Non guardo mai la televisione la sera.",
+      "exampleEnglish": "I never watch television in the evening."
+    }
+  ],
+  "dialogue": {
+    "setting": "Two colleagues chatting over lunch about their weekend hobbies and plans.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Anna! Che cosa fai di solito nel tuo tempo libero?",
+        "english": "Hi Anna! What do you usually do in your free time?",
+        "note": "A very natural conversation opener among peers.",
+        "keyTokens": [
+          {
+            "surface": "tempo libero",
+            "lemma": "tempo libero",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "free time",
+            "grammarNote": "Combined noun and adjective collocation."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Ciao Marco! Mi piace molto uscire con gli amici la sera.",
+        "english": "Hi Marco! I really like going out with friends in the evening.",
+        "note": "Using 'mi piace molto' to emphasize a strong preference.",
+        "keyTokens": [
+          {
+            "surface": "uscire",
+            "lemma": "uscire",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "to go out",
+            "grammarNote": "Infinitive verb governed by 'piace'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Anche a me piace uscire. Dove andate di solito?",
+        "english": "I like going out too. Where do you usually go?",
+        "note": "'Anche a me' is the standard way to say 'me too'.",
+        "keyTokens": [
+          {
+            "surface": "Anche a me",
+            "lemma": "anche a me",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "me too",
+            "grammarNote": "Used to express agreement with likes."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Andiamo spesso in un bar in centro a bere qualcosa.",
+        "english": "We often go to a bar downtown to drink something.",
+        "note": "Combining frequency adverb 'spesso' with the verb 'bere'.",
+        "keyTokens": [
+          {
+            "surface": "spesso",
+            "lemma": "spesso",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "often",
+            "grammarNote": "Frequency adverb placed before the prepositional phrase."
+          },
+          {
+            "surface": "bere",
+            "lemma": "bere",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "to drink",
+            "grammarNote": "High-frequency irregular infinitive."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Che bello! Io invece non bevo mai alcolici durante la settimana.",
+        "english": "How nice! I on the other hand never drink alcohol during the week.",
+        "note": "'Io invece' sets up a friendly contrast.",
+        "keyTokens": [
+          {
+            "surface": "non bevo mai",
+            "lemma": "bere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "never drink",
+            "grammarNote": "Negative structure with 'non ... mai'."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Fai bene! Qualche volta preferisco riposare anche io.",
+        "english": "Good for you! Sometimes I prefer to rest as well.",
+        "note": "'Fai bene' is an idiomatic way to praise someone's healthy choice.",
+        "keyTokens": [
+          {
+            "surface": "Qualche volta",
+            "lemma": "qualche volta",
+            "partOfSpeech": "adverbial phrase",
+            "contextualMeaning": "sometimes",
+            "grammarNote": "Adverbial expression of occasional frequency."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Nel mio tempo ___ mi piace leggere libri storici.",
+      "answer": "libero",
+      "distractors": [
+        "chiuso",
+        "vuoto",
+        "lungo"
+      ],
+      "englishTranslation": "In my free time I like reading historical books.",
+      "grammarTag": "collocation",
+      "explanationEnglish": "The fixed collocation for free time in Italian is 'tempo libero'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Vado ___ al cinema con i miei amici il venerdì.",
+      "answer": "spesso",
+      "distractors": [
+        "sempre",
+        "mai",
+        "ieri"
+      ],
+      "englishTranslation": "I often go to the cinema with my friends on Friday.",
+      "grammarTag": "adverbs_frequency",
+      "explanationEnglish": "'Spesso' is the correct frequency adverb meaning 'often' in this context."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Non ascolto ___ la musica classica sul mio telefono.",
+      "answer": "mai",
+      "distractors": [
+        "sempre",
+        "spesso",
+        "qualche"
+      ],
+      "englishTranslation": "I never listen to classical music on my phone.",
+      "grammarTag": "adverbs_frequency",
+      "explanationEnglish": "The negative particle 'non' paired with 'mai' means 'never'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "___ volta vado a correre al parco la mattina.",
+      "answer": "Qualche",
+      "distractors": [
+        "Alcuni",
+        "Molta",
+        "Ogni"
+      ],
+      "englishTranslation": "Sometimes I go running in the park in the morning.",
+      "grammarTag": "adverbs_frequency",
+      "explanationEnglish": "The fixed expression 'qualche volta' means 'sometimes'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "uscire",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Il sabato sera ___ sempre con i miei amici in centro.",
+      "conjugatedAnswer": "esco",
+      "distractors": [
+        "esci",
+        "usciamo",
+        "escono"
+      ],
+      "englishTranslation": "On Saturday evening I always go out with my friends downtown.",
+      "explanationEnglish": "The first-person singular present of 'uscire' is 'esco'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "bere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Che cosa ___ di solito quando vai al bar?",
+      "conjugatedAnswer": "bevi",
+      "distractors": [
+        "bevo",
+        "beviamo",
+        "bevono"
+      ],
+      "englishTranslation": "What do you usually drink when you go to the bar?",
+      "explanationEnglish": "The second-person singular present of 'bere' is 'bevi'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dire",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "La verità è che ___ sempre quello che pensiamo.",
+      "conjugatedAnswer": "diciamo",
+      "distractors": [
+        "dicono",
+        "dici",
+        "dico"
+      ],
+      "englishTranslation": "The truth is that we always say what we think.",
+      "explanationEnglish": "The first-person plural present of 'dire' is 'diciamo'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "uscire",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei colleghi ___ dall'ufficio alle sei di sera.",
+      "conjugatedAnswer": "escono",
+      "distractors": [
+        "uscite",
+        "escete",
+        "usciamo"
+      ],
+      "englishTranslation": "My colleagues leave the office at six in the evening.",
+      "explanationEnglish": "The third-person plural present of 'uscire' is 'escono'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "In my free time I like to go out.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Nel mio tempo libero mi piace uscire.",
+      "acceptableVariants": [
+        "Nel tempo libero mi piace uscire."
+      ],
+      "keyGrammarPoint": "Using 'tempo libero' and 'mi piace' with an infinitive."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "I often drink a coffee in the morning.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Bevo spesso un caffè la mattina.",
+      "acceptableVariants": [
+        "Spesso bevo un caffè la mattina."
+      ],
+      "keyGrammarPoint": "Placement of the frequency adverb 'spesso' with 'bere'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We never watch television during the week.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Non guardiamo mai la televisione durante la settimana.",
+      "acceptableVariants": [
+        "Non guardiamo mai la TV durante la settimana."
+      ],
+      "keyGrammarPoint": "Negative frequency structure with 'non ... mai'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short paragraph in Italian describing what you like to do in your free time. Mention how often you go out, what you like to drink, and whether you sometimes stay at home.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "tempo libero",
+      "mi piace / piacciono",
+      "adverbs of frequency (spesso, mai, qualche volta)",
+      "irregular verbs (uscire, bere)"
+    ],
+    "modelResponseItalian": "Nel mio tempo libero mi piace molto uscire con gli amici. Vado spesso al bar in centro a bere un bicchiere di vino. Qualche volta preferisco restare a casa a leggere un libro. Non guardo mai la televisione la sera.",
+    "modelResponseEnglish": "In my free time I really like going out with friends. I often go to the bar downtown to drink a glass of wine. Sometimes I prefer to stay home and read a book. I never watch television in the evening."
+  }
+}

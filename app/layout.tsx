@@ -30,15 +30,18 @@ export const metadata: Metadata = {
   applicationName: "Italiano Studio",
   appleWebApp: {
     capable: true,
-    statusBarStyle: "black-translucent",
+    statusBarStyle: "default",
     title: "Italiano",
   },
   formatDetection: {
     telephone: false,
   },
   icons: {
-    icon: "/icons/icon-192.svg",
-    apple: "/icons/icon-192.svg",
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-192.svg", type: "image/svg+xml" },
+    ],
+    apple: "/icons/icon-192.png",
   },
 };
 

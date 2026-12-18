@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "lessonId": "A1.06.L2",
+    "moduleId": "A1.06",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: City Landmarks and Urban Navigation",
+    "objective": "Learn essential urban vocabulary, public transit terms, and locational prepositions to navigate an Italian city with confidence.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "andare_venire_fare",
+      "ce_ci_sono",
+      "place_prepositions"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Navigating the City Lexicon & Spatial Expressions",
+    "conciseRule": "When describing where places are located in Italian, always pair spatial prepositions like vicino a or davanti a with the correct definite article (e.g., vicino alla stazione). Remember that compound prepositions contract with articles, just like basic prepositions. Use high-frequency verbs like andare (to go), venire (to come), and fare (to do/make) to describe movement and activities around town.",
+    "patternFormula": "Preposition (vicino / davanti / tra) + a/di + Article + Noun",
+    "patternTable": [
+      {
+        "cue": "Vicino + a (near)",
+        "form": "vicino alla / vicino al",
+        "example": "La banca è vicino alla farmacia."
+      },
+      {
+        "cue": "Davanti + a (in front of)",
+        "form": "davanti al / davanti alla",
+        "example": "Il bar è davanti al museo."
+      },
+      {
+        "cue": "Tra / Fra (between)",
+        "form": "tra il / tra la",
+        "example": "Il cinema è tra il parco e la piazza."
+      },
+      {
+        "cue": "Su (on / upon)",
+        "form": "sul / sulla",
+        "example": "Il biglietto è sul tavolo."
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to contract prepositions with articles (e.g., writing 'vicino a la banca' instead of 'vicino alla banca').",
+      "Confusing 'andare' (going away from speaker) with 'venire' (coming toward the speaker)."
+    ],
+    "examples": [
+      {
+        "italian": "La fermata dell'autobus è vicina alla stazione.",
+        "english": "The bus stop is close to the station.",
+        "highlight": "vicina alla stazione"
+      },
+      {
+        "italian": "Vado in centro con la metropolitana.",
+        "english": "I am going downtown by subway.",
+        "highlight": "Vado in centro"
+      },
+      {
+        "italian": "C'è una farmacia aperta vicino alla piazza?",
+        "english": "Is there an open pharmacy near the square?",
+        "highlight": "C'è una farmacia"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "la fermata",
+      "italian": "la fermata dell'autobus",
+      "english": "bus stop",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Used for buses and trams; for trains, use 'la stazione'.",
+      "exampleItalian": "La fermata dell'autobus è davanti al museo.",
+      "exampleEnglish": "The bus stop is in front of the museum."
+    },
+    {
+      "lemma": "la metropolitana",
+      "italian": "la metropolitana",
+      "english": "subway / underground",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Often abbreviated colloquially as 'la metro'.",
+      "exampleItalian": "Prendo la metropolitana per andare in centro.",
+      "exampleEnglish": "I take the subway to go downtown."
+    },
+    {
+      "lemma": "la farmacia",
+      "italian": "la farmacia",
+      "english": "pharmacy",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Identified in Italy by a glowing green cross sign.",
+      "exampleItalian": "C'è una farmacia aperta in questa via?",
+      "exampleEnglish": "Is there an open pharmacy on this street?"
+    },
+    {
+      "lemma": "la piazza",
+      "italian": "la piazza",
+      "english": "public square / plaza",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "The social heart of Italian towns and cities.",
+      "exampleItalian": "Ci vediamo in piazza Duomo stasera.",
+      "exampleEnglish": "Let's meet in the cathedral square tonight."
+    },
+    {
+      "lemma": "la banca",
+      "italian": "la banca",
+      "english": "bank",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Standard banking hours in Italy are typically mornings only.",
+      "exampleItalian": "La banca è chiusa il sabato.",
+      "exampleEnglish": "The bank is closed on Saturdays."
+    },
+    {
+      "lemma": "il biglietto",
+      "italian": "il biglietto",
+      "english": "ticket",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Must be validated (obliterato) upon boarding public transit.",
+      "exampleItalian": "Dove posso comprare un biglietto per l'autobus?",
+      "exampleEnglish": "Where can I buy a bus ticket?"
+    },
+    {
+      "lemma": "vicino",
+      "italian": "vicino a",
+      "english": "near / close to",
+      "partOfSpeech": "prepositional phrase",
+      "usageNote": "Requires contraction with definite articles (e.g., vicino al, vicino alla).",
+      "exampleItalian": "Il mio albergo è vicino alla stazione.",
+      "exampleEnglish": "My hotel is near the station."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco asks a friendly local for directions to the nearest pharmacy and subway stop.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Scusi, c'è una farmacia vicino a questa piazza?",
+        "english": "Excuse me, is there a pharmacy near this square?",
+        "note": "Using 'Scusi' for polite, formal address with strangers.",
+        "keyTokens": [
+          {
+            "surface": "farmacia",
+            "lemma": "la farmacia",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "pharmacy",
+            "grammarNote": "Singular feminine noun taking 'una'."
+          },
+          {
+            "surface": "vicino a",
+            "lemma": "vicino",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "near to",
+            "grammarNote": "Always followed by 'a'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Sì, ce n'è una proprio davanti alla banca.",
+        "english": "Yes, there is one right in front of the bank.",
+        "note": "Use 'ce n'è' when specifying 'there is of it' (quantity/item).",
+        "keyTokens": [
+          {
+            "surface": "davanti alla",
+            "lemma": "davanti a",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "in front of the",
+            "grammarNote": "Combination of 'davanti a' and 'alla' (a + la)."
+          },
+          {
+            "surface": "banca",
+            "lemma": "la banca",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "bank",
+            "grammarNote": "Feminine noun with definite article la."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ottimo. E invece la fermata della metropolitana?",
+        "english": "Great. And what about the subway stop?",
+        "note": "'Invece' is a great connector meaning 'instead' or 'as for'.",
+        "keyTokens": [
+          {
+            "surface": "fermata",
+            "lemma": "la fermata",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "stop",
+            "grammarNote": "Derived from the verb fermare."
+          },
+          {
+            "surface": "metropolitana",
+            "lemma": "la metropolitana",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "subway",
+            "grammarNote": "Often shortened to metro in daily speech."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Quella è più lontana, tra il museo e il parco.",
+        "english": "That one is further away, between the museum and the park.",
+        "note": "Notice the use of 'tra' for intermediate position.",
+        "keyTokens": [
+          {
+            "surface": "tra",
+            "lemma": "tra",
+            "partOfSpeech": "preposition",
+            "contextualMeaning": "between",
+            "grammarNote": "Synonymous with 'fra'."
+          },
+          {
+            "surface": "museo",
+            "lemma": "il museo",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "museum",
+            "grammarNote": "Masculine noun taking 'il'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto, vado prima in farmacia e poi prendo la metro.",
+        "english": "Perfect, I'll go to the pharmacy first and then take the subway.",
+        "note": "Using present tense 'vado' for immediate future intentions.",
+        "keyTokens": [
+          {
+            "surface": "vado",
+            "lemma": "andare",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I go",
+            "grammarNote": "Irregular present indicative of andare."
+          },
+          {
+            "surface": "metro",
+            "lemma": "la metropolitana",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "subway",
+            "grammarNote": "Shortened colloquial form."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Buona giornata! Ricordati di comprare il biglietto.",
+        "english": "Have a nice day! Remember to buy a ticket.",
+        "note": "Friendly closing with an imperative reminder.",
+        "keyTokens": [
+          {
+            "surface": "biglietto",
+            "lemma": "il biglietto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "ticket",
+            "grammarNote": "Essential travel vocabulary."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "La banca è aperta e si trova ___ alla piazza principale.",
+      "answer": "vicino",
+      "distractors": [
+        "sopra",
+        "durante",
+        "senza"
+      ],
+      "englishTranslation": "The bank is open and is located near the main square.",
+      "grammarTag": "place_prepositions",
+      "explanationEnglish": "The prepositional phrase 'vicino a' is used to express proximity to a place."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Devo comprare un ___ per prendere la metropolitana.",
+      "answer": "biglietto",
+      "distractors": [
+        "tavolo",
+        "giornale",
+        "frigorifero"
+      ],
+      "englishTranslation": "I need to buy a ticket to take the subway.",
+      "grammarTag": "city_vocabulary",
+      "explanationEnglish": "'Biglietto' is the correct Italian word for a transit ticket."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "La farmacia è situata proprio ___ al museo civico.",
+      "answer": "davanti",
+      "distractors": [
+        "contro",
+        "dietro",
+        "entro"
+      ],
+      "englishTranslation": "The pharmacy is located right in front of the civic museum.",
+      "grammarTag": "place_prepositions",
+      "explanationEnglish": "'Davanti al' means 'in front of the' for masculine singular nouns."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Il nuovo ristorante italiano è ___ il cinema e la banca.",
+      "answer": "tra",
+      "distractors": [
+        "su",
+        "per",
+        "da"
+      ],
+      "englishTranslation": "The new Italian restaurant is between the cinema and the bank.",
+      "grammarTag": "place_prepositions",
+      "explanationEnglish": "'Tra' (or 'fra') is used to indicate a position between two points."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "andare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ in centro con la metropolitana.",
+      "conjugatedAnswer": "vado",
+      "distractors": [
+        "vieni",
+        "andiamo",
+        "vanno"
+      ],
+      "englishTranslation": "I am going downtown by subway.",
+      "explanationEnglish": "The first-person singular present of 'andare' is irregular: 'vado'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "venire",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ con me alla fermata dell'autobus?",
+      "conjugatedAnswer": "vieni",
+      "distractors": [
+        "vado",
+        "venite",
+        "viene"
+      ],
+      "englishTranslation": "Are you coming with me to the bus stop?",
+      "explanationEnglish": "The second-person singular present of 'venire' is 'vieni'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una passeggiata in piazza.",
+      "conjugatedAnswer": "facciamo",
+      "distractors": [
+        "fate",
+        "fanno",
+        "faccio"
+      ],
+      "englishTranslation": "We are taking a walk in the square.",
+      "explanationEnglish": "The first-person plural present of 'fare' is 'facciamo'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "andare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ spesso in banca la mattina.",
+      "conjugatedAnswer": "vanno",
+      "distractors": [
+        "vado",
+        "andiamo",
+        "andate"
+      ],
+      "englishTranslation": "They often go to the bank in the morning.",
+      "explanationEnglish": "The third-person plural present of 'andare' is 'vanno'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Excuse me, is there a pharmacy near the station?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Scusi, c'è una farmacia vicino alla stazione?",
+      "acceptableVariants": [
+        "Scusi, esiste una farmacia vicino alla stazione?",
+        "Mi scusi, c'è una farmacia vicina alla stazione?"
+      ],
+      "keyGrammarPoint": "Use of 'c'è' for existence and 'vicino alla' with contracted preposition."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "I am going to the subway stop by bus.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vado alla fermata della metropolitana in autobus.",
+      "acceptableVariants": [
+        "Vado alla fermata della metro in autobus",
+        "Vado alla fermata con l'autobus"
+      ],
+      "keyGrammarPoint": "Irregular verb 'vado' combined with prepositional destination 'alla'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "The bank is in front of the public square.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "La banca è davanti alla piazza.",
+      "acceptableVariants": [
+        "La banca si trova davanti alla piazza"
+      ],
+      "keyGrammarPoint": "Using spatial preposition 'davanti alla' with feminine nouns."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short paragraph describing your neighborhood in Italian. Mention where the bank, the pharmacy, the bus stop, and the main square are located relative to each other.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "c'è / ci sono",
+      "vicino a / davanti a",
+      "andare / venire / fare",
+      "city vocabulary nouns"
+    ],
+    "modelResponseItalian": "Nel mio quartiere c'è una bella piazza centrale. La banca è proprio davanti alla piazza e vicino c'è una farmacia aperta. Per andare in centro, prendo la metropolitana alla fermata vicino al parco.",
+    "modelResponseEnglish": "In my neighborhood there is a lovely central square. The bank is right in front of the square and nearby there is an open pharmacy. To go downtown, I take the subway at the stop near the park."
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "lessonId": "A1.02.L3",
+    "moduleId": "A1.02",
+    "cefrLevel": "A1",
+    "orderIndex": 3,
+    "title": "Practice: Cafe Ordering & Articles Review",
+    "objective": "Practice definite/indefinite articles, noun gender/number agreement, and polite requests using 'vorrei' in a cafe context.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "articles",
+      "noun_gender_number",
+      "vorrei",
+      "polite_requests"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Integrating Articles, Noun Agreement, and Polite Requests",
+    "conciseRule": "Italian nouns have grammatical gender (masculine/feminine) and number (singular/plural), which dictate the form of the definite article (il, lo, la, l', i, gli, le) and indefinite article (un, uno, una, un'). To make polite requests when ordering, use the conditional form 'vorrei' (I would like) followed by the desired item.",
+    "patternFormula": "Polite Request = Vorrei + [Definite/Indefinite Article] + [Noun (matching gender & number)]",
+    "patternTable": [
+      {
+        "cue": "Masc. Consonant (singular)",
+        "form": "il / un",
+        "example": "il caffè / un caffè"
+      },
+      {
+        "cue": "Masc. s+consonant/z (singular)",
+        "form": "lo / uno",
+        "example": "lo zucchero / uno snack"
+      },
+      {
+        "cue": "Fem. Consonant (singular)",
+        "form": "la / una",
+        "example": "la brioche / una spremuta"
+      },
+      {
+        "cue": "Masc. Plural (standard)",
+        "form": "i",
+        "example": "i cornetti"
+      },
+      {
+        "cue": "Masc. Plural (s+consonant/z/vowel)",
+        "form": "gli",
+        "example": "gli zuccheri / gli amici"
+      },
+      {
+        "cue": "Fem. Plural",
+        "form": "le",
+        "example": "le brioche"
+      }
+    ],
+    "commonTraps": [
+      "Using masculine 'un' before a feminine vowel noun (correct is 'un' with apostrophe for feminine, but 'un' without apostrophe for masculine: un'acqua vs un caffè).",
+      "Confusing 'lo' and 'il' for masculine singular nouns beginning with s + consonant.",
+      "Forgetting that 'vorrei' is already conditional and does not require 'volere' conjugated in the present."
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei un caffè e un cornetto, per favore.",
+        "english": "I would like a coffee and a croissant, please.",
+        "highlight": "Vorrei un caffè"
+      },
+      {
+        "italian": "Prendo uno spritz e un'acqua minerale.",
+        "english": "I'll have a spritz and a mineral water.",
+        "highlight": "uno spritz"
+      },
+      {
+        "italian": "Quanto costano i cornetti?",
+        "english": "How much do the croissants cost?",
+        "highlight": "i cornetti"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il conto",
+      "italian": "il conto",
+      "english": "the bill / the check",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used when asking to pay at the end of a meal or coffee.",
+      "exampleItalian": "Scusi, posso avere il conto?",
+      "exampleEnglish": "Excuse me, can I have the bill?"
+    },
+    {
+      "lemma": "al banco",
+      "italian": "al banco",
+      "english": "at the counter",
+      "partOfSpeech": "prepositional phrase",
+      "usageNote": "Ordering al banco is typically cheaper than al tavolo.",
+      "exampleItalian": "Prendo un caffè al banco.",
+      "exampleEnglish": "I'll have a coffee at the counter."
+    },
+    {
+      "lemma": "al tavolo",
+      "italian": "al tavolo",
+      "english": "at the table",
+      "partOfSpeech": "prepositional phrase",
+      "usageNote": "Indicates table service, which usually incurs a cover charge (coperto).",
+      "exampleItalian": "Ci sediamo al tavolo.",
+      "exampleEnglish": "Let's sit at the table."
+    },
+    {
+      "lemma": "la ricevuta",
+      "italian": "la ricevuta",
+      "english": "the receipt",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "By Italian law, you must keep your receipt when leaving a shop or bar.",
+      "exampleItalian": "Ecco la ricevuta per la cassa.",
+      "exampleEnglish": "Here is the receipt for the register."
+    },
+    {
+      "lemma": "caldo",
+      "italian": "caldo",
+      "english": "hot",
+      "partOfSpeech": "adjective",
+      "usageNote": "Agrees in gender and number with the noun it modifies.",
+      "exampleItalian": "Il cornetto è caldo e fresco.",
+      "exampleEnglish": "The croissant is hot and fresh."
+    },
+    {
+      "lemma": "la spesa",
+      "italian": "la spesa",
+      "english": "the expense / shopping",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "In cafe contexts, often refers to the total cost.",
+      "exampleItalian": "La spesa totale è di cinque euro.",
+      "exampleEnglish": "The total cost is five euros."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco orders a quick coffee and pastry at a bustling morning cafe counter.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno! Vorrei un caffè e un cornetto caldo al banco.",
+        "english": "Good morning! I would like a hot coffee and croissant at the counter, please.",
+        "note": "Standard morning ordering formula using 'vorrei' and specifying 'al banco'.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "verb (1st sg. conditional)",
+            "contextualMeaning": "I would like",
+            "grammarNote": "Conditional mood expressing polite desire."
+          },
+          {
+            "surface": "un cornetto",
+            "lemma": "cornetto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "a croissant",
+            "grammarNote": "Takes indefinite article 'un' before standard masculine consonants."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Certamente! Vuole un cornetto vuoto o con la crema?",
+        "english": "Certainly! Do you want a plain croissant or one with cream?",
+        "note": "Barista clarifies pastry preference.",
+        "keyTokens": [
+          {
+            "surface": "la crema",
+            "lemma": "crema",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "cream",
+            "grammarNote": "Feminine singular noun with definite article 'la'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Con la crema, grazie. E vorrei anche un bicchiere d'acqua.",
+        "english": "With cream, thanks. And I'd also like a glass of water.",
+        "note": "Adding a second item with 'anche'.",
+        "keyTokens": [
+          {
+            "surface": "un bicchiere",
+            "lemma": "bicchiere",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "a glass",
+            "grammarNote": "Masculine singular noun taking 'un'."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Subito. Sono tre euro e cinquanta in totale.",
+        "english": "Right away. That's three euros and fifty cents in total.",
+        "note": "Stating the price.",
+        "keyTokens": [
+          {
+            "surface": "totale",
+            "lemma": "totale",
+            "partOfSpeech": "adjective / masculine noun",
+            "contextualMeaning": "total",
+            "grammarNote": "Used here in the prepositional phrase 'in totale'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ecco a Lei. Posso avere la ricevuta?",
+        "english": "Here you go. Can I have the receipt?",
+        "note": "Using polite 'Lei' form and asking for the receipt.",
+        "keyTokens": [
+          {
+            "surface": "la ricevuta",
+            "lemma": "ricevuta",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "the receipt",
+            "grammarNote": "Feminine noun requiring 'la'."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Certamente, buona giornata!",
+        "english": "Certainly, have a good day!",
+        "note": "Polite parting exchange.",
+        "keyTokens": [
+          {
+            "surface": "buona giornata",
+            "lemma": "buona giornata",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "good day",
+            "grammarNote": "Feminine greeting phrase."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno, vorrei ___ caffè al banco per favore.",
+      "answer": "un",
+      "distractors": [
+        "uno",
+        "una",
+        "il"
+      ],
+      "englishTranslation": "Good morning, I would like a coffee at the counter please.",
+      "grammarTag": "indefinite_articles",
+      "explanationEnglish": "Masculine singular nouns starting with a standard consonant take 'un'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Scusi, vorrei ordinare ___ spritz e due panini.",
+      "answer": "uno",
+      "distractors": [
+        "un",
+        "una",
+        "lo"
+      ],
+      "englishTranslation": "Excuse me, I would like to order a spritz and two sandwiches.",
+      "grammarTag": "indefinite_articles",
+      "explanationEnglish": "Masculine nouns beginning with 's + consonant' (like spritz) take the indefinite article 'uno'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Vorrei ___ acqua minerale naturale, per favore.",
+      "answer": "un'",
+      "distractors": [
+        "una",
+        "un",
+        "la"
+      ],
+      "englishTranslation": "I would like a natural mineral water, please.",
+      "grammarTag": "elision",
+      "explanationEnglish": "Feminine nouns starting with a vowel take an apostrophized 'un'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Quanto costano ___ cornetti al cioccolato?",
+      "answer": "i",
+      "distractors": [
+        "gli",
+        "le",
+        "il"
+      ],
+      "englishTranslation": "How much do the chocolate croissants cost?",
+      "grammarTag": "definite_articles",
+      "explanationEnglish": "Plural masculine nouns starting with a standard consonant take 'i'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Prendo ___ zuccheri per il mio caffè.",
+      "answer": "due",
+      "distractors": [
+        "un",
+        "la",
+        "lo"
+      ],
+      "englishTranslation": "I'll take two sugars for my coffee.",
+      "grammarTag": "numbers_quantifiers",
+      "explanationEnglish": "The number 'due' (two) correctly quantifies the plural noun 'zuccheri'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "Buongiorno, ___ un cappuccino e una brioche.",
+      "conjugatedAnswer": "vorrei",
+      "distractors": [
+        "voglio",
+        "vuole",
+        "vogliono"
+      ],
+      "englishTranslation": "Good morning, I would like a cappuccino and a brioche.",
+      "explanationEnglish": "The 1st person singular conditional of 'volere' is 'vorrei', used for polite ordering."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "prendere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un'acqua minerale e un toast.",
+      "conjugatedAnswer": "prendo",
+      "distractors": [
+        "prendi",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "I'll have a mineral water and a toasted sandwich.",
+      "explanationEnglish": "The 1st person singular present indicative of regular -ere verb 'prendere' is 'prendo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Cosa ___ ordinare, signora?",
+      "conjugatedAnswer": "vuole",
+      "distractors": [
+        "vorrei",
+        "vogliamo",
+        "vogliono"
+      ],
+      "englishTranslation": "What would you like to order, ma'am?",
+      "explanationEnglish": "The formal 3rd person singular present of 'volere' is 'vuole'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "costare",
+      "tense": "presente indicativo",
+      "person": "loro (plural)",
+      "contextSentenceWithBlank": "Quanto ___ questi dolci al banco?",
+      "conjugatedAnswer": "costano",
+      "distractors": [
+        "costa",
+        "costiamo",
+        "costate"
+      ],
+      "englishTranslation": "How much do these pastries at the counter cost?",
+      "explanationEnglish": "Because 'questi dolci' is plural masculine, the verb 'costare' takes the 3rd person plural form 'costano'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I would like a coffee and a croissant, please.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Vorrei un caffè e un cornetto, per favore.",
+      "acceptableVariants": [
+        "Vorrei un caffè e una brioche, per favore."
+      ],
+      "keyGrammarPoint": "Using 'vorrei' with indefinite articles 'un' for masculine singular nouns."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Excuse me, can I have the bill?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Scusi, posso avere il conto?",
+      "acceptableVariants": [
+        "Mi scusi, il conto per favore."
+      ],
+      "keyGrammarPoint": "Polite formula 'posso avere' combined with definite article 'il conto'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We want two spritzes at the table.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vogliamo due spritz al tavolo.",
+      "acceptableVariants": [
+        "Prendiamo due spritz al tavolo."
+      ],
+      "keyGrammarPoint": "Plural subject conjugation and prepositional phrase 'al tavolo'."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "How much does a mineral water cost?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Quanto costa un'acqua minerale?",
+      "acceptableVariants": [
+        "Quanto costa l'acqua minerale?"
+      ],
+      "keyGrammarPoint": "Interrogative 'quanto costa' with elided feminine article 'un'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are at an Italian bar in the morning. Write a short paragraph (3-4 sentences) stating that you want to order a coffee, a warm croissant, and a glass of water at the counter, and finally ask for the total and the receipt.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "vorrei + indefinite article",
+      "al banco",
+      "noun gender agreement",
+      "asking for the bill/receipt"
+    ],
+    "modelResponseItalian": "Buongiorno! Vorrei un caffè, un cornetto caldo e un bicchiere d'acqua al banco, per favore. Quanto costa tutto? Ecco i soldi. Posso avere la ricevuta?",
+    "modelResponseEnglish": "Good morning! I would like a coffee, a hot croissant and a glass of water at the counter, please. How much does everything cost? Here is the money. Can I have the receipt?"
+  }
+}

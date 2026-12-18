@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "lessonId": "A1.06.L1",
+    "moduleId": "A1.06",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Irregular Verbs Andare, Venire, Fare & C'è / Ci Sono",
+    "objective": "Master high-frequency irregular verbs andare, venire, and fare, existential c'è / ci sono, and essential prepositions of place to navigate the city.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "andare_venire_fare",
+      "ce_ci_sono",
+      "place_prepositions"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Irregular Verbs, C'è/Ci Sono, and Place Prepositions",
+    "conciseRule": "Italian uses irregular verbs andare (to go), venire (to come), and fare (to do/make) constantly in daily navigation. To indicate existence, use c'è for singular and ci sono for plural. Combine these with prepositions like vicino a, davanti a, and tra to describe locations.",
+    "patternFormula": "Subject + Andare/Venire/Fare OR C'è/Ci Sono + Preposition + Noun",
+    "patternTable": [
+      {
+        "cue": "io (andare)",
+        "form": "vado",
+        "example": "Vado in centro."
+      },
+      {
+        "cue": "tu (venire)",
+        "form": "vieni",
+        "example": "Vieni con me?"
+      },
+      {
+        "cue": "lui/lei (fare)",
+        "form": "fa",
+        "example": "Che cosa fa?"
+      },
+      {
+        "cue": "Singular existence",
+        "form": "c'è",
+        "example": "C'è una banca qui vicino."
+      },
+      {
+        "cue": "Plural existence",
+        "form": "ci sono",
+        "example": "Ci sono molti negozi."
+      }
+    ],
+    "commonTraps": [
+      "Confusing andare (vado, vai, va) with venire (vengo, vieni, viene) when expressing movement toward or away from the speaker.",
+      "Forgetting to contract prepositions with definite articles (e.g., a + il = al, in + il = nel).",
+      "Using c'è with plural nouns instead of ci sono."
+    ],
+    "examples": [
+      {
+        "italian": "Vado alla stazione in autobus.",
+        "english": "I am going to the station by bus.",
+        "highlight": "Vado"
+      },
+      {
+        "italian": "C'è una farmacia davanti alla piazza.",
+        "english": "There is a pharmacy in front of the square.",
+        "highlight": "C'è"
+      },
+      {
+        "italian": "Il bar è vicino al museo.",
+        "english": "The bar is near the museum.",
+        "highlight": "vicino al"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "andare",
+      "italian": "andare",
+      "english": "to go",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular first-conjugation verb taking auxiliary essere.",
+      "exampleItalian": "Vado spesso al mercato.",
+      "exampleEnglish": "I often go to the market."
+    },
+    {
+      "lemma": "venire",
+      "italian": "venire",
+      "english": "to come",
+      "partOfSpeech": "verb",
+      "usageNote": "Third-conjugation irregular verb.",
+      "exampleItalian": "Vieni con me in centro?",
+      "exampleEnglish": "Are you coming with me downtown?"
+    },
+    {
+      "lemma": "fare",
+      "italian": "fare",
+      "english": "to do, to make",
+      "partOfSpeech": "verb",
+      "usageNote": "Extremely common irregular verb.",
+      "exampleItalian": "Faccio una passeggiata.",
+      "exampleEnglish": "I am taking a walk."
+    },
+    {
+      "lemma": "la banca",
+      "italian": "la banca",
+      "english": "bank",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Standard urban landmark.",
+      "exampleItalian": "La banca è aperta.",
+      "exampleEnglish": "The bank is open."
+    },
+    {
+      "lemma": "la stazione",
+      "italian": "la stazione",
+      "english": "station",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Plural is le stazioni.",
+      "exampleItalian": "La stazione è grande.",
+      "exampleEnglish": "The station is big."
+    },
+    {
+      "lemma": "davanti a",
+      "italian": "davanti a",
+      "english": "in front of",
+      "partOfSpeech": "prepositional phrase",
+      "usageNote": "Combines with definite articles (e.g., davanti alla).",
+      "exampleItalian": "Aspetto davanti al teatro.",
+      "exampleEnglish": "I am waiting in front of the theater."
+    },
+    {
+      "lemma": "vicino a",
+      "italian": "vicino a",
+      "english": "near",
+      "partOfSpeech": "prepositional phrase",
+      "usageNote": "Indicates physical proximity.",
+      "exampleItalian": "Abito vicino al parco.",
+      "exampleEnglish": "I live near the park."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia are discussing where to meet in the city center.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Giulia, dove vai?",
+        "english": "Hi Giulia, where are you going?",
+        "note": "Uses the second-person singular form of andare.",
+        "keyTokens": [
+          {
+            "surface": "vai",
+            "lemma": "andare",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "are going",
+            "grammarNote": "Present indicative of andare for tu."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Vado in centro, devo comprare un biglietto.",
+        "english": "I'm going downtown, I need to buy a ticket.",
+        "note": "Expresses destination with in centro.",
+        "keyTokens": [
+          {
+            "surface": "Vado",
+            "lemma": "andare",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I am going",
+            "grammarNote": "First person singular of andare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto, vieni anche al bar vicino alla stazione?",
+        "english": "Perfect, are you also coming to the bar near the station?",
+        "note": "Uses venire and prepositional phrase.",
+        "keyTokens": [
+          {
+            "surface": "vieni",
+            "lemma": "venire",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "are you coming",
+            "grammarNote": "Present indicative of venire."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Sì, volentieri! C'è un tavolino libero?",
+        "english": "Yes, gladly! Is there a free table?",
+        "note": "Uses c'è for singular existence.",
+        "keyTokens": [
+          {
+            "surface": "C'è",
+            "lemma": "ci essere",
+            "partOfSpeech": "verb phrase (singular)",
+            "contextualMeaning": "Is there",
+            "grammarNote": "Existential form for singular nouns."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, ci sono molti posti liberi fuori.",
+        "english": "Yes, there are many free seats outside.",
+        "note": "Uses ci sono for plural existence.",
+        "keyTokens": [
+          {
+            "surface": "ci sono",
+            "lemma": "ci essere",
+            "partOfSpeech": "verb phrase (plural)",
+            "contextualMeaning": "there are",
+            "grammarNote": "Existential form for plural nouns."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ottimo. Allora ci vediamo davanti al bar tra dieci minuti.",
+        "english": "Great. Then we'll see each other in front of the bar in ten minutes.",
+        "note": "Uses preposition davanti al.",
+        "keyTokens": [
+          {
+            "surface": "davanti al",
+            "lemma": "davanti a",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "in front of the",
+            "grammarNote": "Preposition davanti a contracted with masculine article il."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ una banca molto grande in questa via.",
+      "answer": "C'è",
+      "distractors": [
+        "Ci sono",
+        "Ecco",
+        "Trovo"
+      ],
+      "englishTranslation": "There is a very great bank on this street.",
+      "grammarTag": "ce_ci_sono",
+      "explanationEnglish": "Use 'C'è' for singular existential statements."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "La farmacia è ___ alla stazione.",
+      "answer": "vicino",
+      "distractors": [
+        "sopra",
+        "dentro",
+        "dietro"
+      ],
+      "englishTranslation": "The pharmacy is near the station.",
+      "grammarTag": "place_prepositions",
+      "explanationEnglish": "The phrase 'vicino a' means 'near'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___ molti negozi nel centro storico.",
+      "answer": "Ci sono",
+      "distractors": [
+        "C'è",
+        "Ecco",
+        "Esiste"
+      ],
+      "englishTranslation": "There are many shops in the historical center.",
+      "grammarTag": "ce_ci_sono",
+      "explanationEnglish": "Use 'ci sono' for plural nouns like 'molti negozi'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Il teatro si trova ___ il museo e la posta.",
+      "answer": "tra",
+      "distractors": [
+        "su",
+        "in",
+        "a"
+      ],
+      "englishTranslation": "The theater is located between the museum and the post office.",
+      "grammarTag": "place_prepositions",
+      "explanationEnglish": "'Tra' (or 'fra') means 'between' two locations."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "andare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Domani ___ a Roma in treno.",
+      "conjugatedAnswer": "vado",
+      "distractors": [
+        "vieni",
+        "andiamo",
+        "vado un"
+      ],
+      "englishTranslation": "Tomorrow I am going to Rome by train.",
+      "explanationEnglish": "First person singular of andare is 'vado'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "venire",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ con noi al ristorante?",
+      "conjugatedAnswer": "vieni",
+      "distractors": [
+        "vado",
+        "viene",
+        "venite"
+      ],
+      "englishTranslation": "Are you coming with us to the restaurant?",
+      "explanationEnglish": "Second person singular of venire is 'vieni'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una passeggiata in centro.",
+      "conjugatedAnswer": "facciamo",
+      "distractors": [
+        "fate",
+        "fanno",
+        "faciamo"
+      ],
+      "englishTranslation": "We are taking a walk downtown.",
+      "explanationEnglish": "First person plural of fare is 'facciamo'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "andare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I ragazzi ___ alla stazione a piedi.",
+      "conjugatedAnswer": "vanno",
+      "distractors": [
+        "vengono",
+        "fanno",
+        "andate"
+      ],
+      "englishTranslation": "The boys are going to the station on foot.",
+      "explanationEnglish": "Third person plural of andare is 'vanno'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I am going to the bank in front of the square.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vado alla banca davanti alla piazza.",
+      "acceptableVariants": [
+        "Vado in banca davanti alla piazza"
+      ],
+      "keyGrammarPoint": "Uses vado (andare) and davanti a preposition."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Are you coming with me to the station?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vieni con me alla stazione?",
+      "acceptableVariants": [
+        "Vieni con me in stazione?"
+      ],
+      "keyGrammarPoint": "Uses vieni (venire) for second person singular."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "There are many nice bars near the museum.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Ci sono molti bar carini vicino al museo.",
+      "acceptableVariants": [
+        "Ci sono tanti bar vicino al museo."
+      ],
+      "keyGrammarPoint": "Uses plural existential ci sono and vicino al."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are giving directions to a friend visiting your city. Write 3 to 5 sentences describing where you are going, what is located near the central square, and inviting your friend to come along.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "andare / venire conjugation",
+      "c'è / ci sono existence",
+      "prepositions of place (davanti a, vicino a)"
+    ],
+    "modelResponseItalian": "Ciao! Adesso vado in centro. Vicino alla piazza principale c'è una bella fontana e ci sono molti caffè storici. Tu vieni con me? Possiamo prendere un caffè davanti al teatro.",
+    "modelResponseEnglish": "Hi! Right now I am going downtown. Near the main square there is a beautiful fountain and there are many historical cafes. Are you coming with me? We can grab a coffee in front of the theater."
+  }
+}

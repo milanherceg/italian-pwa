@@ -15,6 +15,7 @@ import {
   Snowflake,
   Sparkles,
 } from "lucide-react";
+import { PwaInstallBanner } from "@/components/pwa/PwaInstallBanner";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -376,6 +377,8 @@ export function TodayDashboardClient({
           </div>
         </Card>
       )}
+
+      <PwaInstallBanner />
 
       {/* 12-Column Desktop Bento Grid */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:gap-5">

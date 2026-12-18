@@ -1,0 +1,405 @@
+{
+  "meta": {
+    "lessonId": "A1.02.L4",
+    "moduleId": "A1.02",
+    "cefrLevel": "A1",
+    "orderIndex": 4,
+    "title": "Conversation: Ordering Coffee and Pastries at the Bar",
+    "objective": "Master polite cafe ordering using 'vorrei', conversational fillers, and natural spoken turns al banco.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "articles",
+      "noun_gender_number",
+      "vorrei",
+      "polite_requests"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Pragmatic Ordering and Conversational Fillers at the Italian Bar",
+    "conciseRule": "In Italy, ordering at the bar requires specific polite formulas like 'vorrei' (I would like) rather than direct commands. Natural spoken exchanges rely on polite greetings, conversational fillers like 'allora' and 'sì, ecco', and specifying payment preference ('al banco' or 'al tavolo').",
+    "patternFormula": "Greeting + Polite Request (Vorrei + noun) + Specification + Payment Confirmation",
+    "patternTable": [
+      {
+        "cue": "Greeting the Barista",
+        "form": "Buongiorno / Salve",
+        "example": "Buongiorno, un cornetto per favore."
+      },
+      {
+        "cue": "Polite Desire",
+        "form": "Vorrei + noun",
+        "example": "Vorrei un caffè macchiato."
+      },
+      {
+        "cue": "Conversational Filler",
+        "form": "Allora / Senti",
+        "example": "Allora, prendo anche un bicchiere d'acqua."
+      },
+      {
+        "cue": "Payment Location",
+        "form": "Pago alla cassa / Al banco",
+        "example": "Pago alla cassa, grazie."
+      },
+      {
+        "cue": "Expressing Thanks",
+        "form": "Grazie mille / Gentilissimo",
+        "example": "Grazie, buona giornata!"
+      }
+    ],
+    "commonTraps": [
+      "Translating English 'I want' directly as 'Voglio', which sounds overly blunt and demanding in an Italian cafe.",
+      "Forgetting to pay at the cash register (la cassa) first in many busy traditional Italian bars before ordering from the barista.",
+      "Confusing 'un' and 'uno' when ordering masculine nouns beginning with s+consonant or z."
+    ],
+    "examples": [
+      {
+        "italian": "Buongiorno, vorrei un cappuccino e una brioche alla marmellata.",
+        "english": "Good morning, I would like a cappuccino and a jam croissant.",
+        "highlight": "vorrei"
+      },
+      {
+        "italian": "Scusi, pago alla cassa o direttamente qui?",
+        "english": "Excuse me, do I pay at the cash register or directly here?",
+        "highlight": "pago alla cassa"
+      },
+      {
+        "italian": "Ecco a Lei, un caffè macchiato caldo.",
+        "english": "Here you go, a hot macchiato coffee.",
+        "highlight": "Ecco a Lei"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il banco",
+      "italian": "il banco",
+      "english": "counter",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Drinking coffee al banco is typically cheaper than sitting at a table (al tavolo).",
+      "exampleItalian": "Prendo il caffè al banco.",
+      "exampleEnglish": "I'll have my coffee at the counter."
+    },
+    {
+      "lemma": "la cassa",
+      "italian": "la cassa",
+      "english": "cash register / checkout",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "In many Italian bars, you pay here first and bring your receipt to the barman.",
+      "exampleItalian": "Pago il conto alla cassa.",
+      "exampleEnglish": "I'll pay the bill at the cash register."
+    },
+    {
+      "lemma": "allora",
+      "italian": "allora",
+      "english": "so / then",
+      "partOfSpeech": "adverb / filler",
+      "usageNote": "Extremely common spoken filler used to pause or transition thoughts.",
+      "exampleItalian": "Allora, prendo un espresso.",
+      "exampleEnglish": "So, I'll have an espresso."
+    },
+    {
+      "lemma": "ecco",
+      "italian": "ecco",
+      "english": "here is / here are",
+      "partOfSpeech": "interjection",
+      "usageNote": "Used when handing items over or confirming something.",
+      "exampleItalian": "Ecco lo scontrino.",
+      "exampleEnglish": "Here is the receipt."
+    },
+    {
+      "lemma": "lo scontrino",
+      "italian": "lo scontrino",
+      "english": "receipt",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Must be kept and shown to the barista after paying.",
+      "exampleItalian": "Dov'è lo scontrino?",
+      "exampleEnglish": "Where is the receipt?"
+    },
+    {
+      "lemma": "caldo",
+      "italian": "caldo",
+      "english": "hot",
+      "partOfSpeech": "adjective",
+      "usageNote": "Used frequently to specify temperature of milk or drinks.",
+      "exampleItalian": "Vorrei il latte caldo.",
+      "exampleEnglish": "I would like hot milk."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco steps into a busy morning cafe in Rome to grab a quick breakfast before work.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno! Scusi, vorrei un caffè macchiato e un cornetto.",
+        "english": "Good morning! Excuse me, I would like a macchiato coffee and a croissant.",
+        "note": "Starting with a polite 'Scusi' is essential in a crowded bar.",
+        "keyTokens": [
+          {
+            "surface": "vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "verb (1st sg. conditional)",
+            "contextualMeaning": "I would like",
+            "grammarNote": "Conditional of volere used for polite requests."
+          },
+          {
+            "surface": "cornetto",
+            "lemma": "cornetto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "croissant",
+            "grammarNote": "The standard Italian breakfast pastry."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Buongiorno. Vuole il cornetto vuoto o ripieno?",
+        "english": "Good morning. Do you want an empty or filled croissant?",
+        "note": "Baristas often ask clarifying questions rapidly.",
+        "keyTokens": [
+          {
+            "surface": "ripieno",
+            "lemma": "ripieno",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "filled",
+            "grammarNote": "Refers to jam, chocolate, or custard filling."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ripieno alla crema, per favore. Quanto costa?",
+        "english": "Filled with custard, please. How much does it cost?",
+        "note": "Specifying filling type immediately.",
+        "keyTokens": [
+          {
+            "surface": "alla crema",
+            "lemma": "crema",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "with custard filling",
+            "grammarNote": "'Alla' combines preposition a + la."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Sono due euro e cinquanta. Paga alla cassa, per cortesia.",
+        "english": "It's two euros and fifty cents. Pay at the cash register, please.",
+        "note": "Standard prompt to settle payment first.",
+        "keyTokens": [
+          {
+            "surface": "alla cassa",
+            "lemma": "cassa",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "at the cash register",
+            "grammarNote": "Location indicator with preposition a."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Va bene, ecco lo scontrino.",
+        "english": "Alright, here is the receipt.",
+        "note": "Marco returns from the register with his receipt.",
+        "keyTokens": [
+          {
+            "surface": "scontrino",
+            "lemma": "scontrino",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "receipt",
+            "grammarNote": "Required proof of payment."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Perfetto. Ecco a Lei il caffè e il cornetto caldo.",
+        "english": "Perfect. Here is your coffee and the warm croissant.",
+        "note": "Polite delivery using formal Lei.",
+        "keyTokens": [
+          {
+            "surface": "Ecco a Lei",
+            "lemma": "ecco",
+            "partOfSpeech": "interjection phrase",
+            "contextualMeaning": "Here you are",
+            "grammarNote": "Polite formula when handing items to a customer."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Grazie mille, buona giornata!",
+        "english": "Thanks a lot, have a good day!",
+        "note": "Friendly parting wish.",
+        "keyTokens": [
+          {
+            "surface": "buona giornata",
+            "lemma": "buona giornata",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "have a good day",
+            "grammarNote": "Standard daytime farewell."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno, ___ un caffè espresso e un bicchiere d'acqua.",
+      "answer": "vorrei",
+      "distractors": [
+        "voglio",
+        "vorrebbe",
+        "vogliamo"
+      ],
+      "englishTranslation": "Good morning, I would like an espresso and a glass of water.",
+      "grammarTag": "vorrei",
+      "explanationEnglish": "'Vorrei' is the polite conditional form of volere used for ordering."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Scusi, dove posso pagare? Alla ___",
+      "answer": "cassa",
+      "distractors": [
+        "banco",
+        "tavolo",
+        "scontrino"
+      ],
+      "englishTranslation": "Excuse me, where can I pay? At the cash register.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "'La cassa' is the cash register where payment is made in Italian cafes."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Prendo il caffè al ___, grazie.",
+      "answer": "banco",
+      "distractors": [
+        "cassa",
+        "tazza",
+        "brioche"
+      ],
+      "englishTranslation": "I'll take my coffee at the counter, thanks.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "'Al banco' refers to consuming food or drink standing at the bar counter."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ecco ___ per il pagamento.",
+      "answer": "lo scontrino",
+      "distractors": [
+        "il banco",
+        "la tazza",
+        "un cornetto"
+      ],
+      "englishTranslation": "Here is the receipt for the payment.",
+      "grammarTag": "articles",
+      "explanationEnglish": "Masculine nouns starting with s+consonant take the article 'lo' and become 'lo scontrino'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "Salve, ___ un cappuccino tiepido.",
+      "conjugatedAnswer": "vorrei",
+      "distractors": [
+        "voglio",
+        "vuole",
+        "vogliamo"
+      ],
+      "englishTranslation": "Hello, I would like a lukewarm cappuccino.",
+      "explanationEnglish": "The first person singular conditional of volere is 'vorrei'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "pagare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Dove ___ io? Alla cassa?",
+      "conjugatedAnswer": "pago",
+      "distractors": [
+        "paghi",
+        "paga",
+        "paghiamo"
+      ],
+      "englishTranslation": "Where do I pay? At the cash register?",
+      "explanationEnglish": "Regular -are verbs take -o for the first person singular: pago."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "prendere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Allora, ___ un succo d'arancia.",
+      "conjugatedAnswer": "prendo",
+      "distractors": [
+        "prendi",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "So, I'll take an orange juice.",
+      "explanationEnglish": "Regular -ere verbs take -o for the first person singular: prendo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Scusi, che cosa ___?",
+      "conjugatedAnswer": "vuole",
+      "distractors": [
+        "voglio",
+        "vuoi",
+        "vogliamo"
+      ],
+      "englishTranslation": "Excuse me, what would you like?",
+      "explanationEnglish": "The polite formal third person singular present of volere is 'vuole'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Good morning, I would like an espresso and a croissant with jam.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Buongiorno, vorrei un caffè espresso e un cornetto alla marmellata.",
+      "acceptableVariants": [
+        "Salve, vorrei un espresso e una brioche alla marmellata."
+      ],
+      "keyGrammarPoint": "Use 'vorrei' for polite ordering and 'alla marmellata' for jam filling."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Excuse me, where do I pay? At the cash register?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Scusi, dove pago? Alla cassa?",
+      "acceptableVariants": [
+        "Scusi, dove devo pagare? Alla cassa?"
+      ],
+      "keyGrammarPoint": "Inquiry about payment location in Italian bars."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Here is the receipt. I'll take my coffee at the counter.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ecco lo scontrino. Prendo il caffè al banco.",
+      "acceptableVariants": [
+        "Ecco lo scontrino, prendo un caffè al banco."
+      ],
+      "keyGrammarPoint": "Combining 'Ecco lo scontrino' with 'al banco' specification."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you walk into a busy Roman cafe on your way to work. Write a short conversation (3-4 sentences) where you greet the barista, politely order a coffee and a pastry, ask where to pay, and thank them.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "vorrei + noun",
+      "pago alla cassa",
+      "al banco vs al tavolo"
+    ],
+    "modelResponseItalian": "Buongiorno! Scusi, vorrei un cappuccino e un cornetto alla cioccolata. Pago alla cassa? Ecco lo scontrino. Grazie mille, buona giornata!",
+    "modelResponseEnglish": "Good morning! Excuse me, I would like a cappuccino and a chocolate croissant. Do I pay at the cash register? Here is the receipt. Thanks a lot, have a good day!"
+  }
+}

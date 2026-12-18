@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "lessonId": "A1.07.L1",
+    "moduleId": "A1.07",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Demonstratives and Color Agreement",
+    "objective": "Master demonstrative adjectives (questo, quello) and color agreement when shopping for clothing and goods.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "demonstratives",
+      "colors_agreement",
+      "quantifiers"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Demonstrative Adjectives and Color Agreement",
+    "conciseRule": "Demonstrative adjectives (questo for close items, quello for distant items) must agree in gender and number with the noun they modify, often taking contracted forms similar to definite articles. Colors placed after nouns also match the noun in gender and number.",
+    "patternFormula": "questo/quello + noun OR noun + color (matching gender/number)",
+    "patternTable": [
+      {
+        "cue": "Masculine singular (starting with consonant)",
+        "form": "questo / quel",
+        "example": "questo cappotto / quel cappotto"
+      },
+      {
+        "cue": "Masculine singular (starting with s+consonant/z)",
+        "form": "questo / quello",
+        "example": "questo zaino / quello zaino"
+      },
+      {
+        "cue": "Feminine singular",
+        "form": "questa / quella",
+        "example": "questa giacca / quella giacca"
+      },
+      {
+        "cue": "Masculine plural",
+        "form": "questi / quei, quegli",
+        "example": "questi pantaloni / quei pantaloni"
+      },
+      {
+        "cue": "Feminine plural",
+        "form": "queste / quelle",
+        "example": "queste scarpe / quelle scarpe"
+      }
+    ],
+    "commonTraps": [
+      "Using 'quello' directly before a masculine noun without checking the initial letter; remember 'quel', 'quello', and 'quei', 'quegli' follow definite article rules.",
+      "Forgetting that color adjectives follow the noun and change endings (-o/-a for singular, -i/-e for plural)."
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei comprare questa giacca blu.",
+        "english": "I would like to buy this blue jacket.",
+        "highlight": "questa giacca blu"
+      },
+      {
+        "italian": "Quanto costa quel cappotto nero?",
+        "english": "How much does that black coat cost?",
+        "highlight": "quel cappotto nero"
+      },
+      {
+        "italian": "Mi piacciono quei pantaloni larghi.",
+        "english": "I like those loose trousers.",
+        "highlight": "quei pantaloni"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "giacca",
+      "italian": "la giacca",
+      "english": "jacket",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Refers to outerwear jackets or suit coats.",
+      "exampleItalian": "Questa giacca è elegante.",
+      "exampleEnglish": "This jacket is elegant."
+    },
+    {
+      "lemma": "cappotto",
+      "italian": "il cappotto",
+      "english": "coat",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Heavy winter coat.",
+      "exampleItalian": "Quel cappotto è molto caldo.",
+      "exampleEnglish": "That coat is very warm."
+    },
+    {
+      "lemma": "pantaloni",
+      "italian": "i pantaloni",
+      "english": "trousers / pants",
+      "partOfSpeech": "masculine plural noun",
+      "usageNote": "Always used in the plural form in Italian.",
+      "exampleItalian": "Cerco dei pantaloni neri.",
+      "exampleEnglish": "I am looking for black trousers."
+    },
+    {
+      "lemma": "scarpa",
+      "italian": "la scarpa",
+      "english": "shoe",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Usually referred to in plural (le scarpe).",
+      "exampleItalian": "Queste scarpe sono comode.",
+      "exampleEnglish": "These shoes are comfortable."
+    },
+    {
+      "lemma": "blu",
+      "italian": "blu",
+      "english": "blue",
+      "partOfSpeech": "adjective",
+      "usageNote": "Invariable color adjective; does not change endings.",
+      "exampleItalian": "Ho comprato una camicia blu.",
+      "exampleEnglish": "I bought a blue shirt."
+    },
+    {
+      "lemma": "nero",
+      "italian": "nero/a",
+      "english": "black",
+      "partOfSpeech": "adjective",
+      "usageNote": "Standard color adjective that agrees in gender and number.",
+      "exampleItalian": "Il vestito nero è perfetto.",
+      "exampleEnglish": "The black dress is perfect."
+    }
+  ],
+  "dialogue": {
+    "setting": "A customer is shopping in a clothing boutique and asking the shop assistant about different items.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Cliente",
+        "italian": "Scusi, quanto costa questa giacca?",
+        "english": "Excuse me, how much does this jacket cost?",
+        "note": "Use 'questa' for an item near the speaker.",
+        "keyTokens": [
+          {
+            "surface": "questa",
+            "lemma": "questo",
+            "partOfSpeech": "demonstrative adjective",
+            "contextualMeaning": "this",
+            "grammarNote": "Feminine singular demonstrative agreeing with giacca."
+          },
+          {
+            "surface": "giacca",
+            "lemma": "giacca",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "jacket",
+            "grammarNote": "Standard feminine singular noun."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Questa giacca costa ottanta euro, signora.",
+        "english": "This jacket costs eighty euros, madam.",
+        "note": "Polite address using 'signora'.",
+        "keyTokens": [
+          {
+            "surface": "costa",
+            "lemma": "costare",
+            "partOfSpeech": "verb (3rd sg. present)",
+            "contextualMeaning": "costs",
+            "grammarNote": "Present indicative of costare."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "E invece quel cappotto là vicino alla vetrina?",
+        "english": "And what about that coat over there near the window?",
+        "note": "Use 'quel' before a masculine singular noun starting with a consonant.",
+        "keyTokens": [
+          {
+            "surface": "quel",
+            "lemma": "quello",
+            "partOfSpeech": "demonstrative adjective",
+            "contextualMeaning": "that",
+            "grammarNote": "Contracted masculine singular form before consonants."
+          },
+          {
+            "surface": "cappotto",
+            "lemma": "cappotto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "coat",
+            "grammarNote": "Masculine singular noun."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Quel cappotto nero è in offerta a centocinquanta euro.",
+        "english": "That black coat is on sale for one hundred and fifty euros.",
+        "note": "Adjective 'nero' follows the noun and agrees with 'cappotto'.",
+        "keyTokens": [
+          {
+            "surface": "nero",
+            "lemma": "nero",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "black",
+            "grammarNote": "Masculine singular adjective matching cappotto."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Mi piacciono anche quei pantaloni blu.",
+        "english": "I also like those blue trousers.",
+        "note": "'quei' is the plural demonstrative for masculine nouns starting with a consonant.",
+        "keyTokens": [
+          {
+            "surface": "quei",
+            "lemma": "quello",
+            "partOfSpeech": "demonstrative adjective",
+            "contextualMeaning": "those",
+            "grammarNote": "Plural form corresponding to 'quel'."
+          },
+          {
+            "surface": "blu",
+            "lemma": "blu",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "blue",
+            "grammarNote": "Invariable color adjective."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Sono eccellenti. Vuole provarli?",
+        "english": "They are excellent. Would you like to try them on?",
+        "note": "Direct pronoun attachment with infinitive.",
+        "keyTokens": [
+          {
+            "surface": "provarli",
+            "lemma": "provare",
+            "partOfSpeech": "verb infinitive + pronoun",
+            "contextualMeaning": "to try them on",
+            "grammarNote": "Infinitive with direct object pronoun 'li'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Vorrei comprare ___ giacca rossa.",
+      "answer": "questa",
+      "distractors": [
+        "questo",
+        "questi",
+        "queste"
+      ],
+      "englishTranslation": "I would like to buy this red jacket.",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Feminine singular noun 'giacca' requires the feminine singular demonstrative 'questa'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Guarda ___ cappotto elegante!",
+      "answer": "quel",
+      "distractors": [
+        "quello",
+        "quelli",
+        "quelle"
+      ],
+      "englishTranslation": "Look at that elegant coat!",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Masculine singular noun 'cappotto' starting with a consonant takes 'quel'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Compro ___ scarpe comode per camminare.",
+      "answer": "queste",
+      "distractors": [
+        "questi",
+        "questa",
+        "questo"
+      ],
+      "englishTranslation": "I am buying these comfortable shoes for walking.",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Feminine plural noun 'scarpe' requires the feminine plural demonstrative 'queste'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Non mi piacciono ___ pantaloni larghi.",
+      "answer": "quei",
+      "distractors": [
+        "quegli",
+        "quello",
+        "quella"
+      ],
+      "englishTranslation": "I don't like those loose trousers.",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Masculine plural noun 'pantaloni' starting with a consonant takes 'quei'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "costare",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Quanto ___ questa camicia?",
+      "conjugatedAnswer": "costa",
+      "distractors": [
+        "costo",
+        "costiamo",
+        "costano"
+      ],
+      "englishTranslation": "How much does this shirt cost?",
+      "explanationEnglish": "Third person singular 'costa' agrees with the singular subject 'questa camicia'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ comprare un cappotto nuovo.",
+      "conjugatedAnswer": "voglio",
+      "distractors": [
+        "vuole",
+        "vogliamo",
+        "vuoi"
+      ],
+      "englishTranslation": "I want to buy a new coat.",
+      "explanationEnglish": "First person singular of volere is 'voglio'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "piacere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Mi ___ queste scarpe.",
+      "conjugatedAnswer": "piacciono",
+      "distractors": [
+        "piace",
+        "piacciamo",
+        "piaci"
+      ],
+      "englishTranslation": "I like these shoes.",
+      "explanationEnglish": "Plural subject 'queste scarpe' requires the plural verb form 'piacciono'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "provare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Vuoi ___ questa giacca?",
+      "conjugatedAnswer": "provare",
+      "distractors": [
+        "provo",
+        "proviamo",
+        "provano"
+      ],
+      "englishTranslation": "Do you want to try on this jacket?",
+      "explanationEnglish": "After a modal verb like 'vuoi', the second verb remains in the infinitive form 'provare'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "How much does this jacket cost?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quanto costa questa giacca?",
+      "acceptableVariants": [
+        "Quanto viene questa giacca?"
+      ],
+      "keyGrammarPoint": "Use 'questo' demonstrative and singular verb 'costa'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "I want to buy those black shoes.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Voglio comprare quelle scarpe nere.",
+      "acceptableVariants": [
+        "Desidero comprare quelle scarpe nere."
+      ],
+      "keyGrammarPoint": "Plural feminine demonstrative 'quelle' and color agreement 'nere'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Do you like that blue coat?",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Ti piace quel cappotto blu?",
+      "acceptableVariants": [
+        "Le piace quel cappotto blu?"
+      ],
+      "keyGrammarPoint": "Use 'quel' before masculine singular noun and invariable color 'blu'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are at a clothing store in Italy. Write a short message to a friend describing 3 items you are looking at, including their colors and whether you like them.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "Demonstratives (questo/quello and forms)",
+      "Color adjective agreement",
+      "Expressing likes with piacere"
+    ],
+    "modelResponseItalian": "Oggi sono in negozio. Mi piace molto questa giacca rossa. Voglio comprare anche quel cappotto nero e quei pantaloni blu.",
+    "modelResponseEnglish": "Today I am at the store. I really like this red jacket. I also want to buy that black coat and those blue trousers."
+  }
+}

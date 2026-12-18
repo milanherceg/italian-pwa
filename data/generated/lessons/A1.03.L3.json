@@ -1,0 +1,407 @@
+{
+  "meta": {
+    "lessonId": "A1.03.L3",
+    "moduleId": "A1.03",
+    "cefrLevel": "A1",
+    "orderIndex": 3,
+    "title": "Practice: Numbers, Time, and Calendar Mastery",
+    "objective": "Consolidate cardinal numbers, telling time, days, months, and essential prepositions through integrated drills and contrastive practice.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "numbers",
+      "telling_time",
+      "prepositions_a_in_di"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Mastering Time, Dates, and Prepositions",
+    "conciseRule": "Use 'sono le' for hours after one, and 'è l'una' for one o'clock. Combine the preposition 'a' with hours (alle due), 'in' with months and seasons (in gennaio, in estate), and 'di' for possession or origin.",
+    "patternFormula": "è l'una / sono le [ora] + alle [ora] | in [mese/stagione] | di [origine/possesso]",
+    "patternTable": [
+      {
+        "cue": "One o'clock",
+        "form": "è l'una",
+        "example": "È l'una e un quarto."
+      },
+      {
+        "cue": "Two o'clock onwards",
+        "form": "sono le + [numero]",
+        "example": "Sono le tre e mezza."
+      },
+      {
+        "cue": "At what time",
+        "form": "alle + [ora]",
+        "example": "Ci vediamo alle otto."
+      },
+      {
+        "cue": "Months and seasons",
+        "form": "in + [mese/stagione]",
+        "example": "Vengo in Italia in agosto."
+      }
+    ],
+    "commonTraps": [
+      "Saying 'sono l'una' instead of 'è l'una' for one o'clock.",
+      "Using 'a' instead of 'in' before months (use 'in gennaio', not 'a gennaio').",
+      "Forgetting to contract prepositions with definite articles (e.g., di + il = del)."
+    ],
+    "examples": [
+      {
+        "italian": "Il treno parte alle quindici e trenta.",
+        "english": "The train leaves at fifteen thirty.",
+        "highlight": "alle"
+      },
+      {
+        "italian": "Il mio compleanno è in primavera.",
+        "english": "My birthday is in spring.",
+        "highlight": "in"
+      },
+      {
+        "italian": "Sono le due del pomeriggio.",
+        "english": "It is two in the afternoon.",
+        "highlight": "del"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "appuntamento",
+      "italian": "l'appuntamento",
+      "english": "appointment",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used for both professional and casual meetings.",
+      "exampleItalian": "Ho un appuntamento alle dieci.",
+      "exampleEnglish": "I have an appointment at ten."
+    },
+    {
+      "lemma": "orario",
+      "italian": "l'orario",
+      "english": "schedule / timetable",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Refers to opening hours or train/bus schedules.",
+      "exampleItalian": "Qual è l'orario di apertura?",
+      "exampleEnglish": "What are the opening hours?"
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "delay / lateness",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Commonly used with the verb 'essere' (essere in ritardo).",
+      "exampleItalian": "Il treno è in ritardo.",
+      "exampleEnglish": "The train is delayed."
+    },
+    {
+      "lemma": "puntuale",
+      "italian": "puntuale",
+      "english": "on time / punctual",
+      "partOfSpeech": "adjective",
+      "usageNote": "Invariable for masculine and feminine singular (-i in plural).",
+      "exampleItalian": "Maria è sempre puntuale.",
+      "exampleEnglish": "Maria is always on time."
+    },
+    {
+      "lemma": "circa",
+      "italian": "circa",
+      "english": "approximately / around",
+      "partOfSpeech": "adverb",
+      "usageNote": "Often placed before numbers or times.",
+      "exampleItalian": "Arrivo in circa dieci minuti.",
+      "exampleEnglish": "I am arriving in about ten minutes."
+    },
+    {
+      "lemma": "subito",
+      "italian": "subito",
+      "english": "immediately / right away",
+      "partOfSpeech": "adverb",
+      "usageNote": "Emphasizes prompt action.",
+      "exampleItalian": "Partiamo subito?",
+      "exampleEnglish": "Are we leaving right away?"
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia confirm their meeting details outside a café.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Giulia",
+        "italian": "Scusa il ritardo! Che ore sono?",
+        "english": "Sorry for the delay! What time is it?",
+        "note": "A common informal opening when running late.",
+        "keyTokens": [
+          {
+            "surface": "ritardo",
+            "lemma": "ritardo",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "delay",
+            "grammarNote": "Used in the fixed expression 'essere in ritardo'."
+          },
+          {
+            "surface": "Che ore sono",
+            "lemma": "che ore essere",
+            "partOfSpeech": "phrase",
+            "contextualMeaning": "What time is it",
+            "grammarNote": "Standard plural question for hours beyond one."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Non ti preoccupare. Sono le tre e un quarto.",
+        "english": "Don't worry. It is a quarter past three.",
+        "note": "Notice 'sono le' for plural hours.",
+        "keyTokens": [
+          {
+            "surface": "tre e un quarto",
+            "lemma": "tre e un quarto",
+            "partOfSpeech": "phrase",
+            "contextualMeaning": "quarter past three",
+            "grammarNote": "Combination of number and fraction."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Perfetto, il nostro appuntamento è alle quindici e trenta.",
+        "english": "Perfect, our appointment is at fifteen thirty.",
+        "note": "Using the 24-hour clock format.",
+        "keyTokens": [
+          {
+            "surface": "appuntamento",
+            "lemma": "appuntamento",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "appointment",
+            "grammarNote": "Masculine noun starting with a vowel."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto. Abbiamo circa quindici minuti prima di entrare.",
+        "english": "Exactly. We have about fifteen minutes before going in.",
+        "note": "Using 'circa' for approximation.",
+        "keyTokens": [
+          {
+            "surface": "circa",
+            "lemma": "circa",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "approximately",
+            "grammarNote": "Invariable adverb."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Prendiamo un caffè veloce al bar qui vicino?",
+        "english": "Shall we grab a quick coffee at the café nearby?",
+        "note": "A natural conversational suggestion.",
+        "keyTokens": [
+          {
+            "surface": "caffè",
+            "lemma": "caffè",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "coffee",
+            "grammarNote": "Invariable masculine noun ending in an accented vowel."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente, andiamo subito!",
+        "english": "Certainly, let's go right away!",
+        "note": "Enthusiastic agreement.",
+        "keyTokens": [
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "immediately",
+            "grammarNote": "Indicates urgency."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "La riunione è fissata ___ tre del pomeriggio.",
+      "answer": "alle",
+      "distractors": [
+        "a",
+        "in",
+        "per"
+      ],
+      "englishTranslation": "The meeting is scheduled at three in the afternoon.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "Use 'alle' (a + le) before plural clock hours."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Il corso di italiano inizia ___ settembre.",
+      "answer": "in",
+      "distractors": [
+        "a",
+        "di",
+        "su"
+      ],
+      "englishTranslation": "The Italian course begins in September.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "Use the preposition 'in' before months and seasons."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Scusa, oggi sono ___ ritardo di dieci minuti.",
+      "answer": "in",
+      "distractors": [
+        "a",
+        "di",
+        "per"
+      ],
+      "englishTranslation": "Sorry, today I am ten minutes late.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "The idiomatic expression for being late is 'essere in ritardo'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "___ l'una e mezza quando arriviamo al ristorante.",
+      "answer": "È",
+      "distractors": [
+        "Sono",
+        "Ha",
+        "Fanno"
+      ],
+      "englishTranslation": "It is half past one when we arrive at the restaurant.",
+      "grammarTag": "telling_time",
+      "explanationEnglish": "Use the singular verb 'è' with 'l'una'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Il treno arriva al binario quattro tra ___ minuti.",
+      "answer": "cento",
+      "distractors": [
+        "centesimo",
+        "centinaio",
+        "centesimi"
+      ],
+      "englishTranslation": "The train arrives at platform four in a hundred minutes.",
+      "grammarTag": "numbers",
+      "explanationEnglish": "Cardinal number 'cento' is used here without modification before minutes."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ sempre puntuale ai miei appuntamenti.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "I am always on time for my appointments.",
+      "explanationEnglish": "The first-person singular present of 'essere' is 'sono'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "partire",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ alle otto in punto.",
+      "conjugatedAnswer": "partiamo",
+      "distractors": [
+        "partite",
+        "partono",
+        "partisco"
+      ],
+      "englishTranslation": "We leave at eight sharp.",
+      "explanationEnglish": "The first-person plural of regular third-conjugation verb 'partire' is 'partiamo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ un impegno importante domani?",
+      "conjugatedAnswer": "hai",
+      "distractors": [
+        "ho",
+        "ha",
+        "avete"
+      ],
+      "englishTranslation": "Do you have an important commitment tomorrow?",
+      "explanationEnglish": "The second-person singular present of 'avere' is 'hai'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "arrivare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I clienti ___ con dieci minuti di ritardo.",
+      "conjugatedAnswer": "arrivano",
+      "distractors": [
+        "arrivate",
+        "arriviamo",
+        "arriva"
+      ],
+      "englishTranslation": "The clients arrive with a ten-minute delay.",
+      "explanationEnglish": "The third-person plural of regular first-conjugation verb 'arrivare' ends in '-ano'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "What time is it? It is two o'clock.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Che ore sono? Sono le due.",
+      "acceptableVariants": [
+        "Che ora è? Sono le due."
+      ],
+      "keyGrammarPoint": "Use 'sono le' for hours two and above."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "My birthday is in July.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Il mio compleanno è in luglio.",
+      "acceptableVariants": [
+        "La mia festa di compleanno è in luglio."
+      ],
+      "keyGrammarPoint": "Use 'in' before months."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We have an appointment at half past four.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Abbiamo un appuntamento alle quattro e mezza.",
+      "acceptableVariants": [
+        "Abbiamo un appuntamento alle quattro e mezzo."
+      ],
+      "keyGrammarPoint": "Use 'alle' for time and 'e mezza' for half past."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "The train leaves in one hundred minutes.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Il treno parte tra cento minuti.",
+      "acceptableVariants": [
+        "Il treno parte in cento minuti."
+      ],
+      "keyGrammarPoint": "Cardinal numbers and preposition 'tra/fra'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short message to a friend explaining your schedule for tomorrow. Mention when you wake up, when your appointment is (using time and prepositions), and confirm you will be on time.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "telling time with 'sono le' / 'è l'una'",
+      "prepositions 'alle' and 'in'",
+      "vocabulary like 'appuntamento', 'ritardo', and 'puntuale'"
+    ],
+    "modelResponseItalian": "Domani mi sveglio alle sette del mattino. Ho un appuntamento di lavoro alle dieci e un quarto. Per fortuna arrivo sempre puntuale. Ci vediamo in centro alle tredici.",
+    "modelResponseEnglish": "Tomorrow I wake up at seven in the morning. I have a work appointment at a quarter past ten. Luckily I always arrive on time. We will meet downtown at one o'clock."
+  }
+}

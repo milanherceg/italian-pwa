@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "lessonId": "A1.04.L2",
+    "moduleId": "A1.04",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Daily Routine & High-Frequency Collocations",
+    "objective": "Master essential daily routine verbs, morning habits, and common collocations in contemporary Italian.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "present_regular_are",
+      "present_regular_ere",
+      "present_regular_ire",
+      "negation"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Collocations and Verb-Noun Pairings in Italian Daily Life",
+    "conciseRule": "In Italian, everyday actions are formed by pairing specific verbs with exact nouns rather than literal word-for-word translations. Notice how we use 'fare' (to do/make) for administrative or housekeeping tasks, and reflexive verbs for personal hygiene. Always learn verbs together with their common objects to sound natural.",
+    "patternFormula": "Verb (Present) + Direct Object / Reflexive Pronoun + Time Expression",
+    "patternTable": [
+      {
+        "cue": "Hygiene & Personal Care",
+        "form": "alzarsi / lavarsi",
+        "example": "Mi alzo presto e mi lavo la faccia."
+      },
+      {
+        "cue": "Morning Nutrition",
+        "form": "fare colazione",
+        "example": "Faccio colazione alle sette."
+      },
+      {
+        "cue": "Work & Commuting",
+        "form": "lavorare / prendere",
+        "example": "Lavoro in ufficio e prendo il treno."
+      },
+      {
+        "cue": "Evening Wind-down",
+        "form": "tornare / guardare",
+        "example": "Torno a casa tardi e guardo la TV."
+      }
+    ],
+    "commonTraps": [
+      "Do not translate 'to take breakfast' literally as prendere la colazione; Italians always use the fixed collocation fare colazione.",
+      "Remember that reflexive verbs require the correct reflexive pronoun (mi, ti, si, ci, vi, si) placed directly before the conjugated verb."
+    ],
+    "examples": [
+      {
+        "italian": "Ogni mattina mi sveglio alle sei e mezza.",
+        "english": "Every morning I wake up at half past six.",
+        "highlight": "mi sveglio"
+      },
+      {
+        "italian": "Prendo un caffè veloce prima di uscire.",
+        "english": "I grab a quick coffee before going out.",
+        "highlight": "Prendo un caffè"
+      },
+      {
+        "italian": "Non guardo mai la televisione la sera.",
+        "english": "I never watch television in the evening.",
+        "highlight": "Non guardo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "svegliarsi",
+      "italian": "svegliarsi",
+      "english": "to wake up",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Reflexive verb of the 1st conjugation (-are).",
+      "exampleItalian": "Mi sveglio sempre molto presto.",
+      "exampleEnglish": "I always wake up very early."
+    },
+    {
+      "lemma": "colazione",
+      "italian": "la colazione",
+      "english": "breakfast",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Used in the fixed collocation 'fare colazione'.",
+      "exampleItalian": "Faccio colazione al bar sotto casa.",
+      "exampleEnglish": "I have breakfast at the café downstairs."
+    },
+    {
+      "lemma": "uscire",
+      "italian": "uscire",
+      "english": "to go out / leave",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular present indicative: esco, esci, esce, usciamo, uscite, escono.",
+      "exampleItalian": "Esco dall'ufficio alle sei.",
+      "exampleEnglish": "I leave the office at six."
+    },
+    {
+      "lemma": "pranzo",
+      "italian": "il pranzo",
+      "english": "lunch",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Verb form is 'pranzare' (to have lunch).",
+      "exampleItalian": "Pranziamo insieme inmensa.",
+      "exampleEnglish": "We have lunch together in the cafeteria."
+    },
+    {
+      "lemma": "tornare",
+      "italian": "tornare",
+      "english": "to return / go back",
+      "partOfSpeech": "verb",
+      "usageNote": "Takes the auxiliary verb 'essere' in compound tenses.",
+      "exampleItalian": "Torno a casa in treno.",
+      "exampleEnglish": "I return home by train."
+    },
+    {
+      "lemma": "capire",
+      "italian": "capire",
+      "english": "to understand",
+      "partOfSpeech": "verb (-isc-)",
+      "usageNote": "Inserts '-isc-' in singular persons and 3rd plural (capisco, capisci, capisce, capiscono).",
+      "exampleItalian": "Non capisco questa regola.",
+      "exampleEnglish": "I don't understand this rule."
+    },
+    {
+      "lemma": "giornata",
+      "italian": "la giornata",
+      "english": "day / daytime",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Implies the duration or quality of the day, unlike 'il giorno'.",
+      "exampleItalian": "Buona giornata a tutti!",
+      "exampleEnglish": "Have a good day everyone!"
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia talk about their hectic weekday routines outside the office.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "A che ora ti svegli la mattina, Giulia?",
+        "english": "What time do you wake up in the morning, Giulia?",
+        "note": "Standard inquiry about daily habits using the informal 'tu'.",
+        "keyTokens": [
+          {
+            "surface": "ti svegli",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "reflexive verb (2nd sg.)",
+            "contextualMeaning": "you wake up",
+            "grammarNote": "Reflexive verb requiring 'ti' for 'tu'."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Mi sveglio alle sei e mezza, poi faccio subito colazione.",
+        "english": "I wake up at half past six, then I immediately have breakfast.",
+        "note": "'Fare colazione' is the essential collocation for eating breakfast.",
+        "keyTokens": [
+          {
+            "surface": "Mi sveglio",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "reflexive verb (1st sg.)",
+            "contextualMeaning": "I wake up",
+            "grammarNote": "1st person singular present indicative."
+          },
+          {
+            "surface": "faccio",
+            "lemma": "fare",
+            "partOfSpeech": "verb (1st sg.)",
+            "contextualMeaning": "I make / I do",
+            "grammarNote": "Irregular 1st person singular of fare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Io non faccio colazione a casa, prendo un caffè al bar.",
+        "english": "I don't have breakfast at home, I grab a coffee at the bar.",
+        "note": "Use of 'non' before the verb for standard negation.",
+        "keyTokens": [
+          {
+            "surface": "non faccio",
+            "lemma": "fare",
+            "partOfSpeech": "verb (1st sg. negated)",
+            "contextualMeaning": "I don't do / make",
+            "grammarNote": "Negation particle 'non' precedes the conjugated verb."
+          },
+          {
+            "surface": "prendo",
+            "lemma": "prendere",
+            "partOfSpeech": "verb (1st sg.)",
+            "contextualMeaning": "I take",
+            "grammarNote": "Regular -ere present indicative."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "A che ora esci per andare in ufficio?",
+        "english": "What time do you leave to go to the office?",
+        "note": "Uscire is an irregular -ire verb.",
+        "keyTokens": [
+          {
+            "surface": "esci",
+            "lemma": "uscire",
+            "partOfSpeech": "verb (2nd sg.)",
+            "contextualMeaning": "you go out / leave",
+            "grammarNote": "Stem change in present indicative (usc- to esc-)."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esco alle sette e quarantacinque. Prendo sempre il treno.",
+        "english": "I leave at quarter to eight. I always take the train.",
+        "note": "Adverb 'sempre' is placed right before the main verb.",
+        "keyTokens": [
+          {
+            "surface": "Esco",
+            "lemma": "uscire",
+            "partOfSpeech": "verb (1st sg.)",
+            "contextualMeaning": "I leave",
+            "grammarNote": "1st person singular form of uscire."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Capisco, hai una giornata molto impegnata!",
+        "english": "I understand, you have a very busy day!",
+        "note": "Capire takes the -isc- infix in the present tense.",
+        "keyTokens": [
+          {
+            "surface": "Capisco",
+            "lemma": "capire",
+            "partOfSpeech": "verb (1st sg.)",
+            "contextualMeaning": "I understand",
+            "grammarNote": "Features the -isc- extension typical of many third-conjugation verbs."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Ogni mattina io ___ colazione alle sette in punto.",
+      "answer": "faccio",
+      "distractors": [
+        "fai",
+        "facciamo",
+        "fanno"
+      ],
+      "englishTranslation": "Every morning I have breakfast at seven o'clock sharp.",
+      "grammarTag": "present_regular_are",
+      "explanationEnglish": "The first person singular of 'fare' is 'faccio', forming the fixed collocation 'fare colazione'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Marco ___ sempre il treno per andare al lavoro.",
+      "answer": "prende",
+      "distractors": [
+        "prendo",
+        "prendiamo",
+        "prendete"
+      ],
+      "englishTranslation": "Marco always takes the train to go to work.",
+      "grammarTag": "present_regular_ere",
+      "explanationEnglish": "The subject 'Marco' is third person singular, requiring the -ere ending '-e' (prende)."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Non ___ questo articolo in italiano, è troppo difficile.",
+      "answer": "capisco",
+      "distractors": [
+        "capisci",
+        "capite",
+        "capiscono"
+      ],
+      "englishTranslation": "I don't understand this article in Italian, it's too difficult.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "First person singular of 'capire' takes the '-isc-' infix plus '-o' (capisco)."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "A che ora ___ tu la sera dall'ufficio?",
+      "answer": "esci",
+      "distractors": [
+        "esco",
+        "usciamo",
+        "esce"
+      ],
+      "englishTranslation": "What time do you leave the office in the evening?",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "For the second person singular ('tu') of 'uscire', the correct conjugated form is 'esci'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "svegliarsi",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "La mattina ___ presto per andare a correre.",
+      "conjugatedAnswer": "mi sveglio",
+      "distractors": [
+        "ti svegli",
+        "si sveglia",
+        "ci svegliamo"
+      ],
+      "englishTranslation": "In the morning I wake up early to go running.",
+      "explanationEnglish": "First person singular reflexive of svegliarsi pairs 'mi' with the 'o' ending verb 'sveglio'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "tornare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Alle otto di sera ___ a casa insieme.",
+      "conjugatedAnswer": "torniamo",
+      "distractors": [
+        "tornate",
+        "tornano",
+        "torno"
+      ],
+      "englishTranslation": "At eight in the evening we return home together.",
+      "explanationEnglish": "First person plural ('noi') of regular -are verbs ends in '-iamo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "lavorare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei colleghi ___ in centro a Milano.",
+      "conjugatedAnswer": "lavorano",
+      "distractors": [
+        " lavoriamo",
+        "lavorate",
+        "lavora"
+      ],
+      "englishTranslation": "My colleagues work in downtown Milan.",
+      "explanationEnglish": "Third person plural ('loro') of regular -are verbs takes the '-ano' ending."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "finire",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "A che ora ___ di lavorare la sera?",
+      "conjugatedAnswer": "finisci",
+      "distractors": [
+        "finisco",
+        "finisce",
+        "finiamo"
+      ],
+      "englishTranslation": "What time do you finish working in the evening?",
+      "explanationEnglish": "Second person singular ('tu') of 'finire' requires the '-isci' ending."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I wake up early every morning.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi sveglio presto ogni mattina.",
+      "acceptableVariants": [
+        "Ogni mattina mi sveglio presto."
+      ],
+      "keyGrammarPoint": "Reflexive verb 'svegliarsi' in 1st person singular."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "What time do you have breakfast?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "A che ora fai colazione?",
+      "acceptableVariants": [
+        "Tu a che ora fai colazione?"
+      ],
+      "keyGrammarPoint": "Fixed collocation 'fare colazione' with 'tu'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "I don't understand this word.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non capisco questa parola.",
+      "acceptableVariants": [
+        "Non capisco questo termine."
+      ],
+      "keyGrammarPoint": "Negation with 'non' and -isc- verb conjugation."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write 3 to 4 sentences describing your typical weekday morning routine. Mention when you wake up, what you eat or drink for breakfast, and when you leave the house.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Reflexive verbs for personal actions (mi sveglio)",
+      "Collocation fare colazione",
+      "Standard negation with non",
+      "Time expressions with alle"
+    ],
+    "modelResponseItalian": "Ogni mattina mi sveglio alle sette. Non faccio una colazione pesante, ma prendo solo un caffè veloce. Alle otto esco di casa e vado in ufficio. Torno la sera molto tardi.",
+    "modelResponseEnglish": "Every morning I wake up at seven. I don't have a heavy breakfast, but I just grab a quick coffee. At eight I leave the house and go to the office. I return in the evening very late."
+  }
+}

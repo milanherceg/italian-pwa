@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "lessonId": "A1.03.L2",
+    "moduleId": "A1.03",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Telling Time and Daily Schedules",
+    "objective": "Master high-frequency vocabulary and expressions related to telling time, appointments, and daily routines in professional and social contexts.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "numbers",
+      "telling_time",
+      "prepositions_a_in_di"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Expressing Time and Daily Schedules in Italian",
+    "conciseRule": "When telling time in Italian, use the feminine plural article 'le' for hours except for one o'clock ('è l'una'). Always precede specific times with the preposition 'alle' (at). Use 'di mattina', 'del pomeriggio', and 'di sera' to specify parts of the day.",
+    "patternFormula": "è l'una / sono le [number] + alle [time] + [part of day]",
+    "patternTable": [
+      {
+        "cue": "1:00 AM / PM",
+        "form": "è l'una",
+        "example": "La riunione è all'una."
+      },
+      {
+        "cue": "Plural hours (2 through 12)",
+        "form": "sono le + numero",
+        "example": "Sono le tre e un quarto."
+      },
+      {
+        "cue": "Specific time of an event",
+        "form": "alle + ore",
+        "example": "Il treno parte alle otto."
+      },
+      {
+        "cue": "Morning / Afternoon",
+        "form": "di mattina / del pomeriggio",
+        "example": "Lavoro di mattina."
+      },
+      {
+        "cue": "Duration or range",
+        "form": "dalle... alle...",
+        "example": "Apro dalle nove alle sei."
+      }
+    ],
+    "commonTraps": [
+      "Do not use masculine articles for hours; always remember hours are feminine agreeing with 'le ore'.",
+      "Do not say 'sono le uno'; one o'clock uses the singular verb 'è' and feminine 'l'una'.",
+      "Avoid translating 'at' literally with 'a' before definite articles; remember 'a + le' contracts to 'alle'."
+    ],
+    "examples": [
+      {
+        "italian": "A che ora è l'appuntamento?",
+        "english": "What time is the appointment?",
+        "highlight": "A che ora"
+      },
+      {
+        "italian": "La banca apre alle otto e mezzo.",
+        "english": "The bank opens at half past eight.",
+        "highlight": "alle otto e mezzo"
+      },
+      {
+        "italian": "Lavoro da lunedì a venerdì.",
+        "english": "I work from Monday to Friday.",
+        "highlight": "da lunedì a venerdì"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "appuntamento",
+      "italian": "l'appuntamento",
+      "english": "appointment",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used for professional meetings, medical check-ups, and personal dates.",
+      "exampleItalian": "Ho un appuntamento importante alle dieci.",
+      "exampleEnglish": "I have an important appointment at ten o'clock."
+    },
+    {
+      "lemma": "orario",
+      "italian": "l'orario",
+      "english": "schedule / timetable / opening hours",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Refers to both train schedules and business operating hours.",
+      "exampleItalian": "Qual è l'orario di apertura del museo?",
+      "exampleEnglish": "What are the opening hours of the museum?"
+    },
+    {
+      "lemma": "mezzogiorno",
+      "italian": "il mezzogiorno",
+      "english": "noon / midday",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Combines 'mezzo' (half) and 'giorno' (day).",
+      "exampleItalian": "Ci vediamo in centro a mezzogiorno.",
+      "exampleEnglish": "We'll meet downtown at noon."
+    },
+    {
+      "lemma": "mezzanotte",
+      "italian": "la mezzanotte",
+      "english": "midnight",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Combines 'mezzo' (half) and 'notte' (night).",
+      "exampleItalian": "Il treno arriva a mezzanotte.",
+      "exampleEnglish": "The train arrives at midnight."
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "delay / lateness",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used with the verb 'essere' (essere in ritardo = to be late).",
+      "exampleItalian": "Scusa, sono in ritardo di dieci minuti.",
+      "exampleEnglish": "Sorry, I am ten minutes late."
+    },
+    {
+      "lemma": "in anticipo",
+      "italian": "in anticipo",
+      "english": "early ahead of time",
+      "partOfSpeech": "adverbial phrase",
+      "usageNote": "The exact antonym of 'in ritardo'.",
+      "exampleItalian": "Arriviamo sempre in anticipo alle riunioni.",
+      "exampleEnglish": "We always arrive early to meetings."
+    },
+    {
+      "lemma": "aperto",
+      "italian": "aperto",
+      "english": "open",
+      "partOfSpeech": "adjective",
+      "usageNote": "Past participle of aprire used frequently as a predicate adjective.",
+      "exampleItalian": "Il supermercato è aperto fino alle otto.",
+      "exampleEnglish": "The supermarket is open until eight o'clock."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia are discussing their work schedules and arranging a meeting time over coffee.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Giulia, a che ora hai l'appuntamento con il cliente domani?",
+        "english": "Giulia, what time is your appointment with the client tomorrow?",
+        "note": "A che ora is the standard polite inquiry for exact times.",
+        "keyTokens": [
+          {
+            "surface": "a che ora",
+            "lemma": "a che ora",
+            "partOfSpeech": "interrogative phrase",
+            "contextualMeaning": "what time",
+            "grammarNote": "Preposition 'a' paired with 'che ora'."
+          },
+          {
+            "surface": "l'appuntamento",
+            "lemma": "appuntamento",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "appointment",
+            "grammarNote": "Singular masculine noun taking elided article l'."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ce l'ho alle dieci e un quarto del mattino.",
+        "english": "I have it at a quarter past ten in the morning.",
+        "note": "Use 'un quarto' for fifteen past and 'del mattino' for morning hours.",
+        "keyTokens": [
+          {
+            "surface": "alle dieci e un quarto",
+            "lemma": "alle dieci e un quarto",
+            "partOfSpeech": "adverbial time phrase",
+            "contextualMeaning": "at a quarter past ten",
+            "grammarNote": "Contracted preposition 'alle' + plural feminine hours."
+          },
+          {
+            "surface": "del mattino",
+            "lemma": "mattino",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "in the morning",
+            "grammarNote": "Preposition 'di' combined with masculine article 'il'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto. E a mezzogiorno sei libera per un caffè?",
+        "english": "Perfect. And at noon are you free for a coffee?",
+        "note": "Mezzogiorno indicates exactly 12:00 PM.",
+        "keyTokens": [
+          {
+            "surface": "a mezzogiorno",
+            "lemma": "mezzogiorno",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "at noon",
+            "grammarNote": "Preposition 'a' used without article before meals and noon/midnight."
+          },
+          {
+            "surface": "libera",
+            "lemma": "libero",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "free",
+            "grammarNote": "Feminine singular adjective agreeing with Giulia."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Sì, volentieri. Ma non voglio essere in ritardo.",
+        "english": "Yes, gladly. But I don't want to be late.",
+        "note": "Essere in ritardo is the standard idiom for running late.",
+        "keyTokens": [
+          {
+            "surface": "in ritardo",
+            "lemma": "ritardo",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "late",
+            "grammarNote": "Fixed expression with preposition 'in'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Tranquilla, il bar vicino all'ufficio è aperto fino alle quindici.",
+        "english": "Don't worry, the café near the office is open until three PM.",
+        "note": "Italian railway and business hours often use 24-hour time.",
+        "keyTokens": [
+          {
+            "surface": "aperto",
+            "lemma": "aperto",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "open",
+            "grammarNote": "Predicate adjective describing the café."
+          },
+          {
+            "surface": "fino alle quindici",
+            "lemma": "fino alle quindici",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "until 3 PM",
+            "grammarNote": "Combined preposition 'fino alle' indicating time limit."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ottimo. Controlliamo l'orario del treno di ritorno prima di uscire.",
+        "english": "Great. Let's check the return train schedule before leaving.",
+        "note": "Orario refers to timetables and schedules.",
+        "keyTokens": [
+          {
+            "surface": "l'orario",
+            "lemma": "orario",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "schedule",
+            "grammarNote": "Direct object of the verb controllare."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "La banca apre ___ nove di mattina.",
+      "answer": "alle",
+      "distractors": [
+        "nei",
+        "sugli",
+        "dalle"
+      ],
+      "englishTranslation": "The bank opens at nine in the morning.",
+      "grammarTag": "telling_time",
+      "explanationEnglish": "We use the contracted preposition 'alle' to specify an exact clock time."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Scusa per l'attesa, sono in ___ di dieci minuti.",
+      "answer": "ritardo",
+      "distractors": [
+        "orario",
+        "anticipo",
+        "appuntamento"
+      ],
+      "englishTranslation": "Sorry for the wait, I am ten minutes late.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "The fixed idiom for running late is 'essere in ritardo'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "L'ufficio postale è ___ dal lunedì al venerdì.",
+      "answer": "aperto",
+      "distractors": [
+        "tardivo",
+        "libero",
+        "pronto"
+      ],
+      "englishTranslation": "The post office is open from Monday to Friday.",
+      "grammarTag": "numbers",
+      "explanationEnglish": "'Aperto' functions as a predicate adjective meaning open."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ci vediamo in centro a ___ per pranzo.",
+      "answer": "mezzogiorno",
+      "distractors": [
+        "mezzanotte",
+        "mattina",
+        "sera"
+      ],
+      "englishTranslation": "We'll meet downtown at noon for lunch.",
+      "grammarTag": "telling_time",
+      "explanationEnglish": "'Mezzogiorno' specifically denotes twelve o'clock noon, ideal for lunch."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Domani ___ in ritardo per la riunione.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "Tomorrow I am late for the meeting.",
+      "explanationEnglish": "The first-person singular present of essere is 'sono'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ un appuntamento alle tre?",
+      "conjugatedAnswer": "hai",
+      "distractors": [
+        "ho",
+        "ha",
+        "avete"
+      ],
+      "englishTranslation": "Do you have an appointment at three?",
+      "explanationEnglish": "The second-person singular present of avere is 'hai'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "aprire",
+      "tense": "presente indicativo",
+      "person": "terza persona singolare",
+      "contextSentenceWithBlank": "A che ora ___ il negozio in centro?",
+      "conjugatedAnswer": "apre",
+      "distractors": [
+        "apriamo",
+        "aprono",
+        "apri"
+      ],
+      "englishTranslation": "What time does the downtown shop open?",
+      "explanationEnglish": "Third-person singular regular -ire verb takes the ending -e."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "lavorare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ dalle otto alle diciassette.",
+      "conjugatedAnswer": "lavoriamo",
+      "distractors": [
+        "lavorano",
+        "lavorate",
+        "lavoro"
+      ],
+      "englishTranslation": "We work from eight to five PM.",
+      "explanationEnglish": "First-person plural of regular -are verbs takes the ending -iamo."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "What time is the appointment?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "A che ora è l'appuntamento?",
+      "acceptableVariants": [
+        "A che ora avete l'appuntamento?"
+      ],
+      "keyGrammarPoint": "Use 'A che ora è' for time inquiries."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "I am ten minutes late.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Sono in ritardo di dieci minuti.",
+      "acceptableVariants": [
+        "Ho dieci minuti di ritardo."
+      ],
+      "keyGrammarPoint": "Master the collocation 'essere in ritardo'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "The museum is open until five PM.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Il museo è aperto fino alle diciassette.",
+      "acceptableVariants": [
+        "Il museo è aperto fino alle cinque."
+      ],
+      "keyGrammarPoint": "Combine 'aperto' with 'fino alle' and time."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short message to a colleague describing your work schedule tomorrow. Mention when you arrive, when you have an appointment, and when you are free for lunch.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "alle [time]",
+      "l'appuntamento",
+      "in anticipo / in ritardo",
+      "mezzogiorno"
+    ],
+    "modelResponseItalian": "Buongiorno! Domani arrivo in ufficio alle otto e mezzo del mattino. Ho un appuntamento importante alle undici. A mezzogiorno sono libero per un caffè. Nel pomeriggio sono aperto a qualsiasi riunione.",
+    "modelResponseEnglish": "Good morning! Tomorrow I arrive at the office at half past eight in the morning. I have an important appointment at eleven. At noon I am free for a coffee. In the afternoon I am open to any meeting."
+  }
+}

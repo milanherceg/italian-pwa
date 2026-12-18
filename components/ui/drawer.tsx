@@ -9,6 +9,7 @@ interface DrawerProps {
   onOpenChange: (open: boolean) => void;
   title: string;
   subtitle?: string;
+  titleLang?: string;
   children: React.ReactNode;
   className?: string;
 }
@@ -22,6 +23,7 @@ export function Drawer({
   onOpenChange,
   title,
   subtitle,
+  titleLang = "it",
   children,
   className,
 }: DrawerProps) {
@@ -109,7 +111,7 @@ export function Drawer({
         <div className="min-w-0 flex-1">
           <h1
             id={titleId}
-            lang="it"
+            lang={titleLang}
             className="text-lg font-semibold tracking-tight text-foreground"
           >
             {title}

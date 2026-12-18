@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "lessonId": "A1.04.L3",
+    "moduleId": "A1.04",
+    "cefrLevel": "A1",
+    "orderIndex": 3,
+    "title": "Practice: Regular Verbs and Daily Routine Integration",
+    "objective": "Consolidate mastery of regular -are, -ere, -ire verbs, -isc- extensions, and negation through intensive practice.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "present_regular_are",
+      "present_regular_ere",
+      "present_regular_ire",
+      "negation"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Mastering Regular Verb Conjugation and Negation",
+    "conciseRule": "Italian regular verbs fall into three categories based on infinitive endings: -are, -ere, and -ire. Certain -ire verbs like capire insert the infix -isc- in the singular persons and the third-person plural. To make any sentence negative, place the particle non directly before the conjugated verb.",
+    "patternFormula": "[Subject] + [non] + [Conjugated Verb (-o, -i, -e/-a, -iamo, -ate/-ete/-ite, -ano/-ono)]",
+    "patternTable": [
+      {
+        "cue": "io (-are / -ere / -ire)",
+        "form": "-o",
+        "example": "lavoro, vedo, finisco"
+      },
+      {
+        "cue": "tu (-are / -ere / -ire)",
+        "form": "-i",
+        "example": "lavori, vedi, finisci"
+      },
+      {
+        "cue": "lui/lei (-are / -ere / -ire)",
+        "form": "-a / -e",
+        "example": "lavora, vede, finisce"
+      },
+      {
+        "cue": "noi (-are / -ere / -ire)",
+        "form": "-iamo",
+        "example": "lavoriamo, vediamo, finiamo"
+      },
+      {
+        "cue": "voi (-are / -ere / -ire)",
+        "form": "-ate / -ete / -ite",
+        "example": "lavorate, vedete, finite"
+      },
+      {
+        "cue": "loro (-are / -ere / -ire)",
+        "form": "-ano / -ono",
+        "example": "lavorano, vedono, finiscono"
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to add the -isc- infix in verbs like capire for io, tu, lui/lei, and loro forms.",
+      "Placing the negative word 'non' after the verb instead of directly before it.",
+      "Mixing up the endings between -ere and -ire in the voi and loro forms."
+    ],
+    "examples": [
+      {
+        "italian": "Io non mangio la carne a colazione.",
+        "english": "I do not eat meat for breakfast.",
+        "highlight": "non mangio"
+      },
+      {
+        "italian": "Tu capisci bene questa regola.",
+        "english": "You understand this rule well.",
+        "highlight": "capisci"
+      },
+      {
+        "italian": "Noi finiamo sempre tardi il lavoro.",
+        "english": "We always finish work late.",
+        "highlight": "finiamo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "sempre",
+      "italian": "sempre",
+      "english": "always",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed right before the main verb or at the end of the clause.",
+      "exampleItalian": "Io lavoro sempre la mattina.",
+      "exampleEnglish": "I always work in the morning."
+    },
+    {
+      "lemma": "mai",
+      "italian": "mai",
+      "english": "never",
+      "partOfSpeech": "adverb",
+      "usageNote": "Requires 'non' before the verb when used with negation in standard Italian.",
+      "exampleItalian": "Non bevo mai il caffè la sera.",
+      "exampleEnglish": "I never drink coffee in the evening."
+    },
+    {
+      "lemma": "spesso",
+      "italian": "spesso",
+      "english": "often",
+      "partOfSpeech": "adverb",
+      "usageNote": "Expresses frequency in daily routines.",
+      "exampleItalian": "Marco legge spesso il giornale.",
+      "exampleEnglish": "Marco often reads the newspaper."
+    },
+    {
+      "lemma": "poi",
+      "italian": "poi",
+      "english": "then / afterwards",
+      "partOfSpeech": "adverb",
+      "usageNote": "Great for sequencing actions in daily schedules.",
+      "exampleItalian": "Faccio colazione e poi esco.",
+      "exampleEnglish": "I eat breakfast and then I go out."
+    },
+    {
+      "lemma": "solitamente",
+      "italian": "solitamente",
+      "english": "usually",
+      "partOfSpeech": "adverb",
+      "usageNote": "Adverb formed from the adjective solito.",
+      "exampleItalian": "Solitamente mi sveglio alle sette.",
+      "exampleEnglish": "I usually wake up at seven."
+    },
+    {
+      "lemma": "anche",
+      "italian": "anche",
+      "english": "also / too",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used to connect similar preferences or actions.",
+      "exampleItalian": "Anche tu studi l'italiano?",
+      "exampleEnglish": "Do you also study Italian?"
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Elena talk about their busy morning schedules before starting work.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "A che ora ti svegli solitamente la mattina?",
+        "english": "What time do you usually wake up in the morning?",
+        "note": "Solitamente sets the habitual context.",
+        "keyTokens": [
+          {
+            "surface": "solitamente",
+            "lemma": "solitamente",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "usually",
+            "grammarNote": "Adverb modifying the verb phrase."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Mi sveglio sempre alle sei e poi prendo il caffè.",
+        "english": "I always wake up at six and then I take coffee.",
+        "note": "Use of reflexive verb svegliarsi and adverb sempre.",
+        "keyTokens": [
+          {
+            "surface": "sempre",
+            "lemma": "sempre",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "always",
+            "grammarNote": "Indicates frequency."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Io non bevo mai il caffè così presto.",
+        "english": "I never drink coffee this early.",
+        "note": "Double negation pattern with non ... mai.",
+        "keyTokens": [
+          {
+            "surface": "mai",
+            "lemma": "mai",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "never",
+            "grammarNote": "Requires non before the verb."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Capisco, preferisci il tè?",
+        "english": "I understand, do you prefer tea?",
+        "note": "Capisco is an -isc- verb form.",
+        "keyTokens": [
+          {
+            "surface": "Capisco",
+            "lemma": "capire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I understand",
+            "grammarNote": "-isc- present indicative conjugation."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto! Bevo il tè e leggo le notizie.",
+        "english": "Exactly! I drink tea and read the news.",
+        "note": "Connecting actions with e.",
+        "keyTokens": [
+          {
+            "surface": "leggo",
+            "lemma": "leggere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I read",
+            "grammarNote": "Regular -ere verb."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Anche io leggo spesso la mattina.",
+        "english": "I also often read in the morning.",
+        "note": "Anche links the subjects.",
+        "keyTokens": [
+          {
+            "surface": "spesso",
+            "lemma": "spesso",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "often",
+            "grammarNote": "Frequency adverb."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Io ___ sempre la colazione alle sette.",
+      "answer": "faccio",
+      "distractors": [
+        "fai",
+        "facciamo",
+        "fa"
+      ],
+      "englishTranslation": "I always make breakfast at seven.",
+      "grammarTag": "present_regular_are",
+      "explanationEnglish": "The subject is 'io', so the first-person singular form of fare is 'faccio'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Marco non ___ mai il treno per andare al lavoro.",
+      "answer": "prende",
+      "distractors": [
+        "prendo",
+        "prendete",
+        "prendiamo"
+      ],
+      "englishTranslation": "Marco never takes the train to go to work.",
+      "grammarTag": "negation",
+      "explanationEnglish": "Marco is third-person singular, requiring 'prende' matched with 'non'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Noi ___ la lezione di italiano alle otto.",
+      "answer": "finiamo",
+      "distractors": [
+        "finisco",
+        "finite",
+        "finiscono"
+      ],
+      "englishTranslation": "We finish the Italian lesson at eight.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "The plural subject 'noi' takes the regular -iamo ending without the -isc- infix."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Tu ___ spesso questo libro interessante?",
+      "answer": "leggi",
+      "distractors": [
+        "leggete",
+        "legge",
+        "leggo"
+      ],
+      "englishTranslation": "Do you often read this interesting book?",
+      "grammarTag": "present_regular_ere",
+      "explanationEnglish": "The pronoun 'tu' with an -ere verb takes the '-i' ending."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Le studentesse ___ bene la spiegazione del professore.",
+      "answer": "capiscono",
+      "distractors": [
+        "capisce",
+        "capiamo",
+        "capisci"
+      ],
+      "englishTranslation": "The female students understand the professor's explanation well.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "Plural third-person 'loro' (le studentesse) requires the -isc- form 'capiscono'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "lavorare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ in ufficio ogni giorno.",
+      "conjugatedAnswer": "lavori",
+      "distractors": [
+        "lavoro",
+        "lavora",
+        "lavoriamo"
+      ],
+      "englishTranslation": "You work in the office every day.",
+      "explanationEnglish": "The second-person singular tu ending for -are verbs is -i."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "scrivere",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una email al cliente.",
+      "conjugatedAnswer": "scriviamo",
+      "distractors": [
+        "scrivete",
+        "scrivono",
+        "scrivo"
+      ],
+      "englishTranslation": "We write an email to the client.",
+      "explanationEnglish": "The first-person plural noi ending for -ere verbs is -iamo."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "preferire",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ il caffè macchiato.",
+      "conjugatedAnswer": "preferisco",
+      "distractors": [
+        "preferisce",
+        "preferiamo",
+        "preferisci"
+      ],
+      "englishTranslation": "I prefer macchiato coffee.",
+      "explanationEnglish": "First-person singular for -isc- verbs adds -isco."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "vedere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ un film alla televisione.",
+      "conjugatedAnswer": "vedono",
+      "distractors": [
+        "vedete",
+        "vediamo",
+        "vede"
+      ],
+      "englishTranslation": "They watch a movie on television.",
+      "explanationEnglish": "Third-person plural loro for -ere verbs takes -ono."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "dormire",
+      "tense": "presente indicativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Voi ___ otto ore ogni notte.",
+      "conjugatedAnswer": "dormite",
+      "distractors": [
+        "dormiamo",
+        "dormono",
+        "dormi"
+      ],
+      "englishTranslation": "You sleep eight hours every night.",
+      "explanationEnglish": "Second-person plural voi for standard -ire verbs takes -ite."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I usually wake up at seven in the morning.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Solitamente mi sveglio alle sette della mattina.",
+      "acceptableVariants": [
+        "Di solito mi sveglio alle sette la mattina."
+      ],
+      "keyGrammarPoint": "Reflexive verb svegliarsi combined with solitamente."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "She never eats meat for dinner.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Lei non mangia mai la carne per cena.",
+      "acceptableVariants": [
+        "Non mangia mai la carne a cena."
+      ],
+      "keyGrammarPoint": "Negation structure non ... mai with third person verb."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Do you understand this Italian exercise?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Capisci questo esercizio di italiano?",
+      "acceptableVariants": [
+        "Tu capisci questo esercizio d'italiano?"
+      ],
+      "keyGrammarPoint": "-isc- verb conjugation for tu."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "We always finish work late.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Noi finiamo sempre il lavoro tardi.",
+      "acceptableVariants": [
+        "Finiamo sempre tardi il lavoro."
+      ],
+      "keyGrammarPoint": "First person plural -ire conjugation without -isc-."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short paragraph in Italian describing your typical morning routine. Include at least three different verb endings (-are, -ere, -ire), an adverb of frequency like sempre or solitamente, and a negative sentence using non.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "regular verb conjugation (-are, -ere, -ire)",
+      "frequency adverbs (sempre, solitamente, mai)",
+      "basic negation with non"
+    ],
+    "modelResponseItalian": "Solitamente mi sveglio alle sette. Non bevo mai il caffè amaro. Io leggo le notizie e poi inizio a lavorare alle nove. Faccio una pausa alle undici.",
+    "modelResponseEnglish": "I usually wake up at seven. I never drink bitter coffee. I read the news and then I start working at nine. I take a break at eleven."
+  }
+}

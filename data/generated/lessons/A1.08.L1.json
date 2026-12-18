@@ -1,0 +1,399 @@
+{
+  "meta": {
+    "lessonId": "A1.08.L1",
+    "moduleId": "A1.08",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Expressing Likes with Piacere and Frequency Adverbs",
+    "objective": "Master the verb piacere (mi piace / mi piacciono), frequency adverbs, and key irregular verbs in present tense.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "piacere",
+      "adverbs_frequency",
+      "irregular_present"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Expressing Likes with Piacere and Frequency",
+    "conciseRule": "In Italian, the verb 'piacere' literally means 'to be pleasing to'. Use 'mi piace' followed by a singular noun or infinitive verb, and 'mi piacciono' followed by a plural noun. Combine these with frequency adverbs like sempre or mai to describe your habits.",
+    "patternFormula": "[Indirect Object Pronoun] + piace (singular noun/verb) OR piacciono (plural noun) + [Adverb]",
+    "patternTable": [
+      {
+        "cue": "I like (singular)",
+        "form": "mi piace",
+        "example": "Mi piace il caffè."
+      },
+      {
+        "cue": "I like (plural)",
+        "form": "mi piacciono",
+        "example": "Mi piacciono i libri."
+      },
+      {
+        "cue": "You like (singular)",
+        "form": "ti piace",
+        "example": "Ti piace la musica?"
+      },
+      {
+        "cue": "Always",
+        "form": "sempre",
+        "example": "Esco sempre il sabato."
+      },
+      {
+        "cue": "Never",
+        "form": "mai (requires non)",
+        "example": "Non bevo mai il tè."
+      }
+    ],
+    "commonTraps": [
+      "Translating 'I like music' literally as 'Io piaccio la musica' instead of 'Mi piace la musica'.",
+      "Using 'mi piace' with plural nouns instead of 'mi piacciono'.",
+      "Forgetting to place 'non' before the verb when using 'mai'."
+    ],
+    "examples": [
+      {
+        "italian": "Mi piace molto viaggiare.",
+        "english": "I really like traveling.",
+        "highlight": "Mi piace"
+      },
+      {
+        "italian": "Mi piacciono i film italiani.",
+        "english": "I like Italian movies.",
+        "highlight": "Mi piacciono"
+      },
+      {
+        "italian": "Non esco mai la domenica.",
+        "english": "I never go out on Sunday.",
+        "highlight": "non esco mai"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "piacere",
+      "italian": "piacere",
+      "english": "to be pleasing, to like",
+      "partOfSpeech": "verb",
+      "usageNote": "Constantly used with indirect object pronouns (mi, ti, gli, ci, vi, gli).",
+      "exampleItalian": "Mi piace questo ristorante.",
+      "exampleEnglish": "I like this restaurant."
+    },
+    {
+      "lemma": "uscire",
+      "italian": "uscire",
+      "english": "to go out",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular present tense: esco, esci, esce, usciamo uscite, escono.",
+      "exampleItalian": "Esco con gli amici.",
+      "exampleEnglish": "I go out with friends."
+    },
+    {
+      "lemma": "bere",
+      "italian": "bere",
+      "english": "to drink",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular present tense: bevo, bevi, beve, beviamo, bevete, bevono.",
+      "exampleItalian": "Bevo un caffè ogni mattina.",
+      "exampleEnglish": "I drink a coffee every morning."
+    },
+    {
+      "lemma": "dire",
+      "italian": "dire",
+      "english": "to say, to tell",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular present tense: dico, dici, dice, diciamo, dite, dicono.",
+      "exampleItalian": "Cosa dici?",
+      "exampleEnglish": "What are you saying?"
+    },
+    {
+      "lemma": "sempre",
+      "italian": "sempre",
+      "english": "always",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed right after the conjugated verb or before simple verbs.",
+      "exampleItalian": "Lavoro sempre.",
+      "exampleEnglish": "I always work."
+    },
+    {
+      "lemma": "spesso",
+      "italian": "spesso",
+      "english": "often",
+      "partOfSpeech": "adverb",
+      "usageNote": "Common frequency adverb.",
+      "exampleItalian": "Vado spesso al cinema.",
+      "exampleEnglish": "I often go to the cinema."
+    },
+    {
+      "lemma": "mai",
+      "italian": "mai",
+      "english": "never",
+      "partOfSpeech": "adverb",
+      "usageNote": "Requires 'non' before the verb.",
+      "exampleItalian": "Non mangio mai la carne.",
+      "exampleEnglish": "I never eat meat."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Sara chat in a café about their weekend habits.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Sara, cosa fai di solito il weekend?",
+        "english": "Hi Sara, what do you usually do on the weekend?",
+        "note": "Di solito means usually.",
+        "keyTokens": [
+          {
+            "surface": "fai",
+            "lemma": "fare",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you do / make",
+            "grammarNote": "Present indicative of fare."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Ciao Marco! Mi piace uscire con gli amici e andare al cinema.",
+        "english": "Hi Marco! I like going out with friends and going to the cinema.",
+        "note": "Mi piace + infinitive verbs.",
+        "keyTokens": [
+          {
+            "surface": "Mi piace",
+            "lemma": "piacere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "I like",
+            "grammarNote": "Used with infinitive verbs here."
+          },
+          {
+            "surface": "uscire",
+            "lemma": "uscire",
+            "partOfSpeech": "verb (infinitive)",
+            "contextualMeaning": "to go out",
+            "grammarNote": "Irregular third-conjugation verb."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Bello! Ti piacciono i film drammatici?",
+        "english": "Nice! Do you like dramatic movies?",
+        "note": "Ti piacciono takes a plural noun.",
+        "keyTokens": [
+          {
+            "surface": "Ti piacciono",
+            "lemma": "piacere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "you like",
+            "grammarNote": "Plural form agreeing with i film."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "No, non guardo mai film drammatici. Preferisco le commedie.",
+        "english": "No, I never watch dramatic movies. I prefer comedies.",
+        "note": "Non... mai structure.",
+        "keyTokens": [
+          {
+            "surface": "mai",
+            "lemma": "mai",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "never",
+            "grammarNote": "Preceded by non."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Io invece bevo spesso un caffè al bar e leggo.",
+        "english": "I on the other hand often drink a coffee at the bar and read.",
+        "note": "Bevo is from bere.",
+        "keyTokens": [
+          {
+            "surface": "bevo",
+            "lemma": "bere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I drink",
+            "grammarNote": "Irregular present tense form."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Ottimo programma!",
+        "english": "Great plan!",
+        "note": "Expressing approval.",
+        "keyTokens": [
+          {
+            "surface": "Ottimo",
+            "lemma": "ottimo",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "great / excellent",
+            "grammarNote": "Superlative form of buono."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ piace molto viaggiare in Italia.",
+      "answer": "Mi",
+      "distractors": [
+        "Ti",
+        "Gli",
+        "Ci"
+      ],
+      "englishTranslation": "I really like traveling in Italy.",
+      "grammarTag": "piacere",
+      "explanationEnglish": "Use 'Mi' to express 'I like' with a singular verb infinitive."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "___ piacciono i musei d'arte moderna.",
+      "answer": "Mi",
+      "distractors": [
+        "Io",
+        "Me",
+        "Il"
+      ],
+      "englishTranslation": "I like modern art museums.",
+      "grammarTag": "piacere",
+      "explanationEnglish": "'Mi piacciono' is required before plural nouns like i musei."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Non bevo ___ ilcolazione al bar.",
+      "answer": "mai",
+      "distractors": [
+        "sempre",
+        "spesso",
+        "qualche"
+      ],
+      "englishTranslation": "I never have breakfast at the bar.",
+      "grammarTag": "adverbs_frequency",
+      "explanationEnglish": "When paired with 'non', 'mai' translates to 'never'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "___ piace la musica rock?",
+      "answer": "Ti",
+      "distractors": [
+        "Mi",
+        "Si",
+        "Ne"
+      ],
+      "englishTranslation": "Do you like rock music?",
+      "grammarTag": "piacere",
+      "explanationEnglish": "Use 'Ti piace' to ask someone else if they like something singular."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "uscire",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Sabato sera ___ con i miei colleghi.",
+      "conjugatedAnswer": "esco",
+      "distractors": [
+        "usco",
+        "esci",
+        "escono"
+      ],
+      "englishTranslation": "Saturday evening I go out with my colleagues.",
+      "explanationEnglish": "Uscire is irregular: io esco."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "bere",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "La sera ___ sempre una tisana calda.",
+      "conjugatedAnswer": "beviamo",
+      "distractors": [
+        "beriamo",
+        "bevevamo",
+        "bevete"
+      ],
+      "englishTranslation": "In the evening we always drink a hot herbal tea.",
+      "explanationEnglish": "The first-person plural of bere is beviamo."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dire",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Cosa ___ quando arrivi in ritardo?",
+      "conjugatedAnswer": "dici",
+      "distractors": [
+        "diciamo",
+        "dice",
+        "dicono"
+      ],
+      "englishTranslation": "What do you say when you arrive late?",
+      "explanationEnglish": "The second-person singular of dire is tu dici."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "bere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei amici ___ sempre l'acqua frizzante.",
+      "conjugatedAnswer": "bevono",
+      "distractors": [
+        "beveno",
+        "bevete",
+        "bevo"
+      ],
+      "englishTranslation": "My friends always drink sparkling water.",
+      "explanationEnglish": "The third-person plural of bere is bevono."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I like Italian food very much.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi piace molto la cucina italiana.",
+      "acceptableVariants": [
+        "Mi piace tanto il cibo italiano."
+      ],
+      "keyGrammarPoint": "Use mi piace + singular noun."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Do you like listening to music?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ti piace ascoltare la musica?",
+      "acceptableVariants": [
+        "Le piace ascoltare la musica?"
+      ],
+      "keyGrammarPoint": "Ti piace + infinitive verb."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "I never go out on Monday.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non esco mai il lunedì.",
+      "acceptableVariants": [
+        "Non esco mai di lunedì."
+      ],
+      "keyGrammarPoint": "Non + verb + mai frequency adverb."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write 3 or 4 sentences in Italian describing your free time habits. Mention what you like to do, what you like (plural or singular items), and how often you go out or drink coffee.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "mi piace + infinitive",
+      "mi piacciono + plural noun",
+      "frequency adverbs (sempre, mai, spesso)",
+      "irregular verbs (uscire, bere)"
+    ],
+    "modelResponseItalian": "Nel mio tempo libero mi piace molto leggere e viaggiare. Mi piacciono i libri storici e il cinema italiano. Spesso esco con gli amici il sabato sera. Non bevo mai il caffè la sera.",
+    "modelResponseEnglish": "In my free time I really like reading and traveling. I like historical books and Italian cinema. I often go out with friends on Saturday evening. I never drink coffee in the evening."
+  }
+}

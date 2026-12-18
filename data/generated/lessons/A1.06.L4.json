@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "lessonId": "A1.06.L4",
+    "moduleId": "A1.06",
+    "cefrLevel": "A1",
+    "orderIndex": 4,
+    "title": "Conversation: Asking for and Giving Street Directions",
+    "objective": "Master natural conversational turns and pragmatic phrasing when asking strangers for directions and understanding city landmarks in spoken Italian.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "andare_venire_fare",
+      "ce_ci_sono",
+      "place_prepositions"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Conversational Pragmatics and Polite Interruptions in Italian",
+    "conciseRule": "When initiating a conversation with a stranger in Italy, always use polite opening phrases like 'Scusi' (formal) rather than diving straight into your question. Use conversational fillers like 'allora', 'ecco', and 'sì, esatto' to maintain a natural rhythm and sound less robotic.",
+    "patternFormula": "Polite Opening (Scusi) + Discourse Marker (Mi scusi, senta) + Direct Question / Request",
+    "patternTable": [
+      {
+        "cue": "Getting attention politely",
+        "form": "Scusi, mi scusi / Senta",
+        "example": "Scusi, posso fare una domanda?"
+      },
+      {
+        "cue": "Acknowledging directions",
+        "form": "Ah, ho capito / Perfetto, grazie",
+        "example": "Ah, ho capito! Subito a destra."
+      },
+      {
+        "cue": "Expressing uncertainty",
+        "form": "Non sono di qui / Forse",
+        "example": "Non sono di qui, mi dispiace."
+      },
+      {
+        "cue": "Confirming location",
+        "form": "Quindi è vicino a...",
+        "example": "Quindi è vicino alla stazione?"
+      }
+    ],
+    "commonTraps": [
+      "Translating English 'Excuse me' directly as 'Scusa' with strangers (always use 'Scusi' unless speaking to a close friend or peer).",
+      "Forgetting to use prepositions of place combined with definite articles (e.g., saying 'vicino stazione' instead of 'vicino alla stazione')."
+    ],
+    "examples": [
+      {
+        "italian": "Scusi, sa dov'è la fermata del tram?",
+        "english": "Excuse me, do you know where the tram stop is?",
+        "highlight": "Scusi, sa dov'è"
+      },
+      {
+        "italian": "Senta, per andare in centro vado dritto?",
+        "english": "Listen, to go downtown do I go straight?",
+        "highlight": "Senta, per andare"
+      },
+      {
+        "italian": "Ah, perfetto! Ci sono arrivato.",
+        "english": "Ah, perfect! I've arrived.",
+        "highlight": "Ci sono arrivato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "scusi",
+      "italian": "scusi",
+      "english": "excuse me (formal)",
+      "partOfSpeech": "interjection / verb form",
+      "usageNote": "Used to capture the attention of a stranger politely.",
+      "exampleItalian": "Scusi, signore, dov'è il museo?",
+      "exampleEnglish": "Excuse me, sir, where is the museum?"
+    },
+    {
+      "lemma": "allora",
+      "italian": "allora",
+      "english": "so / well",
+      "partOfSpeech": "adverb / conversational filler",
+      "usageNote": "Extremely common filler used to bridge thoughts or start a sentence.",
+      "exampleItalian": "Allora, prendi la prima a destra.",
+      "exampleEnglish": "Well, take the first right."
+    },
+    {
+      "lemma": "dritto",
+      "italian": "dritto",
+      "english": "straight ahead",
+      "partOfSpeech": "adverb",
+      "usageNote": "Often paired with the verb andare (andare dritto).",
+      "exampleItalian": "Vai sempre dritto per cento metri.",
+      "exampleEnglish": "Go straight ahead for a hundred meters."
+    },
+    {
+      "lemma": "girare",
+      "italian": "girare",
+      "english": "to turn",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -are verb used constantly when giving directions.",
+      "exampleItalian": "Gira a sinistra dopo la banca.",
+      "exampleEnglish": "Turn left after the bank."
+    },
+    {
+      "lemma": "incrocio",
+      "italian": "l'incrocio",
+      "english": "intersection / crossroads",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Essential landmark term for navigation.",
+      "exampleItalian": "Al semaforo, c'è un incrocio grande.",
+      "exampleEnglish": "At the traffic light, there is a big intersection."
+    },
+    {
+      "lemma": "perdersi",
+      "italian": "perdersi",
+      "english": "to get lost",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Useful when explaining you cannot find your way.",
+      "exampleItalian": "Aiuto, credo di essermi perso!",
+      "exampleEnglish": "Help, I think I'm lost!"
+    }
+  ],
+  "dialogue": {
+    "setting": "A tourist approaches a local citizen on a busy Roman street to ask for directions to the main train station.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Turista",
+        "italian": "Scusi, signore, posso chiederle un'informazione?",
+        "english": "Excuse me, sir, can I ask you for some information?",
+        "note": "Standard polite opening using 'Scusi' and 'Le' for formal address.",
+        "keyTokens": [
+          {
+            "surface": "Scusi",
+            "lemma": "scusare",
+            "partOfSpeech": "verb (formal imperative)",
+            "contextualMeaning": "excuse me",
+            "grammarNote": "Formal imperative form of scusare."
+          }
+        ]
+      },
+      {
+        "speaker": "Passante",
+        "italian": "Certamente, dica pure. Si è perso?",
+        "english": "Certainly, go ahead. Are you lost?",
+        "note": "Friendly affirmative response from the local.",
+        "keyTokens": [
+          {
+            "surface": "dica pure",
+            "lemma": "dire",
+            "partOfSpeech": "verb phrase (formal imperative)",
+            "contextualMeaning": "go ahead / speak",
+            "grammarNote": "Polite prompt encouraging the speaker to continue."
+          }
+        ]
+      },
+      {
+        "speaker": "Turista",
+        "italian": "Sì, sto cercando la stazione Termini. È molto lontano?",
+        "english": "Yes, I am looking for Termini station. Is it very far?",
+        "note": "Stare + gerund (sto cercando) indicates an action happening right now.",
+        "keyTokens": [
+          {
+            "surface": "sto cercando",
+            "lemma": "cercare",
+            "partOfSpeech": "verb (present progressive)",
+            "contextualMeaning": "I am looking for",
+            "grammarNote": "Formed with stare + present participle."
+          }
+        ]
+      },
+      {
+        "speaker": "Passante",
+        "italian": "Ma no, non è lontano. Allora, deve andare sempre dritto fino al semaforo.",
+        "english": "No, it's not far. Well, you need to go straight ahead until the traffic light.",
+        "note": "Use of 'allora' as a conversational starter.",
+        "keyTokens": [
+          {
+            "surface": "dritto",
+            "lemma": "dritto",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "straight",
+            "grammarNote": "Indicates direct movement without turning."
+          }
+        ]
+      },
+      {
+        "speaker": "Turista",
+        "italian": "Al semaforo giro a destra o a sinistra?",
+        "english": "At the traffic light do I turn right or left?",
+        "note": "Present tense used for immediate planned action.",
+        "keyTokens": [
+          {
+            "surface": "giro",
+            "lemma": "girare",
+            "partOfSpeech": "verb (1st person present)",
+            "contextualMeaning": "I turn",
+            "grammarNote": "First-person present indicative of girare."
+          }
+        ]
+      },
+      {
+        "speaker": "Passante",
+        "italian": "Gira a sinistra dopo la farmacia, e poi vede l'ingresso principale.",
+        "english": "Turn left after the pharmacy, and then you'll see the main entrance.",
+        "note": "Shifting to informal imperative 'gira' or general directional advice.",
+        "keyTokens": [
+          {
+            "surface": "a sinistra",
+            "lemma": "sinistra",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "to the left",
+            "grammarNote": "Standard directional phrase."
+          }
+        ]
+      },
+      {
+        "speaker": "Turista",
+        "italian": "Perfetto, ho capito benissimo. Grazie mille per l'aiuto!",
+        "english": "Perfect, I understood completely. Thanks a lot for the help!",
+        "note": "Expressing gratitude to conclude the interaction.",
+        "keyTokens": [
+          {
+            "surface": "ho capito",
+            "lemma": "capire",
+            "partOfSpeech": "verb (passato prossimo)",
+            "contextualMeaning": "I understood",
+            "grammarNote": "Past tense showing successful comprehension."
+          }
+        ]
+      },
+      {
+        "speaker": "Passante",
+        "italian": "Di nulla, si figuri! Buona giornata.",
+        "english": "You're welcome, don't mention it! Have a good day.",
+        "note": "Polite dismissal formula.",
+        "keyTokens": [
+          {
+            "surface": "si figuri",
+            "lemma": "figurarsi",
+            "partOfSpeech": "reflexive verb (formal imperative)",
+            "contextualMeaning": "don't mention it",
+            "grammarNote": "Formal polite response to 'grazie'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___, signore, sa dov'è la fermata della metro?",
+      "answer": "Scusi",
+      "distractors": [
+        "Ciao",
+        "Prego",
+        "Scusa"
+      ],
+      "englishTranslation": "Excuse me, sir, do you know where the metro stop is?",
+      "grammarTag": "register",
+      "explanationEnglish": "When addressing a stranger formally, 'Scusi' is the correct polite interjection."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Per andare in centro, devo andare sempre ___ fino alla piazza.",
+      "answer": "dritto",
+      "distractors": [
+        "vicino",
+        "davanti",
+        "tra"
+      ],
+      "englishTranslation": "To go downtown, I must always go straight until the square.",
+      "grammarTag": "place_prepositions",
+      "explanationEnglish": "'Andare dritto' is the fixed expression for going straight ahead."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___, prendi la prima strada a destra dopo il bar.",
+      "answer": "Allora",
+      "distractors": [
+        "Perché",
+        "Dove",
+        "Mentre"
+      ],
+      "englishTranslation": "Well, take the first street on the right after the bar.",
+      "grammarTag": "andare_venire_fare",
+      "explanationEnglish": "'Allora' functions naturally here as a conversational filler meaning 'well' or 'so'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Scusi, c'___ un bancomat qui vicino?",
+      "answer": "è",
+      "distractors": [
+        "sono",
+        "fa",
+        "vai"
+      ],
+      "englishTranslation": "Excuse me, is there an ATM near here?",
+      "grammarTag": "ce_ci_sono",
+      "explanationEnglish": "Use 'c'è' with a singular noun ('un bancomat')."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "andare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Per arrivare in duomo, tu ___ sempre dritto.",
+      "conjugatedAnswer": "vai",
+      "distractors": [
+        "vado",
+        "andiamo",
+        "vanno"
+      ],
+      "englishTranslation": "To arrive at the cathedral, you go straight ahead.",
+      "explanationEnglish": "The second-person singular (tu) present form of 'andare' is 'vai'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "venire",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Domani noi ___ in centro con il treno.",
+      "conjugatedAnswer": "veniamo",
+      "distractors": [
+        "venite",
+        "vengono",
+        "vieni"
+      ],
+      "englishTranslation": "Tomorrow we are coming downtown by train.",
+      "explanationEnglish": "The first-person plural (noi) present form of 'venire' is 'veniamo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "presente indicativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Che cosa ___ voi stasera in piazza?",
+      "conjugatedAnswer": "fate",
+      "distractors": [
+        "fanno",
+        "facciamo",
+        "fai"
+      ],
+      "englishTranslation": "What are you doing tonight in the square?",
+      "explanationEnglish": "The second-person plural (voi) present form of 'fare' is 'fate'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "andare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ a piedi perché è molto vicino.",
+      "conjugatedAnswer": "vado",
+      "distractors": [
+        "vai",
+        "va",
+        "andiamo"
+      ],
+      "englishTranslation": "I am going on foot because it is very close.",
+      "explanationEnglish": "The first-person singular (io) present form of 'andare' is 'vado'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Excuse me, where is the train station?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Scusi, dov'è la stazione?",
+      "acceptableVariants": [
+        "Mi scusi, dov'è la stazione ferroviaria?"
+      ],
+      "keyGrammarPoint": "Use formal 'Scusi' and 'dov'è' to ask for locations."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Go straight and then turn right.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Vai dritto e poi gira a destra.",
+      "acceptableVariants": [
+        "Vada dritto e poi gira a destra."
+      ],
+      "keyGrammarPoint": "Imperative forms for giving directions."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Is there a pharmacy near here?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "C'è una farmacia qui vicino?",
+      "acceptableVariants": [
+        "Esiste una farmacia qui vicino?"
+      ],
+      "keyGrammarPoint": "Existential 'c'è' combined with 'qui vicino'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are lost in an Italian city and need to ask a passerby how to get to the central post office. Write a short conversational exchange (3-4 lines) where you politely stop someone, ask for directions, and thank them.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "Scusi / polite opening",
+      "c'è / dov'è",
+      "andare dritto o girare"
+    ],
+    "modelResponseItalian": "Scusi, signore, mi dica: dov'è l'ufficio postale? / Allora, deve andare dritto fino all'incrocio e poi girare a sinistra. / Perfetto, ho capito. Grazie mille!",
+    "modelResponseEnglish": "Excuse me, sir, tell me: where is the post office? / Well, you must go straight until the intersection and then turn left. / Perfect, I understood. Thanks a lot!"
+  }
+}

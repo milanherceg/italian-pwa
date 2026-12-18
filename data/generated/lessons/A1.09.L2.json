@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "lessonId": "A1.09.L2",
+    "moduleId": "A1.09",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Scheduling & Daily Commitments",
+    "objective": "Learn essential high-frequency collocations and vocabulary for scheduling meetups, discussing obligations, and talking about personal availability in Italian.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "modal_verbs",
+      "potere_volere_dovere",
+      "sapere_vs_potere"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Mastering High-Frequency Lexical Collocations",
+    "conciseRule": "In Italian, nouns and verbs form fixed pairs that sound unnatural if translated literally. For example, you 'make' a program (fare un programma) but 'take' time (prendere tempo). Always memorize nouns together with their native action verbs rather than in isolation.",
+    "patternFormula": "Verb (fare / avere / prendere) + Noun Phrase (un impegno / tempo / un caffè)",
+    "patternTable": [
+      {
+        "cue": "Schedule a commitment",
+        "form": "avere un impegno",
+        "example": "Mi dispiace, ho un impegno stasera."
+      },
+      {
+        "cue": "Free time / availability",
+        "form": "essere libero / a",
+        "example": "Sei libero sabato pomeriggio?"
+      },
+      {
+        "cue": "Make plans",
+        "form": "fare programmi",
+        "example": "Non facciamo programmi per il weekend."
+      },
+      {
+        "cue": "Take a moment / time",
+        "form": "prendere tempo",
+        "example": "Ho bisogno di prendere tempo."
+      },
+      {
+        "cue": "Cancel an appointment",
+        "form": "disdire un appuntamento",
+        "example": "Devo disdire l'appuntamento di domani."
+      }
+    ],
+    "commonTraps": [
+      "Translating 'to have time' literally as a physical object instead of the idiomatic 'avere tempo'.",
+      "Confusing 'libero' (free/available) with 'gratuito' (free of charge)."
+    ],
+    "examples": [
+      {
+        "italian": "Purtroppo ho un impegno di lavoro molto importante.",
+        "english": "Unfortunately, I have a very important work commitment.",
+        "highlight": "un impegno"
+      },
+      {
+        "italian": "Sei libero giovedì sera per un aperitivo?",
+        "english": "Are you free Thursday evening for an aperitif?",
+        "highlight": "sei libero"
+      },
+      {
+        "italian": "Preferisco non fare programmi troppo rigidi.",
+        "english": "I prefer not to make too rigid plans.",
+        "highlight": "fare programmi"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "impegno",
+      "italian": "l'impegno",
+      "english": "commitment / engagement",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Frequently used in the plural 'impegni' to mean general busy schedule.",
+      "exampleItalian": "Ho troppi impegni questa settimana.",
+      "exampleEnglish": "I have too many commitments this week."
+    },
+    {
+      "lemma": "libero",
+      "italian": "libero / libera",
+      "english": "free / available",
+      "partOfSpeech": "adjective",
+      "usageNote": "Used to describe personal availability for appointments or seating.",
+      "exampleItalian": "Questo tavolo è libero?",
+      "exampleEnglish": "Is this table free?"
+    },
+    {
+      "lemma": "programma",
+      "italian": "il programma",
+      "english": "plan / program",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Note the masculine gender ending in -a despite originating from Greek.",
+      "exampleItalian": "Qual è il programma per domani?",
+      "exampleEnglish": "What is the plan for tomorrow?"
+    },
+    {
+      "lemma": "disdire",
+      "italian": "disdire",
+      "english": "to cancel / to call off",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular third-conjugation verb used for appointments, reservations, and meetings.",
+      "exampleItalian": "Posso disdire la prenotazione?",
+      "exampleEnglish": "Can I cancel the reservation?"
+    },
+    {
+      "lemma": "orario",
+      "italian": "l'orario",
+      "english": "schedule / timetable",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Refers to both public transportation schedules and personal working hours.",
+      "exampleItalian": "Il mio orario di lavoro è flessibile.",
+      "exampleEnglish": "My work schedule is flexible."
+    },
+    {
+      "lemma": "purtroppo",
+      "italian": "purtroppo",
+      "english": "unfortunately",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed at the beginning of a sentence when politely declining or explaining an obstacle.",
+      "exampleItalian": "Purtroppo non posso venire.",
+      "exampleEnglish": "Unfortunately I cannot come."
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "delay / lateness",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used in the fixed phrase 'essere in ritardo' (to be late).",
+      "exampleItalian": "Scusa, sono in ritardo di dieci minuti.",
+      "exampleEnglish": "Sorry, I am ten minutes late."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Elena are chatting outside the office trying to coordinate their schedules for a coffee break.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Elena, hai un minuto? Vorrei parlare del programma di oggi.",
+        "english": "Hi Elena, do you have a minute? I'd like to talk about today's schedule.",
+        "note": "A natural way to initiate a quick professional or casual coordination.",
+        "keyTokens": [
+          {
+            "surface": "un minuto",
+            "lemma": "minuto",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "a brief moment",
+            "grammarNote": "Standard collocation for asking for a brief conversation."
+          },
+          {
+            "surface": "programma",
+            "lemma": "programma",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "schedule / plan",
+            "grammarNote": "Refers to the agenda or itinerary."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Ciao Marco! Purtroppo ho un impegno di lavoro fino alle tre.",
+        "english": "Hi Marco! Unfortunately I have a work commitment until three o'clock.",
+        "note": "Using 'purtroppo' softens the negative response.",
+        "keyTokens": [
+          {
+            "surface": "Purtroppo",
+            "lemma": "purtroppo",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "unfortunately",
+            "grammarNote": "Adverb introducing bad news or constraints."
+          },
+          {
+            "surface": "impegno",
+            "lemma": "impegno",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "commitment",
+            "grammarNote": "Indicates a prior obligation."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Capisco. E sei libera verso le quattro del pomeriggio?",
+        "english": "I understand. And are you free around four in the afternoon?",
+        "note": "'Verso le' is standard for approximate times.",
+        "keyTokens": [
+          {
+            "surface": "libera",
+            "lemma": "libero",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "available",
+            "grammarNote": "Agrees in gender with Elena (feminine singular)."
+          },
+          {
+            "surface": "pomeriggio",
+            "lemma": "pomeriggio",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "afternoon",
+            "grammarNote": "Time of day marker."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Sì, alle quattro il mio orario è libero. Possiamo prenderci un caffè.",
+        "english": "Yes, at four my schedule is clear. We can grab a coffee.",
+        "note": "Accepting the invitation with a specific time slot.",
+        "keyTokens": [
+          {
+            "surface": "orario",
+            "lemma": "orario",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "schedule / timetable",
+            "grammarNote": "Refers to working hours or availability slot."
+          },
+          {
+            "surface": "prenderci",
+            "lemma": "prendere",
+            "partOfSpeech": "reflexive verb construction",
+            "contextualMeaning": "to grab for ourselves",
+            "grammarNote": "Combines the infinitive prendere with the first-person plural clitic ci."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto! Non vedo l'ora, odio essere in ritardo con le scadenze.",
+        "english": "Perfect! I can't wait, I hate being late with deadlines.",
+        "note": "'Non vedo l'ora' is a high-frequency idiom for excitement.",
+        "keyTokens": [
+          {
+            "surface": "in ritardo",
+            "lemma": "ritardo",
+            "partOfSpeech": "idiomatic phrase",
+            "contextualMeaning": "late",
+            "grammarNote": "Fixed expression introduced by the verb essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Tranquillo, ci vediamo alle sedici in punto.",
+        "english": "Don't worry, see you at sixteen hundred hours sharp.",
+        "note": "'In punto' emphasizes punctuality.",
+        "keyTokens": [
+          {
+            "surface": "Tranquillo",
+            "lemma": "tranquillo",
+            "partOfSpeech": "adjective as interjection",
+            "contextualMeaning": "don't worry / relax",
+            "grammarNote": "Extremely common conversational reassurance."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Scusa, ma stasera ho un ___ molto importante e non posso uscire.",
+      "answer": "impegno",
+      "distractors": [
+        "orario",
+        "ritardo",
+        "programma"
+      ],
+      "englishTranslation": "Sorry, but tonight I have a very important commitment and cannot go out.",
+      "grammarTag": "vocabulary_collocation",
+      "explanationEnglish": "The noun 'impegno' collocates with 'avere' to express having a prior obligation."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Sei ___ domani mattina per una riunione veloce?",
+      "answer": "libero",
+      "distractors": [
+        "purtroppo",
+        "disdetto",
+        "ritardato"
+      ],
+      "englishTranslation": "Are you free tomorrow morning for a quick meeting?",
+      "grammarTag": "vocabulary_adjectives",
+      "explanationEnglish": "'Libero' is the correct adjective to ask about someone's availability."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___ non posso partecipare alla festa perché lavoro fino tardi.",
+      "answer": "Purtroppo",
+      "distractors": [
+        "Tranquillo",
+        "Subito",
+        "Perfetto"
+      ],
+      "englishTranslation": "Unfortunately I cannot attend the party because I work until late.",
+      "grammarTag": "vocabulary_adverbs",
+      "explanationEnglish": "'Purtroppo' is the standard adverb used when expressing regret or bad news."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Il treno arriva con dieci minuti di ___, dobbiamo correre.",
+      "answer": "ritardo",
+      "distractors": [
+        "impegno",
+        "orario",
+        "programma"
+      ],
+      "englishTranslation": "The train is arriving ten minutes late, we must run.",
+      "grammarTag": "vocabulary_nouns",
+      "explanationEnglish": "'Essere in ritardo' or having a 'ritardo' refers to running late."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Domani ___ un impegno alle dieci.",
+      "conjugatedAnswer": "ho",
+      "distractors": [
+        "hai",
+        "ha",
+        "abbiamo"
+      ],
+      "englishTranslation": "Tomorrow I have a commitment at ten.",
+      "explanationEnglish": "The first-person singular present of avere is 'ho'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "potere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Quando ___ liberarti per un caffè?",
+      "conjugatedAnswer": "puoi",
+      "distractors": [
+        "può",
+        "posso",
+        "potete"
+      ],
+      "englishTranslation": "When can you free yourself for a coffee?",
+      "explanationEnglish": "The second-person singular present of potere is 'puoi'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dovere",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ disdire l'appuntamento di giovedì.",
+      "conjugatedAnswer": "dobbiamo",
+      "distractors": [
+        "devo",
+        "devono",
+        "dovete"
+      ],
+      "englishTranslation": "We have to cancel Thursday's appointment.",
+      "explanationEnglish": "The first-person plural present of dovere is 'dobbiamo'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "sapere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro non ___ il nuovo orario della riunione.",
+      "conjugatedAnswer": "sanno",
+      "distractors": [
+        "sappiamo",
+        "sai",
+        "sa"
+      ],
+      "englishTranslation": "They do not know the new meeting schedule.",
+      "explanationEnglish": "The third-person plural present of sapere is 'sanno'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Unfortunately I have a work commitment tomorrow.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Purtroppo ho un impegno di lavoro domani.",
+      "acceptableVariants": [
+        "Domani purtroppo ho un impegno di lavoro."
+      ],
+      "keyGrammarPoint": "Using 'purtroppo' combined with 'avere un impegno'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Are you free on Friday afternoon for our plans?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Sei libero venerdì pomeriggio per i nostri programmi?",
+      "acceptableVariants": [
+        "Sei libera venerdì pomeriggio per i nostri programmi?"
+      ],
+      "keyGrammarPoint": "Combining 'essere libero' with time expressions and 'programmi'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We must cancel the appointment because we are late.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Dobbiamo disdire l'appuntamento perché siamo in ritardo.",
+      "acceptableVariants": [
+        "Dobbiamo cancellare l'appuntamento perché siamo in ritardo."
+      ],
+      "keyGrammarPoint": "Modal verb 'dovere' + infinitive 'disdire' + idiomatic 'essere in ritardo'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short message to a colleague explaining that you cannot attend a meeting. Mention that you have a work commitment, state that you are unfortunately late with your schedule, and propose being free tomorrow.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "purtroppo",
+      "avere un impegno",
+      "essere in ritardo",
+      "essere libero"
+    ],
+    "modelResponseItalian": "Ciao! Purtroppo ho un impegno importante oggi pomeriggio. Sono in ritardo con il mio orario di lavoro e non posso partecipare alla riunione. Sei libero domani mattina per riprogrammare?",
+    "modelResponseEnglish": "Hi! Unfortunately I have an important commitment this afternoon. I am late with my work schedule and cannot attend the meeting. Are you free tomorrow morning to reschedule?"
+  }
+}

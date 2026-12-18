@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "lessonId": "A1.07.L3",
+    "moduleId": "A1.07",
+    "cefrLevel": "A1",
+    "orderIndex": 3,
+    "title": "Practice: Demonstratives, Colors, and Quantifiers in Shopping",
+    "objective": "Consolidate mastery of demonstrative adjectives (questo/quello), color agreement, and quantifiers in real-world retail transactions.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "demonstratives",
+      "colors_agreement",
+      "quantifiers"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Mastering Demonstratives, Colors, and Quantifiers",
+    "conciseRule": "Demonstrative adjectives agree in gender and number with the noun and change form before vowels or s-consonants (e.g., quello -> quell', quegli). Adjectives of color follow the noun and must match its gender and number. Quantifiers like molto, poco, and troppo function as adjectives agreeing with the noun or as invariable adverbs.",
+    "patternFormula": "questo/quello + noun + adjective(color) + quantifier",
+    "patternTable": [
+      {
+        "cue": "Masculine singular (starting with consonant)",
+        "form": "questo / quel",
+        "example": "questo cappotto / quel vestito"
+      },
+      {
+        "cue": "Masculine plural (starting with vowel / s+consonant)",
+        "form": "questi / quegli",
+        "example": "questi stivali / quegli stivali"
+      },
+      {
+        "cue": "Feminine singular (starting with vowel)",
+        "form": "questa / quell'",
+        "example": "questa camicia / quell'amica"
+      },
+      {
+        "cue": "Feminine plural",
+        "form": "queste / quelle",
+        "example": "queste gonne / quelle scarpe"
+      },
+      {
+        "cue": "Color agreement",
+        "form": "nero/-a/-i/-e",
+        "example": "scarpe nere, vestiti neri"
+      }
+    ],
+    "commonTraps": [
+      "Using 'quello' directly before a vowel without truncating it to 'quell'' or using the correct plural 'quei/queagli'.",
+      "Forgetting to make colors plural or feminine when describing plural/feminine nouns.",
+      "Confusing invariant adverbs of quantity with variable adjectives."
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei quel cappotto nero, per favore.",
+        "english": "I would like that black coat, please.",
+        "highlight": "quel cappotto nero"
+      },
+      {
+        "italian": "Queste scarpe rosse costano troppo.",
+        "english": "These red shoes cost too much.",
+        "highlight": "Queste scarpe rosse"
+      },
+      {
+        "italian": "Compro un po' di mele gialle.",
+        "english": "I am buying a few yellow apples.",
+        "highlight": "mele gialle"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "cassa",
+      "italian": "la cassa",
+      "english": "cash register / checkout",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Used when paying for items in a store.",
+      "exampleItalian": "Paghiamo alla cassa, grazie.",
+      "exampleEnglish": "Let's pay at the checkout, thanks."
+    },
+    {
+      "lemma": "sconto",
+      "italian": "lo sconto",
+      "english": "discount",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Takes masculine article 'lo' in the singular.",
+      "exampleItalian": "C'è uno sconto su questa giacca?",
+      "exampleEnglish": "Is there a discount on this jacket?"
+    },
+    {
+      "lemma": "misura",
+      "italian": "la misura",
+      "english": "size",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Used for clothing and footwear sizing.",
+      "exampleItalian": "Avete questa camicia in una misura più grande?",
+      "exampleEnglish": "Do you have this shirt in a larger size?"
+    },
+    {
+      "lemma": "provare",
+      "italian": "provare",
+      "english": "to try on",
+      "partOfSpeech": "verb",
+      "usageNote": "Reflexive form 'provarsi' is used for trying on clothes.",
+      "exampleItalian": "Posso provare questo maglione?",
+      "exampleEnglish": "Can I try on this sweater?"
+    },
+    {
+      "lemma": "caro",
+      "italian": "caro",
+      "english": "expensive",
+      "partOfSpeech": "adjective",
+      "usageNote": "Agrees in gender and number with the noun.",
+      "exampleItalian": "Quel vestito è troppo caro.",
+      "exampleEnglish": "That dress is too expensive."
+    },
+    {
+      "lemma": "contanti",
+      "italian": "i contanti",
+      "english": "cash",
+      "partOfSpeech": "masculine plural noun",
+      "usageNote": "Always used in the plural form.",
+      "exampleItalian": "Pago in contanti.",
+      "exampleEnglish": "I am paying in cash."
+    }
+  ],
+  "dialogue": {
+    "setting": "A customer is shopping for winter clothes and interacting with a store assistant.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno, cerco un cappotto caldo.",
+        "english": "Good morning, I am looking for a warm coat.",
+        "note": "Standard polite greeting in a retail setting.",
+        "keyTokens": [
+          {
+            "surface": "cappotto",
+            "lemma": "cappotto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "coat",
+            "grammarNote": "Standard masculine noun taking 'un'."
+          }
+        ]
+      },
+      {
+        "speaker": "Commessa",
+        "italian": "Buongiorno! Abbiamo questo modello blu o quel cappotto nero.",
+        "english": "Good morning! We have this blue model or that black coat.",
+        "note": "Contrasts 'questo' with 'quel'.",
+        "keyTokens": [
+          {
+            "surface": "questo",
+            "lemma": "questo",
+            "partOfSpeech": "demonstrative adjective",
+            "contextualMeaning": "this",
+            "grammarNote": "Demonstrative adjective modifying 'modello'."
+          },
+          {
+            "surface": "quel",
+            "lemma": "quello",
+            "partOfSpeech": "demonstrative adjective",
+            "contextualMeaning": "that",
+            "grammarNote": "Truncated form of 'quello' before a masculine consonant."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Posso provare quello nero?",
+        "english": "Can I try on the black one?",
+        "note": "Uses demonstrative pronoun 'quello'.",
+        "keyTokens": [
+          {
+            "surface": "provare",
+            "lemma": "provare",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "to try on",
+            "grammarNote": "Infinitive verb following modal 'posso'."
+          }
+        ]
+      },
+      {
+        "speaker": "Commessa",
+        "italian": "Certamente, i camerini sono in fondo a sinistra.",
+        "english": "Certainly, the fitting rooms are at the back on the left.",
+        "note": "Directional vocabulary for stores.",
+        "keyTokens": [
+          {
+            "surface": "camerini",
+            "lemma": "camerino",
+            "partOfSpeech": "masculine plural noun",
+            "contextualMeaning": "fitting rooms",
+            "grammarNote": "Plural noun formed with -i."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sta benissimo! Quanto costa?",
+        "english": "It fits great! How much does it cost?",
+        "note": "Idiomatic use of 'stare bene' for fit and appearance.",
+        "keyTokens": [
+          {
+            "surface": "costa",
+            "lemma": "costare",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "costs",
+            "grammarNote": "3rd person singular present indicative."
+          }
+        ]
+      },
+      {
+        "speaker": "Commessa",
+        "italian": "Costa centoventi euro, ma oggi c'è uno sconto del venti percento.",
+        "english": "It costs one hundred twenty euros, but today there is a twenty percent discount.",
+        "note": "Price and promotional vocabulary.",
+        "keyTokens": [
+          {
+            "surface": "sconto",
+            "lemma": "sconto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "discount",
+            "grammarNote": "Takes masculine indefinite article 'uno'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Vorrei comprare ___ scarpe rosse.",
+      "answer": "quelle",
+      "distractors": [
+        "quello",
+        "quel",
+        "quell'"
+      ],
+      "englishTranslation": "I would like to buy those red shoes.",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Feminine plural noun 'scarpe' requires the feminine plural demonstrative 'quelle'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Hai ___ vestito elegante per la festa?",
+      "answer": "un",
+      "distractors": [
+        "uno",
+        "una",
+        "un'"
+      ],
+      "englishTranslation": "Do you have an elegant suit for the party?",
+      "grammarTag": "articles",
+      "explanationEnglish": "Masculine singular noun starting with a standard consonant takes the indefinite article 'un'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Compro ___ mele perché costano poco.",
+      "answer": "troppe",
+      "distractors": [
+        "troppo",
+        "troppi",
+        "troppa"
+      ],
+      "englishTranslation": "I am buying too many apples because they cost little.",
+      "grammarTag": "quantifiers",
+      "explanationEnglish": "The quantifier must agree in gender and number with the feminine plural noun 'mele'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Guarda ___ stivali in vetrina!",
+      "answer": "quei",
+      "distractors": [
+        "quelli",
+        "quel",
+        "quell'"
+      ],
+      "englishTranslation": "Look at those boots in the window!",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Masculine plural noun starting with a standard consonant takes the demonstrative adjective 'quei'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Questa maglia gialla è ___ stretta.",
+      "answer": "troppo",
+      "distractors": [
+        "troppa",
+        "troppi",
+        "troppe"
+      ],
+      "englishTranslation": "This yellow sweater is too tight.",
+      "grammarTag": "quantifiers",
+      "explanationEnglish": "Here 'troppo' acts as an invariable adverb modifying the adjective 'stretta'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "costare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Quanto ___ questi pantaloni?",
+      "conjugatedAnswer": "costano",
+      "distractors": [
+        "costa",
+        "costate",
+        "costiamo"
+      ],
+      "englishTranslation": "How much do these trousers cost?",
+      "explanationEnglish": "The subject 'questi pantaloni' is plural, so the verb takes the 3rd person plural ending '-ano'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "pagare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ con la carta di credito.",
+      "conjugatedAnswer": "pago",
+      "distractors": [
+        "paghi",
+        "paga",
+        "paghiamo"
+      ],
+      "englishTranslation": "I am paying with the credit card.",
+      "explanationEnglish": "The 1st person singular present indicative of -are verbs ends in '-o'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ provare questa giacca?",
+      "conjugatedAnswer": "vuoi",
+      "distractors": [
+        "vola",
+        "volete",
+        "vogliono"
+      ],
+      "englishTranslation": "Do you want to try on this jacket?",
+      "explanationEnglish": "The modal verb 'volere' conjugates as 'vuoi' for the 2nd person singular 'tu'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "cercare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una camicia bianca.",
+      "conjugatedAnswer": "cerchiamo",
+      "distractors": [
+        "cercate",
+        "cerco",
+        "cerca"
+      ],
+      "englishTranslation": "We are looking for a white shirt.",
+      "explanationEnglish": "Verbs ending in -care add an 'h' before endings starting with 'i' to maintain the hard /k/ sound."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "essi",
+      "contextSentenceWithBlank": "I prezzi non ___ troppo alti.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "è",
+        "siamo",
+        "siete"
+      ],
+      "englishTranslation": "The prices are not too high.",
+      "explanationEnglish": "Plural subject 'i prezzi' requires the 3rd person plural form of essere ('sono')."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I would like to try on those black shoes, please.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vorrei provare quelle scarpe nere, per favore.",
+      "acceptableVariants": [
+        "Mi piacerebbe provare quelle scarpe nere, per favore."
+      ],
+      "keyGrammarPoint": "Combines conditional desire, demonstrative 'quelle', plural feminine noun and color agreement."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "How much do these yellow sweaters cost?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Quanto costano questi maglioni gialli?",
+      "acceptableVariants": [
+        "Quanto vengono questi maglioni gialli?"
+      ],
+      "keyGrammarPoint": "Plural interrogative structure with demonstrative 'questi' and matching color adjective."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "This jacket is too expensive for me.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Questa giacca è troppo cara per me.",
+      "acceptableVariants": [
+        "Questo giaccone è troppo caro per me."
+      ],
+      "keyGrammarPoint": "Feminine singular demonstrative 'questa', feminine adjective agreement, and adverbial quantifier 'troppo'."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Can I pay by credit card at the checkout?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Posso pagare con la carta di credito alla cassa?",
+      "acceptableVariants": [
+        "Posso pagare con il bancomat alla cassa?"
+      ],
+      "keyGrammarPoint": "Modal verb 'potere', shopping vocabulary, and prepositional phrases."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are at a clothing store in Italy. Write a short paragraph describing what you are buying: mention a specific coat you want to try on, its color, why you like it, and how you plan to pay.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Demonstrative adjectives (questo/quello)",
+      "Color adjective agreement",
+      "Quantifiers and pricing expressions"
+    ],
+    "modelResponseItalian": "Oggi vado in negozio perché cerco un cappotto caldo. Mi piace molto quel cappotto nero in vetrina. Voglio provarlo subito. Costa centocinquanta euro, ma pago con la carta di credito alla cassa.",
+    "modelResponseEnglish": "Today I am going to the store because I am looking for a warm coat. I really like that black coat in the window. I want to try it on right away. It costs one hundred fifty euros, but I am paying with a credit card at the checkout."
+  }
+}

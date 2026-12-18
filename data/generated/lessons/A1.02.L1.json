@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "lessonId": "A1.02.L1",
+    "moduleId": "A1.02",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Italian Articles and Polite Requests with Vorrei",
+    "objective": "Master Italian definite and indefinite articles, basic noun gender and plural patterns, and polite ordering using vorrei.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "articles",
+      "noun_gender_number",
+      "vorrei",
+      "polite_requests"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Definite Articles, Noun Gender, and Polite Requests",
+    "conciseRule": "Italian nouns are either masculine or feminine, and their definite articles (the) and indefinite articles (a/an) change based on gender, starting letter, and number. To order politely in a cafe or restaurant, use the conditional form 'vorrei' (I would like) followed by the desired noun and article.",
+    "patternFormula": "Definite Article + Noun (or: Vorrei + Indefinite Article / Noun)",
+    "patternTable": [
+      {
+        "cue": "Masculine singular (consonant)",
+        "form": "il / un",
+        "example": "il caffè, un caffè"
+      },
+      {
+        "cue": "Masculine singular (s + consonant / z)",
+        "form": "lo / uno",
+        "example": "lo zio, uno zabaione"
+      },
+      {
+        "cue": "Feminine singular (consonant)",
+        "form": "la / una",
+        "example": "la brioche, una brioche"
+      },
+      {
+        "cue": "Singular (vowel)",
+        "form": "l' / un (m.) / un' (f.)",
+        "example": "l'acqua, un'acqua"
+      },
+      {
+        "cue": "Masculine plural",
+        "form": "i / gli",
+        "example": "i caffè, gli zii"
+      },
+      {
+        "cue": "Feminine plural",
+        "form": "le",
+        "example": "le brioche"
+      }
+    ],
+    "commonTraps": [
+      "Using 'un' before feminine nouns starting with a vowel (remember feminine requires an apostrophe: un'acqua).",
+      "Confusing masculine 'il' and 'lo' when a noun starts with 's' followed by a consonant.",
+      "Forgetting that 'vorrei' is already conditional and doesn't need an extra 'vorrei volere'."
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei un caffè e un cornetto, per favore.",
+        "english": "I would like a coffee and a croissant, please.",
+        "highlight": "Vorrei un"
+      },
+      {
+        "italian": "Prendo lo zucchero e l'acqua minerale.",
+        "english": "I'll take the sugar and the mineral water.",
+        "highlight": "lo zucchero e l'acqua"
+      },
+      {
+        "italian": "Le paste sono fresche oggi.",
+        "english": "The pastries are fresh today.",
+        "highlight": "Le paste"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il caffè",
+      "italian": "il caffè",
+      "english": "espresso coffee",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "In Italy, 'un caffè' always means a standard espresso.",
+      "exampleItalian": "Vorrei un caffè al banco.",
+      "exampleEnglish": "I would like an espresso at the counter."
+    },
+    {
+      "lemma": "il cornetto",
+      "italian": "il cornetto",
+      "english": "Italian croissant / pastry",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Often filled with cream, chocolate, or jam.",
+      "exampleItalian": "Prendo un cornetto alla crema.",
+      "exampleEnglish": "I'll take a cream-filled croissant."
+    },
+    {
+      "lemma": "l'acqua",
+      "italian": "l'acqua",
+      "english": "water",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Requires an apostrophe with the article because it starts with a vowel.",
+      "exampleItalian": "Vorrei un'acqua minerale naturale.",
+      "exampleEnglish": "I would like a still mineral water."
+    },
+    {
+      "lemma": "lo zucchero",
+      "italian": "lo zucchero",
+      "english": "sugar",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Takes 'lo' because it begins with 'z'.",
+      "exampleItalian": "Dov'è lo zucchero?",
+      "exampleEnglish": "Where is the sugar?"
+    },
+    {
+      "lemma": "il conto",
+      "italian": "il conto",
+      "english": "the bill / check",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used at the end of a meal or coffee.",
+      "exampleItalian": "Posso avere il conto, per favore?",
+      "exampleEnglish": "Can I have the bill, please?"
+    },
+    {
+      "lemma": "vorrei",
+      "italian": "vorrei",
+      "english": "I would like",
+      "partOfSpeech": "verb (conditional)",
+      "usageNote": "Polite form used for requests.",
+      "exampleItalian": "Vorrei un cappuccino.",
+      "exampleEnglish": "I would like a cappuccino."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco orders breakfast at a busy local coffee bar counter.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Barista",
+        "italian": "Buongiorno! Desidera?",
+        "english": "Good morning! What would you like?",
+        "note": "Standard polite greeting by service staff.",
+        "keyTokens": [
+          {
+            "surface": "Desidera",
+            "lemma": "desiderare",
+            "partOfSpeech": "verb (3rd sg. present)",
+            "contextualMeaning": "would you like / do you desire",
+            "grammarNote": "Polite formal third-person present tense."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno! Vorrei un caffè e un cornetto.",
+        "english": "Good morning! I would like an espresso and a croissant.",
+        "note": "Using 'vorrei' is the standard polite way to order.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "verb (1st sg. conditional)",
+            "contextualMeaning": "I would like",
+            "grammarNote": "Conditional mood expresses politeness."
+          },
+          {
+            "surface": "un caffè",
+            "lemma": "il caffè",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "an espresso",
+            "grammarNote": "Masculine noun taking indefinite article 'un'."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Certamente. Un cornetto semplice o ripieno?",
+        "english": "Certainly. A plain croissant or filled?",
+        "note": "Choice of pastry filling.",
+        "keyTokens": [
+          {
+            "surface": "semplice",
+            "lemma": "semplice",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "plain",
+            "grammarNote": "Invariable adjective ending in -e for singular."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ripieno alla marmellata, per favore.",
+        "english": "Filled with jam, please.",
+        "note": "Specifying the filling flavor.",
+        "keyTokens": [
+          {
+            "surface": "marmellata",
+            "lemma": "la marmellata",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "jam",
+            "grammarNote": "Feminine singular noun."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Ecco a Lei. Desidera anche dell'acqua?",
+        "english": "Here you go. Would you also like some water?",
+        "note": "Offering an additional item.",
+        "keyTokens": [
+          {
+            "surface": "dell'acqua",
+            "lemma": "l'acqua",
+            "partOfSpeech": "partitive noun phrase",
+            "contextualMeaning": "some water",
+            "grammarNote": "Partitive article used for unspecified quantities."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "No, grazie così. Quanto costa?",
+        "english": "No, that's fine thanks. How much is it?",
+        "note": "Declining the offer and asking for the total price.",
+        "keyTokens": [
+          {
+            "surface": "Quanto costa",
+            "lemma": "costare",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "How much does it cost",
+            "grammarNote": "Standard pricing inquiry."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Vorrei ___ caffè e un cornetto, per favore.",
+      "answer": "un",
+      "distractors": [
+        "uno",
+        "una",
+        "il"
+      ],
+      "englishTranslation": "I would like an espresso and a croissant, please.",
+      "grammarTag": "indefinite_articles",
+      "explanationEnglish": "Masculine singular nouns starting with a standard consonant use 'un'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Mi scusi, dov'è ___ zucchero?",
+      "answer": "lo",
+      "distractors": [
+        "il",
+        "la",
+        "l'"
+      ],
+      "englishTranslation": "Excuse me, where is the sugar?",
+      "grammarTag": "definite_articles",
+      "explanationEnglish": "Masculine nouns starting with 'z' require the definite article 'lo'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Vorrei ordinare ___ acqua minerale.",
+      "answer": "un'",
+      "distractors": [
+        "un",
+        "una",
+        "lo"
+      ],
+      "englishTranslation": "I would like to order mineral water.",
+      "grammarTag": "feminine_elision",
+      "explanationEnglish": "Feminine singular nouns starting with a vowel take an apostrophized 'un'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Prendo ___ brioche con la crema.",
+      "answer": "una",
+      "distractors": [
+        "un",
+        "uno",
+        "il"
+      ],
+      "englishTranslation": "I'll take a croissant with cream.",
+      "grammarTag": "feminine_indefinite",
+      "explanationEnglish": "Feminine singular nouns starting with a consonant take 'una'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "___ un cappuccino e una pasta.",
+      "conjugatedAnswer": "Vorrei",
+      "distractors": [
+        "Voglio",
+        "Vuole",
+        "Vogliamo"
+      ],
+      "englishTranslation": "I would like a cappuccino and a pastry.",
+      "explanationEnglish": "The polite conditional first-person singular of volere is vorrei."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "prendere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un caffè macchiato.",
+      "conjugatedAnswer": "prendo",
+      "distractors": [
+        "prendi",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "I'll take a macchiato.",
+      "explanationEnglish": "-ere verbs take the -o ending for the first-person singular 'io'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ pronto per ordinare?",
+      "conjugatedAnswer": "Sei",
+      "distractors": [
+        "È",
+        "Sono",
+        "Siamo"
+      ],
+      "englishTranslation": "Are you ready to order?",
+      "explanationEnglish": "The second-person singular (tu) form of essere is sei."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "costare",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Quanto ___ il conto?",
+      "conjugatedAnswer": "costa",
+      "distractors": [
+        "costano",
+        "costo",
+        "costate"
+      ],
+      "englishTranslation": "How much is the bill?",
+      "explanationEnglish": "Singular subject 'il conto' requires the third-person singular form costa."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I would like an espresso and a mineral water, please.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vorrei un caffè e un'acqua minerale, per favore.",
+      "acceptableVariants": [
+        "Vorrei un caffè e un'acqua, per favore."
+      ],
+      "keyGrammarPoint": "Using vorrei with indefinite articles and feminine elision un'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Excuse me, where is the sugar?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Mi scusi, dov'è lo zucchero?",
+      "acceptableVariants": [
+        "Scusi, dov'è lo zucchero?"
+      ],
+      "keyGrammarPoint": "Definite article 'lo' before masculine nouns starting with 'z'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "How much is the croissant and the coffee?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quanto costano il cornetto e il caffè?",
+      "acceptableVariants": [
+        "Quanto costa il cornetto e il caffè?"
+      ],
+      "keyGrammarPoint": "Plural verb costano for multiple subjects."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are standing at a busy Italian coffee bar counter. Write a short paragraph stating what you would like to order (a coffee, a pastry, and water) and ask how much the total comes to.",
+    "targetSentencesCount": 3,
+    "targetStructures": [
+      "vorrei + indefinite article + noun",
+      "correct definite/indefinite article gender agreement",
+      "asking for the total price with quanto costa"
+    ],
+    "modelResponseItalian": "Buongiorno! Vorrei un caffè e un cornetto alla crema, per favore. Vorrei anche un'acqua minerale naturale. Quanto costa tutto?",
+    "modelResponseEnglish": "Good morning! I would like an espresso and a cream croissant, please. I would also like a still mineral water. How much does everything cost?"
+  }
+}

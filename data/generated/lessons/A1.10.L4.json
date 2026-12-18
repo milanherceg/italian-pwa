@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "lessonId": "A1.10.L4",
+    "moduleId": "A1.10",
+    "cefrLevel": "A1",
+    "orderIndex": 4,
+    "title": "Conversation: Discussing the Morning Routine and Weather",
+    "objective": "Practice everyday spoken interactions about daily routines, household tasks, and weather conditions using natural pragmatic markers and correct reflexive verbs.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "reflexive_present",
+      "weather_expressions",
+      "home_prepositions"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Natural Conversational Flow in Italian",
+    "conciseRule": "When speaking casually in Italian, native speakers frequently use conversational fillers like 'allora', 'insomma', and 'guarda' to buy time and soften statements. Additionally, reflexive pronouns (mi, ti, si, ci, vi, si) must always precede the conjugated verb in simple tenses.",
+    "patternFormula": "Filler/Marker + Reflexive Pronoun + Verb + Complement / Weather Expression",
+    "patternTable": [
+      {
+        "cue": "Buying time in speech",
+        "form": "allora / dunque",
+        "example": "Allora, che fai stamattina?"
+      },
+      {
+        "cue": "Expressing weather",
+        "form": "fa + adjective / c'è + noun",
+        "example": "Fa freddo e c'è il sole."
+      },
+      {
+        "cue": "Morning reflexive action",
+        "form": "mi sveglio / ti alzi",
+        "example": "Mi sveglio presto ogni giorno."
+      },
+      {
+        "cue": "Softening an opinion",
+        "form": "secondo me / insomma",
+        "example": "Insomma, preferisco restare a casa."
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to place the reflexive pronoun before the verb (saying 'io sveglio' instead of 'mi sveglio').",
+      "Translating English weather constructions directly as 'fa sole' instead of the correct Italian 'c'è il sole'."
+    ],
+    "examples": [
+      {
+        "italian": "Allora, ti alzi presto la mattina?",
+        "english": "So, do you get up early in the morning?",
+        "highlight": "ti alzi"
+      },
+      {
+        "italian": "Guarda, oggi fa proprio freddo fuori.",
+        "english": "Look, today it is really cold outside.",
+        "highlight": "fa proprio freddo"
+      },
+      {
+        "italian": "Insomma, dipende dal tempo.",
+        "english": "Well, it depends on the weather.",
+        "highlight": "Insomma"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "allora",
+      "italian": "allora",
+      "english": "so / well",
+      "partOfSpeech": "adverb",
+      "usageNote": "Extremely common conversational filler used to start a sentence or turn.",
+      "exampleItalian": "Allora, andiamo?",
+      "exampleEnglish": "So, shall we go?"
+    },
+    {
+      "lemma": "insomma",
+      "italian": "insomma",
+      "english": "in short / well / so-so",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used to express hesitation, summarize, or indicate a mixed feeling.",
+      "exampleItalian": "Insomma, non è facile.",
+      "exampleEnglish": "Well, it's not easy."
+    },
+    {
+      "lemma": "guarda",
+      "italian": "guarda",
+      "english": "look (here)",
+      "partOfSpeech": "verb",
+      "usageNote": "Imperative form of guardare used to draw attention to a point.",
+      "exampleItalian": "Guarda che bel tempo!",
+      "exampleEnglish": "Look what nice weather!"
+    },
+    {
+      "lemma": "magari",
+      "italian": "magari",
+      "english": "maybe / I wish",
+      "partOfSpeech": "adverb",
+      "usageNote": "Expresses strong desire or a tentative possibility.",
+      "exampleItalian": "Magari andiamo al mare domani.",
+      "exampleEnglish": "Maybe we'll go to the seaside tomorrow."
+    },
+    {
+      "lemma": "neanche",
+      "italian": "neanche",
+      "english": "not even / neither",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used to negate inclusively in conversation.",
+      "exampleItalian": "Non ho tempo, e neanche voglia.",
+      "exampleEnglish": "I don't have time, nor the desire."
+    },
+    {
+      "lemma": "comunque",
+      "italian": "comunque",
+      "english": "anyway / however",
+      "partOfSpeech": "adverb",
+      "usageNote": "Used to pivot back to a main point or dismiss a side detail.",
+      "exampleItalian": "Comunque, devo scappare.",
+      "exampleEnglish": "Anyway, I have to run."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia meet outside their apartment building on a brisk autumn morning and chat about their routines and the weather.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno Giulia! Allora, ti sei alzata presto stamattina?",
+        "english": "Good morning Giulia! So, did you get up early this morning?",
+        "note": "Informal greeting using 'allora' to engage the interlocutor.",
+        "keyTokens": [
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "so",
+            "grammarNote": "Standard conversational opener."
+          },
+          {
+            "surface": "ti sei alzata",
+            "lemma": "alzarsi",
+            "partOfSpeech": "verb (passato prossimo)",
+            "contextualMeaning": "did you get up",
+            "grammarNote": "Reflexive verb taking essere in the compound past."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Guarda, sì! Mi sveglio sempre alle sei perché devo correre.",
+        "english": "Look, yes! I always wake up at six because I have to rush.",
+        "note": "Uses 'guarda' for emphasis.",
+        "keyTokens": [
+          {
+            "surface": "Guarda",
+            "lemma": "guardare",
+            "partOfSpeech": "verb (imperative)",
+            "contextualMeaning": "look",
+            "grammarNote": "Used here purely as a pragmatic filler."
+          },
+          {
+            "surface": "Mi sveglio",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I wake up",
+            "grammarNote": "Reflexive verb in the present tense."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ti capisco. Fuori fa un freddo cane e c'è anche la nebbia.",
+        "english": "I understand you. Outside it's freezing cold and there is also fog.",
+        "note": "Idiomatic weather expression 'fa un freddo cane'.",
+        "keyTokens": [
+          {
+            "surface": "fa un freddo cane",
+            "lemma": "fare un freddo cane",
+            "partOfSpeech": "idiomatic phrase",
+            "contextualMeaning": "it's freezing cold",
+            "grammarNote": "Common informal Italian weather idiom."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Insomma, preferivo l'estate. Comunque, adesso devo proprio andare in ufficio.",
+        "english": "Well, I preferred summer. Anyway, now I really have to go to the office.",
+        "note": "Transitioning with 'comunque'.",
+        "keyTokens": [
+          {
+            "surface": "Insomma",
+            "lemma": "insomma",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "well / all in all",
+            "grammarNote": "Expresses a sigh or mixed feeling."
+          },
+          {
+            "surface": "Comunque",
+            "lemma": "comunque",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "anyway",
+            "grammarNote": "Used to change the subject or wrap up."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Va bene, buona giornata allora! Copriti bene!",
+        "english": "Alright, have a good day then! Bundle up well!",
+        "note": "Using the reflexive 'coprirsi'.",
+        "keyTokens": [
+          {
+            "surface": "Copriti",
+            "lemma": "coprirsi",
+            "partOfSpeech": "verb (imperative)",
+            "contextualMeaning": "bundle yourself up",
+            "grammarNote": "Reflexive imperative for 'tu'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___, che facciamo stasera? Restiamo a casa?",
+      "answer": "Allora",
+      "distractors": [
+        "Invece",
+        "Neanche",
+        "Mentre"
+      ],
+      "englishTranslation": "So, what are we doing tonight? Are we staying home?",
+      "grammarTag": "conversational_fillers",
+      "explanationEnglish": "'Allora' is the ideal conversational opener to initiate a question or proposal."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Fuori piove e ___ il sole.",
+      "answer": "non c'è",
+      "distractors": [
+        "non fa",
+        "non è",
+        "non sta"
+      ],
+      "englishTranslation": "Outside it's raining and there is no sun.",
+      "grammarTag": "weather_expressions",
+      "explanationEnglish": "Existence of weather elements like the sun uses 'c'è' (there is), negated as 'non c'è'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___, non è il massimo, ma possiamo farlo.",
+      "answer": "Insomma",
+      "distractors": [
+        "Magari",
+        "Dunque",
+        "Presto"
+      ],
+      "englishTranslation": "Well, it's not the best, but we can do it.",
+      "grammarTag": "pragmatic_markers",
+      "explanationEnglish": "'Insomma' is used to express hesitation or a lukewarm assessment."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "La mattina ___ presto per fare colazione con calma.",
+      "answer": "mi alzo",
+      "distractors": [
+        "alzo mi",
+        "mi alzi",
+        "ti alzo"
+      ],
+      "englishTranslation": "In the morning I get up early to have breakfast calmly.",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "The first-person singular reflexive present of 'alzarsi' is 'mi alzo'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "alzarsi",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Tutti i giorni ___ alle sette in punto.",
+      "conjugatedAnswer": "mi alzo",
+      "distractors": [
+        "ti alzi",
+        "si alza",
+        "ci alziamo"
+      ],
+      "englishTranslation": "Every day I get up at seven sharp.",
+      "explanationEnglish": "For 'io' with 'alzarsi', the reflexive pronoun is 'mi' and the verb ending is '-o'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "prepararsi",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Quanto tempo impieghi quando ___ per uscire?",
+      "conjugatedAnswer": "ti prepari",
+      "distractors": [
+        "mi preparo",
+        "si prepara",
+        "vi preparate"
+      ],
+      "englishTranslation": "How much time do you take when you get ready to go out?",
+      "explanationEnglish": "For 'tu', the reflexive pronoun is 'ti' and the verb ending for -are verbs is '-i'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "vestirsi",
+      "tense": "presente indicativo",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Prima di uscire, Marco ___ con un maglione pesante.",
+      "conjugatedAnswer": "si veste",
+      "distractors": [
+        "ti vesti",
+        "mi vesto",
+        "ci vestiamo"
+      ],
+      "englishTranslation": "Before going out, Marco gets dressed in a heavy sweater.",
+      "explanationEnglish": "For third-person singular (lui/lei), the reflexive pronoun is 'si' and 'vestirsi' conjugates to 'veste'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "addormentarsi",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "La sera guardiamo la TV e tardi ___ sul divano.",
+      "conjugatedAnswer": "ci addormentiamo",
+      "distractors": [
+        "vi addormentate",
+        "si addormentano",
+        "mi addormento"
+      ],
+      "englishTranslation": "In the evening we watch TV and fall asleep late on the couch.",
+      "explanationEnglish": "For 'noi', the reflexive pronoun is 'ci' and the verb ending is '-iamo'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "So, do you get up early every morning?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Allora, ti alzi presto ogni mattina?",
+      "acceptableVariants": [
+        "Allora, ti svegli presto la mattina?"
+      ],
+      "keyGrammarPoint": "Use of 'allora' filler and second-person reflexive 'ti alzi'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Look, today it's raining and it's cold outside.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Guarda, oggi piove e fa freddo fuori.",
+      "acceptableVariants": [
+        "Guarda, oggi piove e fa freddo."
+      ],
+      "keyGrammarPoint": "Combining 'guarda', weather verb 'piove', and impersonal 'fa freddo'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Well, I wash up and get dressed quickly.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Insomma, mi lavo e mi vesto velocemente.",
+      "acceptableVariants": [
+        "Insomma, mi lavo e mi vesto in fretta."
+      ],
+      "keyGrammarPoint": "Use of 'insomma' and chained reflexive verbs 'mi lavo' and 'mi vesto'."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you are talking to a colleague about your morning routine and today's weather. Write 3 to 4 sentences in Italian describing when you wake up, how the weather is outside, and how you get ready.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Conversational opener (allora / insomma)",
+      "Reflexive present verbs (mi sveglio, mi preparo)",
+      "Weather expressions (fa freddo / piove / c'è il sole)"
+    ],
+    "modelResponseItalian": "Allora, stamattina mi sveglio alle sette. Fuori c'è il sole ma fa un po' freddo. Prima di uscire, mi lavo rapidamente e mi vesto con una giacca pesante.",
+    "modelResponseEnglish": "So, this morning I wake up at seven. Outside there is sun but it's a bit cold. Before going out, I wash quickly and get dressed with a heavy jacket."
+  }
+}

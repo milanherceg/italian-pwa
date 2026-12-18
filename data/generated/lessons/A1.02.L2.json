@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "lessonId": "A1.02.L2",
+    "moduleId": "A1.02",
+    "cefrLevel": "A1",
+    "orderIndex": 2,
+    "title": "Vocabulary: Ordering at the Bar & Table",
+    "objective": "Learn essential vocabulary and collocations for ordering food and drinks in an Italian bar or restaurant.",
+    "estimatedMinutes": 14,
+    "grammarTags": [
+      "articles",
+      "noun_gender_number",
+      "vorrei",
+      "polite_requests"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Lexical Collocations and Register at the Bar",
+    "conciseRule": "In Italian cafe culture, vocabulary depends heavily on whether you order standing up at the counter (al banco) or sitting down at a table (al tavolo). Always use polite conditional forms like 'vorrei' (I would like) rather than direct commands.",
+    "patternFormula": "vorrei + [definite article] + [noun] (+ al banco / al tavolo)",
+    "patternTable": [
+      {
+        "cue": "Counter Order",
+        "form": "Prendere il caffè al banco",
+        "example": "Un caffè al banco, per favore."
+      },
+      {
+        "cue": "Table Service",
+        "form": "Sedersi al tavolo",
+        "example": "Vorremmo ordinare al tavolo."
+      },
+      {
+        "cue": "Polite Request",
+        "form": "Vorrei + noun",
+        "example": "Vorrei un cornetto."
+      },
+      {
+        "cue": "The Bill",
+        "form": "Il conto, per favore",
+        "example": "Quant'è il conto?"
+      }
+    ],
+    "commonTraps": [
+      "Confusing 'un caffè' (espresso) with a large American coffee; in Italy, 'caffè' is always an espresso.",
+      "Saying 'voglio' (I want) instead of 'vorrei' (I would like), which sounds overly blunt or rude to service staff."
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei un cappuccino e un cornetto al banco.",
+        "english": "I would like a cappuccino and a croissant at the counter.",
+        "highlight": "Vorrei"
+      },
+      {
+        "italian": "Quanto costa il conto per favore?",
+        "english": "How much is the bill please?",
+        "highlight": "il conto"
+      },
+      {
+        "italian": "Prendo un'acqua minerale naturale.",
+        "english": "I'll have a still mineral water.",
+        "highlight": "acqua minerale"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "caffè",
+      "italian": "il caffè",
+      "english": "espresso coffee",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "In Italy, 'un caffè' automatically means an espresso.",
+      "exampleItalian": "Prendo un caffè veloce al banco.",
+      "exampleEnglish": "I'll have a quick espresso at the counter."
+    },
+    {
+      "lemma": "cappuccino",
+      "italian": "il cappuccino",
+      "english": "cappuccino",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Traditionally consumed only at breakfast with pastries.",
+      "exampleItalian": "Vorrei un cappuccino caldo.",
+      "exampleEnglish": "I would like a hot cappuccino."
+    },
+    {
+      "lemma": "cornetto",
+      "italian": "il cornetto",
+      "english": "Italian croissant",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Can be vuoto (plain), alla crema (custard), or al cioccolato.",
+      "exampleItalian": "Un cornetto alla marmellata, per favore.",
+      "exampleEnglish": "A jam croissant, please."
+    },
+    {
+      "lemma": "acqua",
+      "italian": "l'acqua minerale",
+      "english": "mineral water",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Specify 'naturale' (still) or 'frizzante' (sparkling).",
+      "exampleItalian": "Una bottiglia d'acqua frizzante.",
+      "exampleEnglish": "A bottle of sparkling water."
+    },
+    {
+      "lemma": "conto",
+      "italian": "il conto",
+      "english": "the bill / check",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Asked when you are ready to pay.",
+      "exampleItalian": "Scusi, posso avere il conto?",
+      "exampleEnglish": "Excuse me, can I have the bill?"
+    },
+    {
+      "lemma": "banco",
+      "italian": "il banco",
+      "english": "the counter / bar",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Consuming at the counter is often cheaper than sitting at a table.",
+      "exampleItalian": "Paghiamo prima alla cassa o al banco?",
+      "exampleEnglish": "Do we pay first at the cash register or at the counter?"
+    },
+    {
+      "lemma": "tavolo",
+      "italian": "il tavolo",
+      "english": "table",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Used when requesting table service.",
+      "exampleItalian": "Avete un tavolo per due persone?",
+      "exampleEnglish": "Do you have a table for two people?"
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco orders breakfast quickly at a busy neighborhood cafe bar in Rome.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Barista",
+        "italian": "Buongiorno! Desidera?",
+        "english": "Good morning! What would you like?",
+        "note": "Standard polite greeting from a service worker.",
+        "keyTokens": [
+          {
+            "surface": "Desidera",
+            "lemma": "desiderare",
+            "partOfSpeech": "verb (3rd sg. present polite)",
+            "contextualMeaning": "Would you like / What do you desire",
+            "grammarNote": "Formal polite form using the third-person Lei."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno. Vorrei un caffè e un cornetto alla crema, per favore.",
+        "english": "Good morning. I would like an espresso and a custard croissant, please.",
+        "note": "Using 'vorrei' is the most natural polite expression.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "verb (1st sg. conditional)",
+            "contextualMeaning": "I would like",
+            "grammarNote": "Conditional mood softens the request."
+          },
+          {
+            "surface": "cornetto alla crema",
+            "lemma": "cornetto alla crema",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "custard croissant",
+            "grammarNote": "Preposition 'alla' denotes flavor/filling style."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Subito! Lo prende al banco o si siede al tavolo?",
+        "english": "Right away! Are you having it at the counter or sitting at a table?",
+        "note": "Crucial distinction in Italian bars.",
+        "keyTokens": [
+          {
+            "surface": "al banco",
+            "lemma": "il banco",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "at the counter",
+            "grammarNote": "Contracted preposition 'al' (a + il)."
+          },
+          {
+            "surface": "al tavolo",
+            "lemma": "il tavolo",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "at the table",
+            "grammarNote": "Indicates sit-down service."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Prendo tutto al banco, grazie.",
+        "english": "I'll take everything at the counter, thank you.",
+        "note": "Fast and efficient morning routine.",
+        "keyTokens": [
+          {
+            "surface": "Prendo",
+            "lemma": "prendere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I take / I'll have",
+            "grammarNote": "Present tense often used for ordering decisions."
+          }
+        ]
+      },
+      {
+        "speaker": "Barista",
+        "italian": "Ecco a Lei. Sono due euro e cinquanta.",
+        "english": "Here you are. That's two euros and fifty cents.",
+        "note": "Standard transaction exchange.",
+        "keyTokens": [
+          {
+            "surface": "Ecco a Lei",
+            "lemma": "ecco",
+            "partOfSpeech": "interjection phrase",
+            "contextualMeaning": "Here you go (formal)",
+            "grammarNote": "Polite presentation formula."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ecco i soldi. Buona giornata!",
+        "english": "Here is the money. Have a nice day!",
+        "note": "Polite farewell.",
+        "keyTokens": [
+          {
+            "surface": "Buona giornata",
+            "lemma": "buona giornata",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "Have a good day",
+            "grammarNote": "Wishes a pleasant daytime period."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno, vorrei un ___ e un cornetto.",
+      "answer": "caffè",
+      "distractors": [
+        "tavolo",
+        "conto",
+        "banco"
+      ],
+      "englishTranslation": "Good morning, I would like an espresso and a croissant.",
+      "grammarTag": "vocabulary_food",
+      "explanationEnglish": "Caffè is the correct masculine noun for an espresso."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Prendiamo un'acqua minerale ___.",
+      "answer": "frizzante",
+      "distractors": [
+        "caldo",
+        "buono",
+        "dolce"
+      ],
+      "englishTranslation": "Let's have a sparkling mineral water.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "Frizzante correctly describes sparkling water."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Paghiamo alla cassa o ___ banco?",
+      "answer": "al",
+      "distractors": [
+        "del",
+        "sul",
+        "nel"
+      ],
+      "englishTranslation": "Do we pay at the cash register or at the counter?",
+      "grammarTag": "preposition_articulated",
+      "explanationEnglish": "The expression 'al banco' uses the preposition 'a' combined with 'il' ('al')."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Scusi, posso avere ___ conto per favore?",
+      "answer": "il",
+      "distractors": [
+        "la",
+        "lo",
+        "un"
+      ],
+      "englishTranslation": "Excuse me, can I have the bill please?",
+      "grammarTag": "definite_article",
+      "explanationEnglish": "Conto is a masculine singular noun starting with a consonant, taking the article 'il'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un cappuccino caldo.",
+      "conjugatedAnswer": "vorrei",
+      "distractors": [
+        "voglio",
+        "vuole",
+        "vogliamo"
+      ],
+      "englishTranslation": "I would like a hot cappuccino.",
+      "explanationEnglish": "Vorrei is the first-person singular conditional of volere used for polite requests."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "prendere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un cornetto alla marmellata.",
+      "conjugatedAnswer": "prendo",
+      "distractors": [
+        "prendi",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "I'll have a jam croissant.",
+      "explanationEnglish": "Prendo is the first-person singular present indicative of prendere."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "pagare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ alla cassa.",
+      "conjugatedAnswer": "paghiamo",
+      "distractors": [
+        "pagate",
+        "pago",
+        "pagan"
+      ],
+      "englishTranslation": "We pay at the cash register.",
+      "explanationEnglish": "-care verbs add an 'h' in the 1st person plural (noi) to maintain hard /g/ sound."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "sedersi",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ al tavolo?",
+      "conjugatedAnswer": "ti siedi",
+      "distractors": [
+        "si siede",
+        "mi siedo",
+        "vi sedete"
+      ],
+      "englishTranslation": "Are you sitting at the table?",
+      "explanationEnglish": "Tu form of reflexive verb sedersi is 'ti siedi'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I would like an espresso and a croissant, please.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vorrei un caffè e un cornetto, per favore.",
+      "acceptableVariants": [
+        "Prendo un caffè e un cornetto, per favore."
+      ],
+      "keyGrammarPoint": "Using vorrei for polite ordering."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Can I have the bill, please?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Posso avere il conto, per favore?",
+      "acceptableVariants": [
+        "Il conto, per favore."
+      ],
+      "keyGrammarPoint": "Polite request structure with posso avere."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We are having coffee at the counter.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Prendiamo il caffè al banco.",
+      "acceptableVariants": [
+        "Beviamo il caffè al banco."
+      ],
+      "keyGrammarPoint": "Collocation al banco for counter service."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Imagine you walk into an Italian bar in the morning. Write 4 to 5 sentences describing what you want to order, whether you want it at the counter or at a table, and how you ask for the bill.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "vorrei + noun",
+      "al banco / al tavolo",
+      "il conto",
+      "per favore"
+    ],
+    "modelResponseItalian": "Buongiorno! Entro al bar e saluto il barista. Vorrei un cappuccino caldo e un cornetto alla crema. Prendo tutto al banco, per favore. Alla fine, chiedo il conto e pago con la carta. Buona giornata!",
+    "modelResponseEnglish": "Good morning! I enter the bar and greet the barista. I would like a hot cappuccino and a custard croissant. I'll have everything at the counter, please. In the end, I ask for the bill and pay with card. Have a good day!"
+  }
+}

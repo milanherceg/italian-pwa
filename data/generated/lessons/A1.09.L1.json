@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "lessonId": "A1.09.L1",
+    "moduleId": "A1.09",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Modal Verbs Potere, Volere, Dovere & Sapere",
+    "objective": "Learn how to use modal verbs followed by an infinitive to express ability, necessity, desire, and permission.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "modal_verbs",
+      "potere_volere_dovere",
+      "sapere_vs_potere"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Mastering Italian Modal Verbs with Infinitives",
+    "conciseRule": "Modal verbs (potere, volere, dovere, sapere) are followed directly by an infinitive verb without any prepositions. The modal verb takes the personal conjugation while the main action verb remains in its base infinitive form.",
+    "patternFormula": "Subject + [Conjugated Modal Verb] + [Verb in Infinitive]",
+    "patternTable": [
+      {
+        "cue": "io (volere)",
+        "form": "voglio",
+        "example": "Voglio dormire."
+      },
+      {
+        "cue": "tu (potere)",
+        "form": "puoi",
+        "example": "Puoi venire?"
+      },
+      {
+        "cue": "lui/lei (dovere)",
+        "form": "deve",
+        "example": "Deve lavorare."
+      },
+      {
+        "cue": "noi (sapere)",
+        "form": "sappiamo",
+        "example": "Sappiamo cucinare."
+      },
+      {
+        "cue": "loro (volere)",
+        "form": "vogliono",
+        "example": "Vogliono uscire."
+      }
+    ],
+    "commonTraps": [
+      "Do not insert prepositions like 'a' or 'di' between the modal verb and the infinitive (e.g., incorrect: voglio a mangiare; correct: voglio mangiare).",
+      "Do not confuse 'potere' (permission/physical ability) with 'sapere' (learned skill or knowledge)."
+    ],
+    "examples": [
+      {
+        "italian": "Non posso venire stasera perché devo studiare.",
+        "english": "I cannot come tonight because I have to study.",
+        "highlight": "posso venire"
+      },
+      {
+        "italian": "Vuoi prendere un caffè con me?",
+        "english": "Do you want to grab a coffee with me?",
+        "highlight": "Vuoi prendere"
+      },
+      {
+        "italian": "Sai parlare lo spagnolo?",
+        "english": "Do you know how to speak Spanish?",
+        "highlight": "Sai parlare"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "volere",
+      "italian": "volere",
+      "english": "to want",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular modal verb expressing desire or will.",
+      "exampleItalian": "Voglio comprare un biglietto.",
+      "exampleEnglish": "I want to buy a ticket."
+    },
+    {
+      "lemma": "potere",
+      "italian": "potere",
+      "english": "to be able to / can",
+      "partOfSpeech": "verb",
+      "usageNote": "Expresses permission or physical capability.",
+      "exampleItalian": "Posso entrare?",
+      "exampleEnglish": "May I come in?"
+    },
+    {
+      "lemma": "dovere",
+      "italian": "dovere",
+      "english": "to have to / must",
+      "partOfSpeech": "verb",
+      "usageNote": "Expresses obligation, necessity, or duty.",
+      "exampleItalian": "Devo finire questo report.",
+      "exampleEnglish": "I have to finish this report."
+    },
+    {
+      "lemma": "sapere",
+      "italian": "sapere",
+      "english": "to know how to",
+      "partOfSpeech": "verb",
+      "usageNote": "Used with an infinitive to denote a learned skill or ability.",
+      "exampleItalian": "Sai guidare la macchina?",
+      "exampleEnglish": "Do you know how to drive a car?"
+    },
+    {
+      "lemma": "uscire",
+      "italian": "uscire",
+      "english": "to go out",
+      "partOfSpeech": "verb",
+      "usageNote": "Irregular third-conjugation verb.",
+      "exampleItalian": "Usciamo sabato sera?",
+      "exampleEnglish": "Shall we go out Saturday evening?"
+    },
+    {
+      "lemma": "domani",
+      "italian": "domani",
+      "english": "tomorrow",
+      "partOfSpeech": "adverb",
+      "usageNote": "Time marker used frequently with future plans.",
+      "exampleItalian": "Domani devo lavorare presto.",
+      "exampleEnglish": "Tomorrow I have to work early."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia talk on the phone about making weekend plans.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Giulia, vuoi uscire stasera?",
+        "english": "Hi Giulia, do you want to go out tonight?",
+        "note": "Using 'vuoi uscire' to make an invitation.",
+        "keyTokens": [
+          {
+            "surface": "vuoi",
+            "lemma": "volere",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you want",
+            "grammarNote": "Present tense singular informal of volere."
+          },
+          {
+            "surface": "uscire",
+            "lemma": "uscire",
+            "partOfSpeech": "verb (infinitive)",
+            "contextualMeaning": "to go out",
+            "grammarNote": "Main verb in infinitive following the modal."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ciao Marco! Vorrei tanto, ma devo lavorare fino tardi.",
+        "english": "Hi Marco! I would love to, but I have to work until late.",
+        "note": "Using 'devo lavorare' to state an obligation.",
+        "keyTokens": [
+          {
+            "surface": "devo",
+            "lemma": "dovere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I must / I have to",
+            "grammarNote": "Expresses obligation or necessity."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Peccato! E domani puoi venire alla festa di Anna?",
+        "english": "What a pity! And tomorrow can you come to Anna's party?",
+        "note": "Checking availability using 'puoi venire'.",
+        "keyTokens": [
+          {
+            "surface": "puoi",
+            "lemma": "potere",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you can",
+            "grammarNote": "Expresses capability or permission."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Sì, domani posso venire volentieri!",
+        "english": "Yes, tomorrow I can come gladly!",
+        "note": "Accepting the invitation.",
+        "keyTokens": [
+          {
+            "surface": "posso",
+            "lemma": "potere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I can",
+            "grammarNote": "First person singular present of potere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ottimo! Sai suonare la chitarra?",
+        "english": "Great! Do you know how to play the guitar?",
+        "note": "Asking about a learned skill using 'sai'.",
+        "keyTokens": [
+          {
+            "surface": "Sai",
+            "lemma": "sapere",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you know how to",
+            "grammarNote": "Used for acquired abilities."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "No, non so suonare nessuno strumento, ma posso cantare!",
+        "english": "No, I don't know how to play any instrument, but I can sing!",
+        "note": "Contrasting 'sapere' (skill) with 'potere' (ability/permission).",
+        "keyTokens": [
+          {
+            "surface": "so",
+            "lemma": "sapere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I know how to",
+            "grammarNote": "First person singular present of sapere."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Scusa, non ___ venire alla riunione perché ho un impegno.",
+      "answer": "posso",
+      "distractors": [
+        "devo",
+        "voglio",
+        "so"
+      ],
+      "englishTranslation": "Sorry, I cannot come to the meeting because I have a commitment.",
+      "grammarTag": "modal_verbs",
+      "explanationEnglish": "Use 'posso' (can/am able to) to express physical ability or availability."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Domani mattina tu ___ alzarti presto per andare in ufficio.",
+      "answer": "devi",
+      "distractors": [
+        "puoi",
+        "vuoi",
+        "sai"
+      ],
+      "englishTranslation": "Tomorrow morning you have to get up early to go to the office.",
+      "grammarTag": "dovere",
+      "explanationEnglish": "Use 'devi' (you must / have to) for obligations and duties."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Noi non ___ parlare il giapponese.",
+      "answer": "sappiamo",
+      "distractors": [
+        "possiamo",
+        "vogliamo",
+        "dobbiamo"
+      ],
+      "englishTranslation": "We don't know how to speak Japanese.",
+      "grammarTag": "sapere_vs_potere",
+      "explanationEnglish": "Use 'sappiamo' (from sapere) when referring to a learned skill or knowledge."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Marco e Luca ___ comprare una macchina nuova.",
+      "answer": "vogliono",
+      "distractors": [
+        "possono",
+        "devono",
+        "sanno"
+      ],
+      "englishTranslation": "Marco and Luca want to buy a new car.",
+      "grammarTag": "modal_verbs",
+      "explanationEnglish": "Use 'vogliono' (they want) to express strong desire or intention."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ ordinare una pizza.",
+      "conjugatedAnswer": "voglio",
+      "distractors": [
+        "vuole",
+        "vogliamo",
+        "vogliono"
+      ],
+      "englishTranslation": "I want to order a pizza.",
+      "explanationEnglish": "The first-person singular present of volere is voglio."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "potere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ aiutarmi con i bagagli?",
+      "conjugatedAnswer": "puoi",
+      "distractors": [
+        "posso",
+        "può",
+        "possiamo"
+      ],
+      "englishTranslation": "Can you help me with the luggage?",
+      "explanationEnglish": "The second-person singular present of potere is puoi."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dovere",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ partire alle sette in punto.",
+      "conjugatedAnswer": "dobbiamo",
+      "distractors": [
+        "devono",
+        "deve",
+        "dovete"
+      ],
+      "englishTranslation": "We have to leave at seven sharp.",
+      "explanationEnglish": "The first-person plural present of dovere is dobbiamo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "sapere",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signor Rossi, Lei ___ dove si trova la stazione?",
+      "conjugatedAnswer": "sa",
+      "distractors": [
+        "sappiamo",
+        "sanno",
+        "sai"
+      ],
+      "englishTranslation": "Mr. Rossi, do you know where the station is?",
+      "explanationEnglish": "The formal third-person singular present of sapere is sa."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I want to speak with the manager.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Voglio parlare con il direttore.",
+      "acceptableVariants": [
+        "Desidero parlare con il direttore."
+      ],
+      "keyGrammarPoint": "Use conjugated volere followed by an infinitive verb."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Can you come to my house tomorrow?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Puoi venire a casa mia domani?",
+      "acceptableVariants": [
+        "Venite a casa mia domani?"
+      ],
+      "keyGrammarPoint": "Use puoi (from potere) + infinitive venire."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We must finish this project today.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dobbiamo finire questo progetto oggi.",
+      "acceptableVariants": [
+        "Oggi dobbiamo finire questo progetto."
+      ],
+      "keyGrammarPoint": "Use dobbiamo (from dovere) + infinitive finire."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write 3-4 sentences in Italian describing your plans for the weekend using modal verbs (volere, potere, dovere, sapere). Mention what you want to do, what you must do, and what skills you have.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "volere + infinitive",
+      "dovere + infinitive",
+      "potere + infinitive",
+      "sapere + infinitive"
+    ],
+    "modelResponseItalian": "Questo fine settimana voglio riposare un po'. Sabato devo fare la spesa e pulire la casa. Domenica posso uscire con gli amici se fa bel tempo. Io so cucinare molto bene, quindi preparo la cena per tutti.",
+    "modelResponseEnglish": "This weekend I want to rest a bit. Saturday I have to go grocery shopping and clean the house. Sunday I can go out with friends if the weather is nice. I know how to cook very well, so I will prepare dinner for everyone."
+  }
+}

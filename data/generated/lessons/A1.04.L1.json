@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "lessonId": "A1.04.L1",
+    "moduleId": "A1.04",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Regular Verbs & Negation",
+    "objective": "Master the present indicative of regular -are, -ere, and -ire verbs (including -isc- verbs) and basic sentence negation with non.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "present_regular_are",
+      "present_regular_ere",
+      "present_regular_ire",
+      "negation"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Present Indicative of Regular Verbs & Negation",
+    "conciseRule": "Italian regular verbs are divided into three conjugation families based on their infinitive endings: -are, -ere, and -ire. To conjugate them, remove the infinitive ending and add the appropriate personal endings. To make any sentence negative, simply place the word 'non' immediately before the conjugated verb.",
+    "patternFormula": "Subject Pronoun + [Verbal Stem + Conjugation Ending] | non + Verb",
+    "patternTable": [
+      {
+        "cue": "io (-are / -ere / -ire)",
+        "form": "-o / -o / -o",
+        "example": "parlo / vendo / finisco"
+      },
+      {
+        "cue": "tu (-are / -ere / -ire)",
+        "form": "-i / -i / -isci",
+        "example": "parli / vendi / finisci"
+      },
+      {
+        "cue": "lui/lei (-are / -ere / -ire)",
+        "form": "-a / -e / -isce",
+        "example": "parla / vende / finisce"
+      },
+      {
+        "cue": "noi (-are / -ere / -ire)",
+        "form": "-iamo / -iamo / -iamo",
+        "example": "parliamo / vendiamo / finiamo"
+      },
+      {
+        "cue": "voi (-are / -ere / -ire)",
+        "form": "-ate / -ete / -ite",
+        "example": "parlate / vendete / finite"
+      },
+      {
+        "cue": "loro (-are / -ere / -ire)",
+        "form": "-ano / -ono / -iscono",
+        "example": "parlano / vendono / finiscono"
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to include the -isc- infix in verbs like capire and finire for the singular persons (io, tu, lui/lei) andloro.",
+      "Placing adverbs or subject pronouns between 'non' and the verb in negative sentences; 'non' must always sit directly adjacent to the verb."
+    ],
+    "examples": [
+      {
+        "italian": "Io studio l'italiano ogni mattina.",
+        "english": "I study Italian every morning.",
+        "highlight": "studio"
+      },
+      {
+        "italian": "Tu non capisci questa regola.",
+        "english": "You don't understand this rule.",
+        "highlight": "non capisci"
+      },
+      {
+        "italian": "Noi finiamo il lavoro alle cinque.",
+        "english": "We finish work at five.",
+        "highlight": "finiamo"
+      },
+      {
+        "italian": "Loro leggono un libro interessante.",
+        "english": "They read an interesting book.",
+        "highlight": "leggono"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "lavorare",
+      "italian": "lavorare",
+      "english": "to work",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -are verb.",
+      "exampleItalian": "Mio padre lavora in ufficio.",
+      "exampleEnglish": "My father works in an office."
+    },
+    {
+      "lemma": "studiare",
+      "italian": "studiare",
+      "english": "to study",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -are verb.",
+      "exampleItalian": "Gli studenti studiano la lingua.",
+      "exampleEnglish": "The students study the language."
+    },
+    {
+      "lemma": "leggere",
+      "italian": "leggere",
+      "english": "to read",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -ere verb.",
+      "exampleItalian": "Io leggo il giornale la mattina.",
+      "exampleEnglish": "I read the newspaper in the morning."
+    },
+    {
+      "lemma": "prendere",
+      "italian": "prendere",
+      "english": "to take / to get",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -ere verb.",
+      "exampleItalian": "Prendiamo un caffè insieme?",
+      "exampleEnglish": "Shall we get a coffee together?"
+    },
+    {
+      "lemma": "capire",
+      "italian": "capire",
+      "english": "to understand",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -ire verb requiring the -isc- infix.",
+      "exampleItalian": "Non capisco questa parola.",
+      "exampleEnglish": "I don't understand this word."
+    },
+    {
+      "lemma": "finire",
+      "italian": "finire",
+      "english": "to finish",
+      "partOfSpeech": "verb",
+      "usageNote": "Regular -ire verb requiring the -isc- infix.",
+      "exampleItalian": "A che ora finisci di lavorare?",
+      "exampleEnglish": "At what time do you finish working?"
+    },
+    {
+      "lemma": "non",
+      "italian": "non",
+      "english": "not",
+      "partOfSpeech": "adverb",
+      "usageNote": "Placed directly before the verb for negation.",
+      "exampleItalian": "Oggi non lavoro.",
+      "exampleEnglish": "Today I am not working."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Sara discuss their daily routines and busy work schedules at a cafe.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Sara! Tu lavori molto questa settimana?",
+        "english": "Hi Sara! Do you work a lot this week?",
+        "note": "Asking about routine activities.",
+        "keyTokens": [
+          {
+            "surface": "lavori",
+            "lemma": "lavorare",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you work",
+            "grammarNote": "Regular -are verb ending for 'tu'."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Ciao Marco! Sì, lavoro tutti i giorni fino alle sei.",
+        "english": "Hi Marco! Yes, I work every day until six.",
+        "note": "Affirmative response with first-person singular.",
+        "keyTokens": [
+          {
+            "surface": "lavoro",
+            "lemma": "lavorare",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I work",
+            "grammarNote": "Regular -are verb ending for 'io'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Capisco. Io invece non lavoro il sabato.",
+        "english": "I understand. On the other hand, I don't work on Saturdays.",
+        "note": "Demonstrates negation and an -isc- verb.",
+        "keyTokens": [
+          {
+            "surface": "Capisco",
+            "lemma": "capire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I understand",
+            "grammarNote": "Requires the -isc- infix for the first-person singular."
+          },
+          {
+            "surface": "non lavoro",
+            "lemma": "non lavorare",
+            "partOfSpeech": "phrasal verb with adverb",
+            "contextualMeaning": "I do not work",
+            "grammarNote": "'Non' precedes the conjugated verb directly."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Che bello! E la sera leggi libri o studi?",
+        "english": "How nice! And in the evening do you read books or study?",
+        "note": "Inquiring about evening habits.",
+        "keyTokens": [
+          {
+            "surface": "leggi",
+            "lemma": "leggere",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you read",
+            "grammarNote": "Regular -ere verb ending for 'tu'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Studio un po' di italiano e finisco i miei progetti.",
+        "english": "I study a bit of Italian and finish my projects.",
+        "note": "Combining study habits with completion.",
+        "keyTokens": [
+          {
+            "surface": "finisco",
+            "lemma": "finire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I finish",
+            "grammarNote": "Another -isc- verb in the first-person singular."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Perfetto. Allora prendiamo un caffè adesso.",
+        "english": "Perfect. Let's grab a coffee now.",
+        "note": "First-person plural suggestion.",
+        "keyTokens": [
+          {
+            "surface": "prendiamo",
+            "lemma": "prendere",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "let's take / we take",
+            "grammarNote": "Regular -ere plural ending for 'noi'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Io ___ l'italiano ogni martedì.",
+      "answer": "studio",
+      "distractors": [
+        "studi",
+        "studia",
+        "studiamo"
+      ],
+      "englishTranslation": "I study Italian every Tuesday.",
+      "grammarTag": "present_regular_are",
+      "explanationEnglish": "The first-person singular (io) form of regular -are verbs drops the infinitive ending and takes '-o'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Tu ___ una tazza di caffè la mattina.",
+      "answer": "prendi",
+      "distractors": [
+        "prendo",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "You take a cup of coffee in the morning.",
+      "grammarTag": "present_regular_ere",
+      "explanationEnglish": "The second-person singular (tu) form of regular -ere verbs takes the ending '-i'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Noi non ___ questa regola grammaticale.",
+      "answer": "capiamo",
+      "distractors": [
+        "capisco",
+        "capite",
+        "capiscono"
+      ],
+      "englishTranslation": "We don't understand this grammatical rule.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "The first-person plural (noi) form for -ire verbs uses the standard '-iamo' ending without the -isc- infix."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Gli studenti ___ i loro libri sul banco.",
+      "answer": "mettono",
+      "distractors": [
+        "metti",
+        "mettiamo",
+        "metto"
+      ],
+      "englishTranslation": "The students put their books on the desk.",
+      "grammarTag": "present_regular_ere",
+      "explanationEnglish": "The third-person plural (loro) form for regular -ere verbs takes the ending '-ono'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Marco ___ il lavoro alle cinque e mezza.",
+      "answer": "finisce",
+      "distractors": [
+        "finisco",
+        "finisci",
+        "finiamo"
+      ],
+      "englishTranslation": "Marco finishes work at half past five.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "Verbs like finire require the -isc- infix for singular persons, giving 'finisce' for 'lui'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "lavorare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ in un grande ufficio in centro.",
+      "conjugatedAnswer": "lavoro",
+      "distractors": [
+        "lavori",
+        "lavora",
+        "lavoriamo"
+      ],
+      "englishTranslation": "I work in a large office downtown.",
+      "explanationEnglish": "For 'io', drop '-are' and add '-o'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "leggere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ molti libri di storia.",
+      "conjugatedAnswer": "leggi",
+      "distractors": [
+        "leggo",
+        "legge",
+        "leggono"
+      ],
+      "englishTranslation": "You read many history books.",
+      "explanationEnglish": "For 'tu', regular -ere verbs take the '-i' ending."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "capire",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ la spiegazione dell'insegnante.",
+      "conjugatedAnswer": "capiscono",
+      "distractors": [
+        "capire",
+        "capite",
+        "capiamo"
+      ],
+      "englishTranslation": "They understand the teacher's explanation.",
+      "explanationEnglish": "The 'loro' form of -isc- verbs takes the '-iscono' ending."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "parlare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ italiano con gli amici.",
+      "conjugatedAnswer": "parliamo",
+      "distractors": [
+        "parlo",
+        "parlate",
+        "parlano"
+      ],
+      "englishTranslation": "We speak Italian with friends.",
+      "explanationEnglish": "For 'noi', regular -are verbs take the '-iamo' ending."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "finire",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ i compiti tardi la sera.",
+      "conjugatedAnswer": "finisci",
+      "distractors": [
+        "finisco",
+        "finisce",
+        "finii"
+      ],
+      "englishTranslation": "You finish your homework late in the evening.",
+      "explanationEnglish": "The 'tu' form of -isc- verbs inserts '-isc-' before adding '-i'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I don't work on Sundays.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Io non lavorano la domenica.",
+      "acceptableVariants": [
+        "Non lavoro la domenica",
+        "Io non lavoro la domenica"
+      ],
+      "keyGrammarPoint": "Placement of 'non' directly before the conjugated first-person verb."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Do you understand this sentence?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Tu capisci questa frase?",
+      "acceptableVariants": [
+        "Capisci questa frase?"
+      ],
+      "keyGrammarPoint": "Correct usage of the -isc- infix in the second-person singular."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We finish work at six o'clock.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Noi finiamo il lavoro alle sei.",
+      "acceptableVariants": [
+        "Finiamo il lavoro alle sei"
+      ],
+      "keyGrammarPoint": "Standard first-person plural ending '-iamo' for -ire verbs."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write a short paragraph in Italian describing your weekday routine. Mention what time you start or finish work/study, what you read or study, and one thing you do not do during the week.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Present indicative of regular -are, -ere, or -ire verbs",
+      "Use of -isc- verbs (capire, finire)",
+      "Sentence negation with non"
+    ],
+    "modelResponseItalian": "La mattina io studio l'italiano e leggo il giornale. Non prendo mai il caffè tardi la sera. Alle cinque finisco il lavoro e parlo con i miei colleghi. Noi capiamo l'importanza della routine.",
+    "modelResponseEnglish": "In the morning I study Italian and read the newspaper. I never take coffee late in the evening. At five I finish work and talk with my colleagues. We understand the importance of routine."
+  }
+}

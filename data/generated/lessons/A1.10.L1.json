@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "lessonId": "A1.10.L1",
+    "moduleId": "A1.10",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Reflexive Verbs & Daily Routine",
+    "objective": "Learn how to conjugate and use basic reflexive verbs in the present tense to describe daily morning routines.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "reflexive_present",
+      "weather_expressions",
+      "home_prepositions"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Present Tense of Reflexive Verbs",
+    "conciseRule": "Reflexive verbs are used when the subject performs an action on themselves. They require a reflexive pronoun (mi, ti, si, ci, vi, si) placed directly before the conjugated verb, and regular -are verbs drop their ending to add standard present endings.",
+    "patternFormula": "Subject Pronoun + Reflexive Pronoun (mi/ti/si/ci/vi/si) + Conjugated Verb (-o, -i, -a, -iamo, -ate, -ano)",
+    "patternTable": [
+      {
+        "cue": "io",
+        "form": "mi -o",
+        "example": "io mi alzo"
+      },
+      {
+        "cue": "tu",
+        "form": "ti -i",
+        "example": "tu ti alzi"
+      },
+      {
+        "cue": "lui / lei / Lei",
+        "form": "si -a",
+        "example": "lui si alza"
+      },
+      {
+        "cue": "noi",
+        "form": "ci -iamo",
+        "example": "noi ci alziamo"
+      },
+      {
+        "cue": "voi",
+        "form": "vi -ate",
+        "example": "voi vi alzate"
+      },
+      {
+        "cue": "loro",
+        "form": "si -ano",
+        "example": "loro si alzano"
+      }
+    ],
+    "commonTraps": [
+      "Forgetting to include the reflexive pronoun before the verb, treating it like a standard transitive verb.",
+      "Placing the reflexive pronoun after the conjugated verb instead of before it in affirmative sentences."
+    ],
+    "examples": [
+      {
+        "italian": "Tutti i giorni mi alzo alle sette.",
+        "english": "Every day I get up at seven o'clock.",
+        "highlight": "mi alzo"
+      },
+      {
+        "italian": "A che ora ti svegli la mattina?",
+        "english": "What time do you wake up in the morning?",
+        "highlight": "ti svegli"
+      },
+      {
+        "italian": "Noi ci vestiamo prima di fare colazione.",
+        "english": "We get dressed before having breakfast.",
+        "highlight": "ci vestiamo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "alzarsi",
+      "italian": "alzarsi",
+      "english": "to get up",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Regular -are reflexive verb modeling the standard pattern.",
+      "exampleItalian": "Mi alzo presto la mattina.",
+      "exampleEnglish": "I get up early in the morning."
+    },
+    {
+      "lemma": "svegliarsi",
+      "italian": "svegliarsi",
+      "english": "to wake up",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Often used right before alzarsi.",
+      "exampleItalian": "Ti svegli con la sveglia?",
+      "exampleEnglish": "Do you wake up with the alarm clock?"
+    },
+    {
+      "lemma": "lavarsi",
+      "italian": "lavarsi",
+      "english": "to wash oneself",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Can refer to washing hands, face, or taking a quick wash.",
+      "exampleItalian": "Dopo la corsa, vado a lavarmi.",
+      "exampleEnglish": "After the run, I go wash up."
+    },
+    {
+      "lemma": "vestirsi",
+      "italian": "vestirsi",
+      "english": "to get dressed",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Third-conjugation (-ire) reflexive verb with -isc- infix in some forms, but simple present here.",
+      "exampleItalian": "Marta si veste velocemente.",
+      "exampleEnglish": "Marta gets dressed quickly."
+    },
+    {
+      "lemma": "addormentarsi",
+      "italian": "addormentarsi",
+      "english": "to fall asleep",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Antonym of svegliarsi.",
+      "exampleItalian": "La sera mi addormento leggendo.",
+      "exampleEnglish": "In the evening I fall asleep reading."
+    },
+    {
+      "lemma": "la doccia",
+      "italian": "la doccia",
+      "english": "shower",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Used in the phrase 'fare la doccia' (to take a shower).",
+      "exampleItalian": "Faccio una doccia fredda d'estate.",
+      "exampleEnglish": "I take a cold shower in the summer."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia talking in the kitchen about their morning routines.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno Giulia! A che ora ti svegli la mattina?",
+        "english": "Good morning Giulia! What time do you wake up in the morning?",
+        "note": "Ti svegli is the second-person singular reflexive form.",
+        "keyTokens": [
+          {
+            "surface": "ti svegli",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "reflexive verb (2nd sg. present)",
+            "contextualMeaning": "you wake up",
+            "grammarNote": "Reflexive pronoun 'ti' precedes the conjugated verb."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Di solito mi sveglio alle sei e mezza.",
+        "english": "Usually I wake up at half past six.",
+        "note": "Mi sveglio indicates the first person.",
+        "keyTokens": [
+          {
+            "surface": "mi sveglio",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "reflexive verb (1st sg. present)",
+            "contextualMeaning": "I wake up",
+            "grammarNote": "First person singular uses 'mi'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Accidenti, prestissimo! E poi ti alzi subito?",
+        "english": "Gosh, very early! And then you get up immediately?",
+        "note": "Subito means immediately.",
+        "keyTokens": [
+          {
+            "surface": "ti alzi",
+            "lemma": "alzarsi",
+            "partOfSpeech": "reflexive verb (2nd sg. present)",
+            "contextualMeaning": "you get up",
+            "grammarNote": "Standard -are verb conjugation with 'ti'."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Sì, mi alzo, vado in bagno e faccio la doccia.",
+        "english": "Yes, I get up, go to the bathroom, and take a shower.",
+        "note": "Faccio is from fare.",
+        "keyTokens": [
+          {
+            "surface": "mi alzo",
+            "lemma": "alzarsi",
+            "partOfSpeech": "reflexive verb (1st sg. present)",
+            "contextualMeaning": "I get up",
+            "grammarNote": "Reflexive pronoun 'mi' pairs with 'alzo'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Invece noi ci alziamo molto più tardi.",
+        "english": "Instead, we get up much later.",
+        "note": "Noi ci alziamo uses the first-person plural.",
+        "keyTokens": [
+          {
+            "surface": "ci alziamo",
+            "lemma": "alzarsi",
+            "partOfSpeech": "reflexive verb (1st pl. present)",
+            "contextualMeaning": "we get up",
+            "grammarNote": "First person plural uses reflexive pronoun 'ci'."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "E a che ora vi vestite per andare al lavoro?",
+        "english": "And what time do you all get dressed to go to work?",
+        "note": "Vi vestite is second-person plural.",
+        "keyTokens": [
+          {
+            "surface": "vi vestite",
+            "lemma": "vestirsi",
+            "partOfSpeech": "reflexive verb (2nd pl. present)",
+            "contextualMeaning": "you (pl.) get dressed",
+            "grammarNote": "Reflexive pronoun 'vi' pairs with second person plural."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ci vestiamo verso le otto meno un quarto.",
+        "english": "We get dressed around a quarter to eight.",
+        "note": "Meno un quarto means minus a quarter.",
+        "keyTokens": [
+          {
+            "surface": "Ci vestiamo",
+            "lemma": "vestirsi",
+            "partOfSpeech": "reflexive verb (1st pl. present)",
+            "contextualMeaning": "we get dressed",
+            "grammarNote": "Reflexive pronoun 'ci' starts the clause."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Ogni mattina io ___ alle sette in punto.",
+      "answer": "mi alzo",
+      "distractors": [
+        "ti alzi",
+        "si alza",
+        "ci alziamo"
+      ],
+      "englishTranslation": "Every morning I get up at seven o'clock sharp.",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "The subject 'io' requires the first-person singular reflexive pronoun 'mi' and the -o ending 'alzo'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Tu a che ora ___ la sera?",
+      "answer": "ti addormenti",
+      "distractors": [
+        "mi addormento",
+        "si addormenta",
+        "vi addormentate"
+      ],
+      "englishTranslation": "What time do you fall asleep in the evening?",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "The subject 'tu' pairs with the reflexive pronoun 'ti' and the verb form 'addormenti'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Noi ___ prima di fare colazione.",
+      "answer": "ci vestiamo",
+      "distractors": [
+        "vi vestite",
+        "si vestono",
+        "mi vesto"
+      ],
+      "englishTranslation": "We get dressed before having breakfast.",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "The subject 'noi' takes the reflexive pronoun 'ci' and the verb ending '-iamo'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Marco e Luca ___ tardi nel fine settimana.",
+      "answer": "si svegliano",
+      "distractors": [
+        "ci svegliamo",
+        "ti svegli",
+        "mi sveglio"
+      ],
+      "englishTranslation": "Marco and Luca wake up late on the weekend.",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "The plural subject 'Marco e Luca' requires the third-person plural pronoun 'si' and 'svegliano'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "alzarsi",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "La domenica mattina noi ___ molto tardi.",
+      "conjugatedAnswer": "ci alziamo",
+      "distractors": [
+        "vi alzate",
+        "si alzano",
+        "ti alzi"
+      ],
+      "englishTranslation": "On Sunday morning we get up very late.",
+      "explanationEnglish": "For 'noi', the reflexive verb alzarsi becomes 'ci alziamo'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "lavarsi",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Prima di mangiare, tu ___ le mani.",
+      "conjugatedAnswer": "ti lavi",
+      "distractors": [
+        "mi lavo",
+        "si lava",
+        "ci laviamo"
+      ],
+      "englishTranslation": "Before eating, you wash your hands.",
+      "explanationEnglish": "For 'tu', lavarsi conjugates to 'ti lavi'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "vestirsi",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signora, Lei come ___ per la festa?",
+      "conjugatedAnswer": "si veste",
+      "distractors": [
+        "ti vesti",
+        "mi vesto",
+        "vi vestite"
+      ],
+      "englishTranslation": "Ma'am, how do you dress for the party?",
+      "explanationEnglish": "The formal 'Lei' uses the third-person singular reflexive form 'si veste'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "svegliarsi",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ sempre con la musica.",
+      "conjugatedAnswer": "mi sveglio",
+      "distractors": [
+        "ti svegli",
+        "si sveglia",
+        "ci svegliamo"
+      ],
+      "englishTranslation": "I always wake up with music.",
+      "explanationEnglish": "For 'io', svegliarsi takes 'mi sveglio'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "I get up at seven in the morning.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi alzo alle sette della mattina.",
+      "acceptableVariants": [
+        "Mi alzo alle sette la mattina."
+      ],
+      "keyGrammarPoint": "First-person singular reflexive verb structure (mi alzo)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "What time do you wake up?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "A che ora ti svegli?",
+      "acceptableVariants": [
+        "A che ora ti alzi?"
+      ],
+      "keyGrammarPoint": "Second-person singular question using a reflexive verb."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "We get dressed and go to work.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Ci vestiamo e andiamo al lavoro.",
+      "acceptableVariants": [
+        "Noi ci vestiamo e andiamo a lavorare."
+      ],
+      "keyGrammarPoint": "First-person plural reflexive form (ci vestiamo)."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write 3-4 sentences in Italian describing your typical morning routine using reflexive verbs like svegliarsi, alzarsi, lavarsi, and vestirsi.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "First person reflexive pronouns (mi)",
+      "Time expressions with alle",
+      "Connected sequence of daily routine actions"
+    ],
+    "modelResponseItalian": "La mattina mi sveglio alle sette. Subito dopo mi alzo e vado in bagno. Mi lavo la faccia e i denti. Alle otto mi vesto e faccio colazione.",
+    "modelResponseEnglish": "In the morning I wake up at seven. Right after, I get up and go to the bathroom. I wash my face and teeth. At eight I get dressed and have breakfast."
+  }
+}

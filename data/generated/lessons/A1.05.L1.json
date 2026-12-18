@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "lessonId": "A1.05.L1",
+    "moduleId": "A1.05",
+    "cefrLevel": "A1",
+    "orderIndex": 1,
+    "title": "Grammar: Adjective Agreement & Possessive Adjectives with Family",
+    "objective": "Master Italian adjective gender and number agreement (-o/-a/-i/-e), possessive adjectives (mio, tuo, suo), and the mandatory rule of dropping definite articles with singular modified family members.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "adjective_agreement",
+      "possessives",
+      "family_articles"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Italian Adjective Agreement and Family Possessives",
+    "conciseRule": "Italian adjectives must match the gender (masculine/feminine) and number (singular/plural) of the noun they modify. Standard adjectives end in -o (masculine singular), -a (feminine singular), -i (masculine plural), and -e (feminine plural), while adjectives ending in -e change to -i in the plural. Furthermore, possessive adjectives with singular unmodified family members (like madre, padre, fratello) drop the definite article (il/la), though plurals and affectionate forms always keep it.",
+    "patternFormula": "Noun (Gender/Number) + Adjective (Matching Gender/Number) | Possessive + Singular Family Member (No Article)",
+    "patternTable": [
+      {
+        "cue": "Masculine Singular",
+        "form": "-o",
+        "example": "il ragazzo alto"
+      },
+      {
+        "cue": "Feminine Singular",
+        "form": "-a",
+        "example": "la ragazza alta"
+      },
+      {
+        "cue": "Masculine Plural",
+        "form": "-i",
+        "example": "i ragazzi alti"
+      },
+      {
+        "cue": "Feminine Plural",
+        "form": "-e",
+        "example": "le ragazze alte"
+      },
+      {
+        "cue": "Neutral/Dual Endings",
+        "form": "-e -> -i",
+        "example": "un amico gentile / amici gentili"
+      },
+      {
+        "cue": "Family Possessive",
+        "form": "mio/tuo/suo (no article)",
+        "example": "mio padre (not *il mio padre)"
+      }
+    ],
+    "commonTraps": [
+      "Applying English habits by placing the adjective before the noun, or forgetting to change -o to -a for feminine nouns.",
+      "Using the definite article with singular family members, such as saying *il mio fratello instead of simply mio fratello.",
+      "Forgetting that plural family members (i miei fratelli) and modified family members (il mio caro padre) DO require the definite article."
+    ],
+    "examples": [
+      {
+        "italian": "Mio padre è alto e simpatico.",
+        "english": "My father is tall and nice.",
+        "highlight": "mio padre"
+      },
+      {
+        "italian": "Mia madre è molto intelligente.",
+        "english": "My mother is very intelligent.",
+        "highlight": "intelligente"
+      },
+      {
+        "italian": "I miei fratelli sono gentili.",
+        "english": "My brothers are kind.",
+        "highlight": "i miei fratelli"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "padre",
+      "italian": "il padre",
+      "english": "father",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Takes no article when singular and unmodified.",
+      "exampleItalian": "Mio padre lavora molto.",
+      "exampleEnglish": "My father works a lot."
+    },
+    {
+      "lemma": "madre",
+      "italian": "la madre",
+      "english": "mother",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Also commonly referred to as 'mamma' in daily speech.",
+      "exampleItalian": "Mia madre è simpatica.",
+      "exampleEnglish": "My mother is nice."
+    },
+    {
+      "lemma": "fratello",
+      "italian": "il fratello",
+      "english": "brother",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Plural is 'i fratelli'.",
+      "exampleItalian": "Mio fratello è alto.",
+      "exampleEnglish": "My brother is tall."
+    },
+    {
+      "lemma": "sorella",
+      "italian": "la sorella",
+      "english": "sister",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Plural is 'le sorelle'.",
+      "exampleItalian": "Mia sorella è giovane.",
+      "exampleEnglish": "My sister is young."
+    },
+    {
+      "lemma": "alto",
+      "italian": "alto",
+      "english": "tall",
+      "partOfSpeech": "adjective",
+      "usageNote": "Changes to alta, alti, alte.",
+      "exampleItalian": "Il ragazzo è alto.",
+      "exampleEnglish": "The boy is tall."
+    },
+    {
+      "lemma": "simpatico",
+      "italian": "simpatico",
+      "english": "nice / friendly",
+      "partOfSpeech": "adjective",
+      "usageNote": "Extremely common in Italian for likeable personalities.",
+      "exampleItalian": "I tuoi genitori sono simpatici.",
+      "exampleEnglish": "Your parents are nice."
+    },
+    {
+      "lemma": "intelligente",
+      "italian": "intelligente",
+      "english": "intelligent",
+      "partOfSpeech": "adjective",
+      "usageNote": "Ends in -e in singular, becomes -i in plural for both genders.",
+      "exampleItalian": "Mia figlia è intelligente.",
+      "exampleEnglish": "My daughter is intelligent."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco and Giulia are looking at a family photo album and describing their relatives.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Guarda, questa è la foto di mia famiglia.",
+        "english": "Look, this is the photo of my family.",
+        "note": "Notice 'mia famiglia' uses a feminine possessive.",
+        "keyTokens": [
+          {
+            "surface": "mia famiglia",
+            "lemma": "famiglia",
+            "partOfSpeech": "feminine noun phrase",
+            "contextualMeaning": "my family",
+            "grammarNote": "Feminine singular possessive agreeing with 'famiglia'."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Che bell'album! Chi è questo ragazzo alto?",
+        "english": "What a nice album! Who is this tall boy?",
+        "note": "Adjective 'alto' matches masculine singular noun 'ragazzo'.",
+        "keyTokens": [
+          {
+            "surface": "alto",
+            "lemma": "alto",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "tall",
+            "grammarNote": "Masculine singular ending in -o."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Lui è mio fratello minore, Luca.",
+        "english": "He is my younger brother, Luca.",
+        "note": "Singular family member 'fratello' drops the definite article.",
+        "keyTokens": [
+          {
+            "surface": "mio fratello",
+            "lemma": "fratello",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "my brother",
+            "grammarNote": "No article used before singular unmodified family noun."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "E la signora accanto a lui è tua madre?",
+        "english": "And the lady next to him is your mother?",
+        "note": "Question using 'tua madre' without a definite article.",
+        "keyTokens": [
+          {
+            "surface": "tua madre",
+            "lemma": "madre",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "your mother",
+            "grammarNote": "Singular feminine family member without article."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, mia madre è molto intelligente e simpatica.",
+        "english": "Yes, my mother is very intelligent and nice.",
+        "note": "Adjective 'simpatica' matches feminine singular noun 'madre'.",
+        "keyTokens": [
+          {
+            "surface": "simpatica",
+            "lemma": "simpatico",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "nice",
+            "grammarNote": "Feminine singular ending in -a."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Hai anche delle sorelle?",
+        "english": "Do you also have sisters?",
+        "note": "Plural indefinite article 'delle'.",
+        "keyTokens": [
+          {
+            "surface": "sorelle",
+            "lemma": "sorella",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "sisters",
+            "grammarNote": "Plural feminine noun ending in -e."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, ho due sorelle minori. Sono molto gentili.",
+        "english": "Yes, I have two younger sisters. They are very kind.",
+        "note": "Adjective 'gentili' modifies plural feminine 'sorelle'.",
+        "keyTokens": [
+          {
+            "surface": "gentili",
+            "lemma": "gentile",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "kind",
+            "grammarNote": "Plural form for adjectives ending in -e."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Mia madre è una donna ___.",
+      "answer": "intelligente",
+      "distractors": [
+        "intelligenti",
+        "intelligento",
+        "intelligentas"
+      ],
+      "englishTranslation": "My mother is an intelligent woman.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "The adjective 'intelligente' ends in -e in the singular and applies to feminine singular nouns without changing to -a."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "___ padre lavora in ufficio ogni giorno.",
+      "answer": "Mio",
+      "distractors": [
+        "Il mio",
+        "La mia",
+        "Un mio"
+      ],
+      "englishTranslation": "My father works in an office every day.",
+      "grammarTag": "family_articles",
+      "explanationEnglish": "Singular unmodified family nouns like 'padre' drop the definite article when preceded by a possessive adjective."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "I miei fratelli sono molto ___.",
+      "answer": "alti",
+      "distractors": [
+        "alto",
+        "alta",
+        "alte"
+      ],
+      "englishTranslation": "My brothers are very tall.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "The noun 'fratelli' is masculine plural, requiring the masculine plural adjective ending '-i'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ho una sorellina ___ e simpatica.",
+      "answer": "giovane",
+      "distractors": [
+        "giovani",
+        "giovano",
+        "giovana"
+      ],
+      "englishTranslation": "I have a young and nice little sister.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "The singular adjective 'giovane' remains '-e' for feminine singular nouns."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un ragazzo molto simpatico.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "siamo"
+      ],
+      "englishTranslation": "I am a very nice boy.",
+      "explanationEnglish": "The first-person singular present form of 'essere' is 'sono'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ alto e intelligente.",
+      "conjugatedAnswer": "sei",
+      "distractors": [
+        "sono",
+        "è",
+        "siete"
+      ],
+      "englishTranslation": "You are tall and intelligent.",
+      "explanationEnglish": "The second-person singular present form of 'essere' is 'sei'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Mia madre ___ molto gentile.",
+      "conjugatedAnswer": "è",
+      "distractors": [
+        "sono",
+        "sei",
+        "siamo"
+      ],
+      "englishTranslation": "My mother is very kind.",
+      "explanationEnglish": "Third-person singular for 'madre' uses the verb form 'è'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un fratello e una sorella.",
+      "conjugatedAnswer": "ho",
+      "distractors": [
+        "hai",
+        "ha",
+        "abbiamo"
+      ],
+      "englishTranslation": "I have a brother and a sister.",
+      "explanationEnglish": "The first-person singular present form of 'avere' is 'ho'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "My father is tall and my mother is nice.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mio padre è alto e mia madre è simpatica.",
+      "acceptableVariants": [
+        "Mio padre è alto e mia madre è gentile."
+      ],
+      "keyGrammarPoint": "Possessive adjectives with singular family members omit the article, and adjectives agree in gender."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Do you have a younger sister?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Hai una sorella minore?",
+      "acceptableVariants": [
+        "Hai una sorella più giovane?"
+      ],
+      "keyGrammarPoint": "Use 'hai' for 'you have' and proper feminine singular agreement for 'minore'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "My brothers are very intelligent.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "I miei fratelli sono molto intelligenti.",
+      "acceptableVariants": [
+        "I miei fratelli sono davvero intelligenti."
+      ],
+      "keyGrammarPoint": "Plural family members ('i miei fratelli') DO require the definite article."
+    }
+  ],
+  "productionTask": {
+    "prompt": "Write 3 to 5 sentences in Italian describing members of your family. Mention who they are (using possessives without articles for singular), their physical appearance, and their personality traits using correct adjective agreement.",
+    "targetSentencesCount": 4,
+    "targetStructures": [
+      "Omission of article with singular family members (e.g. mio padre, tua madre)",
+      "Adjective agreement in gender and number (-o/-a/-i/-e)",
+      "Use of 'essere' and 'avere' in present tense"
+    ],
+    "modelResponseItalian": "Mio padre è alto e serio. Mia madre è molto simpatica e intelligente. Ho anche un fratello minore che è gentile. I miei genitori sono straordinari.",
+    "modelResponseEnglish": "My father is tall and serious. My mother is very nice and intelligent. I also have a younger brother who is kind. My parents are wonderful."
+  }
+}

@@ -10,6 +10,7 @@ import {
   GraduationCap,
   Layers,
   Loader2,
+  Lock,
   LogOut,
   Palette,
   RotateCcw,
@@ -30,6 +31,7 @@ import { Drawer } from "@/components/ui/drawer";
 import { signOutAndCleanup } from "@/lib/auth";
 import { getLocalDateString } from "@/lib/date";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import { isLevelUnlocked, type LevelCountsMap } from "@/lib/progression";
 import {
   DAILY_GOAL_OPTIONS,
   DAILY_NEW_LIMIT_OPTIONS,
@@ -109,7 +111,12 @@ function SegmentedRow<T extends string | number>({
   label: string;
   description?: string;
   value: T;
-  options: readonly { value: T; label: string }[];
+  options: readonly {
+    value: T;
+    label: string;
+    disabled?: boolean;
+    icon?: React.ReactNode;
+  }[];
   onChange: (value: T) => void;
 }) {
   return (
@@ -132,15 +139,21 @@ function SegmentedRow<T extends string | number>({
               key={String(opt.value)}
               type="button"
               aria-pressed={active}
-              onClick={() => onChange(opt.value)}
+              disabled={opt.disabled}
+              onClick={() => {
+                if (!opt.disabled) onChange(opt.value);
+              }}
               className={cn(
-                "min-h-11 min-w-[4.25rem] flex-1 whitespace-nowrap rounded-lg px-2.5 text-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                active
-                  ? "bg-card font-semibold text-primary shadow-xs"
-                  : "font-medium text-muted-foreground hover:text-foreground"
+                "flex min-h-11 min-w-[4.25rem] flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 text-xs transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                opt.disabled
+                  ? "cursor-not-allowed opacity-50 text-muted-foreground"
+                  : active
+                    ? "bg-card font-semibold text-primary shadow-xs active:scale-[0.98]"
+                    : "font-medium text-muted-foreground hover:text-foreground active:scale-[0.98]"
               )}
             >
-              {opt.label}
+              {opt.icon}
+              <span>{opt.label}</span>
             </button>
           );
         })}
@@ -149,7 +162,11 @@ function SegmentedRow<T extends string | number>({
   );
 }
 
-export function SettingsClient() {
+export function SettingsClient({
+  countsByLevel = {},
+}: {
+  countsByLevel?: LevelCountsMap;
+}) {
   const router = useRouter();
   const { t } = useTranslation();
   const { settings, saveStatus, updateSetting, resetToDefaults } = useSettings();
@@ -363,7 +380,17 @@ export function SettingsClient() {
                   label={t.settings.activeLevelLabel}
                   description={t.settings.activeLevelDescription}
                   value={settings.activeCefrLevel}
-                  options={CEFR_LEVELS.map((l) => ({ value: l, label: l }))}
+                  options={CEFR_LEVELS.map((l) => {
+                    const unlocked = isLevelUnlocked(l, settings, countsByLevel);
+                    return {
+                      value: l,
+                      label: l,
+                      disabled: !unlocked,
+                      icon: !unlocked ? (
+                        <Lock aria-hidden="true" className="size-3.5 shrink-0" />
+                      ) : undefined,
+                    };
+                  })}
                   onChange={(v) => updateSetting("activeCefrLevel", v)}
                 />
                 <SegmentedRow

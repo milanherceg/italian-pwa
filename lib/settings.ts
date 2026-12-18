@@ -17,6 +17,7 @@ export const AppSettingsSchema = z.object({
 
   // Learning
   activeCefrLevel: z.enum(CEFR_LEVELS).default("A2"),
+  passedLevels: z.array(z.enum(CEFR_LEVELS)).default([]),
   dailyGoalMinutes: z.number().int().min(5).max(180).default(20),
   defaultDrillMode: z.enum(["tap", "type"]).default("tap"),
   accentGrading: z.enum(["tolerant", "strict"]).default("tolerant"),

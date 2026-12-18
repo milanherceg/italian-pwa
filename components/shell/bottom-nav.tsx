@@ -12,6 +12,7 @@ import { cn } from "@/lib/utils";
 function isFocusedStudyRoute(pathname: string): boolean {
   return (
     pathname.startsWith("/lesson/") ||
+    pathname.startsWith("/exam/") ||
     pathname.startsWith("/review/session") ||
     pathname.startsWith("/review/verbs") ||
     /^\/reader\/[^/]+/.test(pathname)

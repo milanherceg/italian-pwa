@@ -1,39 +1,31 @@
 "use client";
 
 import * as React from "react";
-import { AlertCircle } from "lucide-react";
-import { ActivityHeatmapCard } from "@/components/progress/activity-heatmap-card";
-import { GrammarMatrixCard } from "@/components/progress/grammar-matrix-card";
 import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Progress } from "@/components/ui/progress";
+  AlertCircle,
+  BookOpen,
+  CheckCircle2,
+  Clock,
+  Flame,
+} from "lucide-react";
+import { ActivityHeatmapCard } from "@/components/progress/activity-heatmap-card";
+import { CefrProgressionCard } from "@/components/progress/cefr-progression-card";
+import { GrammarMatrixCard } from "@/components/progress/grammar-matrix-card";
+import { SrsHealthCard } from "@/components/progress/srs-health-card";
+import { Card } from "@/components/ui/card";
 import {
   computeLearningAnalytics,
-  TIMEFRAMES,
+  formatStudyTime,
   type AnalyticsRows,
-  type SkillProfileEntry,
-  type Timeframe,
 } from "@/lib/analytics";
+import { useTranslation } from "@/lib/i18n/useTranslation";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
-import { cn } from "@/lib/utils";
-
-const TIMEFRAME_OPTIONS: Record<Timeframe, string> = {
-  "30D": "30D",
-  "90D": "90D",
-  ALL: "All",
-};
 
 interface FetchState {
   loading: boolean;
   error: string | null;
   rows: AnalyticsRows | null;
-  /** Timestamp captured when rows were fetched (never during render). */
   fetchedAt: number;
 }
 
@@ -60,7 +52,9 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
       .select("lesson_id, status, last_score, completed_at, updated_at"),
     supabase
       .from("srs_cards")
-      .select("id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review"),
+      .select(
+        "id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review"
+      ),
     supabase.from("known_words").select("lemma"),
     supabase.from("stories").select("id, cefr_level, word_count"),
     supabase
@@ -68,7 +62,9 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
       .select("story_id, status, quiz_score, completed_at"),
     supabase
       .from("daily_activity")
-      .select("activity_date, minutes_studied, lessons_completed, reviews_completed, words_read")
+      .select(
+        "activity_date, minutes_studied, lessons_completed, reviews_completed, words_read"
+      )
       .order("activity_date", { ascending: true }),
   ]);
 
@@ -84,7 +80,7 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
   };
   for (const [name, result] of Object.entries(results)) {
     if (result.error) {
-      throw new Error(`Failed to load ${name}: ${result.error.message}`);
+      throw new Error(`${name}: ${result.error.message}`);
     }
   }
 
@@ -101,13 +97,11 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
 }
 
 export function ProgressAnalyticsClient() {
+  const { t, locale } = useTranslation();
   const supabaseReady = isSupabaseConfigured();
-  const [timeframe, setTimeframe] = React.useState<Timeframe>("30D");
   const [state, setState] = React.useState<FetchState>({
     loading: supabaseReady,
-    error: supabaseReady
-      ? null
-      : "Supabase is not configured. Add your credentials to .env.local.",
+    error: supabaseReady ? null : t.settings.supabaseMissing,
     rows: null,
     fetchedAt: 0,
   });
@@ -123,10 +117,10 @@ export function ProgressAnalyticsClient() {
       setState((prev) => ({
         ...prev,
         loading: false,
-        error: err instanceof Error ? err.message : "Failed to load analytics.",
+        error: err instanceof Error ? err.message : t.progress.loadError,
       }));
     }
-  }, [supabaseReady]);
+  }, [supabaseReady, t.progress.loadError]);
 
   React.useEffect(() => {
     void load();
@@ -144,50 +138,34 @@ export function ProgressAnalyticsClient() {
   const analytics = React.useMemo(
     () =>
       state.rows
-        ? computeLearningAnalytics(state.rows, timeframe, new Date(state.fetchedAt))
+        ? computeLearningAnalytics(
+            state.rows,
+            "30D",
+            new Date(state.fetchedAt)
+          )
         : null,
-    [state.rows, state.fetchedAt, timeframe]
+    [state.rows, state.fetchedAt]
   );
+
+  const lessonsPercent =
+    analytics && analytics.totalLessonsCount > 0
+      ? Math.round(
+          (analytics.totalLessonsCompleted / analytics.totalLessonsCount) * 100
+        )
+      : 0;
 
   return (
     <div className="flex flex-col gap-5">
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-border/60 pb-5">
-        <div className="min-w-0">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-            Progress
-          </span>
-          <h1 className="font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-[2.125rem] sm:leading-[1.15]">
-            Learning Analytics
-          </h1>
-        </div>
-
-        <div className="flex items-center gap-2">
-          <div
-            role="group"
-            aria-label="Activity timeframe"
-            className="grid shrink-0 grid-cols-3 gap-0.5 rounded-xl border border-border/80 bg-secondary p-1"
-          >
-            {TIMEFRAMES.map((option) => {
-              const isSelected = option === timeframe;
-              return (
-                <button
-                  key={option}
-                  type="button"
-                  aria-pressed={isSelected}
-                  onClick={() => setTimeframe(option)}
-                  className={cn(
-                    "flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2.5 text-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                    isSelected
-                      ? "bg-card font-semibold text-primary shadow-xs"
-                      : "font-medium text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  {TIMEFRAME_OPTIONS[option]}
-                </button>
-              );
-            })}
-          </div>
-        </div>
+      <header className="flex flex-col gap-1 border-b border-border/60 pb-5">
+        <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+          {t.progress.eyebrow}
+        </span>
+        <h1 className="font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-[2.125rem] sm:leading-[1.15]">
+          {t.progress.title}
+        </h1>
+        <p className="max-w-2xl text-sm text-muted-foreground">
+          {t.progress.description}
+        </p>
       </header>
 
       {state.error && (
@@ -203,99 +181,138 @@ export function ProgressAnalyticsClient() {
       )}
 
       {state.loading || !analytics ? (
-        !state.error && <ProgressSkeleton />
+        !state.error && <ProgressSkeleton label={t.common.loading} />
       ) : (
-        <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-          {/* Top Row: 7-col CEFR Skill Profile + 5-col Vocabulary & Coverage KPIs */}
-          <div className="lg:col-span-7">
-            <SkillProfileCard skills={analytics.skills} />
-          </div>
-
-          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-5 lg:grid-cols-1">
-            <Card className="justify-between gap-2 p-4 hover:border-primary/30 sm:p-5">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-                Known Lemmas
-              </span>
-              <span className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-5xl">
-                {analytics.knownLemmaCount.toLocaleString("en-US")}
-              </span>
-              <span className="text-xs text-muted-foreground">
-                {analytics.vocabulary.level} target:{" "}
-                {analytics.vocabulary.target.toLocaleString("en-US")}
+        <div className="flex flex-col gap-5">
+          {/* Top Summary Metrics (grid-cols-2 lg:grid-cols-4 gap-3) */}
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <Card className="justify-between gap-2 border-border/80 bg-card p-4 shadow-xs sm:p-5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
+                  {t.progress.currentStreakLabel}
+                </span>
+                <Flame
+                  aria-hidden="true"
+                  className="size-4 shrink-0 text-primary"
+                />
+              </div>
+              <div className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-4xl">
+                {analytics.streak.currentStreak.toLocaleString(locale)}{" "}
+                <span className="font-sans text-sm font-medium text-muted-foreground">
+                  {analytics.streak.currentStreak === 1
+                    ? t.progress.daySingular
+                    : t.progress.dayPlural}
+                </span>
+              </div>
+              <span className="text-xs text-muted-foreground tabular-nums">
+                {t.progress.longestStreakLabel}:{" "}
+                {analytics.streak.longestStreak.toLocaleString(locale)}{" "}
+                {analytics.streak.longestStreak === 1
+                  ? t.progress.daySingular
+                  : t.progress.dayPlural}
               </span>
             </Card>
-            <Card className="justify-between gap-2 p-4 hover:border-primary/30 sm:p-5">
-              <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-                Text Coverage
+
+            <Card className="justify-between gap-2 border-border/80 bg-card p-4 shadow-xs sm:p-5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
+                  {t.progress.totalStudyTimeLabel}
+                </span>
+                <Clock
+                  aria-hidden="true"
+                  className="size-4 shrink-0 text-primary"
+                />
+              </div>
+              <div className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-4xl">
+                {formatStudyTime(analytics.streak.totalMinutes)}
+              </div>
+              <span className="text-xs text-muted-foreground tabular-nums">
+                {t.progress.thisWeekLabel}:{" "}
+                {analytics.streak.thisWeekMinutes.toLocaleString(locale)}{" "}
+                {t.common.min}
               </span>
-              <span className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-5xl">
-                {analytics.textCoveragePercent}%
+            </Card>
+
+            <Card className="justify-between gap-2 border-border/80 bg-card p-4 shadow-xs sm:p-5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
+                  {t.progress.completedLessonsLabel}
+                </span>
+                <CheckCircle2
+                  aria-hidden="true"
+                  className="size-4 shrink-0 text-primary"
+                />
+              </div>
+              <div className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-4xl">
+                {analytics.totalLessonsCompleted.toLocaleString(locale)}
+                <span className="font-sans text-base font-medium text-muted-foreground">
+                  {" "}
+                  / {analytics.totalLessonsCount.toLocaleString(locale)}
+                </span>
+              </div>
+              <span className="text-xs text-muted-foreground tabular-nums">
+                {lessonsPercent}% {t.progress.curriculumCompleteSuffix}
               </span>
-              <span className="text-xs text-muted-foreground">
-                Estimated everyday Italian Zipf coverage
+            </Card>
+
+            <Card className="justify-between gap-2 border-border/80 bg-card p-4 shadow-xs sm:p-5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
+                  {t.progress.vocabAndSrsLabel}
+                </span>
+                <BookOpen
+                  aria-hidden="true"
+                  className="size-4 shrink-0 text-primary"
+                />
+              </div>
+              <div className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-4xl">
+                {analytics.knownLemmaCount.toLocaleString(locale)}
+              </div>
+              <span className="text-xs text-muted-foreground tabular-nums">
+                {analytics.srsHealth.masteredCount.toLocaleString(locale)}{" "}
+                {t.progress.masteredCardsSuffix}
               </span>
             </Card>
           </div>
 
-          {/* Bottom Row: Grammar Mastery Matrix + Study Activity Heatmap */}
-          <div className="lg:col-span-6">
-            <GrammarMatrixCard matrix={analytics.matrix} />
+          {/* Upgraded Learning Activity Card */}
+          <ActivityHeatmapCard
+            daily7={analytics.daily7}
+            daily30={analytics.daily30}
+            heatmap16={analytics.heatmap16}
+          />
+
+          {/* CEFR Mastery & Progression + SRS Health */}
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <CefrProgressionCard
+                lessonCountsByLevel={analytics.lessonCountsByLevel}
+              />
+            </div>
+            <div className="lg:col-span-5">
+              <SrsHealthCard srs={analytics.srsHealth} />
+            </div>
           </div>
 
-          <div className="lg:col-span-6">
-            <ActivityHeatmapCard activity={analytics.activity} timeframe={timeframe} />
-          </div>
+          {/* Grammar Mastery Matrix */}
+          <GrammarMatrixCard matrix={analytics.matrix} />
         </div>
       )}
     </div>
   );
 }
 
-function SkillProfileCard({ skills }: { skills: SkillProfileEntry[] }) {
+function ProgressSkeleton({ label }: { label: string }) {
   return (
-    <Card>
-      <CardHeader>
-        <CardTitle>CEFR Skill Profile</CardTitle>
-        <CardDescription>
-          Estimated level and progress within that level for each skill.
-        </CardDescription>
-      </CardHeader>
-      <CardContent className="flex flex-col gap-4">
-        {skills.map((entry) => (
-          <div key={entry.skill} className="flex flex-col gap-1.5">
-            <div className="flex items-center gap-2.5">
-              <span className="flex-1 text-sm font-medium text-foreground">
-                {entry.skill}
-              </span>
-              <span className="rounded-md border border-primary/15 bg-accent px-1.5 py-0.5 text-[11px] font-semibold text-accent-foreground">
-                {entry.level}
-              </span>
-              <span className="w-9 text-right text-xs font-semibold tabular-nums text-foreground">
-                {entry.progressPercent}%
-              </span>
-            </div>
-            <Progress
-              value={entry.progressPercent}
-              label={`${entry.skill}: ${entry.progressPercent}% through ${entry.level}`}
-            />
-            <span className="text-[11px] text-muted-foreground">{entry.detail}</span>
-          </div>
-        ))}
-      </CardContent>
-    </Card>
-  );
-}
-
-function ProgressSkeleton() {
-  return (
-    <div className="flex flex-col gap-4" aria-busy="true" aria-label="Loading analytics">
-      <Card className="h-64 animate-pulse bg-card/75" />
-      <div className="grid grid-cols-2 gap-3">
+    <div className="flex flex-col gap-4" aria-busy="true" aria-label={label}>
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <Card className="h-28 animate-pulse bg-card/75" />
+        <Card className="h-28 animate-pulse bg-card/75" />
         <Card className="h-28 animate-pulse bg-card/75" />
         <Card className="h-28 animate-pulse bg-card/75" />
       </div>
+      <Card className="h-72 animate-pulse bg-card/75" />
       <Card className="h-56 animate-pulse bg-card/75" />
-      <Card className="h-64 animate-pulse bg-card/75" />
     </div>
   );
 }

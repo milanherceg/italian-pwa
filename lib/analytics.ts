@@ -753,6 +753,276 @@ export function formatStudyTime(totalMinutes: number): string {
 /*                              Top-level entry                               */
 /* -------------------------------------------------------------------------- */
 
+export interface StreakStats {
+  currentStreak: number;
+  longestStreak: number;
+  totalMinutes: number;
+  thisWeekMinutes: number;
+}
+
+export interface DailyBarPoint {
+  dateStr: string;
+  minutes: number;
+  lessons: number;
+  reviews: number;
+  wordsRead: number;
+  isToday: boolean;
+}
+
+export type HeatLevel5 = 0 | 1 | 2 | 3 | 4;
+
+export interface Heatmap16Cell {
+  dateStr: string;
+  level: HeatLevel5;
+  minutes: number;
+  reviews: number;
+  lessons: number;
+  wordsRead: number;
+  isToday: boolean;
+  isFuture: boolean;
+}
+
+export interface Heatmap16WeekSummary {
+  weeks: Heatmap16Cell[][];
+  activeDays: number;
+}
+
+export interface SrsHealthStats {
+  total: number;
+  newCount: number;
+  learningCount: number;
+  reviewCount: number;
+  masteredCount: number;
+  retentionPercent: number | null;
+}
+
+function aggregateDailyActivity(
+  dailyActivity: DailyActivityRow[]
+): Map<string, DailyActivityRow> {
+  const byDate = new Map<string, DailyActivityRow>();
+  for (const row of dailyActivity) {
+    const key = row.activity_date.slice(0, 10);
+    const existing = byDate.get(key);
+    byDate.set(
+      key,
+      existing
+        ? {
+            activity_date: key,
+            minutes_studied: existing.minutes_studied + row.minutes_studied,
+            lessons_completed: existing.lessons_completed + row.lessons_completed,
+            reviews_completed: existing.reviews_completed + row.reviews_completed,
+            words_read: existing.words_read + row.words_read,
+          }
+        : { ...row, activity_date: key }
+    );
+  }
+  return byDate;
+}
+
+function isRowActive(row: DailyActivityRow | undefined): boolean {
+  if (!row) return false;
+  return (
+    row.minutes_studied > 0 ||
+    row.lessons_completed > 0 ||
+    row.reviews_completed > 0 ||
+    row.words_read > 0
+  );
+}
+
+export function computeStreakStats(
+  dailyActivity: DailyActivityRow[],
+  now: Date
+): StreakStats {
+  const byDate = aggregateDailyActivity(dailyActivity);
+  const todayStr = getLocalDateString(now);
+
+  let totalMinutes = 0;
+  for (const row of byDate.values()) {
+    totalMinutes += row.minutes_studied;
+  }
+
+  // This week (Monday -> today)
+  const mondayOffset = (now.getDay() + 6) % 7;
+  let thisWeekMinutes = 0;
+  for (let i = 0; i <= mondayOffset; i += 1) {
+    const dStr = getLocalDateString(localDayOffset(now, -i));
+    thisWeekMinutes += byDate.get(dStr)?.minutes_studied ?? 0;
+  }
+
+  // Current streak: count consecutive active days ending today or yesterday
+  let currentStreak = 0;
+  const startOffset = isRowActive(byDate.get(todayStr)) ? 0 : -1;
+  for (let offset = startOffset; ; offset -= 1) {
+    const dStr = getLocalDateString(localDayOffset(now, offset));
+    if (isRowActive(byDate.get(dStr))) {
+      currentStreak += 1;
+    } else {
+      break;
+    }
+  }
+
+  // Longest streak across all recorded dates
+  const activeDates = [...byDate.entries()]
+    .filter(([, row]) => isRowActive(row))
+    .map(([dateStr]) => dateStr)
+    .sort();
+
+  let longestStreak = 0;
+  let run = 0;
+  let prevTime: number | null = null;
+  for (const dateStr of activeDates) {
+    const time = parseLocalDate(dateStr).getTime();
+    if (prevTime !== null && Math.round((time - prevTime) / DAY_MS) === 1) {
+      run += 1;
+    } else {
+      run = 1;
+    }
+    if (run > longestStreak) longestStreak = run;
+    prevTime = time;
+  }
+
+  return {
+    currentStreak,
+    longestStreak: Math.max(longestStreak, currentStreak),
+    totalMinutes,
+    thisWeekMinutes,
+  };
+}
+
+export function computeDailyActivitySeries(
+  dailyActivity: DailyActivityRow[],
+  days: 7 | 30,
+  now: Date
+): DailyBarPoint[] {
+  const byDate = aggregateDailyActivity(dailyActivity);
+  const todayStr = getLocalDateString(now);
+  const points: DailyBarPoint[] = [];
+
+  for (let offset = -(days - 1); offset <= 0; offset += 1) {
+    const day = localDayOffset(now, offset);
+    const dateStr = getLocalDateString(day);
+    const row = byDate.get(dateStr);
+    points.push({
+      dateStr,
+      minutes: row?.minutes_studied ?? 0,
+      lessons: row?.lessons_completed ?? 0,
+      reviews: row?.reviews_completed ?? 0,
+      wordsRead: row?.words_read ?? 0,
+      isToday: dateStr === todayStr,
+    });
+  }
+
+  return points;
+}
+
+export function heatLevel5ForMinutes(
+  minutes: number,
+  hasOtherActivity: boolean
+): HeatLevel5 {
+  if (minutes >= 35) return 4;
+  if (minutes >= 20) return 3;
+  if (minutes >= 10) return 2;
+  if (minutes >= 1 || hasOtherActivity) return 1;
+  return 0;
+}
+
+export function compute16WeekHeatmap(
+  dailyActivity: DailyActivityRow[],
+  now: Date
+): Heatmap16WeekSummary {
+  const byDate = aggregateDailyActivity(dailyActivity);
+  const todayStr = getLocalDateString(now);
+
+  // Align end of grid to the current week's Sunday, starting 15 weeks before this week's Monday (16 weeks total).
+  const mondayOffset = (now.getDay() + 6) % 7;
+  const thisMonday = localDayOffset(now, -mondayOffset);
+  const startMonday = new Date(
+    thisMonday.getFullYear(),
+    thisMonday.getMonth(),
+    thisMonday.getDate() - 15 * 7,
+    12
+  );
+
+  const weeks: Heatmap16Cell[][] = [];
+  let activeDays = 0;
+
+  for (let w = 0; w < 16; w += 1) {
+    const week: Heatmap16Cell[] = [];
+    for (let d = 0; d < 7; d += 1) {
+      const cellDate = new Date(
+        startMonday.getFullYear(),
+        startMonday.getMonth(),
+        startMonday.getDate() + w * 7 + d,
+        12
+      );
+      const dateStr = getLocalDateString(cellDate);
+      const isFuture = dateStr > todayStr;
+      const row = isFuture ? undefined : byDate.get(dateStr);
+      const minutes = row?.minutes_studied ?? 0;
+      const otherActive = Boolean(
+        row &&
+          (row.lessons_completed > 0 ||
+            row.reviews_completed > 0 ||
+            row.words_read > 0)
+      );
+      const level = isFuture ? 0 : heatLevel5ForMinutes(minutes, otherActive);
+      if (level > 0) activeDays += 1;
+
+      week.push({
+        dateStr,
+        level,
+        minutes,
+        reviews: row?.reviews_completed ?? 0,
+        lessons: row?.lessons_completed ?? 0,
+        wordsRead: row?.words_read ?? 0,
+        isToday: dateStr === todayStr,
+        isFuture,
+      });
+    }
+    weeks.push(week);
+  }
+
+  return { weeks, activeDays };
+}
+
+export function computeSrsHealth(srsCards: SrsCardRow[]): SrsHealthStats {
+  let newCount = 0;
+  let learningCount = 0;
+  let reviewCount = 0;
+  let masteredCount = 0;
+  let totalReps = 0;
+  let totalLapses = 0;
+
+  for (const card of srsCards) {
+    totalReps += card.reps;
+    totalLapses += card.lapses;
+
+    if (card.state === 0) {
+      newCount += 1;
+    } else if (card.state === 1 || card.state === 3) {
+      learningCount += 1;
+    } else if (card.state === 2 && card.reps >= 3) {
+      masteredCount += 1;
+    } else {
+      reviewCount += 1;
+    }
+  }
+
+  const retentionPercent =
+    totalReps > 0
+      ? clamp(Math.round(((totalReps - totalLapses) / totalReps) * 100), 0, 100)
+      : null;
+
+  return {
+    total: srsCards.length,
+    newCount,
+    learningCount,
+    reviewCount,
+    masteredCount,
+    retentionPercent,
+  };
+}
+
 export interface LearningAnalytics {
   knownLemmaCount: number;
   vocabulary: VocabularyLevel;
@@ -760,6 +1030,14 @@ export interface LearningAnalytics {
   skills: SkillProfileEntry[];
   matrix: GrammarMatrix;
   activity: ActivitySummary;
+  streak: StreakStats;
+  daily7: DailyBarPoint[];
+  daily30: DailyBarPoint[];
+  heatmap16: Heatmap16WeekSummary;
+  srsHealth: SrsHealthStats;
+  lessonCountsByLevel: Record<CefrLevel, { total: number; completed: number }>;
+  totalLessonsCompleted: number;
+  totalLessonsCount: number;
 }
 
 /**
@@ -779,6 +1057,32 @@ export function computeLearningAnalytics(
     0
   );
 
+  const completedIds = new Set(
+    rows.lessonProgress
+      .filter((lp) => lp.status === "completed")
+      .map((lp) => lp.lesson_id)
+  );
+  const lessonCountsByLevel: Record<
+    CefrLevel,
+    { total: number; completed: number }
+  > = {
+    A1: { total: 0, completed: 0 },
+    A2: { total: 0, completed: 0 },
+    B1: { total: 0, completed: 0 },
+    B2: { total: 0, completed: 0 },
+  };
+  for (const lesson of rows.lessons) {
+    const entry = lessonCountsByLevel[lesson.cefr_level];
+    entry.total += 1;
+    if (completedIds.has(lesson.id)) {
+      entry.completed += 1;
+    }
+  }
+  const totalLessonsCount = rows.lessons.length;
+  const totalLessonsCompleted = rows.lessons.filter((l) =>
+    completedIds.has(l.id)
+  ).length;
+
   return {
     knownLemmaCount,
     vocabulary: getVocabularyLevel(knownLemmaCount),
@@ -786,5 +1090,13 @@ export function computeLearningAnalytics(
     skills: computeSkillProfile({ rows, matrix, knownLemmaCount, totalWordsRead }),
     matrix,
     activity: computeActivitySummary(rows.dailyActivity, timeframe, now),
+    streak: computeStreakStats(rows.dailyActivity, now),
+    daily7: computeDailyActivitySeries(rows.dailyActivity, 7, now),
+    daily30: computeDailyActivitySeries(rows.dailyActivity, 30, now),
+    heatmap16: compute16WeekHeatmap(rows.dailyActivity, now),
+    srsHealth: computeSrsHealth(rows.srsCards),
+    lessonCountsByLevel,
+    totalLessonsCompleted,
+    totalLessonsCount,
   };
 }

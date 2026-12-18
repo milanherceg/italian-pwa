@@ -1,10 +1,13 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { connection } from "next/server";
 import { LessonPlayer } from "@/components/lesson/lesson-player";
+import { isLevelUnlocked } from "@/lib/progression";
+import { loadServerProgressionContext } from "@/lib/progression-server";
 import { normalizeLessonContent } from "@/lib/schemas/lesson";
 import { createClient } from "@/lib/supabase/server";
+import type { CefrLevel } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Lesson",
@@ -45,10 +48,10 @@ async function LessonLoader({
 
   const supabase = await createClient();
 
-  const [lessonRes, progressRes, localizationRes] = await Promise.all([
+  const [lessonRes, progressRes, localizationRes, progression] = await Promise.all([
     supabase
       .from("lessons")
-      .select("id, content")
+      .select("id, cefr_level, content")
       .eq("id", lessonId)
       .maybeSingle(),
     supabase
@@ -63,10 +66,16 @@ async function LessonLoader({
       .eq("entity_id", lessonId)
       .eq("lang", "hr")
       .maybeSingle(),
+    loadServerProgressionContext(),
   ]);
 
   if (lessonRes.error || !lessonRes.data) {
     notFound();
+  }
+
+  const lessonLevel = lessonRes.data.cefr_level as CefrLevel;
+  if (!isLevelUnlocked(lessonLevel, progression.settings, progression.countsByLevel)) {
+    redirect(`/path?locked=${encodeURIComponent(lessonLevel)}`);
   }
 
   const lesson = normalizeLessonContent(lessonRes.data.content);

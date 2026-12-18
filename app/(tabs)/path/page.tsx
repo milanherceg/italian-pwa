@@ -14,7 +14,7 @@ import {
 } from "@/lib/schemas/localize";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/server";
-import type { CefrLevel } from "@/lib/types";
+import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 
 export const metadata: Metadata = {
   title: "Path",
@@ -30,8 +30,21 @@ function PathLoadingSkeleton() {
   );
 }
 
-async function CurriculumPathData() {
+async function CurriculumPathData({
+  searchParamsPromise,
+}: {
+  searchParamsPromise?: Promise<{ locked?: string; level?: string }>;
+}) {
   await connection();
+  const resolvedParams = searchParamsPromise ? await searchParamsPromise : {};
+  const lockedParam = resolvedParams.locked?.toUpperCase();
+  const levelParam = resolvedParams.level?.toUpperCase();
+  const lockedNoticeLevel = CEFR_LEVELS.includes(lockedParam as CefrLevel)
+    ? (lockedParam as CefrLevel)
+    : null;
+  const requestedLevel = CEFR_LEVELS.includes(levelParam as CefrLevel)
+    ? (levelParam as CefrLevel)
+    : null;
 
   if (!isSupabaseConfigured()) {
     return (
@@ -123,7 +136,8 @@ async function CurriculumPathData() {
     ) ??
     modules[0];
 
-  const initialLevel: CefrLevel = activeModule?.cefrLevel ?? "A1";
+  const initialLevel: CefrLevel =
+    requestedLevel ?? activeModule?.cefrLevel ?? "A1";
 
   const initialHrOverlays: Record<string, LocalizedModuleOverlay> = {};
   for (const row of localizationsRes.data ?? []) {
@@ -137,12 +151,17 @@ async function CurriculumPathData() {
     <CurriculumPathClient
       modules={modules}
       initialLevel={initialLevel}
+      lockedNoticeLevel={lockedNoticeLevel}
       initialHrOverlays={initialHrOverlays}
     />
   );
 }
 
-export default function PathPage() {
+export default function PathPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ locked?: string; level?: string }>;
+}) {
   return (
     <>
       <PageHeader
@@ -154,7 +173,7 @@ export default function PathPage() {
       />
 
       <Suspense fallback={<PathLoadingSkeleton />}>
-        <CurriculumPathData />
+        <CurriculumPathData searchParamsPromise={searchParams} />
       </Suspense>
     </>
   );

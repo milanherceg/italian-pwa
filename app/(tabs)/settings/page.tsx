@@ -4,6 +4,7 @@ import { connection } from "next/server";
 import { SettingsClient } from "@/components/settings/settings-client";
 import { PageHeader } from "@/components/shell/page-header";
 import { Card } from "@/components/ui/card";
+import { loadServerProgressionContext } from "@/lib/progression-server";
 
 export const metadata: Metadata = {
   title: "Settings",
@@ -11,7 +12,8 @@ export const metadata: Metadata = {
 
 async function SettingsDynamicEntry() {
   await connection();
-  return <SettingsClient />;
+  const { countsByLevel } = await loadServerProgressionContext();
+  return <SettingsClient countsByLevel={countsByLevel} />;
 }
 
 export default function SettingsPage() {

@@ -5,73 +5,59 @@ import Link from "next/link";
 import {
   AlertCircle,
   ArrowRight,
-  BarChart3,
-  BookOpen,
-  Check,
-  CheckCircle2,
-  Circle,
-  Clock,
-  Layers,
-  Snowflake,
-  Sparkles,
+  BookCheck,
+  Compass,
 } from "lucide-react";
-import { PwaInstallBanner } from "@/components/pwa/PwaInstallBanner";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import {
-  Card,
-  CardDescription,
-  CardFooter,
-  CardHeader,
-} from "@/components/ui/card";
-import { Progress } from "@/components/ui/progress";
+  AnimatedNumber,
+  AnimatedProgressBar,
+  StaggerContainer,
+  StaggerItem,
+  TactilePress,
+} from "@/components/motion/MotionPrimitives";
 import { useSettings } from "@/components/providers/SettingsProvider";
-import { computeKnownLemmaSet } from "@/lib/analytics";
+import { PwaInstallBanner } from "@/components/pwa/PwaInstallBanner";
+import {
+  DailyActionsSlider,
+  type DailyStoryCardData,
+} from "@/components/today/DailyActionsSlider";
+import { DailyGoalHeaderCard } from "@/components/today/DailyGoalHeaderCard";
+import { DailyPhrasesSlider } from "@/components/today/DailyPhrasesSlider";
+import {
+  HeroLessonCard,
+  type HeroLessonData,
+} from "@/components/today/HeroLessonCard";
+import { Card } from "@/components/ui/card";
+import { computeKnownLemmaSet, isMatureSrsCard } from "@/lib/analytics";
+import { extractPinUsername } from "@/lib/auth/pin-auth";
 import {
   getCurrentLocalWeekSlots,
   getLocalDateString,
   type WeekDaySlot,
 } from "@/lib/date";
-import { useTranslation } from "@/lib/i18n/useTranslation";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 import type { CefrLevel } from "@/lib/types";
-import { cn } from "@/lib/utils";
 
 interface TodayDashboardClientProps {
   geminiReady: boolean;
 }
 
-interface NextLessonSummary {
-  id: string;
-  title: string;
-  objective: string;
-  cefrLevel: string;
-  estimatedMinutes: number;
-}
-
-interface ContinueStorySummary {
-  id: string;
-  title: string;
-  topicTag: string;
-  cefrLevel: CefrLevel;
-  wordCount: number;
-  isInProgress: boolean;
-}
-
 interface DashboardState {
   loading: boolean;
   error: string | null;
+  username: string | null;
   minutesToday: number;
-  lessonsToday: number;
   reviewsToday: number;
-  wordsReadToday: number;
   dueReviewsCount: number;
   knownLemmasCount: number;
+  masteredSrsCount: number;
   weekSlots: WeekDaySlot[];
   activeDates: Set<string>;
-  nextLesson: NextLessonSummary | null;
-  continueStory: ContinueStorySummary | null;
+  nextLesson: HeroLessonData | null;
+  chapterCompleted: number;
+  chapterTotal: number;
+  continueStory: DailyStoryCardData | null;
 }
 
 const LEVEL_RANK: Record<CefrLevel, number> = {
@@ -82,25 +68,26 @@ const LEVEL_RANK: Record<CefrLevel, number> = {
 };
 
 export function TodayDashboardClient({
-  geminiReady,
+  geminiReady: _geminiReady,
 }: TodayDashboardClientProps) {
   const supabaseReady = isSupabaseConfigured();
-  const { settings, hydrated } = useSettings();
-  const { t } = useTranslation();
-  const showWinter = hydrated && settings.winterAtmosphere;
+  const { settings } = useSettings();
+  const activeLevel = settings.activeCefrLevel;
 
   const [state, setState] = React.useState<DashboardState>({
     loading: supabaseReady,
     error: null,
+    username: null,
     minutesToday: 0,
-    lessonsToday: 0,
     reviewsToday: 0,
-    wordsReadToday: 0,
     dueReviewsCount: 0,
     knownLemmasCount: 0,
-    weekSlots: [],
+    masteredSrsCount: 0,
+    weekSlots: getCurrentLocalWeekSlots(new Date()),
     activeDates: new Set<string>(),
     nextLesson: null,
+    chapterCompleted: 0,
+    chapterTotal: 0,
     continueStory: null,
   });
 
@@ -109,6 +96,7 @@ export function TodayDashboardClient({
       await Promise.resolve();
       setState((prev) => ({
         ...prev,
+        loading: false,
         weekSlots: getCurrentLocalWeekSlots(new Date()),
       }));
       return;
@@ -140,6 +128,7 @@ export function TodayDashboardClient({
         storyProgRes,
         knownWordsRes,
         srsCardsRes,
+        userRes,
       ] = await Promise.all([
         supabase
           .from("daily_activity")
@@ -154,7 +143,9 @@ export function TodayDashboardClient({
           .lte("due", nowIso),
         supabase
           .from("lessons")
-          .select("id, cefr_level, order_index, title, objective, estimated_minutes")
+          .select(
+            "id, module_id, cefr_level, order_index, title, objective, estimated_minutes"
+          )
           .order("cefr_level", { ascending: true })
           .order("order_index", { ascending: true }),
         supabase.from("lesson_progress").select("lesson_id, status"),
@@ -169,7 +160,10 @@ export function TodayDashboardClient({
         supabase.from("known_words").select("lemma"),
         supabase
           .from("srs_cards")
-          .select("id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review"),
+          .select(
+            "id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review"
+          ),
+        supabase.auth.getUser(),
       ]);
 
       if (activityRes.error) throw new Error(activityRes.error.message);
@@ -179,9 +173,7 @@ export function TodayDashboardClient({
 
       const activeDates = new Set<string>();
       let minutesToday = 0;
-      let lessonsToday = 0;
       let reviewsToday = 0;
-      let wordsReadToday = 0;
 
       for (const row of activityRes.data ?? []) {
         const hasActivity =
@@ -196,9 +188,7 @@ export function TodayDashboardClient({
 
         if (row.activity_date === todayStr) {
           minutesToday = row.minutes_studied;
-          lessonsToday = row.lessons_completed;
           reviewsToday = row.reviews_completed;
-          wordsReadToday = row.words_read;
         }
       }
 
@@ -209,10 +199,24 @@ export function TodayDashboardClient({
       );
 
       const lessons = lessonsRes.data ?? [];
+      const activeLevelLessons = lessons.filter(
+        (l) => l.cefr_level === activeLevel
+      );
       const candidateLesson =
+        activeLevelLessons.find((l) => !completedLessonIds.has(l.id)) ??
         lessons.find((l) => !completedLessonIds.has(l.id)) ??
+        activeLevelLessons[0] ??
         lessons[0] ??
         null;
+
+      const targetLevel = candidateLesson?.cefr_level ?? activeLevel;
+      const targetLevelLessons = lessons.filter(
+        (l) => l.cefr_level === targetLevel
+      );
+      const chapterCompleted = targetLevelLessons.filter((l) =>
+        completedLessonIds.has(l.id)
+      ).length;
+      const chapterTotal = targetLevelLessons.length;
 
       const storiesSorted = [...(storiesRes.data ?? [])].sort(
         (a, b) =>
@@ -226,20 +230,23 @@ export function TodayDashboardClient({
         (sp) => sp.status === "in_progress" && storiesById.has(sp.story_id)
       );
 
-      let continueStory: ContinueStorySummary | null = null;
+      let continueStory: DailyStoryCardData | null = null;
       if (recentInProgressProg) {
         const s = storiesById.get(recentInProgressProg.story_id)!;
         continueStory = {
           id: s.id,
           title: s.title,
-          topicTag: s.topic_tag,
           cefrLevel: s.cefr_level,
           wordCount: s.word_count,
           isInProgress: true,
         };
       } else {
         const touchedSet = new Set(storyProgressRows.map((sp) => sp.story_id));
+        const unreadForLevel = storiesSorted.find(
+          (s) => s.cefr_level === activeLevel && !touchedSet.has(s.id)
+        );
         const firstUnread =
+          unreadForLevel ??
           storiesSorted.find((s) => !touchedSet.has(s.id)) ??
           storiesSorted[0] ??
           null;
@@ -247,7 +254,6 @@ export function TodayDashboardClient({
           continueStory = {
             id: firstUnread.id,
             title: firstUnread.title,
-            topicTag: firstUnread.topic_tag,
             cefrLevel: firstUnread.cefr_level,
             wordCount: firstUnread.word_count,
             isInProgress: false,
@@ -255,31 +261,41 @@ export function TodayDashboardClient({
         }
       }
 
+      const srsCards = srsCardsRes.data ?? [];
       const knownLemmasCount = computeKnownLemmaSet(
         knownWordsRes.data ?? [],
-        srsCardsRes.data ?? []
+        srsCards
       ).size;
+      const masteredSrsCount = srsCards.filter((c) =>
+        isMatureSrsCard(c)
+      ).length;
+
+      const username = extractPinUsername(userRes.data.user?.email ?? null);
 
       setState({
         loading: false,
         error: null,
+        username,
         minutesToday,
-        lessonsToday,
         reviewsToday,
-        wordsReadToday,
         dueReviewsCount: dueRes.count ?? 0,
         knownLemmasCount,
+        masteredSrsCount,
         weekSlots,
         activeDates,
         nextLesson: candidateLesson
           ? {
               id: candidateLesson.id,
+              moduleId: candidateLesson.module_id,
               title: candidateLesson.title,
               objective: candidateLesson.objective,
               cefrLevel: candidateLesson.cefr_level,
               estimatedMinutes: candidateLesson.estimated_minutes,
+              orderIndex: candidateLesson.order_index,
             }
           : null,
+        chapterCompleted,
+        chapterTotal,
         continueStory,
       });
     } catch (err) {
@@ -293,7 +309,7 @@ export function TodayDashboardClient({
             : "Učitavanje današnjeg napretka nije uspjelo.",
       }));
     }
-  }, [supabaseReady]);
+  }, [supabaseReady, activeLevel]);
 
   React.useEffect(() => {
     void fetchFreshDashboard();
@@ -311,27 +327,13 @@ export function TodayDashboardClient({
     };
   }, [fetchFreshDashboard]);
 
-  const dailyGoalMinutes = settings.dailyGoalMinutes;
-  const progressPercent = Math.min(
-    100,
-    Math.round((state.minutesToday / dailyGoalMinutes) * 100)
-  );
-  const activeDaysThisWeek = state.weekSlots.filter((s) =>
-    state.activeDates.has(s.dateStr)
-  ).length;
-
-  const localizedNextLesson = state.nextLesson;
-
-  const lessonHref = localizedNextLesson
-    ? `/lesson/${encodeURIComponent(localizedNextLesson.id)}`
-    : "/path";
-  const reviewHref = state.dueReviewsCount > 0 ? "/review/session" : "/review";
-  const readerHref = state.continueStory
-    ? `/reader/${encodeURIComponent(state.continueStory.id)}`
-    : "/reader";
+  const chapterPercent =
+    state.chapterTotal > 0
+      ? Math.round((state.chapterCompleted / state.chapterTotal) * 100)
+      : 0;
 
   return (
-    <div className="flex flex-col gap-5">
+    <StaggerContainer className="flex flex-col gap-6">
       {state.error && (
         <Card
           role="alert"
@@ -346,341 +348,121 @@ export function TodayDashboardClient({
 
       <PwaInstallBanner />
 
-      {/* 12-Column Desktop Bento Grid */}
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:gap-5">
-        {/* Top Row Left: 7-col Hero Next Lesson & Daily Focus */}
-        <Card
-          className={cn(
-            "relative justify-between overflow-hidden border-primary/20 bg-gradient-to-br from-card via-card to-accent/50 p-5 sm:p-6 lg:col-span-7",
-            showWinter &&
-              "ring-1 ring-amber-500/20 shadow-[0_6px_28px_rgba(212,175,55,0.08)] dark:ring-amber-300/15 dark:shadow-[0_6px_28px_rgba(251,191,36,0.05)]"
-          )}
+      {/* 1. Greeting & Interactive Daily Goal Ring Header Card */}
+      <StaggerItem>
+        <DailyGoalHeaderCard
+          minutesToday={state.minutesToday}
+          dailyGoalMinutes={settings.dailyGoalMinutes}
+          weekSlots={state.weekSlots}
+          activeDates={state.activeDates}
+          username={state.username}
+        />
+      </StaggerItem>
+
+      {/* 2. Hero Card — Nastavi svoju priču */}
+      <StaggerItem>
+        <HeroLessonCard
+          lesson={state.nextLesson}
+          chapterCompleted={state.chapterCompleted}
+          chapterTotal={state.chapterTotal}
+          activeLevel={activeLevel}
+        />
+      </StaggerItem>
+
+      {/* 3. Horizontal Swipeable Slider — Brzi zadaci za danas */}
+      <StaggerItem>
+        <DailyActionsSlider
+          dueReviewsCount={state.dueReviewsCount}
+          reviewsToday={state.reviewsToday}
+          continueStory={state.continueStory}
+          activeLevel={activeLevel}
+          levelCompleted={state.chapterCompleted}
+          levelTotal={state.chapterTotal}
+        />
+      </StaggerItem>
+
+      {/* 4. Interactive Phrase Deck Slider — Talijanski izrazi dana */}
+      <StaggerItem>
+        <DailyPhrasesSlider activeLevel={activeLevel} />
+      </StaggerItem>
+
+      {/* 5. Compact Learning Snapshot Footer Row (2-column grid on mobile) */}
+      <StaggerItem>
+        <section
+          aria-label="Sažetak napretka"
+          className="grid grid-cols-2 gap-3.5 sm:gap-4"
         >
-          <div className="flex flex-col gap-4">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="inline-flex min-w-0 items-center gap-2">
-                <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <Sparkles aria-hidden="true" className="size-4" />
-                </span>
-                <span className="truncate text-xs font-semibold uppercase tracking-[0.1em] text-primary">
-                  {t.today.nextLesson} · {localizedNextLesson?.id ?? t.nav.path}
-                </span>
-              </div>
-              <div className="flex flex-wrap items-center gap-1.5">
-                {showWinter && (
-                  <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/25 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-800 dark:border-amber-300/25 dark:bg-amber-300/10 dark:text-amber-200">
-                    <Snowflake aria-hidden="true" className="size-3" />
-                    {t.today.winterBadge}
-                  </span>
-                )}
-                {localizedNextLesson && (
-                  <Badge variant="accent">CEFR {localizedNextLesson.cefrLevel}</Badge>
-                )}
-                <Badge variant="outline" className="gap-1">
-                  <Clock aria-hidden="true" className="size-3" />
-                  {localizedNextLesson?.estimatedMinutes ?? 15} {t.common.min}
-                </Badge>
-              </div>
-            </div>
-
-            <div>
-              <h2 className="font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-[1.75rem]">
-                {state.loading
-                  ? t.common.loading
-                  : localizedNextLesson?.title ?? t.today.allCaughtUpLessons}
-              </h2>
-              <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-muted-foreground">
-                {localizedNextLesson?.objective ??
-                  t.headers.today.description}
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-6 flex flex-col gap-4 border-t border-border/70 pt-4">
-            <div className="flex flex-col gap-2">
-              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs">
-                <span className="font-medium text-foreground">
-                  {t.today.dailyGoal} · {state.minutesToday}/{dailyGoalMinutes} {t.common.min}
-                </span>
-                <span className="font-mono text-muted-foreground">
-                  {state.lessonsToday} {t.today.todayLessons} · {state.wordsReadToday} {t.today.todayWords}
-                </span>
-              </div>
-              <Progress
-                value={progressPercent}
-                label={t.today.dailyGoal}
-              />
-            </div>
-
-            <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
-              <Link
-                href={lessonHref}
-                prefetch={false}
-                className="w-full sm:w-auto"
-              >
-                <Button size="lg" className="w-full justify-between gap-4 sm:w-auto">
-                  <span>
-                    {localizedNextLesson
-                      ? `${t.today.startLesson} · ${localizedNextLesson.id}`
-                      : t.nav.path}
-                  </span>
-                  <ArrowRight aria-hidden="true" />
-                </Button>
-              </Link>
-              <Link href="/path" prefetch={false} className="w-full sm:w-auto">
-                <Button variant="outline" size="lg" className="w-full sm:w-auto">
-                  {t.nav.path}
-                </Button>
-              </Link>
-            </div>
-          </div>
-        </Card>
-
-        {/* Top Row Right: 5-col Due Reviews Card */}
-        <Card className="justify-between p-6 hover:border-primary/30 lg:col-span-5">
-          <CardHeader className="gap-3">
-            <div className="flex items-center justify-between gap-2">
-              <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-                <Layers aria-hidden="true" className="size-4 text-primary" />
-                Ponavljanje s razmakom
-              </span>
-              <Badge
-                variant={state.dueReviewsCount > 0 ? "default" : "secondary"}
-              >
-                FSRS v6
-              </Badge>
-            </div>
-
-            <div className="flex items-baseline gap-3 pt-1">
-              <span className="font-serif text-5xl font-semibold tabular-nums tracking-tight text-foreground">
-                {state.loading ? "–" : state.dueReviewsCount}
-              </span>
-              <span className="text-sm font-medium text-muted-foreground">
-                {state.dueReviewsCount === 1 ? "kartica za ponavljanje" : "kartica za ponavljanje"}
-              </span>
-            </div>
-
-            <CardDescription>
-              {state.loading
-                ? "Provjera FSRS reda čekanja..."
-                : state.dueReviewsCount > 0
-                  ? "90% ciljana zapamćenost. Kartice označene s Ponovno ostaju u sesiji."
-                  : state.reviewsToday > 0
-                    ? `Sve je ponovljeno — danas obrađeno ${state.reviewsToday} kartica.`
-                    : "Spremi riječi iz priča ili kartice iz lekcija za svoj špil."}
-            </CardDescription>
-          </CardHeader>
-
-          <CardFooter className="mt-4 flex flex-col gap-2.5 pt-4">
-            <Link href={reviewHref} prefetch={false} className="w-full">
-              <Button
-                size="lg"
-                variant={state.dueReviewsCount > 0 ? "default" : "outline"}
-                className="w-full justify-between"
-              >
-                <span>
-                  {state.dueReviewsCount > 0
-                    ? `${t.today.reviewNow} (${state.dueReviewsCount})`
-                    : t.today.openReviewHub}
-                </span>
-                <ArrowRight aria-hidden="true" />
-              </Button>
-            </Link>
-          </CardFooter>
-        </Card>
-
-        {/* Second Row: 3-col Bento (4 + 4 + 4 on lg:) */}
-        {/* 1. Continue Reading */}
-        <Link
-          href={readerHref}
-          prefetch={false}
-          className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:col-span-4"
-        >
-          <Card className="h-full justify-between p-5 hover:-translate-y-0.5 hover:border-primary/35 hover:shadow-md">
-            <div className="flex flex-col gap-3">
+          <TactilePress>
+            <Link
+              href="/progress"
+              prefetch={false}
+              className="flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/80 p-4 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+            >
               <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-                  <BookOpen aria-hidden="true" className="size-3.5 text-primary" />
-                  {state.continueStory?.isInProgress
-                    ? t.today.continueReading
-                    : t.headers.reader.title}
+                <span className="flex size-9 items-center justify-center rounded-2xl bg-emerald-500/12 text-emerald-700 dark:text-emerald-300">
+                  <BookCheck aria-hidden="true" className="size-4" />
                 </span>
-                <Badge
-                  variant={state.continueStory?.isInProgress ? "accent" : "secondary"}
-                >
-                  {state.continueStory
-                    ? `CEFR ${state.continueStory.cefrLevel}`
-                    : "Zbirka"}
-                </Badge>
+                <ArrowRight
+                  aria-hidden="true"
+                  className="size-4 text-muted-foreground"
+                />
               </div>
 
               <div>
-                <h3
-                  lang="it"
-                  className="font-serif text-xl font-semibold leading-snug text-foreground transition-colors group-hover:text-primary"
-                >
-                  {state.continueStory
-                    ? state.continueStory.title
-                    : "Istraži talijanske priče"}
-                </h3>
-                <p className="mt-1 text-xs text-muted-foreground">
-                  {state.continueStory
-                    ? `${state.continueStory.topicTag} · ${state.continueStory.wordCount} ${t.common.words}`
-                    : "Dodirni riječi za prijevod, zvuk i spremanje u SRS."}
+                <p className="text-xs font-medium text-muted-foreground">
+                  Poznate riječi & SRS
+                </p>
+                <div className="mt-1 flex items-baseline gap-1.5">
+                  <AnimatedNumber
+                    value={state.knownLemmasCount}
+                    className="text-2xl font-bold text-foreground"
+                  />
+                  <span className="text-xs text-muted-foreground">riječi</span>
+                </div>
+                <p className="mt-1 text-[11px] text-emerald-700 dark:text-emerald-300">
+                  {state.masteredSrsCount} trajno usvojeno
                 </p>
               </div>
-            </div>
+            </Link>
+          </TactilePress>
 
-            <div className="mt-4 flex items-center justify-between border-t border-border/60 pt-3 text-xs font-medium text-primary">
-              <span>
-                {state.continueStory?.isInProgress
-                  ? t.today.continueStory
-                  : t.today.readStory}
-              </span>
-              <ArrowRight
-                aria-hidden="true"
-                className="size-4 transition-transform group-hover:translate-x-0.5"
-              />
-            </div>
-          </Card>
-        </Link>
-
-        {/* 2. This Week Consistency Strip */}
-        <Card className="h-full justify-between p-5 lg:col-span-4">
-          <div className="flex items-center justify-between gap-2">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-              {t.today.thisWeek}
-            </span>
-            <Badge variant="secondary">
-              {activeDaysThisWeek}/7 {activeDaysThisWeek === 1 ? t.today.activeDaySingular : t.today.activeDayPlural}
-            </Badge>
-          </div>
-
-          <div className="grid grid-cols-7 gap-1 py-2 sm:gap-1.5">
-            {state.weekSlots.map((slot) => {
-              const isActive = state.activeDates.has(slot.dateStr);
-
-              return (
-                <div
-                  key={slot.dateStr}
-                  className="flex flex-col items-center gap-1.5"
-                >
-                  <span
-                    className={cn(
-                      "text-[11px] font-medium",
-                      slot.isToday
-                        ? "font-semibold text-primary"
-                        : "text-muted-foreground"
-                    )}
-                  >
-                    {slot.shortLabel}
-                  </span>
-                  <div
-                    aria-label={`${slot.dayName} (${slot.dateStr}): ${
-                      isActive ? "Aktivan dan učenja" : "Nema zabilježene aktivnosti"
-                    }`}
-                    className={cn(
-                      "flex size-8 items-center justify-center rounded-full text-xs transition-colors sm:size-9",
-                      isActive
-                        ? "bg-primary font-semibold text-primary-foreground shadow-xs"
-                        : slot.isToday
-                          ? "border-2 border-primary/55 bg-accent/50 font-semibold text-primary"
-                          : "border border-border bg-secondary/45 text-muted-foreground"
-                    )}
-                  >
-                    {isActive ? (
-                      <Check aria-hidden="true" className="size-4 stroke-[2.5]" />
-                    ) : (
-                      <span
-                        aria-hidden="true"
-                        className={cn(
-                          "size-1.5 rounded-full",
-                          slot.isToday ? "bg-primary/65" : "bg-border"
-                        )}
-                      />
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-
-          <p className="border-t border-border/60 pt-3 text-xs text-muted-foreground">
-            Danas: {state.minutesToday} / {dailyGoalMinutes} min · Redovito
-            vježbanje gradi dugoročnu FSRS stabilnost.
-          </p>
-        </Card>
-
-        {/* 3. Vocabulary & Focus Snapshot */}
-        <Link
-          href="/progress"
-          prefetch={false}
-          className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:col-span-4"
-        >
-          <Card className="h-full justify-between p-5 hover:-translate-y-0.5 hover:border-primary/35 hover:shadow-md">
-            <div className="flex flex-col gap-3">
+          <TactilePress>
+            <Link
+              href="/path"
+              prefetch={false}
+              className="flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/80 p-4 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+            >
               <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-                  <BarChart3 aria-hidden="true" className="size-3.5 text-primary" />
-                  Vokabular i fokus
+                <span className="flex size-9 items-center justify-center rounded-2xl bg-amber-500/12 text-amber-700 dark:text-amber-300">
+                  <Compass aria-hidden="true" className="size-4" />
                 </span>
-                <Badge variant="outline">Analitika</Badge>
+                <ArrowRight
+                  aria-hidden="true"
+                  className="size-4 text-muted-foreground"
+                />
               </div>
 
-              <div className="flex items-baseline gap-2.5">
-                <span className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground">
-                  {state.loading
-                    ? "–"
-                    : state.knownLemmasCount.toLocaleString("hr-HR")}
-                </span>
-                <span className="text-xs text-muted-foreground">
-                  poznatih riječi
-                </span>
+              <div className="space-y-2">
+                <div>
+                  <p className="text-xs font-medium text-muted-foreground">
+                    Sljedeći cilj na stazi
+                  </p>
+                  <p className="mt-1 text-lg font-bold text-foreground tabular-nums">
+                    {state.chapterCompleted}/{state.chapterTotal || 1}{" "}
+                    <span className="text-xs font-normal text-muted-foreground">
+                      ({activeLevel})
+                    </span>
+                  </p>
+                </div>
+                <AnimatedProgressBar
+                  percent={chapterPercent}
+                  heightClassName="h-1.5"
+                />
               </div>
-
-              <p className="text-xs leading-relaxed text-muted-foreground">
-                Danas: {state.reviewsToday} ponavljanja · {state.wordsReadToday} pročitanih
-                riječi · {state.minutesToday} min učenja.
-              </p>
-            </div>
-
-            <div className="mt-4 flex items-center justify-between border-t border-border/60 pt-3 text-xs font-medium text-primary">
-              <span>Vidi CEFR profil i aktivnost</span>
-              <ArrowRight
-                aria-hidden="true"
-                className="size-4 transition-transform group-hover:translate-x-0.5"
-              />
-            </div>
-          </Card>
-        </Link>
-      </div>
-
-      {/* Subtle Environment Status Strip */}
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/60 bg-secondary/40 px-4 py-2.5 text-xs text-muted-foreground">
-        <span className="font-medium text-foreground/80">Sinkronizacija</span>
-        <div className="flex flex-wrap items-center gap-4">
-          <span className="inline-flex items-center gap-1.5">
-            {geminiReady ? (
-              <CheckCircle2 aria-hidden="true" className="size-3.5 text-primary" />
-            ) : (
-              <Circle aria-hidden="true" className="size-3.5" />
-            )}
-            <span>
-              Gemini AI: {geminiReady ? "Aktivan" : "Čeka ključ"}
-            </span>
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            {supabaseReady ? (
-              <CheckCircle2 aria-hidden="true" className="size-3.5 text-primary" />
-            ) : (
-              <Circle aria-hidden="true" className="size-3.5" />
-            )}
-            <span>
-              Supabase: {supabaseReady ? "Povezan" : "Čeka ključeve"}
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
+            </Link>
+          </TactilePress>
+        </section>
+      </StaggerItem>
+    </StaggerContainer>
   );
 }

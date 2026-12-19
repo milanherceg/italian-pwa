@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
 import { QuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
 import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
 import "./globals.css";
@@ -50,7 +51,7 @@ export const viewport: Viewport = {
   viewportFit: "cover",
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#FAF9F6" },
-    { media: "(prefers-color-scheme: dark)", color: "#121211" },
+    { media: "(prefers-color-scheme: dark)", color: "#0B1210" },
   ],
 };
 
@@ -73,8 +74,9 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: COLOR_SCHEME_INIT_SCRIPT }}
         />
       </head>
-      <body className="min-h-dvh overflow-x-clip bg-background text-foreground selection:bg-accent selection:text-accent-foreground">
+      <body className="min-h-dvh overflow-x-clip bg-transparent text-foreground selection:bg-accent selection:text-accent-foreground">
         <SettingsProvider>
+          <AmbientBackground />
           <WinterAtmosphere />
           {children}
           <QuickLookupModal />

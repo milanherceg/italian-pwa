@@ -6,13 +6,19 @@
   color-scheme: light dark;
   --radius: 0.875rem;
 
-  /* Warm editorial light & deep charcoal dark tokens via light-dark() */
-  --background: light-dark(#faf9f6, #121211);
+  /* Warm alabaster light & deep forest-obsidian dark tokens via light-dark() */
+  --background: light-dark(#faf9f6, #0b1210);
   --foreground: light-dark(#1c1f1d, #f3f2ee);
-  --card: light-dark(#ffffff, #1c1b1a);
+  --card: light-dark(#ffffff, #121d19);
   --card-foreground: light-dark(#1c1f1d, #f3f2ee);
-  --popover: light-dark(#ffffff, #1c1b1a);
+  --popover: light-dark(#ffffff, #121d19);
   --popover-foreground: light-dark(#1c1f1d, #f3f2ee);
+
+  /* Ambient mesh palette */
+  --ambient-emerald: light-dark(rgba(27, 67, 50, 0.08), rgba(16, 185, 129, 0.12));
+  --ambient-amber: light-dark(rgba(217, 119, 6, 0.06), rgba(217, 169, 56, 0.09));
+  --ambient-sand: light-dark(rgba(212, 163, 115, 0.08), rgba(20, 184, 166, 0.1));
+  --ambient-dot: light-dark(rgba(27, 67, 50, 0.08), rgba(255, 255, 255, 0.05));
 
   /* Deep forest green (light) -> sage-emerald (dark) */
   --primary: light-dark(#1b4332, #40916c);
@@ -186,4 +192,97 @@ summary::-webkit-details-marker {
     animation: none;
     display: none;
   }
+  .ambient-orb-a,
+  .ambient-orb-b,
+  .ambient-orb-c {
+    animation: none !important;
+  }
+}
+
+@keyframes ambient-drift-a {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(3%, 4%, 0) scale(1.06);
+  }
+}
+
+@keyframes ambient-drift-b {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(-4%, 3%, 0) scale(1.05);
+  }
+}
+
+@keyframes ambient-drift-c {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(2%, -3%, 0) scale(1.07);
+  }
+}
+
+.ambient-orb-a {
+  will-change: transform;
+  animation: ambient-drift-a 24s ease-in-out infinite alternate;
+}
+
+.ambient-orb-b {
+  will-change: transform;
+  animation: ambient-drift-b 28s ease-in-out infinite alternate;
+}
+
+.ambient-orb-c {
+  will-change: transform;
+  animation: ambient-drift-c 32s ease-in-out infinite alternate;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Accessible custom range slider for Daily Goal */
+.goal-range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+.goal-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--primary);
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.goal-range-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+.goal-range-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--primary);
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  transition: transform 0.15s ease;
 }

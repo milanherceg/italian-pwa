@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   APP_TABS,
   useDueReviewsCount,
@@ -15,6 +16,7 @@ function isFocusedStudyRoute(pathname: string): boolean {
     pathname.startsWith("/exam/") ||
     pathname.startsWith("/review/session") ||
     pathname.startsWith("/review/verbs") ||
+    pathname === "/login" ||
     /^\/reader\/[^/]+/.test(pathname)
   );
 }
@@ -23,6 +25,7 @@ export function BottomNav() {
   const pathname = usePathname();
   const dueCount = useDueReviewsCount();
   const { t } = useTranslation();
+  const shouldReduceMotion = useReducedMotion();
 
   if (isFocusedStudyRoute(pathname)) {
     return null;
@@ -30,11 +33,9 @@ export function BottomNav() {
 
   return (
     <div
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-black/5 bg-white/85 shadow-[0_-8px_30px_rgba(28,31,29,0.06)] backdrop-blur-xl backdrop-saturate-150 lg:hidden dark:border-white/10 dark:bg-zinc-950/85 dark:shadow-[0_-8px_30px_rgba(0,0,0,0.35)]"
+      className="fixed inset-x-3 z-40 rounded-3xl border border-black/[0.07] bg-white/85 shadow-[0_12px_36px_rgba(11,18,16,0.12)] backdrop-blur-xl backdrop-saturate-150 md:hidden dark:border-white/[0.1] dark:bg-[#121D19]/85 dark:shadow-[0_12px_36px_rgba(0,0,0,0.45)]"
       style={{
-        paddingBottom: "env(safe-area-inset-bottom, 0px)",
-        paddingLeft: "env(safe-area-inset-left, 0px)",
-        paddingRight: "env(safe-area-inset-right, 0px)",
+        bottom: "max(0.75rem, env(safe-area-inset-bottom, 0px))",
       }}
     >
       <nav
@@ -54,35 +55,46 @@ export function BottomNav() {
               prefetch={false}
               aria-current={isActive ? "page" : undefined}
               className={cn(
-                "group relative flex min-h-11 min-w-11 flex-col items-center justify-center gap-1 rounded-xl px-1 text-[11px] leading-none transition-all duration-150 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset",
+                "group relative flex min-h-11 min-w-11 flex-col items-center justify-center gap-1 rounded-2xl px-1 text-[11px] leading-none transition-colors duration-150 active:scale-[0.96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset",
                 isActive
                   ? "font-semibold text-primary"
                   : "font-medium text-muted-foreground hover:text-foreground"
               )}
             >
-              <span
-                className={cn(
-                  "relative flex h-7 w-12 items-center justify-center rounded-full transition-colors duration-150",
-                  isActive
-                    ? "bg-accent text-primary shadow-[inset_0_0_0_1px_rgba(27,67,50,0.12)] dark:shadow-[inset_0_0_0_1px_rgba(64,145,108,0.25)]"
-                    : "group-hover:bg-secondary/70"
-                )}
-              >
+              <span className="relative flex h-8 w-12 items-center justify-center rounded-full">
+                {isActive &&
+                  (shouldReduceMotion ? (
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-0 rounded-full bg-primary/14 ring-1 ring-primary/20 dark:bg-primary/20 dark:ring-primary/30"
+                    />
+                  ) : (
+                    <motion.span
+                      layoutId="bottom-nav-active-pill"
+                      aria-hidden="true"
+                      transition={{
+                        type: "spring",
+                        stiffness: 420,
+                        damping: 32,
+                      }}
+                      className="absolute inset-0 rounded-full bg-primary/14 ring-1 ring-primary/20 dark:bg-primary/20 dark:ring-primary/30"
+                    />
+                  ))}
                 <Icon
                   aria-hidden="true"
-                  className="size-[19px]"
+                  className="relative z-10 size-[19px]"
                   strokeWidth={isActive ? 2.25 : 1.85}
                 />
                 {showDueBadge && (
                   <span
                     aria-label={`${dueCount} ${t.nav.dueSuffix}`}
-                    className="absolute -right-0.5 -top-0.5 flex min-w-4 items-center justify-center rounded-full bg-primary px-1 py-0.5 font-mono text-[9px] font-bold leading-none text-primary-foreground"
+                    className="absolute -right-0.5 -top-0.5 z-20 flex min-w-4 items-center justify-center rounded-full bg-primary px-1 py-0.5 font-mono text-[9px] font-bold leading-none text-primary-foreground shadow-sm"
                   >
                     {dueCount > 99 ? "99+" : dueCount}
                   </span>
                 )}
               </span>
-              <span className="max-w-full truncate">{label}</span>
+              <span className="relative z-10 max-w-full truncate">{label}</span>
             </Link>
           );
         })}

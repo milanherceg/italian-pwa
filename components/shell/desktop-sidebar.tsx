@@ -3,6 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
+import { motion, useReducedMotion } from "framer-motion";
 import { LogOut, Search, Settings, Snowflake } from "lucide-react";
 import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
 import { useSettings } from "@/components/providers/SettingsProvider";
@@ -22,6 +23,7 @@ export function DesktopSidebar() {
   const dueCount = useDueReviewsCount();
   const { t } = useTranslation();
   const { settings, hydrated } = useSettings();
+  const shouldReduceMotion = useReducedMotion();
   const showWinter = hydrated && settings.winterAtmosphere;
   const [signingOut, setSigningOut] = React.useState(false);
 
@@ -40,7 +42,7 @@ export function DesktopSidebar() {
   return (
     <aside
       aria-label={t.nav.workspaceNav}
-      className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col justify-between border-r border-border/80 bg-card/85 backdrop-blur-xl lg:flex"
+      className="sticky top-0 hidden h-dvh shrink-0 flex-col justify-between border-r border-black/[0.06] bg-white/75 backdrop-blur-xl md:flex md:w-20 lg:w-64 dark:border-white/[0.08] dark:bg-[#121D19]/75"
     >
       {showWinter && (
         <div
@@ -111,21 +113,39 @@ export function DesktopSidebar() {
                 title={label}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "group relative flex min-h-11 items-center gap-3 rounded-xl px-3 py-2 text-sm transition-all duration-150 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:justify-center lg:justify-start",
+                  "group relative flex min-h-11 items-center gap-3 rounded-xl px-3 py-2 text-sm transition-colors duration-150 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:justify-center lg:justify-start",
                   isActive
-                    ? "bg-accent font-semibold text-primary shadow-[inset_0_0_0_1px_rgba(27,67,50,0.12)] dark:shadow-[inset_0_0_0_1px_rgba(64,145,108,0.22)]"
+                    ? "font-semibold text-primary"
                     : "font-medium text-muted-foreground hover:bg-secondary/75 hover:text-foreground"
                 )}
               >
+                {isActive &&
+                  (shouldReduceMotion ? (
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-0 rounded-xl bg-accent shadow-[inset_0_0_0_1px_rgba(27,67,50,0.12)] dark:shadow-[inset_0_0_0_1px_rgba(64,145,108,0.22)]"
+                    />
+                  ) : (
+                    <motion.span
+                      layoutId="sidebar-active-pill"
+                      aria-hidden="true"
+                      transition={{
+                        type: "spring",
+                        stiffness: 420,
+                        damping: 32,
+                      }}
+                      className="absolute inset-0 rounded-xl bg-accent shadow-[inset_0_0_0_1px_rgba(27,67,50,0.12)] dark:shadow-[inset_0_0_0_1px_rgba(64,145,108,0.22)]"
+                    />
+                  ))}
                 <Icon
                   aria-hidden="true"
                   className={cn(
-                    "size-[18px] shrink-0 transition-transform duration-150 group-hover:scale-105",
+                    "relative z-10 size-[18px] shrink-0 transition-transform duration-150 group-hover:scale-105",
                     isActive ? "text-primary" : "text-muted-foreground group-hover:text-foreground"
                   )}
                   strokeWidth={isActive ? 2.25 : 1.85}
                 />
-                <span className="hidden flex-1 truncate lg:inline">
+                <span className="relative z-10 hidden flex-1 truncate lg:inline">
                   {label}
                 </span>
 

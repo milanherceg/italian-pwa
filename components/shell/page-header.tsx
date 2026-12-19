@@ -30,11 +30,11 @@ export function PageHeader({
   const resolvedDescription = localized?.description ?? description;
 
   return (
-    <header className="flex flex-col gap-2 border-b border-border/60 pb-4 sm:pb-5">
+    <header className="flex flex-col gap-1.5 pb-1">
       <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-          {resolvedEyebrow}
-        </span>
+        <h1 className="font-serif text-2xl leading-[1.15] font-semibold tracking-tight text-foreground sm:text-[1.875rem]">
+          {resolvedTitle}
+        </h1>
         {(cefrBadge || action) && (
           <div className="flex flex-wrap items-center gap-2">
             {cefrBadge && <Badge variant="accent">CEFR {cefrBadge}</Badge>}
@@ -42,9 +42,6 @@ export function PageHeader({
           </div>
         )}
       </div>
-      <h1 className="font-serif text-[1.75rem] leading-[1.15] font-semibold tracking-tight text-foreground sm:text-[2.125rem]">
-        {resolvedTitle}
-      </h1>
       {resolvedDescription && (
         <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
           {resolvedDescription}

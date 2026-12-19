@@ -1,0 +1,510 @@
+import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
+import type { Lesson } from "@/lib/schemas/lesson";
+
+export type ExerciseType =
+  | "match_pairs"
+  | "word_bank"
+  | "fill_blank"
+  | "listen_select"
+  | "speak_mic"
+  | "dialogue_choice";
+
+export interface MatchPairItem {
+  id: string;
+  italian: string;
+  croatian: string;
+}
+
+export interface MatchPairsExercise {
+  id: string;
+  type: "match_pairs";
+  prompt: string;
+  pairs: MatchPairItem[];
+  whyExplanation?: string;
+}
+
+export interface WordBankExercise {
+  id: string;
+  type: "word_bank";
+  prompt: string;
+  cueCroatian: string;
+  targetItalian: string;
+  acceptableVariants: string[];
+  targetTokens: string[];
+  bankTokens: string[];
+  whyExplanation?: string;
+}
+
+export interface FillBlankExercise {
+  id: string;
+  type: "fill_blank";
+  prompt: string;
+  sentenceWithBlank: string;
+  completedSentence: string;
+  cueCroatian: string;
+  badgeLabel?: string;
+  answer: string;
+  options: string[];
+  whyExplanation?: string;
+}
+
+export interface ListenSelectExercise {
+  id: string;
+  type: "listen_select";
+  prompt: string;
+  audioTextItalian: string;
+  answerCroatian: string;
+  options: string[];
+  whyExplanation?: string;
+}
+
+export interface SpeakMicExercise {
+  id: string;
+  type: "speak_mic";
+  prompt: string;
+  cueCroatian: string;
+  targetItalian: string;
+  acceptableVariants: string[];
+  fallbackTokens: string[];
+  fallbackBankTokens: string[];
+  whyExplanation?: string;
+}
+
+export interface DialogueChoiceExercise {
+  id: string;
+  type: "dialogue_choice";
+  prompt: string;
+  setting: string;
+  contextSpeaker: string;
+  contextItalian: string;
+  contextCroatian: string;
+  replySpeaker: string;
+  correctReplyItalian: string;
+  correctReplyCroatian: string;
+  options: string[];
+  whyExplanation?: string;
+}
+
+export type LessonExercise =
+  | MatchPairsExercise
+  | WordBankExercise
+  | FillBlankExercise
+  | ListenSelectExercise
+  | SpeakMicExercise
+  | DialogueChoiceExercise;
+
+/**
+ * Deterministic PRNG (Mulberry32) seeded by lessonId so exercise ordering
+ * and chip shuffling are stable and reproducible.
+ */
+function hashSeed(input: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < input.length; i++) {
+    h ^= input.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function createRng(seedStr: string): () => number {
+  let a = hashSeed(seedStr) || 1;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function deterministicShuffle<T>(items: readonly T[], rng: () => number): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function tokenizeItalianSentence(sentence: string): string[] {
+  return sentence
+    .replace(/[.,!?;:"«»()]/g, "")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+export function normalizeItalianForCompare(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/['’]/g, " ")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function levenshtein(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+
+  const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let currPrev = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      const val = Math.min(
+        prev[j] + 1,
+        currPrev + 1,
+        prev[j - 1] + cost
+      );
+      prev[j - 1] = currPrev;
+      currPrev = val;
+    }
+    prev[b.length] = currPrev;
+  }
+  return prev[b.length];
+}
+
+export interface SpeechEvalResult {
+  passed: boolean;
+  similarity: number;
+  matchedWords: boolean[];
+  targetWords: string[];
+}
+
+export function evaluateSpokenItalian(
+  transcript: string,
+  targetItalian: string,
+  acceptableVariants: readonly string[] = []
+): SpeechEvalResult {
+  const normTranscript = normalizeItalianForCompare(transcript);
+  const spokenWords = new Set(normTranscript.split(" ").filter(Boolean));
+  const candidates = [targetItalian, ...acceptableVariants].filter(Boolean);
+
+  let bestScore = 0;
+  let bestTarget = targetItalian;
+
+  for (const candidate of candidates) {
+    const normCand = normalizeItalianForCompare(candidate);
+    if (!normCand) continue;
+    if (normTranscript === normCand) {
+      bestScore = 1;
+      bestTarget = candidate;
+      break;
+    }
+
+    const candWords = normCand.split(" ").filter(Boolean);
+    const matchedCount = candWords.filter((w) => spokenWords.has(w)).length;
+    const wordOverlap = candWords.length > 0 ? matchedCount / candWords.length : 0;
+
+    const maxLen = Math.max(normTranscript.length, normCand.length);
+    const levSim =
+      maxLen > 0 ? 1 - levenshtein(normTranscript, normCand) / maxLen : 0;
+
+    const combined = Math.max(wordOverlap, levSim);
+    if (combined > bestScore) {
+      bestScore = combined;
+      bestTarget = candidate;
+    }
+  }
+
+  const targetWords = targetItalian.trim().split(/\s+/).filter(Boolean);
+  const bestNormWords = normalizeItalianForCompare(bestTarget).split(" ");
+  const matchedWords = targetWords.map((word, idx) => {
+    const norm = normalizeItalianForCompare(word);
+    return spokenWords.has(norm) || (bestNormWords[idx] ? spokenWords.has(bestNormWords[idx]) : false);
+  });
+
+  return {
+    passed: bestScore >= 0.78,
+    similarity: Math.round(bestScore * 100),
+    matchedWords,
+    targetWords,
+  };
+}
+
+/**
+ * Interleaves exercises from buckets so no two consecutive exercises share the same `type`.
+ */
+function interleaveWithoutRepeats(
+  buckets: Map<ExerciseType, LessonExercise[]>,
+  targetTotal: number
+): LessonExercise[] {
+  const result: LessonExercise[] = [];
+  let lastType: ExerciseType | null = null;
+
+  const totalAvailable = Array.from(buckets.values()).reduce(
+    (sum, list) => sum + list.length,
+    0
+  );
+  const limit = Math.min(targetTotal, totalAvailable);
+
+  while (result.length < limit) {
+    const candidates = Array.from(buckets.entries())
+      .filter(([, list]) => list.length > 0)
+      .sort((a, b) => b[1].length - a[1].length);
+
+    if (candidates.length === 0) break;
+
+    const nonRepeat = candidates.find(([type]) => type !== lastType);
+    const chosen = nonRepeat ?? candidates[0];
+    const [chosenType, chosenList] = chosen;
+    const item = chosenList.shift();
+    if (item) {
+      result.push(item);
+      lastType = chosenType;
+    }
+  }
+
+  return result;
+}
+
+export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
+  const rng = createRng(lesson.meta.lessonId);
+  const guide = getModuleGrammarGuide(lesson.meta.moduleId, lesson.grammarNote);
+  const fallbackWhy =
+    guide.microRule.title && guide.microRule.formula
+      ? `${guide.microRule.title} (${guide.microRule.formula})`
+      : lesson.grammarNote.conciseRule;
+
+  const rawLesson = lesson as unknown as Record<string, unknown>;
+  const extraMatching = Array.isArray(rawLesson.matchingPairs)
+    ? (rawLesson.matchingPairs as Array<{ italian?: string; croatian?: string }>)
+    : [];
+  const extraSpeaking = Array.isArray(rawLesson.speakingPrompts)
+    ? (rawLesson.speakingPrompts as Array<{
+        cueCroatian?: string;
+        targetItalian?: string;
+        acceptableVariants?: string[];
+        whyExplanation?: string;
+      }>)
+    : [];
+
+  // Pool of distractor Italian words from the lesson for word_bank
+  const vocabTokens = lesson.vocabulary
+    .flatMap((v) => tokenizeItalianSentence(v.italian))
+    .filter((w) => w.length >= 2);
+
+  const buckets = new Map<ExerciseType, LessonExercise[]>([
+    ["fill_blank", []],
+    ["word_bank", []],
+    ["match_pairs", []],
+    ["listen_select", []],
+    ["dialogue_choice", []],
+    ["speak_mic", []],
+  ]);
+
+  // 1. MATCH PAIRS (up to 2 rounds of 5 pairs)
+  const pairSource: MatchPairItem[] =
+    extraMatching.length >= 5
+      ? extraMatching
+          .filter((p) => p.italian && p.croatian)
+          .map((p, idx) => ({
+            id: `mp-ext-${idx}`,
+            italian: String(p.italian),
+            croatian: String(p.croatian),
+          }))
+      : lesson.vocabulary.map((v, idx) => ({
+          id: `mp-voc-${idx}`,
+          italian: v.italian,
+          croatian: v.english,
+        }));
+
+  if (pairSource.length >= 4) {
+    const firstChunk = deterministicShuffle(pairSource, rng).slice(0, 5);
+    buckets.get("match_pairs")!.push({
+      id: `${lesson.meta.lessonId}-match-1`,
+      type: "match_pairs",
+      prompt: "Poveži talijanske izraze s hrvatskim prijevodom",
+      pairs: firstChunk,
+      whyExplanation: guide.quickHook,
+    });
+  }
+
+  // 2. FILL BLANK (from clozeDrills + verbDrills)
+  for (const drill of lesson.clozeDrills.slice(0, 3)) {
+    const uniqueOptions = Array.from(
+      new Set([drill.answer, ...drill.distractors].filter(Boolean))
+    );
+    if (uniqueOptions.length < 2) continue;
+    buckets.get("fill_blank")!.push({
+      id: `${lesson.meta.lessonId}-cloze-${drill.id}`,
+      type: "fill_blank",
+      prompt: "Umetni točnu riječ u rečenicu",
+      sentenceWithBlank: drill.sentenceWithBlank,
+      completedSentence: drill.sentenceWithBlank.replace("___", drill.answer),
+      cueCroatian: drill.englishTranslation,
+      badgeLabel: drill.grammarTag.replace(/_/g, " "),
+      answer: drill.answer,
+      options: deterministicShuffle(uniqueOptions, rng),
+      whyExplanation: drill.whyExplanation || drill.explanationEnglish || fallbackWhy,
+    });
+  }
+
+  for (const vDrill of lesson.verbDrills.slice(0, 2)) {
+    const uniqueOptions = Array.from(
+      new Set([vDrill.conjugatedAnswer, ...vDrill.distractors].filter(Boolean))
+    );
+    if (uniqueOptions.length < 2) continue;
+    buckets.get("fill_blank")!.push({
+      id: `${lesson.meta.lessonId}-verb-${vDrill.id}`,
+      type: "fill_blank",
+      prompt: "Odaberi točan oblik glagola",
+      sentenceWithBlank: vDrill.contextSentenceWithBlank,
+      completedSentence: vDrill.contextSentenceWithBlank.replace(
+        "___",
+        vDrill.conjugatedAnswer
+      ),
+      cueCroatian: vDrill.englishTranslation,
+      badgeLabel: `${vDrill.infinitive} · ${vDrill.person}`,
+      answer: vDrill.conjugatedAnswer,
+      options: deterministicShuffle(uniqueOptions, rng),
+      whyExplanation: vDrill.whyExplanation || vDrill.explanationEnglish || fallbackWhy,
+    });
+  }
+
+  // 3. WORD BANK (from activeRecallDrills + vocabulary examples)
+  const recallItems = lesson.activeRecallDrills ?? [];
+  for (const rc of recallItems.slice(0, 2)) {
+    const tokens = tokenizeItalianSentence(rc.targetItalian);
+    if (tokens.length < 2) continue;
+    const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
+    const distractors = deterministicShuffle(
+      vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
+      rng
+    ).slice(0, 3);
+    buckets.get("word_bank")!.push({
+      id: `${lesson.meta.lessonId}-wb-${rc.id}`,
+      type: "word_bank",
+      prompt: "Složi rečenicu na talijanskom",
+      cueCroatian: rc.englishCue,
+      targetItalian: rc.targetItalian,
+      acceptableVariants: rc.acceptableVariants ?? [],
+      targetTokens: tokens,
+      bankTokens: deterministicShuffle([...tokens, ...distractors], rng),
+      whyExplanation: rc.keyGrammarPoint || fallbackWhy,
+    });
+  }
+
+  // Add one extra word_bank from vocabulary example if needed
+  const vocabEx = lesson.vocabulary.find(
+    (v) => tokenizeItalianSentence(v.exampleItalian).length >= 3
+  );
+  if (vocabEx) {
+    const tokens = tokenizeItalianSentence(vocabEx.exampleItalian);
+    const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
+    const distractors = deterministicShuffle(
+      vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
+      rng
+    ).slice(0, 3);
+    buckets.get("word_bank")!.push({
+      id: `${lesson.meta.lessonId}-wb-voc`,
+      type: "word_bank",
+      prompt: "Složi rečenicu na talijanskom",
+      cueCroatian: vocabEx.exampleEnglish,
+      targetItalian: vocabEx.exampleItalian,
+      acceptableVariants: [],
+      targetTokens: tokens,
+      bankTokens: deterministicShuffle([...tokens, ...distractors], rng),
+      whyExplanation: vocabEx.usageNote || fallbackWhy,
+    });
+  }
+
+  // 4. LISTEN & SELECT (from dialogue lines)
+  const dialogueLines = lesson.dialogue.lines ?? [];
+  if (dialogueLines.length >= 4) {
+    const listenCandidates = deterministicShuffle(dialogueLines, rng).slice(0, 2);
+    const allTranslations = dialogueLines.map((l) => l.english).filter(Boolean);
+    for (let i = 0; i < listenCandidates.length; i++) {
+      const line = listenCandidates[i];
+      const distractors = deterministicShuffle(
+        allTranslations.filter((tr) => tr !== line.english),
+        rng
+      ).slice(0, 3);
+      if (distractors.length < 2) continue;
+      buckets.get("listen_select")!.push({
+        id: `${lesson.meta.lessonId}-listen-${i}`,
+        type: "listen_select",
+        prompt: "Poslušaj talijansku rečenicu i odaberi značenje",
+        audioTextItalian: line.italian,
+        answerCroatian: line.english,
+        options: deterministicShuffle([line.english, ...distractors], rng),
+        whyExplanation: line.note || fallbackWhy,
+      });
+    }
+  }
+
+  // 5. DIALOGUE CHOICE (from consecutive dialogue lines)
+  if (dialogueLines.length >= 4) {
+    const turnIdx = Math.min(dialogueLines.length - 2, 1);
+    const prevLine = dialogueLines[turnIdx];
+    const replyLine = dialogueLines[turnIdx + 1];
+    const otherReplies = dialogueLines
+      .filter((_, idx) => idx !== turnIdx + 1 && idx !== turnIdx)
+      .map((l) => l.italian);
+    const distractors = deterministicShuffle(otherReplies, rng).slice(0, 2);
+    if (prevLine && replyLine && distractors.length >= 2) {
+      buckets.get("dialogue_choice")!.push({
+        id: `${lesson.meta.lessonId}-dlg-1`,
+        type: "dialogue_choice",
+        prompt: "Nastavi razgovor prirodnim talijanskim odgovorom",
+        setting: lesson.dialogue.setting,
+        contextSpeaker: prevLine.speaker,
+        contextItalian: prevLine.italian,
+        contextCroatian: prevLine.english,
+        replySpeaker: replyLine.speaker,
+        correctReplyItalian: replyLine.italian,
+        correctReplyCroatian: replyLine.english,
+        options: deterministicShuffle([replyLine.italian, ...distractors], rng),
+        whyExplanation: replyLine.note || fallbackWhy,
+      });
+    }
+  }
+
+  // 6. SPEAK MIC (from extraSpeaking or activeRecallDrills)
+  const speakSource =
+    extraSpeaking.length > 0
+      ? extraSpeaking
+          .filter((s) => s.cueCroatian && s.targetItalian)
+          .slice(0, 2)
+          .map((s, idx) => ({
+            id: `spk-ext-${idx}`,
+            cue: String(s.cueCroatian),
+            target: String(s.targetItalian),
+            variants: s.acceptableVariants ?? [],
+            why: s.whyExplanation || fallbackWhy,
+          }))
+      : recallItems.slice(-2).map((rc) => ({
+          id: `spk-${rc.id}`,
+          cue: rc.englishCue,
+          target: rc.targetItalian,
+          variants: rc.acceptableVariants ?? [],
+          why: rc.keyGrammarPoint || fallbackWhy,
+        }));
+
+  for (const spk of speakSource) {
+    const tokens = tokenizeItalianSentence(spk.target);
+    const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
+    const distractors = deterministicShuffle(
+      vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
+      rng
+    ).slice(0, 3);
+
+    buckets.get("speak_mic")!.push({
+      id: `${lesson.meta.lessonId}-${spk.id}`,
+      type: "speak_mic",
+      prompt: "Izgovori na talijanskom",
+      cueCroatian: spk.cue,
+      targetItalian: spk.target,
+      acceptableVariants: spk.variants,
+      fallbackTokens: tokens,
+      fallbackBankTokens: deterministicShuffle([...tokens, ...distractors], rng),
+      whyExplanation: spk.why,
+    });
+  }
+
+  return interleaveWithoutRepeats(buckets, 12);
+}

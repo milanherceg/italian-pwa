@@ -38,7 +38,14 @@ export function StepProduction({
   onCompleteLesson,
 }: StepProductionProps) {
   const { t, lang } = useTranslation();
-  const { productionTask, meta } = lesson;
+  const { meta } = lesson;
+  const productionTask = lesson.productionTask ?? {
+    prompt: "",
+    targetSentencesCount: 3,
+    targetStructures: [],
+    modelResponseItalian: "",
+    modelResponseEnglish: "",
+  };
   const textareaRef = React.useRef<HTMLTextAreaElement | null>(null);
 
   const [userResponse, setUserResponse] = React.useState("");

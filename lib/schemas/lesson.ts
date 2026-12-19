@@ -55,23 +55,48 @@ export const PatternTableRowSchema = z.object({
     .describe("Short Italian phrase illustrating this row."),
 });
 
+export const CroatianComparisonItemSchema = z.object({
+  aspect: z.string().describe("Grammatical aspect compared between Croatian and Italian."),
+  croatianLogic: z.string().describe("How Croatian expresses this concept."),
+  italianLogic: z.string().describe("How Italian expresses this concept."),
+  takeaway: z.string().describe("1-sentence practical takeaway in Croatian."),
+});
+
+export const CommonTrapCardSchema = z.object({
+  wrong: z.string().describe("Common erroneous Italian phrase."),
+  right: z.string().describe("Correct Italian phrase."),
+  explanation: z.string().describe("1-sentence Croatian explanation of why Croatian speakers make this mistake."),
+});
+
 export const GrammarNoteSchema = z.object({
   headline: z.string().describe("Short title for the core grammar concept."),
   conciseRule: z
     .string()
-    .describe("Clear, concise adult explanation in English (2–4 sentences)."),
+    .describe("Clear, concise adult explanation in Croatian (2–4 sentences)."),
+  quickHook: z
+    .string()
+    .optional()
+    .describe("2–3 crisp plain-language Croatian sentences ('U čemu je fora?')."),
   patternFormula: z
     .string()
     .describe("Compact structural formula showing how the Italian construction is formed."),
   patternTable: z
     .array(PatternTableRowSchema)
     .describe("4 to 6 structured paradigm/contrast rows for quick visual scanning."),
+  croatianComparison: z
+    .array(CroatianComparisonItemSchema)
+    .optional()
+    .describe("Explicit Croatian vs. Italian contrast items."),
   commonTraps: z
     .array(z.string())
-    .describe("2 to 3 frequent English-speaker pitfalls and how to avoid them."),
+    .describe("2 to 3 frequent Croatian-speaker pitfalls and how to avoid them."),
+  commonTrapCards: z
+    .array(CommonTrapCardSchema)
+    .optional()
+    .describe("Structured wrong/right trap cards in Croatian."),
   examples: z
     .array(GrammarExampleSchema)
-    .describe("3 to 4 illustrative Italian examples with English translations."),
+    .describe("3 to 4 illustrative Italian examples with Croatian translations."),
 });
 
 export const VocabularyItemSchema = z.object({
@@ -153,7 +178,11 @@ export const ClozeDrillSchema = z.object({
   grammarTag: z.string().describe("Targeted grammar tag for error tracking."),
   explanationEnglish: z
     .string()
-    .describe("1-sentence English explanation of why the answer is correct."),
+    .describe("1-sentence Croatian explanation of why the answer is correct."),
+  whyExplanation: z
+    .string()
+    .optional()
+    .describe("Concrete 1–2 sentence Croatian 'Zašto?' grammar reason shown on feedback."),
 });
 
 export const VerbDrillSchema = z.object({
@@ -179,7 +208,11 @@ export const VerbDrillSchema = z.object({
   englishTranslation: z.string().describe("English translation of the completed sentence."),
   explanationEnglish: z
     .string()
-    .describe("1-sentence morphological or auxiliary selection note in English."),
+    .describe("1-sentence morphological or auxiliary selection note in Croatian."),
+  whyExplanation: z
+    .string()
+    .optional()
+    .describe("Concrete 1–2 sentence Croatian 'Zašto?' grammar reason shown on feedback."),
 });
 
 export const ActiveRecallDrillSchema = z.object({
@@ -221,6 +254,23 @@ export const ProductionTaskSchema = z.object({
     .describe("English translation of modelResponseItalian."),
 });
 
+export const MatchingPairSchema = z.object({
+  italian: z.string().describe("Italian word or short phrase."),
+  croatian: z.string().describe("Natural Croatian translation."),
+});
+
+export const SpeakingPromptSchema = z.object({
+  cueCroatian: z.string().describe("Natural Croatian prompt for speaking aloud in Italian."),
+  targetItalian: z.string().describe("Short, natural target Italian phrase."),
+  acceptableVariants: z
+    .array(z.string())
+    .describe("1 to 3 valid alternative Italian phrasings."),
+  whyExplanation: z
+    .string()
+    .optional()
+    .describe("1-sentence Croatian grammar/usage tip for this phrase."),
+});
+
 export const LessonSchema = z.object({
   meta: LessonMetaSchema,
   grammarNote: GrammarNoteSchema,
@@ -236,8 +286,16 @@ export const LessonSchema = z.object({
     .describe("4 to 5 contextual verb conjugation drills."),
   activeRecallDrills: z
     .array(ActiveRecallDrillSchema)
-    .describe("3 to 4 English-to-Italian spoken active recall prompts."),
-  productionTask: ProductionTaskSchema,
+    .describe("3 to 4 Croatian-to-Italian spoken active recall prompts."),
+  matchingPairs: z
+    .array(MatchingPairSchema)
+    .optional()
+    .describe("5 to 8 Italian-Croatian pairs for fast tactile matching."),
+  speakingPrompts: z
+    .array(SpeakingPromptSchema)
+    .optional()
+    .describe("2 to 3 short speaking prompts with Croatian cues."),
+  productionTask: ProductionTaskSchema.optional(),
 });
 
 export type Lesson = z.infer<typeof LessonSchema>;

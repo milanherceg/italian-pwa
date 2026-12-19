@@ -86,8 +86,8 @@ const SYSTEM_INSTRUCTION = `You are an expert Italian curriculum designer creati
 
 Strict authoring rules:
 1. Return valid JSON adhering strictly to the provided JSON Schema.
-2. ALL learner-facing explanations, meta.objective, grammarNote (conciseRule, patternFormula explanations, patternTable notes, commonTraps, example translations), vocabulary definitions/usageNotes/translations, dialogue line translations, EVERY keyToken's contextualMeaning and grammarNote, drill explanations/hints, activeRecallDrills prompts (Croatian cue -> Italian answer), and productionTask instructions/feedback tips MUST be written in natural, idiomatic adult Croatian.
-3. Leverage helpful Croatian–Italian comparisons naturally in grammarNote (e.g., grammatical gender, reflexive verbs with si/se, verb aspect such as svršeni vs. nesvršeni glagoli for passato prossimo vs. imperfetto, pro-drop subject pronouns) where they clarify Italian for a Croatian speaker.
+2. ALL learner-facing explanations, meta.objective, grammarNote (headline, conciseRule, quickHook, patternFormula explanations, patternTable notes, croatianComparison, commonTraps, commonTrapCards, example translations), vocabulary definitions/usageNotes/translations, dialogue line translations, EVERY keyToken's contextualMeaning and grammarNote, drill explanations/whyExplanation/hints, matchingPairs, speakingPrompts, and activeRecallDrills prompts (Croatian cue -> Italian answer) MUST be written in natural, energetic, idiomatic adult Croatian.
+3. Leverage helpful Croatian–Italian comparisons naturally in grammarNote.croatianComparison (e.g., grammatical gender, reflexive verbs with si/se, verb aspect such as svršeni vs. nesvršeni glagoli for passato prossimo vs. imperfetto, pro-drop subject pronouns) and include quickHook ("U čemu je fora?") + commonTrapCards (wrong vs. right + Croatian explanation).
 4. ALL target Italian text—dialogue italian lines, keyTokens[].surface, keyTokens[].lemma, clozeDrills[].sentenceWithBlank, answer, distractors, verbDrills[].contextSentenceWithBlank, conjugatedAnswer, distractors, and activeRecallDrills[].targetItalian—MUST be authentic, CEFR-graded contemporary Italian with proper accents.
 5. Every single item in clozeDrills MUST include the literal three-underscore blank "___" inside sentenceWithBlank, and replacing "___" with answer must yield a grammatically impeccable Italian sentence.
 6. Every clozeDrill.distractors array MUST contain exactly 3 plausible Italian distractors (same part of speech/domain) and MUST NEVER include clozeDrill.answer (even with different capitalization).
@@ -225,10 +225,11 @@ function buildLessonSpecs(
 - grammarNote: Provide a thorough, crystal-clear Croatian explanation in conciseRule (using natural Croatian–Italian comparisons where helpful), a compact patternFormula, 4 to 6 structured conjugation/pattern rows in patternTable, 2 to 3 common learner traps in commonTraps (in Croatian), and 3 to 4 illustrative examples with Croatian translations.
 - vocabulary: 6 to 8 core lexical items needed to practice the grammar cleanly (with Croatian translations & usageNotes).
 - dialogue: Concise illustrative dialogue (6 to 8 Italian lines with Croatian translations) highlighting the target grammatical structure naturally, with 1 to 3 clickable keyTokens per line (contextualMeaning and grammarNote in Croatian).
-- clozeDrills: 4 to 5 structural cloze drills targeting the module's grammar rules (explanations/hints in Croatian, Italian sentences/answers/distractors).
-- verbDrills: 4 to 5 contextual verb conjugation drills targeting the module's core forms.
+- clozeDrills: 4 to 5 structural cloze drills targeting the module's grammar rules (explanations & whyExplanation in Croatian, Italian sentences/answers/distractors).
+- verbDrills: 4 to 5 contextual verb conjugation drills targeting the module's core forms (with concrete Croatian whyExplanation on each).
 - activeRecallDrills: 3 to 4 grammar-focused Croatian-to-Italian spoken recall drills (prompt in Croatian -> targetItalian in Italian, spokenPauseSeconds: 5 to 7).
-- productionTask: Targeted sentence-building prompt in Croatian asking the learner to apply the module's core grammar structures.`,
+- matchingPairs: 5 to 6 crisp Italian-Croatian pairs for fast tactile matching.
+- speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues, acceptableVariants, and Croatian whyExplanation. Do NOT generate essay productionTask rubrics.`,
       },
       {
         lessonId: `${mod.id}.L2`,
@@ -242,10 +243,11 @@ function buildLessonSpecs(
 - grammarNote: Focus on lexical usage notes in Croatian, high-frequency collocations, register tips (tu vs. Lei / formalno vs. neformalno), and false friends (lažni prijatelji) in commonTraps; use patternTable (4 to 6 rows) for collocation patterns, word families, or register contrasts.
 - vocabulary: 7 to 8 high-value, adult-relevant Italian words/phrases with clear Croatian usageNotes and authentic examples.
 - dialogue: Vocabulary-rich Italian dialogue (6 to 8 lines with Croatian translations) packed with 2 to 3 high-value clickable keyTokens per line (surface & lemma in Italian; contextualMeaning & grammarNote in Croatian) worth saving to SRS.
-- clozeDrills: 4 to 5 contextual word-choice and collocation cloze drills (explanations in Croatian).
-- verbDrills: 4 contextual verb drills pairing the module's core verbs with the new vocabulary.
+- clozeDrills: 4 to 5 contextual word-choice and collocation cloze drills (explanations & whyExplanation in Croatian).
+- verbDrills: 4 contextual verb drills pairing the module's core verbs with the new vocabulary (with Croatian whyExplanation).
 - activeRecallDrills: 3 to 4 lexical active recall prompts in Croatian testing high-frequency Italian phrases (spokenPauseSeconds: 5 to 7).
-- productionTask: Writing task in Croatian requiring the learner to use 4 to 5 target vocabulary items naturally in context.`,
+- matchingPairs: 6 high-frequency Italian-Croatian pairs from the lesson's lexical focus.
+- speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues. Omit productionTask.`,
       },
       {
         lessonId: `${mod.id}.L3`,
@@ -259,10 +261,11 @@ function buildLessonSpecs(
 - grammarNote: Concise Croatian cheat-sheet recap combining the module's grammar (L1) and key lexical rules (L2), highlighting contrastive edge cases (Croatian vs. Italian) and common mistakes in commonTraps.
 - vocabulary: 6 reinforcement/nuance items (including connectors, particles, or contrastive pairs) with Croatian explanations.
 - dialogue: Short, focused contextual warmup dialogue (6 Italian lines with Croatian translations) weaving together L1 grammar and L2 vocabulary.
-- clozeDrills: 5 intensive mixed cloze drills testing grammar + vocabulary together with tricky Italian distractors and Croatian explanations.
-- verbDrills: 5 intensive verb drills covering irregulars, agreement, or tense/mood contrasts.
+- clozeDrills: 5 intensive mixed cloze drills testing grammar + vocabulary together with tricky Italian distractors and Croatian whyExplanation.
+- verbDrills: 5 intensive verb drills covering irregulars, agreement, or tense/mood contrasts with Croatian whyExplanation.
 - activeRecallDrills: 4 mixed Croatian-to-Italian recall drills requiring simultaneous grammar and vocabulary accuracy (spokenPauseSeconds: 5 to 7).
-- productionTask: Practical rewrite or situational response task in Croatian combining target grammar and vocabulary.`,
+- matchingPairs: 5 to 6 contrastive Italian-Croatian pairs.
+- speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues. Omit productionTask.`,
       },
       {
         lessonId: `${mod.id}.L4`,
@@ -276,10 +279,11 @@ function buildLessonSpecs(
 - grammarNote: Focus in Croatian on pragmatics, conversational fillers, turn-taking, and natural spoken-Italian phrasing (patternTable: 4 to 6 spoken discourse patterns; commonTraps: literal-translation traps from Croatian in speech).
 - vocabulary: 6 to 8 conversational expressions, fillers, and pragmatic phrases used in real Italian interaction, explained in Croatian.
 - dialogue: Longer, authentic multi-turn real-world Italian dialogue (8 to 10 lines with Croatian translations) ideal for listening and shadowing, with natural pacing and 1 to 3 keyTokens per line.
-- clozeDrills: 4 to 5 conversational-response cloze drills (choosing the most natural Italian reply or discourse marker; explanations in Croatian).
-- verbDrills: 4 spoken-context verb drills drawn from realistic conversational turns.
+- clozeDrills: 4 to 5 conversational-response cloze drills (choosing the most natural Italian reply or discourse marker; explanations & whyExplanation in Croatian).
+- verbDrills: 4 spoken-context verb drills drawn from realistic conversational turns (with Croatian whyExplanation).
 - activeRecallDrills: 3 to 4 Croatian-cue active recall drills simulating fast conversational turns in Italian (spokenPauseSeconds: 5 to 6).
-- productionTask: Realistic open-ended roleplay prompt in Croatian tailored for speaking or free writing, with a natural Italian exemplar response.`,
+- matchingPairs: 5 to 6 conversational Italian-Croatian pairs.
+- speakingPrompts: 2 to 3 realistic conversational Italian turns with Croatian cues and acceptableVariants. Omit productionTask.`,
       },
     ];
 

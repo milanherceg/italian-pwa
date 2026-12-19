@@ -105,6 +105,7 @@ interface CurriculumPathClientProps {
   modules: PathModuleItem[];
   initialLevel?: CefrLevel;
   lockedNoticeLevel?: CefrLevel | null;
+  fromLessonId?: string | null;
 }
 
 const STORY_ICON_MAP: Record<StoryIconKey, typeof Compass> = {
@@ -174,6 +175,7 @@ export function CurriculumPathClient({
   modules,
   initialLevel = "A1",
   lockedNoticeLevel = null,
+  fromLessonId = null,
 }: CurriculumPathClientProps) {
   const { t } = useTranslation();
   const { settings } = useSettings();
@@ -218,7 +220,22 @@ export function CurriculumPathClient({
   const activeNodeRef = React.useRef<HTMLButtonElement | null>(null);
 
   const filteredModules = React.useMemo(
-    () => modules.filter((mod) => mod.cefrLevel === selectedLevel),
+    () =>
+      modules
+        .filter((mod) => mod.cefrLevel === selectedLevel)
+        .map((mod) => ({
+          ...mod,
+          lessons: [...mod.lessons].sort(
+            (a, b) =>
+              a.orderIndex - b.orderIndex ||
+              a.id.localeCompare(b.id, undefined, { numeric: true })
+          ),
+        }))
+        .sort(
+          (a, b) =>
+            a.orderIndex - b.orderIndex ||
+            a.id.localeCompare(b.id, undefined, { numeric: true })
+        ),
     [modules, selectedLevel]
   );
 
@@ -259,33 +276,50 @@ export function CurriculumPathClient({
     ? getLevelCompletion(prevLevel, lessonCountsByLevel)
     : null;
 
-  // Determine the single "active next lesson" in the selected level
+  // Determine the single "active next lesson" in the selected level:
+  // 1) If returning from a just-completed lesson, stay in that same module while it still has uncompleted lessons.
+  // 2) Otherwise scan modules strictly in order (M1 -> M10) and lessons strictly in order (L1 -> L4)
+  //    and select the very first uncompleted lesson.
   const activeLesson = React.useMemo<PathLessonItem | null>(() => {
-    for (const mod of filteredModules) {
-      const inProg = mod.lessons.find((l) => l.status === "in_progress");
-      if (inProg) return inProg;
-    }
-    for (const mod of filteredModules) {
-      const nextNotStarted = mod.lessons.find(
-        (l) => l.status === "not_started"
+    if (fromLessonId) {
+      const fromModule = filteredModules.find((mod) =>
+        mod.lessons.some((l) => l.id === fromLessonId)
       );
-      if (nextNotStarted) return nextNotStarted;
+      if (fromModule) {
+        const nextInSameModule = fromModule.lessons.find(
+          (l) => l.status !== "completed"
+        );
+        if (nextInSameModule) return nextInSameModule;
+      }
+    }
+
+    for (const mod of filteredModules) {
+      const firstIncomplete = mod.lessons.find(
+        (l) => l.status !== "completed"
+      );
+      if (firstIncomplete) return firstIncomplete;
     }
     return null;
-  }, [filteredModules]);
+  }, [filteredModules, fromLessonId]);
   const activeLessonId = activeLesson?.id ?? null;
 
-  // Smoothly scroll to the active node on mount / level switch
+  // Smoothly scroll to the active node once after the path renders
   React.useEffect(() => {
-    if (!activeLessonId) return;
+    if (!mounted || !activeLessonId) return;
+    let rafId = 0;
     const timer = setTimeout(() => {
-      activeNodeRef.current?.scrollIntoView({
-        behavior: "smooth",
-        block: "center",
+      rafId = window.requestAnimationFrame(() => {
+        activeNodeRef.current?.scrollIntoView({
+          behavior: "smooth",
+          block: "center",
+        });
       });
-    }, 180);
-    return () => clearTimeout(timer);
-  }, [activeLessonId, selectedLevel]);
+    }, 140);
+    return () => {
+      clearTimeout(timer);
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
+  }, [activeLessonId, selectedLevel, mounted]);
 
   const levelStats = lessonCountsByLevel[selectedLevel] ?? {
     total: 0,
@@ -645,11 +679,12 @@ export function CurriculumPathClient({
 
                               <button
                                 ref={isActive ? activeNodeRef : undefined}
+                                data-active-node={isActive ? "true" : undefined}
                                 type="button"
                                 onClick={() => setSelectedLesson(lesson)}
                                 aria-label={`${lesson.title} (${typeInfo.label})`}
                                 className={cn(
-                                  "relative flex h-[72px] w-[72px] items-center justify-center rounded-full border-b-4 transition-all active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                                  "relative flex h-[72px] w-[72px] scroll-mt-28 scroll-mb-32 items-center justify-center rounded-full border-b-4 transition-all active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                                   isCompleted
                                     ? "border-emerald-800/50 bg-emerald-600 text-white shadow-md hover:brightness-110"
                                     : isActive

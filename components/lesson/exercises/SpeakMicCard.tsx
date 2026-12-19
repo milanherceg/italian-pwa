@@ -96,10 +96,10 @@ export function SpeakMicCard({
 
   React.useEffect(() => {
     if (!getSpeechRecognitionCtor() && !fallbackMode) {
-      setMicUnsupportedNotice(
-        "Preglednik ne podržava glasovno prepoznavanje — prebacujemo na slaganje riječi."
-      );
-      onSwitchToFallback();
+      const msg =
+        "Preglednik ne podržava glasovno prepoznavanje — prebačeno na slaganje riječi.";
+      setMicUnsupportedNotice(msg);
+      onSwitchToFallback(msg);
     }
   }, [fallbackMode, onSwitchToFallback]);
 
@@ -376,8 +376,9 @@ export function SpeakMicCard({
             type="button"
             disabled={disabled}
             onClick={() => onSwitchToFallback()}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-3.5 text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-border bg-card px-4 text-xs font-semibold text-foreground shadow-xs transition-colors hover:border-primary/40 hover:bg-accent"
           >
+            <MicOff aria-hidden="true" className="size-4 text-muted-foreground" />
             <span>Ne mogu sada pričati</span>
           </button>
         </div>

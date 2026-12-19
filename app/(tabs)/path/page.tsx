@@ -29,12 +29,17 @@ function PathLoadingSkeleton() {
 async function CurriculumPathData({
   searchParamsPromise,
 }: {
-  searchParamsPromise?: Promise<{ locked?: string; level?: string }>;
+  searchParamsPromise?: Promise<{
+    locked?: string;
+    level?: string;
+    fromLesson?: string;
+  }>;
 }) {
   await connection();
   const resolvedParams = searchParamsPromise ? await searchParamsPromise : {};
   const lockedParam = resolvedParams.locked?.toUpperCase();
   const levelParam = resolvedParams.level?.toUpperCase();
+  const fromLessonId = resolvedParams.fromLesson?.trim() || null;
   const lockedNoticeLevel = CEFR_LEVELS.includes(lockedParam as CefrLevel)
     ? (lockedParam as CefrLevel)
     : null;
@@ -106,21 +111,42 @@ async function CurriculumPathData({
     lessonsByModule.set(lesson.module_id, list);
   }
 
-  const modules: PathModuleItem[] = (modulesRes.data ?? []).map((mod) => ({
-    id: mod.id,
-    cefrLevel: mod.cefr_level,
-    orderIndex: mod.order_index,
-    title: mod.title,
-    grammarFocus: mod.grammar_focus,
-    lexicalFocus: mod.lexical_focus,
-    lessons: lessonsByModule.get(mod.id) ?? [],
-  }));
+  const levelRank: Record<CefrLevel, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
+  const modules: PathModuleItem[] = (modulesRes.data ?? [])
+    .map((mod) => {
+      const modLessons = [...(lessonsByModule.get(mod.id) ?? [])].sort(
+        (a, b) =>
+          a.orderIndex - b.orderIndex ||
+          a.id.localeCompare(b.id, undefined, { numeric: true })
+      );
+      return {
+        id: mod.id,
+        cefrLevel: mod.cefr_level,
+        orderIndex: mod.order_index,
+        title: mod.title,
+        grammarFocus: mod.grammar_focus,
+        lexicalFocus: mod.lexical_focus,
+        lessons: modLessons,
+      };
+    })
+    .sort(
+      (a, b) =>
+        levelRank[a.cefrLevel] - levelRank[b.cefrLevel] ||
+        a.orderIndex - b.orderIndex ||
+        a.id.localeCompare(b.id, undefined, { numeric: true })
+    );
 
-  // Default to the first CEFR level that has an in-progress or uncompleted lesson
+  // If returning from a just-completed lesson, stay on that module's level if it still has uncompleted lessons.
+  // Otherwise, select the first module in strict sequential order that has any uncompleted lesson.
+  const fromModule = fromLessonId
+    ? modules.find((m) => m.lessons.some((l) => l.id === fromLessonId))
+    : undefined;
+  const fromModuleHasIncomplete = fromModule
+    ? fromModule.lessons.some((l) => l.status !== "completed")
+    : false;
+
   const activeModule =
-    modules.find((m) =>
-      m.lessons.some((l) => l.status === "in_progress")
-    ) ??
+    (fromModuleHasIncomplete ? fromModule : undefined) ??
     modules.find((m) =>
       m.lessons.some((l) => l.status !== "completed")
     ) ??
@@ -134,6 +160,7 @@ async function CurriculumPathData({
       modules={modules}
       initialLevel={initialLevel}
       lockedNoticeLevel={lockedNoticeLevel}
+      fromLessonId={fromLessonId}
     />
   );
 }
@@ -141,7 +168,11 @@ async function CurriculumPathData({
 export default function PathPage({
   searchParams,
 }: {
-  searchParams?: Promise<{ locked?: string; level?: string }>;
+  searchParams?: Promise<{
+    locked?: string;
+    level?: string;
+    fromLesson?: string;
+  }>;
 }) {
   return (
     <>

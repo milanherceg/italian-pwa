@@ -2,11 +2,13 @@
 
 import * as React from "react";
 import {
+  BookOpen,
   Check,
   MessageCircle,
   Sparkles,
   Turtle,
   Volume2,
+  VolumeX,
 } from "lucide-react";
 import { playErrorThud, playTilePop } from "@/lib/audio/sfx";
 import type {
@@ -15,6 +17,7 @@ import type {
   LessonExercise,
   ListenSelectExercise,
   MatchPairsExercise,
+  ReadSelectExercise,
   WordBankExercise,
 } from "@/lib/lesson/buildExerciseQueue";
 import { speakItalian } from "@/lib/tts";
@@ -32,15 +35,19 @@ interface ExerciseRendererProps {
   onSpeechEvaluated: (passed: boolean, transcript: string) => void;
   speakFallbackMode: boolean;
   onSwitchSpeakFallback: (reason?: string) => void;
+  noAudioMode: boolean;
+  onSwitchNoAudio: () => void;
 }
 
 function MatchPairsCard({
   exercise,
   disabled,
+  noAudioMode,
   onComplete,
 }: {
   exercise: MatchPairsExercise;
   disabled: boolean;
+  noAudioMode: boolean;
   onComplete: (mistakes: number) => void;
 }) {
   const [selectedIt, setSelectedIt] = React.useState<string | null>(null);
@@ -93,7 +100,9 @@ function MatchPairsCard({
 
   const handleTapItalian = (id: string, italian: string) => {
     if (disabled || matchedIds.includes(id) || wrongPair) return;
-    speakItalian(italian, { rate: 1.0 });
+    if (!noAudioMode) {
+      speakItalian(italian, { rate: 1.0 });
+    }
     if (selectedHr) {
       checkPair(id, selectedHr);
     } else {
@@ -354,11 +363,13 @@ function ListenSelectCard({
   disabled,
   selectedOption,
   onSelectOption,
+  onSwitchNoAudio,
 }: {
   exercise: ListenSelectExercise;
   disabled: boolean;
   selectedOption: string | null;
   onSelectOption: (value: string) => void;
+  onSwitchNoAudio: () => void;
 }) {
   const [playingRate, setPlayingRate] = React.useState<number | null>(null);
 
@@ -406,6 +417,72 @@ function ListenSelectCard({
         </div>
         <p className="text-xs text-muted-foreground">
           Dodirni zvučnik i odaberi točan hrvatski prijevod
+        </p>
+        <button
+          type="button"
+          disabled={disabled}
+          onClick={onSwitchNoAudio}
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-border bg-secondary/60 px-4 text-xs font-semibold text-foreground shadow-xs transition-colors hover:border-primary/40 hover:bg-accent"
+        >
+          <VolumeX aria-hidden="true" className="size-4 text-muted-foreground" />
+          <span>Ne mogu sada slušati</span>
+        </button>
+      </div>
+
+      <div className="space-y-2.5">
+        {exercise.options.map((opt) => {
+          const isSelected = selectedOption === opt;
+          return (
+            <button
+              key={opt}
+              type="button"
+              disabled={disabled}
+              onClick={() => {
+                playTilePop();
+                onSelectOption(opt);
+              }}
+              className={cn(
+                "flex min-h-14 w-full items-center justify-start rounded-2xl border border-b-4 px-4 py-3 text-left text-sm font-semibold transition-all sm:text-base",
+                isSelected
+                  ? "border-primary bg-accent text-primary shadow-xs"
+                  : "border-border bg-card text-foreground hover:border-primary/40 hover:bg-secondary/50 active:translate-y-0.5"
+              )}
+            >
+              {opt}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function ReadSelectCard({
+  exercise,
+  disabled,
+  selectedOption,
+  onSelectOption,
+}: {
+  exercise: ReadSelectExercise;
+  disabled: boolean;
+  selectedOption: string | null;
+  onSelectOption: (value: string) => void;
+}) {
+  return (
+    <div className="space-y-4">
+      <div className="rounded-2xl border border-border bg-card p-5 shadow-xs">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-accent-foreground">
+          <BookOpen aria-hidden="true" className="size-3.5" />
+          <span>Bez zvuka · čitanje</span>
+        </span>
+        <p
+          className="mt-3 text-lg font-semibold leading-snug text-foreground sm:text-xl"
+          lang="it"
+        >
+          {exercise.italianText}
+        </p>
+        <p className="mt-1.5 text-xs text-muted-foreground">
+          Pročitaj talijansku rečenicu i odaberi točan hrvatski prijevod
         </p>
       </div>
 
@@ -539,6 +616,8 @@ export function ExerciseRenderer({
   onSpeechEvaluated,
   speakFallbackMode,
   onSwitchSpeakFallback,
+  noAudioMode,
+  onSwitchNoAudio,
 }: ExerciseRendererProps) {
   switch (exercise.type) {
     case "match_pairs":
@@ -546,6 +625,7 @@ export function ExerciseRenderer({
         <MatchPairsCard
           exercise={exercise}
           disabled={disabled}
+          noAudioMode={noAudioMode}
           onComplete={onMatchPairsComplete}
         />
       );
@@ -569,6 +649,16 @@ export function ExerciseRenderer({
     case "listen_select":
       return (
         <ListenSelectCard
+          exercise={exercise}
+          disabled={disabled}
+          selectedOption={selectedOption}
+          onSelectOption={onSelectOption}
+          onSwitchNoAudio={onSwitchNoAudio}
+        />
+      );
+    case "read_select":
+      return (
+        <ReadSelectCard
           exercise={exercise}
           disabled={disabled}
           selectedOption={selectedOption}

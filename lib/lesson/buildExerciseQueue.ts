@@ -6,6 +6,7 @@ export type ExerciseType =
   | "word_bank"
   | "fill_blank"
   | "listen_select"
+  | "read_select"
   | "speak_mic"
   | "dialogue_choice";
 
@@ -58,6 +59,16 @@ export interface ListenSelectExercise {
   whyExplanation?: string;
 }
 
+export interface ReadSelectExercise {
+  id: string;
+  type: "read_select";
+  prompt: string;
+  italianText: string;
+  answerCroatian: string;
+  options: string[];
+  whyExplanation?: string;
+}
+
 export interface SpeakMicExercise {
   id: string;
   type: "speak_mic";
@@ -90,6 +101,7 @@ export type LessonExercise =
   | WordBankExercise
   | FillBlankExercise
   | ListenSelectExercise
+  | ReadSelectExercise
   | SpeakMicExercise
   | DialogueChoiceExercise;
 

@@ -11,6 +11,8 @@ import {
   Clock,
   Flame,
   HelpCircle,
+  Mic,
+  MicOff,
   Plus,
   RotateCcw,
   Sparkles,
@@ -36,6 +38,7 @@ import {
   normalizeItalianForCompare,
   type LessonExercise,
 } from "@/lib/lesson/buildExerciseQueue";
+import { convertExerciseFallback } from "@/lib/lesson/convertExerciseFallback";
 import type { Lesson } from "@/lib/schemas/lesson";
 import {
   completeLessonAndIncrementActivity,
@@ -54,6 +57,15 @@ interface FeedbackState {
   xpEarned: number;
   correctAnswerDisplay: string;
   whyExplanation?: string;
+}
+
+const SESSION_NO_MIC_KEY = "italian_session_no_mic";
+const SESSION_NO_AUDIO_KEY = "italian_session_no_audio";
+
+interface SessionNotice {
+  type: "mic" | "audio";
+  text: string;
+  reason?: string;
 }
 
 export function LessonPlayer({ lesson }: LessonPlayerProps) {
@@ -94,8 +106,15 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
   const [startedAt] = React.useState(() => Date.now());
   const [elapsedSeconds, setElapsedSeconds] = React.useState(0);
 
-  // UI & audio controls
+  // UI & audio/mic accessibility controls
   const [muted, setMuted] = React.useState(false);
+  const [noMicMode, setNoMicMode] = React.useState(false);
+  const [noAudioMode, setNoAudioMode] = React.useState(false);
+  const [audioPopoverOpen, setAudioPopoverOpen] = React.useState(false);
+  const [sessionNotice, setSessionNotice] = React.useState<SessionNotice | null>(
+    null
+  );
+  const audioPopoverRef = React.useRef<HTMLDivElement | null>(null);
   const [guideOpen, setGuideOpen] = React.useState(false);
   const [guideTab, setGuideTab] = React.useState<
     "ukratko" | "tablica" | "kontrast" | "primjeri" | "zamke"
@@ -114,12 +133,52 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
 
   React.useEffect(() => {
     setMuted(isSfxMuted());
+    try {
+      if (window.sessionStorage.getItem(SESSION_NO_MIC_KEY) === "true") {
+        setNoMicMode(true);
+      }
+      if (window.sessionStorage.getItem(SESSION_NO_AUDIO_KEY) === "true") {
+        setNoAudioMode(true);
+      }
+    } catch {
+      // Ignore sessionStorage access errors
+    }
     return () => {
       stopItalianSpeech();
     };
   }, []);
 
-  const currentExercise = queue[currentIndex];
+  React.useEffect(() => {
+    if (!audioPopoverOpen) return;
+    const handlePointerDown = (e: MouseEvent) => {
+      if (
+        audioPopoverRef.current &&
+        !audioPopoverRef.current.contains(e.target as Node)
+      ) {
+        setAudioPopoverOpen(false);
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setAudioPopoverOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handlePointerDown);
+    window.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", handlePointerDown);
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [audioPopoverOpen]);
+
+  const rawExercise = queue[currentIndex];
+  const currentExercise = React.useMemo(
+    () =>
+      rawExercise
+        ? convertExerciseFallback(rawExercise, { noMicMode, noAudioMode })
+        : undefined,
+    [rawExercise, noMicMode, noAudioMode]
+  );
   const isReviewRound =
     currentExercise !== undefined && requeuedIds.has(currentExercise.id);
   const progressPercent =
@@ -150,6 +209,58 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
     setMuted(next);
     setSfxMuted(next);
   };
+
+  const updateNoMicMode = React.useCallback((enabled: boolean, reason?: string) => {
+    setNoMicMode(enabled);
+    setSpeakFallbackMode(false);
+    setSelectedTokens([]);
+    try {
+      window.sessionStorage.setItem(
+        SESSION_NO_MIC_KEY,
+        enabled ? "true" : "false"
+      );
+    } catch {
+      // Ignore storage errors
+    }
+    if (enabled) {
+      setSessionNotice({
+        type: "mic",
+        text: "Mikrofon isključen za ovu sesiju",
+        reason,
+      });
+    } else {
+      setSessionNotice((prev) => (prev?.type === "mic" ? null : prev));
+    }
+  }, []);
+
+  const updateNoAudioMode = React.useCallback((enabled: boolean) => {
+    if (enabled) {
+      stopItalianSpeech();
+      setMuted(true);
+      setSfxMuted(true);
+    } else {
+      setMuted(false);
+      setSfxMuted(false);
+    }
+    setNoAudioMode(enabled);
+    setSelectedOption(null);
+    try {
+      window.sessionStorage.setItem(
+        SESSION_NO_AUDIO_KEY,
+        enabled ? "true" : "false"
+      );
+    } catch {
+      // Ignore storage errors
+    }
+    if (enabled) {
+      setSessionNotice({
+        type: "audio",
+        text: "Slušanje isključeno za ovu sesiju",
+      });
+    } else {
+      setSessionNotice((prev) => (prev?.type === "audio" ? null : prev));
+    }
+  }, []);
 
   const handleExit = () => {
     stopItalianSpeech();
@@ -207,7 +318,7 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
         setFirstPassCorrect((prev) => prev + 1);
       }
 
-      if (autoSpeakItalian) {
+      if (autoSpeakItalian && !noAudioMode) {
         speakItalian(autoSpeakItalian, { rate: 1.0 });
       }
 
@@ -245,6 +356,7 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
     switch (currentExercise.type) {
       case "fill_blank":
       case "listen_select":
+      case "read_select":
       case "dialogue_choice":
         return selectedOption !== null;
       case "word_bank":
@@ -281,6 +393,15 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
         recordOutcome(
           ok,
           `${currentExercise.audioTextItalian} — ${currentExercise.answerCroatian}`,
+          currentExercise.whyExplanation
+        );
+        break;
+      }
+      case "read_select": {
+        const ok = selectedOption === currentExercise.answerCroatian;
+        recordOutcome(
+          ok,
+          `${currentExercise.italianText} — ${currentExercise.answerCroatian}`,
           currentExercise.whyExplanation
         );
         break;
@@ -580,7 +701,7 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
 
             <div className="mt-6 flex flex-col gap-2.5 sm:flex-row">
               <Link
-                href="/path"
+                href={`/path?fromLesson=${encodeURIComponent(lesson.meta.lessonId)}`}
                 className="inline-flex min-h-12 flex-1 items-center justify-center rounded-2xl border-b-4 border-emerald-900/40 bg-primary px-6 text-base font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5"
               >
                 {savingCompletion
@@ -643,19 +764,175 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
             </div>
           )}
 
-          {/* SFX Mute Toggle */}
-          <button
-            type="button"
-            onClick={toggleMute}
-            aria-label={muted ? "Uključi zvučne efekte" : "Utišaj zvučne efekte"}
-            className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
-          >
-            {muted ? (
-              <VolumeX aria-hidden="true" className="size-4" />
-            ) : (
-              <Volume2 aria-hidden="true" className="size-4" />
+          {/* Audio & Mic Control Popover */}
+          <div className="relative" ref={audioPopoverRef}>
+            <button
+              type="button"
+              onClick={() => setAudioPopoverOpen((prev) => !prev)}
+              aria-expanded={audioPopoverOpen}
+              aria-haspopup="dialog"
+              aria-label="Postavke zvuka i mikrofona"
+              className={cn(
+                "relative inline-flex size-11 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-secondary hover:text-foreground",
+                noAudioMode || noMicMode || muted
+                  ? "text-foreground"
+                  : "text-muted-foreground"
+              )}
+            >
+              {noAudioMode || muted ? (
+                <VolumeX aria-hidden="true" className="size-4" />
+              ) : (
+                <Volume2 aria-hidden="true" className="size-4" />
+              )}
+              {(noAudioMode || noMicMode) && (
+                <span
+                  aria-hidden="true"
+                  className="absolute right-2 top-2 size-2 rounded-full bg-amber-500 ring-2 ring-card"
+                />
+              )}
+            </button>
+
+            {audioPopoverOpen && (
+              <div
+                role="dialog"
+                aria-label="Postavke zvuka i mikrofona"
+                className="absolute right-0 top-12 z-50 w-72 rounded-2xl border border-border bg-card p-3.5 shadow-xl"
+              >
+                <div className="mb-2 flex items-center justify-between px-1">
+                  <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                    Zvuk i mikrofon
+                  </span>
+                  {(noAudioMode || noMicMode) && (
+                    <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-300">
+                      Prilagođeno
+                    </span>
+                  )}
+                </div>
+
+                <div className="space-y-1">
+                  {/* Switch 1: Zvučni efekti */}
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={!muted}
+                    onClick={toggleMute}
+                    className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl px-2.5 py-2 text-left transition-colors hover:bg-secondary/70"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      {muted ? (
+                        <VolumeX
+                          aria-hidden="true"
+                          className="size-4 text-muted-foreground"
+                        />
+                      ) : (
+                        <Sparkles
+                          aria-hidden="true"
+                          className="size-4 text-primary"
+                        />
+                      )}
+                      <span className="text-sm font-semibold text-foreground">
+                        Zvučni efekti
+                      </span>
+                    </div>
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "inline-flex h-6 w-11 shrink-0 items-center rounded-full p-0.5 transition-colors",
+                        !muted ? "bg-primary" : "bg-secondary"
+                      )}
+                    >
+                      <span
+                        className={cn(
+                          "size-5 rounded-full bg-white shadow-xs transition-transform",
+                          !muted ? "translate-x-5" : "translate-x-0"
+                        )}
+                      />
+                    </span>
+                  </button>
+
+                  {/* Switch 2: Slušanje / Zvučnik */}
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={!noAudioMode}
+                    onClick={() => updateNoAudioMode(!noAudioMode)}
+                    className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl px-2.5 py-2 text-left transition-colors hover:bg-secondary/70"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      {noAudioMode ? (
+                        <VolumeX
+                          aria-hidden="true"
+                          className="size-4 text-amber-600 dark:text-amber-400"
+                        />
+                      ) : (
+                        <Volume2
+                          aria-hidden="true"
+                          className="size-4 text-primary"
+                        />
+                      )}
+                      <span className="text-sm font-semibold text-foreground">
+                        Slušanje / Zvučnik
+                      </span>
+                    </div>
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "inline-flex h-6 w-11 shrink-0 items-center rounded-full p-0.5 transition-colors",
+                        !noAudioMode ? "bg-primary" : "bg-secondary"
+                      )}
+                    >
+                      <span
+                        className={cn(
+                          "size-5 rounded-full bg-white shadow-xs transition-transform",
+                          !noAudioMode ? "translate-x-5" : "translate-x-0"
+                        )}
+                      />
+                    </span>
+                  </button>
+
+                  {/* Switch 3: Mikrofon / Govor */}
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={!noMicMode}
+                    onClick={() => updateNoMicMode(!noMicMode)}
+                    className="flex min-h-11 w-full items-center justify-between gap-3 rounded-xl px-2.5 py-2 text-left transition-colors hover:bg-secondary/70"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      {noMicMode ? (
+                        <MicOff
+                          aria-hidden="true"
+                          className="size-4 text-amber-600 dark:text-amber-400"
+                        />
+                      ) : (
+                        <Mic
+                          aria-hidden="true"
+                          className="size-4 text-primary"
+                        />
+                      )}
+                      <span className="text-sm font-semibold text-foreground">
+                        Mikrofon / Govor
+                      </span>
+                    </div>
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "inline-flex h-6 w-11 shrink-0 items-center rounded-full p-0.5 transition-colors",
+                        !noMicMode ? "bg-primary" : "bg-secondary"
+                      )}
+                    >
+                      <span
+                        className={cn(
+                          "size-5 rounded-full bg-white shadow-xs transition-transform",
+                          !noMicMode ? "translate-x-5" : "translate-x-0"
+                        )}
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
             )}
-          </button>
+          </div>
 
           {/* Vodič Button */}
           <button
@@ -672,6 +949,52 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
       {/* Main Exercise Body */}
       <main className="flex-1 overflow-y-auto overscroll-contain px-4 py-5 sm:px-6">
         <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 pb-32">
+          {sessionNotice && (
+            <div
+              role="status"
+              className="flex items-center justify-between gap-2 rounded-2xl border border-amber-500/30 bg-amber-500/10 px-3.5 py-2 text-xs text-foreground"
+            >
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-0.5">
+                {sessionNotice.type === "mic" ? (
+                  <MicOff
+                    aria-hidden="true"
+                    className="size-3.5 shrink-0 text-amber-600 dark:text-amber-400"
+                  />
+                ) : (
+                  <VolumeX
+                    aria-hidden="true"
+                    className="size-3.5 shrink-0 text-amber-600 dark:text-amber-400"
+                  />
+                )}
+                <span className="font-medium">
+                  {sessionNotice.reason || sessionNotice.text}
+                </span>
+                <span aria-hidden="true" className="text-muted-foreground">
+                  ·
+                </span>
+                <button
+                  type="button"
+                  onClick={() =>
+                    sessionNotice.type === "mic"
+                      ? updateNoMicMode(false)
+                      : updateNoAudioMode(false)
+                  }
+                  className="font-bold text-primary underline-offset-2 hover:underline"
+                >
+                  Uključi
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSessionNotice(null)}
+                aria-label="Zatvori obavijest"
+                className="inline-flex size-7 shrink-0 items-center justify-center rounded-full text-muted-foreground hover:bg-secondary hover:text-foreground"
+              >
+                <X aria-hidden="true" className="size-3.5" />
+              </button>
+            </div>
+          )}
+
           {isReviewRound && (
             <div className="inline-flex w-fit items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-300">
               <RotateCcw aria-hidden="true" className="size-3.5" />
@@ -716,9 +1039,12 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
                   );
                 }}
                 speakFallbackMode={speakFallbackMode}
-                onSwitchSpeakFallback={() => {
-                  setSpeakFallbackMode(true);
-                  setSelectedTokens([]);
+                onSwitchSpeakFallback={(reason) => {
+                  updateNoMicMode(true, reason);
+                }}
+                noAudioMode={noAudioMode}
+                onSwitchNoAudio={() => {
+                  updateNoAudioMode(true);
                 }}
               />
             </>

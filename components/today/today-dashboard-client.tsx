@@ -122,6 +122,7 @@ export function TodayDashboardClient({
       const [
         activityRes,
         dueRes,
+        modulesRes,
         lessonsRes,
         progressRes,
         storiesRes,
@@ -142,11 +143,14 @@ export function TodayDashboardClient({
           .select("id", { count: "exact", head: true })
           .lte("due", nowIso),
         supabase
+          .from("modules")
+          .select("id, cefr_level, order_index")
+          .order("order_index", { ascending: true }),
+        supabase
           .from("lessons")
           .select(
             "id, module_id, cefr_level, order_index, title, objective, estimated_minutes"
           )
-          .order("cefr_level", { ascending: true })
           .order("order_index", { ascending: true }),
         supabase.from("lesson_progress").select("lesson_id, status"),
         supabase
@@ -198,7 +202,20 @@ export function TodayDashboardClient({
           .map((p) => p.lesson_id)
       );
 
-      const lessons = lessonsRes.data ?? [];
+      const moduleOrderMap = new Map<string, number>();
+      for (const mod of modulesRes.data ?? []) {
+        moduleOrderMap.set(mod.id, mod.order_index);
+      }
+
+      const lessons = [...(lessonsRes.data ?? [])].sort(
+        (a, b) =>
+          LEVEL_RANK[a.cefr_level] - LEVEL_RANK[b.cefr_level] ||
+          (moduleOrderMap.get(a.module_id) ?? 999) -
+            (moduleOrderMap.get(b.module_id) ?? 999) ||
+          a.module_id.localeCompare(b.module_id, undefined, { numeric: true }) ||
+          a.order_index - b.order_index ||
+          a.id.localeCompare(b.id, undefined, { numeric: true })
+      );
       const activeLevelLessons = lessons.filter(
         (l) => l.cefr_level === activeLevel
       );

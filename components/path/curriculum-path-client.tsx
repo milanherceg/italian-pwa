@@ -1,7 +1,9 @@
 "use client";
 
 import * as React from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   ArrowRight,
   Award,
@@ -175,6 +177,7 @@ export function CurriculumPathClient({
 }: CurriculumPathClientProps) {
   const { t } = useTranslation();
   const { settings } = useSettings();
+  const router = useRouter();
   const [selectedLevel, setSelectedLevel] =
     React.useState<CefrLevel>(initialLevel);
   const [dismissedLockedNotice, setDismissedLockedNotice] =
@@ -183,9 +186,34 @@ export function CurriculumPathClient({
   // Active Grammar Guide Sheet state
   const [guideModuleId, setGuideModuleId] = React.useState<string | null>(null);
 
-  // Selected lesson popover/bottom card state
+  // Selected lesson bottom sheet / modal state
   const [selectedLesson, setSelectedLesson] =
     React.useState<PathLessonItem | null>(null);
+  const [mounted, setMounted] = React.useState(false);
+  const startSheetTitleId = React.useId();
+
+  React.useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  React.useEffect(() => {
+    if (!selectedLesson) return;
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setSelectedLesson(null);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [selectedLesson]);
 
   const activeNodeRef = React.useRef<HTMLButtonElement | null>(null);
 
@@ -232,19 +260,20 @@ export function CurriculumPathClient({
     : null;
 
   // Determine the single "active next lesson" in the selected level
-  const activeLessonId = React.useMemo(() => {
+  const activeLesson = React.useMemo<PathLessonItem | null>(() => {
     for (const mod of filteredModules) {
       const inProg = mod.lessons.find((l) => l.status === "in_progress");
-      if (inProg) return inProg.id;
+      if (inProg) return inProg;
     }
     for (const mod of filteredModules) {
       const nextNotStarted = mod.lessons.find(
         (l) => l.status === "not_started"
       );
-      if (nextNotStarted) return nextNotStarted.id;
+      if (nextNotStarted) return nextNotStarted;
     }
     return null;
   }, [filteredModules]);
+  const activeLessonId = activeLesson?.id ?? null;
 
   // Smoothly scroll to the active node on mount / level switch
   React.useEffect(() => {
@@ -480,6 +509,22 @@ export function CurriculumPathClient({
               </div>
               <Progress value={levelPercent} label="Napredak poglavlja" />
             </div>
+
+            {activeLesson && (
+              <div className="mt-4">
+                <Link
+                  href={`/lesson/${encodeURIComponent(activeLesson.id)}`}
+                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-950/40 bg-primary px-5 text-sm font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:w-auto"
+                >
+                  <Play aria-hidden="true" className="size-4 shrink-0 fill-current" />
+                  <span className="truncate">
+                    {activeLesson.status === "in_progress"
+                      ? `Nastavi: ${activeLesson.title}`
+                      : `Započni lekciju: ${activeLesson.title}`}
+                  </span>
+                </Link>
+              </div>
+            )}
           </section>
 
           {/* Units & Winding S-Curve Stepping-Stone Nodes */}
@@ -588,9 +633,14 @@ export function CurriculumPathClient({
                             >
                               {/* Floating KRENI pill on active node */}
                               {isActive && (
-                                <div className="mb-2 animate-bounce rounded-full border border-primary/30 bg-card px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-primary shadow-md">
+                                <button
+                                  type="button"
+                                  onClick={() => setSelectedLesson(lesson)}
+                                  aria-label={`Kreni: ${lesson.title}`}
+                                  className="mb-2 inline-flex min-h-8 items-center justify-center animate-bounce rounded-full border border-primary/30 bg-card px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-primary shadow-md transition-transform hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                                >
                                   KRENI
-                                </div>
+                                </button>
                               )}
 
                               <button
@@ -689,69 +739,91 @@ export function CurriculumPathClient({
         </div>
       )}
 
-      {/* Start Lesson Popover / Bottom Card */}
-      {selectedLesson && (
-        <div
-          role="dialog"
-          aria-label={selectedLesson.title}
-          className="fixed inset-x-0 bottom-0 z-40 mx-auto w-full max-w-lg rounded-t-3xl border border-border bg-card p-5 shadow-2xl sm:bottom-6 sm:rounded-3xl"
-          style={{
-            paddingBottom:
-              "max(1.25rem, calc(env(safe-area-inset-bottom, 0px) + 0.75rem))",
-          }}
-        >
-          <div className="flex items-start justify-between gap-3">
-            <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
-                <Badge variant="accent">
-                  {getLessonTypeInfo(selectedLesson).label}
-                </Badge>
-                <span className="text-xs font-medium text-muted-foreground">
-                  ~{Math.min(5, Math.max(3, selectedLesson.estimatedMinutes))}{" "}
-                  min · +50 XP
-                </span>
-              </div>
-              <h4 className="mt-1.5 font-serif text-xl font-semibold text-foreground">
-                {selectedLesson.title}
-              </h4>
-              <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                {selectedLesson.objective}
-              </p>
-            </div>
-            <button
-              type="button"
+      {/* Start Lesson Bottom Sheet (mobile) / Centered Modal (desktop) via Portal */}
+      {mounted &&
+        selectedLesson &&
+        createPortal(
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby={startSheetTitleId}
+            className="fixed inset-0 z-[80] flex items-end justify-center md:items-center md:p-4"
+          >
+            {/* Soft dimmed backdrop */}
+            <div
+              aria-hidden="true"
               onClick={() => setSelectedLesson(null)}
-              aria-label="Zatvori karticu lekcije"
-              className="inline-flex size-10 shrink-0 items-center justify-center rounded-full text-muted-foreground hover:bg-secondary hover:text-foreground"
-            >
-              <X aria-hidden="true" className="size-5" />
-            </button>
-          </div>
+              className="fixed inset-0 bg-black/50 backdrop-blur-[2px]"
+            />
 
-          <div className="mt-4 flex items-center gap-2.5">
-            <button
-              type="button"
-              onClick={() => {
-                const modId = selectedLesson.moduleId;
-                setSelectedLesson(null);
-                setGuideModuleId(modId);
-              }}
-              className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-2xl border border-border bg-secondary/70 px-4 text-xs font-bold text-foreground hover:bg-accent hover:text-primary"
-            >
-              <BookOpen aria-hidden="true" className="size-4" />
-              <span>Vodič</span>
-            </button>
+            {/* Sheet / Modal Card */}
+            <div className="relative z-10 w-full max-w-lg rounded-t-3xl border border-border bg-card px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] text-card-foreground shadow-2xl md:rounded-3xl md:p-6">
+              {/* Mobile drag handle */}
+              <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-border md:hidden" />
 
-            <Link
-              href={`/lesson/${encodeURIComponent(selectedLesson.id)}`}
-              className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-900/40 bg-primary px-5 text-sm font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5"
-            >
-              <Play aria-hidden="true" className="size-4 fill-current" />
-              <span>Započni lekciju</span>
-            </Link>
-          </div>
-        </div>
-      )}
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <Badge variant="accent">
+                      {getLessonTypeInfo(selectedLesson).label}
+                    </Badge>
+                    <span className="text-xs font-medium text-muted-foreground">
+                      ~{Math.min(5, Math.max(3, selectedLesson.estimatedMinutes))}{" "}
+                      min · +50 XP
+                    </span>
+                  </div>
+                  <h4
+                    id={startSheetTitleId}
+                    className="mt-2 break-words font-serif text-xl font-semibold tracking-tight text-foreground"
+                  >
+                    {selectedLesson.title}
+                  </h4>
+                  <p className="mt-1 line-clamp-2 break-words text-sm leading-relaxed text-muted-foreground">
+                    {selectedLesson.objective}
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setSelectedLesson(null)}
+                  aria-label="Zatvori karticu lekcije"
+                  className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <X aria-hidden="true" className="size-5" />
+                </button>
+              </div>
+
+              <div className="mt-5 flex flex-col gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    const targetId = selectedLesson.id;
+                    setSelectedLesson(null);
+                    router.push(`/lesson/${encodeURIComponent(targetId)}`);
+                  }}
+                  className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-950/40 bg-primary px-5 text-base font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <Play aria-hidden="true" className="size-4 fill-current" />
+                  <span>Započni lekciju</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    const modId = selectedLesson.moduleId;
+                    setSelectedLesson(null);
+                    setGuideModuleId(modId);
+                  }}
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-2xl border border-border bg-secondary/70 px-4 text-sm font-bold text-foreground transition-colors hover:bg-accent hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <BookOpen aria-hidden="true" className="size-4" />
+                  <span>Gramatički vodič</span>
+                </button>
+              </div>
+            </div>
+          </div>,
+          document.body
+        )}
 
       {/* Grammar Guide Sheet */}
       {activeGuide && (

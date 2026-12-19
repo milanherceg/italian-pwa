@@ -22,8 +22,16 @@ import {
   Volume2,
   X,
 } from "lucide-react";
-import { GrammarGuideSheet } from "@/components/grammar/GrammarGuideSheet";
+import dynamic from "next/dynamic";
 import { AudioButton } from "@/components/lesson/audio-button";
+
+const GrammarGuideSheet = dynamic(
+  () =>
+    import("@/components/grammar/GrammarGuideSheet").then(
+      (mod) => mod.GrammarGuideSheet
+    ),
+  { ssr: false }
+);
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import type { ModuleGrammarGuide } from "@/lib/grammar/module-guides";
@@ -265,12 +273,16 @@ function InlineVerbCard({
   );
 }
 
-export function QuickLookupModal() {
+export function QuickLookupModal({
+  defaultOpen = false,
+}: {
+  defaultOpen?: boolean;
+} = {}) {
   const inputRef = React.useRef<HTMLInputElement | null>(null);
   const abortRef = React.useRef<AbortController | null>(null);
 
   const [mounted, setMounted] = React.useState(false);
-  const [open, setOpen] = React.useState(false);
+  const [open, setOpen] = React.useState(defaultOpen);
   const [query, setQuery] = React.useState("");
   const [catalog, setCatalog] = React.useState<SearchCatalog | null>(null);
   const [recentSearches, setRecentSearches] = React.useState<string[]>([]);

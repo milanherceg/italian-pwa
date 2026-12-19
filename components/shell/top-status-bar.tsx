@@ -4,7 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Flame, Search, Settings, Snowflake, Sparkles } from "lucide-react";
-import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import {
   getTabTitleForPath,
@@ -44,7 +44,7 @@ export function TopStatusBar() {
         <div className="flex min-w-0 items-center gap-2.5">
           <Link
             href="/today"
-            prefetch={false}
+            prefetch={true}
             className="inline-flex min-h-10 items-center gap-2 rounded-xl pr-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:hidden"
           >
             <span className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-primary/12 font-serif text-base font-semibold italic text-primary ring-1 ring-primary/20">
@@ -76,7 +76,7 @@ export function TopStatusBar() {
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <Link
             href="/progress"
-            prefetch={false}
+            prefetch={true}
             title="Dnevni niz učenja"
             className="inline-flex h-9 min-w-0 items-center gap-1.5 rounded-full border border-amber-500/25 bg-amber-500/10 px-2.5 text-xs font-semibold text-amber-700 transition-transform hover:scale-[1.02] active:scale-[0.97] dark:border-amber-400/25 dark:bg-amber-400/10 dark:text-amber-300"
           >
@@ -89,7 +89,7 @@ export function TopStatusBar() {
 
           <Link
             href="/progress"
-            prefetch={false}
+            prefetch={true}
             title={`Ukupni XP · Razina ${activeLevel}`}
             className="inline-flex h-9 min-w-0 items-center gap-1.5 rounded-full border border-emerald-600/20 bg-emerald-600/10 px-2.5 text-xs font-semibold text-emerald-800 transition-transform hover:scale-[1.02] active:scale-[0.97] dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300"
           >
@@ -112,7 +112,7 @@ export function TopStatusBar() {
 
           <Link
             href="/settings"
-            prefetch={false}
+            prefetch={true}
             aria-label={t.nav.openSettings}
             aria-current={isSettings ? "page" : undefined}
             title={username ? `${username} · Postavke` : t.nav.settings}

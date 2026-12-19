@@ -68,7 +68,7 @@ export function DailyGoalHeaderCard({
   return (
     <section
       aria-label="Dnevni cilj i tjedni ritam"
-      className="relative overflow-hidden rounded-3xl border border-black/[0.06] bg-white/80 p-5 shadow-sm backdrop-blur-md sm:p-6 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+      className="relative overflow-hidden rounded-3xl border border-black/[0.06] bg-white/92 p-5 shadow-sm sm:p-6 dark:border-white/[0.08] dark:bg-[#121D19]/92"
     >
       <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         {/* Left: Greeting + Chapter pill + 7-day momentum strip */}

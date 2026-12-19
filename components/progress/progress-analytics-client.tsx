@@ -18,6 +18,11 @@ import {
   formatStudyTime,
   type AnalyticsRows,
 } from "@/lib/analytics";
+import {
+  getTabCache,
+  setTabCache,
+  subscribeTabCache,
+} from "@/lib/cache/tab-cache";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
@@ -99,11 +104,24 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
 export function ProgressAnalyticsClient() {
   const { t, locale } = useTranslation();
   const supabaseReady = isSupabaseConfigured();
-  const [state, setState] = React.useState<FetchState>({
-    loading: supabaseReady,
-    error: supabaseReady ? null : t.settings.supabaseMissing,
-    rows: null,
-    fetchedAt: 0,
+  const [state, setState] = React.useState<FetchState>(() => {
+    const cached = getTabCache<{ rows: AnalyticsRows; fetchedAt: number }>(
+      "progress"
+    );
+    if (cached) {
+      return {
+        loading: false,
+        error: null,
+        rows: cached.data.rows,
+        fetchedAt: cached.data.fetchedAt,
+      };
+    }
+    return {
+      loading: supabaseReady,
+      error: supabaseReady ? null : t.settings.supabaseMissing,
+      rows: null,
+      fetchedAt: 0,
+    };
   });
 
   const load = React.useCallback(async () => {
@@ -111,7 +129,9 @@ export function ProgressAnalyticsClient() {
     await Promise.resolve();
     try {
       const rows = await fetchAnalyticsRows();
-      setState({ loading: false, error: null, rows, fetchedAt: Date.now() });
+      const fetchedAt = Date.now();
+      setTabCache("progress", { rows, fetchedAt });
+      setState({ loading: false, error: null, rows, fetchedAt });
     } catch (err) {
       console.error("[progress] Failed to load analytics:", err);
       setState((prev) => ({
@@ -123,13 +143,46 @@ export function ProgressAnalyticsClient() {
   }, [supabaseReady, t.progress.loadError]);
 
   React.useEffect(() => {
-    void load();
+    const cached = getTabCache<{ rows: AnalyticsRows; fetchedAt: number }>(
+      "progress"
+    );
+    if (cached) {
+      setState({
+        loading: false,
+        error: null,
+        rows: cached.data.rows,
+        fetchedAt: cached.data.fetchedAt,
+      });
+      if (cached.isStale) {
+        void load();
+      }
+    } else {
+      void load();
+    }
+
+    const unsub = subscribeTabCache("progress", () => {
+      const latest = getTabCache<{ rows: AnalyticsRows; fetchedAt: number }>(
+        "progress"
+      );
+      if (!latest || latest.isStale) {
+        void load();
+      }
+    });
+
     const onVisible = () => {
-      if (document.visibilityState === "visible") void load();
+      if (document.visibilityState === "visible") {
+        const latest = getTabCache<{ rows: AnalyticsRows; fetchedAt: number }>(
+          "progress"
+        );
+        if (!latest || latest.isStale) {
+          void load();
+        }
+      }
     };
     window.addEventListener("focus", onVisible);
     document.addEventListener("visibilitychange", onVisible);
     return () => {
+      unsub();
       window.removeEventListener("focus", onVisible);
       document.removeEventListener("visibilitychange", onVisible);
     };

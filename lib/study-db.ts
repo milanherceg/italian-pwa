@@ -1,5 +1,10 @@
 import { getLocalDateString } from "@/lib/date";
 import { createNewSrsCardDefaults } from "@/lib/fsrs";
+import {
+  invalidateLessonCaches,
+  invalidateSrsCaches,
+  invalidateStoryCaches,
+} from "@/lib/cache/tab-cache";
 import type { RepairClozeCard } from "@/lib/schemas/evaluate";
 import { normalizeLemma } from "@/lib/schemas/story";
 import { createClient } from "@/lib/supabase/client";
@@ -56,6 +61,7 @@ export async function saveVocabularyCardToSrs(
   if (error) {
     throw new Error(error.message);
   }
+  invalidateSrsCaches();
 }
 
 export async function saveRepairClozeCardsToSrs(
@@ -92,6 +98,7 @@ export async function saveRepairClozeCardsToSrs(
     throw new Error(error.message);
   }
 
+  invalidateSrsCaches();
   return rows.length;
 }
 
@@ -184,6 +191,7 @@ export async function completeLessonAndIncrementActivity(params: {
   if (dailyUpsertError) {
     throw new Error(dailyUpsertError.message);
   }
+  invalidateLessonCaches();
 }
 
 /**
@@ -236,6 +244,7 @@ export async function recordReviewActivity(params: {
     console.error("[daily_activity] Failed to upsert today's row:", upsertError);
     throw new Error(`Failed to update daily_activity: ${upsertError.message}`);
   }
+  invalidateSrsCaches();
 }
 
 /**
@@ -305,6 +314,7 @@ export async function seedStarterSrsDeck(): Promise<number> {
   if (error) {
     throw new Error(error.message);
   }
+  invalidateSrsCaches();
   return starterCards.length;
 }
 
@@ -367,6 +377,7 @@ export async function saveReaderTokenToSrs(
     throw new Error(insertError.message);
   }
 
+  invalidateSrsCaches();
   return { alreadyExists: false };
 }
 
@@ -394,6 +405,7 @@ export async function markLemmaKnown(lemma: string): Promise<string> {
     throw new Error(error.message);
   }
 
+  invalidateStoryCaches();
   return normLemma;
 }
 
@@ -433,6 +445,8 @@ export async function updateStoryReadingProgress(
 
   if (error) {
     console.error("[story_progress] Failed to save sentence index:", error);
+  } else {
+    invalidateStoryCaches();
   }
 }
 
@@ -521,5 +535,6 @@ export async function completeStoryAndIncrementWordsRead(params: {
     throw new Error(dailyError.message);
   }
 
+  invalidateStoryCaches();
   return { alreadyCompleted: false };
 }

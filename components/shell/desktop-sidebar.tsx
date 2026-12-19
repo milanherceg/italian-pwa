@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import { LogOut, Search, Settings, Snowflake } from "lucide-react";
-import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import {
   APP_TABS,
@@ -26,6 +26,13 @@ export function DesktopSidebar() {
   const shouldReduceMotion = useReducedMotion();
   const showWinter = hydrated && settings.winterAtmosphere;
   const [signingOut, setSigningOut] = React.useState(false);
+  const [pendingHref, setPendingHref] = React.useState<string | null>(null);
+
+  React.useEffect(() => {
+    setPendingHref(null);
+  }, [pathname]);
+
+  const effectivePath = pendingHref ?? pathname;
 
   const handleSignOut = async () => {
     if (signingOut) return;
@@ -54,7 +61,10 @@ export function DesktopSidebar() {
       <div className="flex flex-col gap-6 p-5">
         <Link
           href="/today"
-          prefetch={false}
+          prefetch={true}
+          onClick={() => {
+            if (pathname !== "/today") setPendingHref("/today");
+          }}
           className="group flex items-center justify-start gap-2.5 rounded-xl px-2 py-1.5 transition-colors hover:bg-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 font-serif text-lg font-semibold italic text-primary ring-1 ring-primary/15">
@@ -102,14 +112,17 @@ export function DesktopSidebar() {
           {APP_TABS.map(({ href, labelKey, icon: Icon }) => {
             const label = t.nav[labelKey];
             const isActive =
-              pathname === href || pathname.startsWith(`${href}/`);
+              effectivePath === href || effectivePath.startsWith(`${href}/`);
             const showDueBadge = href === "/review" && dueCount > 0;
 
             return (
               <Link
                 key={href}
                 href={href}
-                prefetch={false}
+                prefetch={true}
+                onClick={() => {
+                  if (pathname !== href) setPendingHref(href);
+                }}
                 title={label}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
@@ -184,13 +197,16 @@ export function DesktopSidebar() {
           <ThemeToggleButton className="w-11 justify-center px-0 lg:w-full lg:justify-start lg:px-3" />
           <Link
             href="/settings"
-            prefetch={false}
+            prefetch={true}
+            onClick={() => {
+              if (pathname !== "/settings") setPendingHref("/settings");
+            }}
             aria-label={t.nav.openSettings}
-            aria-current={pathname === "/settings" ? "page" : undefined}
+            aria-current={effectivePath === "/settings" ? "page" : undefined}
             title={t.nav.settings}
             className={cn(
               "inline-flex min-h-11 w-11 items-center justify-center gap-2.5 rounded-xl border px-0 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:w-full lg:justify-start lg:px-3",
-              pathname === "/settings"
+              effectivePath === "/settings"
                 ? "border-primary/35 bg-accent font-semibold text-primary"
                 : "border-border/80 bg-background/70 text-muted-foreground hover:border-primary/35 hover:bg-accent/60 hover:text-foreground"
             )}

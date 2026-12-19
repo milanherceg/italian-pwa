@@ -1,5 +1,6 @@
 "use client";
 
+import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
@@ -26,10 +27,17 @@ export function BottomNav() {
   const dueCount = useDueReviewsCount();
   const { t } = useTranslation();
   const shouldReduceMotion = useReducedMotion();
+  const [pendingHref, setPendingHref] = React.useState<string | null>(null);
+
+  React.useEffect(() => {
+    setPendingHref(null);
+  }, [pathname]);
 
   if (isFocusedStudyRoute(pathname)) {
     return null;
   }
+
+  const effectivePath = pendingHref ?? pathname;
 
   return (
     <div
@@ -45,14 +53,17 @@ export function BottomNav() {
         {APP_TABS.map(({ href, labelKey, icon: Icon }) => {
           const label = t.nav[labelKey];
           const isActive =
-            pathname === href || pathname.startsWith(`${href}/`);
+            effectivePath === href || effectivePath.startsWith(`${href}/`);
           const showDueBadge = href === "/review" && dueCount > 0;
 
           return (
             <Link
               key={href}
               href={href}
-              prefetch={false}
+              prefetch={true}
+              onClick={() => {
+                if (pathname !== href) setPendingHref(href);
+              }}
               aria-current={isActive ? "page" : undefined}
               className={cn(
                 "group relative flex min-h-11 min-w-11 flex-col items-center justify-center gap-1 rounded-2xl px-1 text-[11px] leading-none transition-colors duration-150 active:scale-[0.96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset",

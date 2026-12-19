@@ -8,6 +8,7 @@ import {
   writeLocalSettings,
   type AppSettings,
 } from "@/lib/settings";
+import { invalidateGoalCaches } from "@/lib/cache/tab-cache";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 import { setThemePreference } from "@/lib/theme";
@@ -112,11 +113,11 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
       try {
         const supabase = createClient();
         const {
-          data: { user },
-        } = await supabase.auth.getUser();
+          data: { session },
+        } = await supabase.auth.getSession();
         if (!active) return;
 
-        const userId = user?.id ?? null;
+        const userId = session?.user?.id ?? null;
         userIdRef.current = userId;
         setIsAuthenticated(Boolean(userId));
 
@@ -189,6 +190,9 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
         if (key === "theme") {
           setThemePreference(value as AppSettings["theme"]);
         }
+        if (key === "dailyGoalMinutes" || key === "activeCefrLevel") {
+          invalidateGoalCaches();
+        }
         setSaveStatus("saving");
         if (debounceRef.current) window.clearTimeout(debounceRef.current);
         debounceRef.current = window.setTimeout(() => {
@@ -209,6 +213,12 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
         writeLocalSettings(nextSnapshot, userIdRef.current);
         if (patch.theme !== undefined) {
           setThemePreference(patch.theme);
+        }
+        if (
+          patch.dailyGoalMinutes !== undefined ||
+          patch.activeCefrLevel !== undefined
+        ) {
+          invalidateGoalCaches();
         }
         return nextSnapshot;
       });

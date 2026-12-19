@@ -9,7 +9,12 @@ import {
   Compass,
   Search,
 } from "lucide-react";
-import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
+import {
+  getTabCache,
+  setTabCache,
+  subscribeTabCache,
+} from "@/lib/cache/tab-cache";
 import {
   AnimatedNumber,
   AnimatedProgressBar,
@@ -69,6 +74,43 @@ const LEVEL_RANK: Record<CefrLevel, number> = {
   B2: 4,
 };
 
+interface CachedDashboardPayload {
+  activeLevel: CefrLevel;
+  username: string | null;
+  minutesToday: number;
+  reviewsToday: number;
+  dueReviewsCount: number;
+  knownLemmasCount: number;
+  masteredSrsCount: number;
+  activeDatesList: string[];
+  nextLesson: HeroLessonData | null;
+  chapterCompleted: number;
+  chapterTotal: number;
+  continueStory: DailyStoryCardData | null;
+}
+
+function stateFromCache(
+  cached: CachedDashboardPayload,
+  now: Date
+): DashboardState {
+  return {
+    loading: false,
+    error: null,
+    username: cached.username,
+    minutesToday: cached.minutesToday,
+    reviewsToday: cached.reviewsToday,
+    dueReviewsCount: cached.dueReviewsCount,
+    knownLemmasCount: cached.knownLemmasCount,
+    masteredSrsCount: cached.masteredSrsCount,
+    weekSlots: getCurrentLocalWeekSlots(now),
+    activeDates: new Set(cached.activeDatesList),
+    nextLesson: cached.nextLesson,
+    chapterCompleted: cached.chapterCompleted,
+    chapterTotal: cached.chapterTotal,
+    continueStory: cached.continueStory,
+  };
+}
+
 export function TodayDashboardClient({
   geminiReady: _geminiReady,
 }: TodayDashboardClientProps) {
@@ -76,21 +118,27 @@ export function TodayDashboardClient({
   const { settings } = useSettings();
   const activeLevel = settings.activeCefrLevel;
 
-  const [state, setState] = React.useState<DashboardState>({
-    loading: supabaseReady,
-    error: null,
-    username: null,
-    minutesToday: 0,
-    reviewsToday: 0,
-    dueReviewsCount: 0,
-    knownLemmasCount: 0,
-    masteredSrsCount: 0,
-    weekSlots: getCurrentLocalWeekSlots(new Date()),
-    activeDates: new Set<string>(),
-    nextLesson: null,
-    chapterCompleted: 0,
-    chapterTotal: 0,
-    continueStory: null,
+  const [state, setState] = React.useState<DashboardState>(() => {
+    const cached = getTabCache<CachedDashboardPayload>("today");
+    if (cached && cached.data.activeLevel === activeLevel) {
+      return stateFromCache(cached.data, new Date());
+    }
+    return {
+      loading: supabaseReady,
+      error: null,
+      username: null,
+      minutesToday: 0,
+      reviewsToday: 0,
+      dueReviewsCount: 0,
+      knownLemmasCount: 0,
+      masteredSrsCount: 0,
+      weekSlots: getCurrentLocalWeekSlots(new Date()),
+      activeDates: new Set<string>(),
+      nextLesson: null,
+      chapterCompleted: 0,
+      chapterTotal: 0,
+      continueStory: null,
+    };
   });
 
   const fetchFreshDashboard = React.useCallback(async () => {
@@ -169,7 +217,7 @@ export function TodayDashboardClient({
           .select(
             "id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review"
           ),
-        supabase.auth.getUser(),
+        supabase.auth.getSession(),
       ]);
 
       if (activityRes.error) throw new Error(activityRes.error.message);
@@ -289,7 +337,38 @@ export function TodayDashboardClient({
         isMatureSrsCard(c)
       ).length;
 
-      const username = extractPinUsername(userRes.data.user?.email ?? null);
+      const username = extractPinUsername(
+        userRes.data.session?.user?.email ?? null
+      );
+
+      const nextLesson: HeroLessonData | null = candidateLesson
+        ? {
+            id: candidateLesson.id,
+            moduleId: candidateLesson.module_id,
+            title: candidateLesson.title,
+            objective: candidateLesson.objective,
+            cefrLevel: candidateLesson.cefr_level,
+            estimatedMinutes: candidateLesson.estimated_minutes,
+            orderIndex: candidateLesson.order_index,
+          }
+        : null;
+
+      const dueCount = dueRes.count ?? 0;
+
+      setTabCache<CachedDashboardPayload>("today", {
+        activeLevel,
+        username,
+        minutesToday,
+        reviewsToday,
+        dueReviewsCount: dueCount,
+        knownLemmasCount,
+        masteredSrsCount,
+        activeDatesList: Array.from(activeDates),
+        nextLesson,
+        chapterCompleted,
+        chapterTotal,
+        continueStory,
+      });
 
       setState({
         loading: false,
@@ -297,22 +376,12 @@ export function TodayDashboardClient({
         username,
         minutesToday,
         reviewsToday,
-        dueReviewsCount: dueRes.count ?? 0,
+        dueReviewsCount: dueCount,
         knownLemmasCount,
         masteredSrsCount,
         weekSlots,
         activeDates,
-        nextLesson: candidateLesson
-          ? {
-              id: candidateLesson.id,
-              moduleId: candidateLesson.module_id,
-              title: candidateLesson.title,
-              objective: candidateLesson.objective,
-              cefrLevel: candidateLesson.cefr_level,
-              estimatedMinutes: candidateLesson.estimated_minutes,
-              orderIndex: candidateLesson.order_index,
-            }
-          : null,
+        nextLesson,
         chapterCompleted,
         chapterTotal,
         continueStory,
@@ -331,20 +400,39 @@ export function TodayDashboardClient({
   }, [supabaseReady, activeLevel]);
 
   React.useEffect(() => {
-    void fetchFreshDashboard();
+    const cached = getTabCache<CachedDashboardPayload>("today");
+    if (cached && cached.data.activeLevel === activeLevel) {
+      setState(stateFromCache(cached.data, new Date()));
+      if (cached.isStale) {
+        void fetchFreshDashboard();
+      }
+    } else {
+      void fetchFreshDashboard();
+    }
+
+    const unsub = subscribeTabCache("today", () => {
+      const latest = getTabCache<CachedDashboardPayload>("today");
+      if (!latest || latest.isStale) {
+        void fetchFreshDashboard();
+      }
+    });
 
     const handleVisibility = () => {
       if (document.visibilityState === "visible") {
-        void fetchFreshDashboard();
+        const latest = getTabCache<CachedDashboardPayload>("today");
+        if (!latest || latest.isStale) {
+          void fetchFreshDashboard();
+        }
       }
     };
     window.addEventListener("focus", handleVisibility);
     document.addEventListener("visibilitychange", handleVisibility);
     return () => {
+      unsub();
       window.removeEventListener("focus", handleVisibility);
       document.removeEventListener("visibilitychange", handleVisibility);
     };
-  }, [fetchFreshDashboard]);
+  }, [activeLevel, fetchFreshDashboard]);
 
   const chapterPercent =
     state.chapterTotal > 0
@@ -372,7 +460,7 @@ export function TodayDashboardClient({
         <button
           type="button"
           onClick={openQuickLookupModal}
-          className="flex min-h-11 w-full items-center justify-between gap-3 rounded-2xl border border-black/[0.07] bg-white/80 px-4 py-2.5 text-left shadow-xs backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-white active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:border-white/[0.08] dark:bg-[#121D19]/80 dark:hover:bg-[#121D19]"
+          className="flex min-h-11 w-full items-center justify-between gap-3 rounded-2xl border border-black/[0.07] bg-white/92 px-4 py-2.5 text-left shadow-xs transition-colors hover:border-primary/40 hover:bg-white active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:border-white/[0.08] dark:bg-[#121D19]/92 dark:hover:bg-[#121D19]"
         >
           <span className="flex min-w-0 items-center gap-2.5">
             <Search aria-hidden="true" className="size-4 shrink-0 text-primary" />
@@ -434,7 +522,7 @@ export function TodayDashboardClient({
             <Link
               href="/progress"
               prefetch={false}
-              className="flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/80 p-4 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+              className="flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/92 p-4 shadow-sm transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/92"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="flex size-9 items-center justify-center rounded-2xl bg-emerald-500/12 text-emerald-700 dark:text-emerald-300">
@@ -468,7 +556,7 @@ export function TodayDashboardClient({
             <Link
               href="/path"
               prefetch={false}
-              className="flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/80 p-4 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+              className="flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/92 p-4 shadow-sm transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/92"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="flex size-9 items-center justify-center rounded-2xl bg-amber-500/12 text-amber-700 dark:text-amber-300">

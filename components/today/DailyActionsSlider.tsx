@@ -136,7 +136,7 @@ export function DailyActionsSlider({
           <Link
             href={reviewHref}
             prefetch={false}
-            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/80 p-4.5 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/92 p-4.5 shadow-sm transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/92"
           >
             <div className="flex items-start justify-between gap-2">
               <span className="flex size-10 items-center justify-center rounded-2xl bg-emerald-500/12 text-emerald-700 dark:text-emerald-300">
@@ -182,7 +182,7 @@ export function DailyActionsSlider({
           <Link
             href={storyHref}
             prefetch={false}
-            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/80 p-4.5 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/92 p-4.5 shadow-sm transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/92"
           >
             <div className="flex items-start justify-between gap-2">
               <span className="flex size-10 items-center justify-center rounded-2xl bg-amber-500/12 text-amber-700 dark:text-amber-300">
@@ -216,7 +216,7 @@ export function DailyActionsSlider({
           <Link
             href="/review/verbs"
             prefetch={false}
-            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/80 p-4.5 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/92 p-4.5 shadow-sm transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/92"
           >
             <div className="flex items-start justify-between gap-2">
               <span className="flex size-10 items-center justify-center rounded-2xl bg-sky-500/12 text-sky-700 dark:text-sky-300">
@@ -248,7 +248,7 @@ export function DailyActionsSlider({
           <Link
             href={`/exam/${activeLevel}`}
             prefetch={false}
-            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/80 p-4.5 shadow-sm backdrop-blur-md transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/80"
+            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-black/[0.06] bg-white/92 p-4.5 shadow-sm transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/92"
           >
             <div className="flex items-start justify-between gap-2">
               <span className="flex size-10 items-center justify-center rounded-2xl bg-violet-500/12 text-violet-700 dark:text-violet-300">

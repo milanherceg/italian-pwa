@@ -22,6 +22,11 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { formatIntervalMs, State, type SrsCardRow } from "@/lib/fsrs";
+import {
+  getTabCache,
+  setTabCache,
+  subscribeTabCache,
+} from "@/lib/cache/tab-cache";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { seedStarterSrsDeck } from "@/lib/study-db";
 import { isSupabaseConfigured } from "@/lib/supabase";
@@ -33,27 +38,42 @@ const CARD_TYPE_LABELS: Record<SrsCardRow["card_type"], string> = {
   mistake_repair: "Ispravak pogrešaka",
 };
 
+type ReviewCardSummary = Pick<
+  SrsCardRow,
+  "id" | "card_type" | "front_italian" | "back_english" | "due" | "state"
+>;
+
 interface DeckState {
   loading: boolean;
   error: string | null;
-  cards: SrsCardRow[];
+  cards: ReviewCardSummary[];
   dueCount: number;
   nextDueInLabel: string | null;
   snapshotMs: number;
 }
 
 export function ReviewHubClient() {
-  const { t, lang } = useTranslation();
+  const { t } = useTranslation();
   const supabaseReady = isSupabaseConfigured();
 
   const [seeding, setSeeding] = React.useState(false);
-  const [deck, setDeck] = React.useState<DeckState>({
-    loading: supabaseReady,
-    error: null,
-    cards: [],
-    dueCount: 0,
-    nextDueInLabel: null,
-    snapshotMs: 0,
+  const [deck, setDeck] = React.useState<DeckState>(() => {
+    const cached = getTabCache<Omit<DeckState, "loading" | "error">>("review");
+    if (cached) {
+      return {
+        loading: false,
+        error: null,
+        ...cached.data,
+      };
+    }
+    return {
+      loading: supabaseReady,
+      error: null,
+      cards: [],
+      dueCount: 0,
+      nextDueInLabel: null,
+      snapshotMs: 0,
+    };
   });
 
   const fetchFreshDeck = React.useCallback(async () => {
@@ -61,41 +81,42 @@ export function ReviewHubClient() {
 
     try {
       const supabase = createClient();
-      const now = new Date();
-      const nowMs = now.getTime();
-      const nowIso = now.toISOString();
+      const nowMs = Date.now();
 
-      const [allCardsRes, dueCountRes] = await Promise.all([
-        supabase
-          .from("srs_cards")
-          .select("*")
-          .order("due", { ascending: true }),
-        supabase
-          .from("srs_cards")
-          .select("id", { count: "exact", head: true })
-          .lte("due", nowIso),
-      ]);
+      const allCardsRes = await supabase
+        .from("srs_cards")
+        .select("id, card_type, front_italian, back_english, due, state")
+        .order("due", { ascending: true });
 
       if (allCardsRes.error) throw new Error(allCardsRes.error.message);
-      if (dueCountRes.error) throw new Error(dueCountRes.error.message);
 
-      const allRows = allCardsRes.data ?? [];
-      const exactDueCount = dueCountRes.count ?? 0;
+      const allRows = (allCardsRes.data ?? []) as ReviewCardSummary[];
+      let exactDueCount = 0;
+      let nextUpcoming: ReviewCardSummary | undefined;
+      for (const r of allRows) {
+        if (new Date(r.due).getTime() <= nowMs) {
+          exactDueCount += 1;
+        } else if (!nextUpcoming) {
+          nextUpcoming = r;
+        }
+      }
 
-      const nextUpcoming = allRows.find(
-        (r) => new Date(r.due).getTime() > nowMs
-      );
       const nextLabel = nextUpcoming
         ? formatIntervalMs(new Date(nextUpcoming.due).getTime() - nowMs)
         : null;
 
-      setDeck({
-        loading: false,
-        error: null,
+      const payload = {
         cards: allRows,
         dueCount: exactDueCount,
         nextDueInLabel: nextLabel,
         snapshotMs: nowMs,
+      };
+      setTabCache("review", payload);
+
+      setDeck({
+        loading: false,
+        error: null,
+        ...payload,
       });
     } catch (err) {
       console.error("[review] Failed to fetch srs_cards:", err);
@@ -111,16 +132,35 @@ export function ReviewHubClient() {
   }, [supabaseReady]);
 
   React.useEffect(() => {
-    void fetchFreshDeck();
+    const cached = getTabCache<Omit<DeckState, "loading" | "error">>("review");
+    if (cached) {
+      setDeck({ loading: false, error: null, ...cached.data });
+      if (cached.isStale) {
+        void fetchFreshDeck();
+      }
+    } else {
+      void fetchFreshDeck();
+    }
+
+    const unsub = subscribeTabCache("review", () => {
+      const latest = getTabCache<Omit<DeckState, "loading" | "error">>("review");
+      if (!latest || latest.isStale) {
+        void fetchFreshDeck();
+      }
+    });
 
     const handleVisibility = () => {
       if (document.visibilityState === "visible") {
-        void fetchFreshDeck();
+        const latest = getTabCache<Omit<DeckState, "loading" | "error">>("review");
+        if (!latest || latest.isStale) {
+          void fetchFreshDeck();
+        }
       }
     };
     window.addEventListener("focus", handleVisibility);
     document.addEventListener("visibilitychange", handleVisibility);
     return () => {
+      unsub();
       window.removeEventListener("focus", handleVisibility);
       document.removeEventListener("visibilitychange", handleVisibility);
     };

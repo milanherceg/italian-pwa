@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
-import { QuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { QuickLookupLauncher } from "@/components/features/reference/QuickLookupLauncher";
 import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
 import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
@@ -79,7 +79,7 @@ export default function RootLayout({
           <AmbientBackground />
           <WinterAtmosphere />
           {children}
-          <QuickLookupModal />
+          <QuickLookupLauncher />
         </SettingsProvider>
       </body>
     </html>

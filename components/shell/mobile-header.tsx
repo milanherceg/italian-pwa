@@ -4,7 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search, Settings, Snowflake } from "lucide-react";
-import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
+import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { cn } from "@/lib/utils";
@@ -32,7 +32,7 @@ export function MobileHeader() {
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link
           href="/today"
-          prefetch={false}
+          prefetch={true}
           className="inline-flex min-h-11 items-center gap-2.5 rounded-xl pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 font-serif text-base font-semibold italic text-primary ring-1 ring-primary/15">
@@ -66,7 +66,7 @@ export function MobileHeader() {
           </button>
           <Link
             href="/settings"
-            prefetch={false}
+            prefetch={true}
             aria-label={t.nav.openSettings}
             aria-current={isSettings ? "page" : undefined}
             className={cn(

@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import { usePathname } from "next/navigation";
 import {
   BarChart3,
   BookOpen,
@@ -11,6 +10,11 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { extractPinUsername } from "@/lib/auth/pin-auth";
+import {
+  getTabCache,
+  setTabCache,
+  subscribeTabCache,
+} from "@/lib/cache/tab-cache";
 import { getLocalDateString } from "@/lib/date";
 import type { Translations } from "@/lib/i18n/types";
 import { isSupabaseConfigured } from "@/lib/supabase";
@@ -51,6 +55,13 @@ export interface UserStatusMetrics {
   username: string | null;
 }
 
+const DEFAULT_METRICS: UserStatusMetrics = {
+  dueCount: 0,
+  streakDays: 0,
+  totalXp: 0,
+  username: null,
+};
+
 function computeStreakFromDates(activeDates: Set<string>, now: Date): number {
   let streak = 0;
   const cursor = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
@@ -72,24 +83,42 @@ function computeStreakFromDates(activeDates: Set<string>, now: Date): number {
   return streak;
 }
 
-export function useUserStatusMetrics(): UserStatusMetrics {
-  const pathname = usePathname();
-  const [metrics, setMetrics] = React.useState<UserStatusMetrics>({
-    dueCount: 0,
-    streakDays: 0,
-    totalXp: 0,
-    username: null,
-  });
+// Shared module-level store so TopStatusBar, DesktopSidebar, and BottomNav
+// share one single Supabase fetch & in-flight promise instead of 3x duplicates.
+let sharedMetrics: UserStatusMetrics = DEFAULT_METRICS;
+let inflightMetricsPromise: Promise<void> | null = null;
+const metricsSubscribers = new Set<() => void>();
+let visibilityListenerAttached = false;
 
-  const refreshMetrics = React.useCallback(async () => {
-    if (!isSupabaseConfigured()) return;
-    await Promise.resolve();
+function notifyMetricsSubscribers(): void {
+  for (const fn of metricsSubscribers) {
+    fn();
+  }
+}
+
+async function fetchSharedMetrics(force = false): Promise<void> {
+  if (!isSupabaseConfigured()) return;
+
+  const cached = getTabCache<UserStatusMetrics>("shell-metrics");
+  if (cached) {
+    sharedMetrics = cached.data;
+    notifyMetricsSubscribers();
+    if (!force && !cached.isStale) {
+      return;
+    }
+  }
+
+  if (inflightMetricsPromise) {
+    return inflightMetricsPromise;
+  }
+
+  inflightMetricsPromise = (async () => {
     try {
       const supabase = createClient();
       const now = new Date();
       const nowIso = now.toISOString();
 
-      const [dueRes, activityRes, userRes] = await Promise.all([
+      const [dueRes, activityRes, sessionRes] = await Promise.all([
         supabase
           .from("srs_cards")
           .select("id", { count: "exact", head: true })
@@ -101,7 +130,7 @@ export function useUserStatusMetrics(): UserStatusMetrics {
           )
           .order("activity_date", { ascending: false })
           .limit(90),
-        supabase.auth.getUser(),
+        supabase.auth.getSession(),
       ]);
 
       const activeDates = new Set<string>();
@@ -124,41 +153,70 @@ export function useUserStatusMetrics(): UserStatusMetrics {
       }
 
       const streakDays = computeStreakFromDates(activeDates, now);
-      const email = userRes.data.user?.email ?? null;
+      const email = sessionRes.data.session?.user?.email ?? null;
       const username = extractPinUsername(email);
 
-      setMetrics({
+      const next: UserStatusMetrics = {
         dueCount:
           !dueRes.error && typeof dueRes.count === "number" ? dueRes.count : 0,
         streakDays,
         totalXp,
         username,
-      });
+      };
+      sharedMetrics = next;
+      setTabCache("shell-metrics", next);
+      notifyMetricsSubscribers();
     } catch {
       // Non-blocking status sync
+    } finally {
+      inflightMetricsPromise = null;
     }
-  }, []);
+  })();
+
+  return inflightMetricsPromise;
+}
+
+export function useUserStatusMetrics(): UserStatusMetrics {
+  const [metrics, setMetrics] = React.useState<UserStatusMetrics>(() => {
+    const cached = getTabCache<UserStatusMetrics>("shell-metrics");
+    if (cached) {
+      sharedMetrics = cached.data;
+    }
+    return sharedMetrics;
+  });
 
   React.useEffect(() => {
-    let active = true;
-    const run = () => {
-      if (active) void refreshMetrics();
-    };
-    queueMicrotask(run);
+    const update = () => setMetrics(sharedMetrics);
+    metricsSubscribers.add(update);
 
-    const onVisible = () => {
-      if (document.visibilityState === "visible") {
-        run();
+    const unsubCache = subscribeTabCache("shell-metrics", () => {
+      const cached = getTabCache<UserStatusMetrics>("shell-metrics");
+      if (!cached || cached.isStale) {
+        void fetchSharedMetrics(true);
+      } else {
+        sharedMetrics = cached.data;
+        update();
       }
-    };
-    window.addEventListener("focus", onVisible);
-    document.addEventListener("visibilitychange", onVisible);
+    });
+
+    if (!visibilityListenerAttached && typeof document !== "undefined") {
+      visibilityListenerAttached = true;
+      const onVisible = () => {
+        if (document.visibilityState === "visible") {
+          void fetchSharedMetrics(false);
+        }
+      };
+      window.addEventListener("focus", onVisible);
+      document.addEventListener("visibilitychange", onVisible);
+    }
+
+    void fetchSharedMetrics(false);
+
     return () => {
-      active = false;
-      window.removeEventListener("focus", onVisible);
-      document.removeEventListener("visibilitychange", onVisible);
+      metricsSubscribers.delete(update);
+      unsubCache();
     };
-  }, [pathname, refreshMetrics]);
+  }, []);
 
   return metrics;
 }

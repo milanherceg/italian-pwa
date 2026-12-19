@@ -3,7 +3,7 @@
 import * as React from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import {
   ArrowRight,
   Award,
@@ -53,18 +53,31 @@ import {
   X,
   Zap,
 } from "lucide-react";
-import { GrammarGuideSheet } from "@/components/grammar/GrammarGuideSheet";
+import dynamic from "next/dynamic";
 import { useSettings } from "@/components/providers/SettingsProvider";
+
+const GrammarGuideSheet = dynamic(
+  () =>
+    import("@/components/grammar/GrammarGuideSheet").then(
+      (mod) => mod.GrammarGuideSheet
+    ),
+  { ssr: false }
+);
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import {
+  getTabCache,
+  setTabCache,
+  subscribeTabCache,
+} from "@/lib/cache/tab-cache";
+import {
   CHAPTER_STORIES,
   getModuleStoryEpisode,
   type StoryIconKey,
 } from "@/lib/curriculum/story-journey";
-import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
+import type { ModuleGrammarGuide } from "@/lib/grammar/types";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import {
   getLevelCompletion,
@@ -74,6 +87,8 @@ import {
   isLevelUnlocked,
   type LevelCountsMap,
 } from "@/lib/progression";
+import { isSupabaseConfigured } from "@/lib/supabase";
+import { createClient } from "@/lib/supabase/client";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -102,10 +117,105 @@ export interface PathModuleItem {
 }
 
 interface CurriculumPathClientProps {
-  modules: PathModuleItem[];
+  modules?: PathModuleItem[];
   initialLevel?: CefrLevel;
   lockedNoticeLevel?: CefrLevel | null;
   fromLessonId?: string | null;
+}
+
+const LEVEL_RANK: Record<CefrLevel, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
+
+async function fetchPathModulesFromSupabase(): Promise<PathModuleItem[]> {
+  const supabase = createClient();
+  const [modulesRes, lessonsRes, progressRes] = await Promise.all([
+    supabase
+      .from("modules")
+      .select("id, cefr_level, order_index, title, grammar_focus, lexical_focus")
+      .order("order_index", { ascending: true }),
+    supabase
+      .from("lessons")
+      .select(
+        "id, module_id, cefr_level, order_index, title, objective, estimated_minutes"
+      )
+      .order("order_index", { ascending: true }),
+    supabase.from("lesson_progress").select("lesson_id, status, last_score"),
+  ]);
+
+  if (modulesRes.error) {
+    throw new Error(modulesRes.error.message);
+  }
+
+  const progressMap = new Map<
+    string,
+    { status: LessonStatus; lastScore: number | null }
+  >();
+  for (const row of progressRes.data ?? []) {
+    progressMap.set(row.lesson_id, {
+      status: row.status,
+      lastScore: row.last_score,
+    });
+  }
+
+  const lessonsByModule = new Map<string, PathModuleItem["lessons"]>();
+  for (const lesson of lessonsRes.data ?? []) {
+    const prog = progressMap.get(lesson.id);
+    const list = lessonsByModule.get(lesson.module_id) ?? [];
+    list.push({
+      id: lesson.id,
+      moduleId: lesson.module_id,
+      cefrLevel: lesson.cefr_level,
+      orderIndex: lesson.order_index,
+      title: lesson.title,
+      objective: lesson.objective,
+      estimatedMinutes: lesson.estimated_minutes,
+      status: prog?.status ?? "not_started",
+      lastScore: prog?.lastScore ?? null,
+    });
+    lessonsByModule.set(lesson.module_id, list);
+  }
+
+  return (modulesRes.data ?? [])
+    .map((mod) => {
+      const modLessons = [...(lessonsByModule.get(mod.id) ?? [])].sort(
+        (a, b) =>
+          a.orderIndex - b.orderIndex ||
+          a.id.localeCompare(b.id, undefined, { numeric: true })
+      );
+      return {
+        id: mod.id,
+        cefrLevel: mod.cefr_level,
+        orderIndex: mod.order_index,
+        title: mod.title,
+        grammarFocus: mod.grammar_focus,
+        lexicalFocus: mod.lexical_focus,
+        lessons: modLessons,
+      };
+    })
+    .sort(
+      (a, b) =>
+        LEVEL_RANK[a.cefrLevel] - LEVEL_RANK[b.cefrLevel] ||
+        a.orderIndex - b.orderIndex ||
+        a.id.localeCompare(b.id, undefined, { numeric: true })
+    );
+}
+
+function resolveInitialLevel(
+  modules: PathModuleItem[],
+  requestedLevel: CefrLevel | null,
+  fromLessonId: string | null
+): CefrLevel {
+  if (requestedLevel) return requestedLevel;
+  const fromModule = fromLessonId
+    ? modules.find((m) => m.lessons.some((l) => l.id === fromLessonId))
+    : undefined;
+  const fromModuleHasIncomplete = fromModule
+    ? fromModule.lessons.some((l) => l.status !== "completed")
+    : false;
+  const activeModule =
+    (fromModuleHasIncomplete ? fromModule : undefined) ??
+    modules.find((m) => m.lessons.some((l) => l.status !== "completed")) ??
+    modules[0];
+  return activeModule?.cefrLevel ?? "A1";
 }
 
 const STORY_ICON_MAP: Record<StoryIconKey, typeof Compass> = {
@@ -172,21 +282,118 @@ function getLessonTypeInfo(lesson: PathLessonItem): {
 const S_CURVE_OFFSETS_PX = [0, 56, 0, -56] as const;
 
 export function CurriculumPathClient({
-  modules,
-  initialLevel = "A1",
-  lockedNoticeLevel = null,
-  fromLessonId = null,
+  modules: initialModules,
+  initialLevel: initialLevelProp,
+  lockedNoticeLevel: lockedNoticeProp = null,
+  fromLessonId: fromLessonProp = null,
 }: CurriculumPathClientProps) {
   const { t } = useTranslation();
   const { settings } = useSettings();
   const router = useRouter();
-  const [selectedLevel, setSelectedLevel] =
-    React.useState<CefrLevel>(initialLevel);
+  const searchParams = useSearchParams();
+  const supabaseReady = isSupabaseConfigured();
+
+  const lockedParam = searchParams.get("locked")?.toUpperCase();
+  const levelParam = searchParams.get("level")?.toUpperCase();
+  const fromLessonId =
+    searchParams.get("fromLesson")?.trim() || fromLessonProp || null;
+  const lockedNoticeLevel = CEFR_LEVELS.includes(lockedParam as CefrLevel)
+    ? (lockedParam as CefrLevel)
+    : lockedNoticeProp;
+  const requestedLevel = CEFR_LEVELS.includes(levelParam as CefrLevel)
+    ? (levelParam as CefrLevel)
+    : (initialLevelProp ?? null);
+
+  const [pathState, setPathState] = React.useState<{
+    loading: boolean;
+    error: string | null;
+    modules: PathModuleItem[];
+  }>(() => {
+    if (initialModules && initialModules.length > 0) {
+      return { loading: false, error: null, modules: initialModules };
+    }
+    const cached = getTabCache<PathModuleItem[]>("path");
+    if (cached) {
+      return { loading: false, error: null, modules: cached.data };
+    }
+    return { loading: supabaseReady, error: null, modules: [] };
+  });
+
+  const modules = pathState.modules;
+  const [selectedLevel, setSelectedLevel] = React.useState<CefrLevel>(() =>
+    resolveInitialLevel(modules, requestedLevel, fromLessonId)
+  );
+  const userPickedLevelRef = React.useRef(Boolean(requestedLevel));
   const [dismissedLockedNotice, setDismissedLockedNotice] =
     React.useState(false);
 
-  // Active Grammar Guide Sheet state
+  const loadPath = React.useCallback(async () => {
+    if (!supabaseReady) return;
+    try {
+      const fresh = await fetchPathModulesFromSupabase();
+      setTabCache("path", fresh);
+      setPathState({ loading: false, error: null, modules: fresh });
+      if (!userPickedLevelRef.current) {
+        setSelectedLevel(resolveInitialLevel(fresh, requestedLevel, fromLessonId));
+      }
+    } catch (err) {
+      setPathState((prev) => ({
+        ...prev,
+        loading: false,
+        error:
+          err instanceof Error
+            ? err.message
+            : "Nije moguće učitati module.",
+      }));
+    }
+  }, [supabaseReady, requestedLevel, fromLessonId]);
+
+  React.useEffect(() => {
+    if (initialModules && initialModules.length > 0) {
+      setTabCache("path", initialModules);
+      return;
+    }
+    const cached = getTabCache<PathModuleItem[]>("path");
+    if (cached) {
+      setPathState({ loading: false, error: null, modules: cached.data });
+      if (cached.isStale) {
+        void loadPath();
+      }
+    } else {
+      void loadPath();
+    }
+
+    const unsub = subscribeTabCache("path", () => {
+      const latest = getTabCache<PathModuleItem[]>("path");
+      if (!latest || latest.isStale) {
+        void loadPath();
+      }
+    });
+    return () => {
+      unsub();
+    };
+  }, [initialModules, loadPath]);
+
+  // Active Grammar Guide Sheet state (lazy-loaded module guides)
   const [guideModuleId, setGuideModuleId] = React.useState<string | null>(null);
+  const [activeGuide, setActiveGuide] =
+    React.useState<ModuleGrammarGuide | null>(null);
+
+  React.useEffect(() => {
+    if (!guideModuleId) {
+      setActiveGuide(null);
+      return;
+    }
+    let cancelled = false;
+    void import("@/lib/grammar/module-guides").then((mod) => {
+      if (!cancelled) {
+        setActiveGuide(mod.getModuleGrammarGuide(guideModuleId));
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [guideModuleId]);
 
   // Selected lesson bottom sheet / modal state
   const [selectedLesson, setSelectedLesson] =
@@ -331,10 +538,24 @@ export function CurriculumPathClient({
       : 0;
   const levelXp = levelStats.completed * 50;
   const chapterMeta = CHAPTER_STORIES[selectedLevel];
-  const activeGuide = React.useMemo(
-    () => (guideModuleId ? getModuleGrammarGuide(guideModuleId) : null),
-    [guideModuleId]
-  );
+
+  if (pathState.error && modules.length === 0) {
+    return (
+      <Card className="text-sm text-destructive">
+        Nije moguće učitati module: {pathState.error}
+      </Card>
+    );
+  }
+
+  if (pathState.loading && modules.length === 0) {
+    return (
+      <div className="flex flex-col gap-3.5" aria-busy="true">
+        <div className="h-13 rounded-xl bg-secondary animate-pulse" />
+        <Card className="h-40 animate-pulse bg-card/70" />
+        <Card className="h-36 animate-pulse bg-card/70" />
+      </div>
+    );
+  }
 
   return (
     <div className="flex flex-col gap-5 pb-12">

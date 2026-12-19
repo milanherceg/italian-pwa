@@ -179,7 +179,7 @@ export function DailyPhrasesSlider({ activeLevel }: DailyPhrasesSliderProps) {
               aria-pressed={isFlipped}
               aria-label={`${phrase.italian} — dodirni za prijevod`}
               className={cn(
-                "flex min-h-[196px] w-[84%] shrink-0 cursor-pointer snap-start flex-col justify-between gap-3 rounded-3xl border p-5 text-left shadow-sm backdrop-blur-md transition-all duration-200 select-none sm:w-[320px]",
+                "flex min-h-[196px] w-[84%] shrink-0 cursor-pointer snap-start flex-col justify-between gap-3 rounded-3xl border p-5 text-left shadow-sm transition-all duration-200 select-none sm:w-[320px]",
                 isFlipped
                   ? "border-primary/35 bg-emerald-50/90 dark:border-emerald-400/30 dark:bg-[#162821]/90"
                   : "border-black/[0.06] bg-white/80 hover:border-primary/25 dark:border-white/[0.08] dark:bg-[#121D19]/80"

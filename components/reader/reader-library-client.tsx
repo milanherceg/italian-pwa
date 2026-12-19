@@ -12,8 +12,16 @@ import {
   Sparkles,
   Trash2,
 } from "lucide-react";
-import { ImportStoryModal } from "@/components/reader/import-story-modal";
+import dynamic from "next/dynamic";
 import { Badge } from "@/components/ui/badge";
+
+const ImportStoryModal = dynamic(
+  () =>
+    import("@/components/reader/import-story-modal").then(
+      (mod) => mod.ImportStoryModal
+    ),
+  { ssr: false }
+);
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -24,18 +32,49 @@ import {
 } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import {
+  getTabCache,
+  invalidateStoryCaches,
+  setTabCache,
+  subscribeTabCache,
+} from "@/lib/cache/tab-cache";
+import {
   extractUniqueStoryLemmas,
   normalizeLemma,
   type Story,
 } from "@/lib/schemas/story";
-import { isSupabaseConfigured, type Database } from "@/lib/supabase";
+import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 type StoryFilter = "ALL" | CefrLevel | "IMPORTED";
-type StoryRow = Database["public"]["Tables"]["stories"]["Row"];
-type StoryProgressRow = Database["public"]["Tables"]["story_progress"]["Row"];
+const STORY_META_CACHE_KEY = "italiano:story-meta-v1";
+
+interface CachedStoryMeta {
+  excerpt: string;
+  uniqueLemmas: string[];
+}
+
+function readStoryMetaCache(): Record<string, CachedStoryMeta> {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(STORY_META_CACHE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, CachedStoryMeta>;
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeStoryMetaCache(cache: Record<string, CachedStoryMeta>): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(STORY_META_CACHE_KEY, JSON.stringify(cache));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
 
 type ReadingStatus = "unread" | "in_progress" | "finished";
 
@@ -93,10 +132,20 @@ export function ReaderLibraryClient() {
     loading: boolean;
     error: string | null;
     stories: EnrichedStoryCard[];
-  }>({
-    loading: supabaseReady,
-    error: null,
-    stories: [],
+  }>(() => {
+    const cached = getTabCache<EnrichedStoryCard[]>("reader");
+    if (cached) {
+      return {
+        loading: false,
+        error: null,
+        stories: cached.data,
+      };
+    }
+    return {
+      loading: supabaseReady,
+      error: null,
+      stories: [],
+    };
   });
   const { loading, error, stories } = library;
 
@@ -106,24 +155,65 @@ export function ReaderLibraryClient() {
 
     try {
       const supabase = createClient();
-      const {
-        data: { user: authUser },
-      } = await supabase.auth.getUser();
-      const currentUserId = authUser?.id ?? null;
 
-      const [storiesRes, progressRes, knownRes, srsRes] = await Promise.all([
-        supabase.from("stories").select("*").order("id", { ascending: true }),
-        supabase.from("story_progress").select("*"),
-        supabase.from("known_words").select("lemma"),
-        supabase.from("srs_cards").select("lemma"),
-      ]);
+      const [sessionRes, storiesRes, progressRes, knownRes, srsRes] =
+        await Promise.all([
+          supabase.auth.getSession(),
+          supabase
+            .from("stories")
+            .select(
+              "id, cefr_level, title, topic_tag, word_count, source_type, user_id"
+            )
+            .order("id", { ascending: true }),
+          supabase
+            .from("story_progress")
+            .select("story_id, status, quiz_score"),
+          supabase.from("known_words").select("lemma"),
+          supabase.from("srs_cards").select("lemma"),
+        ]);
+
+      const currentUserId = sessionRes.data.session?.user?.id ?? null;
 
       if (storiesRes.error) throw new Error(storiesRes.error.message);
       if (progressRes.error) throw new Error(progressRes.error.message);
       if (knownRes.error) throw new Error(knownRes.error.message);
       if (srsRes.error) throw new Error(srsRes.error.message);
 
-      const progressMap = new Map<string, StoryProgressRow>();
+      const storyRows = storiesRes.data ?? [];
+      const metaCache = readStoryMetaCache();
+      const missingIds = storyRows
+        .map((r) => r.id)
+        .filter((id) => !metaCache[id]);
+
+      if (missingIds.length > 0) {
+        const { data: contentRows, error: contentErr } = await supabase
+          .from("stories")
+          .select("id, content")
+          .in("id", missingIds);
+
+        if (!contentErr && contentRows) {
+          for (const cRow of contentRows) {
+            const content = cRow.content as Story | null;
+            const sentences =
+              content && Array.isArray(content.sentences)
+                ? content.sentences
+                : [];
+            metaCache[cRow.id] = {
+              excerpt: sentences[0]?.italian?.trim() ?? "",
+              uniqueLemmas:
+                sentences.length > 0
+                  ? extractUniqueStoryLemmas({ sentences })
+                  : [],
+            };
+          }
+          writeStoryMetaCache(metaCache);
+        }
+      }
+
+      const progressMap = new Map<
+        string,
+        { status: string; quiz_score: number | null }
+      >();
       for (const row of progressRes.data ?? []) {
         progressMap.set(row.story_id, row);
       }
@@ -142,16 +232,11 @@ export function ReaderLibraryClient() {
         }
       }
 
-      const enriched: EnrichedStoryCard[] = (storiesRes.data ?? [])
+      const enriched: EnrichedStoryCard[] = storyRows
         .map((row) => {
-          const content = row.content as Story | null;
-          const sentences =
-            content && Array.isArray(content.sentences)
-              ? content.sentences
-              : [];
-          const excerpt = sentences[0]?.italian?.trim() ?? "";
-          const lemmas =
-            sentences.length > 0 ? extractUniqueStoryLemmas({ sentences }) : [];
+          const meta = metaCache[row.id];
+          const excerpt = meta?.excerpt ?? "";
+          const lemmas = meta?.uniqueLemmas ?? [];
 
           let knownCount = 0;
           let learningCount = 0;
@@ -202,6 +287,7 @@ export function ReaderLibraryClient() {
             a.id.localeCompare(b.id)
         );
 
+      setTabCache("reader", enriched);
       setLibrary({
         loading: false,
         error: null,
@@ -221,16 +307,35 @@ export function ReaderLibraryClient() {
   }, [supabaseReady]);
 
   React.useEffect(() => {
-    void fetchReaderLibrary();
+    const cached = getTabCache<EnrichedStoryCard[]>("reader");
+    if (cached) {
+      setLibrary({ loading: false, error: null, stories: cached.data });
+      if (cached.isStale) {
+        void fetchReaderLibrary();
+      }
+    } else {
+      void fetchReaderLibrary();
+    }
+
+    const unsub = subscribeTabCache("reader", () => {
+      const latest = getTabCache<EnrichedStoryCard[]>("reader");
+      if (!latest || latest.isStale) {
+        void fetchReaderLibrary();
+      }
+    });
 
     const onVisible = () => {
       if (document.visibilityState === "visible") {
-        void fetchReaderLibrary();
+        const latest = getTabCache<EnrichedStoryCard[]>("reader");
+        if (!latest || latest.isStale) {
+          void fetchReaderLibrary();
+        }
       }
     };
     window.addEventListener("focus", onVisible);
     document.addEventListener("visibilitychange", onVisible);
     return () => {
+      unsub();
       window.removeEventListener("focus", onVisible);
       document.removeEventListener("visibilitychange", onVisible);
     };
@@ -270,9 +375,12 @@ export function ReaderLibraryClient() {
         .delete()
         .eq("id", storyId);
       if (delError) throw new Error(delError.message);
+      const nextStories = stories.filter((s) => s.id !== storyId);
+      setTabCache("reader", nextStories);
+      invalidateStoryCaches();
       setLibrary((prev) => ({
         ...prev,
-        stories: prev.stories.filter((s) => s.id !== storyId),
+        stories: nextStories,
       }));
     } catch (err) {
       setLibrary((prev) => ({

@@ -187,58 +187,27 @@ summary::-webkit-details-marker {
   animation: tactile-shake 0.32s ease-in-out;
 }
 
+@keyframes route-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.route-fade-in {
+  animation: route-fade-in 140ms ease-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .route-fade-in {
+    animation: none;
+  }
   .winter-snowflake {
     animation: none;
     display: none;
   }
-  .ambient-orb-a,
-  .ambient-orb-b,
-  .ambient-orb-c {
-    animation: none !important;
-  }
-}
-
-@keyframes ambient-drift-a {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  100% {
-    transform: translate3d(3%, 4%, 0) scale(1.06);
-  }
-}
-
-@keyframes ambient-drift-b {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  100% {
-    transform: translate3d(-4%, 3%, 0) scale(1.05);
-  }
-}
-
-@keyframes ambient-drift-c {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  100% {
-    transform: translate3d(2%, -3%, 0) scale(1.07);
-  }
-}
-
-.ambient-orb-a {
-  will-change: transform;
-  animation: ambient-drift-a 24s ease-in-out infinite alternate;
-}
-
-.ambient-orb-b {
-  will-change: transform;
-  animation: ambient-drift-b 28s ease-in-out infinite alternate;
-}
-
-.ambient-orb-c {
-  will-change: transform;
-  animation: ambient-drift-c 32s ease-in-out infinite alternate;
 }
 
 .no-scrollbar {

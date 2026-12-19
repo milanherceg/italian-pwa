@@ -45,7 +45,7 @@ export function getTabTitleForPath(pathname: string): string {
   const match = APP_TABS.find(
     (tab) => pathname === tab.href || pathname.startsWith(`${tab.href}/`)
   );
-  return match?.label ?? "Italiano";
+  return match?.label ?? "Parla";
 }
 
 export interface UserStatusMetrics {

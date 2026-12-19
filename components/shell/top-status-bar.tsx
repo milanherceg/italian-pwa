@@ -4,6 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Flame, Search, Settings, Snowflake, Sparkles } from "lucide-react";
+import { ParlaLogo } from "@/components/brand/ParlaLogo";
 import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import {
@@ -40,19 +41,15 @@ export function TopStatusBar() {
       )}
 
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
-        {/* Left: Brand emblem + current tab title */}
+        {/* Left: Parla wordmark + current tab context */}
         <div className="flex min-w-0 items-center gap-2.5">
           <Link
             href="/today"
             prefetch={true}
+            aria-label="Parla — Danas"
             className="inline-flex min-h-10 items-center gap-2 rounded-xl pr-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:hidden"
           >
-            <span className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-primary/12 font-serif text-base font-semibold italic text-primary ring-1 ring-primary/20">
-              I
-            </span>
-            <span className="truncate font-serif text-lg font-semibold tracking-tight text-foreground">
-              {tabTitle}
-            </span>
+            <ParlaLogo variant="wordmark" size="sm" />
             {showWinter && (
               <Snowflake
                 aria-hidden="true"
@@ -62,7 +59,15 @@ export function TopStatusBar() {
             )}
           </Link>
 
-          <div className="hidden items-center gap-2.5 md:flex">
+          <div className="hidden items-center gap-3 md:flex">
+            <Link
+              href="/today"
+              prefetch={true}
+              aria-label="Parla — Danas"
+              className="inline-flex items-center rounded-lg py-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:hidden"
+            >
+              <ParlaLogo variant="wordmark" size="sm" />
+            </Link>
             <span className="font-serif text-lg font-semibold tracking-tight text-foreground">
               {tabTitle}
             </span>

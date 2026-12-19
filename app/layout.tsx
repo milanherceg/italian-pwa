@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
-import { Inter, Newsreader } from "next/font/google";
+import { Fraunces, Inter, Newsreader } from "next/font/google";
 import { QuickLookupLauncher } from "@/components/features/reference/QuickLookupLauncher";
 import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
@@ -21,28 +21,37 @@ const newsreader = Newsreader({
   style: ["normal", "italic"],
 });
 
+const fraunces = Fraunces({
+  variable: "--font-brand-serif",
+  subsets: ["latin"],
+  weight: ["700"],
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: {
-    default: "Italiano Studio — CEFR A1–B2",
-    template: "%s · Italiano Studio",
+    default: "Parla — Nauči talijanski",
+    template: "%s · Parla",
   },
   description:
-    "Učenje talijanskog jezika (CEFR A1–B2) s prilagođenim pričama, FSRS ponavljanjem i pametnim vježbama.",
-  applicationName: "Italiano Studio",
+    "Pričaj talijanski od prvog dana. Interaktivni tečaj talijanskog jezika za govornike hrvatskog (CEFR A1–B2) uz priče, FSRS ponavljanje i pametne vježbe.",
+  applicationName: "Parla",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Italiano",
+    title: "Parla",
   },
   formatDetection: {
     telephone: false,
   },
   icons: {
     icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
       { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-      { url: "/icons/icon-192.svg", type: "image/svg+xml" },
     ],
-    apple: "/icons/icon-192.png",
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
   },
 };
 
@@ -67,7 +76,7 @@ export default function RootLayout({
     <html
       lang="hr"
       suppressHydrationWarning
-      className={`${inter.variable} ${newsreader.variable} antialiased`}
+      className={`${inter.variable} ${newsreader.variable} ${fraunces.variable} antialiased`}
     >
       <head>
         <meta name="color-scheme" content="light dark" />

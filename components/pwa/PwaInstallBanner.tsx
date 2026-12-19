@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { Download, Smartphone, X } from "lucide-react";
+import { Download, X } from "lucide-react";
+import { ParlaLogo } from "@/components/brand/ParlaLogo";
 import { IosInstallSheet } from "@/components/pwa/IosInstallSheet";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -40,9 +41,7 @@ export function PwaInstallBanner() {
         <Card className="border-primary/20 bg-gradient-to-r from-card via-card to-accent/35 p-4 shadow-xs">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-start gap-3">
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                <Smartphone aria-hidden="true" className="size-5" />
-              </span>
+              <ParlaLogo variant="mark" size="md" />
               <div className="min-w-0 flex-1">
                 <h2 className="font-serif text-base font-semibold tracking-tight text-foreground">
                   {t.pwa.bannerTitle}

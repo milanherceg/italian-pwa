@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { PlusSquare, Share } from "lucide-react";
+import { ParlaLogo } from "@/components/brand/ParlaLogo";
 import { Button } from "@/components/ui/button";
 import { Drawer } from "@/components/ui/drawer";
 import { useTranslation } from "@/lib/i18n/useTranslation";
@@ -23,6 +24,18 @@ export function IosInstallSheet({ open, onOpenChange }: IosInstallSheetProps) {
       titleLang={lang}
     >
       <div className="flex flex-col gap-3">
+        <div className="flex items-center gap-3 rounded-xl border border-border/80 bg-card p-3">
+          <ParlaLogo variant="mark" size="md" />
+          <div className="min-w-0 flex-1">
+            <p className="font-brand-serif text-base font-bold tracking-tight text-foreground">
+              Parla
+            </p>
+            <p className="text-xs text-muted-foreground">
+              Pričaj talijanski od prvog dana.
+            </p>
+          </div>
+        </div>
+
         <ol className="flex flex-col gap-3">
           <li className="flex items-start gap-3.5 rounded-xl border border-border/80 bg-secondary/50 p-3.5">
             <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">

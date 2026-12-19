@@ -648,7 +648,7 @@ export const hr: Translations = {
     pinChangedSuccess: "PIN je uspješno promijenjen.",
   },
   pwa: {
-    bannerTitle: "Instaliraj aplikaciju na mobitel",
+    bannerTitle: "Instaliraj Parla na mobitel",
     bannerSubtitle:
       "Brže otvaranje preko cijelog ekrana, izravno s početnog zaslona.",
     installButton: "Instaliraj",
@@ -662,9 +662,9 @@ export const hr: Translations = {
     iosStep2Description:
       "Pomakni se prema dolje, dodirni \"Dodaj na početni zaslon\", a zatim \"Dodaj\".",
     iosGotIt: "Razumijem",
-    settingsInstallLabel: "Instaliraj aplikaciju",
+    settingsInstallLabel: "Instaliraj Parla",
     settingsInstallDescription:
-      "Dodaj Italiano Studio na početni zaslon za rad preko cijelog ekrana.",
+      "Dodaj Parla na početni zaslon za rad preko cijelog ekrana.",
     settingsInstallAction: "Instaliraj",
     settingsInstalledBadge: "Instalirano ✓",
     settingsDesktopHint:

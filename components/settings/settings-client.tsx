@@ -22,6 +22,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { PinInput } from "@/components/auth/PinInput";
+import { ParlaLogo } from "@/components/brand/ParlaLogo";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { IosInstallSheet } from "@/components/pwa/IosInstallSheet";
 import { Badge } from "@/components/ui/badge";
@@ -914,6 +915,28 @@ export function SettingsClient({
                   </Button>
                 </div>
               </CardContent>
+            </Card>
+          </section>
+
+          {/* 7. About Parla */}
+          <section id="about" className="scroll-mt-8">
+            <Card className="border-border/75 bg-card/70 p-5">
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex items-center gap-3.5">
+                  <ParlaLogo variant="mark" size="md" />
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-2">
+                      <ParlaLogo variant="wordmark" size="sm" />
+                      <Badge variant="accent" className="text-[10px]">
+                        CEFR A1–B2
+                      </Badge>
+                    </div>
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      Pričaj talijanski od prvog dana. Interaktivni tečaj talijanskog jezika za govornike hrvatskog.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </Card>
           </section>
         </div>

@@ -4,6 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search, Settings, Snowflake } from "lucide-react";
+import { ParlaLogo } from "@/components/brand/ParlaLogo";
 import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { useTranslation } from "@/lib/i18n/useTranslation";
@@ -33,26 +34,17 @@ export function MobileHeader() {
         <Link
           href="/today"
           prefetch={true}
-          className="inline-flex min-h-11 items-center gap-2.5 rounded-xl pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          aria-label="Parla — Danas"
+          className="inline-flex min-h-11 items-center gap-2 rounded-xl pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 font-serif text-base font-semibold italic text-primary ring-1 ring-primary/15">
-            I
-          </span>
-          <span className="inline-flex items-center gap-1.5 font-serif text-lg font-semibold tracking-tight text-foreground whitespace-nowrap">
-            Italiano
-            {showWinter ? (
-              <Snowflake
-                aria-hidden="true"
-                className="size-3.5 text-amber-600/75 dark:text-amber-300/80"
-                strokeWidth={2}
-              />
-            ) : (
-              <span
-                aria-hidden="true"
-                className="size-1.5 rounded-full bg-primary"
-              />
-            )}
-          </span>
+          <ParlaLogo variant="wordmark" size="sm" />
+          {showWinter && (
+            <Snowflake
+              aria-hidden="true"
+              className="size-3.5 text-amber-600/75 dark:text-amber-300/80"
+              strokeWidth={2}
+            />
+          )}
         </Link>
 
         <div className="flex shrink-0 items-center gap-1.5">

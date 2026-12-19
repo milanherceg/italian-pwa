@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import { LogOut, Search, Settings, Snowflake } from "lucide-react";
+import { ParlaLogo } from "@/components/brand/ParlaLogo";
 import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import {
@@ -65,29 +66,23 @@ export function DesktopSidebar() {
           onClick={() => {
             if (pathname !== "/today") setPendingHref("/today");
           }}
-          className="group flex items-center justify-start gap-2.5 rounded-xl px-2 py-1.5 transition-colors hover:bg-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          aria-label="Parla — Danas"
+          className="group flex items-center justify-center gap-2.5 rounded-xl px-2 py-2 transition-colors hover:bg-secondary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:justify-start"
         >
-          <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 font-serif text-lg font-semibold italic text-primary ring-1 ring-primary/15">
-            I
-          </span>
-          <div className="flex min-w-0 flex-col">
-            <span className="inline-flex items-center gap-1.5 font-serif text-xl font-semibold tracking-tight text-foreground">
-              Italiano
-              {showWinter ? (
+          <ParlaLogo variant="mark" size="sm" className="lg:hidden" />
+          <div className="hidden min-w-0 flex-col gap-1 lg:flex">
+            <div className="flex items-center gap-2">
+              <ParlaLogo variant="wordmark" size="md" />
+              {showWinter && (
                 <Snowflake
                   aria-hidden="true"
                   className="size-3.5 text-amber-600/75 dark:text-amber-300/80"
                   strokeWidth={2}
                 />
-              ) : (
-                <span
-                  aria-hidden="true"
-                  className="size-1.5 rounded-full bg-primary"
-                />
               )}
-            </span>
-            <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
-              Studio · CEFR A1–B2
+            </div>
+            <span className="text-[11px] font-medium text-muted-foreground">
+              CEFR A1–B2
             </span>
           </div>
         </Link>

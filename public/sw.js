@@ -1,12 +1,15 @@
-const CACHE_VERSION = "it-pwa-v1";
+const CACHE_VERSION = "parla-pwa-v1";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
 const AUDIO_CACHE = `${CACHE_VERSION}-audio`;
 
 const PRECACHE_URLS = [
   "/offline.html",
+  "/favicon.svg",
+  "/apple-touch-icon.png",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
+  "/icons/icon-maskable-512.png",
 ];
 
 const NAVIGATION_TIMEOUT_MS = 4500;

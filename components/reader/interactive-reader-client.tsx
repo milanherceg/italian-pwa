@@ -33,10 +33,18 @@ import {
   type StoryToken,
 } from "@/lib/schemas/story";
 import {
+  completeDialogueLocal,
+  getDialogueProgress,
+  updateDialogueReadingProgressLocal,
+} from "@/lib/curriculum/dialogue-progress";
+import type { DialogueSpeakerMeta } from "@/lib/curriculum/mini-dialogues";
+import {
   completeStoryAndIncrementWordsRead,
   saveReaderTokenToSrs,
   updateStoryReadingProgress,
 } from "@/lib/study-db";
+import { saveStoryContent } from "@/lib/offline/offline-db";
+import { recordSkillActivity } from "@/lib/progress/skill-tracker";
 import { cn } from "@/lib/utils";
 
 type ReaderFontSize = "small" | "medium" | "large";
@@ -104,6 +112,10 @@ interface InteractiveReaderClientProps {
   initialCompleted?: boolean;
   initialKnownLemmas: string[];
   initialLearningLemmas: string[];
+  isDialogue?: boolean;
+  speakersByIndex?: Record<number, DialogueSpeakerMeta>;
+  culturalNote?: string;
+  settingCroatian?: string;
 }
 
 interface SelectedTokenContext {
@@ -192,6 +204,10 @@ export function InteractiveReaderClient({
   initialCompleted = false,
   initialKnownLemmas,
   initialLearningLemmas,
+  isDialogue = false,
+  speakersByIndex,
+  culturalNote,
+  settingCroatian,
 }: InteractiveReaderClientProps) {
   const router = useRouter();
   const { settings } = useSettings();
@@ -221,7 +237,33 @@ export function InteractiveReaderClient({
   const [isDesktop, setIsDesktop] = React.useState(false);
 
   const [isCompleted, setIsCompleted] = React.useState(initialCompleted);
+  const [resolvedQuizScore, setResolvedQuizScore] = React.useState<number | null>(
+    initialQuizScore
+  );
   const [markingComplete, setMarkingComplete] = React.useState(false);
+
+  // Persist story payload into IndexedDB for offline reading
+  React.useEffect(() => {
+    if (isDialogue) return;
+    void saveStoryContent(
+      story.storyId,
+      story,
+      wordCount,
+      coverImage ?? `/images/stories/${story.storyId}.svg`
+    );
+  }, [isDialogue, story, wordCount, coverImage]);
+
+  // Hydrate local completion state for dialogues
+  React.useEffect(() => {
+    if (!isDialogue) return;
+    const saved = getDialogueProgress(story.storyId);
+    if (saved?.status === "finished") {
+      setIsCompleted(true);
+    }
+    if (typeof saved?.quizScore === "number") {
+      setResolvedQuizScore(saved.quizScore);
+    }
+  }, [isDialogue, story.storyId]);
   const [completionError, setCompletionError] = React.useState<string | null>(
     null
   );
@@ -327,8 +369,12 @@ export function InteractiveReaderClient({
 
   // Persist reading progress when activeSentenceIndex changes
   React.useEffect(() => {
-    void updateStoryReadingProgress(story.storyId, activeSentenceIndex);
-  }, [story.storyId, activeSentenceIndex]);
+    if (isDialogue) {
+      updateDialogueReadingProgressLocal(story.storyId, activeSentenceIndex);
+    } else {
+      void updateStoryReadingProgress(story.storyId, activeSentenceIndex);
+    }
+  }, [isDialogue, story.storyId, activeSentenceIndex]);
 
   // Smooth auto-scroll active sentence into center of viewport while playing
   React.useEffect(() => {
@@ -396,6 +442,7 @@ export function InteractiveReaderClient({
     lemmaKey: string;
     token: StoryToken;
     contextSentence: string;
+    exampleHr?: string;
   }) => {
     if (!item.lemmaKey || learningLemmas.has(item.lemmaKey)) return;
     setInspectorError(null);
@@ -410,6 +457,9 @@ export function InteractiveReaderClient({
         contextualMeaning: item.token.contextualMeaning,
         contextSentence: item.contextSentence,
         grammarNote: item.token.grammarNote,
+        exampleIt: item.contextSentence,
+        exampleHr: item.exampleHr,
+        sourceLabel: `Čitač · ${story.title}`,
       });
     } catch (err) {
       setLearningLemmas(prevLearning);
@@ -427,6 +477,7 @@ export function InteractiveReaderClient({
         lemmaKey: selectedNormLemma,
         token: selectedToken.token,
         contextSentence: selectedToken.sentence.italian,
+        exampleHr: selectedToken.sentence.english,
       });
     } catch (err) {
       setInspectorError(
@@ -448,13 +499,26 @@ export function InteractiveReaderClient({
     setMarkingComplete(true);
     setCompletionError(null);
     try {
-      await completeStoryAndIncrementWordsRead({
-        storyId: story.storyId,
-        lastSentenceIndex: maxIndex,
-        wordCount,
-        activeSeconds: Math.max(60, activeSecondsRef.current),
-      });
-      setIsCompleted(true);
+      if (isDialogue) {
+        completeDialogueLocal(story.storyId, maxIndex);
+        recordSkillActivity(
+          "reader",
+          Math.max(1, Math.round(activeSecondsRef.current / 60))
+        );
+        setIsCompleted(true);
+      } else {
+        await completeStoryAndIncrementWordsRead({
+          storyId: story.storyId,
+          lastSentenceIndex: maxIndex,
+          wordCount,
+          activeSeconds: Math.max(60, activeSecondsRef.current),
+        });
+        recordSkillActivity(
+          "reader",
+          Math.max(1, Math.round(activeSecondsRef.current / 60))
+        );
+        setIsCompleted(true);
+      }
     } catch (err) {
       setCompletionError(
         err instanceof Error
@@ -809,6 +873,11 @@ export function InteractiveReaderClient({
                 >
                   {story.title}
                 </h2>
+                {settingCroatian && (
+                  <p className="mt-1.5 text-sm text-foreground/85">
+                    {settingCroatian}
+                  </p>
+                )}
                 <p className="mt-2 text-xs text-muted-foreground">
                   Dodirni bilo koju riječ za izgovor, značenje i spremanje u SRS kartice.
                 </p>
@@ -827,6 +896,8 @@ export function InteractiveReaderClient({
                     displayPrefs.translationMode === "parallel" ||
                     (displayPrefs.translationMode === "tap" && isPeeked);
 
+                  const speakerMeta = speakersByIndex?.[sentence.index];
+
                   return (
                     <div
                       key={sentence.index}
@@ -840,6 +911,16 @@ export function InteractiveReaderClient({
                           : "border-transparent hover:bg-secondary/40"
                       )}
                     >
+                      {speakerMeta && (
+                        <div className="mb-1 flex items-center gap-1.5">
+                          <span className="inline-flex items-center rounded-full bg-secondary px-2 py-0.5 text-[11px] font-semibold text-foreground">
+                            {speakerMeta.speaker}
+                          </span>
+                          <span className="text-[11px] text-muted-foreground">
+                            {speakerMeta.role}
+                          </span>
+                        </div>
+                      )}
                       <div className="flex items-start gap-2">
                         <p
                           lang="it"
@@ -935,6 +1016,15 @@ export function InteractiveReaderClient({
                   );
                 })}
               </div>
+
+              {culturalNote && (
+                <div className="mt-2 rounded-2xl border border-primary/20 bg-accent/45 p-4 text-xs leading-relaxed text-foreground">
+                  <p className="font-semibold text-primary">
+                    Kulturna bilješka
+                  </p>
+                  <p className="mt-1 text-muted-foreground">{culturalNote}</p>
+                </div>
+              )}
             </article>
 
             {/* Clean Divider */}
@@ -946,13 +1036,21 @@ export function InteractiveReaderClient({
                 <div>
                   <h3 className="text-sm font-semibold text-foreground">
                     {isCompleted
-                      ? "Priča je označena kao pročitana"
-                      : "Završio/la si čitanje priče?"}
+                      ? isDialogue
+                        ? "Dijalog je označen kao pročitan"
+                        : "Priča je označena kao pročitana"
+                      : isDialogue
+                        ? "Završio/la si čitanje dijaloga?"
+                        : "Završio/la si čitanje priče?"}
                   </h3>
                   <p className="mt-0.5 text-xs text-muted-foreground">
                     {isCompleted
-                      ? "Pročitane riječi i vrijeme čitanja zabilježeni su u tvoj napredak."
-                      : "Označi priču pročitanom kako bi se zabilježila u tvoj dnevni napredak."}
+                      ? isDialogue
+                        ? "Dijalog je spremljen u tvoj popis pročitanih situacija."
+                        : "Pročitane riječi i vrijeme čitanja zabilježeni su u tvoj napredak."
+                      : isDialogue
+                        ? "Označi dijalog pročitanim kako bi pratio/la svoj napredak."
+                        : "Označi priču pročitanom kako bi se zabilježila u tvoj dnevni napredak."}
                   </p>
                 </div>
 
@@ -969,7 +1067,7 @@ export function InteractiveReaderClient({
                   {isCompleted ? (
                     <>
                       <CheckCircle2 aria-hidden="true" className="size-4" />
-                      <span>Priča pročitana ✓</span>
+                      <span>{isDialogue ? "Pročitano ✓" : "Priča pročitana ✓"}</span>
                     </>
                   ) : markingComplete ? (
                     <>
@@ -979,7 +1077,11 @@ export function InteractiveReaderClient({
                   ) : (
                     <>
                       <Check aria-hidden="true" className="size-4" />
-                      <span>Označi priču kao pročitanu</span>
+                      <span>
+                        {isDialogue
+                          ? "Označi dijalog kao pročitan"
+                          : "Označi priču kao pročitanu"}
+                      </span>
                     </>
                   )}
                 </Button>
@@ -1004,17 +1106,31 @@ export function InteractiveReaderClient({
             <StoryQuizCard
               questions={story.comprehensionQuestions}
               wordCount={wordCount}
-              initialQuizScore={initialQuizScore}
+              initialQuizScore={resolvedQuizScore}
               onQuizCompleted={async (quizScore) => {
                 pause();
-                await completeStoryAndIncrementWordsRead({
-                  storyId: story.storyId,
-                  lastSentenceIndex: maxIndex,
-                  quizScore,
-                  wordCount,
-                  activeSeconds: Math.max(60, activeSecondsRef.current),
-                });
-                setIsCompleted(true);
+                if (isDialogue) {
+                  completeDialogueLocal(story.storyId, maxIndex, quizScore);
+                  recordSkillActivity(
+                    "reader",
+                    Math.max(1, Math.round(activeSecondsRef.current / 60))
+                  );
+                  setResolvedQuizScore(quizScore);
+                  setIsCompleted(true);
+                } else {
+                  await completeStoryAndIncrementWordsRead({
+                    storyId: story.storyId,
+                    lastSentenceIndex: maxIndex,
+                    quizScore,
+                    wordCount,
+                    activeSeconds: Math.max(60, activeSecondsRef.current),
+                  });
+                  recordSkillActivity(
+                    "reader",
+                    Math.max(1, Math.round(activeSecondsRef.current / 60))
+                  );
+                  setIsCompleted(true);
+                }
               }}
               onNavigate={handleNavigate}
             />

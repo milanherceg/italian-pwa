@@ -10,11 +10,18 @@ import {
   ChevronRight,
   Dumbbell,
   Layers,
+  MessageCircle,
+  ShieldAlert,
+  Sparkles,
 } from "lucide-react";
 import {
   AnimatedProgressBar,
   TactilePress,
 } from "@/components/motion/MotionPrimitives";
+import {
+  getWeakSpotCount,
+  subscribeWeakSpots,
+} from "@/lib/progress/weak-spots";
 import type { CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -45,6 +52,14 @@ export function DailyActionsSlider({
 }: DailyActionsSliderProps) {
   const scrollRef = React.useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = React.useState(0);
+  const [weakSpotCount, setWeakSpotCount] = React.useState(0);
+
+  React.useEffect(() => {
+    setWeakSpotCount(getWeakSpotCount());
+    return subscribeWeakSpots(() => {
+      setWeakSpotCount(getWeakSpotCount());
+    });
+  }, []);
 
   const handleScroll = React.useCallback(() => {
     const el = scrollRef.current;
@@ -299,6 +314,36 @@ export function DailyActionsSlider({
             )}
           />
         ))}
+      </div>
+
+      {/* Compact Quick Links for Croatian-Native Modules */}
+      <div className="flex flex-wrap items-center gap-2 pt-0.5">
+        {weakSpotCount > 0 && (
+          <Link
+            href="/review/weak-spots"
+            prefetch={false}
+            className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-amber-500/35 bg-amber-500/10 px-3.5 text-xs font-semibold text-amber-800 transition-colors hover:border-amber-500/60 hover:bg-amber-500/15 dark:text-amber-200"
+          >
+            <Sparkles aria-hidden="true" className="size-3.5" />
+            <span>Popravi slabe točke ({weakSpotCount})</span>
+          </Link>
+        )}
+        <Link
+          href="/review/real-italian"
+          prefetch={false}
+          className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/80 px-3.5 text-xs font-medium text-foreground transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/80"
+        >
+          <MessageCircle aria-hidden="true" className="size-3.5 text-primary" />
+          <span>Kako se stvarno govori</span>
+        </Link>
+        <Link
+          href="/review/traps"
+          prefetch={false}
+          className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/80 px-3.5 text-xs font-medium text-foreground transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/80"
+        >
+          <ShieldAlert aria-hidden="true" className="size-3.5 text-primary" />
+          <span>Lažni prijatelji & suglasnici</span>
+        </Link>
       </div>
     </section>
   );

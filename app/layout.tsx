@@ -4,6 +4,7 @@ import { Inter, Newsreader } from "next/font/google";
 import { QuickLookupLauncher } from "@/components/features/reference/QuickLookupLauncher";
 import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
+import { OfflinePwaManager } from "@/components/pwa/OfflinePwaManager";
 import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
 import "./globals.css";
 
@@ -80,6 +81,7 @@ export default function RootLayout({
           <WinterAtmosphere />
           {children}
           <QuickLookupLauncher />
+          <OfflinePwaManager />
         </SettingsProvider>
       </body>
     </html>

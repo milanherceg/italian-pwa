@@ -8,10 +8,12 @@ import {
   Clock,
   Flame,
 } from "lucide-react";
-import { ActivityHeatmapCard } from "@/components/progress/activity-heatmap-card";
-import { CefrProgressionCard } from "@/components/progress/cefr-progression-card";
+import { ActivityHeatmap } from "@/components/progress/ActivityHeatmap";
+import { CefrChaptersAndBadgesCard } from "@/components/progress/CefrChaptersAndBadgesCard";
 import { GrammarMatrixCard } from "@/components/progress/grammar-matrix-card";
+import { SkillBreakdownCard } from "@/components/progress/SkillBreakdownCard";
 import { SrsHealthCard } from "@/components/progress/srs-health-card";
+import { VocabularyGrowthChart } from "@/components/progress/VocabularyGrowthChart";
 import { Card } from "@/components/ui/card";
 import {
   computeLearningAnalytics,
@@ -23,7 +25,12 @@ import {
   setTabCache,
   subscribeTabCache,
 } from "@/lib/cache/tab-cache";
+import { computeEarnedBadges } from "@/lib/curriculum/story-journey";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import {
+  computeSkillBreakdown,
+  readSkillActivityLog,
+} from "@/lib/progress/skill-tracker";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 
@@ -58,9 +65,9 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
     supabase
       .from("srs_cards")
       .select(
-        "id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review"
+        "id, card_type, lemma, grammar_tag, due, reps, lapses, state, last_review, created_at"
       ),
-    supabase.from("known_words").select("lemma"),
+    supabase.from("known_words").select("lemma, marked_at"),
     supabase.from("stories").select("id, cefr_level, word_count"),
     supabase
       .from("story_progress")
@@ -200,6 +207,44 @@ export function ProgressAnalyticsClient() {
     [state.rows, state.fetchedAt]
   );
 
+  const skillBreakdown = React.useMemo(() => {
+    if (!state.rows) return null;
+    return computeSkillBreakdown(state.rows, readSkillActivityLog());
+  }, [state.rows]);
+
+  const badgesSummary = React.useMemo(() => {
+    if (!state.rows) return null;
+    const completedLessonIds = new Set(
+      state.rows.lessonProgress
+        .filter((lp) => lp.status === "completed")
+        .map((lp) => lp.lesson_id)
+    );
+    const countsByMod = new Map<string, { total: number; completed: number }>();
+    for (const lesson of state.rows.lessons) {
+      const curr = countsByMod.get(lesson.module_id) ?? {
+        total: 0,
+        completed: 0,
+      };
+      curr.total += 1;
+      if (completedLessonIds.has(lesson.id)) curr.completed += 1;
+      countsByMod.set(lesson.module_id, curr);
+    }
+
+    return computeEarnedBadges(
+      state.rows.modules.map((mod) => {
+        const counts = countsByMod.get(mod.id) ?? { total: 0, completed: 0 };
+        return {
+          id: mod.id,
+          cefrLevel: mod.cefr_level,
+          orderIndex: mod.order_index,
+          title: mod.title,
+          totalLessons: counts.total,
+          completedLessons: counts.completed,
+        };
+      })
+    );
+  }, [state.rows]);
+
   const lessonsPercent =
     analytics && analytics.totalLessonsCount > 0
       ? Math.round(
@@ -328,19 +373,34 @@ export function ProgressAnalyticsClient() {
             </Card>
           </div>
 
-          {/* Upgraded Learning Activity Card */}
-          <ActivityHeatmapCard
-            daily7={analytics.daily7}
-            daily30={analytics.daily30}
-            heatmap16={analytics.heatmap16}
+          {/* 12-Week Activity Heatmap */}
+          <ActivityHeatmap
+            heatmap12={analytics.heatmap12}
+            longestStreak={analytics.streak.longestStreak}
+            totalMinutes={analytics.streak.totalMinutes}
           />
 
-          {/* CEFR Mastery & Progression + SRS Health */}
+          {/* Skill Breakdown + Vocabulary Growth Curve */}
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
+            {skillBreakdown && (
+              <div className="lg:col-span-5">
+                <SkillBreakdownCard breakdown={skillBreakdown} />
+              </div>
+            )}
+            <div className={skillBreakdown ? "lg:col-span-7" : "lg:col-span-12"}>
+              <VocabularyGrowthChart growth={analytics.vocabGrowth} />
+            </div>
+          </div>
+
+          {/* CEFR Chapters & Earned Badges + SRS Health */}
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <CefrProgressionCard
-                lessonCountsByLevel={analytics.lessonCountsByLevel}
-              />
+              {badgesSummary && (
+                <CefrChaptersAndBadgesCard
+                  lessonCountsByLevel={analytics.lessonCountsByLevel}
+                  badgesSummary={badgesSummary}
+                />
+              )}
             </div>
             <div className="lg:col-span-5">
               <SrsHealthCard srs={analytics.srsHealth} />

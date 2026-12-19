@@ -9,51 +9,19 @@ import {
   Award,
   BookOpen,
   BookText,
-  Briefcase,
-  Building2,
-  Calendar,
-  Camera,
   Check,
-  Clock,
-  Cloud,
-  Coffee,
-  Compass,
-  Feather,
-  Film,
-  Flame,
-  GitBranch,
-  Globe,
-  Handshake,
-  Heart,
-  History,
-  Home,
-  Hourglass,
-  Laptop,
-  Layers,
-  Leaf,
-  Lightbulb,
+  ChevronDown,
   Lock,
   MapPin,
   MessageCircle,
-  Music,
-  Newspaper,
-  Plane,
   Play,
-  Repeat,
-  Rocket,
-  ShoppingBag,
-  Smile,
-  Sparkles,
-  Sun,
-  Train,
   Trophy,
-  Users,
-  Utensils,
-  Wrench,
   X,
   Zap,
 } from "lucide-react";
 import dynamic from "next/dynamic";
+import { ChapterSilhouette } from "@/components/path/ChapterSilhouette";
+import { StoryUnitIcon } from "@/components/path/StoryUnitIcon";
 import { useSettings } from "@/components/providers/SettingsProvider";
 
 const GrammarGuideSheet = dynamic(
@@ -74,8 +42,8 @@ import {
 } from "@/lib/cache/tab-cache";
 import {
   CHAPTER_STORIES,
+  computeEarnedBadges,
   getModuleStoryEpisode,
-  type StoryIconKey,
 } from "@/lib/curriculum/story-journey";
 import type { ModuleGrammarGuide } from "@/lib/grammar/types";
 import { useTranslation } from "@/lib/i18n/useTranslation";
@@ -89,6 +57,10 @@ import {
 } from "@/lib/progression";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
+import {
+  getCurriculumModules,
+  saveCurriculumModules,
+} from "@/lib/offline/offline-db";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -218,49 +190,6 @@ function resolveInitialLevel(
   return activeModule?.cefrLevel ?? "A1";
 }
 
-const STORY_ICON_MAP: Record<StoryIconKey, typeof Compass> = {
-  plane: Plane,
-  coffee: Coffee,
-  clock: Clock,
-  sun: Sun,
-  users: Users,
-  map: MapPin,
-  "shopping-bag": ShoppingBag,
-  music: Music,
-  calendar: Calendar,
-  home: Home,
-  train: Train,
-  compass: Compass,
-  camera: Camera,
-  sparkles: Sparkles,
-  heart: Heart,
-  utensils: Utensils,
-  briefcase: Briefcase,
-  building: Building2,
-  rocket: Rocket,
-  wrench: Wrench,
-  message: MessageCircle,
-  hourglass: Hourglass,
-  history: History,
-  repeat: Repeat,
-  zap: Zap,
-  lightbulb: Lightbulb,
-  flame: Flame,
-  film: Film,
-  laptop: Laptop,
-  globe: Globe,
-  cloud: Cloud,
-  "git-branch": GitBranch,
-  layers: Layers,
-  newspaper: Newspaper,
-  book: BookText,
-  handshake: Handshake,
-  feather: Feather,
-  smile: Smile,
-  leaf: Leaf,
-  award: Award,
-};
-
 function getLessonTypeInfo(lesson: PathLessonItem): {
   label: string;
   icon: typeof BookOpen;
@@ -330,13 +259,39 @@ export function CurriculumPathClient({
   const loadPath = React.useCallback(async () => {
     if (!supabaseReady) return;
     try {
+      if (typeof navigator !== "undefined" && !navigator.onLine) {
+        const offlineModules = await getCurriculumModules<PathModuleItem>();
+        if (offlineModules && offlineModules.length > 0) {
+          setTabCache("path", offlineModules);
+          setPathState({ loading: false, error: null, modules: offlineModules });
+          if (!userPickedLevelRef.current) {
+            setSelectedLevel(
+              resolveInitialLevel(offlineModules, requestedLevel, fromLessonId)
+            );
+          }
+          return;
+        }
+      }
+
       const fresh = await fetchPathModulesFromSupabase();
       setTabCache("path", fresh);
+      void saveCurriculumModules(fresh);
       setPathState({ loading: false, error: null, modules: fresh });
       if (!userPickedLevelRef.current) {
         setSelectedLevel(resolveInitialLevel(fresh, requestedLevel, fromLessonId));
       }
     } catch (err) {
+      const offlineModules = await getCurriculumModules<PathModuleItem>();
+      if (offlineModules && offlineModules.length > 0) {
+        setTabCache("path", offlineModules);
+        setPathState({ loading: false, error: null, modules: offlineModules });
+        if (!userPickedLevelRef.current) {
+          setSelectedLevel(
+            resolveInitialLevel(offlineModules, requestedLevel, fromLessonId)
+          );
+        }
+        return;
+      }
       setPathState((prev) => ({
         ...prev,
         loading: false,
@@ -394,6 +349,8 @@ export function CurriculumPathClient({
       cancelled = true;
     };
   }, [guideModuleId]);
+
+  const [badgesExpanded, setBadgesExpanded] = React.useState(false);
 
   // Selected lesson bottom sheet / modal state
   const [selectedLesson, setSelectedLesson] =
@@ -538,6 +495,21 @@ export function CurriculumPathClient({
       : 0;
   const levelXp = levelStats.completed * 50;
   const chapterMeta = CHAPTER_STORIES[selectedLevel];
+  const chapterBadges = React.useMemo(
+    () =>
+      computeEarnedBadges(
+        filteredModules.map((mod) => ({
+          id: mod.id,
+          cefrLevel: mod.cefrLevel,
+          orderIndex: mod.orderIndex,
+          title: mod.title,
+          totalLessons: mod.lessons.length,
+          completedLessons: mod.lessons.filter((l) => l.status === "completed")
+            .length,
+        }))
+      ),
+    [filteredModules]
+  );
 
   if (pathState.error && modules.length === 0) {
     return (
@@ -726,79 +698,181 @@ export function CurriculumPathClient({
           <section
             aria-label={chapterMeta.chapterTitle}
             className={cn(
-              "rounded-3xl border bg-gradient-to-br p-5 shadow-xs sm:p-6",
+              "relative overflow-hidden rounded-3xl border bg-gradient-to-br p-5 shadow-xs sm:p-6",
               chapterMeta.gradientClass
             )}
           >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <span
-                className={cn(
-                  "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold",
-                  chapterMeta.accentBadgeClass
-                )}
-              >
-                <MapPin aria-hidden="true" className="size-3.5" />
-                <span>{chapterMeta.destination}</span>
-              </span>
+            <ChapterSilhouette
+              level={selectedLevel}
+              className="absolute -bottom-2 -right-4 h-36 w-72 opacity-90 sm:h-44 sm:w-88"
+            />
 
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-card/90 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-300">
-                <Zap aria-hidden="true" className="size-3.5 text-amber-500" />
-                <span>{levelXp} XP</span>
-              </span>
-            </div>
+            <div className="relative z-10">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span
+                  className={cn(
+                    "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold",
+                    chapterMeta.accentBadgeClass
+                  )}
+                >
+                  <MapPin aria-hidden="true" className="size-3.5" />
+                  <span>{chapterMeta.destination}</span>
+                </span>
 
-            <h2 className="mt-3 font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-              {chapterMeta.chapterTitle}
-            </h2>
-            <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-              {chapterMeta.subtitle}
-            </p>
-
-            <div className="mt-4 rounded-2xl border border-border/70 bg-card/80 p-3.5">
-              <div className="mb-1.5 flex items-center justify-between text-xs font-semibold">
-                <span className="text-foreground">Napredak poglavlja</span>
-                <span className="font-mono tabular-nums text-primary">
-                  {levelStats.completed} / {levelStats.total} lekcija (
-                  {levelPercent}%)
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-card/90 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-300">
+                  <Zap aria-hidden="true" className="size-3.5 text-amber-500" />
+                  <span>{levelXp} XP</span>
                 </span>
               </div>
-              <Progress value={levelPercent} label="Napredak poglavlja" />
-            </div>
 
-            {activeLesson && (
-              <div className="mt-4">
-                <Link
-                  href={`/lesson/${encodeURIComponent(activeLesson.id)}`}
-                  className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-950/40 bg-primary px-5 text-sm font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:w-auto"
-                >
-                  <Play aria-hidden="true" className="size-4 shrink-0 fill-current" />
-                  <span className="truncate">
-                    {activeLesson.status === "in_progress"
-                      ? `Nastavi: ${activeLesson.title}`
-                      : `Započni lekciju: ${activeLesson.title}`}
+              <h2 className="mt-3 font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+                {chapterMeta.chapterTitle}
+              </h2>
+              <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-muted-foreground">
+                {chapterMeta.subtitle}
+              </p>
+
+              <div className="mt-4 rounded-2xl border border-border/70 bg-card/85 p-3.5">
+                <div className="mb-1.5 flex items-center justify-between text-xs font-semibold">
+                  <span className="text-foreground">Napredak poglavlja</span>
+                  <span className="font-mono tabular-nums text-primary">
+                    {levelStats.completed} / {levelStats.total} lekcija (
+                    {levelPercent}%)
                   </span>
-                </Link>
+                </div>
+                <Progress value={levelPercent} label="Napredak poglavlja" />
               </div>
-            )}
+
+              {/* Compact Chapter Badges Strip */}
+              <div className="mt-3 rounded-2xl border border-border/70 bg-card/80 p-3">
+                <button
+                  type="button"
+                  onClick={() => setBadgesExpanded((prev) => !prev)}
+                  aria-expanded={badgesExpanded}
+                  className="flex w-full items-center justify-between gap-2 text-left text-xs font-semibold text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <Award
+                      aria-hidden="true"
+                      className="size-4 text-primary"
+                    />
+                    <span>
+                      Osvojene značke:{" "}
+                      <span className="font-mono tabular-nums text-primary">
+                        {chapterBadges.earnedCount} / {chapterBadges.totalCount}
+                      </span>
+                    </span>
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-[11px] font-medium text-muted-foreground">
+                    <span>{badgesExpanded ? "Sakrij" : "Prikaži"}</span>
+                    <ChevronDown
+                      aria-hidden="true"
+                      className={cn(
+                        "size-3.5 transition-transform duration-200",
+                        badgesExpanded && "rotate-180"
+                      )}
+                    />
+                  </span>
+                </button>
+
+                {badgesExpanded && (
+                  <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+                    {chapterBadges.badges.map((badge) => (
+                      <div
+                        key={badge.moduleId}
+                        className={cn(
+                          "flex min-w-[132px] shrink-0 items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition-colors",
+                          badge.earned
+                            ? "border-emerald-600/30 bg-emerald-500/10 text-foreground dark:border-emerald-400/30 dark:bg-emerald-500/15"
+                            : "border-border/65 bg-background/60 text-muted-foreground opacity-75"
+                        )}
+                      >
+                        <span
+                          className={cn(
+                            "flex size-8 shrink-0 items-center justify-center rounded-lg border",
+                            badge.earned
+                              ? "border-emerald-600/30 bg-emerald-600 text-white dark:bg-emerald-500 dark:text-emerald-950"
+                              : "border-border bg-secondary text-muted-foreground"
+                          )}
+                        >
+                          <StoryUnitIcon
+                            icon={badge.icon}
+                            className="size-4"
+                          />
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <p className="truncate text-[11px] font-semibold">
+                            Cjelina {badge.unitNumber}
+                          </p>
+                          <p className="truncate text-[10px] text-muted-foreground">
+                            {badge.earned
+                              ? "Završeno ✓"
+                              : `${badge.completedLessons}/${badge.totalLessons}`}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {activeLesson && (
+                <div className="mt-4">
+                  <Link
+                    href={`/lesson/${encodeURIComponent(activeLesson.id)}`}
+                    className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-950/40 bg-primary px-5 text-sm font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:w-auto"
+                  >
+                    <Play
+                      aria-hidden="true"
+                      className="size-4 shrink-0 fill-current"
+                    />
+                    <span className="truncate">
+                      {activeLesson.status === "in_progress"
+                        ? `Nastavi: ${activeLesson.title}`
+                        : `Započni lekciju: ${activeLesson.title}`}
+                    </span>
+                  </Link>
+                </div>
+              )}
+            </div>
           </section>
 
           {/* Units & Winding S-Curve Stepping-Stone Nodes */}
           <div className="flex flex-col gap-10">
             {filteredModules.map((mod) => {
               const episode = getModuleStoryEpisode(mod.id, mod.orderIndex);
-              const UnitIcon = STORY_ICON_MAP[episode.icon] ?? Compass;
               const completedInUnit = mod.lessons.filter(
                 (l) => l.status === "completed"
               ).length;
+              const isUnitCompleted =
+                mod.lessons.length > 0 && completedInUnit >= mod.lessons.length;
 
               return (
                 <section key={mod.id} className="flex flex-col gap-6">
                   {/* Unit Story Banner */}
-                  <div className="rounded-3xl border border-border bg-card p-5 shadow-xs">
+                  <div
+                    className={cn(
+                      "rounded-3xl border bg-card p-5 shadow-xs transition-colors",
+                      isUnitCompleted
+                        ? "border-emerald-600/35 dark:border-emerald-500/30"
+                        : "border-border"
+                    )}
+                  >
                     <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
                       <div className="flex min-w-0 items-start gap-3.5">
-                        <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-xs">
-                          <UnitIcon aria-hidden="true" className="size-6" />
+                        <div className="relative flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-xs">
+                          <StoryUnitIcon
+                            icon={episode.icon}
+                            className="size-6"
+                          />
+                          {isUnitCompleted && (
+                            <span
+                              aria-hidden="true"
+                              className="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full border-2 border-card bg-emerald-600 text-white dark:bg-emerald-500"
+                            >
+                              <Check className="size-3 stroke-[3]" />
+                            </span>
+                          )}
                         </div>
                         <div className="min-w-0 flex-1">
                           <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary">
@@ -808,6 +882,15 @@ export function CurriculumPathClient({
                             <span className="rounded-full bg-accent px-2 py-0.5 text-[10px] text-accent-foreground">
                               {completedInUnit}/{mod.lessons.length}
                             </span>
+                            {isUnitCompleted && (
+                              <span className="inline-flex items-center gap-1 rounded-full border border-emerald-600/30 bg-emerald-500/12 px-2.5 py-0.5 text-[10px] font-bold normal-case tracking-normal text-emerald-700 dark:border-emerald-400/30 dark:bg-emerald-500/15 dark:text-emerald-300">
+                                <Award
+                                  aria-hidden="true"
+                                  className="size-3"
+                                />
+                                <span>Završena cjelina ✓</span>
+                              </span>
+                            )}
                           </div>
                           <h3 className="mt-1 font-serif text-xl font-semibold tracking-tight text-foreground">
                             {mod.title}

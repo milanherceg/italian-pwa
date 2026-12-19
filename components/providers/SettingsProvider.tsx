@@ -12,6 +12,11 @@ import { invalidateGoalCaches } from "@/lib/cache/tab-cache";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 import { setThemePreference } from "@/lib/theme";
+import { setActiveWeakSpotsUserId } from "@/lib/progress/weak-spots";
+import {
+  enqueueOfflineMutation,
+  isOfflineOrNetworkError,
+} from "@/lib/offline/sync-queue";
 
 export type SettingsSaveStatus = "idle" | "saving" | "saved" | "error";
 
@@ -59,6 +64,14 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
       return;
     }
 
+    if (typeof navigator !== "undefined" && !navigator.onLine) {
+      await enqueueOfflineMutation("daily_goal_updated", "daily_goal_updated", {
+        settings: next as unknown as Record<string, unknown>,
+      });
+      setSaveStatus("saved");
+      return;
+    }
+
     try {
       const supabase = createClient();
       const userId =
@@ -87,7 +100,14 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
       savedResetRef.current = window.setTimeout(() => {
         setSaveStatus("idle");
       }, 2200);
-    } catch {
+    } catch (err) {
+      if (isOfflineOrNetworkError(err)) {
+        await enqueueOfflineMutation("daily_goal_updated", "daily_goal_updated", {
+          settings: next as unknown as Record<string, unknown>,
+        });
+        setSaveStatus("saved");
+        return;
+      }
       setSaveStatus("error");
     }
   }, []);
@@ -119,6 +139,7 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
 
         const userId = session?.user?.id ?? null;
         userIdRef.current = userId;
+        setActiveWeakSpotsUserId(userId);
         setIsAuthenticated(Boolean(userId));
 
         if (userId) {

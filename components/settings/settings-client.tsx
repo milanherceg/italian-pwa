@@ -59,7 +59,13 @@ import {
   speakItalian,
   type TtsPlaybackRate,
 } from "@/lib/audio/italian-tts";
+import { OfflineManagerCard } from "@/components/settings/OfflineManagerCard";
 import { CEFR_LEVELS } from "@/lib/types";
+import {
+  isHapticsEnabled,
+  setHapticsEnabled,
+  triggerHaptic,
+} from "@/lib/ui/haptics";
 import { cn } from "@/lib/utils";
 
 function ToggleSwitch({
@@ -179,6 +185,11 @@ export function SettingsClient({
   const [signingOut, setSigningOut] = React.useState(false);
   const [userEmail, setUserEmail] = React.useState<string | null>(null);
   const [iosSheetOpen, setIosSheetOpen] = React.useState(false);
+  const [hapticsEnabled, setHapticsEnabledState] = React.useState(true);
+
+  React.useEffect(() => {
+    setHapticsEnabledState(isHapticsEnabled());
+  }, []);
 
   // Change PIN modal state
   const [changePinOpen, setChangePinOpen] = React.useState(false);
@@ -195,6 +206,7 @@ export function SettingsClient({
     { id: "srs", label: t.settings.sectionFsrs, icon: Layers },
     { id: "audio-reader", label: t.settings.sectionAudioReader, icon: Volume2 },
     { id: "appearance", label: t.settings.sectionInterface, icon: Palette },
+    { id: "offline", label: "Offline način", icon: Download },
     { id: "data", label: t.settings.sectionData, icon: Database },
   ] as const;
 
@@ -215,10 +227,37 @@ export function SettingsClient({
   };
 
   const [voices, setVoices] = React.useState<SpeechSynthesisVoice[]>([]);
+  const [neuralTtsStatus, setNeuralTtsStatus] = React.useState<{
+    checked: boolean;
+    configured: boolean;
+    provider: string;
+  }>({ checked: false, configured: false, provider: "none" });
   const [exporting, setExporting] = React.useState(false);
   const [cacheCleared, setCacheCleared] = React.useState(false);
   const [resetConfirmOpen, setResetConfirmOpen] = React.useState(false);
   const [dataError, setDataError] = React.useState<string | null>(null);
+
+  React.useEffect(() => {
+    let active = true;
+    fetch("/api/tts?status=1", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { configured?: boolean; provider?: string } | null) => {
+        if (!active || !data) return;
+        setNeuralTtsStatus({
+          checked: true,
+          configured: Boolean(data.configured),
+          provider: data.provider ?? "none",
+        });
+      })
+      .catch(() => {
+        if (active) {
+          setNeuralTtsStatus({ checked: true, configured: false, provider: "none" });
+        }
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   React.useEffect(() => {
     if (!isSupabaseConfigured()) return;
@@ -569,6 +608,21 @@ export function SettingsClient({
               </CardHeader>
               <CardContent className="flex flex-col gap-5">
                 <SegmentedRow
+                  label="Izvor glasa (TTS)"
+                  description={
+                    neuralTtsStatus.checked && !neuralTtsStatus.configured
+                      ? "Prirodni neuralni glas na poslužitelju još nije konfiguriran — aplikacija će automatski koristiti glas uređaja."
+                      : "Odaberi između besplatnog glasa uređaja i keširanog prirodnog audio zapisa."
+                  }
+                  value={settings.audioEngine}
+                  options={[
+                    { value: "device", label: "Glas uređaja (besplatno)" },
+                    { value: "neural", label: "Prirodni glas (keširani audio)" },
+                  ]}
+                  onChange={(v) => updateSetting("audioEngine", v)}
+                />
+
+                <SegmentedRow
                   label={t.settings.playbackSpeedLabel}
                   description={t.settings.playbackSpeedDescription}
                   value={settings.defaultPlaybackSpeed}
@@ -687,6 +741,17 @@ export function SettingsClient({
                   onChange={(v) => updateSetting("winterAtmosphere", v)}
                 />
 
+                <ToggleSwitch
+                  label="Vibracija / Haptika"
+                  description="Blagi taktilni odziv pri točnim odgovorima, pločicama i završetku lekcije (podrška ovisi o uređaju i pregledniku)."
+                  checked={hapticsEnabled}
+                  onChange={(v) => {
+                    setHapticsEnabled(v);
+                    setHapticsEnabledState(v);
+                    if (v) triggerHaptic("tap");
+                  }}
+                />
+
                 {/* PWA Install Row */}
                 <div className="flex flex-col gap-3 border-t border-border/60 pt-4 sm:flex-row sm:items-center sm:justify-between">
                   <div className="flex items-start gap-3">
@@ -725,7 +790,10 @@ export function SettingsClient({
             </Card>
           </section>
 
-          {/* 5. Data & Storage */}
+          {/* 5. Offline Manager */}
+          <OfflineManagerCard activeLevel={settings.activeCefrLevel} />
+
+          {/* 6. Data & Storage */}
           <section id="data" className="scroll-mt-8">
             <Card className="gap-5">
               <CardHeader>

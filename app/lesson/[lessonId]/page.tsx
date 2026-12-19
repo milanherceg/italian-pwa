@@ -48,7 +48,7 @@ async function LessonLoader({
 
   const supabase = await createClient();
 
-  const [lessonRes, progressRes, progression] = await Promise.all([
+  const [lessonRes, progressRes, progression, authRes] = await Promise.all([
     supabase
       .from("lessons")
       .select("id, cefr_level, content")
@@ -60,6 +60,7 @@ async function LessonLoader({
       .eq("lesson_id", lessonId)
       .maybeSingle(),
     loadServerProgressionContext(),
+    supabase.auth.getUser(),
   ]);
 
   if (lessonRes.error || !lessonRes.data) {
@@ -78,7 +79,9 @@ async function LessonLoader({
       ? progressRes.data.current_step
       : 1;
 
-  return <LessonPlayer lesson={lesson} initialStep={resumeStep} />;
+  const userId = authRes.data.user?.id ?? null;
+
+  return <LessonPlayer lesson={lesson} initialStep={resumeStep} userId={userId} />;
 }
 
 export default function LessonPage({

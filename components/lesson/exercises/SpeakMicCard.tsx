@@ -3,6 +3,7 @@
 import * as React from "react";
 import { Keyboard, Mic, MicOff, RotateCcw, Volume2 } from "lucide-react";
 import { playTilePop } from "@/lib/audio/sfx";
+import { triggerHaptic } from "@/lib/ui/haptics";
 import {
   evaluateSpokenItalian,
   type SpeakMicExercise,
@@ -118,6 +119,7 @@ export function SpeakMicCard({
     }
 
     playTilePop();
+    triggerHaptic("tap");
     setTranscript("");
     setEvalResult(null);
     latestTranscriptRef.current = "";

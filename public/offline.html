@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Offline · Italiano Studio</title>
+    <style>
+      :root {
+        --bg: #faf9f6;
+        --card: #ffffff;
+        --fg: #141f1a;
+        --muted: #5b6b63;
+        --border: rgba(20, 31, 26, 0.1);
+        --primary: #1b4332;
+        --primary-fg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1210;
+          --card: #121d19;
+          --fg: #eef3f0;
+          --muted: #9eb0a7;
+          --border: rgba(255, 255, 255, 0.1);
+          --primary: #2d6a4f;
+          --primary-fg: #ffffff;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      .card {
+        width: 100%;
+        max-width: 26rem;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 1.25rem;
+        padding: 1.75rem;
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        background: rgba(27, 67, 50, 0.12);
+        color: var(--primary);
+        margin-bottom: 0.75rem;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.35rem;
+        line-height: 1.25;
+      }
+      p {
+        margin: 0 0 1.25rem;
+        font-size: 0.92rem;
+        line-height: 1.5;
+        color: var(--muted);
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 0.625rem;
+      }
+      button,
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.75rem;
+        border-radius: 0.75rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--fg);
+      }
+      .primary {
+        background: var(--primary);
+        color: var(--primary-fg);
+        border-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <span class="badge">Offline način</span>
+      <h1>Nema internetske veze</h1>
+      <p>
+        Ova stranica još nije spremljena za offline rad. Možeš se vratiti na već spremljene lekcije, priče i kartice ili pokušati ponovno.
+      </p>
+      <div class="actions">
+        <button type="button" class="primary" onclick="window.location.reload()">
+          Pokušaj ponovno
+        </button>
+        <a href="/path">Otvori tečaj</a>
+        <a href="/today">Početna (Danas)</a>
+      </div>
+    </main>
+  </body>
+</html>

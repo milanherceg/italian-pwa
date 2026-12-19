@@ -21,6 +21,7 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { gradeItalianAnswer } from "@/lib/italian/answer-grader";
 import { getNextCefrLevel } from "@/lib/progression";
+import { saveExamScoreLocal } from "@/lib/progress/skill-tracker";
 import {
   EXAM_PASS_PERCENT,
   type ExamQuestion,
@@ -172,6 +173,9 @@ export function LevelExamClient({ level }: { level: CefrLevel }) {
         ? Math.round((results.filter(Boolean).length / questions.length) * 100)
         : 0;
 
+    if (score >= EXAM_PASS_PERCENT) {
+      saveExamScoreLocal(level, score);
+    }
     if (score >= EXAM_PASS_PERCENT && !settings.passedLevels.includes(level)) {
       setSavingPass(true);
       try {

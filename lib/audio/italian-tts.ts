@@ -246,13 +246,37 @@ let activeUtteranceRef: SpeechSynthesisUtterance | null = null;
 let activeAudioElement: HTMLAudioElement | null = null;
 let activeFinalizer: ((outcome: "done" | "cancelled" | "error") => void) | null =
   null;
-let ttsBackendUnavailable = false;
+let ttsBackendStatus: { checked: boolean; configured: boolean } = {
+  checked: false,
+  configured: false,
+};
 
+const TTS_BROWSER_CACHE_NAME = "italiano-tts-audio-v1";
 const sessionUrlCache = new Map<string, string>();
 
 export function clearTtsSessionCache(): void {
   sessionUrlCache.clear();
-  ttsBackendUnavailable = false;
+  ttsBackendStatus = { checked: false, configured: false };
+}
+
+export async function checkNeuralTtsConfigured(): Promise<boolean> {
+  if (typeof window === "undefined") return false;
+  if (ttsBackendStatus.checked) return ttsBackendStatus.configured;
+  if (!navigator.onLine) return false;
+
+  try {
+    const res = await fetch("/api/tts?status=1", { cache: "no-store" });
+    if (!res.ok) {
+      ttsBackendStatus = { checked: true, configured: false };
+      return false;
+    }
+    const data = (await res.json()) as { configured?: boolean };
+    const configured = Boolean(data.configured);
+    ttsBackendStatus = { checked: true, configured };
+    return configured;
+  } catch {
+    return false;
+  }
 }
 
 export function isSpeechSynthesisSupported(): boolean {
@@ -551,7 +575,10 @@ async function speakSingleSegment(
 ): Promise<"done" | "cancelled" | "error"> {
   if (playbackId !== activePlaybackId) return "cancelled";
 
-  if (!useApiCache || ttsBackendUnavailable) {
+  const localSettings = readLocalSettings();
+  const wantsNeural = localSettings.audioEngine === "neural" && useApiCache;
+
+  if (!wantsNeural) {
     return speakSegmentWithWebSpeech(
       text,
       rate,
@@ -561,8 +588,11 @@ async function speakSingleSegment(
     );
   }
 
-  const cacheKey = `${rate}:${text}`;
+  const speedTier: "slow" | "normal" = rate <= 0.85 ? "slow" : "normal";
+  const cacheKey = `${speedTier}:${text}`;
   const cachedUrl = sessionUrlCache.get(cacheKey);
+
+  // Instant replay from session URL cache (works offline too if SW/Cache API cached the MP3)
   if (cachedUrl) {
     return playAudioUrl(
       cachedUrl,
@@ -574,17 +604,41 @@ async function speakSingleSegment(
     );
   }
 
-  const apiSpeed = rate <= 0.85 ? 0.75 : 1.0;
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    return speakSegmentWithWebSpeech(
+      text,
+      rate,
+      playbackId,
+      preferredVoiceURI,
+      onFirstStart
+    );
+  }
+
+  const configured = await checkNeuralTtsConfigured();
+  if (playbackId !== activePlaybackId) return "cancelled";
+
+  if (!configured || text.length > 320) {
+    return speakSegmentWithWebSpeech(
+      text,
+      rate,
+      playbackId,
+      preferredVoiceURI,
+      onFirstStart
+    );
+  }
 
   try {
     const res = await fetch("/api/tts", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text, speed: apiSpeed }),
+      body: JSON.stringify({ text, speedTier }),
     });
     if (playbackId !== activePlaybackId) return "cancelled";
 
     if (!res.ok) {
+      if (res.status === 503) {
+        ttsBackendStatus = { checked: true, configured: false };
+      }
       return speakSegmentWithWebSpeech(
         text,
         rate,
@@ -596,12 +650,18 @@ async function speakSingleSegment(
 
     const data = (await res.json()) as {
       url?: string;
-      fallback?: string;
+      fallback?: boolean;
     };
     if (playbackId !== activePlaybackId) return "cancelled";
 
     if (data.url) {
       sessionUrlCache.set(cacheKey, data.url);
+      if ("caches" in window) {
+        void window.caches
+          .open(TTS_BROWSER_CACHE_NAME)
+          .then((cache) => cache.add(data.url!))
+          .catch(() => {});
+      }
       return playAudioUrl(
         data.url,
         text,
@@ -610,10 +670,6 @@ async function speakSingleSegment(
         preferredVoiceURI,
         onFirstStart
       );
-    }
-
-    if (data.fallback === "web_speech") {
-      ttsBackendUnavailable = true;
     }
 
     return speakSegmentWithWebSpeech(

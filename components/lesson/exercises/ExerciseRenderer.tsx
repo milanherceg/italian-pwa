@@ -11,6 +11,8 @@ import {
   VolumeX,
 } from "lucide-react";
 import { playErrorThud, playTilePop } from "@/lib/audio/sfx";
+import { KeycapBadge } from "@/components/ui/keycap-badge";
+import { triggerHaptic } from "@/lib/ui/haptics";
 import type {
   DialogueChoiceExercise,
   FillBlankExercise,
@@ -79,6 +81,7 @@ function MatchPairsCard({
   const checkPair = (itId: string, hrId: string) => {
     if (itId === hrId) {
       playTilePop();
+      triggerHaptic("tap");
       const nextMatched = [...matchedIds, itId];
       setMatchedIds(nextMatched);
       setSelectedIt(null);
@@ -88,6 +91,7 @@ function MatchPairsCard({
       }
     } else {
       playErrorThud();
+      triggerHaptic("error");
       setMistakes((m) => m + 1);
       setWrongPair({ it: itId, hr: hrId });
       setTimeout(() => {
@@ -107,6 +111,7 @@ function MatchPairsCard({
       checkPair(id, selectedHr);
     } else {
       playTilePop();
+      triggerHaptic("tap");
       setSelectedIt(selectedIt === id ? null : id);
     }
   };
@@ -117,6 +122,7 @@ function MatchPairsCard({
       checkPair(selectedIt, id);
     } else {
       playTilePop();
+      triggerHaptic("tap");
       setSelectedHr(selectedHr === id ? null : id);
     }
   };
@@ -214,6 +220,7 @@ function WordBankCard({
   const toggleIndex = (idx: number) => {
     if (disabled) return;
     playTilePop();
+    triggerHaptic("tap");
     const next = chosenIndices.includes(idx)
       ? chosenIndices.filter((i) => i !== idx)
       : [...chosenIndices, idx];
@@ -330,7 +337,7 @@ function FillBlankCard({
       </div>
 
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-        {exercise.options.map((opt) => {
+        {exercise.options.map((opt, idx) => {
           const isSelected = selectedOption === opt;
           return (
             <button
@@ -339,17 +346,19 @@ function FillBlankCard({
               disabled={disabled}
               onClick={() => {
                 playTilePop();
+                triggerHaptic("tap");
                 onSelectOption(opt);
               }}
               lang="it"
               className={cn(
-                "flex min-h-14 items-center justify-center rounded-2xl border border-b-4 px-4 py-3 text-base font-semibold transition-all",
+                "flex min-h-14 items-center justify-between gap-2 rounded-2xl border border-b-4 px-4 py-3 text-base font-semibold transition-all",
                 isSelected
                   ? "border-primary bg-accent text-primary shadow-xs"
                   : "border-border bg-card text-foreground hover:border-primary/40 hover:bg-secondary/50 active:translate-y-0.5"
               )}
             >
-              {opt}
+              <span className="flex-1 text-center">{opt}</span>
+              {idx < 4 && <KeycapBadge>{idx + 1}</KeycapBadge>}
             </button>
           );
         })}
@@ -410,13 +419,16 @@ function ListenSelectCard({
             onClick={() => playAudio(1.0)}
             aria-label="Poslušaj rečenicu normalnom brzinom"
             className={cn(
-              "inline-flex size-16 items-center justify-center rounded-2xl border border-b-4 transition-all active:translate-y-0.5",
+              "relative inline-flex size-16 items-center justify-center rounded-2xl border border-b-4 transition-all active:translate-y-0.5",
               playingRate === 1.0
                 ? "border-emerald-900/40 bg-primary text-primary-foreground"
                 : "border-primary/30 bg-accent text-primary hover:bg-primary hover:text-primary-foreground"
             )}
           >
             <Volume2 aria-hidden="true" className="size-7" />
+            <KeycapBadge className="absolute -bottom-2 bg-card text-foreground">
+              Space
+            </KeycapBadge>
           </button>
 
           <button
@@ -449,7 +461,7 @@ function ListenSelectCard({
       </div>
 
       <div className="space-y-2.5">
-        {exercise.options.map((opt) => {
+        {exercise.options.map((opt, idx) => {
           const isSelected = selectedOption === opt;
           return (
             <button
@@ -458,16 +470,18 @@ function ListenSelectCard({
               disabled={disabled}
               onClick={() => {
                 playTilePop();
+                triggerHaptic("tap");
                 onSelectOption(opt);
               }}
               className={cn(
-                "flex min-h-14 w-full items-center justify-start rounded-2xl border border-b-4 px-4 py-3 text-left text-sm font-semibold transition-all sm:text-base",
+                "flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl border border-b-4 px-4 py-3 text-left text-sm font-semibold transition-all sm:text-base",
                 isSelected
                   ? "border-primary bg-accent text-primary shadow-xs"
                   : "border-border bg-card text-foreground hover:border-primary/40 hover:bg-secondary/50 active:translate-y-0.5"
               )}
             >
-              {opt}
+              <span>{opt}</span>
+              {idx < 4 && <KeycapBadge>{idx + 1}</KeycapBadge>}
             </button>
           );
         })}
@@ -506,7 +520,7 @@ function ReadSelectCard({
       </div>
 
       <div className="space-y-2.5">
-        {exercise.options.map((opt) => {
+        {exercise.options.map((opt, idx) => {
           const isSelected = selectedOption === opt;
           return (
             <button
@@ -515,16 +529,18 @@ function ReadSelectCard({
               disabled={disabled}
               onClick={() => {
                 playTilePop();
+                triggerHaptic("tap");
                 onSelectOption(opt);
               }}
               className={cn(
-                "flex min-h-14 w-full items-center justify-start rounded-2xl border border-b-4 px-4 py-3 text-left text-sm font-semibold transition-all sm:text-base",
+                "flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl border border-b-4 px-4 py-3 text-left text-sm font-semibold transition-all sm:text-base",
                 isSelected
                   ? "border-primary bg-accent text-primary shadow-xs"
                   : "border-border bg-card text-foreground hover:border-primary/40 hover:bg-secondary/50 active:translate-y-0.5"
               )}
             >
-              {opt}
+              <span>{opt}</span>
+              {idx < 4 && <KeycapBadge>{idx + 1}</KeycapBadge>}
             </button>
           );
         })}
@@ -624,7 +640,7 @@ function DialogueChoiceCard({
         <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
           {exercise.replySpeaker} odgovara:
         </div>
-        {exercise.options.map((opt) => {
+        {exercise.options.map((opt, idx) => {
           const isSelected = selectedOption === opt;
           return (
             <div
@@ -641,12 +657,14 @@ function DialogueChoiceCard({
                 disabled={disabled}
                 onClick={() => {
                   playTilePop();
+                  triggerHaptic("tap");
                   onSelectOption(opt);
                 }}
                 lang="it"
-                className="flex min-h-12 flex-1 items-center px-3 py-2 text-left text-sm font-semibold text-foreground sm:text-base"
+                className="flex min-h-12 flex-1 items-center justify-between gap-2 px-3 py-2 text-left text-sm font-semibold text-foreground sm:text-base"
               >
-                {opt}
+                <span>{opt}</span>
+                {idx < 4 && <KeycapBadge>{idx + 1}</KeycapBadge>}
               </button>
               <button
                 type="button"

@@ -148,6 +148,8 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
         frontItalian: selectedToken.token.surface,
         backEnglish: meaning,
         contextSentence: selectedToken.contextSentence,
+        exampleIt: selectedToken.contextSentence,
+        sourceLabel: "Dijalog lekcije",
       });
       setSavedKeys((prev) => ({ ...prev, [tokenStorageKey]: true }));
     } catch (err) {

@@ -10,7 +10,10 @@ import {
   Dumbbell,
   Layers,
   Loader2,
+  MessageCircle,
   Plus,
+  ShieldAlert,
+  Sparkles,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -28,6 +31,10 @@ import {
   subscribeTabCache,
 } from "@/lib/cache/tab-cache";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import {
+  getWeakSpotCount,
+  subscribeWeakSpots,
+} from "@/lib/progress/weak-spots";
 import { seedStarterSrsDeck } from "@/lib/study-db";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
@@ -57,6 +64,14 @@ export function ReviewHubClient() {
   const supabaseReady = isSupabaseConfigured();
 
   const [seeding, setSeeding] = React.useState(false);
+  const [weakSpotCount, setWeakSpotCount] = React.useState(0);
+
+  React.useEffect(() => {
+    setWeakSpotCount(getWeakSpotCount());
+    return subscribeWeakSpots(() => {
+      setWeakSpotCount(getWeakSpotCount());
+    });
+  }, []);
   const [deck, setDeck] = React.useState<DeckState>(() => {
     const cached = getTabCache<Omit<DeckState, "loading" | "error">>("review");
     if (cached) {
@@ -309,6 +324,42 @@ export function ReviewHubClient() {
         </CardFooter>
       </Card>
 
+      {/* Popravi slabe točke Card */}
+      <Card className="border-amber-500/25 bg-gradient-to-br from-card via-card to-amber-500/[0.06]">
+        <CardHeader>
+          <div className="flex items-center justify-between gap-2">
+            <CardTitle className="inline-flex items-center gap-2">
+              <Sparkles aria-hidden="true" className="size-4 text-amber-600 dark:text-amber-400" />
+              <span>Popravi slabe točke ({weakSpotCount})</span>
+            </CardTitle>
+            <Badge variant={weakSpotCount > 0 ? "accent" : "secondary"}>
+              {weakSpotCount > 0 ? "Čeka čišćenje" : "Sve čisto"}
+            </Badge>
+          </div>
+          <CardDescription>
+            {weakSpotCount > 0
+              ? "Ciljani brzi trening za pogreške iz lekcija, glagola i SRS kartica. Dva točna odgovora zaredom brišu stavku."
+              : "Trenutno nema aktivnih pogrešaka — svaka buduća pogreška iz lekcija ili ponavljanja pojavit će se ovdje."}
+          </CardDescription>
+        </CardHeader>
+        <CardFooter>
+          <Link href="/review/weak-spots" prefetch={false} className="w-full">
+            <Button
+              variant={weakSpotCount > 0 ? "default" : "outline"}
+              size="lg"
+              className="w-full justify-between"
+            >
+              <span>
+                {weakSpotCount > 0
+                  ? `Očisti slabe točke (${weakSpotCount})`
+                  : "Otvori pregled slabih točaka"}
+              </span>
+              <ArrowRight aria-hidden="true" />
+            </Button>
+          </Link>
+        </CardFooter>
+      </Card>
+
       {/* Focused Verb Conjugation Trainer Card */}
       <Card className="border-primary/20 bg-gradient-to-br from-card via-card to-accent/35">
         <CardHeader>
@@ -332,6 +383,59 @@ export function ReviewHubClient() {
           </Link>
         </CardFooter>
       </Card>
+
+      {/* Compact Entry Cards: Kako se stvarno govori & Lažni prijatelji / Suglasnici */}
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <Card className="flex flex-col justify-between border-border/80 bg-card/90">
+          <CardHeader className="pb-3">
+            <div className="flex items-center justify-between gap-2">
+              <CardTitle className="inline-flex items-center gap-2 text-base">
+                <MessageCircle aria-hidden="true" className="size-4 text-primary" />
+                <span>Kako se stvarno govori</span>
+              </CardTitle>
+              <Badge variant="secondary" className="text-[11px]">
+                A1–B2
+              </Badge>
+            </div>
+            <CardDescription className="text-xs">
+              Formalno vs. svakodnevno, razgovorni fileri, WhatsApp kratice i regionalne razlike.
+            </CardDescription>
+          </CardHeader>
+          <CardFooter>
+            <Link href="/review/real-italian" prefetch={false} className="w-full">
+              <Button variant="outline" className="w-full justify-between">
+                <span>Otvori izraze</span>
+                <ArrowRight aria-hidden="true" />
+              </Button>
+            </Link>
+          </CardFooter>
+        </Card>
+
+        <Card className="flex flex-col justify-between border-border/80 bg-card/90">
+          <CardHeader className="pb-3">
+            <div className="flex items-center justify-between gap-2">
+              <CardTitle className="inline-flex items-center gap-2 text-base">
+                <ShieldAlert aria-hidden="true" className="size-4 text-primary" />
+                <span>Lažni prijatelji & suglasnici</span>
+              </CardTitle>
+              <Badge variant="secondary" className="text-[11px]">
+                HR ↔ IT
+              </Badge>
+            </div>
+            <CardDescription className="text-xs">
+              Česte hrvatsko-talijanske zamke i trening sluha za dvostruke suglasnike.
+            </CardDescription>
+          </CardHeader>
+          <CardFooter>
+            <Link href="/review/traps" prefetch={false} className="w-full">
+              <Button variant="outline" className="w-full justify-between">
+                <span>Pokreni vježbe</span>
+                <ArrowRight aria-hidden="true" />
+              </Button>
+            </Link>
+          </CardFooter>
+        </Card>
+      </div>
 
       {/* Upcoming / Saved Cards List */}
       {cards.length > 0 && (

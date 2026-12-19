@@ -22,6 +22,21 @@ const ImportStoryModal = dynamic(
     ),
   { ssr: false }
 );
+const DialogueShelf = dynamic(
+  () =>
+    import("@/components/reader/dialogue-shelf").then(
+      (mod) => mod.DialogueShelf
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2" aria-busy="true">
+        <Card className="h-44 animate-pulse bg-card/75" />
+        <Card className="h-44 animate-pulse bg-card/75" />
+      </div>
+    ),
+  }
+);
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -123,6 +138,9 @@ const LEVEL_ORDER: Record<CefrLevel, number> = {
 export function ReaderLibraryClient() {
   const supabaseReady = isSupabaseConfigured();
 
+  const [readerTab, setReaderTab] = React.useState<"stories" | "dialogues">(
+    "stories"
+  );
   const [selectedFilter, setSelectedFilter] =
     React.useState<StoryFilter>("ALL");
   const [onlyUnread, setOnlyUnread] = React.useState(false);
@@ -402,7 +420,47 @@ export function ReaderLibraryClient() {
 
   return (
     <div className="flex flex-col gap-5">
-      {/* Compact Stats Strip + Prominent Import Button */}
+      {/* Top Segmented Switcher: Classic Stories vs Situational Dialogues */}
+      <div
+        role="tablist"
+        aria-label="Vrsta sadržaja u čitaču"
+        className="inline-flex w-full rounded-2xl border border-border/80 bg-card/90 p-1 sm:w-fit"
+      >
+        <button
+          type="button"
+          role="tab"
+          aria-selected={readerTab === "stories"}
+          onClick={() => setReaderTab("stories")}
+          className={cn(
+            "flex-1 rounded-xl px-4 py-2 text-xs font-semibold transition-all sm:flex-initial",
+            readerTab === "stories"
+              ? "bg-primary text-primary-foreground shadow-xs"
+              : "text-muted-foreground hover:text-foreground"
+          )}
+        >
+          Klasične priče
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={readerTab === "dialogues"}
+          onClick={() => setReaderTab("dialogues")}
+          className={cn(
+            "flex-1 rounded-xl px-4 py-2 text-xs font-semibold transition-all sm:flex-initial",
+            readerTab === "dialogues"
+              ? "bg-primary text-primary-foreground shadow-xs"
+              : "text-muted-foreground hover:text-foreground"
+          )}
+        >
+          Situacijski dijalozi
+        </button>
+      </div>
+
+      {readerTab === "dialogues" ? (
+        <DialogueShelf />
+      ) : (
+        <>
+          {/* Compact Stats Strip + Prominent Import Button */}
       <div className="flex flex-col gap-3 rounded-2xl border border-border/80 bg-card p-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex min-w-0 flex-1 flex-col gap-1.5">
           <div className="flex items-center justify-between gap-2 text-xs">
@@ -604,6 +662,8 @@ export function ReaderLibraryClient() {
             );
           })}
         </div>
+      )}
+        </>
       )}
     </div>
   );

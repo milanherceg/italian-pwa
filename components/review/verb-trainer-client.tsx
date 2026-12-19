@@ -26,13 +26,18 @@ import {
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { KeycapBadge } from "@/components/ui/keycap-badge";
+import { useDrillShortcuts } from "@/hooks/useDrillShortcuts";
 import { gradeItalianAnswer } from "@/lib/italian/answer-grader";
+import { recordWeakSpot } from "@/lib/progress/weak-spots";
 import {
   recordReviewActivity,
   saveVocabularyCardToSrs,
 } from "@/lib/study-db";
+import { recordSkillActivity } from "@/lib/progress/skill-tracker";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
+import { triggerHaptic } from "@/lib/ui/haptics";
 import { cn } from "@/lib/utils";
 import {
   generateVerbDrillSession,
@@ -165,11 +170,21 @@ export function VerbTrainerClient() {
 
     const isRetryItem = currentQuestion.id.includes("-retry-");
     if (result.isCorrect) {
+      triggerHaptic("correct");
       if (!isRetryItem) {
         setFirstPassCorrect((c) => c + 1);
       }
       setXpEarned((xp) => xp + 10);
     } else {
+      triggerHaptic("error");
+      recordWeakSpot({
+        category: "glagol",
+        italianTarget: currentQuestion.expectedAnswer,
+        croatianCue: `${currentQuestion.verb.infinitive} (${currentQuestion.person}, ${currentQuestion.tenseLabel}) — ${currentQuestion.verb.croatian}`,
+        hintOrOptions: currentQuestion.options,
+        whyExplanation: currentQuestion.completedSentence,
+        sourceLabel: `Glagoli · ${currentQuestion.tenseLabel}`,
+      });
       setMissedVerbInfinitives((prev) =>
         new Set(prev).add(currentQuestion.verb.infinitive)
       );
@@ -201,6 +216,7 @@ export function VerbTrainerClient() {
     stopItalianSpeech();
     setPeekOpen(false);
     if (currentIdx + 1 >= queue.length) {
+      triggerHaptic("complete");
       setCompleted(true);
       const elapsedMinutes = Math.max(
         1,
@@ -210,6 +226,7 @@ export function VerbTrainerClient() {
         deltaReviews: sessionLength,
         addedMinutes: elapsedMinutes,
       }).catch(() => {});
+      recordSkillActivity("verbs", elapsedMinutes);
       return;
     }
 
@@ -235,6 +252,8 @@ export function VerbTrainerClient() {
         backEnglish: `${q.verb.croatian} · ${q.expectedAnswer}`,
         contextSentence: q.completedSentence,
         grammarTag: `verb_${q.tense}`,
+        exampleIt: q.completedSentence,
+        sourceLabel: `Glagoli · ${q.tenseLabel}`,
       });
       setSavedVerbs((prev) => ({ ...prev, [key]: true }));
     } catch {
@@ -248,6 +267,37 @@ export function VerbTrainerClient() {
     setTypedAnswer((prev) => prev + char);
     inputRef.current?.focus();
   };
+
+  useDrillShortcuts({
+    enabled: queue.length > 0 && !completed && Boolean(currentQuestion),
+    modalOpen: peekOpen,
+    onSelectOption: (idx) => {
+      if (!currentQuestion || checkedResult || currentQuestion.mode !== "choice") {
+        return;
+      }
+      const opt = currentQuestion.options[idx];
+      if (opt !== undefined) {
+        triggerHaptic("tap");
+        setSelectedOption(opt);
+        evaluateAnswer(opt);
+      }
+    },
+    onPrimaryAction: () => {
+      if (!currentQuestion) return;
+      if (checkedResult) {
+        handleNext();
+      } else if (currentQuestion.mode === "type" && typedAnswer.trim()) {
+        evaluateAnswer(typedAnswer);
+      }
+    },
+    onPlayAudio: () => {
+      if (!currentQuestion) return;
+      speakItalian(currentQuestion.completedSentence, { rate: 0.85 });
+    },
+    onEscape: () => {
+      if (peekOpen) setPeekOpen(false);
+    },
+  });
 
   // ---------------------------------------------------------------------------
   // 1. Setup Screen
@@ -653,7 +703,7 @@ export function VerbTrainerClient() {
           {/* Mode 1: 4-Option Choice */}
           {currentQuestion.mode === "choice" && (
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-              {currentQuestion.options.map((opt) => {
+              {currentQuestion.options.map((opt, idx) => {
                 const isSelected = selectedOption === opt;
                 const isAnswer = opt === currentQuestion.expectedAnswer;
                 return (
@@ -662,11 +712,12 @@ export function VerbTrainerClient() {
                       type="button"
                       disabled={Boolean(checkedResult)}
                       onClick={() => {
+                        triggerHaptic("tap");
                         setSelectedOption(opt);
                         evaluateAnswer(opt);
                       }}
                       className={cn(
-                        "flex min-h-[52px] w-full items-center justify-center rounded-2xl border px-4 py-3 text-base font-semibold transition-all",
+                        "flex min-h-[52px] w-full items-center justify-between gap-2 rounded-2xl border px-4 py-3 text-base font-semibold transition-all",
                         checkedResult
                           ? isAnswer
                             ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-200"
@@ -676,7 +727,8 @@ export function VerbTrainerClient() {
                           : "border-black/[0.08] bg-white/80 text-foreground hover:border-primary/45 hover:bg-accent/50 dark:border-white/[0.1] dark:bg-white/[0.04]"
                       )}
                     >
-                      {opt}
+                      <span className="flex-1 text-center">{opt}</span>
+                      {idx < 4 && <KeycapBadge>{idx + 1}</KeycapBadge>}
                     </button>
                   </TactilePress>
                 );
@@ -718,9 +770,10 @@ export function VerbTrainerClient() {
                     type="submit"
                     size="lg"
                     disabled={!typedAnswer.trim()}
-                    className="min-h-[48px] w-full rounded-2xl font-bold"
+                    className="min-h-[48px] w-full gap-2 rounded-2xl font-bold"
                   >
-                    Provjeri odgovor
+                    <span>Provjeri odgovor</span>
+                    <KeycapBadge>Enter</KeycapBadge>
                   </Button>
                 </>
               )}

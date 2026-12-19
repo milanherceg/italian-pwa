@@ -25,6 +25,8 @@ import {
 import { GrammarGuideSheet } from "@/components/grammar/GrammarGuideSheet";
 import { ExerciseRenderer } from "@/components/lesson/exercises/ExerciseRenderer";
 import { Button } from "@/components/ui/button";
+import { KeycapBadge } from "@/components/ui/keycap-badge";
+import { useDrillShortcuts } from "@/hooks/useDrillShortcuts";
 import {
   isSfxMuted,
   playCompletionTriad,
@@ -39,17 +41,29 @@ import {
   type LessonExercise,
 } from "@/lib/lesson/buildExerciseQueue";
 import { convertExerciseFallback } from "@/lib/lesson/convertExerciseFallback";
+import {
+  clearLessonDraft,
+  formatDraftRelativeTimeHr,
+  readLessonDraft,
+  saveLessonDraft,
+  type LessonDraft,
+} from "@/lib/lesson/lesson-draft";
+import { recordWeakSpot } from "@/lib/progress/weak-spots";
+import { recordSkillActivity } from "@/lib/progress/skill-tracker";
 import type { Lesson } from "@/lib/schemas/lesson";
 import {
   completeLessonAndIncrementActivity,
   saveVocabularyCardToSrs,
 } from "@/lib/study-db";
+import { saveLessonContent } from "@/lib/offline/offline-db";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
+import { triggerHaptic } from "@/lib/ui/haptics";
 import { cn } from "@/lib/utils";
 
 interface LessonPlayerProps {
   lesson: Lesson;
   initialStep?: number;
+  userId?: string | null;
 }
 
 interface FeedbackState {
@@ -68,7 +82,7 @@ interface SessionNotice {
   reason?: string;
 }
 
-export function LessonPlayer({ lesson }: LessonPlayerProps) {
+export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
   const router = useRouter();
   const guide = React.useMemo(
     () => getModuleGrammarGuide(lesson.meta.moduleId, lesson.grammarNote),
@@ -103,8 +117,14 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
   const [bonusXp, setBonusXp] = React.useState(0);
   const [firstPassTotal] = React.useState(initialQueue.length);
   const [firstPassCorrect, setFirstPassCorrect] = React.useState(0);
-  const [startedAt] = React.useState(() => Date.now());
+  const [totalAttempted, setTotalAttempted] = React.useState(0);
+  const [baseElapsedSeconds, setBaseElapsedSeconds] = React.useState(0);
+  const [startedAt, setStartedAt] = React.useState(() => Date.now());
   const [elapsedSeconds, setElapsedSeconds] = React.useState(0);
+  const [pendingDraft, setPendingDraft] = React.useState<LessonDraft | null>(
+    null
+  );
+  const [draftChecked, setDraftChecked] = React.useState(false);
 
   // UI & audio/mic accessibility controls
   const [muted, setMuted] = React.useState(false);
@@ -132,6 +152,14 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
   const [savingLemma, setSavingLemma] = React.useState<string | null>(null);
 
   React.useEffect(() => {
+    void saveLessonContent(
+      lesson.meta.lessonId,
+      lesson.meta.cefrLevel,
+      lesson
+    );
+  }, [lesson]);
+
+  React.useEffect(() => {
     setMuted(isSfxMuted());
     try {
       if (window.sessionStorage.getItem(SESSION_NO_MIC_KEY) === "true") {
@@ -143,10 +171,15 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
     } catch {
       // Ignore sessionStorage access errors
     }
+    const draft = readLessonDraft(lesson.meta.lessonId, userId);
+    if (draft) {
+      setPendingDraft(draft);
+    }
+    setDraftChecked(true);
     return () => {
       stopItalianSpeech();
     };
-  }, []);
+  }, [lesson.meta.lessonId, userId]);
 
   React.useEffect(() => {
     if (!audioPopoverOpen) return;
@@ -270,10 +303,15 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
 
   const finalizeLesson = React.useCallback(
     async (finalCorrect: number, finalTotal: number) => {
-      const secs = Math.max(15, Math.round((Date.now() - startedAt) / 1000));
+      const secs = Math.max(
+        15,
+        baseElapsedSeconds + Math.round((Date.now() - startedAt) / 1000)
+      );
       setElapsedSeconds(secs);
       setPhase("completed");
+      clearLessonDraft(lesson.meta.lessonId, userId);
       playCompletionTriad();
+      triggerHaptic("complete");
 
       const accuracy =
         finalTotal > 0 ? Math.round((finalCorrect / finalTotal) * 100) : 100;
@@ -286,6 +324,7 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
           lastScore: accuracy,
           estimatedMinutes: Math.max(1, Math.round(secs / 60)),
         });
+        recordSkillActivity("lessons", Math.max(1, Math.round(secs / 60)));
         setCompletionSaved(true);
       } catch (err) {
         setCompletionError(
@@ -297,8 +336,90 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
         setSavingCompletion(false);
       }
     },
-    [lesson.meta.lessonId, startedAt]
+    [baseElapsedSeconds, lesson.meta.lessonId, startedAt, userId]
   );
+
+  // Throttled auto-save of mid-lesson progress on transitions/answers
+  const lastDraftSaveRef = React.useRef<number>(0);
+  React.useEffect(() => {
+    if (!draftChecked || pendingDraft) return;
+    if (phase !== "playing" || currentIndex <= 0 || currentIndex >= queue.length) {
+      return;
+    }
+    const now = Date.now();
+    const delay = now - lastDraftSaveRef.current < 350 ? 350 : 0;
+    const timer = window.setTimeout(() => {
+      lastDraftSaveRef.current = Date.now();
+      saveLessonDraft(
+        {
+          lessonId: lesson.meta.lessonId,
+          exerciseQueue: queue,
+          currentIndex,
+          missedQueue: Array.from(requeuedIds),
+          combo,
+          maxCombo,
+          correctCount: firstPassCorrect,
+          totalAttempted,
+          bonusXp,
+          elapsedSeconds:
+            baseElapsedSeconds + Math.round((Date.now() - startedAt) / 1000),
+        },
+        userId
+      );
+    }, delay);
+    return () => window.clearTimeout(timer);
+  }, [
+    baseElapsedSeconds,
+    bonusXp,
+    combo,
+    currentIndex,
+    draftChecked,
+    firstPassCorrect,
+    lesson.meta.lessonId,
+    maxCombo,
+    pendingDraft,
+    phase,
+    queue,
+    requeuedIds,
+    startedAt,
+    totalAttempted,
+    userId,
+  ]);
+
+  const handleResumeDraft = () => {
+    if (!pendingDraft) return;
+    triggerHaptic("tap");
+    setQueue(pendingDraft.exerciseQueue);
+    setCurrentIndex(pendingDraft.currentIndex);
+    setRequeuedIds(new Set(pendingDraft.missedQueue));
+    setCombo(pendingDraft.combo);
+    setMaxCombo(pendingDraft.maxCombo);
+    setFirstPassCorrect(pendingDraft.correctCount);
+    setTotalAttempted(pendingDraft.totalAttempted);
+    setBonusXp(pendingDraft.bonusXp);
+    setBaseElapsedSeconds(pendingDraft.elapsedSeconds);
+    setStartedAt(Date.now());
+    setPendingDraft(null);
+    setPhase("playing");
+    resetPerCardState();
+  };
+
+  const handleRestartFromScratch = () => {
+    triggerHaptic("tap");
+    clearLessonDraft(lesson.meta.lessonId, userId);
+    setQueue(initialQueue);
+    setCurrentIndex(0);
+    setRequeuedIds(new Set());
+    setCombo(0);
+    setMaxCombo(0);
+    setFirstPassCorrect(0);
+    setTotalAttempted(0);
+    setBonusXp(0);
+    setBaseElapsedSeconds(0);
+    setStartedAt(Date.now());
+    setPendingDraft(null);
+    resetPerCardState();
+  };
 
   const recordOutcome = (
     isCorrect: boolean,
@@ -306,8 +427,10 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
     whyExplanation?: string,
     autoSpeakItalian?: string
   ) => {
+    setTotalAttempted((prev) => prev + 1);
     if (isCorrect) {
       playCorrectChime();
+      triggerHaptic("correct");
       const nextCombo = combo + 1;
       setCombo(nextCombo);
       setMaxCombo((prev) => Math.max(prev, nextCombo));
@@ -330,7 +453,80 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
       });
     } else {
       playErrorThud();
+      triggerHaptic("error");
       setCombo(0);
+
+      // Capture persistent weak spot for targeted cleanup drill
+      if (currentExercise) {
+        const sourceLabel = `${lesson.meta.lessonId} · ${lesson.meta.title}`;
+        switch (currentExercise.type) {
+          case "fill_blank":
+            recordWeakSpot(
+              {
+                category: "gramatika",
+                italianTarget: currentExercise.answer,
+                croatianCue: `${currentExercise.sentenceWithBlank} — ${currentExercise.cueCroatian}`,
+                hintOrOptions: currentExercise.options,
+                whyExplanation: currentExercise.whyExplanation,
+                sourceLabel,
+              },
+              userId
+            );
+            break;
+          case "word_bank":
+            recordWeakSpot(
+              {
+                category: "gramatika",
+                italianTarget: currentExercise.targetItalian,
+                croatianCue: currentExercise.cueCroatian,
+                hintOrOptions: currentExercise.acceptableVariants,
+                whyExplanation: currentExercise.whyExplanation,
+                sourceLabel,
+              },
+              userId
+            );
+            break;
+          case "speak_mic":
+            recordWeakSpot(
+              {
+                category: "izgovor",
+                italianTarget: currentExercise.targetItalian,
+                croatianCue: currentExercise.cueCroatian,
+                hintOrOptions: currentExercise.acceptableVariants,
+                whyExplanation: currentExercise.whyExplanation,
+                sourceLabel,
+              },
+              userId
+            );
+            break;
+          case "listen_select":
+            recordWeakSpot(
+              {
+                category: "slusanje",
+                italianTarget: currentExercise.audioTextItalian,
+                croatianCue: currentExercise.answerCroatian,
+                hintOrOptions: currentExercise.options,
+                whyExplanation: currentExercise.whyExplanation,
+                sourceLabel,
+              },
+              userId
+            );
+            break;
+          case "dialogue_choice":
+            recordWeakSpot(
+              {
+                category: "gramatika",
+                italianTarget: currentExercise.correctReplyItalian,
+                croatianCue: `${currentExercise.contextItalian} (${currentExercise.correctReplyCroatian})`,
+                hintOrOptions: currentExercise.options,
+                whyExplanation: currentExercise.whyExplanation,
+                sourceLabel,
+              },
+              userId
+            );
+            break;
+        }
+      }
 
       // Re-queue missed exercise at the end until mastered
       if (currentExercise) {
@@ -477,6 +673,9 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
         backEnglish: item.english,
         contextSentence: item.exampleItalian,
         grammarTag: lesson.meta.grammarTags[0],
+        exampleIt: item.exampleItalian,
+        exampleHr: item.exampleEnglish,
+        sourceLabel: `${lesson.meta.lessonId} · ${lesson.meta.title}`,
       });
       setSavedVocabLemmas((prev) => {
         const next = new Set(prev);
@@ -487,6 +686,169 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
       setSavingLemma(null);
     }
   };
+
+  useDrillShortcuts({
+    enabled: phase !== "completed",
+    modalOpen: guideOpen || audioPopoverOpen,
+    onSelectOption: (idx) => {
+      if (pendingDraft || phase !== "playing" || feedback || !currentExercise) {
+        return;
+      }
+      if (
+        currentExercise.type === "fill_blank" ||
+        currentExercise.type === "listen_select" ||
+        currentExercise.type === "read_select" ||
+        currentExercise.type === "dialogue_choice"
+      ) {
+        const opt = currentExercise.options[idx];
+        if (opt !== undefined) {
+          triggerHaptic("tap");
+          setSelectedOption(opt);
+        }
+      }
+    },
+    onPrimaryAction: () => {
+      if (pendingDraft) {
+        handleResumeDraft();
+        return;
+      }
+      if (phase === "warmup") {
+        stopItalianSpeech();
+        setPhase("playing");
+        return;
+      }
+      if (phase === "playing") {
+        if (feedback) {
+          handleContinue();
+        } else if (canCheck) {
+          handleCheck();
+        }
+      }
+    },
+    onPlayAudio: () => {
+      if (pendingDraft || phase !== "playing" || !currentExercise || noAudioMode) {
+        return;
+      }
+      let audioText = "";
+      if (currentExercise.type === "listen_select") {
+        audioText = currentExercise.audioTextItalian;
+      } else if (currentExercise.type === "read_select") {
+        audioText = currentExercise.italianText;
+      } else if (currentExercise.type === "dialogue_choice") {
+        audioText = currentExercise.contextItalian;
+      } else if (currentExercise.type === "speak_mic") {
+        audioText = currentExercise.targetItalian;
+      } else if (currentExercise.type === "fill_blank" && feedback) {
+        audioText = currentExercise.completedSentence;
+      } else if (currentExercise.type === "word_bank" && feedback) {
+        audioText = currentExercise.targetItalian;
+      }
+      if (audioText.trim()) {
+        speakItalian(audioText, { rate: 1.0 });
+      }
+    },
+    onToggleGuide: () => {
+      if (pendingDraft) return;
+      setGuideOpen((prev) => {
+        if (!prev) {
+          stopItalianSpeech();
+          setGuideTab("ukratko");
+        }
+        return !prev;
+      });
+    },
+    onEscape: () => {
+      if (guideOpen) {
+        setGuideOpen(false);
+      } else if (audioPopoverOpen) {
+        setAudioPopoverOpen(false);
+      }
+    },
+  });
+
+  // =========================================================================
+  // MID-LESSON RESUME CARD (saved draft in localStorage)
+  // =========================================================================
+  if (pendingDraft) {
+    return (
+      <div className="flex min-h-dvh flex-col bg-background text-foreground">
+        <header
+          className="flex items-center justify-between border-b border-border/70 px-4 pb-3"
+          style={{
+            paddingTop:
+              "max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.5rem))",
+          }}
+        >
+          <button
+            type="button"
+            onClick={handleExit}
+            aria-label="Izađi iz lekcije"
+            className="inline-flex size-11 items-center justify-center rounded-full text-muted-foreground hover:bg-secondary hover:text-foreground"
+          >
+            <X aria-hidden="true" className="size-5" />
+          </button>
+          <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+            {lesson.meta.lessonId} · {lesson.meta.title}
+          </span>
+          <span className="size-11" aria-hidden="true" />
+        </header>
+
+        <main className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-end px-4 pb-8 pt-6 sm:justify-center">
+          <div className="rounded-3xl border border-primary/25 bg-card p-6 shadow-sm sm:p-8">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1 text-xs font-bold uppercase tracking-wider text-accent-foreground">
+              <Clock aria-hidden="true" className="size-3.5" />
+              <span>Nedovršena lekcija</span>
+            </div>
+
+            <h1 className="mt-3 font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+              Nastavi gdje si stao
+            </h1>
+            <p className="mt-1.5 text-sm text-muted-foreground">
+              Zadatak {pendingDraft.currentIndex + 1} od{" "}
+              {pendingDraft.exerciseQueue.length} · Spremljeno{" "}
+              {formatDraftRelativeTimeHr(pendingDraft.updatedAt)}
+            </p>
+
+            <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-secondary">
+              <div
+                className="h-full rounded-full bg-primary transition-all"
+                style={{
+                  width: `${Math.max(
+                    8,
+                    Math.round(
+                      (pendingDraft.currentIndex /
+                        pendingDraft.exerciseQueue.length) *
+                        100
+                    )
+                  )}%`,
+                }}
+              />
+            </div>
+
+            <div className="mt-6 flex flex-col gap-2.5 sm:flex-row">
+              <Button
+                type="button"
+                onClick={handleResumeDraft}
+                className="min-h-12 flex-1 gap-2 rounded-2xl border-b-4 border-emerald-900/40 text-base font-bold"
+              >
+                <span>Nastavi lekciju</span>
+                <KeycapBadge>Enter</KeycapBadge>
+              </Button>
+              <Button
+                type="button"
+                variant="outline"
+                onClick={handleRestartFromScratch}
+                className="min-h-12 flex-1 gap-2 rounded-2xl"
+              >
+                <RotateCcw aria-hidden="true" className="size-4" />
+                <span>Počni ispočetka</span>
+              </Button>
+            </div>
+          </div>
+        </main>
+      </div>
+    );
+  }
 
   // =========================================================================
   // WARM-UP CARD FOR L1 (5-second Micro-Tip Start)
@@ -573,6 +935,7 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
                 className="min-h-12 flex-1 gap-2 rounded-2xl border-b-4 border-emerald-900/40 text-base font-bold"
               >
                 <span>Kreni na vježbe</span>
+                <KeycapBadge>Enter</KeycapBadge>
               </Button>
             </div>
           </div>
@@ -948,6 +1311,7 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
           >
             <BookOpen aria-hidden="true" className="size-4 text-primary" />
             <span>Vodič</span>
+            <KeycapBadge>V</KeycapBadge>
           </button>
         </div>
       </header>
@@ -1088,9 +1452,10 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
                 type="button"
                 disabled={!canCheck}
                 onClick={handleCheck}
-                className="min-h-12 w-full rounded-2xl border-b-4 border-emerald-900/40 text-base font-bold sm:ml-auto sm:w-auto sm:min-w-44"
+                className="min-h-12 w-full gap-2 rounded-2xl border-b-4 border-emerald-900/40 text-base font-bold sm:ml-auto sm:w-auto sm:min-w-44"
               >
-                Provjeri
+                <span>Provjeri</span>
+                <KeycapBadge>Enter</KeycapBadge>
               </Button>
             </div>
           ) : (
@@ -1185,13 +1550,14 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
                   type="button"
                   onClick={handleContinue}
                   className={cn(
-                    "min-h-12 flex-1 rounded-2xl border-b-4 text-base font-bold sm:flex-none sm:min-w-44",
+                    "min-h-12 flex-1 gap-2 rounded-2xl border-b-4 text-base font-bold sm:flex-none sm:min-w-44",
                     feedback.isCorrect
                       ? "border-emerald-900/40 bg-emerald-600 text-white hover:bg-emerald-500"
                       : "border-rose-900/40 bg-rose-600 text-white hover:bg-rose-500"
                   )}
                 >
-                  Nastavi
+                  <span>Nastavi</span>
+                  <KeycapBadge>Enter</KeycapBadge>
                 </Button>
               </div>
             </div>

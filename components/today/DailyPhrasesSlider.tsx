@@ -80,6 +80,8 @@ export function DailyPhrasesSlider({ activeLevel }: DailyPhrasesSliderProps) {
         contextualMeaning: phrase.croatian,
         contextSentence: phrase.example,
         grammarNote: phrase.usageTip,
+        exampleIt: phrase.example,
+        sourceLabel: "Dnevne fraze",
       });
       setSavedIds((prev) => new Set(prev).add(phrase.id));
     } catch {

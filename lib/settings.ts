@@ -22,6 +22,7 @@ export const AppSettingsSchema = z.object({
   autoPlayReviewAudio: z.boolean().default(true),
 
   // Audio & Reader
+  audioEngine: z.enum(["device", "neural"]).default("device"),
   defaultPlaybackSpeed: z.number().min(0.5).max(1.5).default(1.0),
   preferredVoiceURI: z.string().nullable().default(null),
   readerTranslationMode: z.enum(["off", "tap", "parallel"]).default("tap"),

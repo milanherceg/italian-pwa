@@ -7,6 +7,11 @@ import {
 } from "@/lib/cache/tab-cache";
 import type { RepairClozeCard } from "@/lib/schemas/evaluate";
 import { normalizeLemma } from "@/lib/schemas/story";
+import { saveSrsCardContextMeta } from "@/lib/srs-context-cache";
+import {
+  enqueueOfflineMutation,
+  isOfflineOrNetworkError,
+} from "@/lib/offline/sync-queue";
 import { createClient } from "@/lib/supabase/client";
 
 async function requireAuthUserId(
@@ -31,37 +36,87 @@ export interface SaveVocabularyTokenInput {
   backEnglish: string;
   contextSentence?: string;
   grammarTag?: string;
+  exampleIt?: string;
+  exampleHr?: string;
+  sourceLabel?: string;
 }
 
 export async function saveVocabularyCardToSrs(
   input: SaveVocabularyTokenInput
 ): Promise<void> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
-  const defaults = createNewSrsCardDefaults(new Date());
+  const resolvedExampleIt =
+    input.exampleIt?.trim() || input.contextSentence?.trim() || undefined;
 
-  const { error } = await supabase.from("srs_cards").insert({
-    user_id: userId,
-    card_type: input.cardType ?? "vocabulary",
-    lemma: input.lemma,
-    front_italian: input.frontItalian,
-    back_english: input.backEnglish,
-    context_sentence: input.contextSentence,
-    grammar_tag: input.grammarTag ?? null,
-    due: defaults.due,
-    stability: defaults.stability,
-    difficulty: defaults.difficulty,
-    elapsed_days: defaults.elapsed_days,
-    scheduled_days: defaults.scheduled_days,
-    reps: defaults.reps,
-    lapses: defaults.lapses,
-    state: defaults.state,
-  });
+  const queueFallback = async () => {
+    const normLemma = normalizeLemma(input.lemma || input.frontItalian);
+    await enqueueOfflineMutation(
+      "srs_card_saved",
+      `srs_card_saved:${normLemma}:${input.frontItalian.trim().toLowerCase()}`,
+      {
+        cardType: input.cardType ?? "vocabulary",
+        lemma: normLemma || input.lemma,
+        frontItalian: input.frontItalian.trim(),
+        backEnglish: input.backEnglish.trim(),
+        contextSentence: resolvedExampleIt,
+        grammarTag: input.grammarTag ?? null,
+      }
+    );
+    saveSrsCardContextMeta({
+      frontItalian: input.frontItalian,
+      lemma: input.lemma,
+      exampleIt: resolvedExampleIt,
+      exampleHr: input.exampleHr,
+      sourceLabel: input.sourceLabel,
+    });
+    invalidateSrsCaches();
+  };
 
-  if (error) {
-    throw new Error(error.message);
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    await queueFallback();
+    return;
   }
-  invalidateSrsCaches();
+
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
+    const defaults = createNewSrsCardDefaults(new Date());
+
+    const { error } = await supabase.from("srs_cards").insert({
+      user_id: userId,
+      card_type: input.cardType ?? "vocabulary",
+      lemma: input.lemma,
+      front_italian: input.frontItalian,
+      back_english: input.backEnglish,
+      context_sentence: resolvedExampleIt,
+      grammar_tag: input.grammarTag ?? null,
+      due: defaults.due,
+      stability: defaults.stability,
+      difficulty: defaults.difficulty,
+      elapsed_days: defaults.elapsed_days,
+      scheduled_days: defaults.scheduled_days,
+      reps: defaults.reps,
+      lapses: defaults.lapses,
+      state: defaults.state,
+    });
+
+    if (error) {
+      throw new Error(error.message);
+    }
+    saveSrsCardContextMeta({
+      frontItalian: input.frontItalian,
+      lemma: input.lemma,
+      exampleIt: resolvedExampleIt,
+      exampleHr: input.exampleHr,
+      sourceLabel: input.sourceLabel,
+    });
+    invalidateSrsCaches();
+  } catch (err) {
+    if (isOfflineOrNetworkError(err)) {
+      await queueFallback();
+      return;
+    }
+    throw err;
+  }
 }
 
 export async function saveRepairClozeCardsToSrs(
@@ -106,31 +161,36 @@ export async function updateLessonStepProgress(
   lessonId: string,
   currentStep: number
 ): Promise<void> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
+  if (typeof navigator !== "undefined" && !navigator.onLine) return;
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
 
-  const { data: existing } = await supabase
-    .from("lesson_progress")
-    .select("status, current_step")
-    .eq("user_id", userId)
-    .eq("lesson_id", lessonId)
-    .maybeSingle();
+    const { data: existing } = await supabase
+      .from("lesson_progress")
+      .select("status, current_step")
+      .eq("user_id", userId)
+      .eq("lesson_id", lessonId)
+      .maybeSingle();
 
-  if (existing?.status === "completed") {
-    return;
+    if (existing?.status === "completed") {
+      return;
+    }
+
+    const nextStep = Math.max(existing?.current_step ?? 1, currentStep);
+    await supabase.from("lesson_progress").upsert(
+      {
+        user_id: userId,
+        lesson_id: lessonId,
+        status: "in_progress",
+        current_step: nextStep,
+        updated_at: new Date().toISOString(),
+      },
+      { onConflict: "user_id,lesson_id" }
+    );
+  } catch {
+    // Safe no-op when offline
   }
-
-  const nextStep = Math.max(existing?.current_step ?? 1, currentStep);
-  await supabase.from("lesson_progress").upsert(
-    {
-      user_id: userId,
-      lesson_id: lessonId,
-      status: "in_progress",
-      current_step: nextStep,
-      updated_at: new Date().toISOString(),
-    },
-    { onConflict: "user_id,lesson_id" }
-  );
 }
 
 export async function completeLessonAndIncrementActivity(params: {
@@ -138,60 +198,89 @@ export async function completeLessonAndIncrementActivity(params: {
   lastScore: number;
   estimatedMinutes: number;
 }): Promise<void> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
   const now = new Date();
   const nowIso = now.toISOString();
-
-  const { error: progressError } = await supabase.from("lesson_progress").upsert(
-    {
-      user_id: userId,
-      lesson_id: params.lessonId,
-      status: "completed",
-      current_step: 5,
-      last_score: Math.round(params.lastScore),
-      completed_at: nowIso,
-      updated_at: nowIso,
-    },
-    { onConflict: "user_id,lesson_id" }
-  );
-
-  if (progressError) {
-    throw new Error(progressError.message);
-  }
-
   const today = getLocalDateString(now);
-  const { data: existingDaily, error: dailyFetchError } = await supabase
-    .from("daily_activity")
-    .select("minutes_studied, lessons_completed, reviews_completed, words_read")
-    .eq("user_id", userId)
-    .eq("activity_date", today)
-    .maybeSingle();
 
-  if (dailyFetchError) {
-    throw new Error(dailyFetchError.message);
+  const queueFallback = async () => {
+    await enqueueOfflineMutation(
+      "lesson_completed",
+      `lesson_completed:${params.lessonId}:${today}`,
+      {
+        lessonId: params.lessonId,
+        lastScore: Math.round(params.lastScore),
+        estimatedMinutes: Math.max(1, params.estimatedMinutes),
+        completedAt: nowIso,
+        activityDate: today,
+      }
+    );
+    invalidateLessonCaches();
+  };
+
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    await queueFallback();
+    return;
   }
 
-  const { error: dailyUpsertError } = await supabase
-    .from("daily_activity")
-    .upsert(
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
+
+    const { error: progressError } = await supabase.from("lesson_progress").upsert(
       {
         user_id: userId,
-        activity_date: today,
-        minutes_studied:
-          (existingDaily?.minutes_studied ?? 0) +
-          Math.max(1, params.estimatedMinutes),
-        lessons_completed: (existingDaily?.lessons_completed ?? 0) + 1,
-        reviews_completed: existingDaily?.reviews_completed ?? 0,
-        words_read: existingDaily?.words_read ?? 0,
+        lesson_id: params.lessonId,
+        status: "completed",
+        current_step: 5,
+        last_score: Math.round(params.lastScore),
+        completed_at: nowIso,
+        updated_at: nowIso,
       },
-      { onConflict: "user_id,activity_date" }
+      { onConflict: "user_id,lesson_id" }
     );
 
-  if (dailyUpsertError) {
-    throw new Error(dailyUpsertError.message);
+    if (progressError) {
+      throw new Error(progressError.message);
+    }
+
+    const { data: existingDaily, error: dailyFetchError } = await supabase
+      .from("daily_activity")
+      .select("minutes_studied, lessons_completed, reviews_completed, words_read")
+      .eq("user_id", userId)
+      .eq("activity_date", today)
+      .maybeSingle();
+
+    if (dailyFetchError) {
+      throw new Error(dailyFetchError.message);
+    }
+
+    const { error: dailyUpsertError } = await supabase
+      .from("daily_activity")
+      .upsert(
+        {
+          user_id: userId,
+          activity_date: today,
+          minutes_studied:
+            (existingDaily?.minutes_studied ?? 0) +
+            Math.max(1, params.estimatedMinutes),
+          lessons_completed: (existingDaily?.lessons_completed ?? 0) + 1,
+          reviews_completed: existingDaily?.reviews_completed ?? 0,
+          words_read: existingDaily?.words_read ?? 0,
+        },
+        { onConflict: "user_id,activity_date" }
+      );
+
+    if (dailyUpsertError) {
+      throw new Error(dailyUpsertError.message);
+    }
+    invalidateLessonCaches();
+  } catch (err) {
+    if (isOfflineOrNetworkError(err)) {
+      await queueFallback();
+      return;
+    }
+    throw err;
   }
-  invalidateLessonCaches();
 }
 
 /**
@@ -205,46 +294,73 @@ export async function recordReviewActivity(params: {
   addedMinutes?: number;
   now?: Date;
 } = {}): Promise<void> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
   const now = params.now ?? new Date();
   const today = getLocalDateString(now);
   const deltaReviews = params.deltaReviews ?? 1;
   const addedMinutes = params.addedMinutes ?? 0;
 
-  const { data: existing, error: fetchError } = await supabase
-    .from("daily_activity")
-    .select("minutes_studied, lessons_completed, reviews_completed, words_read")
-    .eq("user_id", userId)
-    .eq("activity_date", today)
-    .maybeSingle();
+  const queueFallback = async () => {
+    await enqueueOfflineMutation(
+      "study_activity_logged",
+      `study_activity_logged:${today}:${now.getTime()}`,
+      {
+        activityDate: today,
+        deltaReviews,
+        addedMinutes,
+      }
+    );
+    invalidateSrsCaches();
+  };
 
-  if (fetchError) {
-    console.error("[daily_activity] Failed to fetch today's row:", fetchError);
-    throw new Error(`Failed to read daily_activity: ${fetchError.message}`);
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    await queueFallback();
+    return;
   }
 
-  const prevMinutes = existing?.minutes_studied ?? 0;
-  const nextMinutes = Math.max(1, prevMinutes + addedMinutes);
-  const nextReviews = (existing?.reviews_completed ?? 0) + deltaReviews;
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
 
-  const { error: upsertError } = await supabase.from("daily_activity").upsert(
-    {
-      user_id: userId,
-      activity_date: today,
-      minutes_studied: nextMinutes,
-      lessons_completed: existing?.lessons_completed ?? 0,
-      reviews_completed: nextReviews,
-      words_read: existing?.words_read ?? 0,
-    },
-    { onConflict: "user_id,activity_date" }
-  );
+    const { data: existing, error: fetchError } = await supabase
+      .from("daily_activity")
+      .select("minutes_studied, lessons_completed, reviews_completed, words_read")
+      .eq("user_id", userId)
+      .eq("activity_date", today)
+      .maybeSingle();
 
-  if (upsertError) {
-    console.error("[daily_activity] Failed to upsert today's row:", upsertError);
-    throw new Error(`Failed to update daily_activity: ${upsertError.message}`);
+    if (fetchError) {
+      console.error("[daily_activity] Failed to fetch today's row:", fetchError);
+      throw new Error(`Failed to read daily_activity: ${fetchError.message}`);
+    }
+
+    const prevMinutes = existing?.minutes_studied ?? 0;
+    const nextMinutes = Math.max(1, prevMinutes + addedMinutes);
+    const nextReviews = (existing?.reviews_completed ?? 0) + deltaReviews;
+
+    const { error: upsertError } = await supabase.from("daily_activity").upsert(
+      {
+        user_id: userId,
+        activity_date: today,
+        minutes_studied: nextMinutes,
+        lessons_completed: existing?.lessons_completed ?? 0,
+        reviews_completed: nextReviews,
+        words_read: existing?.words_read ?? 0,
+      },
+      { onConflict: "user_id,activity_date" }
+    );
+
+    if (upsertError) {
+      console.error("[daily_activity] Failed to upsert today's row:", upsertError);
+      throw new Error(`Failed to update daily_activity: ${upsertError.message}`);
+    }
+    invalidateSrsCaches();
+  } catch (err) {
+    if (isOfflineOrNetworkError(err)) {
+      await queueFallback();
+      return;
+    }
+    throw err;
   }
-  invalidateSrsCaches();
 }
 
 /**
@@ -324,6 +440,9 @@ export interface SaveReaderTokenToSrsInput {
   contextualMeaning: string;
   contextSentence: string;
   grammarNote?: string;
+  exampleIt?: string;
+  exampleHr?: string;
+  sourceLabel?: string;
 }
 
 /**
@@ -333,52 +452,106 @@ export interface SaveReaderTokenToSrsInput {
 export async function saveReaderTokenToSrs(
   input: SaveReaderTokenToSrsInput
 ): Promise<{ alreadyExists: boolean }> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
   const normLemma = normalizeLemma(input.lemma || input.surface);
+  const resolvedExampleIt =
+    input.exampleIt?.trim() || input.contextSentence.trim();
 
-  if (normLemma) {
-    const { data: existing, error: lookupError } = await supabase
-      .from("srs_cards")
-      .select("id")
-      .ilike("lemma", normLemma)
-      .limit(1);
+  const queueFallback = async () => {
+    const key = normLemma || input.surface.trim().toLowerCase();
+    await enqueueOfflineMutation(
+      "srs_card_saved",
+      `srs_card_saved:${key}:${input.surface.trim().toLowerCase()}`,
+      {
+        cardType: "vocabulary",
+        lemma: key,
+        frontItalian: input.surface.trim(),
+        backEnglish: input.contextualMeaning.trim(),
+        contextSentence: resolvedExampleIt,
+        grammarTag: input.grammarNote?.trim() || null,
+      }
+    );
+    saveSrsCardContextMeta({
+      frontItalian: input.surface,
+      lemma: key,
+      exampleIt: resolvedExampleIt,
+      exampleHr: input.exampleHr,
+      sourceLabel: input.sourceLabel,
+    });
+    invalidateSrsCaches();
+    return { alreadyExists: false };
+  };
 
-    if (lookupError) {
-      throw new Error(lookupError.message);
-    }
-
-    if (existing && existing.length > 0) {
-      return { alreadyExists: true };
-    }
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    return queueFallback();
   }
 
-  const defaults = createNewSrsCardDefaults(new Date());
-  const meaning = input.contextualMeaning.trim();
-  const { error: insertError } = await supabase.from("srs_cards").insert({
-    user_id: userId,
-    card_type: "vocabulary",
-    lemma: normLemma || input.surface.trim().toLowerCase(),
-    front_italian: input.surface.trim(),
-    back_english: meaning,
-    context_sentence: input.contextSentence.trim(),
-    grammar_tag: input.grammarNote?.trim() || null,
-    due: defaults.due,
-    stability: defaults.stability,
-    difficulty: defaults.difficulty,
-    elapsed_days: defaults.elapsed_days,
-    scheduled_days: defaults.scheduled_days,
-    reps: defaults.reps,
-    lapses: defaults.lapses,
-    state: defaults.state,
-  });
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
 
-  if (insertError) {
-    throw new Error(insertError.message);
+    if (normLemma) {
+      const { data: existing, error: lookupError } = await supabase
+        .from("srs_cards")
+        .select("id")
+        .ilike("lemma", normLemma)
+        .limit(1);
+
+      if (lookupError) {
+        throw new Error(lookupError.message);
+      }
+
+      if (existing && existing.length > 0) {
+        saveSrsCardContextMeta({
+          cardId: existing[0]!.id,
+          frontItalian: input.surface,
+          lemma: normLemma,
+          exampleIt: resolvedExampleIt,
+          exampleHr: input.exampleHr,
+          sourceLabel: input.sourceLabel,
+        });
+        return { alreadyExists: true };
+      }
+    }
+
+    const defaults = createNewSrsCardDefaults(new Date());
+    const meaning = input.contextualMeaning.trim();
+    const { error: insertError } = await supabase.from("srs_cards").insert({
+      user_id: userId,
+      card_type: "vocabulary",
+      lemma: normLemma || input.surface.trim().toLowerCase(),
+      front_italian: input.surface.trim(),
+      back_english: meaning,
+      context_sentence: resolvedExampleIt,
+      grammar_tag: input.grammarNote?.trim() || null,
+      due: defaults.due,
+      stability: defaults.stability,
+      difficulty: defaults.difficulty,
+      elapsed_days: defaults.elapsed_days,
+      scheduled_days: defaults.scheduled_days,
+      reps: defaults.reps,
+      lapses: defaults.lapses,
+      state: defaults.state,
+    });
+
+    if (insertError) {
+      throw new Error(insertError.message);
+    }
+
+    saveSrsCardContextMeta({
+      frontItalian: input.surface,
+      lemma: normLemma || input.surface.trim().toLowerCase(),
+      exampleIt: resolvedExampleIt,
+      exampleHr: input.exampleHr,
+      sourceLabel: input.sourceLabel,
+    });
+    invalidateSrsCaches();
+    return { alreadyExists: false };
+  } catch (err) {
+    if (isOfflineOrNetworkError(err)) {
+      return queueFallback();
+    }
+    throw err;
   }
-
-  invalidateSrsCaches();
-  return { alreadyExists: false };
 }
 
 /**
@@ -417,36 +590,41 @@ export async function updateStoryReadingProgress(
   storyId: string,
   lastSentenceIndex: number
 ): Promise<void> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
-  const safeIndex = Math.max(0, lastSentenceIndex);
-  const nowIso = new Date().toISOString();
+  if (typeof navigator !== "undefined" && !navigator.onLine) return;
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
+    const safeIndex = Math.max(0, lastSentenceIndex);
+    const nowIso = new Date().toISOString();
 
-  const { data: existing } = await supabase
-    .from("story_progress")
-    .select("status")
-    .eq("user_id", userId)
-    .eq("story_id", storyId)
-    .maybeSingle();
+    const { data: existing } = await supabase
+      .from("story_progress")
+      .select("status")
+      .eq("user_id", userId)
+      .eq("story_id", storyId)
+      .maybeSingle();
 
-  const nextStatus =
-    existing?.status === "completed" ? "completed" : "in_progress";
+    const nextStatus =
+      existing?.status === "completed" ? "completed" : "in_progress";
 
-  const { error } = await supabase.from("story_progress").upsert(
-    {
-      user_id: userId,
-      story_id: storyId,
-      status: nextStatus,
-      last_sentence_index: safeIndex,
-      updated_at: nowIso,
-    },
-    { onConflict: "user_id,story_id" }
-  );
+    const { error } = await supabase.from("story_progress").upsert(
+      {
+        user_id: userId,
+        story_id: storyId,
+        status: nextStatus,
+        last_sentence_index: safeIndex,
+        updated_at: nowIso,
+      },
+      { onConflict: "user_id,story_id" }
+    );
 
-  if (error) {
-    console.error("[story_progress] Failed to save sentence index:", error);
-  } else {
-    invalidateStoryCaches();
+    if (error) {
+      console.error("[story_progress] Failed to save sentence index:", error);
+    } else {
+      invalidateStoryCaches();
+    }
+  } catch {
+    // Safe no-op when offline
   }
 }
 
@@ -461,80 +639,112 @@ export async function completeStoryAndIncrementWordsRead(params: {
   wordCount: number;
   activeSeconds?: number;
 }): Promise<{ alreadyCompleted: boolean }> {
-  const supabase = createClient();
-  const userId = await requireAuthUserId(supabase);
   const now = new Date();
   const nowIso = now.toISOString();
-
-  const { data: existingProgress } = await supabase
-    .from("story_progress")
-    .select("status, quiz_score")
-    .eq("user_id", userId)
-    .eq("story_id", params.storyId)
-    .maybeSingle();
-
-  const alreadyCompleted = existingProgress?.status === "completed";
-  const nextQuizScore =
-    params.quizScore !== undefined && params.quizScore !== null
-      ? Math.round(params.quizScore)
-      : existingProgress?.quiz_score ?? null;
-
-  const { error: progressError } = await supabase.from("story_progress").upsert(
-    {
-      user_id: userId,
-      story_id: params.storyId,
-      status: "completed",
-      last_sentence_index: Math.max(0, params.lastSentenceIndex),
-      quiz_score: nextQuizScore,
-      completed_at: nowIso,
-      updated_at: nowIso,
-    },
-    { onConflict: "user_id,story_id" }
-  );
-
-  if (progressError) {
-    throw new Error(progressError.message);
-  }
-
-  if (alreadyCompleted) {
-    return { alreadyCompleted: true };
-  }
-
   const today = getLocalDateString(now);
-  const { data: existingDaily, error: fetchError } = await supabase
-    .from("daily_activity")
-    .select("minutes_studied, lessons_completed, reviews_completed, words_read")
-    .eq("user_id", userId)
-    .eq("activity_date", today)
-    .maybeSingle();
-
-  if (fetchError) {
-    throw new Error(fetchError.message);
-  }
-
   const trackedMinutes =
     typeof params.activeSeconds === "number" && params.activeSeconds > 0
       ? Math.max(1, Math.min(60, Math.round(params.activeSeconds / 60)))
       : Math.max(1, Math.round(params.wordCount / 95));
 
-  const { error: dailyError } = await supabase.from("daily_activity").upsert(
-    {
-      user_id: userId,
-      activity_date: today,
-      minutes_studied:
-        (existingDaily?.minutes_studied ?? 0) + trackedMinutes,
-      lessons_completed: existingDaily?.lessons_completed ?? 0,
-      reviews_completed: existingDaily?.reviews_completed ?? 0,
-      words_read:
-        (existingDaily?.words_read ?? 0) + Math.max(0, params.wordCount),
-    },
-    { onConflict: "user_id,activity_date" }
-  );
+  const queueFallback = async () => {
+    await enqueueOfflineMutation(
+      "story_completed",
+      `story_completed:${params.storyId}`,
+      {
+        storyId: params.storyId,
+        lastSentenceIndex: Math.max(0, params.lastSentenceIndex),
+        quizScore:
+          params.quizScore !== undefined && params.quizScore !== null
+            ? Math.round(params.quizScore)
+            : null,
+        wordCount: Math.max(0, params.wordCount),
+        trackedMinutes,
+        completedAt: nowIso,
+        activityDate: today,
+      }
+    );
+    invalidateStoryCaches();
+    return { alreadyCompleted: false };
+  };
 
-  if (dailyError) {
-    throw new Error(dailyError.message);
+  if (typeof navigator !== "undefined" && !navigator.onLine) {
+    return queueFallback();
   }
 
-  invalidateStoryCaches();
-  return { alreadyCompleted: false };
+  try {
+    const supabase = createClient();
+    const userId = await requireAuthUserId(supabase);
+
+    const { data: existingProgress } = await supabase
+      .from("story_progress")
+      .select("status, quiz_score")
+      .eq("user_id", userId)
+      .eq("story_id", params.storyId)
+      .maybeSingle();
+
+    const alreadyCompleted = existingProgress?.status === "completed";
+    const nextQuizScore =
+      params.quizScore !== undefined && params.quizScore !== null
+        ? Math.round(params.quizScore)
+        : existingProgress?.quiz_score ?? null;
+
+    const { error: progressError } = await supabase.from("story_progress").upsert(
+      {
+        user_id: userId,
+        story_id: params.storyId,
+        status: "completed",
+        last_sentence_index: Math.max(0, params.lastSentenceIndex),
+        quiz_score: nextQuizScore,
+        completed_at: nowIso,
+        updated_at: nowIso,
+      },
+      { onConflict: "user_id,story_id" }
+    );
+
+    if (progressError) {
+      throw new Error(progressError.message);
+    }
+
+    if (alreadyCompleted) {
+      return { alreadyCompleted: true };
+    }
+
+    const { data: existingDaily, error: fetchError } = await supabase
+      .from("daily_activity")
+      .select("minutes_studied, lessons_completed, reviews_completed, words_read")
+      .eq("user_id", userId)
+      .eq("activity_date", today)
+      .maybeSingle();
+
+    if (fetchError) {
+      throw new Error(fetchError.message);
+    }
+
+    const { error: dailyError } = await supabase.from("daily_activity").upsert(
+      {
+        user_id: userId,
+        activity_date: today,
+        minutes_studied:
+          (existingDaily?.minutes_studied ?? 0) + trackedMinutes,
+        lessons_completed: existingDaily?.lessons_completed ?? 0,
+        reviews_completed: existingDaily?.reviews_completed ?? 0,
+        words_read:
+          (existingDaily?.words_read ?? 0) + Math.max(0, params.wordCount),
+      },
+      { onConflict: "user_id,activity_date" }
+    );
+
+    if (dailyError) {
+      throw new Error(dailyError.message);
+    }
+
+    invalidateStoryCaches();
+    return { alreadyCompleted: false };
+  } catch (err) {
+    if (isOfflineOrNetworkError(err)) {
+      return queueFallback();
+    }
+    throw err;
+  }
 }

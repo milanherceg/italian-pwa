@@ -67,8 +67,9 @@ export const CHAPTER_STORIES: Record<CefrLevel, ChapterStoryMeta> = {
     subtitle:
       "Slijećeš u Rim, naručuješ svoj prvi espresso za šankom, snalaziš se metroom i upoznaješ nove prijatelje.",
     gradientClass:
-      "from-emerald-600/15 via-teal-500/10 to-amber-500/10 border-emerald-500/25",
-    accentBadgeClass: "bg-emerald-600 text-white",
+      "from-[#C86D51]/14 via-[#F8F5F0]/80 to-[#2D5A43]/12 border-[#C86D51]/25 dark:from-[#C86D51]/18 dark:via-[#1C1B1A]/90 dark:to-[#3E7B5B]/16 dark:border-[#C86D51]/30",
+    accentBadgeClass:
+      "bg-[#A94E35] text-white dark:bg-[#C86D51] dark:text-[#181615]",
   },
   A2: {
     level: "A2",
@@ -77,8 +78,9 @@ export const CHAPTER_STORIES: Record<CefrLevel, ChapterStoryMeta> = {
     subtitle:
       "Sjedaš na brzi vlak za Firencu, unajmljuješ stan, kupuješ na lokalnim tržnicama i planiraš vikend-izlete.",
     gradientClass:
-      "from-amber-500/15 via-orange-500/10 to-rose-500/10 border-amber-500/25",
-    accentBadgeClass: "bg-amber-600 text-white",
+      "from-[#6B7A4A]/15 via-[#F8F6F0]/80 to-[#C8963E]/14 border-[#7C8B56]/25 dark:from-[#6B7A4A]/18 dark:via-[#1C1B1A]/90 dark:to-[#C8963E]/16 dark:border-[#8C9B66]/30",
+    accentBadgeClass:
+      "bg-[#657444] text-white dark:bg-[#8A9A62] dark:text-[#161813]",
   },
   B1: {
     level: "B1",
@@ -87,8 +89,9 @@ export const CHAPTER_STORIES: Record<CefrLevel, ChapterStoryMeta> = {
     subtitle:
       "Ulaziš u dinamičan poslovni i društveni život Milana, dijeliš mišljenja, ideš u kino i rješavaš neočekivane zaplete.",
     gradientClass:
-      "from-sky-600/15 via-indigo-500/10 to-violet-500/10 border-sky-500/25",
-    accentBadgeClass: "bg-sky-600 text-white",
+      "from-[#3B6978]/15 via-[#F4F7F7]/80 to-[#2D7A5E]/14 border-[#3B6978]/25 dark:from-[#3B6978]/20 dark:via-[#1B1D1D]/90 dark:to-[#3A9473]/16 dark:border-[#538B9D]/30",
+    accentBadgeClass:
+      "bg-[#335C6A] text-white dark:bg-[#4B8596] dark:text-[#11181B]",
   },
   B2: {
     level: "B2",
@@ -97,8 +100,9 @@ export const CHAPTER_STORIES: Record<CefrLevel, ChapterStoryMeta> = {
     subtitle:
       "Od venecijanskih razgovora do napuljskih idioma i javnih debata — govoriš talijanski s lakoćom i stilom.",
     gradientClass:
-      "from-violet-600/15 via-fuchsia-500/10 to-rose-500/10 border-violet-500/25",
-    accentBadgeClass: "bg-violet-600 text-white",
+      "from-[#1B4D5C]/15 via-[#F5F6F5]/80 to-[#B5924C]/14 border-[#1B4D5C]/25 dark:from-[#1B4D5C]/22 dark:via-[#1A1C1D]/90 dark:to-[#C9A45A]/16 dark:border-[#2F7286]/35",
+    accentBadgeClass:
+      "bg-[#1B4D5C] text-white dark:bg-[#2F7286] dark:text-[#F4F7F8]",
   },
 };
 
@@ -166,5 +170,82 @@ export function getModuleStoryEpisode(
     location: "Italija",
     tagline: "Praktične situacije iz svakodnevnog talijanskog života.",
     icon: "compass",
+  };
+}
+
+export interface UnitBadgeInput {
+  id: string;
+  cefrLevel: CefrLevel;
+  orderIndex: number;
+  title: string;
+  totalLessons: number;
+  completedLessons: number;
+}
+
+export interface EarnedUnitBadge {
+  moduleId: string;
+  cefrLevel: CefrLevel;
+  unitNumber: number;
+  title: string;
+  location: string;
+  icon: StoryIconKey;
+  earned: boolean;
+  totalLessons: number;
+  completedLessons: number;
+}
+
+export interface EarnedBadgesSummary {
+  badges: EarnedUnitBadge[];
+  earnedBadges: EarnedUnitBadge[];
+  earnedCount: number;
+  totalCount: number;
+  byLevel: Record<CefrLevel, { earned: number; total: number }>;
+}
+
+/**
+ * Computes unit completion badges (`Značke cjelina`) from unit/module progress.
+ * Shared by `/path` and `/progress` so badge criteria stay identical.
+ */
+export function computeEarnedBadges(
+  units: readonly UnitBadgeInput[]
+): EarnedBadgesSummary {
+  const byLevel: Record<CefrLevel, { earned: number; total: number }> = {
+    A1: { earned: 0, total: 0 },
+    A2: { earned: 0, total: 0 },
+    B1: { earned: 0, total: 0 },
+    B2: { earned: 0, total: 0 },
+  };
+
+  const badges: EarnedUnitBadge[] = units.map((unit) => {
+    const episode = getModuleStoryEpisode(unit.id, unit.orderIndex);
+    const earned =
+      unit.totalLessons > 0 && unit.completedLessons >= unit.totalLessons;
+
+    byLevel[unit.cefrLevel].total += 1;
+    if (earned) {
+      byLevel[unit.cefrLevel].earned += 1;
+    }
+
+    return {
+      moduleId: unit.id,
+      cefrLevel: unit.cefrLevel,
+      unitNumber: episode.unitNumber,
+      title: unit.title,
+      location: episode.location,
+      icon: episode.icon,
+      earned,
+      totalLessons: unit.totalLessons,
+      completedLessons: unit.completedLessons,
+    };
+  });
+
+  const earnedBadges = badges.filter((b) => b.earned);
+
+  return {
+    badges,
+    earnedBadges,
+    earnedCount: earnedBadges.length,
+    totalCount: badges.length,
+    byLevel,
   };
 }

@@ -467,6 +467,8 @@ export function QuickLookupModal({
         backEnglish: params.backEnglish,
         contextSentence: params.contextSentence,
         grammarTag: params.grammarTag,
+        exampleIt: params.contextSentence,
+        sourceLabel: "Brza pretraga",
       });
       setSavedKeys((prev) => new Set(prev).add(params.key));
       invalidateSearchCatalog();
@@ -501,6 +503,8 @@ export function QuickLookupModal({
         contextualMeaning: phrase.croatian,
         contextSentence: phrase.example,
         grammarNote: phrase.usageTip,
+        exampleIt: phrase.example,
+        sourceLabel: "Brza pretraga",
       });
       setSavedKeys((prev) => new Set(prev).add(key));
       invalidateSearchCatalog();

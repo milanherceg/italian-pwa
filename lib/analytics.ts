@@ -34,8 +34,12 @@ export type SrsCardRow = Pick<
   | "lapses"
   | "state"
   | "last_review"
->;
-export type KnownWordRow = Pick<Tables["known_words"]["Row"], "lemma">;
+> & {
+  created_at?: string | null;
+};
+export type KnownWordRow = Pick<Tables["known_words"]["Row"], "lemma"> & {
+  marked_at?: string | null;
+};
 export type StoryRow = Pick<
   Tables["stories"]["Row"],
   "id" | "cefr_level" | "word_count"
@@ -930,23 +934,38 @@ export function compute16WeekHeatmap(
   dailyActivity: DailyActivityRow[],
   now: Date
 ): Heatmap16WeekSummary {
+  return computeNWeekHeatmap(dailyActivity, now, 16);
+}
+
+export function compute12WeekHeatmap(
+  dailyActivity: DailyActivityRow[],
+  now: Date
+): Heatmap16WeekSummary {
+  return computeNWeekHeatmap(dailyActivity, now, 12);
+}
+
+function computeNWeekHeatmap(
+  dailyActivity: DailyActivityRow[],
+  now: Date,
+  weekCount: number
+): Heatmap16WeekSummary {
   const byDate = aggregateDailyActivity(dailyActivity);
   const todayStr = getLocalDateString(now);
 
-  // Align end of grid to the current week's Sunday, starting 15 weeks before this week's Monday (16 weeks total).
+  // Align end of grid to the current week's Sunday, starting (weekCount - 1) weeks before this week's Monday.
   const mondayOffset = (now.getDay() + 6) % 7;
   const thisMonday = localDayOffset(now, -mondayOffset);
   const startMonday = new Date(
     thisMonday.getFullYear(),
     thisMonday.getMonth(),
-    thisMonday.getDate() - 15 * 7,
+    thisMonday.getDate() - (weekCount - 1) * 7,
     12
   );
 
   const weeks: Heatmap16Cell[][] = [];
   let activeDays = 0;
 
-  for (let w = 0; w < 16; w += 1) {
+  for (let w = 0; w < weekCount; w += 1) {
     const week: Heatmap16Cell[] = [];
     for (let d = 0; d < 7; d += 1) {
       const cellDate = new Date(
@@ -983,6 +1002,86 @@ export function compute16WeekHeatmap(
   }
 
   return { weeks, activeDays };
+}
+
+export interface VocabGrowthPoint {
+  dateStr: string;
+  savedCount: number;
+  masteredCount: number;
+}
+
+export interface VocabGrowthSummary {
+  points: VocabGrowthPoint[];
+  totalSaved: number;
+  totalMastered: number;
+  hasEnoughHistory: boolean;
+}
+
+export function computeVocabularyGrowthCurve(
+  srsCards: SrsCardRow[],
+  knownWords: KnownWordRow[],
+  now: Date
+): VocabGrowthSummary {
+  const todayStr = getLocalDateString(now);
+
+  // Extract creation dates for saved SRS cards and mastery dates for mastered words.
+  const savedDates: string[] = [];
+  const masteredDates: string[] = [];
+
+  for (const card of srsCards) {
+    const rawCreated = card.created_at ?? card.last_review ?? todayStr;
+    const createdStr = rawCreated.slice(0, 10);
+    savedDates.push(createdStr);
+
+    if (isMatureSrsCard(card)) {
+      const rawMastered = card.last_review ?? card.created_at ?? todayStr;
+      masteredDates.push(rawMastered.slice(0, 10));
+    }
+  }
+
+  for (const kw of knownWords) {
+    const rawMarked = kw.marked_at ?? todayStr;
+    masteredDates.push(rawMarked.slice(0, 10));
+  }
+
+  savedDates.sort();
+  masteredDates.sort();
+
+  const totalSaved = savedDates.length;
+  const totalMastered = masteredDates.length;
+
+  // Build up to 12 weekly checkpoints ending today.
+  const earliestStr = savedDates[0] ?? masteredDates[0] ?? todayStr;
+  const earliestDate = parseLocalDate(earliestStr);
+  const diffDays = Math.max(
+    0,
+    Math.round((now.getTime() - earliestDate.getTime()) / DAY_MS)
+  );
+  const numWeeks = Math.min(12, Math.max(8, Math.ceil(diffDays / 7) + 1));
+
+  const points: VocabGrowthPoint[] = [];
+  for (let i = numWeeks - 1; i >= 0; i -= 1) {
+    const checkpoint = localDayOffset(now, -i * 7);
+    const cpStr = getLocalDateString(checkpoint);
+    const savedCount = savedDates.filter((d) => d <= cpStr).length;
+    const masteredCount = masteredDates.filter((d) => d <= cpStr).length;
+    points.push({
+      dateStr: cpStr,
+      savedCount,
+      masteredCount,
+    });
+  }
+
+  const distinctSavedDays = new Set(savedDates).size;
+  const hasEnoughHistory =
+    totalSaved >= 3 && (distinctSavedDays >= 2 || diffDays >= 3);
+
+  return {
+    points,
+    totalSaved,
+    totalMastered,
+    hasEnoughHistory,
+  };
 }
 
 export function computeSrsHealth(srsCards: SrsCardRow[]): SrsHealthStats {
@@ -1033,7 +1132,9 @@ export interface LearningAnalytics {
   streak: StreakStats;
   daily7: DailyBarPoint[];
   daily30: DailyBarPoint[];
+  heatmap12: Heatmap16WeekSummary;
   heatmap16: Heatmap16WeekSummary;
+  vocabGrowth: VocabGrowthSummary;
   srsHealth: SrsHealthStats;
   lessonCountsByLevel: Record<CefrLevel, { total: number; completed: number }>;
   totalLessonsCompleted: number;
@@ -1093,7 +1194,9 @@ export function computeLearningAnalytics(
     streak: computeStreakStats(rows.dailyActivity, now),
     daily7: computeDailyActivitySeries(rows.dailyActivity, 7, now),
     daily30: computeDailyActivitySeries(rows.dailyActivity, 30, now),
+    heatmap12: compute12WeekHeatmap(rows.dailyActivity, now),
     heatmap16: compute16WeekHeatmap(rows.dailyActivity, now),
+    vocabGrowth: computeVocabularyGrowthCurve(rows.srsCards, rows.knownWords, now),
     srsHealth: computeSrsHealth(rows.srsCards),
     lessonCountsByLevel,
     totalLessonsCompleted,

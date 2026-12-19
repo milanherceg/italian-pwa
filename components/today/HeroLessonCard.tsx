@@ -7,6 +7,7 @@ import {
   AnimatedProgressBar,
   TactilePress,
 } from "@/components/motion/MotionPrimitives";
+import { ChapterSilhouette } from "@/components/path/ChapterSilhouette";
 import {
   CHAPTER_STORIES,
   getModuleStoryEpisode,
@@ -77,31 +78,11 @@ export function HeroLessonCard({
       aria-label="Nastavi svoju priču"
       className="relative overflow-hidden rounded-3xl border border-emerald-950/20 bg-gradient-to-br from-[#123326] via-[#1B4332] to-[#0D5C46] p-6 text-white shadow-[0_18px_45px_rgba(17,48,36,0.22)] sm:p-7 dark:border-emerald-400/20 dark:from-[#0E281E] dark:via-[#143D2D] dark:to-[#0E4F3D]"
     >
-      {/* Subtle decorative Italian arch & skyline silhouette */}
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 420 220"
-        className="pointer-events-none absolute -bottom-4 -right-6 h-48 w-80 opacity-[0.12] sm:h-56 sm:w-96"
-        fill="none"
-      >
-        <path
-          d="M40 220V115C40 76 72 45 110 45C148 45 180 76 180 115V220"
-          stroke="currentColor"
-          strokeWidth="2.5"
-        />
-        <path
-          d="M72 220V125C72 104 89 87 110 87C131 87 148 104 148 125V220"
-          stroke="currentColor"
-          strokeWidth="1.5"
-        />
-        <path
-          d="M210 220V92C210 56 239 27 275 27C311 27 340 56 340 92V220"
-          stroke="currentColor"
-          strokeWidth="2.5"
-        />
-        <circle cx="275" cy="78" r="18" stroke="currentColor" strokeWidth="1.5" />
-        <path d="M12 220H408" stroke="currentColor" strokeWidth="2" />
-      </svg>
+      {/* Subtle decorative Italian architectural silhouette per active chapter */}
+      <ChapterSilhouette
+        level={effectiveLevel}
+        className="absolute -bottom-4 -right-6 h-48 w-80 !text-white/15 sm:h-56 sm:w-96"
+      />
 
       {/* Soft ambient highlight */}
       <div

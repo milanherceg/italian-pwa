@@ -19,10 +19,10 @@ export const LessonMetaSchema = z.object({
     .describe("1-based lesson order within its module."),
   title: z
     .string()
-    .describe("Concise adult-oriented lesson title in English."),
+    .describe("Concise adult-oriented lesson title in Croatian."),
   objective: z
     .string()
-    .describe("Clear communicative and grammatical goal in English."),
+    .describe("Clear communicative and grammatical goal in Croatian."),
   estimatedMinutes: z
     .number()
     .int()
@@ -37,7 +37,7 @@ export const LessonMetaSchema = z.object({
 
 export const GrammarExampleSchema = z.object({
   italian: z.string().describe("Natural Italian example sentence."),
-  english: z.string().describe("Idiomatic English translation."),
+  english: z.string().describe("Idiomatic Croatian translation (MUST be in Croatian, never English)."),
   highlight: z
     .string()
     .describe("Exact word or short phrase from the Italian sentence illustrating the rule."),
@@ -106,15 +106,15 @@ export const VocabularyItemSchema = z.object({
   italian: z
     .string()
     .describe("Display form in Italian (include article for nouns where helpful, e.g. 'il binario')."),
-  english: z.string().describe("Concise English meaning in context."),
+  english: z.string().describe("Concise Croatian meaning in context (MUST be in Croatian, never English)."),
   partOfSpeech: z
     .string()
-    .describe("Part of speech in English, e.g. 'verb', 'masculine noun', 'adverb'."),
+    .describe("Part of speech in Croatian, e.g. 'glagol', 'imenica m. r.', 'prilog'."),
   usageNote: z
     .string()
-    .describe("Brief register, pronunciation, or grammatical usage note in English."),
+    .describe("Brief register, pronunciation, or grammatical usage note in Croatian."),
   exampleItalian: z.string().describe("Short authentic Italian sentence using this item."),
-  exampleEnglish: z.string().describe("English translation of exampleItalian."),
+  exampleEnglish: z.string().describe("Croatian translation of exampleItalian (MUST be in Croatian)."),
 });
 
 export const DialogueKeyTokenSchema = z.object({
@@ -126,22 +126,22 @@ export const DialogueKeyTokenSchema = z.object({
     .describe("Dictionary base form (infinitive or singular) for SRS saving."),
   partOfSpeech: z
     .string()
-    .describe("Grammatical role, e.g. 'verb (1st sg. conditional)', 'masculine noun'."),
+    .describe("Grammatical role in Croatian, e.g. 'glagol (1. l. jd. kondicionala)', 'imenica m. r.'."),
   contextualMeaning: z
     .string()
-    .describe("Concise English meaning in this exact sentence."),
+    .describe("Concise Croatian meaning in this exact sentence (MUST be in Croatian)."),
   grammarNote: z
     .string()
-    .describe("1-sentence note on morphology, register, or usage."),
+    .describe("1-sentence note in Croatian on morphology, register, or usage."),
 });
 
 export const DialogueLineSchema = z.object({
   speaker: z.string().describe("Speaker first name or role in Italian."),
   italian: z.string().describe("Spoken Italian line."),
-  english: z.string().describe("Natural English translation."),
+  english: z.string().describe("Natural Croatian translation (MUST be in Croatian)."),
   note: z
     .string()
-    .describe("Brief cultural, register, or grammatical takeaway in English (or empty string if none)."),
+    .describe("Brief cultural, register, or grammatical takeaway in Croatian (or empty string if none)."),
   keyTokens: z
     .array(DialogueKeyTokenSchema)
     .describe("1 to 3 clickable tokens appearing verbatim in `italian`."),
@@ -150,7 +150,7 @@ export const DialogueLineSchema = z.object({
 export const DialogueSchema = z.object({
   setting: z
     .string()
-    .describe("1–2 sentence scene description in English."),
+    .describe("1–2 sentence scene description in Croatian."),
   register: z.enum(REGISTER_VALUES),
   lines: z
     .array(DialogueLineSchema)
@@ -174,7 +174,7 @@ export const ClozeDrillSchema = z.object({
     ),
   englishTranslation: z
     .string()
-    .describe("Full English translation of the completed sentence."),
+    .describe("Full Croatian translation of the completed sentence (MUST be in Croatian)."),
   grammarTag: z.string().describe("Targeted grammar tag for error tracking."),
   explanationEnglish: z
     .string()
@@ -205,7 +205,7 @@ export const VerbDrillSchema = z.object({
     .describe(
       "Exactly 3 plausible wrong conjugations of the same verb. Must NEVER contain conjugatedAnswer."
     ),
-  englishTranslation: z.string().describe("English translation of the completed sentence."),
+  englishTranslation: z.string().describe("Croatian translation of the completed sentence (MUST be in Croatian)."),
   explanationEnglish: z
     .string()
     .describe("1-sentence morphological or auxiliary selection note in Croatian."),
@@ -219,7 +219,7 @@ export const ActiveRecallDrillSchema = z.object({
   id: z.string().describe("Short drill ID, e.g. 'recall-1'."),
   englishCue: z
     .string()
-    .describe("Natural English sentence for the learner to recall and speak aloud in Italian."),
+    .describe("Natural Croatian sentence for the learner to recall and speak aloud in Italian (MUST be in Croatian)."),
   spokenPauseSeconds: z
     .number()
     .int()
@@ -232,13 +232,13 @@ export const ActiveRecallDrillSchema = z.object({
     .describe("1 to 3 valid alternative Italian phrasings."),
   keyGrammarPoint: z
     .string()
-    .describe("Brief English reminder of the target structure tested."),
+    .describe("Brief Croatian reminder of the target structure tested."),
 });
 
 export const ProductionTaskSchema = z.object({
   prompt: z
     .string()
-    .describe("Clear adult scenario and writing prompt in English (2–3 sentences)."),
+    .describe("Clear adult scenario and writing prompt in Croatian (2–3 sentences)."),
   targetSentencesCount: z
     .number()
     .int()
@@ -251,7 +251,7 @@ export const ProductionTaskSchema = z.object({
     .describe("Exemplar Italian response matching the CEFR level."),
   modelResponseEnglish: z
     .string()
-    .describe("English translation of modelResponseItalian."),
+    .describe("Croatian translation of modelResponseItalian (MUST be in Croatian)."),
 });
 
 export const MatchingPairSchema = z.object({

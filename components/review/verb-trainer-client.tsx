@@ -2,35 +2,30 @@
 
 import * as React from "react";
 import { useRouter } from "next/navigation";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import {
+  ArrowLeft,
   ArrowRight,
   BookmarkCheck,
   BookmarkPlus,
   CheckCircle2,
   Dumbbell,
-  Loader2,
+  Flame,
   RotateCcw,
+  Sparkles,
+  Table2,
+  Volume2,
   X,
   XCircle,
 } from "lucide-react";
-import { AudioButton } from "@/components/lesson/audio-button";
 import { ItalianAccentBar } from "@/components/lesson/italian-accent-bar";
+import {
+  AnimatedProgressBar,
+  TactilePress,
+} from "@/components/motion/MotionPrimitives";
+import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Progress } from "@/components/ui/progress";
-import { useTranslation } from "@/lib/i18n/useTranslation";
-import {
-  VERB_TENSE_OPTIONS,
-  type VerbDrillItem,
-} from "@/lib/schemas/verb-drill";
 import {
   recordReviewActivity,
   saveVocabularyCardToSrs,
@@ -38,6 +33,13 @@ import {
 import { speakItalian, stopItalianSpeech } from "@/lib/tts";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import {
+  generateVerbDrillSession,
+  VERB_PERSONS,
+  VERB_TENSES,
+  type LocalVerbDrillQuestion,
+  type VerbTenseKey,
+} from "@/lib/verbs/italian-verbs";
 
 const CRITICAL_ACCENT_WORDS = new Set(["è", "dà", "lì", "là", "sì"]);
 
@@ -56,12 +58,8 @@ function gradeVerbAnswer(
     return { isCorrect: true, accentWarning: false };
   }
 
-  // Strict on meaning-changing accented words like è vs e, dà vs da
   const expectedWords = cleanExpected.split(" ");
-  const hasCriticalAccent = expectedWords.some((w) =>
-    CRITICAL_ACCENT_WORDS.has(w)
-  );
-  if (hasCriticalAccent) {
+  if (expectedWords.some((w) => CRITICAL_ACCENT_WORDS.has(w))) {
     return { isCorrect: false, accentWarning: false };
   }
 
@@ -72,35 +70,51 @@ function gradeVerbAnswer(
   return { isCorrect: false, accentWarning: false };
 }
 
+type TenseFilter = VerbTenseKey | "mixed";
+type LevelFilter = CefrLevel | "all";
+type SessionLength = 8 | 12 | 16;
+
 export function VerbTrainerClient() {
   const router = useRouter();
-  const { t, lang } = useTranslation();
+  const { settings } = useSettings();
+  const shouldReduceMotion = useReducedMotion();
   const inputRef = React.useRef<HTMLInputElement | null>(null);
   const startTimeRef = React.useRef<number>(0);
 
   // Setup state
-  const [selectedTenses, setSelectedTenses] = React.useState<string[]>([
-    "Presente",
-    "Passato Prossimo",
-  ]);
-  const [cefrLevel, setCefrLevel] = React.useState<CefrLevel>("A2");
-  const [drillCount, setDrillCount] = React.useState<5 | 10>(5);
-  const [generating, setGenerating] = React.useState(false);
-  const [setupError, setSetupError] = React.useState<string | null>(null);
+  const [selectedTense, setSelectedTense] =
+    React.useState<TenseFilter>("presente");
+  const [levelFilter, setLevelFilter] = React.useState<LevelFilter>(
+    settings.activeCefrLevel ?? "A1"
+  );
+  const [sessionLength, setSessionLength] = React.useState<SessionLength>(8);
 
   // Active drill state
-  const [drills, setDrills] = React.useState<VerbDrillItem[]>([]);
+  const [queue, setQueue] = React.useState<LocalVerbDrillQuestion[]>([]);
   const [currentIdx, setCurrentIdx] = React.useState(0);
+  const [requeuedCount, setRequeuedCount] = React.useState(0);
+  const [selectedOption, setSelectedOption] = React.useState<string | null>(
+    null
+  );
   const [typedAnswer, setTypedAnswer] = React.useState("");
   const [checkedResult, setCheckedResult] = React.useState<{
     isCorrect: boolean;
     accentWarning: boolean;
   } | null>(null);
-  const [correctCount, setCorrectCount] = React.useState(0);
-  const [savedIndices, setSavedIndices] = React.useState<Record<number, boolean>>(
+
+  const [firstPassCorrect, setFirstPassCorrect] = React.useState(0);
+  const [xpEarned, setXpEarned] = React.useState(0);
+  const [missedVerbInfinitives, setMissedVerbInfinitives] = React.useState<
+    Set<string>
+  >(new Set());
+  const [practicedMap, setPracticedMap] = React.useState<
+    Map<string, LocalVerbDrillQuestion>
+  >(new Map());
+  const [savedVerbs, setSavedVerbs] = React.useState<Record<string, boolean>>(
     {}
   );
-  const [savingIdx, setSavingIdx] = React.useState<number | null>(null);
+  const [savingVerb, setSavingVerb] = React.useState<string | null>(null);
+  const [peekOpen, setPeekOpen] = React.useState(false);
   const [completed, setCompleted] = React.useState(false);
 
   React.useEffect(() => {
@@ -109,500 +123,762 @@ export function VerbTrainerClient() {
     };
   }, []);
 
-  const toggleTense = (tense: string) => {
-    setSelectedTenses((prev) =>
-      prev.includes(tense)
-        ? prev.length > 1
-          ? prev.filter((t) => t !== tense)
-          : prev
-        : [...prev, tense]
-    );
-  };
+  const currentQuestion = queue[currentIdx] ?? null;
 
-  const handleStart = async () => {
-    if (generating) return;
-    setGenerating(true);
-    setSetupError(null);
-    try {
-      const res = await fetch("/api/verbs/drill", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          tenses: selectedTenses,
-          cefrLevel,
-          count: drillCount,
-        }),
-      });
-      const data = (await res.json()) as {
-        drills?: VerbDrillItem[];
-        error?: string;
-      };
-      if (!res.ok || !data.drills?.length) {
-        throw new Error(data.error ?? t.verbTrainer.generateError);
-      }
-      setDrills(data.drills);
-      setCurrentIdx(0);
-      setTypedAnswer("");
-      setCheckedResult(null);
-      setCorrectCount(0);
-      setSavedIndices({});
-      setCompleted(false);
-      startTimeRef.current = Date.now();
-      queueMicrotask(() => inputRef.current?.focus());
-    } catch (err) {
-      setSetupError(
-        err instanceof Error ? err.message : "Nije moguće pokrenuti vježbač glagola."
-      );
-    } finally {
-      setGenerating(false);
-    }
-  };
-
-  const currentDrill = drills[currentIdx] ?? null;
-
-  const handleCheck = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!currentDrill || checkedResult || !typedAnswer.trim()) return;
-
-    const grade = gradeVerbAnswer(typedAnswer, currentDrill.answer);
-    setCheckedResult(grade);
-    if (grade.isCorrect) {
-      setCorrectCount((prev) => prev + 1);
-    }
-
-    const fullSentence = currentDrill.sentenceWithBlank.replace(
-      "___",
-      currentDrill.answer
-    );
-    speakItalian(fullSentence, { rate: 1.0 });
-  };
-
-  const handleNext = async () => {
+  const startSession = (
+    overrideTense?: TenseFilter,
+    overrideLevel?: LevelFilter
+  ) => {
     stopItalianSpeech();
-    if (currentIdx + 1 < drills.length) {
-      setCurrentIdx((prev) => prev + 1);
-      setTypedAnswer("");
-      setCheckedResult(null);
+    const t = overrideTense ?? selectedTense;
+    const l = overrideLevel ?? levelFilter;
+    const generated = generateVerbDrillSession({
+      tense: t,
+      levelFilter: l,
+      count: sessionLength,
+    });
+
+    setQueue(generated);
+    setCurrentIdx(0);
+    setRequeuedCount(0);
+    setSelectedOption(null);
+    setTypedAnswer("");
+    setCheckedResult(null);
+    setFirstPassCorrect(0);
+    setXpEarned(0);
+    setMissedVerbInfinitives(new Set());
+    setPracticedMap(new Map());
+    setSavedVerbs({});
+    setPeekOpen(false);
+    setCompleted(false);
+    startTimeRef.current = Date.now();
+
+    if (generated[0]?.mode === "type") {
       queueMicrotask(() => inputRef.current?.focus());
+    }
+  };
+
+  const evaluateAnswer = (rawAnswer: string) => {
+    if (!currentQuestion || checkedResult) return;
+    const result = gradeVerbAnswer(rawAnswer, currentQuestion.expectedAnswer);
+    setCheckedResult(result);
+
+    setPracticedMap((prev) => {
+      const next = new Map(prev);
+      if (!next.has(currentQuestion.verb.infinitive)) {
+        next.set(currentQuestion.verb.infinitive, currentQuestion);
+      }
+      return next;
+    });
+
+    const isRetryItem = currentQuestion.id.includes("-retry-");
+    if (result.isCorrect) {
+      if (!isRetryItem) {
+        setFirstPassCorrect((c) => c + 1);
+      }
+      setXpEarned((xp) => xp + 10);
     } else {
+      setMissedVerbInfinitives((prev) =>
+        new Set(prev).add(currentQuestion.verb.infinitive)
+      );
+      // Re-queue missed verb at the end (once per question)
+      if (!isRetryItem) {
+        setRequeuedCount((r) => r + 1);
+        setQueue((prev) => [
+          ...prev,
+          {
+            ...currentQuestion,
+            id: `${currentQuestion.id}-retry-${prev.length}`,
+          },
+        ]);
+      }
+    }
+
+    if (settings.autoPlayReviewAudio) {
+      speakItalian(currentQuestion.completedSentence, { rate: 0.85 });
+    }
+  };
+
+  const handleNext = () => {
+    stopItalianSpeech();
+    setPeekOpen(false);
+    if (currentIdx + 1 >= queue.length) {
       setCompleted(true);
-      const elapsedMin = Math.max(
+      const elapsedMinutes = Math.max(
         1,
         Math.round((Date.now() - startTimeRef.current) / 60_000)
       );
-      await recordReviewActivity({
-        deltaReviews: drills.length,
-        addedMinutes: elapsedMin,
+      void recordReviewActivity({
+        deltaReviews: sessionLength,
+        addedMinutes: elapsedMinutes,
       }).catch(() => {});
-    }
-  };
-
-  const handleSaveToSrs = async () => {
-    if (!currentDrill || savedIndices[currentIdx] || savingIdx === currentIdx) {
       return;
     }
-    setSavingIdx(currentIdx);
-    try {
-      const fullSentence = currentDrill.sentenceWithBlank.replace(
-        "___",
-        currentDrill.answer
-      );
-      await saveVocabularyCardToSrs({
-        cardType: "cloze",
-        lemma: currentDrill.infinitive.toLowerCase(),
-        frontItalian: `${currentDrill.sentenceWithBlank} (${currentDrill.infinitive} · ${currentDrill.targetTense})`,
-        backEnglish: `${currentDrill.answer} — ${currentDrill.englishTranslation}`,
-        contextSentence: fullSentence,
-        grammarTag: currentDrill.targetTense
-          .toLowerCase()
-          .replace(/[^a-z0-9]+/g, "_"),
-      });
-      setSavedIndices((prev) => ({ ...prev, [currentIdx]: true }));
-    } finally {
-      setSavingIdx(null);
+
+    const nextIdx = currentIdx + 1;
+    setCurrentIdx(nextIdx);
+    setSelectedOption(null);
+    setTypedAnswer("");
+    setCheckedResult(null);
+
+    if (queue[nextIdx]?.mode === "type") {
+      queueMicrotask(() => inputRef.current?.focus());
     }
   };
 
-  const inSession = drills.length > 0 && !completed;
-  const progressPercent =
-    drills.length > 0
-      ? Math.round(
-          ((currentIdx + (checkedResult ? 1 : 0)) / drills.length) * 100
-        )
-      : 0;
+  const handleSaveVerbToSrs = async (q: LocalVerbDrillQuestion) => {
+    const key = q.verb.infinitive;
+    if (savedVerbs[key] || savingVerb === key) return;
+    setSavingVerb(key);
+    try {
+      await saveVocabularyCardToSrs({
+        lemma: q.verb.infinitive,
+        frontItalian: `${q.verb.infinitive} (${q.tenseLabel})`,
+        backEnglish: `${q.verb.croatian} · ${q.expectedAnswer}`,
+        contextSentence: q.completedSentence,
+        grammarTag: `verb_${q.tense}`,
+      });
+      setSavedVerbs((prev) => ({ ...prev, [key]: true }));
+    } catch {
+      // Non-blocking
+    } finally {
+      setSavingVerb(null);
+    }
+  };
 
-  return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
-      {/* Top Focus Header */}
-      <header
-        className="shrink-0 border-b border-black/5 bg-[#F8F7F4]/80 px-4 pb-3 backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#141413]/80"
-        style={{
-          paddingTop:
-            "max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.5rem))",
-        }}
-      >
-        <div className="mx-auto flex w-full max-w-3xl flex-col gap-2.5">
-          <div className="flex items-center justify-between gap-3">
-            <button
-              type="button"
-              onClick={() => {
-                stopItalianSpeech();
-                router.push("/review");
-              }}
-              aria-label={t.verbTrainer.exitAria}
-              className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
-            >
-              <X aria-hidden="true" className="size-5" />
-            </button>
+  const handleInsertAccent = (char: string) => {
+    setTypedAnswer((prev) => prev + char);
+    inputRef.current?.focus();
+  };
 
-            <div className="min-w-0 flex-1 text-center">
-              <div className="text-xs font-semibold text-foreground">
-                {t.verbTrainer.title}
-              </div>
-              <div className="text-[11px] text-muted-foreground">
-                {inSession
-                  ? `Zadatak ${currentIdx + 1} od ${drills.length} · CEFR ${cefrLevel}`
-                  : completed
-                    ? "Vježba završena"
-                    : "Odaberi glagolska vremena i razinu"}
+  // ---------------------------------------------------------------------------
+  // 1. Setup Screen
+  // ---------------------------------------------------------------------------
+  if (queue.length === 0) {
+    return (
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8">
+        <div className="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            onClick={() => router.push("/review")}
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/80 px-3.5 text-xs font-semibold text-foreground transition-colors hover:border-primary/35 dark:border-white/[0.1] dark:bg-[#121D19]/80"
+          >
+            <ArrowLeft aria-hidden="true" className="size-4" />
+            <span>Ponavljanje</span>
+          </button>
+
+          <Badge variant="accent">36 talijanskih glagola</Badge>
+        </div>
+
+        <section className="rounded-3xl border border-black/[0.06] bg-white/80 p-6 shadow-sm backdrop-blur-md sm:p-7 dark:border-white/[0.08] dark:bg-[#121D19]/80">
+          <div className="flex items-start gap-3.5">
+            <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary/12 text-primary">
+              <Dumbbell aria-hidden="true" className="size-6" />
+            </span>
+            <div>
+              <h1 className="font-serif text-2xl font-semibold tracking-tight text-foreground">
+                Trening glagola
+              </h1>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Trenutne vježbe konjugacije u kontekstu s automatskim ponavljanjem
+                grešaka i tablicom svih lica.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 flex flex-col gap-5">
+            {/* Tense selector */}
+            <div className="space-y-2.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Glagolsko vrijeme
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {VERB_TENSES.map((tense) => {
+                  const active = selectedTense === tense.key;
+                  return (
+                    <button
+                      key={tense.key}
+                      type="button"
+                      onClick={() => setSelectedTense(tense.key)}
+                      className={cn(
+                        "inline-flex min-h-10 items-center gap-1.5 rounded-2xl border px-3.5 py-2 text-xs font-semibold transition-all active:scale-[0.97]",
+                        active
+                          ? "border-primary bg-primary text-primary-foreground shadow-sm"
+                          : "border-black/[0.08] bg-white/70 text-foreground hover:border-primary/35 dark:border-white/[0.1] dark:bg-white/[0.04]"
+                      )}
+                    >
+                      <span>{tense.label}</span>
+                      <span
+                        className={cn(
+                          "rounded-full px-1.5 py-0.5 text-[10px]",
+                          active
+                            ? "bg-white/20 text-white"
+                            : "bg-black/[0.06] text-muted-foreground dark:bg-white/[0.08]"
+                        )}
+                      >
+                        {tense.cefrLevel}
+                      </span>
+                    </button>
+                  );
+                })}
+                <button
+                  type="button"
+                  onClick={() => setSelectedTense("mixed")}
+                  className={cn(
+                    "inline-flex min-h-10 items-center gap-1.5 rounded-2xl border px-3.5 py-2 text-xs font-semibold transition-all active:scale-[0.97]",
+                    selectedTense === "mixed"
+                      ? "border-primary bg-primary text-primary-foreground shadow-sm"
+                      : "border-black/[0.08] bg-white/70 text-foreground hover:border-primary/35 dark:border-white/[0.1] dark:bg-white/[0.04]"
+                  )}
+                >
+                  <Sparkles aria-hidden="true" className="size-3.5" />
+                  <span>Miješano</span>
+                </button>
               </div>
             </div>
 
-            <span className="size-11 shrink-0" aria-hidden="true" />
+            {/* CEFR level filter */}
+            <div className="space-y-2.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                CEFR razina glagola
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {([...CEFR_LEVELS, "all"] as const).map((lvl) => {
+                  const active = levelFilter === lvl;
+                  return (
+                    <button
+                      key={lvl}
+                      type="button"
+                      onClick={() => setLevelFilter(lvl)}
+                      className={cn(
+                        "inline-flex min-h-10 min-w-14 items-center justify-center rounded-2xl border px-3.5 text-xs font-semibold transition-all active:scale-[0.97]",
+                        active
+                          ? "border-primary bg-primary/14 text-primary ring-1 ring-primary/30"
+                          : "border-black/[0.08] bg-white/70 text-muted-foreground hover:text-foreground dark:border-white/[0.1] dark:bg-white/[0.04]"
+                      )}
+                    >
+                      {lvl === "all" ? "Sve" : lvl}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Session length */}
+            <div className="space-y-2.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                Duljina treninga
+              </span>
+              <div className="grid grid-cols-3 gap-2">
+                {([8, 12, 16] as const).map((len) => {
+                  const active = sessionLength === len;
+                  return (
+                    <button
+                      key={len}
+                      type="button"
+                      onClick={() => setSessionLength(len)}
+                      className={cn(
+                        "inline-flex min-h-11 items-center justify-center rounded-2xl border text-xs font-semibold transition-all active:scale-[0.97]",
+                        active
+                          ? "border-primary bg-primary/14 text-primary ring-1 ring-primary/30"
+                          : "border-black/[0.08] bg-white/70 text-muted-foreground hover:text-foreground dark:border-white/[0.1] dark:bg-white/[0.04]"
+                      )}
+                    >
+                      {len} pitanja
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <TactilePress className="pt-2">
+              <Button
+                type="button"
+                size="lg"
+                onClick={() => startSession()}
+                className="min-h-[52px] w-full rounded-2xl text-base font-bold shadow-md"
+              >
+                <span>Započni trening</span>
+                <ArrowRight aria-hidden="true" className="ml-2 size-5" />
+              </Button>
+            </TactilePress>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
+  // ---------------------------------------------------------------------------
+  // 2. Completion Screen
+  // ---------------------------------------------------------------------------
+  if (completed) {
+    const accuracy =
+      sessionLength > 0
+        ? Math.min(100, Math.round((firstPassCorrect / sessionLength) * 100))
+        : 100;
+    const practicedList = Array.from(practicedMap.values());
+
+    return (
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8">
+        <section className="rounded-3xl border border-black/[0.06] bg-white/85 p-6 shadow-sm backdrop-blur-md sm:p-7 dark:border-white/[0.08] dark:bg-[#121D19]/85">
+          <div className="flex flex-col items-center text-center">
+            <span className="flex size-14 items-center justify-center rounded-3xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-300">
+              <CheckCircle2 aria-hidden="true" className="size-8" />
+            </span>
+            <h1 className="mt-3 font-serif text-2xl font-semibold text-foreground">
+              Trening završen!
+            </h1>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {requeuedCount > 0
+                ? `Ponovio/la si i ${requeuedCount} pogrešno odgovorenih oblika.`
+                : "Bez greške — odličan osjećaj za talijanske glagole!"}
+            </p>
+
+            <div className="mt-5 grid w-full grid-cols-2 gap-3">
+              <div className="rounded-2xl border border-black/[0.06] bg-black/[0.02] p-4 dark:border-white/[0.08] dark:bg-white/[0.03]">
+                <p className="text-xs text-muted-foreground">Točnost</p>
+                <p className="mt-1 text-2xl font-bold text-foreground tabular-nums">
+                  {accuracy}%
+                </p>
+              </div>
+              <div className="rounded-2xl border border-emerald-500/20 bg-emerald-500/10 p-4">
+                <p className="text-xs text-emerald-800 dark:text-emerald-200">
+                  Osvojeni XP
+                </p>
+                <p className="mt-1 flex items-center justify-center gap-1 text-2xl font-bold text-emerald-700 tabular-nums dark:text-emerald-300">
+                  <Flame aria-hidden="true" className="size-5" />+{xpEarned}
+                </p>
+              </div>
+            </div>
           </div>
 
-          {inSession && (
-            <Progress value={progressPercent} label="Napredak vježbe glagola" />
-          )}
-        </div>
-      </header>
-
-      {/* Body */}
-      <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-6 sm:px-6 lg:py-8">
-        <div className="mx-auto flex w-full max-w-3xl flex-col gap-5 pb-8">
-          {/* State 1: Setup Screen */}
-          {drills.length === 0 && (
-            <Card className="gap-5 p-6">
-              <CardHeader>
-                <div className="flex items-center gap-2">
-                  <Dumbbell aria-hidden="true" className="size-4 text-primary" />
-                  <CardTitle className="font-serif text-2xl">
-                    Postavi vježbu glagola
-                  </CardTitle>
-                </div>
-                <CardDescription>
-                  {t.verbTrainer.description}
-                </CardDescription>
-              </CardHeader>
-
-              <CardContent className="flex flex-col gap-5">
-                <div className="flex flex-col gap-2">
-                  <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                    {t.verbTrainer.tensesLabel}
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {VERB_TENSE_OPTIONS.map((tense) => {
-                      const active = selectedTenses.includes(tense);
-                      return (
-                        <button
-                          key={tense}
-                          type="button"
-                          aria-pressed={active}
-                          onClick={() => toggleTense(tense)}
-                          className={cn(
-                            "min-h-10 rounded-full border px-3.5 text-xs font-medium transition-colors",
-                            active
-                              ? "border-primary bg-primary text-primary-foreground shadow-xs"
-                              : "border-border bg-secondary/50 text-muted-foreground hover:text-foreground"
-                          )}
-                        >
-                          {tense}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div className="flex flex-col gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                      {t.verbTrainer.levelLabel}
-                    </span>
-                    <div className="grid grid-cols-4 gap-1 rounded-xl border border-border bg-secondary p-1">
-                      {CEFR_LEVELS.map((lvl) => {
-                        const active = cefrLevel === lvl;
-                        return (
-                          <button
-                            key={lvl}
-                            type="button"
-                            aria-pressed={active}
-                            onClick={() => setCefrLevel(lvl)}
-                            className={cn(
-                              "min-h-10 rounded-lg text-xs transition-all",
-                              active
-                                ? "bg-card font-semibold text-primary shadow-xs"
-                                : "font-medium text-muted-foreground hover:text-foreground"
-                            )}
-                          >
-                            {lvl}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <div className="flex flex-col gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                      {t.verbTrainer.countLabel}
-                    </span>
-                    <div className="grid grid-cols-2 gap-1 rounded-xl border border-border bg-secondary p-1">
-                      {([5, 10] as const).map((len) => {
-                        const active = drillCount === len;
-                        return (
-                          <button
-                            key={len}
-                            type="button"
-                            aria-pressed={active}
-                            onClick={() => setDrillCount(len)}
-                            className={cn(
-                              "min-h-10 rounded-lg text-xs transition-all",
-                              active
-                                ? "bg-card font-semibold text-primary shadow-xs"
-                                : "font-medium text-muted-foreground hover:text-foreground"
-                            )}
-                          >
-                            {len} {t.verbTrainer.drillsSuffix}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-                </div>
-
-                {setupError && (
-                  <p className="text-xs text-destructive" role="alert">
-                    {setupError}
-                  </p>
-                )}
-              </CardContent>
-
-              <CardFooter>
-                <Button
-                  size="lg"
-                  onClick={() => void handleStart()}
-                  disabled={generating}
-                  className="w-full"
-                >
-                  {generating ? (
-                    <>
-                      <Loader2 aria-hidden="true" className="animate-spin" />
-                      <span>Generiranje {drillCount} zadataka…</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>{t.verbTrainer.startButton}</span>
-                      <ArrowRight aria-hidden="true" />
-                    </>
-                  )}
-                </Button>
-              </CardFooter>
-            </Card>
-          )}
-
-          {/* State 2: Active Drill */}
-          {inSession && currentDrill && (
-            <Card className="gap-5 p-6">
-              <CardHeader className="gap-2">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    <Badge variant="accent">{currentDrill.targetTense}</Badge>
-                    <Badge variant="secondary">
-                      {currentDrill.infinitive} · {currentDrill.subjectPronoun}
-                    </Badge>
-                  </div>
-                </div>
-
-                <CardTitle
-                  lang="it"
-                  className="pt-2 font-serif text-2xl font-semibold leading-relaxed text-foreground"
-                >
-                  {currentDrill.sentenceWithBlank}
-                </CardTitle>
-                <CardDescription className="text-xs">
-                  {currentDrill.englishTranslation}
-                </CardDescription>
-              </CardHeader>
-
-              <CardContent className="flex flex-col gap-3">
-                <form onSubmit={handleCheck} className="flex flex-col gap-3">
-                  <input
-                    ref={inputRef}
-                    type="text"
-                    value={typedAnswer}
-                    disabled={checkedResult !== null}
-                    onChange={(e) => setTypedAnswer(e.target.value)}
-                    placeholder={`Konjugiraj „${currentDrill.infinitive}”…`}
-                    autoComplete="off"
-                    autoCapitalize="none"
-                    spellCheck={false}
-                    className="min-h-12 w-full rounded-xl border border-input bg-background px-4 text-base text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-70 lg:text-sm"
-                  />
-
-                  {!checkedResult && (
-                    <>
-                      <ItalianAccentBar
-                        targetRef={inputRef}
-                        value={typedAnswer}
-                        onChange={setTypedAnswer}
-                        disabled={checkedResult !== null}
-                      />
-                      <Button
-                        type="submit"
-                        size="lg"
-                        disabled={!typedAnswer.trim()}
-                        className="w-full"
-                      >
-                        Provjeri konjugaciju
-                      </Button>
-                    </>
-                  )}
-                </form>
-
-                {checkedResult && (
+          {/* Practiced verbs list */}
+          <div className="mt-6 space-y-2.5">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Uvježbani glagoli ({practicedList.length})
+            </h2>
+            <div className="flex flex-col gap-2">
+              {practicedList.map((item) => {
+                const isMissed = missedVerbInfinitives.has(
+                  item.verb.infinitive
+                );
+                const isSaved = savedVerbs[item.verb.infinitive];
+                return (
                   <div
-                    className={cn(
-                      "flex flex-col gap-3 rounded-xl border p-4",
-                      checkedResult.isCorrect
-                        ? "border-primary/35 bg-accent/55"
-                        : "border-destructive/40 bg-destructive/5"
-                    )}
+                    key={item.verb.infinitive}
+                    className="flex items-center justify-between gap-3 rounded-2xl border border-black/[0.06] bg-white/60 px-4 py-3 dark:border-white/[0.08] dark:bg-white/[0.03]"
                   >
-                    <div className="flex items-start justify-between gap-3">
-                      <div className="flex items-start gap-2.5">
-                        {checkedResult.isCorrect ? (
-                          <CheckCircle2
-                            aria-hidden="true"
-                            className="mt-0.5 size-5 shrink-0 text-primary"
-                          />
-                        ) : (
-                          <XCircle
-                            aria-hidden="true"
-                            className="mt-0.5 size-5 shrink-0 text-destructive"
-                          />
-                        )}
-                        <div>
-                          <p className="text-sm font-semibold text-foreground">
-                            {checkedResult.isCorrect
-                              ? checkedResult.accentWarning
-                                ? `Točno! Pazi na naglasak: „${currentDrill.answer}”`
-                                : `Točno: „${currentDrill.answer}”`
-                              : `Točan oblik: „${currentDrill.answer}”`}
-                          </p>
-                          <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                            {currentDrill.shortRule}
-                          </p>
-                        </div>
-                      </div>
-
-                      <AudioButton
-                        text={currentDrill.sentenceWithBlank.replace(
-                          "___",
-                          currentDrill.answer
-                        )}
-                        showSlowButton={false}
-                      />
-                    </div>
-
-                    <div className="flex flex-wrap items-center gap-2.5 pt-1">
-                      {!checkedResult.isCorrect && (
-                        <Button
-                          variant={
-                            savedIndices[currentIdx] ? "secondary" : "outline"
-                          }
-                          disabled={
-                            Boolean(savedIndices[currentIdx]) ||
-                            savingIdx === currentIdx
-                          }
-                          onClick={() => void handleSaveToSrs()}
-                          className="flex-1 sm:flex-none"
-                        >
-                          {savedIndices[currentIdx] ? (
-                            <>
-                              <BookmarkCheck aria-hidden="true" />
-                              <span>{t.verbTrainer.savedToSrs}</span>
-                            </>
-                          ) : (
-                            <>
-                              <BookmarkPlus aria-hidden="true" />
-                              <span>{t.verbTrainer.saveToSrs}</span>
-                            </>
-                          )}
-                        </Button>
-                      )}
-
-                      <Button
-                        size="lg"
-                        onClick={() => void handleNext()}
-                        className="flex-1"
-                      >
-                        <span>
-                          {currentIdx + 1 < drills.length
-                            ? t.verbTrainer.nextDrill
-                            : t.verbTrainer.finishSession}
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2">
+                        <span className="font-semibold text-foreground">
+                          {item.verb.infinitive}
                         </span>
-                        <ArrowRight aria-hidden="true" />
-                      </Button>
+                        <span className="text-xs text-muted-foreground">
+                          — {item.verb.croatian}
+                        </span>
+                        {isMissed && (
+                          <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold text-amber-800 dark:text-amber-300">
+                            Za ponoviti
+                          </span>
+                        )}
+                      </div>
                     </div>
+
+                    <button
+                      type="button"
+                      onClick={() => void handleSaveVerbToSrs(item)}
+                      disabled={isSaved || savingVerb === item.verb.infinitive}
+                      className={cn(
+                        "inline-flex min-h-9 shrink-0 items-center gap-1 rounded-full border px-3 text-xs font-semibold transition-colors",
+                        isSaved
+                          ? "border-emerald-500/35 bg-emerald-500/15 text-emerald-800 dark:text-emerald-200"
+                          : "border-black/[0.08] bg-white/80 text-foreground hover:border-primary/35 dark:border-white/[0.1] dark:bg-white/[0.06]"
+                      )}
+                    >
+                      {isSaved ? (
+                        <>
+                          <BookmarkCheck aria-hidden="true" className="size-3.5" />
+                          <span>Spremljeno</span>
+                        </>
+                      ) : (
+                        <>
+                          <BookmarkPlus aria-hidden="true" className="size-3.5" />
+                          <span>+ SRS</span>
+                        </>
+                      )}
+                    </button>
                   </div>
-                )}
-              </CardContent>
-            </Card>
-          )}
+                );
+              })}
+            </div>
+          </div>
 
-          {/* Completion Summary */}
-          {completed && (
-            <Card className="items-center py-8 text-center">
-              <div className="flex size-12 items-center justify-center rounded-full bg-accent text-primary">
-                <CheckCircle2 aria-hidden="true" className="size-6" />
-              </div>
+          <div className="mt-6 flex flex-col gap-2.5 sm:flex-row">
+            <Button
+              type="button"
+              size="lg"
+              onClick={() => startSession()}
+              className="min-h-12 flex-1 rounded-2xl font-bold"
+            >
+              <RotateCcw aria-hidden="true" className="mr-2 size-4" />
+              Novi trening
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              size="lg"
+              onClick={() => {
+                setQueue([]);
+                setCompleted(false);
+              }}
+              className="min-h-12 flex-1 rounded-2xl"
+            >
+              Promijeni postavke
+            </Button>
+            <Button
+              type="button"
+              variant="ghost"
+              size="lg"
+              onClick={() => router.push("/review")}
+              className="min-h-12 rounded-2xl"
+            >
+              Natrag
+            </Button>
+          </div>
+        </section>
+      </div>
+    );
+  }
 
-              <CardHeader className="items-center">
-                <CardTitle className="font-serif text-2xl">
-                  {t.verbTrainer.completeTitle}
-                </CardTitle>
-                <CardDescription className="max-w-xs text-sm">
-                  Točnost:{" "}
-                  <strong className="text-foreground">
-                    {Math.round((correctCount / drills.length) * 100)}%
-                  </strong>{" "}
-                  ({correctCount} od {drills.length} točno)
-                </CardDescription>
-              </CardHeader>
+  // ---------------------------------------------------------------------------
+  // 3. Active Drill Screen
+  // ---------------------------------------------------------------------------
+  if (!currentQuestion) return null;
 
-              <CardFooter className="flex w-full max-w-sm flex-col gap-2.5 pt-2">
-                <Button
-                  size="lg"
-                  onClick={() => {
-                    setDrills([]);
-                    setCompleted(false);
-                  }}
-                  className="w-full"
-                >
-                  <RotateCcw aria-hidden="true" />
-                  <span>{t.verbTrainer.newSession}</span>
-                </Button>
-                <Button
-                  variant="outline"
-                  onClick={() => router.push("/review")}
-                  className="w-full"
-                >
-                  {t.verbTrainer.backToReview}
-                </Button>
-              </CardFooter>
-            </Card>
-          )}
+  const progressPercent = Math.round(((currentIdx + 1) / queue.length) * 100);
+  const sentenceParts = currentQuestion.sentenceWithBlank.split("___");
+  const isRetry = currentQuestion.id.includes("-retry-");
+
+  return (
+    <div className="mx-auto flex min-h-dvh w-full max-w-2xl flex-col justify-between gap-4 px-4 pb-36 pt-4 sm:px-6 sm:pt-6">
+      {/* Top bar: Close + Progress + XP */}
+      <div className="flex flex-col gap-3">
+        <div className="flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={() => {
+              stopItalianSpeech();
+              setQueue([]);
+            }}
+            aria-label="Zatvori trening"
+            className="inline-flex size-10 items-center justify-center rounded-full border border-black/[0.08] bg-white/80 text-foreground transition-colors hover:border-primary/35 dark:border-white/[0.1] dark:bg-[#121D19]/80"
+          >
+            <X aria-hidden="true" className="size-4" />
+          </button>
+
+          <div className="flex-1">
+            <AnimatedProgressBar percent={progressPercent} heightClassName="h-2.5" />
+          </div>
+
+          <span className="inline-flex h-9 items-center gap-1 rounded-full border border-emerald-500/25 bg-emerald-500/12 px-3 text-xs font-bold text-emerald-700 tabular-nums dark:text-emerald-300">
+            <Sparkles aria-hidden="true" className="size-3.5" />+{xpEarned} XP
+          </span>
+        </div>
+
+        <div className="flex items-center justify-between text-xs text-muted-foreground">
+          <span>
+            Pitanje {currentIdx + 1} / {queue.length}
+            {isRetry ? " · Ponovimo grešku" : ""}
+          </span>
+
+          <button
+            type="button"
+            onClick={() => setPeekOpen((p) => !p)}
+            className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/75 px-3 py-1 text-xs font-semibold text-primary transition-colors hover:border-primary/35 dark:border-white/[0.1] dark:bg-[#121D19]/80"
+          >
+            <Table2 aria-hidden="true" className="size-3.5" />
+            <span>Tablica glagola</span>
+          </button>
         </div>
       </div>
+
+      {/* Main Question Card */}
+      <AnimatePresence mode="wait">
+        <motion.div
+          key={currentQuestion.id}
+          initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
+          transition={{ duration: 0.18 }}
+          className="flex flex-col gap-5 rounded-3xl border border-black/[0.06] bg-white/85 p-5 shadow-sm backdrop-blur-md sm:p-7 dark:border-white/[0.08] dark:bg-[#121D19]/85"
+        >
+          {/* Prompt & Verb Badges */}
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-xs font-semibold uppercase tracking-wider text-primary">
+              {currentQuestion.mode === "choice"
+                ? "Odaberi točan oblik"
+                : "Upiši točan oblik"}
+            </span>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <Badge variant="accent">{currentQuestion.tenseLabel}</Badge>
+              <Badge variant="outline">
+                {currentQuestion.verb.infinitive} · {currentQuestion.verb.croatian}
+              </Badge>
+            </div>
+          </div>
+
+          {/* Sentence with blank */}
+          <div className="space-y-2.5 py-2">
+            <p className="font-serif text-2xl leading-snug text-foreground sm:text-[1.7rem]">
+              {sentenceParts[0]}
+              <span
+                className={cn(
+                  "mx-1 inline-block min-w-[84px] border-b-2 px-2 text-center font-sans text-xl font-bold",
+                  checkedResult
+                    ? checkedResult.isCorrect
+                      ? "border-emerald-500 text-emerald-700 dark:text-emerald-300"
+                      : "border-rose-500 text-rose-700 dark:text-rose-300"
+                    : "border-primary/50 text-primary"
+                )}
+              >
+                {checkedResult
+                  ? currentQuestion.expectedAnswer
+                  : selectedOption || typedAnswer || "___"}
+              </span>
+              {sentenceParts[1]}
+            </p>
+            <p className="text-sm text-muted-foreground">
+              {currentQuestion.croatianCue}
+            </p>
+          </div>
+
+          {/* Mode 1: 4-Option Choice */}
+          {currentQuestion.mode === "choice" && (
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+              {currentQuestion.options.map((opt) => {
+                const isSelected = selectedOption === opt;
+                const isAnswer = opt === currentQuestion.expectedAnswer;
+                return (
+                  <TactilePress key={opt}>
+                    <button
+                      type="button"
+                      disabled={Boolean(checkedResult)}
+                      onClick={() => {
+                        setSelectedOption(opt);
+                        evaluateAnswer(opt);
+                      }}
+                      className={cn(
+                        "flex min-h-[52px] w-full items-center justify-center rounded-2xl border px-4 py-3 text-base font-semibold transition-all",
+                        checkedResult
+                          ? isAnswer
+                            ? "border-emerald-500 bg-emerald-500/15 text-emerald-800 dark:text-emerald-200"
+                            : isSelected
+                              ? "border-rose-500 bg-rose-500/15 text-rose-800 dark:text-rose-200"
+                              : "border-black/[0.06] bg-white/50 text-muted-foreground opacity-60 dark:border-white/[0.08] dark:bg-white/[0.02]"
+                          : "border-black/[0.08] bg-white/80 text-foreground hover:border-primary/45 hover:bg-accent/50 dark:border-white/[0.1] dark:bg-white/[0.04]"
+                      )}
+                    >
+                      {opt}
+                    </button>
+                  </TactilePress>
+                );
+              })}
+            </div>
+          )}
+
+          {/* Mode 2: Quick Typing */}
+          {currentQuestion.mode === "type" && (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (typedAnswer.trim()) {
+                  evaluateAnswer(typedAnswer);
+                }
+              }}
+              className="flex flex-col gap-3"
+            >
+              <input
+                ref={inputRef}
+                type="text"
+                value={typedAnswer}
+                onChange={(e) => setTypedAnswer(e.target.value)}
+                disabled={Boolean(checkedResult)}
+                placeholder={`Upiši oblik (${currentQuestion.person})...`}
+                autoComplete="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                className="min-h-[52px] w-full rounded-2xl border border-black/[0.1] bg-white/90 px-4 text-base font-medium text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25 dark:border-white/[0.12] dark:bg-white/[0.05]"
+              />
+              {!checkedResult && (
+                <>
+                  <ItalianAccentBar
+                    targetRef={inputRef}
+                    value={typedAnswer}
+                    onChange={setTypedAnswer}
+                  />
+                  <Button
+                    type="submit"
+                    size="lg"
+                    disabled={!typedAnswer.trim()}
+                    className="min-h-[48px] w-full rounded-2xl font-bold"
+                  >
+                    Provjeri odgovor
+                  </Button>
+                </>
+              )}
+            </form>
+          )}
+        </motion.div>
+      </AnimatePresence>
+
+      {/* Quick Conjugation Peek Sheet */}
+      <AnimatePresence>
+        {peekOpen && (
+          <motion.div
+            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
+            className="rounded-3xl border border-primary/25 bg-white/95 p-5 shadow-lg backdrop-blur-xl dark:bg-[#121D19]/95"
+          >
+            <div className="mb-3 flex items-center justify-between">
+              <div>
+                <h3 className="font-serif text-base font-semibold text-foreground">
+                  {currentQuestion.verb.infinitive} · {currentQuestion.tenseLabel}
+                </h3>
+                <p className="text-xs text-muted-foreground">
+                  {currentQuestion.verb.croatian} ({currentQuestion.verb.group})
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setPeekOpen(false)}
+                aria-label="Zatvori tablicu"
+                className="inline-flex size-8 items-center justify-center rounded-full bg-black/[0.05] text-foreground dark:bg-white/[0.08]"
+              >
+                <X aria-hidden="true" className="size-4" />
+              </button>
+            </div>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+              {VERB_PERSONS.map((person, idx) => {
+                const form =
+                  currentQuestion.verb.conjugations[currentQuestion.tense][
+                    idx
+                  ];
+                const isTarget = person === currentQuestion.person;
+                return (
+                  <div
+                    key={person}
+                    className={cn(
+                      "rounded-2xl border px-3 py-2 text-xs",
+                      isTarget && checkedResult
+                        ? "border-primary/40 bg-primary/10 font-semibold text-primary"
+                        : "border-black/[0.06] bg-black/[0.02] dark:border-white/[0.08] dark:bg-white/[0.03]"
+                    )}
+                  >
+                    <span className="text-muted-foreground">{person}: </span>
+                    <span className="font-semibold text-foreground">
+                      {isTarget && !checkedResult ? "•••" : form}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Instant Bottom Feedback Drawer */}
+      <AnimatePresence>
+        {checkedResult && (
+          <motion.div
+            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 24 }}
+            transition={{ duration: 0.2 }}
+            className={cn(
+              "fixed inset-x-0 bottom-0 z-40 border-t p-4 backdrop-blur-xl sm:p-5",
+              checkedResult.isCorrect
+                ? "border-emerald-500/30 bg-emerald-50/95 dark:bg-[#0F241C]/95"
+                : "border-rose-500/30 bg-rose-50/95 dark:bg-[#261416]/95"
+            )}
+            style={{
+              paddingBottom: "max(1rem, env(safe-area-inset-bottom, 0px))",
+            }}
+          >
+            <div className="mx-auto flex max-w-2xl flex-col gap-3">
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex items-start gap-2.5">
+                  {checkedResult.isCorrect ? (
+                    <CheckCircle2
+                      aria-hidden="true"
+                      className="mt-0.5 size-5 shrink-0 text-emerald-600 dark:text-emerald-400"
+                    />
+                  ) : (
+                    <XCircle
+                      aria-hidden="true"
+                      className="mt-0.5 size-5 shrink-0 text-rose-600 dark:text-rose-400"
+                    />
+                  )}
+                  <div>
+                    <p
+                      className={cn(
+                        "text-sm font-bold",
+                        checkedResult.isCorrect
+                          ? "text-emerald-800 dark:text-emerald-200"
+                          : "text-rose-800 dark:text-rose-200"
+                      )}
+                    >
+                      {checkedResult.isCorrect
+                        ? "Točno! +10 XP"
+                        : `Netočno · Točan oblik: ${currentQuestion.expectedAnswer}`}
+                    </p>
+                    {checkedResult.accentWarning && (
+                      <p className="text-xs text-amber-700 dark:text-amber-300">
+                        Pazi na naglasak u riječi ({currentQuestion.expectedAnswer}).
+                      </p>
+                    )}
+                    <p className="mt-1 text-xs font-medium text-foreground">
+                      {currentQuestion.completedSentence}
+                    </p>
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      <span className="font-semibold text-foreground">Zašto? </span>
+                      {currentQuestion.tip}
+                    </p>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() =>
+                    speakItalian(currentQuestion.completedSentence, { rate: 0.85 })
+                  }
+                  aria-label="Poslušaj rečenicu"
+                  className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-black/[0.1] bg-white/85 text-foreground transition-colors hover:border-primary/40 dark:border-white/[0.15] dark:bg-white/[0.08]"
+                >
+                  <Volume2 aria-hidden="true" className="size-4" />
+                </button>
+              </div>
+
+              <Button
+                type="button"
+                size="lg"
+                onClick={handleNext}
+                className={cn(
+                  "min-h-[48px] w-full rounded-2xl font-bold",
+                  checkedResult.isCorrect
+                    ? "bg-emerald-700 text-white hover:bg-emerald-800 dark:bg-emerald-600"
+                    : "bg-rose-700 text-white hover:bg-rose-800 dark:bg-rose-600"
+                )}
+              >
+                <span>
+                  {currentIdx + 1 >= queue.length ? "Završi trening" : "Nastavi"}
+                </span>
+                <ArrowRight aria-hidden="true" className="ml-2 size-4" />
+              </Button>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

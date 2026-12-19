@@ -15,6 +15,7 @@ import {
   MapPin,
   MessageCircle,
   Play,
+  Stamp,
   Trophy,
   X,
   Zap,
@@ -617,6 +618,31 @@ export function CurriculumPathClient({
           })}
         </div>
       </div>
+
+      {/* Compact Passport Banner */}
+      <Link
+        href="/passport"
+        prefetch={false}
+        className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/25 bg-gradient-to-r from-amber-500/[0.06] via-card to-emerald-500/[0.06] px-4 py-3 transition-colors hover:border-primary/40"
+      >
+        <div className="flex min-w-0 items-center gap-3">
+          <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-700 dark:text-amber-300">
+            <Stamp aria-hidden="true" className="size-4" />
+          </span>
+          <div className="min-w-0">
+            <p className="truncate text-sm font-semibold text-foreground">
+              Parla Putovnica &amp; Karta Italije
+            </p>
+            <p className="truncate text-xs text-muted-foreground">
+              Istraži svoj put od Rima do Venecije i skupi pečate poglavlja
+            </p>
+          </div>
+        </div>
+        <ArrowRight
+          aria-hidden="true"
+          className="size-4 shrink-0 text-muted-foreground"
+        />
+      </Link>
 
       {/* Locked Level Card OR Story-Driven Winding Path */}
       {!isSelectedUnlocked && prevLevel && prevCompletion ? (

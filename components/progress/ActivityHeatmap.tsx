@@ -85,7 +85,10 @@ function formatReviewPlural(count: number): string {
   return `${count} ponavljanja`;
 }
 
-function formatDayDetail(cell: Heatmap16Cell): string {
+const REST_DAY_CELL_CLASS =
+  "bg-sky-500/18 border-sky-500/35 dark:bg-sky-400/20 dark:border-sky-400/35";
+
+function formatDayDetail(cell: Heatmap16Cell, isRestDay: boolean): string {
   const datePart = formatHrFullDate(cell.dateStr);
   const hasActivity =
     cell.minutes > 0 ||
@@ -93,7 +96,9 @@ function formatDayDetail(cell: Heatmap16Cell): string {
     cell.reviews > 0 ||
     cell.wordsRead > 0;
   if (!hasActivity) {
-    return `${datePart} · Nema zabilježene aktivnosti`;
+    return isRestDay
+      ? `${datePart} · Dan odmora (niz sačuvan)`
+      : `${datePart} · Nema zabilježene aktivnosti`;
   }
 
   const actions: string[] = [];
@@ -109,12 +114,14 @@ interface ActivityHeatmapProps {
   heatmap12: Heatmap16WeekSummary;
   longestStreak: number;
   totalMinutes: number;
+  restDates?: ReadonlySet<string>;
 }
 
 export function ActivityHeatmap({
   heatmap12,
   longestStreak,
   totalMinutes,
+  restDates,
 }: ActivityHeatmapProps) {
   const [selectedCell, setSelectedCell] = React.useState<Heatmap16Cell | null>(
     () => {
@@ -240,6 +247,8 @@ export function ActivityHeatmap({
                     {week.map((cell) => {
                       const isSelected =
                         selectedCell?.dateStr === cell.dateStr;
+                      const isRestDay =
+                        cell.level === 0 && Boolean(restDates?.has(cell.dateStr));
                       return (
                         <button
                           key={cell.dateStr}
@@ -249,13 +258,15 @@ export function ActivityHeatmap({
                           onMouseEnter={() => {
                             if (!cell.isFuture) setSelectedCell(cell);
                           }}
-                          aria-label={formatDayDetail(cell)}
+                          aria-label={formatDayDetail(cell, isRestDay)}
                           className={cn(
                             "aspect-square w-full min-w-[14px] max-w-[26px] rounded-[4px] border transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                             cell.isFuture
                               ? "cursor-default border-transparent bg-transparent"
                               : cn(
-                                  HEAT_5_CLASSES[cell.level],
+                                  isRestDay
+                                    ? REST_DAY_CELL_CLASS
+                                    : HEAT_5_CLASSES[cell.level],
                                   "hover:scale-110 active:scale-95"
                                 ),
                             cell.isToday &&
@@ -278,25 +289,37 @@ export function ActivityHeatmap({
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/70 bg-secondary/40 px-3 py-2 text-xs">
           <span className="font-medium tabular-nums text-foreground">
             {selectedCell
-              ? formatDayDetail(selectedCell)
+              ? formatDayDetail(
+                  selectedCell,
+                  selectedCell.level === 0 &&
+                    Boolean(restDates?.has(selectedCell.dateStr))
+                )
               : "Odaberi dan na mreži za detalje"}
           </span>
 
           <div
-            className="flex items-center gap-1 text-[10px] text-muted-foreground"
+            className="flex flex-wrap items-center gap-2 text-[10px] text-muted-foreground"
             aria-label="Legenda intenziteta"
           >
-            <span>Manje</span>
-            {([0, 1, 2, 3, 4] as const).map((lvl) => (
+            <span className="inline-flex items-center gap-1">
               <span
-                key={lvl}
-                className={cn(
-                  "size-2.5 rounded-[2px] border",
-                  HEAT_5_CLASSES[lvl]
-                )}
+                className={cn("size-2.5 rounded-[2px] border", REST_DAY_CELL_CLASS)}
               />
-            ))}
-            <span>Više</span>
+              <span>Dan odmora</span>
+            </span>
+            <span className="flex items-center gap-1">
+              <span>Manje</span>
+              {([0, 1, 2, 3, 4] as const).map((lvl) => (
+                <span
+                  key={lvl}
+                  className={cn(
+                    "size-2.5 rounded-[2px] border",
+                    HEAT_5_CLASSES[lvl]
+                  )}
+                />
+              ))}
+              <span>Više</span>
+            </span>
           </div>
         </div>
       </CardContent>

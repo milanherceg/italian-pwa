@@ -2,11 +2,18 @@
 
 import * as React from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Check, SlidersHorizontal, Sparkles } from "lucide-react";
+import { Check, Shield, SlidersHorizontal, Sparkles } from "lucide-react";
 import { AnimatedNumber } from "@/components/motion/MotionPrimitives";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { CHAPTER_STORIES } from "@/lib/curriculum/story-journey";
 import type { WeekDaySlot } from "@/lib/date";
+import {
+  computeWeeklyPaceAndRestDays,
+  WEEKLY_PACE_META,
+  WEEKLY_PACE_OPTIONS,
+  writeLocalWeeklyPace,
+  type WeeklyPaceTarget,
+} from "@/lib/progress/pace";
 import { cn } from "@/lib/utils";
 
 interface DailyGoalHeaderCardProps {
@@ -59,9 +66,14 @@ export function DailyGoalHeaderCard({
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference * (1 - progressRatio);
 
-  const activeDaysCount = weekSlots.filter((slot) =>
-    activeDates.has(slot.dateStr)
-  ).length;
+  const paceSummary = React.useMemo(
+    () =>
+      computeWeeklyPaceAndRestDays({
+        activeDates,
+        weeklyTarget: settings.weeklyPaceTarget,
+      }),
+    [activeDates, settings.weeklyPaceTarget]
+  );
 
   const sliderPercent = Math.round(((dailyGoalMinutes - 5) / 40) * 100);
 
@@ -103,28 +115,57 @@ export function DailyGoalHeaderCard({
 
           {/* 7-Day Momentum Strip */}
           <div className="flex flex-col gap-2 pt-1">
-            <div className="flex items-center justify-between text-xs">
-              <span className="font-medium text-muted-foreground">
-                Tjedni ritam
-              </span>
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="flex items-center gap-2">
+                <span className="font-medium text-muted-foreground">
+                  Ritam učenja
+                </span>
+                <span
+                  title="Svakih 5 aktivnih dana zaredom donosi 1 štit «Dan odmora» (maks. 2) koji automatski čuva niz."
+                  className={cn(
+                    "inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium",
+                    paceSummary.bankedRestDays > 0
+                      ? "border-sky-500/30 bg-sky-500/12 text-sky-700 dark:border-sky-400/30 dark:bg-sky-400/12 dark:text-sky-300"
+                      : "border-black/[0.07] bg-black/[0.03] text-muted-foreground dark:border-white/[0.08] dark:bg-white/[0.04]"
+                  )}
+                >
+                  <Shield aria-hidden="true" className="size-3" />
+                  <span>
+                    {paceSummary.bankedRestDays > 0
+                      ? `${paceSummary.bankedRestDays} ${
+                          paceSummary.bankedRestDays === 1
+                            ? "dan odmora"
+                            : "dana odmora"
+                        }`
+                      : `Još ${paceSummary.daysUntilNextRestShield} d. do štita`}
+                  </span>
+                </span>
+              </div>
               <span className="font-semibold text-foreground tabular-nums">
-                {activeDaysCount} / 7 aktivnih dana
+                {paceSummary.activeDaysThisWeek} / {paceSummary.weeklyTarget} dana ovaj tjedan
               </span>
             </div>
             <div className="grid grid-cols-7 gap-1.5 sm:max-w-sm">
               {weekSlots.map((slot) => {
                 const isDone = activeDates.has(slot.dateStr);
+                const isRestDay = !isDone && paceSummary.restDates.has(slot.dateStr);
                 return (
                   <div
                     key={slot.dateStr}
-                    title={`${slot.shortLabel} (${slot.dateStr})`}
+                    title={
+                      isRestDay
+                        ? `${slot.shortLabel} (${slot.dateStr}) · Dan odmora`
+                        : `${slot.shortLabel} (${slot.dateStr})`
+                    }
                     className={cn(
                       "flex flex-col items-center justify-center gap-1 rounded-2xl border py-1.5 text-[11px] font-medium transition-colors",
                       isDone
                         ? "border-emerald-500/30 bg-emerald-500/15 text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-400/15 dark:text-emerald-200"
-                        : slot.isToday
-                          ? "border-primary/40 bg-primary/8 text-primary"
-                          : "border-black/[0.05] bg-black/[0.02] text-muted-foreground dark:border-white/[0.06] dark:bg-white/[0.03]"
+                        : isRestDay
+                          ? "border-sky-500/30 bg-sky-500/12 text-sky-800 dark:border-sky-400/30 dark:bg-sky-400/12 dark:text-sky-200"
+                          : slot.isToday
+                            ? "border-primary/40 bg-primary/8 text-primary"
+                            : "border-black/[0.05] bg-black/[0.02] text-muted-foreground dark:border-white/[0.06] dark:bg-white/[0.03]"
                     )}
                   >
                     <span>{slot.shortLabel}</span>
@@ -133,12 +174,19 @@ export function DailyGoalHeaderCard({
                         "flex size-4 items-center justify-center rounded-full",
                         isDone
                           ? "bg-emerald-600 text-white dark:bg-emerald-400 dark:text-[#0B1210]"
-                          : slot.isToday
-                            ? "animate-pulse bg-primary/25 ring-2 ring-primary/30"
-                            : "bg-black/[0.08] dark:bg-white/[0.1]"
+                          : isRestDay
+                            ? "bg-sky-600/85 text-white dark:bg-sky-400 dark:text-[#0B1210]"
+                            : slot.isToday
+                              ? "animate-pulse bg-primary/25 ring-2 ring-primary/30"
+                              : "bg-black/[0.08] dark:bg-white/[0.1]"
                       )}
                     >
-                      {isDone && <Check aria-hidden="true" className="size-2.5" strokeWidth={3} />}
+                      {isDone && (
+                        <Check aria-hidden="true" className="size-2.5" strokeWidth={3} />
+                      )}
+                      {isRestDay && (
+                        <Shield aria-hidden="true" className="size-2.5" strokeWidth={2.5} />
+                      )}
                     </span>
                   </div>
                 );
@@ -281,6 +329,46 @@ export function DailyGoalHeaderCard({
                 <span>Ležerno 10 min</span>
                 <span>Standardno 20 min</span>
                 <span>Intenzivno 30+ min</span>
+              </div>
+
+              <div className="mt-2 flex flex-col gap-2 border-t border-black/[0.06] pt-3 dark:border-white/[0.08]">
+                <div className="flex items-center justify-between gap-2 text-xs">
+                  <span className="font-semibold text-foreground">
+                    Ritam učenja (tjedni cilj)
+                  </span>
+                  <span className="text-[11px] text-muted-foreground">
+                    {WEEKLY_PACE_META[settings.weeklyPaceTarget].badge}
+                  </span>
+                </div>
+                <div
+                  role="group"
+                  aria-label="Odaberi tjedni ritam učenja"
+                  className="grid grid-cols-3 gap-1.5"
+                >
+                  {WEEKLY_PACE_OPTIONS.map((days) => {
+                    const active = settings.weeklyPaceTarget === days;
+                    return (
+                      <button
+                        key={days}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => {
+                          const target = days as WeeklyPaceTarget;
+                          writeLocalWeeklyPace(target);
+                          updateSetting("weeklyPaceTarget", target);
+                        }}
+                        className={cn(
+                          "min-h-10 rounded-xl border px-2 py-1.5 text-xs font-medium transition-colors",
+                          active
+                            ? "border-primary/50 bg-primary/12 font-semibold text-primary"
+                            : "border-black/[0.08] bg-white/70 text-muted-foreground hover:text-foreground dark:border-white/[0.08] dark:bg-white/[0.04]"
+                        )}
+                      >
+                        {WEEKLY_PACE_META[days].shortLabel}
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             </div>
           </motion.div>

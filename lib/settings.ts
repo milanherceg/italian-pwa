@@ -2,6 +2,7 @@ import * as z from "zod";
 import { CEFR_LEVELS } from "@/lib/types";
 
 export const DAILY_GOAL_OPTIONS = [10, 15, 20, 30, 45, 60] as const;
+export const WEEKLY_PACE_OPTIONS = [4, 5, 7] as const;
 export const FSRS_RETENTION_OPTIONS = [0.85, 0.9, 0.92, 0.95] as const;
 export const DAILY_NEW_LIMIT_OPTIONS = [10, 20, 30, 999] as const;
 export const DAILY_REVIEW_LIMIT_OPTIONS = [50, 100, 200, 999] as const;
@@ -12,6 +13,7 @@ export const AppSettingsSchema = z.object({
   activeCefrLevel: z.enum(CEFR_LEVELS).default("A2"),
   passedLevels: z.array(z.enum(CEFR_LEVELS)).default([]),
   dailyGoalMinutes: z.number().int().min(5).max(180).default(20),
+  weeklyPaceTarget: z.union([z.literal(4), z.literal(5), z.literal(7)]).default(5),
   defaultDrillMode: z.enum(["tap", "type"]).default("tap"),
   accentGrading: z.enum(["tolerant", "strict"]).default("tolerant"),
 

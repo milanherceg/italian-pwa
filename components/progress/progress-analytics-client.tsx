@@ -1,13 +1,17 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import {
   AlertCircle,
+  ArrowRight,
   BookOpen,
   CheckCircle2,
   Clock,
   Flame,
+  Stamp,
 } from "lucide-react";
+import { useSettings } from "@/components/providers/SettingsProvider";
 import { ActivityHeatmap } from "@/components/progress/ActivityHeatmap";
 import { CefrChaptersAndBadgesCard } from "@/components/progress/CefrChaptersAndBadgesCard";
 import { GrammarMatrixCard } from "@/components/progress/grammar-matrix-card";
@@ -27,6 +31,7 @@ import {
 } from "@/lib/cache/tab-cache";
 import { computeEarnedBadges } from "@/lib/curriculum/story-journey";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import { computeWeeklyPaceAndRestDays } from "@/lib/progress/pace";
 import {
   computeSkillBreakdown,
   readSkillActivityLog,
@@ -110,6 +115,7 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
 
 export function ProgressAnalyticsClient() {
   const { t, locale } = useTranslation();
+  const { settings } = useSettings();
   const supabaseReady = isSupabaseConfigured();
   const [state, setState] = React.useState<FetchState>(() => {
     const cached = getTabCache<{ rows: AnalyticsRows; fetchedAt: number }>(
@@ -245,6 +251,35 @@ export function ProgressAnalyticsClient() {
     );
   }, [state.rows]);
 
+  const paceSummary = React.useMemo(() => {
+    if (!state.rows) return null;
+    const activeDates = new Set<string>();
+    for (const row of state.rows.dailyActivity) {
+      if (
+        row.minutes_studied > 0 ||
+        row.lessons_completed > 0 ||
+        row.reviews_completed > 0 ||
+        row.words_read > 0
+      ) {
+        activeDates.add(row.activity_date);
+      }
+    }
+    return computeWeeklyPaceAndRestDays({
+      activeDates,
+      weeklyTarget: settings.weeklyPaceTarget,
+    });
+  }, [state.rows, settings.weeklyPaceTarget]);
+
+  const effectiveCurrentStreak = paceSummary
+    ? paceSummary.streakDays
+    : (analytics?.streak.currentStreak ?? 0);
+  const effectiveLongestStreak = paceSummary
+    ? Math.max(
+        analytics?.streak.longestStreak ?? 0,
+        paceSummary.longestStreakDays
+      )
+    : (analytics?.streak.longestStreak ?? 0);
+
   const lessonsPercent =
     analytics && analytics.totalLessonsCount > 0
       ? Math.round(
@@ -254,16 +289,28 @@ export function ProgressAnalyticsClient() {
 
   return (
     <div className="flex flex-col gap-5">
-      <header className="flex flex-col gap-1 border-b border-border/60 pb-5">
-        <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-          {t.progress.eyebrow}
-        </span>
-        <h1 className="font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-[2.125rem] sm:leading-[1.15]">
-          {t.progress.title}
-        </h1>
-        <p className="max-w-2xl text-sm text-muted-foreground">
-          {t.progress.description}
-        </p>
+      <header className="flex flex-col gap-3 border-b border-border/60 pb-5 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-1">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+            {t.progress.eyebrow}
+          </span>
+          <h1 className="font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-[2.125rem] sm:leading-[1.15]">
+            {t.progress.title}
+          </h1>
+          <p className="max-w-2xl text-sm text-muted-foreground">
+            {t.progress.description}
+          </p>
+        </div>
+
+        <Link
+          href="/passport"
+          prefetch={false}
+          className="inline-flex min-h-10 shrink-0 items-center gap-2 self-start rounded-full border border-amber-500/30 bg-amber-500/10 px-4 text-xs font-semibold text-amber-800 transition-colors hover:bg-amber-500/15 dark:text-amber-300 sm:self-auto"
+        >
+          <Stamp aria-hidden="true" className="size-3.5" />
+          <span>Parla Putovnica</span>
+          <ArrowRight aria-hidden="true" className="size-3.5" />
+        </Link>
       </header>
 
       {state.error && (
@@ -295,17 +342,17 @@ export function ProgressAnalyticsClient() {
                 />
               </div>
               <div className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground sm:text-4xl">
-                {analytics.streak.currentStreak.toLocaleString(locale)}{" "}
+                {effectiveCurrentStreak.toLocaleString(locale)}{" "}
                 <span className="font-sans text-sm font-medium text-muted-foreground">
-                  {analytics.streak.currentStreak === 1
+                  {effectiveCurrentStreak === 1
                     ? t.progress.daySingular
                     : t.progress.dayPlural}
                 </span>
               </div>
               <span className="text-xs text-muted-foreground tabular-nums">
                 {t.progress.longestStreakLabel}:{" "}
-                {analytics.streak.longestStreak.toLocaleString(locale)}{" "}
-                {analytics.streak.longestStreak === 1
+                {effectiveLongestStreak.toLocaleString(locale)}{" "}
+                {effectiveLongestStreak === 1
                   ? t.progress.daySingular
                   : t.progress.dayPlural}
               </span>
@@ -376,8 +423,9 @@ export function ProgressAnalyticsClient() {
           {/* 12-Week Activity Heatmap */}
           <ActivityHeatmap
             heatmap12={analytics.heatmap12}
-            longestStreak={analytics.streak.longestStreak}
+            longestStreak={effectiveLongestStreak}
             totalMinutes={analytics.streak.totalMinutes}
+            restDates={paceSummary?.restDates}
           />
 
           {/* Skill Breakdown + Vocabulary Growth Curve */}

@@ -47,6 +47,12 @@ import { usePwaInstall } from "@/lib/hooks/usePwaInstall";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { isLevelUnlocked, type LevelCountsMap } from "@/lib/progression";
 import {
+  WEEKLY_PACE_META,
+  WEEKLY_PACE_OPTIONS,
+  writeLocalWeeklyPace,
+  type WeeklyPaceTarget,
+} from "@/lib/progress/pace";
+import {
   DAILY_GOAL_OPTIONS,
   DAILY_NEW_LIMIT_OPTIONS,
   DAILY_REVIEW_LIMIT_OPTIONS,
@@ -57,9 +63,8 @@ import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 import {
   clearTtsSessionCache,
-  speakItalian,
-  type TtsPlaybackRate,
 } from "@/lib/audio/italian-tts";
+import { ItalianVoicePickerCard } from "@/components/settings/ItalianVoicePickerCard";
 import { OfflineManagerCard } from "@/components/settings/OfflineManagerCard";
 import { CEFR_LEVELS } from "@/lib/types";
 import {
@@ -227,7 +232,6 @@ export function SettingsClient({
     }
   };
 
-  const [voices, setVoices] = React.useState<SpeechSynthesisVoice[]>([]);
   const [neuralTtsStatus, setNeuralTtsStatus] = React.useState<{
     checked: boolean;
     configured: boolean;
@@ -336,33 +340,6 @@ export function SettingsClient({
     if (pwaInstall.isIos) {
       setIosSheetOpen(true);
     }
-  };
-
-  React.useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-      return;
-    }
-
-    const loadVoices = () => {
-      const list = window.speechSynthesis
-        .getVoices()
-        .filter((v) =>
-          v.lang.toLowerCase().replace("_", "-").startsWith("it")
-        );
-      setVoices(list);
-    };
-
-    loadVoices();
-    window.speechSynthesis.addEventListener?.("voiceschanged", loadVoices);
-    return () => {
-      window.speechSynthesis.removeEventListener?.("voiceschanged", loadVoices);
-    };
-  }, []);
-
-  const handleTestAudio = () => {
-    speakItalian("Buongiorno! Oggi impariamo l'italiano.", {
-      rate: settings.defaultPlaybackSpeed as TtsPlaybackRate,
-    });
   };
 
   const handleExportBackup = async () => {
@@ -525,6 +502,20 @@ export function SettingsClient({
                   onChange={(v) => updateSetting("dailyGoalMinutes", v)}
                 />
                 <SegmentedRow
+                  label="Ritam učenja (tjedni cilj)"
+                  description="Odaberi koliko dana tjedno želiš učiti. Svakih 5 aktivnih dana zaredom donosi 1 štit «Dan odmora» (maks. 2) koji automatski čuva tvoj niz."
+                  value={settings.weeklyPaceTarget}
+                  options={WEEKLY_PACE_OPTIONS.map((days) => ({
+                    value: days,
+                    label: WEEKLY_PACE_META[days].label,
+                  }))}
+                  onChange={(v) => {
+                    const target = v as WeeklyPaceTarget;
+                    writeLocalWeeklyPace(target);
+                    updateSetting("weeklyPaceTarget", target);
+                  }}
+                />
+                <SegmentedRow
                   label={t.settings.drillModeLabel}
                   description={t.settings.drillModeDescription}
                   value={settings.defaultDrillMode}
@@ -634,43 +625,7 @@ export function SettingsClient({
                   onChange={(v) => updateSetting("defaultPlaybackSpeed", v)}
                 />
 
-                <div className="flex flex-col gap-2">
-                  <label
-                    htmlFor="voice-select"
-                    className="text-sm font-medium text-foreground"
-                  >
-                    {t.settings.voiceLabel}
-                  </label>
-                  <div className="flex flex-col gap-2 sm:flex-row">
-                    <select
-                      id="voice-select"
-                      value={settings.preferredVoiceURI ?? ""}
-                      onChange={(e) =>
-                        updateSetting(
-                          "preferredVoiceURI",
-                          e.target.value || null
-                        )
-                      }
-                      className="min-h-11 flex-1 rounded-xl border border-input bg-background px-3 text-base text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:text-sm"
-                    >
-                      <option value="">{t.settings.voiceDefault}</option>
-                      {voices.map((voice) => (
-                        <option key={voice.voiceURI} value={voice.voiceURI}>
-                          {voice.name} ({voice.lang})
-                        </option>
-                      ))}
-                    </select>
-                    <Button
-                      type="button"
-                      variant="outline"
-                      onClick={handleTestAudio}
-                      className="shrink-0"
-                    >
-                      <Volume2 aria-hidden="true" />
-                      <span>{t.settings.testVoice}</span>
-                    </Button>
-                  </div>
-                </div>
+                <ItalianVoicePickerCard />
 
                 <SegmentedRow
                   label={t.settings.translationModeLabel}

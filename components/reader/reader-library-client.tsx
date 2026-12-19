@@ -4,9 +4,11 @@ import * as React from "react";
 import Link from "next/link";
 import {
   AlertCircle,
+  ArrowRight,
   BookOpen,
   CheckCircle2,
   Clock,
+  Hand,
   PlayCircle,
   Plus,
   Sparkles,
@@ -420,40 +422,54 @@ export function ReaderLibraryClient() {
 
   return (
     <div className="flex flex-col gap-5">
-      {/* Top Segmented Switcher: Classic Stories vs Situational Dialogues */}
-      <div
-        role="tablist"
-        aria-label="Vrsta sadržaja u čitaču"
-        className="inline-flex w-full rounded-2xl border border-border/80 bg-card/90 p-1 sm:w-fit"
-      >
-        <button
-          type="button"
-          role="tab"
-          aria-selected={readerTab === "stories"}
-          onClick={() => setReaderTab("stories")}
-          className={cn(
-            "flex-1 rounded-xl px-4 py-2 text-xs font-semibold transition-all sm:flex-initial",
-            readerTab === "stories"
-              ? "bg-primary text-primary-foreground shadow-xs"
-              : "text-muted-foreground hover:text-foreground"
-          )}
+      {/* Top Segmented Switcher: Classic Stories vs Situational Dialogues + Culture Link */}
+      <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+        <div
+          role="tablist"
+          aria-label="Vrsta sadržaja u čitaču"
+          className="inline-flex w-full rounded-2xl border border-border/80 bg-card/90 p-1 sm:w-fit"
         >
-          Klasične priče
-        </button>
-        <button
-          type="button"
-          role="tab"
-          aria-selected={readerTab === "dialogues"}
-          onClick={() => setReaderTab("dialogues")}
-          className={cn(
-            "flex-1 rounded-xl px-4 py-2 text-xs font-semibold transition-all sm:flex-initial",
-            readerTab === "dialogues"
-              ? "bg-primary text-primary-foreground shadow-xs"
-              : "text-muted-foreground hover:text-foreground"
-          )}
+          <button
+            type="button"
+            role="tab"
+            aria-selected={readerTab === "stories"}
+            onClick={() => setReaderTab("stories")}
+            className={cn(
+              "flex-1 rounded-xl px-4 py-2 text-xs font-semibold transition-all sm:flex-initial",
+              readerTab === "stories"
+                ? "bg-primary text-primary-foreground shadow-xs"
+                : "text-muted-foreground hover:text-foreground"
+            )}
+          >
+            Klasične priče
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={readerTab === "dialogues"}
+            onClick={() => setReaderTab("dialogues")}
+            className={cn(
+              "flex-1 rounded-xl px-4 py-2 text-xs font-semibold transition-all sm:flex-initial",
+              readerTab === "dialogues"
+                ? "bg-primary text-primary-foreground shadow-xs"
+                : "text-muted-foreground hover:text-foreground"
+            )}
+          >
+            Situacijski dijalozi
+          </button>
+        </div>
+
+        <Link
+          href="/culture"
+          prefetch={false}
+          className="inline-flex min-h-10 items-center justify-between gap-2 rounded-2xl border border-amber-500/25 bg-amber-500/[0.08] px-3.5 text-xs font-semibold text-amber-900 transition-colors hover:bg-amber-500/15 dark:text-amber-200 sm:justify-center"
         >
-          Situacijski dijalozi
-        </button>
+          <span className="inline-flex items-center gap-1.5">
+            <Hand aria-hidden="true" className="size-3.5 text-amber-600 dark:text-amber-400" />
+            <span>Geste i nepisana pravila</span>
+          </span>
+          <ArrowRight aria-hidden="true" className="size-3.5" />
+        </Link>
       </div>
 
       {readerTab === "dialogues" ? (

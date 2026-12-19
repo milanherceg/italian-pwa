@@ -11,6 +11,7 @@ import {
   Dumbbell,
   Layers,
   MessageCircle,
+  Mic,
   ShieldAlert,
   Sparkles,
 } from "lucide-react";
@@ -66,7 +67,7 @@ export function DailyActionsSlider({
     if (!el) return;
     const cardWidth = el.firstElementChild?.getBoundingClientRect().width ?? 280;
     const idx = Math.round(el.scrollLeft / (cardWidth + 14));
-    setActiveIndex(Math.max(0, Math.min(3, idx)));
+    setActiveIndex(Math.max(0, Math.min(4, idx)));
   }, []);
 
   const scrollByCard = (direction: -1 | 1) => {
@@ -258,7 +259,39 @@ export function DailyActionsSlider({
           </Link>
         </TactilePress>
 
-        {/* 4. Ispit razine / Izazov */}
+        {/* 4. Glasovne misije */}
+        <TactilePress className="w-[78%] shrink-0 snap-start sm:w-[270px] lg:w-[calc(25%-11px)]">
+          <Link
+            href="/review/missions"
+            prefetch={false}
+            className="flex h-full flex-col justify-between gap-4 rounded-3xl border border-primary/25 bg-gradient-to-br from-white/95 via-white/95 to-primary/[0.06] p-4.5 shadow-sm transition-colors hover:border-primary/45 dark:border-primary/25 dark:from-[#121D19]/95 dark:via-[#121D19]/95 dark:to-primary/[0.1]"
+          >
+            <div className="flex items-start justify-between gap-2">
+              <span className="flex size-10 items-center justify-center rounded-2xl bg-primary/14 text-primary">
+                <Mic aria-hidden="true" className="size-5" />
+              </span>
+              <span className="rounded-full bg-primary/12 px-2.5 py-0.5 text-[11px] font-semibold text-primary">
+                A1–B2 · +60 XP
+              </span>
+            </div>
+
+            <div className="space-y-1">
+              <h3 className="text-base font-semibold text-foreground">
+                Glasovne misije
+              </h3>
+              <p className="text-xs leading-relaxed text-muted-foreground">
+                Snađi se u situaciji: naruči espresso, riješi let ili razgovaraj u ljekarni.
+              </p>
+            </div>
+
+            <div className="flex items-center justify-between pt-2 text-xs font-semibold text-primary">
+              <span>Pokreni misiju</span>
+              <ArrowRight aria-hidden="true" className="size-3.5" />
+            </div>
+          </Link>
+        </TactilePress>
+
+        {/* 5. Ispit razine / Izazov */}
         <TactilePress className="w-[78%] shrink-0 snap-start sm:w-[270px] lg:w-[calc(25%-11px)]">
           <Link
             href={`/exam/${activeLevel}`}
@@ -300,7 +333,7 @@ export function DailyActionsSlider({
 
       {/* Slide indicator dots */}
       <div className="flex items-center justify-center gap-1.5 lg:hidden">
-        {[0, 1, 2, 3].map((idx) => (
+        {[0, 1, 2, 3, 4].map((idx) => (
           <button
             key={idx}
             type="button"

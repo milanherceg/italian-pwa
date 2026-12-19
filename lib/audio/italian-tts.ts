@@ -9,6 +9,8 @@ export interface SpeakItalianOptions {
   pauseMs?: number;
   /** Whether to try /api/tts MP3 cache before falling back to Web Speech (default: true). */
   useApiCache?: boolean;
+  /** Optional explicit Web Speech voiceURI override (e.g. for testing voices in /settings). */
+  voiceURI?: string | null;
   onStart?: () => void;
   onEnd?: () => void;
   onError?: () => void;
@@ -294,6 +296,31 @@ export function isItalianTtsSupported(): boolean {
   );
 }
 
+export const PREFERRED_ITALIAN_VOICE_KEY = "preferredItalianVoiceURI";
+
+export function getPreferredItalianVoiceURI(): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(PREFERRED_ITALIAN_VOICE_KEY);
+    return raw && raw.trim().length > 0 ? raw : null;
+  } catch {
+    return null;
+  }
+}
+
+export function setPreferredItalianVoiceURI(voiceURI: string | null): void {
+  if (typeof window === "undefined") return;
+  try {
+    if (voiceURI && voiceURI.trim().length > 0) {
+      window.localStorage.setItem(PREFERRED_ITALIAN_VOICE_KEY, voiceURI);
+    } else {
+      window.localStorage.removeItem(PREFERRED_ITALIAN_VOICE_KEY);
+    }
+  } catch {
+    // Ignore storage errors
+  }
+}
+
 function scoreItalianVoice(voice: SpeechSynthesisVoice): number {
   const lang = voice.lang.toLowerCase().replace("_", "-");
   if (!lang.startsWith("it")) return -1;
@@ -311,6 +338,60 @@ function scoreItalianVoice(voice: SpeechSynthesisVoice): number {
   if (/compact|espeak/.test(name)) score -= 25;
 
   return score;
+}
+
+/**
+ * Returns deduplicated Italian (`it-IT` / `it`) Web Speech voices on this device,
+ * sorted by quality (Enhanced/Premium/Google/Alice/Federica/Luca/Elsa/Diego first).
+ */
+export function getAvailableItalianVoices(): SpeechSynthesisVoice[] {
+  if (!isSpeechSynthesisSupported()) return [];
+  const raw = window.speechSynthesis.getVoices();
+  const seen = new Set<string>();
+  const italian: SpeechSynthesisVoice[] = [];
+
+  for (const voice of raw) {
+    const lang = voice.lang.toLowerCase().replace("_", "-");
+    if (!lang.startsWith("it")) continue;
+    const dedupeKey = `${voice.voiceURI}::${voice.name}::${lang}`;
+    if (seen.has(dedupeKey)) continue;
+    seen.add(dedupeKey);
+    italian.push(voice);
+  }
+
+  italian.sort((a, b) => {
+    const diff = scoreItalianVoice(b) - scoreItalianVoice(a);
+    if (diff !== 0) return diff;
+    return a.name.localeCompare(b.name);
+  });
+
+  return italian;
+}
+
+/**
+ * Subscribes to async `voiceschanged` updates (needed on Safari/Chrome).
+ * Invokes `callback` immediately with current voices and again whenever voices load.
+ */
+export function subscribeItalianVoices(
+  callback: (voices: SpeechSynthesisVoice[]) => void
+): () => void {
+  if (typeof window === "undefined" || !isSpeechSynthesisSupported()) {
+    return () => {};
+  }
+
+  const emit = () => {
+    callback(getAvailableItalianVoices());
+  };
+
+  emit();
+  window.speechSynthesis.addEventListener?.("voiceschanged", emit);
+  // Safari sometimes populates voices slightly after mount without firing voiceschanged
+  const fallbackTimer = window.setTimeout(emit, 350);
+
+  return () => {
+    window.speechSynthesis.removeEventListener?.("voiceschanged", emit);
+    window.clearTimeout(fallbackTimer);
+  };
 }
 
 export function selectBestItalianVoice(
@@ -335,9 +416,14 @@ export function getBestItalianVoice(
 ): SpeechSynthesisVoice | null {
   if (!isSpeechSynthesisSupported()) return null;
   const voices = window.speechSynthesis.getVoices();
+  const targetURI =
+    preferredVoiceURI !== undefined
+      ? preferredVoiceURI
+      : (getPreferredItalianVoiceURI() ?? readLocalSettings().preferredVoiceURI);
+
   if (voices.length > 0) {
-    if (preferredVoiceURI) {
-      const exact = voices.find((v) => v.voiceURI === preferredVoiceURI);
+    if (targetURI) {
+      const exact = voices.find((v) => v.voiceURI === targetURI);
       if (exact) return exact;
     }
     cachedBestVoice = selectBestItalianVoice(voices);
@@ -737,7 +823,10 @@ export function speakItalianSequence(
   const playbackId = ++activePlaybackId;
   const localSettings = readLocalSettings();
   const rate = options.rate ?? localSettings.defaultPlaybackSpeed ?? DEFAULT_PLAYBACK_RATE;
-  const preferredVoiceURI = localSettings.preferredVoiceURI;
+  const preferredVoiceURI =
+    options.voiceURI !== undefined
+      ? options.voiceURI
+      : (getPreferredItalianVoiceURI() ?? localSettings.preferredVoiceURI);
   const useApiCache = options.useApiCache ?? true;
 
   return new Promise<void>((resolve) => {

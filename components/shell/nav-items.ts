@@ -15,7 +15,8 @@ import {
   setTabCache,
   subscribeTabCache,
 } from "@/lib/cache/tab-cache";
-import { getLocalDateString } from "@/lib/date";
+import { computeWeeklyPaceAndRestDays } from "@/lib/progress/pace";
+import { readLocalSettings } from "@/lib/settings";
 import type { Translations } from "@/lib/i18n/types";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
@@ -61,27 +62,6 @@ const DEFAULT_METRICS: UserStatusMetrics = {
   totalXp: 0,
   username: null,
 };
-
-function computeStreakFromDates(activeDates: Set<string>, now: Date): number {
-  let streak = 0;
-  const cursor = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
-  const todayStr = getLocalDateString(cursor);
-
-  // If today has no activity yet, start checking from yesterday so an active streak isn't lost mid-day.
-  if (!activeDates.has(todayStr)) {
-    cursor.setDate(cursor.getDate() - 1);
-  }
-
-  while (true) {
-    const dateStr = getLocalDateString(cursor);
-    if (!activeDates.has(dateStr)) break;
-    streak += 1;
-    cursor.setDate(cursor.getDate() - 1);
-    if (streak > 3650) break;
-  }
-
-  return streak;
-}
 
 // Shared module-level store so TopStatusBar, DesktopSidebar, and BottomNav
 // share one single Supabase fetch & in-flight promise instead of 3x duplicates.
@@ -152,7 +132,12 @@ async function fetchSharedMetrics(force = false): Promise<void> {
           row.minutes_studied * 2;
       }
 
-      const streakDays = computeStreakFromDates(activeDates, now);
+      const localPaceTarget = readLocalSettings().weeklyPaceTarget;
+      const streakDays = computeWeeklyPaceAndRestDays({
+        activeDates,
+        weeklyTarget: localPaceTarget,
+        now,
+      }).streakDays;
       const email = sessionRes.data.session?.user?.email ?? null;
       const username = extractPinUsername(email);
 

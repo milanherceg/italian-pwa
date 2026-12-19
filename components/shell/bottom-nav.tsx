@@ -18,7 +18,8 @@ function isFocusedStudyRoute(pathname: string): boolean {
     pathname.startsWith("/review/session") ||
     pathname.startsWith("/review/verbs") ||
     pathname === "/login" ||
-    /^\/reader\/[^/]+/.test(pathname)
+    /^\/reader\/[^/]+/.test(pathname) ||
+    /^\/review\/missions\/[^/]+/.test(pathname)
   );
 }
 

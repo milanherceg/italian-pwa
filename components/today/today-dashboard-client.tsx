@@ -6,6 +6,7 @@ import {
   AlertCircle,
   ArrowRight,
   BookCheck,
+  Coffee,
   Compass,
   Search,
 } from "lucide-react";
@@ -483,6 +484,38 @@ export function TodayDashboardClient({
           activeDates={state.activeDates}
           username={state.username}
         />
+      </StaggerItem>
+
+      {/* 1b. Espresso runda — 90-second quick sprint CTA */}
+      <StaggerItem>
+        <TactilePress>
+          <Link
+            href="/review/espresso"
+            prefetch={true}
+            className="group flex min-h-14 items-center justify-between gap-3 rounded-2xl border border-amber-500/25 bg-gradient-to-r from-amber-500/12 via-amber-500/6 to-transparent px-4 py-3 shadow-xs transition-colors hover:border-amber-500/45 dark:border-amber-400/25 dark:from-amber-400/12 dark:via-amber-400/5"
+          >
+            <div className="flex min-w-0 items-center gap-3">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/18 text-amber-700 dark:bg-amber-400/18 dark:text-amber-300">
+                <Coffee aria-hidden="true" className="size-5" />
+              </span>
+              <div className="min-w-0">
+                <p className="flex flex-wrap items-center gap-1.5 text-sm font-semibold text-foreground">
+                  <span>Espresso runda · 90 s</span>
+                  <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold text-amber-800 dark:text-amber-200">
+                    +25 XP
+                  </span>
+                </p>
+                <p className="truncate text-xs text-muted-foreground">
+                  Nemaš vremena? Odradi brzi sprint i sačuvaj ritam
+                </p>
+              </div>
+            </div>
+            <ArrowRight
+              aria-hidden="true"
+              className="size-4 shrink-0 text-amber-700 transition-transform group-hover:translate-x-0.5 dark:text-amber-300"
+            />
+          </Link>
+        </TactilePress>
       </StaggerItem>
 
       {/* 2. Hero Card — Nastavi svoju priču */}

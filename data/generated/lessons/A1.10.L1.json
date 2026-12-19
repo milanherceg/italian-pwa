@@ -4,71 +4,72 @@
     "moduleId": "A1.10",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Reflexive Verbs & Daily Routine",
-    "objective": "Learn how to conjugate and use basic reflexive verbs in the present tense to describe daily morning routines.",
+    "title": "Gramatika: Osnovni povratni glagoli i vremenski izrazi",
+    "objective": "Naučiti koristiti osnovne povratne glagole u prezentu te opisivati vremenske prilike na talijanskom jeziku.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "reflexive_present",
       "weather_expressions",
       "home_prepositions"
     ],
-    "register": "neutral"
+    "register": "informal"
   },
   "grammarNote": {
-    "headline": "Present Tense of Reflexive Verbs",
-    "conciseRule": "Reflexive verbs are used when the subject performs an action on themselves. They require a reflexive pronoun (mi, ti, si, ci, vi, si) placed directly before the conjugated verb, and regular -are verbs drop their ending to add standard present endings.",
-    "patternFormula": "Subject Pronoun + Reflexive Pronoun (mi/ti/si/ci/vi/si) + Conjugated Verb (-o, -i, -a, -iamo, -ate, -ano)",
+    "headline": "Povratni glagoli i izražavanje vremena u talijanskom jeziku",
+    "conciseRule": "Talijanski povratni glagoli (verbi riflessivi) u infinitivu završavaju na '-si' (npr. alzarsi). Kod konjugacije povratnu zamjenicu (mi, ti, si, ci vi, si) stavljamo ispred glagola, slično kao u hrvatskome jeziku (se buđenje -> se budim / mi svegliamo). Za razliku od hrvatskoga, u talijanskom ne koristimo uvijek povratnu zamjenicu 'se' u svim licima, već se ona mijenja ovisno o subjektu (mi, ti, si...). S druge strane, vremenske prilike izražavamo bezličnim izrazima poput 'fa caldo' (vruće je) ili 'piove' (pada kiša).",
+    "patternFormula": "Subjekt + povratna zamjenica (mi/ti/si/ci/vi/si) + glagol u prezentu",
     "patternTable": [
       {
-        "cue": "io",
-        "form": "mi -o",
-        "example": "io mi alzo"
+        "cue": "io (ja)",
+        "form": "mi + -o (alzarsi -> mi alzo)",
+        "example": "Io mi alzo presto."
       },
       {
-        "cue": "tu",
-        "form": "ti -i",
-        "example": "tu ti alzi"
+        "cue": "tu (ti)",
+        "form": "ti + -i (alzarsi -> ti alzi)",
+        "example": "Tu ti alzi tardi."
       },
       {
-        "cue": "lui / lei / Lei",
-        "form": "si -a",
-        "example": "lui si alza"
+        "cue": "lui / lei (on / ona)",
+        "form": "si + -a / -e (alzarsi -> si alza)",
+        "example": "Maria si sveglia."
       },
       {
-        "cue": "noi",
-        "form": "ci -iamo",
-        "example": "noi ci alziamo"
+        "cue": "noi (mi)",
+        "form": "ci + -iamo (alzarsi -> ci alziamo)",
+        "example": "Noi ci svegliamo presto."
       },
       {
-        "cue": "voi",
-        "form": "vi -ate",
-        "example": "voi vi alzate"
+        "cue": "voi (vi)",
+        "form": "vi + -ate / -ete / -ite (alzarsi -> vi alzate)",
+        "example": "Voi vi vestite bene."
       },
       {
-        "cue": "loro",
-        "form": "si -ano",
-        "example": "loro si alzano"
+        "cue": "loro (oni / one)",
+        "form": "si + -ano / -ono (alzarsi -> si alzano)",
+        "example": "Loro si addormentano tardi."
       }
     ],
     "commonTraps": [
-      "Forgetting to include the reflexive pronoun before the verb, treating it like a standard transitive verb.",
-      "Placing the reflexive pronoun after the conjugated verb instead of before it in affirmative sentences."
+      "Zaboravljanje povratne zamjenice ispred glagola (pogrešno je reći 'Io alzo', ispravno je 'Io mi alzo').",
+      "Kriva upotreba pomoćnog glagola u prošlom vremenu (povratni glagoli uvijek koriste 'essere', a ne 'avere').",
+      "Doslovno prevođenje vremenskih izraza s hrvatskoga umjesto korištenja fiksnih talijanskih izraza s 'fare' ili 'essere'."
     ],
     "examples": [
       {
-        "italian": "Tutti i giorni mi alzo alle sette.",
-        "english": "Every day I get up at seven o'clock.",
-        "highlight": "mi alzo"
+        "italian": "Io mi sveglio alle sette del mattino.",
+        "english": "Buđenje mi je u sedam ujutro.",
+        "highlight": "mi sveglio"
       },
       {
-        "italian": "A che ora ti svegli la mattina?",
-        "english": "What time do you wake up in the morning?",
-        "highlight": "ti svegli"
+        "italian": "Oggi fa molto freddo e piove.",
+        "english": "Danas je jako hladno i pada kiša.",
+        "highlight": "fa molto freddo"
       },
       {
-        "italian": "Noi ci vestiamo prima di fare colazione.",
-        "english": "We get dressed before having breakfast.",
-        "highlight": "ci vestiamo"
+        "italian": "Prima mi lavo e poi mi vesto.",
+        "english": "Prvo se umijem, a onda se odjenem.",
+        "highlight": "mi lavo"
       }
     ]
   },
@@ -76,164 +77,149 @@
     {
       "lemma": "alzarsi",
       "italian": "alzarsi",
-      "english": "to get up",
+      "english": "ustati se",
       "partOfSpeech": "reflexive verb",
-      "usageNote": "Regular -are reflexive verb modeling the standard pattern.",
-      "exampleItalian": "Mi alzo presto la mattina.",
-      "exampleEnglish": "I get up early in the morning."
-    },
-    {
-      "lemma": "svegliarsi",
-      "italian": "svegliarsi",
-      "english": "to wake up",
-      "partOfSpeech": "reflexive verb",
-      "usageNote": "Often used right before alzarsi.",
-      "exampleItalian": "Ti svegli con la sveglia?",
-      "exampleEnglish": "Do you wake up with the alarm clock?"
+      "usageNote": "Povratni glagol prvog konjugacijskog razreda (-are).",
+      "exampleItalian": "Mi alzo presto ogni giorno.",
+      "exampleEnglish": "Ustajem rano svaki dan."
     },
     {
       "lemma": "lavarsi",
       "italian": "lavarsi",
-      "english": "to wash oneself",
+      "english": "umiti se / prati se",
       "partOfSpeech": "reflexive verb",
-      "usageNote": "Can refer to washing hands, face, or taking a quick wash.",
-      "exampleItalian": "Dopo la corsa, vado a lavarmi.",
-      "exampleEnglish": "After the run, I go wash up."
+      "usageNote": "Koristi se za osobnu higijenu.",
+      "exampleItalian": "La mattina mi lavo la faccia.",
+      "exampleEnglish": "Ujutro perem lice."
     },
     {
       "lemma": "vestirsi",
       "italian": "vestirsi",
-      "english": "to get dressed",
+      "english": "odjenuti se",
       "partOfSpeech": "reflexive verb",
-      "usageNote": "Third-conjugation (-ire) reflexive verb with -isc- infix in some forms, but simple present here.",
-      "exampleItalian": "Marta si veste velocemente.",
-      "exampleEnglish": "Marta gets dressed quickly."
+      "usageNote": "Nepravilni povratni glagol treće konjugacije.",
+      "exampleItalian": "Mi vesto velocemente.",
+      "exampleEnglish": "Brzo se odijevam."
     },
     {
       "lemma": "addormentarsi",
       "italian": "addormentarsi",
-      "english": "to fall asleep",
+      "english": "zaspati",
       "partOfSpeech": "reflexive verb",
-      "usageNote": "Antonym of svegliarsi.",
-      "exampleItalian": "La sera mi addormento leggendo.",
-      "exampleEnglish": "In the evening I fall asleep reading."
+      "usageNote": "Označava prijelaz u stanje sna.",
+      "exampleItalian": "Mi addormento tardi la sera.",
+      "exampleEnglish": "Zaspem kasno navečer."
     },
     {
-      "lemma": "la doccia",
-      "italian": "la doccia",
-      "english": "shower",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Used in the phrase 'fare la doccia' (to take a shower).",
-      "exampleItalian": "Faccio una doccia fredda d'estate.",
-      "exampleEnglish": "I take a cold shower in the summer."
+      "lemma": "freddo",
+      "italian": "il freddo",
+      "english": "hladnoća",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se u izrazu 'fa freddo' (hladno je).",
+      "exampleItalian": "Oggi fa un grande freddo.",
+      "exampleEnglish": "Danas je velika hladnoća."
+    },
+    {
+      "lemma": "sole",
+      "italian": "il sole",
+      "english": "sunce",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Dolazi s izrazom 'c'è il sole' (sunčano je).",
+      "exampleItalian": "Fuori c'è il sole.",
+      "exampleEnglish": "Vani je sunčano."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia talking in the kitchen about their morning routines.",
+    "setting": "Marko i Ana razgovaraju ujutro prije odlaska na posao o svom jutarnjoj rutini i vremenu vani.",
     "register": "informal",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Buongiorno Giulia! A che ora ti svegli la mattina?",
-        "english": "Good morning Giulia! What time do you wake up in the morning?",
-        "note": "Ti svegli is the second-person singular reflexive form.",
-        "keyTokens": [
-          {
-            "surface": "ti svegli",
-            "lemma": "svegliarsi",
-            "partOfSpeech": "reflexive verb (2nd sg. present)",
-            "contextualMeaning": "you wake up",
-            "grammarNote": "Reflexive pronoun 'ti' precedes the conjugated verb."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Di solito mi sveglio alle sei e mezza.",
-        "english": "Usually I wake up at half past six.",
-        "note": "Mi sveglio indicates the first person.",
-        "keyTokens": [
-          {
-            "surface": "mi sveglio",
-            "lemma": "svegliarsi",
-            "partOfSpeech": "reflexive verb (1st sg. present)",
-            "contextualMeaning": "I wake up",
-            "grammarNote": "First person singular uses 'mi'."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Accidenti, prestissimo! E poi ti alzi subito?",
-        "english": "Gosh, very early! And then you get up immediately?",
-        "note": "Subito means immediately.",
+        "speaker": "Ana",
+        "italian": "Buongiorno! A che ora ti alzi la mattina?",
+        "english": "Dobro jutro! U koliko sati ustaješ ujutro?",
+        "note": "Pitanje o svakodnevnoj rutini s povratnim glagolom.",
         "keyTokens": [
           {
             "surface": "ti alzi",
             "lemma": "alzarsi",
-            "partOfSpeech": "reflexive verb (2nd sg. present)",
-            "contextualMeaning": "you get up",
-            "grammarNote": "Standard -are verb conjugation with 'ti'."
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "ustaješ",
+            "grammarNote": "Povratni glagol u drugom licu jednine."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Sì, mi alzo, vado in bagno e faccio la doccia.",
-        "english": "Yes, I get up, go to the bathroom, and take a shower.",
-        "note": "Faccio is from fare.",
+        "speaker": "Marko",
+        "italian": "Di solito mi alzo alle sei e mezzo.",
+        "english": "Obično ustajem u pola sedam.",
+        "note": "Odgovor u prvom licu jednine.",
         "keyTokens": [
           {
             "surface": "mi alzo",
             "lemma": "alzarsi",
-            "partOfSpeech": "reflexive verb (1st sg. present)",
-            "contextualMeaning": "I get up",
-            "grammarNote": "Reflexive pronoun 'mi' pairs with 'alzo'."
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "ustajem",
+            "grammarNote": "Prilagodbena zamjenica 'mi' dolazi ispred glagola."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Invece noi ci alziamo molto più tardi.",
-        "english": "Instead, we get up much later.",
-        "note": "Noi ci alziamo uses the first-person plural.",
+        "speaker": "Ana",
+        "italian": "E dopo ti lavi subito?",
+        "english": "I nakon toga se odmah umiješ?",
+        "note": "Nastavak niza jutarnjih radnji.",
         "keyTokens": [
           {
-            "surface": "ci alziamo",
-            "lemma": "alzarsi",
-            "partOfSpeech": "reflexive verb (1st pl. present)",
-            "contextualMeaning": "we get up",
-            "grammarNote": "First person plural uses reflexive pronoun 'ci'."
+            "surface": "ti lavi",
+            "lemma": "lavarsi",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "umiješ se",
+            "grammarNote": "Povratna zamjenica 'ti' slaže se s subjektom."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "E a che ora vi vestite per andare al lavoro?",
-        "english": "And what time do you all get dressed to go to work?",
-        "note": "Vi vestite is second-person plural.",
+        "speaker": "Marko",
+        "italian": "Sì, mi lavo e poi mi vesto rapidamente.",
+        "english": "Da, umijem se i onda se brzo odjenem.",
+        "note": "Korištenje veznika 'e poi' (a onda).",
         "keyTokens": [
           {
-            "surface": "vi vestite",
+            "surface": "mi vesto",
             "lemma": "vestirsi",
-            "partOfSpeech": "reflexive verb (2nd pl. present)",
-            "contextualMeaning": "you (pl.) get dressed",
-            "grammarNote": "Reflexive pronoun 'vi' pairs with second person plural."
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "odijevam se",
+            "grammarNote": "Treća konjugacija s promjenom osnove."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Ci vestiamo verso le otto meno un quarto.",
-        "english": "We get dressed around a quarter to eight.",
-        "note": "Meno un quarto means minus a quarter.",
+        "speaker": "Ana",
+        "italian": "Guarda fuori dalla finestra, fa freddo oggi?",
+        "english": "Pogledaj kroz prozor, je li hladno danas?",
+        "note": "Pitanje o vremenu.",
         "keyTokens": [
           {
-            "surface": "Ci vestiamo",
-            "lemma": "vestirsi",
-            "partOfSpeech": "reflexive verb (1st pl. present)",
-            "contextualMeaning": "we get dressed",
-            "grammarNote": "Reflexive pronoun 'ci' starts the clause."
+            "surface": "fa freddo",
+            "lemma": "fare freddo",
+            "partOfSpeech": "weather expression",
+            "contextualMeaning": "hladno je",
+            "grammarNote": "Bezlični izraz s glagolom fare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "No, non fa freddo, anzi, c'è il sole!",
+        "english": "Ne, nije hladno, štoviše, sunčano je!",
+        "note": "Izraz za sunčano vrijeme.",
+        "keyTokens": [
+          {
+            "surface": "c'è il sole",
+            "lemma": "esserci il sole",
+            "partOfSpeech": "weather expression",
+            "contextualMeaning": "sunčano je",
+            "grammarNote": "Izraz sa esserci i imenicom sole."
           }
         ]
       }
@@ -242,55 +228,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Ogni mattina io ___ alle sette in punto.",
-      "answer": "mi alzo",
+      "sentenceWithBlank": "Io ___ alzo sempre molto presto.",
+      "answer": "mi",
       "distractors": [
-        "ti alzi",
-        "si alza",
-        "ci alziamo"
+        "ti",
+        "si",
+        "ci"
       ],
-      "englishTranslation": "Every morning I get up at seven o'clock sharp.",
+      "englishTranslation": "Ja se uvijek ustajem vrlo rano.",
       "grammarTag": "reflexive_present",
-      "explanationEnglish": "The subject 'io' requires the first-person singular reflexive pronoun 'mi' and the -o ending 'alzo'."
+      "explanationEnglish": "Uz zamjenicu 'io' uvijek ide povratna zamjenica 'mi'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Tu a che ora ___ la sera?",
-      "answer": "ti addormenti",
+      "sentenceWithBlank": "Che tempo fa? Oggi ___ il sole.",
+      "answer": "c'è",
       "distractors": [
-        "mi addormento",
-        "si addormenta",
-        "vi addormentate"
+        "fa",
+        "piove",
+        "è"
       ],
-      "englishTranslation": "What time do you fall asleep in the evening?",
-      "grammarTag": "reflexive_present",
-      "explanationEnglish": "The subject 'tu' pairs with the reflexive pronoun 'ti' and the verb form 'addormenti'."
+      "englishTranslation": "Kakvo je vrijeme? Danas je sunčano.",
+      "grammarTag": "weather_expressions",
+      "explanationEnglish": "Za sunčano vrijeme koristimo fiksni izraz 'c'è il sole'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Noi ___ prima di fare colazione.",
-      "answer": "ci vestiamo",
+      "sentenceWithBlank": "Tu ___ vesti troppo lentamente.",
+      "answer": "ti",
       "distractors": [
-        "vi vestite",
-        "si vestono",
-        "mi vesto"
+        "mi",
+        "si",
+        "vi"
       ],
-      "englishTranslation": "We get dressed before having breakfast.",
+      "englishTranslation": "Ti se odijevaš pre sporo.",
       "grammarTag": "reflexive_present",
-      "explanationEnglish": "The subject 'noi' takes the reflexive pronoun 'ci' and the verb ending '-iamo'."
+      "explanationEnglish": "Uz zamjenicu 'tu' dolazi povratna zamjenica 'ti'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Marco e Luca ___ tardi nel fine settimana.",
-      "answer": "si svegliano",
+      "sentenceWithBlank": "D'inverno a Milano spesso ___.",
+      "answer": "piove",
       "distractors": [
-        "ci svegliamo",
-        "ti svegli",
-        "mi sveglio"
+        "fa sole",
+        "c'è caldo",
+        "fa mare"
       ],
-      "englishTranslation": "Marco and Luca wake up late on the weekend.",
-      "grammarTag": "reflexive_present",
-      "explanationEnglish": "The plural subject 'Marco e Luca' requires the third-person plural pronoun 'si' and 'svegliano'."
+      "englishTranslation": "Zimi u Milanu često pada kiša.",
+      "grammarTag": "weather_expressions",
+      "explanationEnglish": "Glagol 'piove' označava padanje kiše bez navođenja subjekta."
     }
   ],
   "verbDrills": [
@@ -299,103 +285,103 @@
       "infinitive": "alzarsi",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "La domenica mattina noi ___ molto tardi.",
+      "contextSentenceWithBlank": "La mattina noi ___ presto.",
       "conjugatedAnswer": "ci alziamo",
       "distractors": [
         "vi alzate",
         "si alzano",
-        "ti alzi"
+        "ci aliamo"
       ],
-      "englishTranslation": "On Sunday morning we get up very late.",
-      "explanationEnglish": "For 'noi', the reflexive verb alzarsi becomes 'ci alziamo'."
+      "englishTranslation": "Ujutro se mi ustajemo rano.",
+      "explanationEnglish": "Za prvo lice množine (noi) koristimo povratnu česticu 'ci' i nastavak '-iamo'."
     },
     {
       "id": "verb-2",
       "infinitive": "lavarsi",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Prima di mangiare, tu ___ le mani.",
+      "contextSentenceWithBlank": "Tu ___ con l'acqua fredda.",
       "conjugatedAnswer": "ti lavi",
       "distractors": [
         "mi lavo",
         "si lava",
-        "ci laviamo"
+        "vi lavate"
       ],
-      "englishTranslation": "Before eating, you wash your hands.",
-      "explanationEnglish": "For 'tu', lavarsi conjugates to 'ti lavi'."
+      "englishTranslation": "Ti se pereš hladnom vodom.",
+      "explanationEnglish": "Za drugo lice jednine (tu) koristimo 'ti' i nastavak '-i'."
     },
     {
       "id": "verb-3",
-      "infinitive": "vestirsi",
+      "infinitive": "addormentarsi",
       "tense": "presente indicativo",
-      "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Signora, Lei come ___ per la festa?",
-      "conjugatedAnswer": "si veste",
+      "person": "loro",
+      "contextSentenceWithBlank": "I bambini ___ molto tardi.",
+      "conjugatedAnswer": "si addormentano",
       "distractors": [
-        "ti vesti",
-        "mi vesto",
-        "vi vestite"
+        "ci addormentiamo",
+        "vi addormentate",
+        "si addormenta"
       ],
-      "englishTranslation": "Ma'am, how do you dress for the party?",
-      "explanationEnglish": "The formal 'Lei' uses the third-person singular reflexive form 'si veste'."
+      "englishTranslation": "Djeca zaspe jako kasno.",
+      "explanationEnglish": "Za treće lice množine (loro) koristimo povratnu česticu 'si' i nastavak '-ano'."
     },
     {
       "id": "verb-4",
-      "infinitive": "svegliarsi",
+      "infinitive": "vestirsi",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ sempre con la musica.",
-      "conjugatedAnswer": "mi sveglio",
+      "person": "lei",
+      "contextSentenceWithBlank": "Anna ___ elegantemente per la festa.",
+      "conjugatedAnswer": "si veste",
       "distractors": [
-        "ti svegli",
-        "si sveglia",
-        "ci svegliamo"
+        "ti vesti",
+        "si vestono",
+        "ci vestiamo"
       ],
-      "englishTranslation": "I always wake up with music.",
-      "explanationEnglish": "For 'io', svegliarsi takes 'mi sveglio'."
+      "englishTranslation": "Ana se elegantno odijeva za zabavu.",
+      "explanationEnglish": "Za treće lice jednine (lei) koristimo povratnu česticu 'si' i oblik glagola 'veste'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I get up at seven in the morning.",
+      "englishCue": "Ja se ustajem u sedam sati ujutro.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Mi alzo alle sette della mattina.",
+      "targetItalian": "Io mi alzo alle sette del mattino.",
       "acceptableVariants": [
-        "Mi alzo alle sette la mattina."
+        "Mi alzo alle sette del mattino."
       ],
-      "keyGrammarPoint": "First-person singular reflexive verb structure (mi alzo)."
+      "keyGrammarPoint": "Upotreba povratnog glagola u prvom licu jednine."
     },
     {
       "id": "recall-2",
-      "englishCue": "What time do you wake up?",
+      "englishCue": "Danas je jako vruće i sunčano je.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "A che ora ti svegli?",
+      "targetItalian": "Oggi fa molto caldo e c'è il sole.",
       "acceptableVariants": [
-        "A che ora ti alzi?"
+        "Fa molto caldo e c'è il sole oggi."
       ],
-      "keyGrammarPoint": "Second-person singular question using a reflexive verb."
+      "keyGrammarPoint": "Bezlični izrazi za opisivanje vremena."
     },
     {
       "id": "recall-3",
-      "englishCue": "We get dressed and go to work.",
-      "spokenPauseSeconds": 7,
-      "targetItalian": "Ci vestiamo e andiamo al lavoro.",
+      "englishCue": "Mi se umivamo i odijevamo brzo.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Noi ci laviamo e ci vestiamo velocemente.",
       "acceptableVariants": [
-        "Noi ci vestiamo e andiamo a lavorare."
+        "Ci laviamo e ci vestiamo velocemente."
       ],
-      "keyGrammarPoint": "First-person plural reflexive form (ci vestiamo)."
+      "keyGrammarPoint": "Višestruki povratni glagoli u prvom licu množine."
     }
   ],
   "productionTask": {
-    "prompt": "Write 3-4 sentences in Italian describing your typical morning routine using reflexive verbs like svegliarsi, alzarsi, lavarsi, and vestirsi.",
-    "targetSentencesCount": 4,
+    "prompt": "Napiši kratak opis od 3 do 4 rečenice na talijanskom jeziku o svom jutarnjoj rutini i vremenu vani. Upotrijebi najmanje dva povratna glagola i jedan vremenski izraz.",
+    "targetSentencesCount": 3,
     "targetStructures": [
-      "First person reflexive pronouns (mi)",
-      "Time expressions with alle",
-      "Connected sequence of daily routine actions"
+      "povratni glagol u 1. licu jednine (npr. mi alzo, mi lavo)",
+      "vremenski izraz (npr. c'è il sole, fa freddo)",
+      "vremenski prilozi (mattina, presto)"
     ],
-    "modelResponseItalian": "La mattina mi sveglio alle sette. Subito dopo mi alzo e vado in bagno. Mi lavo la faccia e i denti. Alle otto mi vesto e faccio colazione.",
-    "modelResponseEnglish": "In the morning I wake up at seven. Right after, I get up and go to the bathroom. I wash my face and teeth. At eight I get dressed and have breakfast."
+    "modelResponseItalian": "La mattina mi alzo presto alle sei. Prima mi lavo e poi mi vesto con cura. Fuori c'è il sole e fa bel tempo.",
+    "modelResponseEnglish": "Ujutro ustajem rano u šest. Prvo se umijem, a onda se pažljivo odjenem. Vani je sunčano i lijepo je vrijeme."
   }
 }

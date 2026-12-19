@@ -4,67 +4,66 @@
     "moduleId": "A1.08",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Expressing Likes with Piacere and Frequency Adverbs",
-    "objective": "Master the verb piacere (mi piace / mi piacciono), frequency adverbs, and key irregular verbs in present tense.",
+    "title": "Gramatika: Glagol piacere i prilozi učestalosti",
+    "objective": "Naučiti izražavati sviđanje pomoću glagola piacere u jednini i množini, koristiti prilozi učestalosti te konjugirati nepravilne glagole uscire, bere i dire u prezentu.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "piacere",
       "adverbs_frequency",
       "irregular_present"
     ],
-    "register": "neutral"
+    "register": "informal"
   },
   "grammarNote": {
-    "headline": "Expressing Likes with Piacere and Frequency",
-    "conciseRule": "In Italian, the verb 'piacere' literally means 'to be pleasing to'. Use 'mi piace' followed by a singular noun or infinitive verb, and 'mi piacciono' followed by a plural noun. Combine these with frequency adverbs like sempre or mai to describe your habits.",
-    "patternFormula": "[Indirect Object Pronoun] + piace (singular noun/verb) OR piacciono (plural noun) + [Adverb]",
+    "headline": "Izražavanje sviđanja uz 'piacere' i nepravilni glagoli",
+    "conciseRule": "Glagol 'piacere' ne funkcionira kao standardni prijelazni glagoli u talijanskom ili hrvatskom jeziku. Doslovno znači 'sviđati se' ili 'biti mio', pa nam je subjekt zapravo ono što se nekome sviđa, a ne osoba koja osjeća sviđanje. Za izražavanje koristi se neizravni objekt (mi, ti, gli...) praćen oblicima 'piace' (uz jedninu ili glagol) ili 'piacciono' (uz množinu).",
+    "patternFormula": "[Neizravna zamjenica: mi/ti/gli...] + [piace / piacciono] + [subjekt]",
     "patternTable": [
       {
-        "cue": "I like (singular)",
+        "cue": "Meni se sviđa (jednina)",
         "form": "mi piace",
         "example": "Mi piace il caffè."
       },
       {
-        "cue": "I like (plural)",
+        "cue": "Meni se sviđaju (množina)",
         "form": "mi piacciono",
         "example": "Mi piacciono i libri."
       },
       {
-        "cue": "You like (singular)",
-        "form": "ti piace",
-        "example": "Ti piace la musica?"
+        "cue": "Tebi se sviđa (glagol)",
+        "form": "ti piace + infinitiv",
+        "example": "Ti piace viaggiare?"
       },
       {
-        "cue": "Always",
+        "cue": "Učestalost (uvijek)",
         "form": "sempre",
-        "example": "Esco sempre il sabato."
+        "example": "Esco sempre la sera."
       },
       {
-        "cue": "Never",
-        "form": "mai (requires non)",
+        "cue": "Učestalost (nikad)",
+        "form": "non ... mai",
         "example": "Non bevo mai il tè."
       }
     ],
     "commonTraps": [
-      "Translating 'I like music' literally as 'Io piaccio la musica' instead of 'Mi piace la musica'.",
-      "Using 'mi piace' with plural nouns instead of 'mi piacciono'.",
-      "Forgetting to place 'non' before the verb when using 'mai'."
+      "Pogrešno prevođenje hrvatskog 'ja volim' doslovno u 'io piaccio' (što znači 'ja se sviđam drugima'). Ispravno je 'mi piace'.",
+      "Korištenje oblika 'piace' ispred imenica u množini. Zapamtite: imenica u množini zahtijeva oblik 'piacciono'."
     ],
     "examples": [
       {
-        "italian": "Mi piace molto viaggiare.",
-        "english": "I really like traveling.",
+        "italian": "Mi piace molto la musica classica.",
+        "english": "Jako mi se sviđa klasična glazba.",
         "highlight": "Mi piace"
       },
       {
-        "italian": "Mi piacciono i film italiani.",
-        "english": "I like Italian movies.",
-        "highlight": "Mi piacciono"
+        "italian": "Ti piacciono i film d'azione?",
+        "english": "Sviđaju li ti se akcioni filmovi?",
+        "highlight": "Ti piacciono"
       },
       {
-        "italian": "Non esco mai la domenica.",
-        "english": "I never go out on Sunday.",
-        "highlight": "non esco mai"
+        "italian": "Esco spesso con gli amici nel fine settimana.",
+        "english": "Često izlazim s prijateljima vikendom.",
+        "highlight": "Esco spesso"
       }
     ]
   },
@@ -72,165 +71,158 @@
     {
       "lemma": "piacere",
       "italian": "piacere",
-      "english": "to be pleasing, to like",
-      "partOfSpeech": "verb",
-      "usageNote": "Constantly used with indirect object pronouns (mi, ti, gli, ci, vi, gli).",
+      "english": "sviđati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se uz neizravne zamjenice za izražavanje sviđanja.",
       "exampleItalian": "Mi piace questo ristorante.",
-      "exampleEnglish": "I like this restaurant."
+      "exampleEnglish": "Sviđa mi se ovaj restoran."
     },
     {
       "lemma": "uscire",
       "italian": "uscire",
-      "english": "to go out",
-      "partOfSpeech": "verb",
-      "usageNote": "Irregular present tense: esco, esci, esce, usciamo uscite, escono.",
-      "exampleItalian": "Esco con gli amici.",
-      "exampleEnglish": "I go out with friends."
+      "english": "izlaziti",
+      "partOfSpeech": "nepravilni glagol",
+      "usageNote": "Pripada skupini nepravilnih glagola s promjenom korijena (esco, esci...).",
+      "exampleItalian": "Stasera usciamo insieme?",
+      "exampleEnglish": "Izlazimo li večeras zajedno?"
     },
     {
       "lemma": "bere",
       "italian": "bere",
-      "english": "to drink",
-      "partOfSpeech": "verb",
-      "usageNote": "Irregular present tense: bevo, bevi, beve, beviamo, bevete, bevono.",
-      "exampleItalian": "Bevo un caffè ogni mattina.",
-      "exampleEnglish": "I drink a coffee every morning."
+      "english": "piti",
+      "partOfSpeech": "nepravilni glagol",
+      "usageNote": "Nepravilan glagol treće konjugacije (bevo, bevi, beve...).",
+      "exampleItalian": "Bevo sempre un caffè la mattina.",
+      "exampleEnglish": "Uvijek pijem kavu ujutro."
     },
     {
       "lemma": "dire",
       "italian": "dire",
-      "english": "to say, to tell",
-      "partOfSpeech": "verb",
-      "usageNote": "Irregular present tense: dico, dici, dice, diciamo, dite, dicono.",
-      "exampleItalian": "Cosa dici?",
-      "exampleEnglish": "What are you saying?"
+      "english": "reći",
+      "partOfSpeech": "nepravilni glagol",
+      "usageNote": "Ključni nepravilni glagol (dico, dici, dice...).",
+      "exampleItalian": "Che cosa dici?",
+      "exampleEnglish": "Što kažeš?"
     },
     {
       "lemma": "sempre",
       "italian": "sempre",
-      "english": "always",
-      "partOfSpeech": "adverb",
-      "usageNote": "Placed right after the conjugated verb or before simple verbs.",
-      "exampleItalian": "Lavoro sempre.",
-      "exampleEnglish": "I always work."
+      "english": "uvijek",
+      "partOfSpeech": "prilog",
+      "usageNote": "Prilog učestalosti koji obično dolazi iza glagola ili ispred pridjeva.",
+      "exampleItalian": "Lui è sempre puntuale.",
+      "exampleEnglish": "On je uvijek točan."
     },
     {
       "lemma": "spesso",
       "italian": "spesso",
-      "english": "often",
-      "partOfSpeech": "adverb",
-      "usageNote": "Common frequency adverb.",
+      "english": "često",
+      "partOfSpeech": "prilog",
+      "usageNote": "Označava visoku učestalost radnje.",
       "exampleItalian": "Vado spesso al cinema.",
-      "exampleEnglish": "I often go to the cinema."
+      "exampleEnglish": "Često idem u kino."
     },
     {
       "lemma": "mai",
       "italian": "mai",
-      "english": "never",
-      "partOfSpeech": "adverb",
-      "usageNote": "Requires 'non' before the verb.",
+      "english": "nikad",
+      "partOfSpeech": "prilog",
+      "usageNote": "U rečenici zahtijeva niječnu riječ 'non' ispred glagola (non ... mai).",
       "exampleItalian": "Non mangio mai la carne.",
-      "exampleEnglish": "I never eat meat."
+      "exampleEnglish": "Nikad ne jedem meso."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Sara chat in a café about their weekend habits.",
+    "setting": "Marko i Ana razgovaraju o svojim planovima za slobodno vrijeme i hobijima u kafiću.",
     "register": "informal",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Ciao Sara, cosa fai di solito il weekend?",
-        "english": "Hi Sara, what do you usually do on the weekend?",
-        "note": "Di solito means usually.",
+        "speaker": "Ana",
+        "italian": "Ciao Marco! Cosa fai nel tempo libero?",
+        "english": "Bok Marko! Što radiš u slobodno vrijeme?",
+        "note": "Uobičajeni neformalni pozdrav i pitanje o hobijima.",
         "keyTokens": [
           {
-            "surface": "fai",
-            "lemma": "fare",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you do / make",
-            "grammarNote": "Present indicative of fare."
+            "surface": "tempo libero",
+            "lemma": "tempo libero",
+            "partOfSpeech": "imenica (muški rod)",
+            "contextualMeaning": "slobodno vrijeme",
+            "grammarNote": "Sastoji se od imenice tempo i pridjeva libero."
           }
         ]
       },
       {
-        "speaker": "Sara",
-        "italian": "Ciao Marco! Mi piace uscire con gli amici e andare al cinema.",
-        "english": "Hi Marco! I like going out with friends and going to the cinema.",
-        "note": "Mi piace + infinitive verbs.",
+        "speaker": "Marco",
+        "italian": "Ciao! Mi piace molto ascoltare la musica e uscire con gli amici.",
+        "english": "Bok! Jako mi se sviđa slušati glazbu i izlaziti s prijateljima.",
+        "note": "Glagol piacere s infinitivom za izražavanje preferencija.",
         "keyTokens": [
           {
             "surface": "Mi piace",
             "lemma": "piacere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "I like",
-            "grammarNote": "Used with infinitive verbs here."
-          },
-          {
-            "surface": "uscire",
-            "lemma": "uscire",
-            "partOfSpeech": "verb (infinitive)",
-            "contextualMeaning": "to go out",
-            "grammarNote": "Irregular third-conjugation verb."
+            "partOfSpeech": "glagol (3. l. jd.)",
+            "contextualMeaning": "sviđa mi se",
+            "grammarNote": "Koristi neizravnu zamjenicu 'mi' i oblik 'piace' uz infinitiv."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Bello! Ti piacciono i film drammatici?",
-        "english": "Nice! Do you like dramatic movies?",
-        "note": "Ti piacciono takes a plural noun.",
+        "speaker": "Ana",
+        "italian": "Ti piacciono i concerti rock?",
+        "english": "Sviđaju li ti se rock koncerti?",
+        "note": "Upotreba oblika 'piacciono' jer je subjekt u množini (i concerti).",
         "keyTokens": [
           {
             "surface": "Ti piacciono",
             "lemma": "piacere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "you like",
-            "grammarNote": "Plural form agreeing with i film."
-          }
-        ]
-      },
-      {
-        "speaker": "Sara",
-        "italian": "No, non guardo mai film drammatici. Preferisco le commedie.",
-        "english": "No, I never watch dramatic movies. I prefer comedies.",
-        "note": "Non... mai structure.",
-        "keyTokens": [
-          {
-            "surface": "mai",
-            "lemma": "mai",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "never",
-            "grammarNote": "Preceded by non."
+            "partOfSpeech": "glagol (3. l. mn.)",
+            "contextualMeaning": "sviđaju ti se",
+            "grammarNote": "Oblik 'piacciono' slaže se s množinskim objektom."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Io invece bevo spesso un caffè al bar e leggo.",
-        "english": "I on the other hand often drink a coffee at the bar and read.",
-        "note": "Bevo is from bere.",
+        "italian": "Sì, vado spesso ai concerti la sera.",
+        "english": "Da, često idem na koncerte navečer.",
+        "note": "Uvođenje priloga učestalosti 'spesso'.",
         "keyTokens": [
           {
-            "surface": "bevo",
-            "lemma": "bere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I drink",
-            "grammarNote": "Irregular present tense form."
+            "surface": "spesso",
+            "lemma": "spesso",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "često",
+            "grammarNote": "Prilog učestalosti koji opisuje koliko se često radnja odvija."
           }
         ]
       },
       {
-        "speaker": "Sara",
-        "italian": "Ottimo programma!",
-        "english": "Great plan!",
-        "note": "Expressing approval.",
+        "speaker": "Ana",
+        "italian": "Io invece esco sempre il sabato sera.",
+        "english": "Ja pak uvijek izlazim subotom navečer.",
+        "note": "Korištenje nepravilnog glagola uscire i priloga sempre.",
         "keyTokens": [
           {
-            "surface": "Ottimo",
-            "lemma": "ottimo",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "great / excellent",
-            "grammarNote": "Superlative form of buono."
+            "surface": "esco",
+            "lemma": "uscire",
+            "partOfSpeech": "glagol (1. l. jd.)",
+            "contextualMeaning": "izlazim",
+            "grammarNote": "Nepravilni prezent glagola uscire."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Beh, che cosa bevi di solito quando esci?",
+        "english": "Pa, što obično piješ kad izlaziš?",
+        "note": "Primjena nepravilnog glagola bere.",
+        "keyTokens": [
+          {
+            "surface": "bevi",
+            "lemma": "bere",
+            "partOfSpeech": "glagol (2. l. jd.)",
+            "contextualMeaning": "piješ",
+            "grammarNote": "Prezent glagola bere za drugo lice jednine."
           }
         ]
       }
@@ -239,55 +231,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___ piace molto viaggiare in Italia.",
-      "answer": "Mi",
-      "distractors": [
-        "Ti",
-        "Gli",
-        "Ci"
-      ],
-      "englishTranslation": "I really like traveling in Italy.",
-      "grammarTag": "piacere",
-      "explanationEnglish": "Use 'Mi' to express 'I like' with a singular verb infinitive."
-    },
-    {
-      "id": "cloze-2",
-      "sentenceWithBlank": "___ piacciono i musei d'arte moderna.",
+      "sentenceWithBlank": "___ piace molto viaggiare in Europa.",
       "answer": "Mi",
       "distractors": [
         "Io",
         "Me",
-        "Il"
+        "Mio"
       ],
-      "englishTranslation": "I like modern art museums.",
+      "englishTranslation": "Jako mi se sviđa putovati po Europi.",
       "grammarTag": "piacere",
-      "explanationEnglish": "'Mi piacciono' is required before plural nouns like i musei."
+      "explanationEnglish": "Za izražavanje da se nekom nešto sviđa koristimo neizravnu zamjenicu 'mi'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "A Maria ___ piacciono i libri storici.",
+      "answer": "le",
+      "distractors": [
+        "ti",
+        "ci",
+        "gli"
+      ],
+      "englishTranslation": "Mariji se sviđaju povijesne knjige.",
+      "grammarTag": "piacere",
+      "explanationEnglish": "Treće lice jednine ženskog roda (Maria) zahtijeva neizravnu zamjenicu 'le'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Non bevo ___ ilcolazione al bar.",
-      "answer": "mai",
+      "sentenceWithBlank": "Non ___ mai il caffè la sera.",
+      "answer": "bevo",
       "distractors": [
-        "sempre",
-        "spesso",
-        "qualche"
+        "bevi",
+        "beve",
+        "beviamo"
       ],
-      "englishTranslation": "I never have breakfast at the bar.",
-      "grammarTag": "adverbs_frequency",
-      "explanationEnglish": "When paired with 'non', 'mai' translates to 'never'."
+      "englishTranslation": "Nikad ne pijem kavu navečer.",
+      "grammarTag": "irregular_present",
+      "explanationEnglish": "Prvo lice jednine (io) glagola bere u prezentu jest 'bevo'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "___ piace la musica rock?",
-      "answer": "Ti",
+      "sentenceWithBlank": "Nel fine settimana ___ sempre con gli amici.",
+      "answer": "esco",
       "distractors": [
-        "Mi",
-        "Si",
-        "Ne"
+        "esci",
+        "esce",
+        "usciamo"
       ],
-      "englishTranslation": "Do you like rock music?",
-      "grammarTag": "piacere",
-      "explanationEnglish": "Use 'Ti piace' to ask someone else if they like something singular."
+      "englishTranslation": "Vikendom uvijek izlazim s prijateljima.",
+      "grammarTag": "irregular_present",
+      "explanationEnglish": "Subjekt je 'io', stoga je ispravan oblik glagola uscire 'esco'."
     }
   ],
   "verbDrills": [
@@ -295,105 +287,104 @@
       "id": "verb-1",
       "infinitive": "uscire",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Sabato sera ___ con i miei colleghi.",
-      "conjugatedAnswer": "esco",
+      "person": "tu",
+      "contextSentenceWithBlank": "A che ora ___ stasera?",
+      "conjugatedAnswer": "esci",
       "distractors": [
-        "usco",
-        "esci",
-        "escono"
+        "esco",
+        "esce",
+        "uscite"
       ],
-      "englishTranslation": "Saturday evening I go out with my colleagues.",
-      "explanationEnglish": "Uscire is irregular: io esco."
+      "englishTranslation": "U koliko sati izlaziš večeras?",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagol uscire glasi 'esci'."
     },
     {
       "id": "verb-2",
       "infinitive": "bere",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "La sera ___ sempre una tisana calda.",
-      "conjugatedAnswer": "beviamo",
+      "contextSentenceWithBlank": "Noi ___ un'acqua minerale.",
+      "conjugatedAnswer": ",beviamo",
       "distractors": [
-        "beriamo",
-        "bevevamo",
-        "bevete"
+        "bevo",
+        "bevete",
+        "bevono"
       ],
-      "englishTranslation": "In the evening we always drink a hot herbal tea.",
-      "explanationEnglish": "The first-person plural of bere is beviamo."
+      "englishTranslation": "Mi pijemo mineralnu vodu.",
+      "explanationEnglish": "Za prvo lice množine (noi) glagol bere glasi 'beviamo'."
     },
     {
       "id": "verb-3",
       "infinitive": "dire",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Cosa ___ quando arrivi in ritardo?",
-      "conjugatedAnswer": "dici",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ sempre la verità.",
+      "conjugatedAnswer": "dicono",
       "distractors": [
-        "diciamo",
         "dice",
-        "dicono"
+        "diciamo",
+        "dite"
       ],
-      "englishTranslation": "What do you say when you arrive late?",
-      "explanationEnglish": "The second-person singular of dire is tu dici."
+      "englishTranslation": "Oni uvijek govore istinu.",
+      "explanationEnglish": "Za treće lice množine (loro) glagol dire glasi 'dicono'."
     },
     {
       "id": "verb-4",
-      "infinitive": "bere",
+      "infinitive": "uscire",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "I miei amici ___ sempre l'acqua frizzante.",
-      "conjugatedAnswer": "bevono",
+      "person": "noi",
+      "contextSentenceWithBlank": "Sabato ___ presto.",
+      "conjugatedAnswer": "usciamo",
       "distractors": [
-        "beveno",
-        "bevete",
-        "bevo"
+        "esco",
+        "esci",
+        "escono"
       ],
-      "englishTranslation": "My friends always drink sparkling water.",
-      "explanationEnglish": "The third-person plural of bere is bevono."
+      "englishTranslation": "U subotu izlazimo rano.",
+      "explanationEnglish": "Za prvo lice množine (noi) glagol uscire ima redoviti nastavak -iamo: 'usciamo'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I like Italian food very much.",
+      "englishCue": "Sviđa mi se ova pjesma.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Mi piace molto la cucina italiana.",
+      "targetItalian": "Mi piace questa canzone.",
       "acceptableVariants": [
-        "Mi piace tanto il cibo italiano."
+        "Questa canzone mi piace."
       ],
-      "keyGrammarPoint": "Use mi piace + singular noun."
+      "keyGrammarPoint": "Glagol piacere u jednini s neizravnom zamjenicom mi."
     },
     {
       "id": "recall-2",
-      "englishCue": "Do you like listening to music?",
+      "englishCue": "Uvijek pijem čaj ujutro.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Ti piace ascoltare la musica?",
+      "targetItalian": "Bevo sempre il tè la mattina.",
       "acceptableVariants": [
-        "Le piace ascoltare la musica?"
+        "La mattina bevo sempre il tè."
       ],
-      "keyGrammarPoint": "Ti piace + infinitive verb."
+      "keyGrammarPoint": "Nepravilni prezent glagola bere (io bevo) i prilog sempre."
     },
     {
       "id": "recall-3",
-      "englishCue": "I never go out on Monday.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Non esco mai il lunedì.",
+      "englishCue": "Sviđaju li ti se talijanski filmovi?",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Ti piacciono i film italiani?",
       "acceptableVariants": [
-        "Non esco mai di lunedì."
+        "A te piacciono i film italiani?"
       ],
-      "keyGrammarPoint": "Non + verb + mai frequency adverb."
+      "keyGrammarPoint": "Oblik piacciono za množinu uz neizravnu zamjenicu ti."
     }
   ],
   "productionTask": {
-    "prompt": "Write 3 or 4 sentences in Italian describing your free time habits. Mention what you like to do, what you like (plural or singular items), and how often you go out or drink coffee.",
+    "prompt": "Napiši 3 do 4 rečenice na talijanskom jeziku u kojima ćeš opisati svoje slobodno vrijeme. Iskoristi glagol piacere (mi piace / ti piacciono), barem jedan prilog učestalosti (sempre, spesso, mai) i jedan nepravilni glagol (uscire, bere).",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "mi piace + infinitive",
-      "mi piacciono + plural noun",
-      "frequency adverbs (sempre, mai, spesso)",
-      "irregular verbs (uscire, bere)"
+      "mi piace / piacciono",
+      "prilozi učestalosti",
+      "nepravilni prezent glagola"
     ],
-    "modelResponseItalian": "Nel mio tempo libero mi piace molto leggere e viaggiare. Mi piacciono i libri storici e il cinema italiano. Spesso esco con gli amici il sabato sera. Non bevo mai il caffè la sera.",
-    "modelResponseEnglish": "In my free time I really like reading and traveling. I like historical books and Italian cinema. I often go out with friends on Saturday evening. I never drink coffee in the evening."
+    "modelResponseItalian": "Nel tempo libero mi piace molto leggere e ascoltare la musica. Esco spesso con i miei amici il sabato sera. Quando siamo al bar, bevo sempre un caffè o un succo di frutta. Non guardo mai la televisione.",
+    "modelResponseEnglish": "U slobodno vrijeme jako mi volim čitati i slušati glazbu. Često izlazim s prijateljima subotom navečer. Kad smo u kafiću, uvijek pijem kavu ili voćni sok. Nikad ne gledam televiziju."
   }
 }

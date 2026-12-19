@@ -4,8 +4,8 @@
     "moduleId": "A1.02",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Italian Articles and Polite Requests with Vorrei",
-    "objective": "Master Italian definite and indefinite articles, basic noun gender and plural patterns, and polite ordering using vorrei.",
+    "title": "Gramatika: Talijanski članovi, rod imenica i uljudna zamolba vorrei",
+    "objective": "Usvojiti određene i neodređene članove, pravila roda i množine talijanskih imenica te izraziti uljudnu narudžbu glagolom vorrei.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "articles",
@@ -16,218 +16,217 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Definite Articles, Noun Gender, and Polite Requests",
-    "conciseRule": "Italian nouns are either masculine or feminine, and their definite articles (the) and indefinite articles (a/an) change based on gender, starting letter, and number. To order politely in a cafe or restaurant, use the conditional form 'vorrei' (I would like) followed by the desired noun and article.",
-    "patternFormula": "Definite Article + Noun (or: Vorrei + Indefinite Article / Noun)",
+    "headline": "Određeni i neodređeni članovi te uljudna zamolba",
+    "conciseRule": "U talijanskom jeziku imenice gotovo uvijek dolaze s članom koji se slaže u rodu (muški/ženski) i broju (jednina/množina). Za razliku od hrvatskog, talijanski koristi određene članove (il, lo, la...) za poznate pojmove te neodređene (un, uno, una...) za nepoznate. Za uljudno naručivanje u kafiću ili restoranu koristimo kondicional vorrei (htio bih / htjela bih).",
+    "patternFormula": "određeni član + imenica | vorrei + imenica / infinitiv",
     "patternTable": [
       {
-        "cue": "Masculine singular (consonant)",
+        "cue": "M. jednina (suglasnik)",
         "form": "il / un",
         "example": "il caffè, un caffè"
       },
       {
-        "cue": "Masculine singular (s + consonant / z)",
+        "cue": "M. jednina (s+suglasnik, z, gn)",
         "form": "lo / uno",
-        "example": "lo zio, uno zabaione"
+        "example": "lo zio, uno studente"
       },
       {
-        "cue": "Feminine singular (consonant)",
+        "cue": "Ž. jednina (suglasnik)",
         "form": "la / una",
-        "example": "la brioche, una brioche"
+        "example": "la pizza, una pizza"
       },
       {
-        "cue": "Singular (vowel)",
-        "form": "l' / un (m.) / un' (f.)",
-        "example": "l'acqua, un'acqua"
+        "cue": "M. množina (suglasnik)",
+        "form": "i",
+        "example": "i caffè, i bar"
       },
       {
-        "cue": "Masculine plural",
-        "form": "i / gli",
-        "example": "i caffè, gli zii"
+        "cue": "M. množina (s+suglasnik, z)",
+        "form": "gli",
+        "example": "gli studenti"
       },
       {
-        "cue": "Feminine plural",
+        "cue": "Ž. množina",
         "form": "le",
-        "example": "le brioche"
+        "example": "le pizze"
       }
     ],
     "commonTraps": [
-      "Using 'un' before feminine nouns starting with a vowel (remember feminine requires an apostrophe: un'acqua).",
-      "Confusing masculine 'il' and 'lo' when a noun starts with 's' followed by a consonant.",
-      "Forgetting that 'vorrei' is already conditional and doesn't need an extra 'vorrei volere'."
+      "Pripazite na izbor člana ispred muških imenica koje počinju sa s + suglasnik ili z; tu se umjesto il/un koriste oblici lo/uno.",
+      "Hrvatski jezik nema članove, pa govornici često zaboravljaju staviti il/la ispred imenice, što u talijanskom zvuči neprirodno."
     ],
     "examples": [
       {
         "italian": "Vorrei un caffè e un cornetto, per favore.",
-        "english": "I would like a coffee and a croissant, please.",
-        "highlight": "Vorrei un"
+        "english": "Htio bih espresso i kroasan, molim vas.",
+        "highlight": "Vorrei un caffè"
       },
       {
-        "italian": "Prendo lo zucchero e l'acqua minerale.",
-        "english": "I'll take the sugar and the mineral water.",
-        "highlight": "lo zucchero e l'acqua"
+        "italian": "Prendo lo studente e lo zio nel bar.",
+        "english": "Uzimam studenta i ujaka u kafiću.",
+        "highlight": "lo studente"
       },
       {
-        "italian": "Le paste sono fresche oggi.",
-        "english": "The pastries are fresh today.",
-        "highlight": "Le paste"
+        "italian": "La pizza è deliziosa in questo ristorante.",
+        "english": "Pizza je ukusna u ovom restoranu.",
+        "highlight": "La pizza"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "il caffè",
+      "lemma": "caffè",
       "italian": "il caffè",
-      "english": "espresso coffee",
+      "english": "coffee",
       "partOfSpeech": "masculine noun",
-      "usageNote": "In Italy, 'un caffè' always means a standard espresso.",
-      "exampleItalian": "Vorrei un caffè al banco.",
-      "exampleEnglish": "I would like an espresso at the counter."
+      "usageNote": "Nepromjenjiva imenica u množini (i caffè).",
+      "exampleItalian": "Prendu un caffè al banco.",
+      "exampleEnglish": "Pijem espresso za šankom."
     },
     {
-      "lemma": "il cornetto",
+      "lemma": "cornetto",
       "italian": "il cornetto",
-      "english": "Italian croissant / pastry",
+      "english": "croissant",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Often filled with cream, chocolate, or jam.",
-      "exampleItalian": "Prendo un cornetto alla crema.",
-      "exampleEnglish": "I'll take a cream-filled croissant."
+      "usageNote": "Klasičan talijanski slatki roščić za doručak.",
+      "exampleItalian": "Vorrei un cornetto alla crema.",
+      "exampleEnglish": "Htio bih kroasan s kremom."
     },
     {
-      "lemma": "l'acqua",
+      "lemma": "acqua",
       "italian": "l'acqua",
       "english": "water",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Requires an apostrophe with the article because it starts with a vowel.",
-      "exampleItalian": "Vorrei un'acqua minerale naturale.",
-      "exampleEnglish": "I would like a still mineral water."
+      "usageNote": "Ispred samoglasnika la se skraćuje u l'.",
+      "exampleItalian": "Un'acqua minerale, per favore.",
+      "exampleEnglish": "Mineralnu vodu, molim."
     },
     {
-      "lemma": "lo zucchero",
-      "italian": "lo zucchero",
-      "english": "sugar",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Takes 'lo' because it begins with 'z'.",
-      "exampleItalian": "Dov'è lo zucchero?",
-      "exampleEnglish": "Where is the sugar?"
-    },
-    {
-      "lemma": "il conto",
+      "lemma": "conto",
       "italian": "il conto",
-      "english": "the bill / check",
+      "english": "bill",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Used at the end of a meal or coffee.",
-      "exampleItalian": "Posso avere il conto, per favore?",
-      "exampleEnglish": "Can I have the bill, please?"
+      "usageNote": "Koristi se pri plaćanju u restoranu ili kafiću.",
+      "exampleItalian": "Il conto, per favore.",
+      "exampleEnglish": "Račun, molim."
     },
     {
-      "lemma": "vorrei",
-      "italian": "vorrei",
-      "english": "I would like",
-      "partOfSpeech": "verb (conditional)",
-      "usageNote": "Polite form used for requests.",
-      "exampleItalian": "Vorrei un cappuccino.",
-      "exampleEnglish": "I would like a cappuccino."
+      "lemma": "tavolo",
+      "italian": "il tavolo",
+      "english": "table",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Sjedenje za stolom (al tavolo) obično ima doplatu (coperto).",
+      "exampleItalian": "Un tavolo per due, per favore.",
+      "exampleEnglish": "Stol za dvoje, molim."
+    },
+    {
+      "lemma": "banco",
+      "italian": "il banco",
+      "english": "counter / bar",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Kofein s nogu za šankom je jeftiniji u Italiji.",
+      "exampleItalian": "Prendiamo il caffè al banco.",
+      "exampleEnglish": "Pijemo kavu za šankom."
     }
   ],
   "dialogue": {
-    "setting": "Marco orders breakfast at a busy local coffee bar counter.",
+    "setting": "Gost dolazi u talijanski kafić i naručuje doručak za šankom.",
     "register": "neutral",
     "lines": [
       {
         "speaker": "Barista",
         "italian": "Buongiorno! Desidera?",
-        "english": "Good morning! What would you like?",
-        "note": "Standard polite greeting by service staff.",
+        "english": "Dobar dan! Želite li?",
+        "note": "Standardni uvodni pozdrav u ugostiteljstvu.",
         "keyTokens": [
           {
             "surface": "Desidera",
             "lemma": "desiderare",
-            "partOfSpeech": "verb (3rd sg. present)",
-            "contextualMeaning": "would you like / do you desire",
-            "grammarNote": "Polite formal third-person present tense."
+            "partOfSpeech": "verb (3rd sg. present polite)",
+            "contextualMeaning": "želite li",
+            "grammarNote": "Formalni oblik (Lei) glagola desiderare."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Buongiorno! Vorrei un caffè e un cornetto.",
-        "english": "Good morning! I would like an espresso and a croissant.",
-        "note": "Using 'vorrei' is the standard polite way to order.",
+        "italian": "Buongiorno! Vorrei un caffè e un cornetto alla marmellata.",
+        "english": "Dobar dan! Htio bih espresso i kroasan s marmeladom.",
+        "note": "Vorrei je savršen izbor za uljudnu narudžbu.",
         "keyTokens": [
           {
             "surface": "Vorrei",
             "lemma": "volere",
             "partOfSpeech": "verb (1st sg. conditional)",
-            "contextualMeaning": "I would like",
-            "grammarNote": "Conditional mood expresses politeness."
+            "contextualMeaning": "htio bih",
+            "grammarNote": "Kondicional glagola volere za uljudno izražavanje želje."
           },
           {
-            "surface": "un caffè",
-            "lemma": "il caffè",
+            "surface": "un cornetto",
+            "lemma": "cornetto",
             "partOfSpeech": "masculine noun phrase",
-            "contextualMeaning": "an espresso",
-            "grammarNote": "Masculine noun taking indefinite article 'un'."
+            "contextualMeaning": "kroasan",
+            "grammarNote": "Muški rod u jednini s neodređenim članom un."
           }
         ]
       },
       {
         "speaker": "Barista",
-        "italian": "Certamente. Un cornetto semplice o ripieno?",
-        "english": "Certainly. A plain croissant or filled?",
-        "note": "Choice of pastry filling.",
+        "italian": "Subito! Prende anche un bicchiere d'acqua?",
+        "english": "Odmah! Uzimate li i čašu vode?",
+        "note": "U Italiji se uz kavu često nudi čaša vode.",
         "keyTokens": [
           {
-            "surface": "semplice",
-            "lemma": "semplice",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "plain",
-            "grammarNote": "Invariable adjective ending in -e for singular."
+            "surface": "un bicchiere",
+            "lemma": "bicchiere",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "čašu",
+            "grammarNote": "Muški rod, član un."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Ripieno alla marmellata, per favore.",
-        "english": "Filled with jam, please.",
-        "note": "Specifying the filling flavor.",
+        "italian": "Sì, grazie. E vorrei pagare anche il conto.",
+        "english": "Da, hvala. I platio bih račun.",
+        "note": "Plaćanje se često obavlja na blagajni ili kod šanka.",
         "keyTokens": [
           {
-            "surface": "marmellata",
-            "lemma": "la marmellata",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "jam",
-            "grammarNote": "Feminine singular noun."
+            "surface": "il conto",
+            "lemma": "conto",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "račun",
+            "grammarNote": "Određeni član il ispred suglasnika."
           }
         ]
       },
       {
         "speaker": "Barista",
-        "italian": "Ecco a Lei. Desidera anche dell'acqua?",
-        "english": "Here you go. Would you also like some water?",
-        "note": "Offering an additional item.",
+        "italian": "Certamente. Sono tre euro e cinquanta.",
+        "english": "Svakako. To je tri eura i pedeset centi.",
+        "note": "Iznos se izražava glagolom essere u 3. licu množine.",
         "keyTokens": [
           {
-            "surface": "dell'acqua",
-            "lemma": "l'acqua",
-            "partOfSpeech": "partitive noun phrase",
-            "contextualMeaning": "some water",
-            "grammarNote": "Partitive article used for unspecified quantities."
+            "surface": "euro",
+            "lemma": "euro",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "eura",
+            "grammarNote": "Riječ euro se u talijanskom obično ne mijenja u množini."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "No, grazie così. Quanto costa?",
-        "english": "No, that's fine thanks. How much is it?",
-        "note": "Declining the offer and asking for the total price.",
+        "italian": "Ecco a Lei. Arrivederci!",
+        "english": "Izvolite. Doviđenja!",
+        "note": "Ecco a Lei se koristi kod predaje novca ili narudžbe.",
         "keyTokens": [
           {
-            "surface": "Quanto costa",
-            "lemma": "costare",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "How much does it cost",
-            "grammarNote": "Standard pricing inquiry."
+            "surface": "Ecco",
+            "lemma": "ecco",
+            "partOfSpeech": "interjection",
+            "contextualMeaning": "izvoli / izvolite",
+            "grammarNote": "Česta čestica za pokazivanje."
           }
         ]
       }
@@ -236,55 +235,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Vorrei ___ caffè e un cornetto, per favore.",
+      "sentenceWithBlank": "Vorrei ___ caffè macchiato, per favore.",
       "answer": "un",
       "distractors": [
         "uno",
         "una",
         "il"
       ],
-      "englishTranslation": "I would like an espresso and a croissant, please.",
-      "grammarTag": "indefinite_articles",
-      "explanationEnglish": "Masculine singular nouns starting with a standard consonant use 'un'."
+      "englishTranslation": "Htio bih macchiato, molim vas.",
+      "grammarTag": "articles",
+      "explanationEnglish": "Ispred muške imenice koja počinje suglasnikom u jednini ide neodređeni član un."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Mi scusi, dov'è ___ zucchero?",
-      "answer": "lo",
-      "distractors": [
-        "il",
-        "la",
-        "l'"
-      ],
-      "englishTranslation": "Excuse me, where is the sugar?",
-      "grammarTag": "definite_articles",
-      "explanationEnglish": "Masculine nouns starting with 'z' require the definite article 'lo'."
-    },
-    {
-      "id": "cloze-3",
-      "sentenceWithBlank": "Vorrei ordinare ___ acqua minerale.",
-      "answer": "un'",
+      "sentenceWithBlank": "Ho bisogno di ___ studente per parlare italiano.",
+      "answer": "uno",
       "distractors": [
         "un",
         "una",
         "lo"
       ],
-      "englishTranslation": "I would like to order mineral water.",
-      "grammarTag": "feminine_elision",
-      "explanationEnglish": "Feminine singular nouns starting with a vowel take an apostrophized 'un'."
+      "englishTranslation": "Trebam studenta za razgovor na talijanskom.",
+      "grammarTag": "articles",
+      "explanationEnglish": "Ispred muških imenica koje počinju sa s + suglasnik koristi se oblik uno."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___ pizza margherita è molto buona.",
+      "answer": "La",
+      "distractors": [
+        "Il",
+        "Lo",
+        "Un"
+      ],
+      "englishTranslation": "Pizza Margherita je jako dobra.",
+      "grammarTag": "articles",
+      "explanationEnglish": "Imenica pizza je ženskog roda u jednini, pa traži određeni član la."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Prendo ___ brioche con la crema.",
-      "answer": "una",
+      "sentenceWithBlank": "Prendo ___ cornetti al cioccolato.",
+      "answer": "i",
       "distractors": [
-        "un",
-        "uno",
-        "il"
+        "gli",
+        "le",
+        "un"
       ],
-      "englishTranslation": "I'll take a croissant with cream.",
-      "grammarTag": "feminine_indefinite",
-      "explanationEnglish": "Feminine singular nouns starting with a consonant take 'una'."
+      "englishTranslation": "Uzimam čokoladne kroasane.",
+      "grammarTag": "articles",
+      "explanationEnglish": "Za mušku množinu običnih suglasnika koristi se član i."
     }
   ],
   "verbDrills": [
@@ -293,103 +292,103 @@
       "infinitive": "volere",
       "tense": "condizionale presente",
       "person": "io",
-      "contextSentenceWithBlank": "___ un cappuccino e una pasta.",
+      "contextSentenceWithBlank": "___ un caffè, per favore.",
       "conjugatedAnswer": "Vorrei",
       "distractors": [
         "Voglio",
-        "Vuole",
-        "Vogliamo"
+        "Volevamo",
+        "Vorresti"
       ],
-      "englishTranslation": "I would like a cappuccino and a pastry.",
-      "explanationEnglish": "The polite conditional first-person singular of volere is vorrei."
+      "englishTranslation": "Htio bih kavu, molim.",
+      "explanationEnglish": "Za uljudnu narudžbu koristimo oblik kondizionalnog prezenta vorrei (ja)."
     },
     {
       "id": "verb-2",
       "infinitive": "prendere",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ un caffè macchiato.",
+      "contextSentenceWithBlank": "Io ___ un'acqua minerale.",
       "conjugatedAnswer": "prendo",
       "distractors": [
         "prendi",
         "prende",
         "prendiamo"
       ],
-      "englishTranslation": "I'll take a macchiato.",
-      "explanationEnglish": "-ere verbs take the -o ending for the first-person singular 'io'."
+      "englishTranslation": "Ja uzimam mineralnu vodu.",
+      "explanationEnglish": "Prvo lice jednine regularnog glagola na -ere završava na -o (prendo)."
     },
     {
       "id": "verb-3",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "___ pronto per ordinare?",
-      "conjugatedAnswer": "Sei",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ pronti per ordinare.",
+      "conjugatedAnswer": "siamo",
       "distractors": [
-        "È",
-        "Sono",
-        "Siamo"
+        "sono",
+        "siete",
+        "sei"
       ],
-      "englishTranslation": "Are you ready to order?",
-      "explanationEnglish": "The second-person singular (tu) form of essere is sei."
+      "englishTranslation": "Mi smo spremni za narudžbu.",
+      "explanationEnglish": "Oblik glagola essere za prvo lice množine (noi) je siamo."
     },
     {
       "id": "verb-4",
-      "infinitive": "costare",
+      "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "lui/lei",
-      "contextSentenceWithBlank": "Quanto ___ il conto?",
-      "conjugatedAnswer": "costa",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ un tavolo libero?",
+      "conjugatedAnswer": "Hai",
       "distractors": [
-        "costano",
-        "costo",
-        "costate"
+        "Ho",
+        "Ha",
+        "Avete"
       ],
-      "englishTranslation": "How much is the bill?",
-      "explanationEnglish": "Singular subject 'il conto' requires the third-person singular form costa."
+      "englishTranslation": "Imaš li slobodan stol?",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagol avere glasi hai."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I would like an espresso and a mineral water, please.",
+      "englishCue": "Htio bih espresso i čašu vode, molim vas.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Vorrei un caffè e un'acqua minerale, per favore.",
+      "targetItalian": "Vorrei un espresso e un bicchiere d'acqua, per favore.",
       "acceptableVariants": [
-        "Vorrei un caffè e un'acqua, per favore."
+        "Vorrei un caffè e un bicchiere d'acqua, per favore."
       ],
-      "keyGrammarPoint": "Using vorrei with indefinite articles and feminine elision un'."
+      "keyGrammarPoint": "Korištenje kondizionala vorrei i pravilnih članova."
     },
     {
       "id": "recall-2",
-      "englishCue": "Excuse me, where is the sugar?",
+      "englishCue": "Račun, molim.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Mi scusi, dov'è lo zucchero?",
+      "targetItalian": "Il conto, per favore.",
       "acceptableVariants": [
-        "Scusi, dov'è lo zucchero?"
+        "Vorrei il conto, per favore."
       ],
-      "keyGrammarPoint": "Definite article 'lo' before masculine nouns starting with 'z'."
+      "keyGrammarPoint": "Određeni član il ispred muške imenice conto."
     },
     {
       "id": "recall-3",
-      "englishCue": "How much is the croissant and the coffee?",
+      "englishCue": "Tražimo stol za dvoje.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Quanto costano il cornetto e il caffè?",
+      "targetItalian": "Vogliamo un tavolo per due.",
       "acceptableVariants": [
-        "Quanto costa il cornetto e il caffè?"
+        "Vorremmo un tavolo per due."
       ],
-      "keyGrammarPoint": "Plural verb costano for multiple subjects."
+      "keyGrammarPoint": "Glagol volere u prezentu ili kondicionalu s neodređenim članom un."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are standing at a busy Italian coffee bar counter. Write a short paragraph stating what you would like to order (a coffee, a pastry, and water) and ask how much the total comes to.",
+    "prompt": "Zamislite da ste u talijanskom kafiću. Napišite kratku narudžbu od 3 do 4 rečenice u kojoj ćete pozdraviti baristu, naručiti kavu i kroasan te zatražiti račun.",
     "targetSentencesCount": 3,
     "targetStructures": [
-      "vorrei + indefinite article + noun",
-      "correct definite/indefinite article gender agreement",
-      "asking for the total price with quanto costa"
+      "vorrei + jelo/piće",
+      "pravilni neodređeni i određeni članovi (un, il, la)",
+      "uljudne fraze (per favore, grazie)"
     ],
-    "modelResponseItalian": "Buongiorno! Vorrei un caffè e un cornetto alla crema, per favore. Vorrei anche un'acqua minerale naturale. Quanto costa tutto?",
-    "modelResponseEnglish": "Good morning! I would like an espresso and a cream croissant, please. I would also like a still mineral water. How much does everything cost?"
+    "modelResponseItalian": "Buongiorno! Vorrei un caffè e un cornetto alla crema, per favore. Prendo anche un bicchiere d'acqua. Il conto, grazie!",
+    "modelResponseEnglish": "Dobar dan! Htio bih kavu i kroasan s kremom, molim vas. Uzimam i čašu vode. Račun, hvala!"
   }
 }

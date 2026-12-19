@@ -4,8 +4,8 @@
     "moduleId": "A1.05",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Talking About Your Family and Relatives",
-    "objective": "Practice real-world conversation skills for describing family members, using appropriate possessives, adjective agreement, and natural spoken fillers.",
+    "title": "Razgovor: Upoznavanje obitelji i osobni opis",
+    "objective": "Ovladati stvarnim razgovornim frazama za opisivanje obitelji i članova u ležernom talijanskom okruženju.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "adjective_agreement",
@@ -15,242 +15,230 @@
     "register": "informal"
   },
   "grammarNote": {
-    "headline": "Natural Conversational Flow and Family Talk",
-    "conciseRule": "When speaking casually in Italian, remember to omit the definite article before singular, unmodified family members like 'mio padre' or 'tua sorella'. Adjectives must match the gender and number of the noun they describe (-o/-a/-i/-e). Use natural conversational fillers like 'ma sai', 'cioè', and 'veramente' to sound like a native speaker.",
-    "patternFormula": "[Fillers / Discourse Markers] + [Possessive without article] + [Family Noun] + [Adjective]",
+    "headline": "Prirodni dijaloški izrazi i slaganje pridjeva u govoru",
+    "conciseRule": "U svakodnevnom talijanskom razgovoru pridjevi se uvijek moraju slagati s rodom i brojem imenice (-o/-a za jedninu, -i/-e za množinu). Za razliku od hrvatskog, ispred posvojnih pridjeva s užom obitelji (poput 'padre' ili 'madre' u određenim kontekstima, te uvijek u množini) obavezno dolazi određen član, osim kod jednine u užoj obitelji (mio padre, mia madre).",
+    "patternFormula": "Član + Posvojni pridjev + Imenica + Opisni pridjev",
     "patternTable": [
       {
-        "cue": "Expressing surprise or transition",
-        "form": "Ma sai che...",
-        "example": "Ma sai che tua sorella è molto simpatica?"
+        "cue": "Uvod u razgovor (Pa gle...)",
+        "form": "Ma guarda...",
+        "example": "Ma guarda che bella famiglia!"
       },
       {
-        "cue": "Clarifying or reformulating",
-        "form": "Cioè...",
-        "example": "Cioè, mio fratello lavora a Roma."
+        "cue": "Slažem se / Potvrda",
+        "form": "Hai ragione",
+        "example": "Hai ragione, sono molto simpatici."
       },
       {
-        "cue": "Singular family member",
-        "form": "mio / tuo / suo + noun (no article)",
-        "example": "Mio padre è alto."
+        "cue": "Izražavanje čuđenja",
+        "form": "Davvero?",
+        "example": "Davvero? Non lo sapevo!"
       },
       {
-        "cue": "Plural family member",
-        "form": "i miei / i tuoi / i suoi + plural noun (with article)",
-        "example": "I miei genitori sono simpatici."
+        "cue": "Ublažavanje tvrdnje",
+        "form": "Un po'",
+        "example": "Mio fratello è un po' timido."
       }
     ],
     "commonTraps": [
-      "Adding an article before singular family members (e.g., saying 'il mio padre' instead of 'mio padre').",
-      "Forgetting to change the adjective ending for feminine plural nouns (e.g., saying 'le sorelle alto' instead of 'le sorelle alte')."
+      "Izostavljanje člana ispred posvojnog pridjeva s množinom obitelji (npr. pogrešno je 'miei fratelli', ispravno je 'i miei fratelli').",
+      "Korištenje neodgovarajućeg roda pridjeva (npr. 'mia fratello' umjesto 'mio fratello')."
     ],
     "examples": [
       {
-        "italian": "Mio fratello Marco è molto alto e simpatico.",
-        "english": "My brother Marco is very tall and nice.",
-        "highlight": "Mio fratello"
+        "italian": "Ecco la mia bellissima famiglia!",
+        "english": "Evo moje prelijepe obitelji!",
+        "highlight": "mia bellissima"
       },
       {
-        "italian": "Sai, mia madre ha i capelli castani.",
-        "english": "You know, my mother has brown hair.",
-        "highlight": "mia madre"
+        "italian": "Mio padre è alto e simpatico.",
+        "english": "Moj otac je visok i simpatičan.",
+        "highlight": "Mio padre"
       },
       {
-        "italian": "I miei genitori abitano a Milano.",
-        "english": "My parents live in Milan.",
-        "highlight": "I miei genitori"
+        "italian": "I miei fratelli sono molto giovani.",
+        "english": "Moja braća su jako mlada.",
+        "highlight": "I miei fratelli"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "ma sai",
-      "italian": "ma sai",
-      "english": "you know / guess what",
-      "partOfSpeech": "phrase",
-      "usageNote": "Used to introduce a new topic or share interesting information casually.",
-      "exampleItalian": "Ma sai che tua figlia è bravissima?",
-      "exampleEnglish": "You know that your daughter is very good?"
+      "lemma": "famiglia",
+      "italian": "la famiglia",
+      "english": "obitelj",
+      "partOfSpeech": "ženski rod",
+      "usageNote": "Osnovna imenica za obitelj, ženskog roda.",
+      "exampleItalian": "La mia famiglia è grande.",
+      "exampleEnglish": "Moja obitelj je velika."
     },
     {
-      "lemma": "cioè",
-      "italian": "cioè",
-      "english": "I mean / that is",
-      "partOfSpeech": "adverb",
-      "usageNote": "Extremely common filler used when explaining or clarifying a previous statement.",
-      "exampleItalian": "Mio zio è medico, cioè lavora all'ospedale.",
-      "exampleEnglish": "My uncle is a doctor, I mean he works at the hospital."
+      "lemma": "fratello",
+      "italian": "il fratello",
+      "english": "brat",
+      "partOfSpeech": "muški rod",
+      "usageNote": "U množini postaje 'i fratelli'.",
+      "exampleItalian": "Mio fratello si chiama Marco.",
+      "exampleEnglish": "Moj brat se zove Marco."
     },
     {
-      "lemma": "veramente",
-      "italian": "veramente",
-      "english": "really / truly",
-      "partOfSpeech": "adverb",
-      "usageNote": "Placed before adjectives or verbs to emphasize truth or intensity.",
-      "exampleItalian": "I tuoi nipoti sono veramente vivaci!",
-      "exampleEnglish": "Your grandchildren are really lively!"
+      "lemma": "sorella",
+      "italian": "la sorella",
+      "english": "sestra",
+      "partOfSpeech": "ženski rod",
+      "usageNote": "Množina je 'le sorelle'.",
+      "exampleItalian": "Ho una sorella minore.",
+      "exampleEnglish": "Imam mlađu sestru."
     },
     {
-      "lemma": "magari",
-      "italian": "magari",
-      "english": "maybe / I wish / if only",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used in conversation to express strong desire or a tentative possibility.",
-      "exampleItalian": "Magari avessi una sorella maggiore!",
-      "exampleEnglish": "I wish I had an older sister!"
+      "lemma": "simpatico",
+      "italian": "simpatico/a",
+      "english": "simpatičan / simpatična",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Mijenja se na -o, -a, -i, -e ovisno o rodu i broju.",
+      "exampleItalian": "I tuoi genitori sono simpatici.",
+      "exampleEnglish": "Tvoji roditelji su simpatični."
     },
     {
-      "lemma": "secondo me",
-      "italian": "secondo me",
-      "english": "in my opinion",
-      "partOfSpeech": "phrase",
-      "usageNote": "Standard phrase to introduce personal opinions in dialogue.",
-      "exampleItalian": "Secondo me, tuo cugino assomiglia a te.",
-      "exampleEnglish": "In my opinion, your cousin looks like you."
+      "lemma": "giovane",
+      "italian": "giovane",
+      "english": "mlad / mlada",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Završava na -e za jedninu u oba roda, a na -i u množini.",
+      "exampleItalian": "Mia madre è molto giovane.",
+      "exampleEnglish": "Moja majka je jako mlada."
     },
     {
-      "lemma": "allora",
-      "italian": "allora",
-      "english": "so / then",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to open conversations, ask follow-up questions, or conclude.",
-      "exampleItalian": "Allora, mi racconti della tua famiglia?",
-      "exampleEnglish": "So, will you tell me about your family?"
+      "lemma": "davvero",
+      "italian": "davvero",
+      "english": "stvarno / zbilja",
+      "partOfSpeech": "prilog",
+      "usageNote": "Koristi se za naglašavanje ili iznenađenje u razgovoru.",
+      "exampleItalian": "È davvero una bella giornata!",
+      "exampleEnglish": "Ovo je zbilja lijep dan!"
     }
   ],
   "dialogue": {
-    "setting": "Two colleagues chatting during a coffee break about their respective families.",
+    "setting": "Dvoje kolega razgovara na pauzi za kavu o svojim obiteljima i fotografijama na mobitelu.",
     "register": "informal",
     "lines": [
       {
         "speaker": "Luca",
-        "italian": "Allora, Anna, come sta la tua famiglia?",
-        "english": "So, Anna, how is your family?",
-        "note": "Use 'allora' to kick off a casual conversation.",
+        "italian": "Ma guarda che bella foto! Chi è questa?",
+        "english": "Ma gle lijepe fotografije! Tko je ovo?",
+        "note": "Izraz 'Ma guarda' koristi se za prirodan početak razgovora.",
         "keyTokens": [
           {
-            "surface": "Allora",
-            "lemma": "allora",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "so",
-            "grammarNote": "Common conversational opener."
-          },
-          {
-            "surface": "famiglia",
-            "lemma": "famiglia",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "family",
-            "grammarNote": "Singular feminine noun."
+            "surface": "Ma guarda",
+            "lemma": "guardare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "gle / pogledaj",
+            "grammarNote": "Imperativ u drugom licu jednine."
           }
         ]
       },
       {
         "speaker": "Anna",
-        "italian": "Tutti bene, grazie! Ma sai che mio fratello si è trasferito?",
-        "english": "Everyone is well, thanks! But you know that my brother has moved?",
-        "note": "Notice 'mio fratello' has no definite article.",
+        "italian": "È mia madre! Si chiama Elena.",
+        "english": "To je moja majka! Zove se Elena.",
+        "note": "Uz imenicu u užoj obitelji u jednini (madre) ne stavlja se član.",
         "keyTokens": [
           {
-            "surface": "Ma sai",
-            "lemma": "ma sai",
-            "partOfSpeech": "phrase",
-            "contextualMeaning": "you know",
-            "grammarNote": "Conversational prompt to share news."
-          },
+            "surface": "mia madre",
+            "lemma": "madre",
+            "partOfSpeech": "ženski rod",
+            "contextualMeaning": "moja majka",
+            "grammarNote": "Posvojni pridjev u ženskom rodu bez člana uz užu obitelj."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Davvero giovane! E accanto a lei c'è tuo padre?",
+        "english": "Stvarno mlada! A pored nje je tvoj otac?",
+        "note": "Upitna intonacija za potvrdu informacija.",
+        "keyTokens": [
           {
-            "surface": "mio fratello",
+            "surface": "tuo padre",
+            "lemma": "padre",
+            "partOfSpeech": "muški rod",
+            "contextualMeaning": "tvoj otac",
+            "grammarNote": "Muški rod jednine uz užu obitelj bez člana."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Sì, proprio lui. È un po' serio, ma molto simpatico.",
+        "english": "Da, baš on. Malo je uozbiljen, ali jako simpatičan.",
+        "note": "'Un po'' znači malo / ponešto.",
+        "keyTokens": [
+          {
+            "surface": "un po'",
+            "lemma": "un poco",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "malo",
+            "grammarNote": "Kkraći oblik od 'un poco'."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Hai anche fratelli o sorelle?",
+        "english": "Imaš li brata ili sestru?",
+        "note": "Standardno pitanje za upoznavanje obitelji.",
+        "keyTokens": [
+          {
+            "surface": "fratelli",
             "lemma": "fratello",
-            "partOfSpeech": "masculine noun phrase",
-            "contextualMeaning": "my brother",
-            "grammarNote": "Singular family member omits the article."
-          }
-        ]
-      },
-      {
-        "speaker": "Luca",
-        "italian": "Ah davvero? Cioè, a Roma o all'estero?",
-        "english": "Oh really? I mean, in Rome or abroad?",
-        "note": "Cioè is used here to ask for clarification.",
-        "keyTokens": [
-          {
-            "surface": "davvero",
-            "lemma": "davvero",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "really",
-            "grammarNote": "Expresses genuine surprise."
-          },
-          {
-            "surface": "Cioè",
-            "lemma": "cioè",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "I mean",
-            "grammarNote": "Used to prompt specific details."
+            "partOfSpeech": "muški rod",
+            "contextualMeaning": "braća",
+            "grammarNote": "Množina imenice brat."
           }
         ]
       },
       {
         "speaker": "Anna",
-        "italian": "A Londra! Secondo me, lui è molto coraggioso.",
-        "english": "In London! In my opinion, he is very brave.",
-        "note": "Adjective agreement: coraggioso matches singular masculine 'lui'.",
+        "italian": "Sì, ho due fratelli minori e una sorella maggiore.",
+        "english": "Da, imam dvojicu mlađe braće i jednu stariju sestru.",
+        "note": "Pridjevi 'minore' i 'maggiore' označavaju mlađi/stariji.",
         "keyTokens": [
           {
-            "surface": "Secondo me",
-            "lemma": "secondo me",
-            "partOfSpeech": "phrase",
-            "contextualMeaning": "in my opinion",
-            "grammarNote": "Introduces a personal assessment."
-          },
-          {
-            "surface": "coraggioso",
-            "lemma": "coraggioso",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "brave",
-            "grammarNote": "Masculine singular adjective."
+            "surface": "minori",
+            "lemma": "minore",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "mlađi",
+            "grammarNote": "Oblik za množinu u opisu dobi."
           }
         ]
       },
       {
         "speaker": "Luca",
-        "italian": "Veramente! E tua sorella invece? Vive ancora a Firenze?",
-        "english": "Truly! And your sister instead? Does she still live in Florence?",
-        "note": "Invece indicates a shift to another topic/person.",
+        "italian": "Accidenti, che famiglia numerosa!",
+        "english": "Boga mi, koja brojna obitelj!",
+        "note": "Usklik 'Accidenti' izražava čuđenje.",
         "keyTokens": [
           {
-            "surface": "Veramente",
-            "lemma": "veramente",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "truly",
-            "grammarNote": "Strong agreement marker."
-          },
-          {
-            "surface": "tua sorella",
-            "lemma": "sorella",
-            "partOfSpeech": "feminine noun phrase",
-            "contextualMeaning": "your sister",
-            "grammarNote": "Singular family member without article."
+            "surface": "numerosa",
+            "lemma": "numeroso",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "brojna",
+            "grammarNote": "Slaganje pridjeva u ženskom rodu jednine."
           }
         ]
       },
       {
         "speaker": "Anna",
-        "italian": "Sì, e le sue figlie sono diventate grandissime!",
-        "english": "Yes, and her daughters have grown huge!",
-        "note": "Plural possessive 'le sue' requires the article.",
+        "italian": "Eh sì, non ci annoiamo mai a casa!",
+        "english": "E da, nikada nam nije dosadno doma!",
+        "note": "Prirodni završetak razgovora s uzvikom 'Eh sì'.",
         "keyTokens": [
           {
-            "surface": "le sue figlie",
-            "lemma": "figlia",
-            "partOfSpeech": "feminine noun phrase",
-            "contextualMeaning": "her daughters",
-            "grammarNote": "Plural possessive takes the definite article."
-          },
-          {
-            "surface": "grandissime",
-            "lemma": "grande",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "very big",
-            "grammarNote": "Absolute superlative feminine plural form."
+            "surface": "non ci annoiamo",
+            "lemma": "annoarsi",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "ne dosađujemo se",
+            "grammarNote": "Povratni glagol u prvom licu množine."
           }
         ]
       }
@@ -259,55 +247,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___ che tuo marito lavora nel centro di Milano?",
-      "answer": "Ma sai",
+      "sentenceWithBlank": "Ma guarda che ___ famiglia!",
+      "answer": "bella",
       "distractors": [
-        "Per favore",
-        "Buon giorno",
-        "A presto"
+        "bello",
+        "belli",
+        "belle"
       ],
-      "englishTranslation": "You know that your husband works in the center of Milan?",
-      "grammarTag": "conversational_fillers",
-      "explanationEnglish": "'Ma sai' is the natural conversational filler to ask if someone knows a piece of news."
+      "englishTranslation": "Gle lijepe obitelji!",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "Imenica 'famiglia' je ženskog roda jednine, pa joj odgovara pridjev 'bella'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "___ padre è un uomo molto tranquillo e gentile.",
-      "answer": "Mio",
+      "sentenceWithBlank": "Ecco ___ madre, si chiama Maria.",
+      "answer": "mia",
       "distractors": [
-        "Il mio",
-        "Un mio",
-        "Lo mio"
+        "la mia",
+        "il mio",
+        "le mie"
       ],
-      "englishTranslation": "My father is a very calm and kind man.",
-      "grammarTag": "family_articles",
-      "explanationEnglish": "Singular, unmodified family members in Italian drop the definite article before the possessive."
+      "englishTranslation": "Evo moje majke, zove se Marija.",
+      "grammarTag": "possessives",
+      "explanationEnglish": "Uz jedninu uže obitelji (madre) posvojni se pridjev koristi bez određenog člana."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "___ me, i tuoi figli sono molto educati.",
-      "answer": "Secondo",
+      "sentenceWithBlank": "I miei fratelli ___ molto simpatici.",
+      "answer": "sono",
       "distractors": [
-        "Intorno",
-        "Tramite",
-        "Durante"
+        "è",
+        "sei",
+        "siamo"
       ],
-      "englishTranslation": "In my opinion, your children are very polite.",
-      "grammarTag": "pragmatic_phrases",
-      "explanationEnglish": "'Secondo me' is the standard Italian expression for 'in my opinion'."
+      "englishTranslation": "Moja braća su jako simpatična.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "Subjekt je u množini (i miei fratelli), pa glagol biti glasi 'sono'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "I miei genitori sono simpatici, ___, sono sempre allegri.",
-      "answer": "cioè",
+      "sentenceWithBlank": "Hai ___ fratelli o sorelle?",
+      "answer": "anche",
       "distractors": [
-        "ma",
-        "mentre",
-        "anche"
+        "molto",
+        "davvero",
+        "troppo"
       ],
-      "englishTranslation": "My parents are nice, I mean, they are always cheerful.",
+      "englishTranslation": "Imaš li možda i braću ili sestre?",
       "grammarTag": "conversational_fillers",
-      "explanationEnglish": "'Cioè' is used to rephrase or explain a previous statement."
+      "explanationEnglish": "Prilog 'anche' ovdje služi za prirodno nadovezivanje pitanja."
     }
   ],
   "verbDrills": [
@@ -315,104 +303,104 @@
       "id": "verb-1",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ molto simile a tua madre.",
-      "conjugatedAnswer": "sei",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un ragazzo molto tranquillo.",
+      "conjugatedAnswer": "sono",
       "distractors": [
+        "sei",
         "è",
-        "sono",
-        "siete"
+        "siamo"
       ],
-      "englishTranslation": "You are very similar to your mother.",
-      "explanationEnglish": "The second-person singular (tu) of 'essere' is 'sei'."
+      "englishTranslation": "Ja sam jako miran momak.",
+      "explanationEnglish": "Za prvo lice jednine (io) glagol essere glasi 'sono'."
     },
     {
       "id": "verb-2",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "lui / lei",
-      "contextSentenceWithBlank": "Mia sorella ___ i capelli castani e lunghi.",
-      "conjugatedAnswer": "ha",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ una grande famiglia.",
+      "conjugatedAnswer": "hai",
       "distractors": [
         "ho",
-        "hanno",
+        "ha",
         "avete"
       ],
-      "englishTranslation": "My sister has brown, long hair.",
-      "explanationEnglish": "Third-person singular for 'mia sorella' uses 'ha'."
+      "englishTranslation": "Ti imaš veliku obitelj.",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagol avere glasi 'hai'."
     },
     {
       "id": "verb-3",
-      "infinitive": "lavorare",
+      "infinitive": "chiamarsi",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "I miei genitori ___ a Roma.",
-      "conjugatedAnswer": "lavorano",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Mia sorella ___ Giulia.",
+      "conjugatedAnswer": "si chiama",
       "distractors": [
-        "lavora",
-        "lavoriamo",
-        "lavorate"
+        "mi chiamo",
+        "ti chiami",
+        "si chiamano"
       ],
-      "englishTranslation": "My parents work in Rome.",
-      "explanationEnglish": "Plural subject 'i miei genitori' requires the third-person plural ending '-ano'."
+      "englishTranslation": "Moja sestra se zove Giulia.",
+      "explanationEnglish": "Za treće lice jednine (mia sorella) povratni glagol glasi 'si chiama'."
     },
     {
       "id": "verb-4",
-      "infinitive": "chiamarsi",
+      "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ Marco e mio fratello si chiama Luca.",
-      "conjugatedAnswer": "mi chiamo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei genitori ___ molto giovani.",
+      "conjugatedAnswer": "sono",
       "distractors": [
-        "ti chiami",
-        "si chiama",
-        "ci chiamiamo"
+        "è",
+        "siamo",
+        "sete"
       ],
-      "englishTranslation": "I am called Marco and my brother is called Luca.",
-      "explanationEnglish": "First-person singular reflexive verb uses 'mi chiamo'."
+      "englishTranslation": "Moji roditelji su jako mladi.",
+      "explanationEnglish": "Za treće lice množine (i miei genitori) glagol essere glasi 'sono'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "You know that my sister is very tall?",
+      "englishCue": "Reci: 'Moj otac je visok i simpatičan.'",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Ma sai che mia sorella è molto alta?",
+      "targetItalian": "Mio padre è alto e simpatico.",
       "acceptableVariants": [
-        "Sai che mia sorella è altissima?"
+        "Il mio papà è alto e simpatico."
       ],
-      "keyGrammarPoint": "Possessive without article for singular family member + feminine adjective agreement (-a)."
+      "keyGrammarPoint": "Posvojni pridjev bez člana uz užu obitelj u jednini + slaganje pridjeva na -o."
     },
     {
       "id": "recall-2",
-      "englishCue": "In my opinion, your cousin is really nice.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Secondo me, tuo cugino è veramente simpatico.",
+      "englishCue": "Reci: 'Imam dvojicu braće i jednu sestru.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ho due fratelli e una sorella.",
       "acceptableVariants": [
-        "Per me tuo cugino è davvero simpatico."
+        "Io ho due fratelli e una sorella."
       ],
-      "keyGrammarPoint": "Using 'secondo me' and masculine singular agreement (-o)."
+      "keyGrammarPoint": "Glagol avere u 1. licu jednine + množina muškog roda na -i."
     },
     {
       "id": "recall-3",
-      "englishCue": "So, how are your parents?",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Allora, come stanno i tuoi genitori?",
+      "englishCue": "Reci: 'Gle! Moja majka je jako mlada.'",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Guarda! Mia madre è molto giovane.",
       "acceptableVariants": [
-        "Quindi come stanno i tuoi genitori?"
+        "Ma guarda! Mia madre è molto giovane."
       ],
-      "keyGrammarPoint": "Using conversational filler 'allora' and plural possessive article 'i tuoi'."
+      "keyGrammarPoint": "Imperativ 'guarda' + izostavljanje člana uz 'madre'."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are talking to a new friend at a social gathering. Introduce two members of your family (e.g., a sibling and a parent), describing their appearance or personality using the correct adjectives and possessives without articles.",
+    "prompt": "Zamisli da razgovaraš s novim poznanikom. Napiši kratak opis od 3 do 4 rečenice u kojem predstavljaš svoju obitelj: spomeni tko je u njoj, kakvi su članovi po osobinama ili izgledu, te koristi prirodne izraze poput 'Ma guarda' ili 'Davvero'.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Singular family possessives without articles (mio/mia)",
-      "Adjective gender and number agreement (-o/-a/-i/-e)",
-      "Conversational openers and fillers (allora, secondo me, cioè)"
+      "Posvojni pridjevi s članom ili bez njega",
+      "Pravilno slaganje pridjeva u rodu i broju",
+      "Uporaba razgovornih poštapalica i izraza"
     ],
-    "modelResponseItalian": "Allora, ti parlo della mia famiglia! Secondo me, mio fratello è molto simpatico e ha i capelli scuri. Invece, mia madre è una persona tranquilla e gentile. Vivono tutti e due a Torino.",
-    "modelResponseEnglish": "So, I'll tell you about my family! In my opinion, my brother is very nice and has dark hair. Instead, my mother is a calm and kind person. They both live in Turin."
+    "modelResponseItalian": "Ma guarda la mia famiglia! Ho un fratello minore che è molto simpatico e alto. Mia madre è sempre gentile e tranquilla. Non ci annoiamo mai insieme!",
+    "modelResponseEnglish": "Gle moju obitelj! Imam mlađeg brata koji je jako simpatičan i visok. Moja majka je uvijek draga i mirna. Nikad nam nije dosadno zajedno!"
   }
 }

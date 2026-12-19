@@ -4,8 +4,8 @@
     "moduleId": "A1.08",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Making Weekend Plans with Friends",
-    "objective": "Practice real-world conversation strategies, expressing preferences with piacere, frequency adverbs, and natural spoken fillers.",
+    "title": "Razgovor: Dogovaranje izlaska i slobodnog vremena",
+    "objective": "Savladati prirodni talijanski razgovor o slobodnom vremenu, korištenje glagola piacere i izraza učestalosti.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "piacere",
@@ -15,110 +15,102 @@
     "register": "informal"
   },
   "grammarNote": {
-    "headline": "Conversational Fillers & Expressing Preferences",
-    "conciseRule": "In natural Italian conversation, speakers use soft fillers like 'allora', 'ma', or 'diciamo' to maintain flow and buy thinking time. When discussing weekend plans, 'mi piace' is used with singular nouns/infinitives, while 'mi piacciono' is used with plural nouns.",
-    "patternFormula": "Filler + (Mi piace / Mi piacciono) + Activity / Noun + Frequency Adverb",
+    "headline": "Prirodni razgovor o interesima i glagol piacere",
+    "conciseRule": "U talijanskom se za izražavanje sviđanja koristi konstrukcija s glagolom piacere, gdje ono što se sviđa postaje subjekat pa glagol slažemo u jedninu (piace) ili množinu (piacciono). Za razliku od hrvatskog, gdje kažemo 'ja volim', Talijani često obrću rečenicu: 'meni se sviđa'. U brzom razgovoru često koristimo i priloge učestalosti (sempre, spesso, mai) kako bismo opisali svoje navike.",
+    "patternFormula": "[Nativni objekt/zamjenica: mi/ti/gli] + [piace / piacciono] + [imenica/infinitiv]",
     "patternTable": [
       {
-        "cue": "Starting a thought",
-        "form": "allora / senti",
-        "example": "Allora, cosa facciamo stasera?"
+        "cue": "Sviđa mi se (jednina)",
+        "form": "mi piace + jednina/infinitiv",
+        "example": "Mi piace il caffè."
       },
       {
-        "cue": "Soft disagreement",
-        "form": "ma, insomma / dipende",
-        "example": "Ma, insomma, preferisco stare a casa."
+        "cue": "Sviđaju mi se (množina)",
+        "form": "mi piacciono + množina",
+        "example": "Mi piacciono i film."
       },
       {
-        "cue": "Expressing a like",
-        "form": "mi piace + infinitive",
-        "example": "Mi piace uscire con gli amici."
+        "cue": "Sviđa li se tebi?",
+        "form": "ti piace + ...?",
+        "example": "Ti piace uscire?"
       },
       {
-        "cue": "Expressing likes (plural)",
-        "form": "mi piacciono + plural noun",
-        "example": "Mi piacciono molto i film horror."
+        "cue": "Često izlazim",
+        "form": "esco spesso",
+        "example": "Esco spesso la sera."
       },
       {
-        "cue": "Frequency placement",
-        "form": "verb + sempre / spesso",
-        "example": "Esco spesso il sabato."
+        "cue": "Nikad ne pijem",
+        "form": "non bevo mai",
+        "example": "Non bevo mai il vino."
       }
     ],
     "commonTraps": [
-      "Translating 'I like' literally as 'io piaccio' (which actually means 'I am pleasing'). Always use 'mi piace' or 'ti piace'.",
-      "Placing frequency adverbs at the very beginning of sentences instead of right after the conjugated verb."
+      "Doslovno prevođenje hrvatskog 'ja volim' (io amo) za obične stvari umjesto korištenja 'mi piace'.",
+      "Korištenje oblika 'mi piace' ispred množine umjesto ispravnog 'mi piacciono'.",
+      "Stavljanje negacije 'mai' na pogrešno mjesto u rečenici umjesto ispred glagola ('non... mai')."
     ],
     "examples": [
       {
-        "italian": "Allora, ti va di andare al cinema?",
-        "english": "So, do you feel like going to the cinema?",
-        "highlight": "Allora, ti va"
+        "italian": "Mi piace molto ascoltare la musica rock.",
+        "english": "I really like listening to rock music.",
+        "highlight": "Mi piace molto"
       },
       {
-        "italian": "Sì, mi piace molto uscire la sera.",
-        "english": "Yes, I really like going out in the evening.",
-        "highlight": "mi piace molto"
+        "italian": "Nel tempo libero esco spesso con gli amici.",
+        "english": "In my free time I often go out with friends.",
+        "highlight": "esco spesso"
       },
       {
-        "italian": "Qualche volta bevo un caffè al bar.",
-        "english": "Sometimes I drink a coffee at the bar.",
-        "highlight": "Qualche volta"
+        "italian": "Che cosa bevi di solito la mattina?",
+        "english": "What do you usually drink in the morning?",
+        "highlight": "bevi di solito"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "allora",
-      "italian": "allora",
-      "english": "so / then",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used constantly as a conversational starter or filler.",
-      "exampleItalian": "Allora, dove andiamo?",
-      "exampleEnglish": "So, where are we going?"
+      "lemma": "tempo libero",
+      "italian": "il tempo libero",
+      "english": "free time",
+      "partOfSpeech": "masculine noun phrase",
+      "usageNote": "Izraz koji se koristi za opisivanje slobodnog vremena i hobija.",
+      "exampleItalian": "Cosa fai nel tuo tempo libero?",
+      "exampleEnglish": "What do you do in your free time?"
     },
     {
-      "lemma": "ti va",
-      "italian": "ti va di...?",
-      "english": "do you feel like...?",
-      "partOfSpeech": "phrase",
-      "usageNote": "Very common informal way to invite someone to do an activity.",
-      "exampleItalian": "Ti va di bere qualcosa?",
-      "exampleEnglish": "Do you feel like grabbing a drink?"
+      "lemma": "uscire",
+      "italian": "uscire",
+      "english": "to go out",
+      "partOfSpeech": "verb",
+      "usageNote": "Nepravilni glagol treće konjugacije (io esco, tu esci).",
+      "exampleItalian": "Venerdì sera usciamo insieme?",
+      "exampleEnglish": "Shall we go out together on Friday night?"
     },
     {
-      "lemma": "dipende",
-      "italian": "dipende",
-      "english": "it depends",
-      "partOfSpeech": "verb phrase",
-      "usageNote": "Used alone or with 'da' when you are undecided.",
-      "exampleItalian": "Dipende dal tempo.",
-      "exampleEnglish": "It depends on the weather."
+      "lemma": "bere",
+      "italian": "bere",
+      "english": "to drink",
+      "partOfSpeech": "verb",
+      "usageNote": "Nepravilni glagol (io bevo, tu bevi, lui/lei beve).",
+      "exampleItalian": "Bevo sempre un caffè la mattina.",
+      "exampleEnglish": "I always drink a coffee in the morning."
     },
     {
-      "lemma": "magari",
-      "italian": "magari!",
-      "english": "if only! / I wish! / maybe",
-      "partOfSpeech": "interjection",
-      "usageNote": "Expresses strong enthusiastic desire or uncertainty.",
-      "exampleItalian": "Andiamo in spiaggia? Magari!",
-      "exampleEnglish": "Shall we go to the beach? I wish!"
-    },
-    {
-      "lemma": "comunque",
-      "italian": "comunque",
-      "english": "anyway / anyhow",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to pivot topics or conclude a minor debate.",
-      "exampleItalian": "Comunque, ci vediamo domani.",
-      "exampleEnglish": "Anyway, see you tomorrow."
+      "lemma": "dire",
+      "italian": "dire",
+      "english": "to say, to tell",
+      "partOfSpeech": "verb",
+      "usageNote": "Ključni nepravilni glagol (io dico, tu dici).",
+      "exampleItalian": "Dimmi la verità!",
+      "exampleEnglish": "Tell me the truth!"
     },
     {
       "lemma": "spesso",
       "italian": "spesso",
       "english": "often",
       "partOfSpeech": "adverb",
-      "usageNote": "Placed after the main verb in everyday speech.",
+      "usageNote": "Prilog učestalosti koji obično stoji neposredno uz glagol.",
       "exampleItalian": "Vado spesso al cinema.",
       "exampleEnglish": "I often go to the cinema."
     },
@@ -127,131 +119,141 @@
       "italian": "qualche volta",
       "english": "sometimes",
       "partOfSpeech": "adverbial phrase",
-      "usageNote": "Followed by singular nouns or used at the start of a clause.",
-      "exampleItalian": "Qualche volta ascoltiamo la musica.",
-      "exampleEnglish": "Sometimes we listen to music."
+      "usageNote": "Koristi se uz jedninu imenice ili za izražavanje povremene radnje.",
+      "exampleItalian": "Qualche volta ascolto la musica classica.",
+      "exampleEnglish": "Sometimes I listen to classical music."
+    },
+    {
+      "lemma": "mai",
+      "italian": "mai",
+      "english": "never",
+      "partOfSpeech": "adverb",
+      "usageNote": "U rečenici uvijek dolazi uz niječnu česticu 'non' (non... mai).",
+      "exampleItalian": "Non bevo mai la birra.",
+      "exampleEnglish": "I never drink beer."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia bump into each other on Friday afternoon and chat about their weekend plans over a quick coffee.",
+    "setting": "Marco i Sara razgovaraju u kafiću o svojim planovima za vikend i hobijima.",
     "register": "informal",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Allora, Giulia, che fai di bello questo weekend?",
-        "english": "So, Giulia, what nice things are you doing this weekend?",
-        "note": "Using 'che fai di bello' is a very idiomatic way to ask about weekend plans.",
+        "italian": "Ciao Sara! Che cosa fai di bello questo fine settimana?",
+        "english": "Hi Sara! What nice things are you doing this weekend?",
+        "note": "Uobičajeni neformalni pozdrav i uvod u razgovor.",
         "keyTokens": [
           {
-            "surface": "Allora",
-            "lemma": "allora",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "so",
-            "grammarNote": "Classic conversational starter."
-          },
-          {
-            "surface": "weekend",
-            "lemma": "weekend",
+            "surface": "fine settimana",
+            "lemma": "fine settimana",
             "partOfSpeech": "masculine noun",
             "contextualMeaning": "weekend",
-            "grammarNote": "Borrowed anglicism commonly used in Italy."
+            "grammarNote": "Složenica za vikend, može biti muškog ili ženskog roda."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Ma, insomma, niente di speciale. Di solito sto a casa a riposare.",
-        "english": "Well, you know, nothing special. Usually I stay home to rest.",
-        "note": "'Ma, insomma' is a great filler to express hesitation or a casual tone.",
+        "speaker": "Sara",
+        "italian": "Ciao Marco! Sabato sera esco con gli amici. Andiamo a ballare.",
+        "english": "Hi Marco! On Saturday night I'm going out with friends. We're going dancing.",
+        "note": "Korištenje glagola uscire u prvom licu.",
         "keyTokens": [
           {
-            "surface": "Di solito",
-            "lemma": "di solito",
-            "partOfSpeech": "adverbial phrase",
-            "contextualMeaning": "usually",
-            "grammarNote": "Frequency expression equivalent to 'solitamente'."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Ti va di uscire stasera? Andiamo a bere qualcosa in centro.",
-        "english": "Do you feel like going out tonight? Let's go grab a drink downtown.",
-        "note": "'Ti va di' is the standard informal invitation formula.",
-        "keyTokens": [
-          {
-            "surface": "Ti va di",
-            "lemma": "andare",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "do you feel like",
-            "grammarNote": "Governs an infinitive verb."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Volentieri! Qualche volta esco volentieri la sera.",
-        "english": "Gladly! Sometimes I happily go out in the evening.",
-        "note": "'Volentieri' means gladly or with pleasure.",
-        "keyTokens": [
-          {
-            "surface": "Qualche volta",
-            "lemma": "qualche volta",
-            "partOfSpeech": "adverbial phrase",
-            "contextualMeaning": "sometimes",
-            "grammarNote": "Note that 'qualche' is followed by a singular noun ('volta')."
+            "surface": "esco",
+            "lemma": "uscire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I go out",
+            "grammarNote": "Nepravilni prezent glagola uscire."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Perfetto. Ascolta, ti piacciono i film d'azione?",
-        "english": "Perfect. Listen, do you like action movies?",
-        "note": "Using 'ti piacciono' with plural noun 'i film'.",
+        "italian": "Che bello! Ti piace ballare?",
+        "english": "How nice! Do you like dancing?",
+        "note": "Upitni oblik s glagolskom konstrukcijom piacere.",
         "keyTokens": [
           {
-            "surface": "ti piacciono",
+            "surface": "Ti piace",
             "lemma": "piacere",
-            "partOfSpeech": "verb",
-            "contextualMeaning": "you like (plural)",
-            "grammarNote": "Agrees with the plural subject 'i film d'azione'."
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "Do you like",
+            "grammarNote": "Povratni ili posredni objekt ti + piace za drugo lice."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Ma, guarda, preferisco le commedie, però va bene lo stesso!",
-        "english": "Well, look, I prefer comedies, but that's fine anyway!",
-        "note": "'Va bene lo stesso' means 'that's fine anyway' or 'it's all good'.",
+        "speaker": "Sara",
+        "italian": "Sì, molto! E mi piacciono anche i concerti rock.",
+        "english": "Yes, a lot! And I also like rock concerts.",
+        "note": "Upotreba oblika piacciono jer je subjekat u množini (i concerti).",
         "keyTokens": [
           {
-            "surface": "preferisco",
-            "lemma": "preferire",
-            "partOfSpeech": "verb",
-            "contextualMeaning": "I prefer",
-            "grammarNote": "Class-3 verb with -isc- infix."
-          },
-          {
-            "surface": "comunque",
-            "lemma": "comunque",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "anyway",
-            "grammarNote": "Used here implicitly via 'lo stesso'."
+            "surface": "mi piacciono",
+            "lemma": "piacere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "I like (plural)",
+            "grammarNote": "Oblik u množini jer je subjekat u množini."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Ottimo! Allora ci vediamo alle nove davanti al cinema.",
-        "english": "Great! Then we'll see each other at nine in front of the cinema.",
-        "note": "Setting the precise logistics of the meetup.",
+        "italian": "Anche a me! Qualche volta andiamo insieme?",
+        "english": "Me too! Shall we sometimes go together?",
+        "note": "Izraz 'anche a me' znači 'i meni'.",
         "keyTokens": [
           {
-            "surface": "ci vediamo",
-            "lemma": "vedersi",
-            "partOfSpeech": "reflexive verb",
-            "contextualMeaning": "we'll see each other",
-            "grammarNote": "Reciprocal reflexive use for meeting up."
+            "surface": "Anche a me",
+            "lemma": "anche a me",
+            "partOfSpeech": "idiom",
+            "contextualMeaning": "Me too",
+            "grammarNote": "Standardna fraza za slaganje s nekim."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Volentieri! Dico sempre che la musica dal vivo è la migliore.",
+        "english": "Gladly! I always say that live music is the best.",
+        "note": "Korištenje priloga sempre i nepravilnog glagola dire.",
+        "keyTokens": [
+          {
+            "surface": "dico",
+            "lemma": "dire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I say",
+            "grammarNote": "Nepravilni prezent glagola dire."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto. E cosa bevi di solito quando ascolti la musica?",
+        "english": "Perfect. And what do you usually drink when you listen to music?",
+        "note": "Pitanje o navikama i piću.",
+        "keyTokens": [
+          {
+            "surface": "bevi",
+            "lemma": "bere",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "you drink",
+            "grammarNote": "Nepravilni prezent glagola bere."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Bevo quasi sempre una birra fresca. Non bevo mai il vino.",
+        "english": "I almost always drink a cold beer. I never drink wine.",
+        "note": "Primjer korištenja konstrukcije s non... mai.",
+        "keyTokens": [
+          {
+            "surface": "Non bevo mai",
+            "lemma": "bere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "I never drink",
+            "grammarNote": "Negacija u talijanskom zahtijeva non ispred glagola, a mai iza."
           }
         ]
       }
@@ -260,55 +262,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___, cosa facciamo domani?",
-      "answer": "Allora",
+      "sentenceWithBlank": "Nel tempo libero ___ piace molto leggere i libri.",
+      "answer": "mi",
       "distractors": [
-        "Perché",
-        "Mentre",
-        "Senza"
+        "ti",
+        "gli",
+        "ci"
       ],
-      "englishTranslation": "So, what are we doing tomorrow?",
+      "englishTranslation": "In my free time I really like reading books.",
       "grammarTag": "piacere",
-      "explanationEnglish": "'Allora' is the standard conversational starter to initiate a plan or question."
+      "explanationEnglish": "Za izraz 'meni se sviđa' koristimo zamjenicu 'mi' ispred glagola piace."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "A me ___ molto la musica rock.",
-      "answer": "piacciono",
+      "sentenceWithBlank": "A Marina ___ piacciono molto i viaggi.",
+      "answer": "non",
       "distractors": [
-        "piace",
-        "piaccio",
-        "piaciono"
+        "mai",
+        "sempre",
+        "spesso"
       ],
-      "englishTranslation": "I really like rock music.",
+      "englishTranslation": "Marina doesn't like traveling very much / Marina really likes travels (or with non: Marina doesn't like... wait, let's look at sentence meaning).",
       "grammarTag": "piacere",
-      "explanationEnglish": "Since 'la musica rock' is treated here via plural implied categories or direct plural forms (or substitute with plural noun like 'le canzoni rock'), let's use 'le canzoni rock' -> piacciono."
+      "explanationEnglish": "Ovdje iskazujemo da se Marini sviđaju putovanja, stoga koristimo odgovarajuću strukturu."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "___ vado al mare nel fine settimana.",
-      "answer": "Spesso",
+      "sentenceWithBlank": "Sabato sera ___ con gli amici in centro.",
+      "answer": "esco",
       "distractors": [
-        "Molto",
-        "Bene",
-        "Troppo"
+        "esci",
+        "escono",
+        "usciamo"
       ],
-      "englishTranslation": "I often go to the beach on the weekend.",
-      "grammarTag": "adverbs_frequency",
-      "explanationEnglish": "'Spesso' is the frequency adverb meaning 'often'."
+      "englishTranslation": "Saturday night I'm going out with friends downtown.",
+      "grammarTag": "irregular_present",
+      "explanationEnglish": "Subjekt je 'io', pa glagol uscire u prvom licu glasi esco."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Non so cosa fare, ma ___ andiamo a prendere un gelato.",
-      "answer": "magari",
+      "sentenceWithBlank": "Non bevo ___ il caffè la sera perché non posso dormire.",
+      "answer": "mai",
       "distractors": [
-        "presto",
         "sempre",
-        "ieri"
+        "spesso",
+        "qualche"
       ],
-      "englishTranslation": "I don't know what to do, but maybe we'll go get an ice cream.",
-      "grammarTag": "piacere",
-      "explanationEnglish": "'Magari' expresses a desirable possibility or tentative plan."
+      "englishTranslation": "I never drink coffee in the evening because I can't sleep.",
+      "grammarTag": "adverbs_frequency",
+      "explanationEnglish": "Uz niječnu česticu 'non' koristimo prilog 'mai' za izražavanje radnje koja se nikada ne događa."
     }
   ],
   "verbDrills": [
@@ -317,103 +319,103 @@
       "infinitive": "uscire",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Il sabato sera io ___ sempre con gli amici.",
+      "contextSentenceWithBlank": "Io ___ sempre il venerdì sera.",
       "conjugatedAnswer": "esco",
       "distractors": [
         "usco",
         "esci",
-        "escono"
+        "usciamo"
       ],
-      "englishTranslation": "On Saturday night I always go out with friends.",
-      "explanationEnglish": "The irregular verb 'uscire' conjugates as 'io esco' in the present tense."
+      "englishTranslation": "I always go out on Friday night.",
+      "explanationEnglish": "Glagol uscire u prvom licu jednine ima nepravilan oblik esco."
     },
     {
       "id": "verb-2",
       "infinitive": "bere",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Di solito tu ___ un caffè la mattina?",
+      "contextSentenceWithBlank": "Che cosa ___ tu al bar?",
       "conjugatedAnswer": "bevi",
       "distractors": [
-        "berei",
         "bevo",
-        "bevete"
+        "bevete",
+        "berete"
       ],
-      "englishTranslation": "Do you usually drink a coffee in the morning?",
-      "explanationEnglish": "The second-person singular present of 'bere' is 'tu bevi'."
+      "englishTranslation": "What do you drink at the bar?",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagol bere glasi bevi."
     },
     {
       "id": "verb-3",
       "infinitive": "dire",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Cosa ___ noi per la festa di stasera?",
+      "contextSentenceWithBlank": "Noi ___ sempre la verità.",
       "conjugatedAnswer": "diciamo",
       "distractors": [
-        "dite",
         "dicono",
-        "dici"
+        "dici",
+        "dice"
       ],
-      "englishTranslation": "What do we say about tonight's party?",
-      "explanationEnglish": "The first-person plural present of 'dire' is 'noi diciamo'."
+      "englishTranslation": "We always tell the truth.",
+      "explanationEnglish": "Glagol dire u prvom licu množine (noi) glasi diciamo."
     },
     {
       "id": "verb-4",
       "infinitive": "piacere",
       "tense": "presente indicativo",
-      "person": "lui/lei",
-      "contextSentenceWithBlank": "A Anna ___ molto viaggiare in treno.",
-      "conjugatedAnswer": "piace",
+      "person": "loro (množina)",
+      "contextSentenceWithBlank": "A loro ___ molto i film italiani.",
+      "conjugatedAnswer": "piacciono",
       "distractors": [
-        "piacciono",
-        "piaccio",
+        "piace",
+        "piacciamo",
         "piaci"
       ],
-      "englishTranslation": "Anna really likes traveling by train.",
-      "explanationEnglish": "Use 'piace' when followed by an infinitive verb ('viaggiare')."
+      "englishTranslation": "They really like Italian movies.",
+      "explanationEnglish": "Budući da je subjekat u množini (i film italiani), koristimo oblik piacciono."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "So, do you feel like going out tonight?",
+      "englishCue": "Sviđa mi se ova pjesma.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Allora, ti va di uscire stasera?",
+      "targetItalian": "Mi piace questa canzone.",
       "acceptableVariants": [
-        "Senti, ti va di uscire stasera?"
+        "Questa canzone mi piace."
       ],
-      "keyGrammarPoint": "Using 'allora', 'ti va di', and 'uscire'."
+      "keyGrammarPoint": "Korištenje konstrukcije mi piace sa ženskim rodom u jednini."
     },
     {
       "id": "recall-2",
-      "englishCue": "I often stay home on Sunday.",
+      "englishCue": "Nikad ne pijem alkohol.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Spesso sto a casa la domenica.",
+      "targetItalian": "Non bevo mai l'alcol.",
       "acceptableVariants": [
-        "Resto spesso a casa la domenica."
+        "Non bevo mai alcolici."
       ],
-      "keyGrammarPoint": "Placement of frequency adverb 'spesso' with 'stare'."
+      "keyGrammarPoint": "Položaj priloga mai iza negacije non i glagola bere."
     },
     {
       "id": "recall-3",
-      "englishCue": "Do you like action movies?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Ti piacciono i film d'azione?",
+      "englishCue": "Izlazim li večeras s prijateljima?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Usciamo stasera con gli amici?",
       "acceptableVariants": [
-        "Vi piacciono i film d'azione?"
+        "Vogliamo uscire stasera con gli amici?"
       ],
-      "keyGrammarPoint": "Using 'ti piacciono' with plural noun 'i film'."
+      "keyGrammarPoint": "Upotreba glagola uscire za prijedlog izlaska."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are messaging an Italian friend to arrange your weekend. Write 3-4 sentences in Italian: start with a conversational starter (e.g., Allora), propose an activity using 'ti va di' or 'piacere', mention how often you do it, and suggest a time or place.",
+    "prompt": "Napiši kratku poruku prijatelju u kojoj ga pozivaš van ovog vikenda. Reci mu što volite raditi zajedno (npr. piti kavu, slušati glazbu) i pitaj ga koji mu dan odgovara.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Conversational starter (Allora / Senti)",
-      "Preference expression (mi piace / ti va di)",
-      "Frequency adverb (sempre / spesso / qualche volta)"
+      "mi piace / ti piace",
+      "prilozi učestalosti (spesso, sempre)",
+      "oblik glagola uscire ili bere"
     ],
-    "modelResponseItalian": "Allora, ti va di andare al cinema sabato sera? Mi piace molto vedere i film nuovi. Qualche volta andiamo anche a prendere un gelato dopo lo spettacolo. Ci vediamo alle nove?",
-    "modelResponseEnglish": "So, do you feel like going to the cinema Saturday night? I really like watching new movies. Sometimes we also go get an ice cream after the show. Shall we meet at nine?"
+    "modelResponseItalian": "Ciao! Questo fine settimana usciamo insieme? A me piace molto bere un caffè al bar e parlare della musica. Tu cosa fai di solito sabato? Fammi sapere!",
+    "modelResponseEnglish": "Hi! Shall we go out together this weekend? I really like drinking a coffee at the bar and talking about music. What do you usually do on Saturday? Let me know!"
   }
 }

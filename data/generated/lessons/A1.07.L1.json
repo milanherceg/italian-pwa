@@ -4,8 +4,8 @@
     "moduleId": "A1.07",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Demonstratives and Color Agreement",
-    "objective": "Master demonstrative adjectives (questo, quello) and color agreement when shopping for clothing and goods.",
+    "title": "Gramatika: Pokazni pridjevi questo i quello",
+    "objective": "Naučiti koristiti pokazne pridjeve questo i quello u talijanskom jeziku te pravilno slagati rod i broj.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "demonstratives",
@@ -15,226 +15,219 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Demonstrative Adjectives and Color Agreement",
-    "conciseRule": "Demonstrative adjectives (questo for close items, quello for distant items) must agree in gender and number with the noun they modify, often taking contracted forms similar to definite articles. Colors placed after nouns also match the noun in gender and number.",
-    "patternFormula": "questo/quello + noun OR noun + color (matching gender/number)",
+    "headline": "Pokazni pridjevi questo i quello",
+    "conciseRule": "Talijanski jezik ima dva glavna pokazna pridjeva: questo (ovaj/ova/ovo) koji označava nešto blisko govorniku, te quello (onaj/ona/ono) za nešto udaljenije. Za razliku od hrvatskog jezika koji razlikuje tri blizine (ovaj, taj, onaj), talijanski koristi questo za blizinu i quello za udaljenost. Pridjev quello se mijenja ovisno o rodu, broju i početnom glasu imenice, slično kao i određeni članovi.",
+    "patternFormula": "questo/quello + određeni član + imenica",
     "patternTable": [
       {
-        "cue": "Masculine singular (starting with consonant)",
+        "cue": "M. jednina (suglasnik)",
         "form": "questo / quel",
-        "example": "questo cappotto / quel cappotto"
+        "example": "questo libro / quel libro"
       },
       {
-        "cue": "Masculine singular (starting with s+consonant/z)",
+        "cue": "M. jednina (s+sugl./z/pn)",
         "form": "questo / quello",
         "example": "questo zaino / quello zaino"
       },
       {
-        "cue": "Feminine singular",
-        "form": "questa / quella",
-        "example": "questa giacca / quella giacca"
+        "cue": "M. množina (suglasnik)",
+        "form": "questi / quei",
+        "example": "questi libri / quei libri"
       },
       {
-        "cue": "Masculine plural",
-        "form": "questi / quei, quegli",
-        "example": "questi pantaloni / quei pantaloni"
+        "cue": "M. množina (s+sugl./vokal)",
+        "form": "questi / quegli",
+        "example": "questi zaini / quegli zaini"
       },
       {
-        "cue": "Feminine plural",
+        "cue": "Ž. jednina (suglasnik/vokal)",
+        "form": "questa / quella (quell')",
+        "example": "questa borsa / quella borsa"
+      },
+      {
+        "cue": "Ž. množina",
         "form": "queste / quelle",
-        "example": "queste scarpe / quelle scarpe"
+        "example": "queste borse / quelle borse"
       }
     ],
     "commonTraps": [
-      "Using 'quello' directly before a masculine noun without checking the initial letter; remember 'quel', 'quello', and 'quei', 'quegli' follow definite article rules.",
-      "Forgetting that color adjectives follow the noun and change endings (-o/-a for singular, -i/-e for plural)."
+      "Pogrešno korištenje oblika 'quello' ispred svake muške imenice u jednini umjesto 'quel' ispred suglasnika.",
+      "Zaboravljanje skraćivanja oblika quell' ispred imenica ženskog roda koje počinju vokalom (npr. quell'amica)."
     ],
     "examples": [
       {
-        "italian": "Vorrei comprare questa giacca blu.",
-        "english": "I would like to buy this blue jacket.",
-        "highlight": "questa giacca blu"
+        "italian": "Compro questa maglietta rossa.",
+        "english": "Kupujem ovu crvenu majicu.",
+        "highlight": "questa"
       },
       {
-        "italian": "Quanto costa quel cappotto nero?",
-        "english": "How much does that black coat cost?",
-        "highlight": "quel cappotto nero"
+        "italian": "Mi piace quel cappotto blu.",
+        "english": "Sviđa mi se onaj plavi kaput.",
+        "highlight": "quel"
       },
       {
-        "italian": "Mi piacciono quei pantaloni larghi.",
-        "english": "I like those loose trousers.",
-        "highlight": "quei pantaloni"
+        "italian": "Quanto costano quei pantaloni?",
+        "english": "Koliko koštaju one hlače?",
+        "highlight": "quei"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "giacca",
-      "italian": "la giacca",
-      "english": "jacket",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Refers to outerwear jackets or suit coats.",
-      "exampleItalian": "Questa giacca è elegante.",
-      "exampleEnglish": "This jacket is elegant."
+      "lemma": "questo",
+      "italian": "questo",
+      "english": "ovaj",
+      "partOfSpeech": "demonstrative adjective",
+      "usageNote": "Mijenja se po rodovima i brojevima (questa, questi, queste).",
+      "exampleItalian": "Questo vestito è elegante.",
+      "exampleEnglish": "Ova haljina je elegantna."
     },
     {
-      "lemma": "cappotto",
-      "italian": "il cappotto",
-      "english": "coat",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Heavy winter coat.",
-      "exampleItalian": "Quel cappotto è molto caldo.",
-      "exampleEnglish": "That coat is very warm."
+      "lemma": "quello",
+      "italian": "quello",
+      "english": "onaj",
+      "partOfSpeech": "demonstrative adjective",
+      "usageNote": "Ima nepravilne oblike poput quel, quegli, quella.",
+      "exampleItalian": "Voglio comprare quel giubbotto.",
+      "exampleEnglish": "Želim kupiti onaj jaknu."
+    },
+    {
+      "lemma": "maglietta",
+      "italian": "la maglietta",
+      "english": "majica kratkih rukava",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Česta riječ u trgovinama odjećom.",
+      "exampleItalian": "Cerco una maglietta nera.",
+      "exampleEnglish": "Tražim crnu majicu."
     },
     {
       "lemma": "pantaloni",
       "italian": "i pantaloni",
-      "english": "trousers / pants",
+      "english": "hlače",
       "partOfSpeech": "masculine plural noun",
-      "usageNote": "Always used in the plural form in Italian.",
-      "exampleItalian": "Cerco dei pantaloni neri.",
-      "exampleEnglish": "I am looking for black trousers."
+      "usageNote": "U talijanskom je ovo isključivo množina.",
+      "exampleItalian": "Questi pantaloni sono stretti.",
+      "exampleEnglish": "Ove hlače su uske."
     },
     {
-      "lemma": "scarpa",
-      "italian": "la scarpa",
-      "english": "shoe",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Usually referred to in plural (le scarpe).",
-      "exampleItalian": "Queste scarpe sono comode.",
-      "exampleEnglish": "These shoes are comfortable."
+      "lemma": "prezzo",
+      "italian": "il prezzo",
+      "english": "cijena",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se pri upitu o cijeni.",
+      "exampleItalian": "Qual è il prezzo di questa camicia?",
+      "exampleEnglish": "Koja je cijena ove košulje?"
     },
     {
-      "lemma": "blu",
-      "italian": "blu",
-      "english": "blue",
+      "lemma": "caro",
+      "italian": "caro",
+      "english": "skup",
       "partOfSpeech": "adjective",
-      "usageNote": "Invariable color adjective; does not change endings.",
-      "exampleItalian": "Ho comprato una camicia blu.",
-      "exampleEnglish": "I bought a blue shirt."
+      "usageNote": "Može značiti i 'drag' u drugačijem kontekstu.",
+      "exampleItalian": "Questo cappotto è troppo caro.",
+      "exampleEnglish": "Ovaj kaput je previše skup."
     },
     {
-      "lemma": "nero",
-      "italian": "nero/a",
-      "english": "black",
-      "partOfSpeech": "adjective",
-      "usageNote": "Standard color adjective that agrees in gender and number.",
-      "exampleItalian": "Il vestito nero è perfetto.",
-      "exampleEnglish": "The black dress is perfect."
+      "lemma": "troppo",
+      "italian": "troppo",
+      "english": "previše",
+      "partOfSpeech": "adverb",
+      "usageNote": "Kao prilog se ne mijenja.",
+      "exampleItalian": "Costa troppo.",
+      "exampleEnglish": "Košta previše."
     }
   ],
   "dialogue": {
-    "setting": "A customer is shopping in a clothing boutique and asking the shop assistant about different items.",
-    "register": "neutral",
+    "setting": "Kupac razgovara s prodavačem u trgovini odjećom o odabiru jakne i majice.",
+    "register": "informal",
     "lines": [
       {
-        "speaker": "Cliente",
-        "italian": "Scusi, quanto costa questa giacca?",
-        "english": "Excuse me, how much does this jacket cost?",
-        "note": "Use 'questa' for an item near the speaker.",
+        "speaker": "Marco",
+        "italian": "Scusi, posso provare questa giacca?",
+        "english": "Oprostite, mogu li probati ovu jaknu?",
+        "note": "Korištenje izraza 'posso provare' za probavanje odjeće.",
         "keyTokens": [
           {
             "surface": "questa",
             "lemma": "questo",
             "partOfSpeech": "demonstrative adjective",
-            "contextualMeaning": "this",
-            "grammarNote": "Feminine singular demonstrative agreeing with giacca."
-          },
-          {
-            "surface": "giacca",
-            "lemma": "giacca",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "jacket",
-            "grammarNote": "Standard feminine singular noun."
+            "contextualMeaning": "ovu",
+            "grammarNote": "Pokazni pridjev ženskog roda u jednini."
           }
         ]
       },
       {
         "speaker": "Commesso",
-        "italian": "Questa giacca costa ottanta euro, signora.",
-        "english": "This jacket costs eighty euros, madam.",
-        "note": "Polite address using 'signora'.",
-        "keyTokens": [
-          {
-            "surface": "costa",
-            "lemma": "costare",
-            "partOfSpeech": "verb (3rd sg. present)",
-            "contextualMeaning": "costs",
-            "grammarNote": "Present indicative of costare."
-          }
-        ]
-      },
-      {
-        "speaker": "Cliente",
-        "italian": "E invece quel cappotto là vicino alla vetrina?",
-        "english": "And what about that coat over there near the window?",
-        "note": "Use 'quel' before a masculine singular noun starting with a consonant.",
+        "italian": "Certamente! E che ne dice di quel maglione blu?",
+        "english": "Svakako! A što kažete na onaj plavi džemper?",
+        "note": "Uvođenje pridjeva quello u obliku quel ispred muškog roda na suglasnik.",
         "keyTokens": [
           {
             "surface": "quel",
             "lemma": "quello",
             "partOfSpeech": "demonstrative adjective",
-            "contextualMeaning": "that",
-            "grammarNote": "Contracted masculine singular form before consonants."
-          },
+            "contextualMeaning": "onaj",
+            "grammarNote": "Skraćeni oblik pridjeva quello ispred muške imenice na suglasnik."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "No, preferisco questi pantaloni neri.",
+        "english": "Ne, radije bih ove crne hlače.",
+        "note": "Množina muškog roda za pokazni pridjev.",
+        "keyTokens": [
           {
-            "surface": "cappotto",
-            "lemma": "cappotto",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "coat",
-            "grammarNote": "Masculine singular noun."
+            "surface": "questi",
+            "lemma": "questo",
+            "partOfSpeech": "demonstrative adjective",
+            "contextualMeaning": "ove",
+            "grammarNote": "Pokazni pridjev u muškom rodu, množina."
           }
         ]
       },
       {
         "speaker": "Commesso",
-        "italian": "Quel cappotto nero è in offerta a centocinquanta euro.",
-        "english": "That black coat is on sale for one hundred and fifty euros.",
-        "note": "Adjective 'nero' follows the noun and agrees with 'cappotto'.",
+        "italian": "Quei pantaloni là sono molto eleganti.",
+        "english": "One tamo hlače su jako elegantne.",
+        "note": "Kombinacija quello i priložne oznake mjesto 'là'.",
         "keyTokens": [
           {
-            "surface": "nero",
-            "lemma": "nero",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "black",
-            "grammarNote": "Masculine singular adjective matching cappotto."
-          }
-        ]
-      },
-      {
-        "speaker": "Cliente",
-        "italian": "Mi piacciono anche quei pantaloni blu.",
-        "english": "I also like those blue trousers.",
-        "note": "'quei' is the plural demonstrative for masculine nouns starting with a consonant.",
-        "keyTokens": [
-          {
-            "surface": "quei",
+            "surface": "Quei",
             "lemma": "quello",
             "partOfSpeech": "demonstrative adjective",
-            "contextualMeaning": "those",
-            "grammarNote": "Plural form corresponding to 'quel'."
-          },
+            "contextualMeaning": "one",
+            "grammarNote": "Oblik za mušku množinu ispred suglasnika."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Quanto costa tutto insieme?",
+        "english": "Koliko sve zajedno košta?",
+        "note": "Standardni upit za ukupnu cijenu.",
+        "keyTokens": [
           {
-            "surface": "blu",
-            "lemma": "blu",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "blue",
-            "grammarNote": "Invariable color adjective."
+            "surface": "costa",
+            "lemma": "costare",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "košta",
+            "grammarNote": "Prezent glagola costare u 3. licu jednine."
           }
         ]
       },
       {
         "speaker": "Commesso",
-        "italian": "Sono eccellenti. Vuole provarli?",
-        "english": "They are excellent. Would you like to try them on?",
-        "note": "Direct pronoun attachment with infinitive.",
+        "italian": "Sono centoventi euro in totale.",
+        "english": "Ukupno je sto dvadeset eura.",
+        "note": "Korištenje glagola essere u množini.",
         "keyTokens": [
           {
-            "surface": "provarli",
-            "lemma": "provare",
-            "partOfSpeech": "verb infinitive + pronoun",
-            "contextualMeaning": "to try them on",
-            "grammarNote": "Infinitive with direct object pronoun 'li'."
+            "surface": "euro",
+            "lemma": "euro",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "eura",
+            "grammarNote": "Riječ euro se u talijanskom ne mijenja u množini."
           }
         ]
       }
@@ -243,55 +236,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Vorrei comprare ___ giacca rossa.",
-      "answer": "questa",
+      "sentenceWithBlank": "Voglio comprare ___ cappotto.",
+      "answer": "quel",
       "distractors": [
         "questo",
-        "questi",
-        "queste"
+        "quella",
+        "quello"
       ],
-      "englishTranslation": "I would like to buy this red jacket.",
+      "englishTranslation": "Želim kupiti onaj kaput.",
       "grammarTag": "demonstratives",
-      "explanationEnglish": "Feminine singular noun 'giacca' requires the feminine singular demonstrative 'questa'."
+      "explanationEnglish": "Ispred muške imenice u jednini koja počinje suglasnikom koristi se skraćeni oblik 'quel'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Guarda ___ cappotto elegante!",
-      "answer": "quel",
+      "sentenceWithBlank": "Mi piacciono ___ scarpe.",
+      "answer": "queste",
       "distractors": [
-        "quello",
-        "quelli",
-        "quelle"
+        "questa",
+        "questi",
+        "quello"
       ],
-      "englishTranslation": "Look at that elegant coat!",
+      "englishTranslation": "Sviđaju mi se ove cipele.",
       "grammarTag": "demonstratives",
-      "explanationEnglish": "Masculine singular noun 'cappotto' starting with a consonant takes 'quel'."
+      "explanationEnglish": "Imenica 'scarpe' je ženskog roda u množini, pa traži oblik 'queste'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Compro ___ scarpe comode per camminare.",
-      "answer": "queste",
+      "sentenceWithBlank": "Non compro ___ zaino perché è troppo caro.",
+      "answer": "quello",
       "distractors": [
-        "questi",
-        "questa",
-        "questo"
+        "quel",
+        "quei",
+        "quella"
       ],
-      "englishTranslation": "I am buying these comfortable shoes for walking.",
+      "englishTranslation": "Ne kupujem onaj ruksak jer je previše skup.",
       "grammarTag": "demonstratives",
-      "explanationEnglish": "Feminine plural noun 'scarpe' requires the feminine plural demonstrative 'queste'."
+      "explanationEnglish": "Ispred muške imenice koja počinje sa s+suglasnik ('zaino') koristi se 'quello'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Non mi piacciono ___ pantaloni larghi.",
+      "sentenceWithBlank": "Quanto costano ___ libri?",
       "answer": "quei",
       "distractors": [
-        "quegli",
-        "quello",
+        "questo",
+        "que gli",
         "quella"
       ],
-      "englishTranslation": "I don't like those loose trousers.",
+      "englishTranslation": "Koliko koštaju one knjige?",
       "grammarTag": "demonstratives",
-      "explanationEnglish": "Masculine plural noun 'pantaloni' starting with a consonant takes 'quei'."
+      "explanationEnglish": "Za mušku množinu ispred suglasnika koristi se oblik 'quei'."
     }
   ],
   "verbDrills": [
@@ -303,100 +296,100 @@
       "contextSentenceWithBlank": "Quanto ___ questa camicia?",
       "conjugatedAnswer": "costa",
       "distractors": [
-        "costo",
-        "costiamo",
-        "costano"
+        "costano",
+        "costate",
+        "costo"
       ],
-      "englishTranslation": "How much does this shirt cost?",
-      "explanationEnglish": "Third person singular 'costa' agrees with the singular subject 'questa camicia'."
+      "englishTranslation": "Koliko košta ova košulja?",
+      "explanationEnglish": "Za jedninu imenice (camicia) koristi se 3. lice jednine 'costa'."
     },
     {
       "id": "verb-2",
       "infinitive": "volere",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ comprare un cappotto nuovo.",
+      "contextSentenceWithBlank": "Io ___ comprare un vestito nuovo.",
       "conjugatedAnswer": "voglio",
       "distractors": [
         "vuole",
         "vogliamo",
         "vuoi"
       ],
-      "englishTranslation": "I want to buy a new coat.",
-      "explanationEnglish": "First person singular of volere is 'voglio'."
+      "englishTranslation": "Ja želim kupiti novu haljinu.",
+      "explanationEnglish": "Nepravilan glagol volere u 1. licu jednine glasi 'voglio'."
     },
     {
       "id": "verb-3",
-      "infinitive": "piacere",
+      "infinitive": "pagare",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "Mi ___ queste scarpe.",
-      "conjugatedAnswer": "piacciono",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ con la carta o in contanti?",
+      "conjugatedAnswer": "paghi",
       "distractors": [
-        "piace",
-        "piacciamo",
-        "piaci"
+        "paga",
+        "pagate",
+        "pago"
       ],
-      "englishTranslation": "I like these shoes.",
-      "explanationEnglish": "Plural subject 'queste scarpe' requires the plural verb form 'piacciono'."
+      "englishTranslation": "Plaćaš li ti karticom ili gotovinom?",
+      "explanationEnglish": "U 2. licu jednine glagola na -are (pagare) dodaje se slovo h radi očuvanja izgovora: paghi."
     },
     {
       "id": "verb-4",
-      "infinitive": "provare",
+      "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Vuoi ___ questa giacca?",
-      "conjugatedAnswer": "provare",
+      "person": "loro",
+      "contextSentenceWithBlank": "Questi pantaloni ___ troppo lunghi.",
+      "conjugatedAnswer": "sono",
       "distractors": [
-        "provo",
-        "proviamo",
-        "provano"
+        "è",
+        "siamo",
+        "sete"
       ],
-      "englishTranslation": "Do you want to try on this jacket?",
-      "explanationEnglish": "After a modal verb like 'vuoi', the second verb remains in the infinitive form 'provare'."
+      "englishTranslation": "Ove hlače su preduge.",
+      "explanationEnglish": "Imenica pantaloni je u množini, stoga koristimo oblik 'sono'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "How much does this jacket cost?",
+      "englishCue": "Želim probati ovu crvenu majicu.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Quanto costa questa giacca?",
+      "targetItalian": "Voglio provare questa maglietta rossa.",
       "acceptableVariants": [
-        "Quanto viene questa giacca?"
+        "Desidero provare questa maglietta rossa."
       ],
-      "keyGrammarPoint": "Use 'questo' demonstrative and singular verb 'costa'."
+      "keyGrammarPoint": "Korištenje glagola volere + infinitiv i pokaznog pridjeva questo u ženskom rodu."
     },
     {
       "id": "recall-2",
-      "englishCue": "I want to buy those black shoes.",
+      "englishCue": "Koliko koštaju one hlače?",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Voglio comprare quelle scarpe nere.",
+      "targetItalian": "Quanto costano quei pantaloni?",
       "acceptableVariants": [
-        "Desidero comprare quelle scarpe nere."
+        "Quanto costano quei pantaloni là?"
       ],
-      "keyGrammarPoint": "Plural feminine demonstrative 'quelle' and color agreement 'nere'."
+      "keyGrammarPoint": "Uporaba oblika quei za mušku množinu ispred suglasnika."
     },
     {
       "id": "recall-3",
-      "englishCue": "Do you like that blue coat?",
-      "spokenPauseSeconds": 7,
-      "targetItalian": "Ti piace quel cappotto blu?",
+      "englishCue": "Onaj kaput je preskup.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Quel cappotto è troppo caro.",
       "acceptableVariants": [
-        "Le piace quel cappotto blu?"
+        "Quello cappotto è troppo caro."
       ],
-      "keyGrammarPoint": "Use 'quel' before masculine singular noun and invariable color 'blu'."
+      "keyGrammarPoint": "Pravilna upotreba skraćenog oblika quel ispred muške imenice na suglasnik."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are at a clothing store in Italy. Write a short message to a friend describing 3 items you are looking at, including their colors and whether you like them.",
-    "targetSentencesCount": 3,
+    "prompt": "Napišite kratak opis u 3 do 4 rečenice o tome što kupujete u trgovini odjećom. Koristite pokazne pridjeve (questo, quello) i izraze za boje i cijene.",
+    "targetSentencesCount": 4,
     "targetStructures": [
-      "Demonstratives (questo/quello and forms)",
-      "Color adjective agreement",
-      "Expressing likes with piacere"
+      "questo / quello",
+      "slaganje boja i pridjeva",
+      "izrazi za cijenu i kupovinu"
     ],
-    "modelResponseItalian": "Oggi sono in negozio. Mi piace molto questa giacca rossa. Voglio comprare anche quel cappotto nero e quei pantaloni blu.",
-    "modelResponseEnglish": "Today I am at the store. I really like this red jacket. I also want to buy that black coat and those blue trousers."
+    "modelResponseItalian": "Oggi vado in negozio. Compro questa maglietta blu e quel giubbotto nero. Questo vestito elegante costa settanta euro. Secondo me, il prezzo è molto buono.",
+    "modelResponseEnglish": "Danas idem u trgovinu. Kupujem ovu plavu majicu i onaj crni kaput. Ova elegantna haljina košta sedamdeset eura. Po mom mišljenju, cijena je jako dobra."
   }
 }

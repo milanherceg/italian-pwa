@@ -4,8 +4,8 @@
     "moduleId": "A1.03",
     "cefrLevel": "A1",
     "orderIndex": 3,
-    "title": "Practice: Numbers, Time, and Calendar Mastery",
-    "objective": "Consolidate cardinal numbers, telling time, days, months, and essential prepositions through integrated drills and contrastive practice.",
+    "title": "Vježba: Vrijeme, brojevi i kalendar",
+    "objective": "Integrirati znanje o brojevima, kazivanju vremena i vremenskim prijedlozima kroz mješovite vježbe i kontrastivnu praksu za govorne situacije.",
     "estimatedMinutes": 16,
     "grammarTags": [
       "numbers",
@@ -15,208 +15,206 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Mastering Time, Dates, and Prepositions",
-    "conciseRule": "Use 'sono le' for hours after one, and 'è l'una' for one o'clock. Combine the preposition 'a' with hours (alle due), 'in' with months and seasons (in gennaio, in estate), and 'di' for possession or origin.",
-    "patternFormula": "è l'una / sono le [ora] + alle [ora] | in [mese/stagione] | di [origine/possesso]",
+    "headline": "Sveobuhvatni vodič: Vrijeme, brojevi i prijedlozi",
+    "conciseRule": "U talijanskom se za kazivanje sata koristi glagol essere uz ženski rod određenog člana (è l'una, sono le due). Za sate koristimo prijedlog 'alle', dok za mjesece i godine koristimo 'in', a za dane u tjednu 'di' (ili bez prijedloga za specifičan dan).",
+    "patternFormula": "Sono le + [broj sata] + e + [minute] / meno + [minute]",
     "patternTable": [
       {
-        "cue": "One o'clock",
-        "form": "è l'una",
-        "example": "È l'una e un quarto."
+        "cue": "13:15 (Jedanaest i petnaest)",
+        "form": "Sono le tredici e un quarto",
+        "example": "È l'una e un quarto (1:15)"
       },
       {
-        "cue": "Two o'clock onwards",
-        "form": "sono le + [numero]",
-        "example": "Sono le tre e mezza."
+        "cue": "U ponedjeljak (specifičan dan)",
+        "form": "Il lunedì",
+        "example": "Lavoro il lunedì."
       },
       {
-        "cue": "At what time",
-        "form": "alle + [ora]",
-        "example": "Ci vediamo alle otto."
+        "cue": "U svibnju (mjesec)",
+        "form": "In maggio",
+        "example": "Vado in Italia in maggio."
       },
       {
-        "cue": "Months and seasons",
-        "form": "in + [mese/stagione]",
-        "example": "Vengo in Italia in agosto."
+        "cue": "U pet sati (točno vrijeme)",
+        "form": "Alle cinque",
+        "example": "Ci vediamo alle cinque."
+      },
+      {
+        "cue": "Podrijetlo / Grad",
+        "form": "Di + grad",
+        "example": "Sono di Roma."
       }
     ],
     "commonTraps": [
-      "Saying 'sono l'una' instead of 'è l'una' for one o'clock.",
-      "Using 'a' instead of 'in' before months (use 'in gennaio', not 'a gennaio').",
-      "Forgetting to contract prepositions with definite articles (e.g., di + il = del)."
+      "Zaboravljanje ženskog roda člana uz sate (reći 'sono i tre' umjesto 'sono le tre').",
+      "Korištenje pogrešnog prijedloga za mjesece: Hrvati često doslovno prevode 'u svibnju' s 'a maggio' umjesto ispravnog 'in maggio'.",
+      "Miješanje brojeva ventuno i trentuno s članovima (npr. ventuno studenti - imenica u jednini nakon ventuno)."
     ],
     "examples": [
       {
-        "italian": "Il treno parte alle quindici e trenta.",
-        "english": "The train leaves at fifteen thirty.",
-        "highlight": "alle"
+        "italian": "Che ore sono? Sono le nove e dieci.",
+        "english": "What time is it? It is nine ten.",
+        "highlight": "Sono le nove e dieci"
       },
       {
-        "italian": "Il mio compleanno è in primavera.",
-        "english": "My birthday is in spring.",
-        "highlight": "in"
+        "italian": "Il negozio apre alle otto di mattina.",
+        "english": "The shop opens at eight in the morning.",
+        "highlight": "alle otto"
       },
       {
-        "italian": "Sono le due del pomeriggio.",
-        "english": "It is two in the afternoon.",
-        "highlight": "del"
+        "italian": "Siamo nati in luglio.",
+        "english": "We were born in July.",
+        "highlight": "in luglio"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "appuntamento",
-      "italian": "l'appuntamento",
-      "english": "appointment",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Used for both professional and casual meetings.",
-      "exampleItalian": "Ho un appuntamento alle dieci.",
-      "exampleEnglish": "I have an appointment at ten."
-    },
-    {
-      "lemma": "orario",
-      "italian": "l'orario",
-      "english": "schedule / timetable",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Refers to opening hours or train/bus schedules.",
-      "exampleItalian": "Qual è l'orario di apertura?",
-      "exampleEnglish": "What are the opening hours?"
+      "lemma": "puntuale",
+      "italian": "puntuale",
+      "english": "točan / točna",
+      "partOfSpeech": "adjective",
+      "usageNote": "Koristi se za osobe ili vlakove/rasporede koji stižu na vrijeme.",
+      "exampleItalian": "Il treno è sempre puntuale.",
+      "exampleEnglish": "Vlak je uvijek točan."
     },
     {
       "lemma": "ritardo",
       "italian": "il ritardo",
-      "english": "delay / lateness",
+      "english": "kašnjenje",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Commonly used with the verb 'essere' (essere in ritardo).",
-      "exampleItalian": "Il treno è in ritardo.",
-      "exampleEnglish": "The train is delayed."
+      "usageNote": "Često u izrazu 'essere in ritardo' (kasniti).",
+      "exampleItalian": "Scusa, sono in ritardo di dieci minuti.",
+      "exampleEnglish": "Oprosti, kasnim deset minuta."
     },
     {
-      "lemma": "puntuale",
-      "italian": "puntuale",
-      "english": "on time / punctual",
-      "partOfSpeech": "adjective",
-      "usageNote": "Invariable for masculine and feminine singular (-i in plural).",
-      "exampleItalian": "Maria è sempre puntuale.",
-      "exampleEnglish": "Maria is always on time."
+      "lemma": "anticipo",
+      "italian": "l'anticipo",
+      "english": "raniji dolazak / prednost",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Suprotno od ritardo; izraz 'in anticipo' znači ranije.",
+      "exampleItalian": "Siamo arrivati con un po' di anticipo.",
+      "exampleEnglish": "Stigli smo malo ranije."
     },
     {
       "lemma": "circa",
       "italian": "circa",
-      "english": "approximately / around",
+      "english": "otprilike",
       "partOfSpeech": "adverb",
-      "usageNote": "Often placed before numbers or times.",
-      "exampleItalian": "Arrivo in circa dieci minuti.",
-      "exampleEnglish": "I am arriving in about ten minutes."
+      "usageNote": "Koristi se ispred brojeva za izražavanje približne vrijednosti.",
+      "exampleItalian": "Ci vorranno circa trenta minuti.",
+      "exampleEnglish": "Trebat će otprilike trideset minuta."
     },
     {
-      "lemma": "subito",
-      "italian": "subito",
-      "english": "immediately / right away",
+      "lemma": "finalmente",
+      "italian": "finalmente",
+      "english": "konačno / napokon",
       "partOfSpeech": "adverb",
-      "usageNote": "Emphasizes prompt action.",
-      "exampleItalian": "Partiamo subito?",
-      "exampleEnglish": "Are we leaving right away?"
+      "usageNote": "Izražava olakšanje ili ispunjenje dugog očekivanja.",
+      "exampleItalian": "Finalmente è venerdì!",
+      "exampleEnglish": "Napokon je petak!"
+    },
+    {
+      "lemma": "durante",
+      "italian": "durante",
+      "english": "tijekom",
+      "partOfSpeech": "preposition",
+      "usageNote": "Prijedlog koji se koristi za radnje koje se odvijaju u nekom vremenskom razdoblju.",
+      "exampleItalian": "Cosa fai durante la settimana?",
+      "exampleEnglish": "Što radiš tijekom tjedna?"
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia confirm their meeting details outside a café.",
-    "register": "neutral",
+    "setting": "Marco i Ana dogovaraju sastanak ispred kolodvora i razgovaraju o vremenu i rasporedu.",
+    "register": "informal",
     "lines": [
       {
-        "speaker": "Giulia",
-        "italian": "Scusa il ritardo! Che ore sono?",
-        "english": "Sorry for the delay! What time is it?",
-        "note": "A common informal opening when running late.",
+        "speaker": "Anna",
+        "italian": "Ciao Marco! Che ore sono?",
+        "english": "Bok Marco! Koliko je sati?",
+        "note": "Standardni upit za vrijeme.",
         "keyTokens": [
-          {
-            "surface": "ritardo",
-            "lemma": "ritardo",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "delay",
-            "grammarNote": "Used in the fixed expression 'essere in ritardo'."
-          },
           {
             "surface": "Che ore sono",
             "lemma": "che ore essere",
             "partOfSpeech": "phrase",
-            "contextualMeaning": "What time is it",
-            "grammarNote": "Standard plural question for hours beyond one."
+            "contextualMeaning": "Koliko je sati",
+            "grammarNote": "Uvijek u množini osim za 1 sat (È l'una)."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Non ti preoccupare. Sono le tre e un quarto.",
-        "english": "Don't worry. It is a quarter past three.",
-        "note": "Notice 'sono le' for plural hours.",
+        "italian": "Ciao Anna! Sono le otto e mezzo.",
+        "english": "Bok Anna! Osam je i pol.",
+        "note": "Izraz 'e mezzo' ili 'e trenta' za pola sata.",
         "keyTokens": [
           {
-            "surface": "tre e un quarto",
-            "lemma": "tre e un quarto",
+            "surface": "Sono le otto e mezzo",
+            "lemma": "essere le otto e mezzo",
             "partOfSpeech": "phrase",
-            "contextualMeaning": "quarter past three",
-            "grammarNote": "Combination of number and fraction."
+            "contextualMeaning": "Osam je i pol",
+            "grammarNote": "Ženski rod množine slaže se s izostavljenom riječju 'ore'."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Perfetto, il nostro appuntamento è alle quindici e trenta.",
-        "english": "Perfect, our appointment is at fifteen thirty.",
-        "note": "Using the 24-hour clock format.",
+        "speaker": "Anna",
+        "italian": "Perfetto! Il treno parte alle nove in punto.",
+        "english": "Savršeno! Vlak kreće točno u devet.",
+        "note": "'In punto' označava točno vrijeme.",
         "keyTokens": [
           {
-            "surface": "appuntamento",
-            "lemma": "appuntamento",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "appointment",
-            "grammarNote": "Masculine noun starting with a vowel."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Esatto. Abbiamo circa quindici minuti prima di entrare.",
-        "english": "Exactly. We have about fifteen minutes before going in.",
-        "note": "Using 'circa' for approximation.",
-        "keyTokens": [
-          {
-            "surface": "circa",
-            "lemma": "circa",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "approximately",
-            "grammarNote": "Invariable adverb."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Prendiamo un caffè veloce al bar qui vicino?",
-        "english": "Shall we grab a quick coffee at the café nearby?",
-        "note": "A natural conversational suggestion.",
-        "keyTokens": [
-          {
-            "surface": "caffè",
-            "lemma": "caffè",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "coffee",
-            "grammarNote": "Invariable masculine noun ending in an accented vowel."
+            "surface": "alle nove in punto",
+            "lemma": "a nove in punto",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "točno u devet",
+            "grammarNote": "Prijedlog 'a' spaja se s članom 'le' u 'alle'."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Certamente, andiamo subito!",
-        "english": "Certainly, let's go right away!",
-        "note": "Enthusiastic agreement.",
+        "italian": "Sì, e ricordati che domani è lunedì.",
+        "english": "Da, i sjeti se da je sutra ponedjeljak.",
+        "note": "Dani u tjednu ne traže uvijek član ako označavaju redovitu radnju, ali ovdje je dan predikat.",
         "keyTokens": [
           {
-            "surface": "subito",
-            "lemma": "subito",
+            "surface": "lunedì",
+            "lemma": "lunedì",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "ponedjeljak",
+            "grammarNote": "Nepromjenjiva imenica muškog roda s naglaskom na zadnjem slogu."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Non me lo ricordare! Odio il lunedì mattina.",
+        "english": "Nemoj me podsjećati na to! Mrzim ponedjeljak ujutro.",
+        "note": "Izraz 'mattina' označava jutro.",
+        "keyTokens": [
+          {
+            "surface": "mattina",
+            "lemma": "mattina",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "jutro",
+            "grammarNote": "Ženski rod koji se često koristi s prijedlozima 'di' ili 'la'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Tranquilla, finalmente venerdì andiamo in vacanza!",
+        "english": "Bez brige, napokon u petak idemo na godišnji odmor!",
+        "note": "Izraz 'in vacanza' za odlazak na odmor.",
+        "keyTokens": [
+          {
+            "surface": "finalmente",
+            "lemma": "finalmente",
             "partOfSpeech": "adverb",
-            "contextualMeaning": "immediately",
-            "grammarNote": "Indicates urgency."
+            "contextualMeaning": "napokon",
+            "grammarNote": "Prilog za izražavanje konačnog ispunjenja."
           }
         ]
       }
@@ -225,68 +223,68 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "La riunione è fissata ___ tre del pomeriggio.",
+      "sentenceWithBlank": "La lezione comincia ___ otto in punto.",
       "answer": "alle",
       "distractors": [
-        "a",
-        "in",
-        "per"
+        "nei",
+        "sul",
+        "degli"
       ],
-      "englishTranslation": "The meeting is scheduled at three in the afternoon.",
+      "englishTranslation": "Lekcija počinje točno u osam.",
       "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "Use 'alle' (a + le) before plural clock hours."
+      "explanationEnglish": "Za sat se koristi prijedlog 'a' koji se spojeno s određenim članom 'le' pretvara u 'alle'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Il corso di italiano inizia ___ settembre.",
+      "sentenceWithBlank": "Il mio compleanno è ___ maggio.",
       "answer": "in",
       "distractors": [
         "a",
-        "di",
-        "su"
+        "su",
+        "per"
       ],
-      "englishTranslation": "The Italian course begins in September.",
+      "englishTranslation": "Moj rođendan je u svibnju.",
       "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "Use the preposition 'in' before months and seasons."
+      "explanationEnglish": "Ispred mjeseci i godišnjih doba u talijanskom obavezno koristimo prijedlog 'in'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Scusa, oggi sono ___ ritardo di dieci minuti.",
-      "answer": "in",
+      "sentenceWithBlank": "Che ore sono? Sono ___ tre e un quarto.",
+      "answer": "le",
       "distractors": [
-        "a",
-        "di",
-        "per"
+        "i",
+        "gli",
+        "la"
       ],
-      "englishTranslation": "Sorry, today I am ten minutes late.",
-      "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "The idiomatic expression for being late is 'essere in ritardo'."
+      "englishTranslation": "Koliko je sati? Tri je i petnaest.",
+      "grammarTag": "telling_time",
+      "explanationEnglish": "Sati u talijanskom zahtijevaju ženski rod množine određenog člana 'le'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "___ l'una e mezza quando arriviamo al ristorante.",
-      "answer": "È",
+      "sentenceWithBlank": "Ho comprato ___ libri per il corso.",
+      "answer": "ventuno",
       "distractors": [
-        "Sono",
-        "Ha",
-        "Fanno"
+        "ventuna",
+        "ventidue",
+        "trentasette"
       ],
-      "englishTranslation": "It is half past one when we arrive at the restaurant.",
-      "grammarTag": "telling_time",
-      "explanationEnglish": "Use the singular verb 'è' with 'l'una'."
+      "englishTranslation": "Kupio sam dvadeset i jednu knjigu za tečaj.",
+      "grammarTag": "numbers",
+      "explanationEnglish": "Broj završava na 'uno', ali imenica 'libri' je muškog roda u množini, pa oblik ostaje 'ventuno'."
     },
     {
       "id": "cloze-5",
-      "sentenceWithBlank": "Il treno arriva al binario quattro tra ___ minuti.",
-      "answer": "cento",
+      "sentenceWithBlank": "Scusa per il ritardo, il treno non è ___.",
+      "answer": "puntuale",
       "distractors": [
-        "centesimo",
-        "centinaio",
-        "centesimi"
+        "circa",
+        "finalmente",
+        "durante"
       ],
-      "englishTranslation": "The train arrives at platform four in a hundred minutes.",
+      "englishTranslation": "Ispričavam se zbog kašnjenja, vlak nije točan.",
       "grammarTag": "numbers",
-      "explanationEnglish": "Cardinal number 'cento' is used here without modification before minutes."
+      "explanationEnglish": "Pridjev 'puntuale' znači točan u kontekstu rasporeda i vremena."
     }
   ],
   "verbDrills": [
@@ -294,114 +292,114 @@
       "id": "verb-1",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ sempre puntuale ai miei appuntamenti.",
-      "conjugatedAnswer": "sono",
+      "person": "sono (ore)",
+      "contextSentenceWithBlank": "Alle dieci ___ un grande incontro in ufficio.",
+      "conjugatedAnswer": "c'è",
       "distractors": [
-        "sei",
-        "è",
-        "siamo"
+        "sono",
+        "ho",
+        "fa"
       ],
-      "englishTranslation": "I am always on time for my appointments.",
-      "explanationEnglish": "The first-person singular present of 'essere' is 'sono'."
+      "englishTranslation": "U deset sati je veliki sastanak u uredu.",
+      "explanationEnglish": "Za postojanje nečega u određenom trenutku koristimo bezlični oblik 'c'è' (ili 'ci sono' za množinu)."
     },
     {
       "id": "verb-2",
-      "infinitive": "partire",
+      "infinitive": "avere",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ alle otto in punto.",
-      "conjugatedAnswer": "partiamo",
+      "contextSentenceWithBlank": "Noi ___ lezione di italiano il martedì.",
+      "conjugatedAnswer": "abbiamo",
       "distractors": [
-        "partite",
-        "partono",
-        "partisco"
+        "avete",
+        "hanno",
+        "hai"
       ],
-      "englishTranslation": "We leave at eight sharp.",
-      "explanationEnglish": "The first-person plural of regular third-conjugation verb 'partire' is 'partiamo'."
+      "englishTranslation": "Mi imamo sat talijanskog u utorak.",
+      "explanationEnglish": "Oblik glagola avere za prvo lice množine (noi) jest 'abbiamo'."
     },
     {
       "id": "verb-3",
-      "infinitive": "avere",
+      "infinitive": "partire",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ un impegno importante domani?",
-      "conjugatedAnswer": "hai",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Il treno per Roma ___ alle sette.",
+      "conjugatedAnswer": "parte",
       "distractors": [
-        "ho",
-        "ha",
-        "avete"
+        "parto",
+        "partite",
+        "partono"
       ],
-      "englishTranslation": "Do you have an important commitment tomorrow?",
-      "explanationEnglish": "The second-person singular present of 'avere' is 'hai'."
+      "englishTranslation": "Vlak za Rim kreće u sedam.",
+      "explanationEnglish": "Treće lice jednine (lui/lei) za glagol partire glasi 'parte'."
     },
     {
       "id": "verb-4",
-      "infinitive": "arrivare",
+      "infinitive": "fare",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "I clienti ___ con dieci minuti di ritardo.",
-      "conjugatedAnswer": "arrivano",
+      "person": "tu",
+      "contextSentenceWithBlank": "Che cosa ___ tu durante il fine settimana?",
+      "conjugatedAnswer": "fai",
       "distractors": [
-        "arrivate",
-        "arriviamo",
-        "arriva"
+        "fa",
+        " facciamo",
+        "fanno"
       ],
-      "englishTranslation": "The clients arrive with a ten-minute delay.",
-      "explanationEnglish": "The third-person plural of regular first-conjugation verb 'arrivare' ends in '-ano'."
+      "englishTranslation": "Što ti radiš tijekom vikenda?",
+      "explanationEnglish": "Nepravilan glagol fare u drugom licu jednine (tu) glasi 'fai'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "What time is it? It is two o'clock.",
+      "englishCue": "Koliko je sati? Sada je dva i deset.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Che ore sono? Sono le due.",
+      "targetItalian": "Che ore sono? Sono le due e dieci.",
       "acceptableVariants": [
-        "Che ora è? Sono le due."
+        "Che ora è? Sono le due e dieci."
       ],
-      "keyGrammarPoint": "Use 'sono le' for hours two and above."
+      "keyGrammarPoint": "Kazivanje vremena uz glagol essere i ženski rod člana."
     },
     {
       "id": "recall-2",
-      "englishCue": "My birthday is in July.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Il mio compleanno è in luglio.",
+      "englishCue": "Sastanak je u srijedu u tri sata.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La riunione è mercoledì alle tre.",
       "acceptableVariants": [
-        "La mia festa di compleanno è in luglio."
+        "L'incontro è di mercoledì alle tre."
       ],
-      "keyGrammarPoint": "Use 'in' before months."
+      "keyGrammarPoint": "Korištenje prijedloga 'alle' za točno vrijeme."
     },
     {
       "id": "recall-3",
-      "englishCue": "We have an appointment at half past four.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Abbiamo un appuntamento alle quattro e mezza.",
+      "englishCue": "Moj rođendan je u kolovozu.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Il mio compleanno è in agosto.",
       "acceptableVariants": [
-        "Abbiamo un appuntamento alle quattro e mezzo."
+        "Sono nato in agosto."
       ],
-      "keyGrammarPoint": "Use 'alle' for time and 'e mezza' for half past."
+      "keyGrammarPoint": "Prijedlog 'in' ispred mjeseca."
     },
     {
       "id": "recall-4",
-      "englishCue": "The train leaves in one hundred minutes.",
+      "englishCue": "Oprostite, kasnim petnaest minuta.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Il treno parte tra cento minuti.",
+      "targetItalian": "Scusi, sono in ritardo di quindici minuti.",
       "acceptableVariants": [
-        "Il treno parte in cento minuti."
+        "Mi scusi, ho un quarto d'ora di ritardo."
       ],
-      "keyGrammarPoint": "Cardinal numbers and preposition 'tra/fra'."
+      "keyGrammarPoint": "Izraz 'essere in ritardo'."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short message to a friend explaining your schedule for tomorrow. Mention when you wake up, when your appointment is (using time and prepositions), and confirm you will be on time.",
-    "targetSentencesCount": 4,
+    "prompt": "Napiši kratku poruku prijatelju u kojoj dogovarate sastanak. Napiši u kojoj ćete se urici naći, koji je dan u pitanju i spomeni da ne želiš kasniti.",
+    "targetSentencesCount": 3,
     "targetStructures": [
-      "telling time with 'sono le' / 'è l'una'",
-      "prepositions 'alle' and 'in'",
-      "vocabulary like 'appuntamento', 'ritardo', and 'puntuale'"
+      "Kazivanje sata (alle + sati)",
+      "Dani u tjednu",
+      "Izrazi za vrijeme (ritardo / puntuale)"
     ],
-    "modelResponseItalian": "Domani mi sveglio alle sette del mattino. Ho un appuntamento di lavoro alle dieci e un quarto. Per fortuna arrivo sempre puntuale. Ci vediamo in centro alle tredici.",
-    "modelResponseEnglish": "Tomorrow I wake up at seven in the morning. I have a work appointment at a quarter past ten. Luckily I always arrive on time. We will meet downtown at one o'clock."
+    "modelResponseItalian": "Ciao! Ci vediamo martedì alle cinque in punto davanti al bar. Per favore, cerchiamo di essere puntuali perché ho un impegno dopo.",
+    "modelResponseEnglish": "Bok! Vidimo se u utorak točno u pet ispred bara. Molim te, pokušajmo biti točni jer imam obavezu kasnije."
   }
 }

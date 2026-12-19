@@ -73,9 +73,9 @@ export const hr: Translations = {
     },
     reader: {
       eyebrow: "Čitanje s razumijevanjem",
-      title: "Čitač priča",
+      title: "Čitač",
       description:
-        "Čitaj autentične talijanske priče uz praćenje poznatog vokabulara, audio snimke i brzi prijevod na dodir.",
+        "Čitaj autentične talijanske priče uz audio izgovor rečenicu po rečenicu, trenutni prijevod i spremanje riječi u kartice.",
     },
     review: {
       eyebrow: "Ponavljanje s razmakom",
@@ -273,7 +273,7 @@ export const hr: Translations = {
     readyToImport: "Slika je spremna za OCR uvoz",
     replacePhoto: "Zamijeni",
     submitButton: "Izradi priču",
-    submittingButton: "Izrada priče…",
+    submittingButton: "Generiranje hrvatskih objašnjenja…",
     errorTooShort: "Zalijepi barem jednu kratku rečenicu ili odlomak.",
     errorNoPhoto: "Prvo snimi fotografiju ili učitaj sliku.",
     errorFailed: "Uvoz sadržaja nije uspio.",

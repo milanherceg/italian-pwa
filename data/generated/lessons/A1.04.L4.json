@@ -4,8 +4,8 @@
     "moduleId": "A1.04",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Discussing Daily Routine and Habits",
-    "objective": "Master real-world conversational turns, discourse fillers, and pragmatic habits when talking about daily schedules in natural Italian.",
+    "title": "Razgovor: Pričanje o svakodnevnoj rutini i navikama",
+    "objective": "Ovladati strukturama za opisivanje svakodnevne rutine uz korištenje pravilnih glagola na -are, -ere i -ire u prirodnom konverzacijskom kontekstu.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "present_regular_are",
@@ -16,215 +16,216 @@
     "register": "informal"
   },
   "grammarNote": {
-    "headline": "Spoken Pragmatics and Conversational Flow in Italian",
-    "conciseRule": "Real Italian conversation relies heavily on conversational fillers like 'allora', 'insomma', and 'sì, beh' to buy thinking time. When discussing routines, use simple present indicative verbs combined with natural time connectors without omitting subject pronouns when emphasizing contrast.",
-    "patternFormula": "Filler + Subject (optional) + Verb (Presente) + Time Expression / Object",
+    "headline": "Prirodni ritam razgovora i glagoli u prezentu",
+    "conciseRule": "U talijanskom se jeziku osobne zamjenice (io, tu, lui/lei) često izostavljaju jer nastavak glagola jasno pokazuje tko vrši radnju, slično kao u hrvatskom. Za razliku od hrvatskog, talijanski koristi obveznu niječnu riječ 'non' neposredno ispred glagola. Red riječi u izjavnim rečenicama je obično subjekt, glagol pa dopuna.",
+    "patternFormula": "Osoba + (non) + Glagol (-are / -ere / -ire) + Dopuna",
     "patternTable": [
       {
-        "cue": "Starting a thought",
-        "form": "allora + verb",
-        "example": "Allora, io lavoro sempre."
+        "cue": "Potvrda radnje (-are)",
+        "form": "-o, -i, -a, -iamo, -ate, -ano",
+        "example": "Lavoro in ufficio ogni giorno."
       },
       {
-        "cue": "Expressing hesitation",
-        "form": "beh, insomma",
-        "example": "Beh, insomma, non è facile."
+        "cue": "Negacija radnje",
+        "form": "non + glagol",
+        "example": "Non bevo il caffè la sera."
       },
       {
-        "cue": "Softening agreement",
-        "form": "sì, hai ragione",
-        "example": "Sì, hai ragione, capisco."
+        "cue": "Prošireni prezent (-ire s -isc-)",
+        "form": "-isco, -isci, -isce, -iamo, -ite, -iscono",
+        "example": "Capisco molto bene l'italiano."
       },
       {
-        "cue": "Indicating frequency",
-        "form": "di solito + verb",
-        "example": "Di solito studio la sera."
+        "cue": "Govorna poštapalica",
+        "form": "allora / insomma / beh",
+        "example": "Allora, come organizzi la giornata?"
       }
     ],
     "commonTraps": [
-      "Overusing subject pronouns (io, tu) where native speakers omit them.",
-      "Translating English 'I am working' as 'sono lavorando' instead of simply 'lavoro'."
+      "Zaboravljanje čestice 'non' ispred glagola kod građenja niječnih rečenica (npr. pogrešno je 'Vado non al cinema', a točno 'Non vado al cinema').",
+      "Miješanje nastavaka za glagole na -ere i -ire u svakodnevnom brzom govoru.",
+      "Doslovno prevođenje hrvatskih svršenih glagola bez razumijevanja da talijanski prezent pokriva i trajnu i trenutnu radnju."
     ],
     "examples": [
       {
-        "italian": "Allora, che fai la mattina?",
-        "english": "So, what do you do in the morning?",
-        "highlight": "Allora"
+        "italian": "Di mattina mi alzo presto e studio un po'.",
+        "english": "In the morning I get up early and study a bit.",
+        "highlight": "studio"
       },
       {
-        "italian": "Di solito io prendo un caffè.",
-        "english": "Usually I take a coffee.",
-        "highlight": "Di solito"
+        "italian": "Non capisco questa parola.",
+        "english": "I don't understand this word.",
+        "highlight": "Non capisco"
       },
       {
-        "italian": "Beh, non capisco bene questo.",
-        "english": "Well, I don't understand this well.",
-        "highlight": "Beh, non capisco"
+        "italian": "Finisco sempre il lavoro alle cinque.",
+        "english": "I always finish work at five.",
+        "highlight": "Finisco"
       }
     ]
   },
   "vocabulary": [
     {
+      "lemma": "alzarsi",
+      "italian": "alzarsi",
+      "english": "ustati se",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Povratni glagol, u prezentu se mijenja s povratnim zamjenicama (mi alzo, ti alzi...).",
+      "exampleItalian": "Mi alzo sempre alle sette.",
+      "exampleEnglish": "Uvijek ustajem u sedam."
+    },
+    {
+      "lemma": "fare",
+      "italian": "fare colazione",
+      "english": "doručkovati",
+      "partOfSpeech": "verb phrase",
+      "usageNote": "Izraz s nepravilnim glagolom fare koji se koristi za obroke.",
+      "exampleItalian": "Faccio colazione con caffè e biscotti.",
+      "exampleEnglish": "Doručkujem kavu i kekse."
+    },
+    {
+      "lemma": "cominciare",
+      "italian": "cominciare",
+      "english": "početi / počinjati",
+      "partOfSpeech": "verb",
+      "usageNote": "Pravilni glagol na -are koji često traži prijedlog 'a' ispred infinitiva.",
+      "exampleItalian": "Comincio a lavorare alle otto.",
+      "exampleEnglish": "Počinjem raditi u osam."
+    },
+    {
+      "lemma": "capire",
+      "italian": "capire",
+      "english": "razumjeti",
+      "partOfSpeech": "verb",
+      "usageNote": "Glagol treće konjugacije koji u prezentu umeće nastavak -isc-.",
+      "exampleItalian": "Capisco perfettamente il problema.",
+      "exampleEnglish": "Savršeno razumijem problem."
+    },
+    {
+      "lemma": "finire",
+      "italian": "finire",
+      "english": "završiti",
+      "partOfSpeech": "verb",
+      "usageNote": "Također spada u skupinu glagola s umetkom -isc- u prezentu.",
+      "exampleItalian": "Finisco i compiti la sera.",
+      "exampleEnglish": "Završavam domaće zadaću navečer."
+    },
+    {
       "lemma": "allora",
       "italian": "allora",
-      "english": "so / well",
+      "english": "onda / dakle",
       "partOfSpeech": "adverb",
-      "usageNote": "Extremely common conversational starter and filler.",
-      "exampleItalian": "Allora, iniziamo?",
-      "exampleEnglish": "So, shall we begin?"
-    },
-    {
-      "lemma": "di solito",
-      "italian": "di solito",
-      "english": "usually",
-      "partOfSpeech": "adverbial phrase",
-      "usageNote": "Placed right before or after the conjugated verb.",
-      "exampleItalian": "Di solito pranzo alle due.",
-      "exampleEnglish": "I usually have lunch at two."
-    },
-    {
-      "lemma": "insomma",
-      "italian": "insomma",
-      "english": "in short / well",
-      "partOfSpeech": "interjection",
-      "usageNote": "Used to summarize or express mild hesitation.",
-      "exampleItalian": "Insomma, è una vita frenetica.",
-      "exampleEnglish": "Well, it's a hectic life."
-    },
-    {
-      "lemma": "magari",
-      "italian": "magari",
-      "english": "maybe / I wish",
-      "partOfSpeech": "adverb",
-      "usageNote": "Expresses desire or strong possibility.",
-      "exampleItalian": "Magari finisco presto oggi.",
-      "exampleEnglish": "Maybe I'll finish early today."
-    },
-    {
-      "lemma": "però",
-      "italian": "però",
-      "english": "however / but",
-      "partOfSpeech": "conjunction",
-      "usageNote": "Softer alternative to ma in conversational turns.",
-      "exampleItalian": "Lavoro molto, però ho tempo libero.",
-      "exampleEnglish": "I work a lot, however I have free time."
-    },
-    {
-      "lemma": "veramente",
-      "italian": "veramente",
-      "english": "really / actually",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to emphasize truth or surprise.",
-      "exampleItalian": "Veramente non lo so.",
-      "exampleEnglish": "I actually don't know."
+      "usageNote": "Izuzetno česta govorna poštapalica za započinjanje rečenice ili prijelaz na novu temu.",
+      "exampleItalian": "Allora, cosa facciamo stasera?",
+      "exampleEnglish": "Onda, što radimo večeras?"
     }
   ],
   "dialogue": {
-    "setting": "Two colleagues chatting in the office breakroom about their daily schedules.",
+    "setting": "Marco i Sara razgovaraju u uredu tijekom pauze za kavu o svojim svakodnevnim navikama i radnoj rutini.",
     "register": "informal",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Allora, Giulia, come va la tua routine quotidiana?",
-        "english": "So, Giulia, how is your daily routine going?",
-        "note": "Use 'allora' to smoothly open a conversation topic.",
+        "italian": "Ciao Sara! Allora, come va la tua routine settimanale?",
+        "english": "Bok Sara! Reci mi, kako ide tvoja tjedna rutina?",
+        "note": "Korištenje izraza 'Allora' na početku daje prirodan govorni ton.",
         "keyTokens": [
           {
             "surface": "Allora",
             "lemma": "allora",
             "partOfSpeech": "adverb",
-            "contextualMeaning": "so",
-            "grammarNote": "Standard conversational opener."
+            "contextualMeaning": "onda / dakle",
+            "grammarNote": "Uobičajeni govorni marker za otvaranje razgovora."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Beh, insomma, di solito mi sveglio presto.",
-        "english": "Well, usually I wake up early.",
-        "note": "Combining 'beh' and 'insomma' shows typical spoken hesitation.",
+        "speaker": "Sara",
+        "italian": "Ciao Marco! Eh, è una vita frenetica. Mi alzo sempre molto presto.",
+        "english": "Bok Marco! Pa, život mi je užurban. Uvijek ustajem jako rano.",
+        "note": "Izraz 'Eh' se koristi za izražavanje blagog uzdaha ili razmišljanja.",
         "keyTokens": [
           {
-            "surface": "di solito",
-            "lemma": "di solito",
-            "partOfSpeech": "adverbial phrase",
-            "contextualMeaning": "usually",
-            "grammarNote": "Indicates habitual action."
+            "surface": "Mi alzo",
+            "lemma": "alzarsi",
+            "partOfSpeech": "reflexive verb",
+            "contextualMeaning": "ustajem",
+            "grammarNote": "Povratni glagol u 1. licu jednine."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "A che ora prendi il caffè?",
-        "english": "At what time do you take coffee?",
-        "note": "Direct question using the regular -ere verb prendere.",
+        "italian": "A che ora fai colazione di solito?",
+        "english": "U koliko sati obično doručkuješ?",
+        "note": "Pitanje o uobičajenom vremenu radnje.",
         "keyTokens": [
           {
-            "surface": "prendi",
-            "lemma": "prendere",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you take",
-            "grammarNote": "Regular -ere conjugation."
+            "surface": "fai colazione",
+            "lemma": "fare colazione",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "doručkuješ",
+            "grammarNote": "Prezent nepravilnog glagola fare za 2. lice jednine."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Lo prendo sempre alle sette e mezza.",
-        "english": "I always take it at half past seven.",
-        "note": "Object pronoun 'lo' precedes the conjugated verb.",
+        "speaker": "Sara",
+        "italian": "Faccio colazione alle sette meno un quarto, poi prendo il treno.",
+        "english": "Doručkujem u četvrt do sedam, onda hvatam vlak.",
+        "note": "Vremenski izrazi u talijanskom koriste prijedloge u kombinaciji s određenim članom.",
         "keyTokens": [
           {
             "surface": "prendo",
             "lemma": "prendere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I take",
-            "grammarNote": "1st person singular present indicative."
+            "partOfSpeech": "verb",
+            "contextualMeaning": "uzimam / hvatam",
+            "grammarNote": "Pravilan glagol druge konjugacije na -ere."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Veramente? Io non mangio niente la mattina.",
-        "english": "Really? I don't eat anything in the morning.",
-        "note": "Using double negation 'non... niente'.",
+        "italian": "Non bevi il caffè a casa?",
+        "english": "Ne piješ kavu kod kuće?",
+        "note": "Primjer upitno-niječne rečenice s česticom 'non'.",
         "keyTokens": [
           {
-            "surface": "non mangio",
-            "lemma": "mangiare",
-            "partOfSpeech": "verb phrase (negated)",
-            "contextualMeaning": "I do not eat",
-            "grammarNote": "Basic negation placing 'non' before the verb."
+            "surface": "Non bevi",
+            "lemma": "bere",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "ne piješ",
+            "grammarNote": "Negacija se stavlja neposredno ispred konjugiranog glagola."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Però finisci presto di lavorare, giusto?",
-        "english": "However, you finish work early, right?",
-        "note": "Using -isc- verb finire.",
+        "speaker": "Sara",
+        "italian": "No, non ho tempo al mattino. Bevo il primo caffè in ufficio.",
+        "english": "Ne, nemam vremena ujutro. Prvu kavu pijem u uredu.",
+        "note": "Kratak i jasan odgovor u svakodnevnom govoru.",
         "keyTokens": [
           {
-            "surface": "finisci",
-            "lemma": "finire",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you finish",
-            "grammarNote": "Infinitive in -ire with -isc- infix."
+            "surface": "Bevo",
+            "lemma": "bere",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "pijem",
+            "grammarNote": "Prezent glagola bere (piti)."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Sì, hai ragione, esco dall'ufficio alle cinque.",
-        "english": "Yes, you're right, I leave the office at five.",
-        "note": "Agreed response with idiom 'avere ragione'.",
+        "italian": "Capisco perfettamente. Io invece studio prima di iniziare il lavoro.",
+        "english": "Savršeno razumijem. Ja naprotiv učim prije nego što počnem raditi.",
+        "note": "Uporaba glagola 'capire' s umetkom -isc-.",
         "keyTokens": [
           {
-            "surface": "esco",
-            "lemma": "uscire",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I leave",
-            "grammarNote": "Irregular 1st person singular present form."
+            "surface": "Capisco",
+            "lemma": "capire",
+            "partOfSpeech": "verb",
+            "contextualMeaning": "razumijem",
+            "grammarNote": "Glagol s -isc- infiksom u prezentu."
           }
         ]
       }
@@ -233,55 +234,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___, che fai questo fine settimana?",
-      "answer": "Allora",
+      "sentenceWithBlank": "Di solito io ___ alle sette del mattino.",
+      "answer": "mi alzo",
       "distractors": [
-        "Prendere",
-        "Finisci",
-        "Uscire"
+        "ti alzi",
+        "si alza",
+        "alziamo"
       ],
-      "englishTranslation": "So, what are you doing this weekend?",
-      "grammarTag": "discourse_markers",
-      "explanationEnglish": "'Allora' is the ideal conversational filler to open a new topic."
+      "englishTranslation": "Obično ustajem u sedam ujutro.",
+      "grammarTag": "present_regular_are",
+      "explanationEnglish": "Za subjekt 'io' uz povratni glagol 'alzarsi' koristi se oblik 'mi alzo'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Io ___ studio la sera, preferisco la mattina.",
-      "answer": "non",
+      "sentenceWithBlank": "Marco non ___ il caffè la sera perché non può dormire.",
+      "answer": "beve",
       "distractors": [
-        "ma",
-        "però",
-        "sempre"
+        "bevo",
+        "beviamo",
+        "bevono"
       ],
-      "englishTranslation": "I don't study in the evening, I prefer the morning.",
+      "englishTranslation": "Marco ne pije kavu navečer jer ne može spavati.",
       "grammarTag": "negation",
-      "explanationEnglish": "Basic sentence negation requires placing 'non' immediately before the verb."
+      "explanationEnglish": "Subjekt je 'Marco' (treće lice jednine), pa glagol glasi 'beve', uz obveznu niječnicu 'non'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Di solito ___ un cappuccino con i colleghi.",
-      "answer": "prendo",
+      "sentenceWithBlank": "Tu ___ sempre la lezione molto rapidamente.",
+      "answer": "capisci",
       "distractors": [
-        "prendi",
-        "prende",
-        "prendiamo"
+        "capisco",
+        "capisce",
+        "capite"
       ],
-      "englishTranslation": "I usually have a cappuccino with colleagues.",
-      "grammarTag": "present_regular_ere",
-      "explanationEnglish": "The subject 'io' pairs with the 1st person singular form 'prendo'."
+      "englishTranslation": "Ti uvijek vrlo brzo razumiješ lekciju.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "Glagol 'capire' u drugom licu jednine (tu) ima oblik 'capisci' s umetkom -isc-."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Beh, ___, non è un problema grave.",
-      "answer": "insomma",
+      "sentenceWithBlank": "Noi ___ il lavoro alle cinque e mezza.",
+      "answer": "finiamo",
       "distractors": [
-        "sempre",
-        "veramente",
-        "tutto"
+        "finiscono",
+        "finisci",
+        "finisco"
       ],
-      "englishTranslation": "Well, anyway, it's not a serious problem.",
-      "grammarTag": "discourse_markers",
-      "explanationEnglish": "'Insomma' is used colloquially to sum up or soften a statement."
+      "englishTranslation": "Mi završavamo posao u pola šest.",
+      "grammarTag": "present_regular_ire",
+      "explanationEnglish": "Za prvo lice množine (noi) glagol 'finire' glasi 'finiamo'."
     }
   ],
   "verbDrills": [
@@ -289,105 +290,105 @@
       "id": "verb-1",
       "infinitive": "lavorare",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "A che ora ___ tu la mattina?",
-      "conjugatedAnswer": "lavori",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ in un ufficio moderno al centro.",
+      "conjugatedAnswer": "lavoro",
       "distractors": [
+        "lavori",
         "lavora",
-        "lavoriamo",
-        "lavorano"
+        "lavoriamo"
       ],
-      "englishTranslation": "What time do you work in the morning?",
-      "explanationEnglish": "Regular -are verbs take the ending '-i' for the second-person singular 'tu'."
+      "englishTranslation": "Ja radim u modernom uredu u centru.",
+      "explanationEnglish": "Pravilni glagol na -are u 1. licu jednine odbacuje nastavak i prima -o."
     },
     {
       "id": "verb-2",
-      "infinitive": "capire",
+      "infinitive": "leggere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Non ___ questa regola grammaticale.",
-      "conjugatedAnswer": "capisco",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ spesso il giornale la mattina?",
+      "conjugatedAnswer": "leggi",
       "distractors": [
-        "capisi",
-        "capite",
-        "capiscono"
+        "leggo",
+        "legge",
+        "leggete"
       ],
-      "englishTranslation": "I don't understand this grammar rule.",
-      "explanationEnglish": "Verbs like capire insert '-isc-' in the singular present indicative forms."
+      "englishTranslation": "Čitaš li često novine ujutro?",
+      "explanationEnglish": "Glagol druge konjugacije 'leggere' u 2. licu jednine ima nastavak -i."
     },
     {
       "id": "verb-3",
-      "infinitive": "scrivere",
-      "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ molte email al lavoro.",
-      "conjugatedAnswer": "scriviamo",
-      "distractors": [
-        "scrivono",
-        "scrivete",
-        "scrivo"
-      ],
-      "englishTranslation": "We write many emails at work.",
-      "explanationEnglish": "Regular -ere verbs take the ending '-iamo' for the first-person plural 'noi'."
-    },
-    {
-      "id": "verb-4",
       "infinitive": "finire",
       "tense": "presente indicativo",
       "person": "loro",
-      "contextSentenceWithBlank": "I miei colleghi ___ tardi la sera.",
+      "contextSentenceWithBlank": "Loro ___ di studiare tardi la sera.",
       "conjugatedAnswer": "finiscono",
       "distractors": [
         "finiamo",
         "finite",
         "finisce"
       ],
-      "englishTranslation": "My colleagues finish late in the evening.",
-      "explanationEnglish": "The third-person plural 'loro' for -isc- verbs adds '-iscono'."
+      "englishTranslation": "Oni završavaju s učenjem kasno navečer.",
+      "explanationEnglish": "U 3. licu množine (loro) glagol s infiksom -isc- dobiva oblik 'finiscono'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "scrivere",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ molte email ogni giorno.",
+      "conjugatedAnswer": "scriviamo",
+      "distractors": [
+        "scrivono",
+        "scrivi",
+        "scrivete"
+      ],
+      "englishTranslation": "Mi pišemo mnogo e-mailova svaki dan.",
+      "explanationEnglish": "Prvo lice množine (noi) za sve redovite konjugacije uvijek ima nastavak -iamo."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "So, what do you usually do in the morning?",
+      "englishCue": "Recite: 'Uvijek ustajem rano ujutro.'",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Allora, che fai di solito la mattina?",
+      "targetItalian": "Mi alzo sempre presto la mattina.",
       "acceptableVariants": [
-        "Allora, cosa fai di solito la mattina?"
+        "Sempre mi alzo presto la mattina.",
+        "La mattina mi alzo sempre presto."
       ],
-      "keyGrammarPoint": "Combining 'allora' with 'di solito' and present tense."
+      "keyGrammarPoint": "Uporaba povratnog glagola 'alzarsi' u 1. licu jednine."
     },
     {
       "id": "recall-2",
-      "englishCue": "Well, I don't work on weekends.",
+      "englishCue": "Recite: 'Ne pijem kavu navečer.'",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Beh, non lavoro nel fine settimana.",
+      "targetItalian": "Non bevo il caffè la sera.",
       "acceptableVariants": [
-        "Insomma, non lavoro il fine settimana."
+        "La sera non bevo caffè."
       ],
-      "keyGrammarPoint": "Using 'beh' and basic verb negation 'non lavoro'."
+      "keyGrammarPoint": "Obvezna negacija 'non' ispred konjugiranog glagola 'bevo'."
     },
     {
       "id": "recall-3",
-      "englishCue": "Really? I finish work at six.",
+      "englishCue": "Recite: 'Razumijem ovo pitanje vrlo dobro.'",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Veramente? Io finisco di lavorare alle sei.",
+      "targetItalian": "Capisco questa domanda molto bene.",
       "acceptableVariants": [
-        "Davvero? Io finisco alle sei."
+        "Capisco molto bene questa domanda."
       ],
-      "keyGrammarPoint": "Using 'veramente' and an -isc- verb form ('finisco')."
+      "keyGrammarPoint": "Uporaba glagola s infiksom -isc- (capire -> capisco)."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are talking to an Italian friend about your daily routine. Write 3-4 conversational sentences using a discourse marker (like allora or beh), an expression of frequency (like di solito), a negated verb, and an -isc- verb (like capire or finire).",
+    "prompt": "Napišite kratak opis svoje radne ili studijske rutine u 3 do 4 rečenice. Spomenite kada se ustajete, što doručkujete, te kada počinjete i završavate s obvezama.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Conversational filler (allora / beh)",
-      "Frequency adverb (di solito)",
-      "Negation with non",
-      "Present indicative of -isc- verbs"
+      "povratni glagoli u 1. licu jednine (npr. mi alzo)",
+      "uporaba niječne riječi 'non'",
+      "pravilni prezent glagola na -are, -ere ili -ire"
     ],
-    "modelResponseItalian": "Allora, di solito la mia giornata è intensa. Io non prendo il caffè tardi, perché finisco di lavorare alle cinque. Beh, capisco che sembra faticoso, ma mi piace.",
-    "modelResponseEnglish": "So, usually my day is intense. I don't take coffee late because I finish work at five. Well, I understand it seems tiring, but I like it."
+    "modelResponseItalian": "La mattina mi alzo alle sette. Faccio colazione con caffè e pane tostato. Non bevo mai il tè. Comincio a lavorare alle otto e mezza e finisco alle cinque.",
+    "modelResponseEnglish": "Ujutro ustajem u sedam. Doručkujem kavu i tostirani kruh. Nikad ne pijem čaj. Počinjem raditi u pola devet i završavam u pet."
   }
 }

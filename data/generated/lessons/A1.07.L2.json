@@ -4,8 +4,8 @@
     "moduleId": "A1.07",
     "cefrLevel": "A1",
     "orderIndex": 2,
-    "title": "Vocabulary: Clothing, Sizes, and Colors",
-    "objective": "Learn essential clothing vocabulary, colors with adjective agreement, and common shopping collocations.",
+    "title": "Rječnik: Odjeća, boje i kupovina",
+    "objective": "Usvojiti vokabular za kupovinu odjeće, nazive boja, veličina i osnovne izraze za cijenu i probavanje na talijanskom jeziku.",
     "estimatedMinutes": 14,
     "grammarTags": [
       "demonstratives",
@@ -15,235 +15,237 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Color Agreement and Shopping Collocations",
-    "conciseRule": "Adjectives of color must agree in gender and number with the noun they modify, generally following the noun in Italian. Colors ending in -e (like verde or blu) have a single form for both masculine and feminine singular.",
-    "patternFormula": "Noun (masculine/feminine, singular/plural) + Color Adjective (agreeing in gender/number)",
+    "headline": "Leksičke kolokacije i izrazi pri kupovini odjeće",
+    "conciseRule": "U talijanskom jeziku pridjevi za boju i opis obično dolaze iza imenice, za razliku od hrvatskog koji ih često stavlja ispred. Kada opisujemo odjeću, koristimo izraze poput 'di che taglia' za veličinu i 'quanto costa' za cijenu. Za razliku od hrvatskog, talijanski koristi izravne glagole s određenim prijedlozima.",
+    "patternFormula": "imenica + pridjev (boja/veličina) + prijedlog + dopuna",
     "patternTable": [
       {
-        "cue": "Masculine singular noun",
-        "form": "-o changes to -a, or invariant",
-        "example": "il maglione rosso / il cappotto blu"
+        "cue": "Pitanje za cijenu",
+        "form": "Quanto costa / Quanto costano",
+        "example": "Quanto costa questa camicia?"
       },
       {
-        "cue": "Feminine singular noun",
-        "form": "-a changes to -e, or invariant",
-        "example": "la camicia rossa / la giacca verde"
+        "cue": "Slaganje boja",
+        "form": "imenica + boja (muški/ženski rod)",
+        "example": "una gonna nera, un cappotto nero"
       },
       {
-        "cue": "Masculine plural noun",
-        "form": "-i changes, or invariant",
-        "example": "i pantaloni rossi / i pantaloni blu"
+        "cue": "Traženje veličine",
+        "form": "Che taglia porta?",
+        "example": "Porto la taglia M."
       },
       {
-        "cue": "Feminine plural noun",
-        "form": "-e changes, or invariant",
-        "example": "le scarpe rosse / le scarpe verdi"
-      },
-      {
-        "cue": "Compound/Loan colors",
-        "form": "Invariant across all forms",
-        "example": "le scarpe marrone / la giacca rosa"
+        "cue": "Probavanje odjeće",
+        "form": "Posso provare...?",
+        "example": "Posso provare questi pantaloni?"
       }
     ],
     "commonTraps": [
-      "Placing colors before the noun (English style), e.g., saying 'rosso cappotto' instead of 'cappotto rosso'.",
-      "Changing colors like 'blu', 'marrone', or 'rosa' to match gender or plural, whereas many are invariant or follow specific rules."
+      "Hrvatski govornici često stavljaju boju ispred imenice (npr. 'crvena haljina'), dok u talijanskom boja ide iza: 'un vestito rosso'.",
+      "Pazite na množinu glagola 'costare': koristimo 'costa' za jedninu i 'costano' za množinu, bez obzira na cijenu u eurima."
     ],
     "examples": [
       {
-        "italian": "Cerco una camicia bianca.",
-        "english": "I am looking for a white shirt.",
-        "highlight": "bianca"
+        "italian": "Cerco una camicia blu.",
+        "english": "Tražim plavu košulju.",
+        "highlight": "camicia blu"
       },
       {
-        "italian": "Quanto costa quel maglione blu?",
-        "english": "How much does that blue sweater cost?",
-        "highlight": "blu"
+        "italian": "Quanto costano questi pantaloni?",
+        "english": "Koliko koštaju ove hlače?",
+        "highlight": "Quanto costano"
       },
       {
-        "italian": "Queste scarpe nere sono comode.",
-        "english": "These black shoes are comfortable.",
-        "highlight": "nere"
+        "italian": "Posso provare questa giacca?",
+        "english": "Mogu li probati ovu jaknu?",
+        "highlight": "Posso provare"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "camicia",
+      "lemma": "la camicia",
       "italian": "la camicia",
       "english": "shirt",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Refers typically to a button-down shirt.",
-      "exampleItalian": "Vorrei provare questa camicia azzurra.",
-      "exampleEnglish": "I would like to try on this light blue shirt."
+      "usageNote": "Koristi se za klasične košulje s ovratnikom i gumbima.",
+      "exampleItalian": "Vorrei comprare una camicia bianca.",
+      "exampleEnglish": "Htio bih kupiti bijelu košulju."
     },
     {
-      "lemma": "pantaloni",
+      "lemma": "i pantaloni",
       "italian": "i pantaloni",
       "english": "trousers / pants",
       "partOfSpeech": "masculine plural noun",
-      "usageNote": "Always used in the plural form in Italian.",
-      "exampleItalian": "Dove sono i camerini per i pantaloni?",
-      "exampleEnglish": "Where are the fitting rooms for the trousers?"
+      "usageNote": "U talijanskom je ova imenica uvijek u množini.",
+      "exampleItalian": "Questi pantaloni sono troppo larghi.",
+      "exampleEnglish": "Ove hlače su preširoke."
     },
     {
-      "lemma": "maglione",
-      "italian": "il maglione",
-      "english": "sweater / jumper",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Used for thicker knitted sweaters.",
-      "exampleItalian": "Questo maglione di lana è molto caldo.",
-      "exampleEnglish": "This wool sweater is very warm."
-    },
-    {
-      "lemma": "scarpa",
-      "italian": "la scarpa",
-      "english": "shoe",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Usually used in the plural 'le scarpe' when shopping.",
-      "exampleItalian": "Cerco un paio di scarpe eleganti.",
-      "exampleEnglish": "I am looking for a pair of elegant shoes."
-    },
-    {
-      "lemma": "taglia",
+      "lemma": "la taglia",
       "italian": "la taglia",
       "english": "size (clothing)",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Use 'misura' for shoes or rings.",
-      "exampleItalian": "Che taglia portate di solito?",
-      "exampleEnglish": "What size do you usually wear?"
+      "usageNote": "Označava konfekcijsku veličinu odjeće.",
+      "exampleItalian": "Che taglia porta?",
+      "exampleEnglish": "Koju veličinu nosite?"
     },
     {
-      "lemma": "camerino",
-      "italian": "il camerino",
-      "english": "fitting room",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Essential vocabulary when shopping for clothes.",
-      "exampleItalian": "Posso usare il camerino laggiù?",
-      "exampleEnglish": "Can I use the fitting room over there?"
+      "lemma": "provare",
+      "italian": "provare",
+      "english": "to try on",
+      "partOfSpeech": "verb",
+      "usageNote": "U kontekstu odjeće koristi se s povratnim zamjenicama ili samostalno.",
+      "exampleItalian": "Posso provare questo maglione?",
+      "exampleEnglish": "Mogu li probati ovaj džemper?"
     },
     {
-      "lemma": "sconto",
+      "lemma": "caro",
+      "italian": "caro",
+      "english": "expensive",
+      "partOfSpeech": "adjective",
+      "usageNote": "Mjenja oblik ovisno o rodu i broju (caro, cara, cari, care).",
+      "exampleItalian": "Questo cappotto è troppo caro.",
+      "exampleEnglish": "Ovaj kaput je previše skup."
+    },
+    {
+      "lemma": "nero",
+      "italian": "nero",
+      "english": "black",
+      "partOfSpeech": "adjective",
+      "usageNote": "Standardni pridjev za crnu boju koji slijedi imenicu.",
+      "exampleItalian": "Ho comprato scarpe nere.",
+      "exampleEnglish": "Kupio sam crne cipele."
+    },
+    {
+      "lemma": "lo sconto",
       "italian": "lo sconto",
       "english": "discount",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Often asked during sales periods (i saldi).",
-      "exampleItalian": "C'è uno sconto su questo articolo?",
-      "exampleEnglish": "Is there a discount on this item?"
+      "usageNote": "Često korišten pojam tijekom sezonskih sniženja (i saldi).",
+      "exampleItalian": "C'è uno sconto del trenta per cento?",
+      "exampleEnglish": "Postoji li popust od trideset posto?"
     }
   ],
   "dialogue": {
-    "setting": "A customer is browsing in a clothing boutique and asking a shop assistant for assistance with sizes and colors.",
+    "setting": "U trgovini odjećom, kupac razgovara s prodavačem o odabiru hlača i košulje.",
     "register": "neutral",
     "lines": [
       {
-        "speaker": "Commesso",
-        "italian": "Buongiorno! Posso aiutarla?",
-        "english": "Good morning! Can I help you?",
-        "note": "Standard polite greeting in Italian retail.",
-        "keyTokens": [
-          {
-            "surface": "Posso",
-            "lemma": "potere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I can",
-            "grammarNote": "Modal verb potere followed by an infinitive."
-          },
-          {
-            "surface": "aiutarla",
-            "lemma": "aiutare",
-            "partOfSpeech": "verb + pronoun",
-            "contextualMeaning": "help you (formal)",
-            "grammarNote": "Infinitive with attached formal direct object pronoun."
-          }
-        ]
-      },
-      {
         "speaker": "Cliente",
-        "italian": "Sì, cerco questo maglione in un'altra taglia.",
-        "english": "Yes, I am looking for this sweater in another size.",
-        "note": "Expressing an immediate shopping need.",
+        "italian": "Buongiorno, cerco una camicia elegante.",
+        "english": "Dobar dan, tražim elegantnu košulju.",
+        "note": "Izraz 'cerco' dolazi od glagola cercare (tražiti).",
         "keyTokens": [
           {
             "surface": "cerco",
             "lemma": "cercare",
             "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I am looking for",
-            "grammarNote": "Regular -are verb present tense."
+            "contextualMeaning": "tražim",
+            "grammarNote": "Prezent glagola cercare; slovo 'c' ispred 'o' zadržava tvrdi glas."
           },
+          {
+            "surface": "camicia",
+            "lemma": "la camicia",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "košulja",
+            "grammarNote": "U množini glasi 'camicie' (gubi slovo i)."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Buongiorno! Abbiamo ottime camicie bianche e blu.",
+        "english": "Dobar dan! Imamo odlične bijele i plave košulje.",
+        "note": "Oblik 'abbiamo' je 1. lice množine glagola avere.",
+        "keyTokens": [
+          {
+            "surface": "Abbiamo",
+            "lemma": "avere",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "imamo",
+            "grammarNote": "Pomoćni i glavni glagol za posjedovanje."
+          },
+          {
+            "surface": "bianche",
+            "lemma": "bianco",
+            "partOfSpeech": "feminine plural adjective",
+            "contextualMeaning": "bijele",
+            "grammarNote": "Pridjev se slaže u rodu i broju s imennicom camicie."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Vorrei provare questa camicia blu. Che taglia è?",
+        "english": "Htio bih probati ovu plavu košulju. Koja je to veličina?",
+        "note": "'Vorrei' je uljudan oblik (kondicional) glagola voljeti/željeti.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "verb (1st sg. conditional)",
+            "contextualMeaning": "htio bih",
+            "grammarNote": "Kondicional se koristi za iznimno uljudno traženje."
+          },
+          {
+            "surface": "provare",
+            "lemma": "provare",
+            "partOfSpeech": "infinitive verb",
+            "contextualMeaning": "probati",
+            "grammarNote": "Glagol s povratnom ili izravnom dopunom."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Questa è una taglia M. I camerini sono in fondo a destra.",
+        "english": "Ovo je veličina M. Kabine za presvlačenje su na kraju desno.",
+        "note": "'I camerini' su kabine za probavanje odjeće.",
+        "keyTokens": [
           {
             "surface": "taglia",
-            "lemma": "taglia",
+            "lemma": "la taglia",
             "partOfSpeech": "feminine noun",
-            "contextualMeaning": "size",
-            "grammarNote": "Refers to clothing measurements."
-          }
-        ]
-      },
-      {
-        "speaker": "Commesso",
-        "italian": "Certo. Che taglia porta? La M o la L?",
-        "english": "Sure. What size do you wear? Medium or Large?",
-        "note": "Asking for specific size preferences.",
-        "keyTokens": [
-          {
-            "surface": "porta",
-            "lemma": "portare",
-            "partOfSpeech": "verb (3rd sg. present / formal you)",
-            "contextualMeaning": "do you wear",
-            "grammarNote": "Formal Lei conjugation of portare."
-          }
-        ]
-      },
-      {
-        "speaker": "Cliente",
-        "italian": "Porto la M. E preferisco il colore blu.",
-        "english": "I wear a Medium. And I prefer the blue color.",
-        "note": "Stating size and color preference.",
-        "keyTokens": [
-          {
-            "surface": "Porto",
-            "lemma": "portare",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I wear",
-            "grammarNote": "Standard verb used for clothing sizes."
+            "contextualMeaning": "veličina",
+            "grammarNote": "Označava konfekcijski broj."
           },
           {
-            "surface": "blu",
-            "lemma": "blu",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "blue",
-            "grammarNote": "Invariant color adjective."
-          }
-        ]
-      },
-      {
-        "speaker": "Commesso",
-        "italian": "Ecco un bel maglione blu in taglia M. Vuole provarlo?",
-        "english": "Here is a nice blue sweater in size M. Would you like to try it on?",
-        "note": "Offering an item and suggesting a fitting room trial.",
-        "keyTokens": [
-          {
-            "surface": "provarlo",
-            "lemma": "provare",
-            "partOfSpeech": "verb + pronoun",
-            "contextualMeaning": "try it on",
-            "grammarNote": "Infinitive with attached direct object pronoun."
+            "surface": "camerini",
+            "lemma": "il camerino",
+            "partOfSpeech": "masculine plural noun",
+            "contextualMeaning": "kabine za probavanje",
+            "grammarNote": "Množina imenice na -o."
           }
         ]
       },
       {
         "speaker": "Cliente",
-        "italian": "Volentieri. Dove sono i camerini?",
-        "english": "Gladly. Where are the fitting rooms?",
-        "note": "Accepting the offer and asking for directions.",
+        "italian": "Grazie. Quanto costa?",
+        "english": "Hvala. Koliko košta?",
+        "note": "Standardno pitanje za cijenu jednog artikla.",
         "keyTokens": [
           {
-            "surface": "camerini",
-            "lemma": "camerino",
-            "partOfSpeech": "masculine noun (plural)",
-            "contextualMeaning": "fitting rooms",
-            "grammarNote": "Plural noun for changing rooms."
+            "surface": "costa",
+            "lemma": "costare",
+            "partOfSpeech": "verb (3rd sg. present)",
+            "contextualMeaning": "košta",
+            "grammarNote": "Treće lice jednine za jedninu u rečenici."
+          }
+        ]
+      },
+      {
+        "speaker": "Commesso",
+        "italian": "Costa trentacinque euro. Oggi c'è anche lo sconto.",
+        "english": "Košta trideset pet eura. Danas postoji i popust.",
+        "note": "'C'è' znači 'ima / postoji'.",
+        "keyTokens": [
+          {
+            "surface": "sconto",
+            "lemma": "lo sconto",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "popust",
+            "grammarNote": "Određeni član je 'lo' jer počinje na s+suglasnik."
           }
         ]
       }
@@ -252,160 +254,171 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Vorrei comprare questa camicia ___.",
-      "answer": "bianca",
+      "sentenceWithBlank": "Vorrei provare ___ camicia blu.",
+      "answer": "questa",
       "distractors": [
-        "bianco",
-        "bianchi",
-        "bianche"
+        "questo",
+        "quelli",
+        "questi"
       ],
-      "englishTranslation": "I would like to buy this white shirt.",
-      "grammarTag": "colors_agreement",
-      "explanationEnglish": "Camicia is a feminine singular noun, so the color adjective must be feminine singular (bianca)."
+      "englishTranslation": "Htio bih probati ovu plavu košulju.",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Imenica 'camicia' je ženskog roda u jednini, pa koristimo pokazni pridjev 'questa'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Che ___ porti di pantaloni?",
-      "answer": "taglia",
+      "sentenceWithBlank": "Quanto ___ questi pantaloni?",
+      "answer": "costano",
       "distractors": [
-        "colore",
-        "prezzo",
-        "sconto"
+        "costa",
+        "costate",
+        "costo"
       ],
-      "englishTranslation": "What size do you wear in trousers?",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "Taglia is the correct noun used when asking about clothing sizes."
+      "englishTranslation": "Koliko koštaju ove hlače?",
+      "grammarTag": "quantifiers",
+      "explanationEnglish": "Imenica 'pantaloni' je u množini, stoga glagol mora biti u 3. licu množine 'costano'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "I pantaloni neri sono nel ___.",
-      "answer": "camerino",
+      "sentenceWithBlank": "Compro una borsa ___.",
+      "answer": "nera",
       "distractors": [
-        "mercato",
-        "negozio",
-        "prezzo"
+        "nero",
+        "neri",
+        "nere"
       ],
-      "englishTranslation": "The black trousers are in the fitting room.",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "Camerino refers specifically to the fitting room in a clothing store."
+      "englishTranslation": "Kupujem crnu torbu.",
+      "grammarTag": "colors_agreement",
+      "explanationEnglish": "Pridjev za boju 'nero' se slaže s jedninskom ženskom imenicom 'borsa' i glasi 'nera'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Questo negozio fa uno ___ del venti percento.",
-      "answer": "sconto",
+      "sentenceWithBlank": "Questo cappotto è troppo ___.",
+      "answer": "caro",
       "distractors": [
-        "taglia",
-        "camerino",
-        "maglione"
+        "cara",
+        "cari",
+        "care"
       ],
-      "englishTranslation": "This store offers a twenty percent discount.",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "Sconto is the Italian word for discount."
+      "englishTranslation": "Ovaj kaput je previše skup.",
+      "grammarTag": "quantifiers",
+      "explanationEnglish": "Imenica 'cappotto' je muškog roda u jednini, pa pridjev glasi 'caro'."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
-      "infinitive": "cercare",
+      "infinitive": "costare",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ un vestito nuovo per la festa.",
-      "conjugatedAnswer": "cerco",
+      "person": "loro",
+      "contextSentenceWithBlank": "Quanto ___ queste scarpe?",
+      "conjugatedAnswer": "costano",
       "distractors": [
-        "cerchi",
-        "cerca",
-        "cerchiamo"
+        "costa",
+        "costate",
+        "costiamo"
       ],
-      "englishTranslation": "I am looking for a new dress for the party.",
-      "explanationEnglish": "The first-person singular (io) of cercare adds an 'h' orthographically, yielding cerco."
+      "englishTranslation": "Koliko koštaju ove cipele?",
+      "explanationEnglish": "Subjekt su 'queste scarpe' (množina), pa koristimo oblik 'costano'."
     },
     {
       "id": "verb-2",
-      "infinitive": "portare",
+      "infinitive": "volere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu che taglia ___ di scarpe?",
-      "conjugatedAnswer": "porti",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ comprare una giacca nuova.",
+      "conjugatedAnswer": "voglio",
       "distractors": [
-        "porto",
-        "porta",
-        "portiamo"
+        "vuole",
+        "vogliamo",
+        "vuoi"
       ],
-      "englishTranslation": "What shoe size do you wear?",
-      "explanationEnglish": "The second-person singular (tu) ending for regular -are verbs is -i."
+      "englishTranslation": "Želim kupiti novu jaknu.",
+      "explanationEnglish": "Nepravilni modalni glagol volere u 1. licu jednine glasi 'voglio'."
     },
     {
       "id": "verb-3",
-      "infinitive": "volere",
+      "infinitive": "provare",
       "tense": "presente indicativo",
-      "person": "Lei",
-      "contextSentenceWithBlank": "Quanto ___ pagare per questa giacca?",
-      "conjugatedAnswer": "vuole",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu vuoi ___ questo maglione?",
+      "conjugatedAnswer": "provare",
       "distractors": [
-        "voglio",
-        "vuoi",
-        "vogliamo"
+        "provo",
+        "prova",
+        "proviamo"
       ],
-      "englishTranslation": "How much would you (formal) like to pay for this jacket?",
-      "explanationEnglish": "The formal third-person singular (Lei) form of volere is vuole."
+      "englishTranslation": "Želiš li ti probati ovaj džemper?",
+      "explanationEnglish": "Nakon modalnog glagola 'vuoi', glavni glagol ostaje u infinitivu 'provare'."
     },
     {
       "id": "verb-4",
-      "infinitive": "provare",
+      "infinitive": "cercare",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi vogliamo ___ questi pantaloni.",
-      "conjugatedAnswer": "provare",
+      "contextSentenceWithBlank": "Noi ___ una taglia più grande.",
+      "conjugatedAnswer": "cerchiamo",
       "distractors": [
-        "proviamo",
-        "provano",
-        "prove"
+        "cerco",
+        "cercate",
+        "cerca"
       ],
-      "englishTranslation": "We want to try on these trousers.",
-      "explanationEnglish": "After the modal verb volere, the main verb remains in the infinitive form (provare)."
+      "englishTranslation": "Mi tražimo veću veličinu.",
+      "explanationEnglish": "Glagoli na -care dodaju slovo 'h' ispred nastavaka s 'i' kako bi zadržali tvrdi izgovor, pa 1. lice množine glasi 'cerchiamo'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I am looking for a blue sweater.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Cerco un maglione blu.",
+      "englishCue": "Koliko košta ova crvena košulja?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quanto costa questa camicia rossa?",
       "acceptableVariants": [
-        "Sto cercando un maglione blu"
+        "Quanto viene questa camicia rossa?"
       ],
-      "keyGrammarPoint": "Using cercare with an invariant color adjective."
+      "keyGrammarPoint": "Upitna zamjenica quanto + slaženje boja iza imenice."
     },
     {
       "id": "recall-2",
-      "englishCue": "What size do you wear?",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Che taglia porti?",
+      "englishCue": "Mogu li probati ove hlače?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Posso provare questi pantaloni?",
       "acceptableVariants": [
-        "Che taglia Lei porta?"
+        "Vorrei provare questi pantaloni."
       ],
-      "keyGrammarPoint": "Collocation of portare with taglia."
+      "keyGrammarPoint": "Izraz 'posso provare' + pokazni pridjev za mušku množinu."
     },
     {
       "id": "recall-3",
-      "englishCue": "Where are the fitting rooms?",
+      "englishCue": "Tražim veličinu M.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Dove sono i camerini?",
+      "targetItalian": "Cerco la taglia M.",
       "acceptableVariants": [
-        "Mi scusi, dove sono i camerini?"
+        "Sto cercando la taglia M."
       ],
-      "keyGrammarPoint": "Plural noun and plural copula verb sono."
+      "keyGrammarPoint": "Glagol cercare u prvom licu jednine."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Ovaj kaput je preskup.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Questo cappotto è troppo caro.",
+      "acceptableVariants": [
+        "Questo cappotto costa troppo."
+      ],
+      "keyGrammarPoint": "Pokazni pridjev questo + kvantifikator troppo."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are at a clothing store in Italy. Write a short message or statement explaining that you are looking for a red shirt, you need size M, and you want to know where the fitting rooms are.",
-    "targetSentencesCount": 3,
+    "prompt": "Napišite kratak opis u 3 do 5 rečenica o vašem posjetu trgovini odjećom. Opišite što ste tražili, koje ste boje i veličine odabrali te pitajte za cijenu.",
+    "targetSentencesCount": 4,
     "targetStructures": [
-      "cercare + clothing item",
-      "color agreement",
-      "asking for size and fitting rooms"
+      "Upotreba glagola cercare i volere",
+      "Slaganje pridjeva za boju s imenicama",
+      "Korištenje pokaznih pridjeva (questo/questa)",
+      "Pitanje za cijenu (quanto costa/costano)"
     ],
-    "modelResponseItalian": "Buongiorno! Cerco una camicia rossa in taglia M. Dove sono i camerini? Vorrei provarla.",
-    "modelResponseEnglish": "Good morning! I am looking for a red shirt in size M. Where are the fitting rooms? I would like to try it on."
+    "modelResponseItalian": "Oggi vado in un negozio di abbigliamento. Cerco una giacca nera elegante. Chiedo al commesso: 'Quanto costa questa giacca?'. La taglia è perfetta e compro anche una camicia bianca.",
+    "modelResponseEnglish": "Danas idem u trgovinu odjećom. Tražim elegantnu crnu jaknu. Pitam prodavača: 'Koliko košta ova jakna?'. Veličina je savršena i kupujem i bijelu košulju."
   }
 }

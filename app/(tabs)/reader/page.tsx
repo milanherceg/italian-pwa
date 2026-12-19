@@ -26,8 +26,8 @@ export default function ReaderPage() {
       <PageHeader
         i18nKey="reader"
         eyebrow="Čitanje s razumijevanjem"
-        title="Čitač priča"
-        description="Čitaj autentične talijanske priče uz praćenje poznatog vokabulara, audio snimke i brzi prijevod na dodir."
+        title="Čitač"
+        description="Čitaj autentične talijanske priče uz audio izgovor rečenicu po rečenicu, trenutni prijevod i spremanje riječi u kartice."
         cefrBadge="A1–B2"
       />
 

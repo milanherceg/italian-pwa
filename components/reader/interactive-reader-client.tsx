@@ -3,26 +3,29 @@
 import * as React from "react";
 import { useRouter } from "next/navigation";
 import {
-  AlertCircle,
   ArrowLeft,
   BookmarkCheck,
   BookmarkPlus,
   Check,
+  CheckCircle2,
+  Languages,
   Loader2,
-  Pause,
   Play,
-  Repeat1,
-  SkipBack,
-  SkipForward,
+  Volume2,
+  X,
 } from "lucide-react";
-import { AudioButton } from "@/components/lesson/audio-button";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { StoryAudioBar } from "@/components/reader/story-audio-bar";
 import { StoryQuizCard } from "@/components/reader/story-quiz-card";
+import {
+  StoryVocabularyCard,
+  type StoryVocabularyItem,
+} from "@/components/reader/story-vocabulary-card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Drawer } from "@/components/ui/drawer";
 import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
-import { useTranslation } from "@/lib/i18n/useTranslation";
+import { useStoryAudio } from "@/lib/hooks/useStoryAudio";
 import {
   normalizeLemma,
   type Story,
@@ -31,18 +34,66 @@ import {
 } from "@/lib/schemas/story";
 import {
   completeStoryAndIncrementWordsRead,
-  markLemmaKnown,
   saveReaderTokenToSrs,
   updateStoryReadingProgress,
 } from "@/lib/study-db";
-import {
-  speakItalian,
-  stopItalianSpeech,
-  type TtsPlaybackRate,
-} from "@/lib/tts";
 import { cn } from "@/lib/utils";
 
-type TranslationMode = "off" | "tap" | "parallel";
+type ReaderFontSize = "small" | "medium" | "large";
+type ReaderTypeface = "serif" | "sans";
+type ReaderTranslationMode = "off" | "tap" | "parallel";
+
+interface ReaderDisplayPrefs {
+  fontSize: ReaderFontSize;
+  typeface: ReaderTypeface;
+  translationMode: ReaderTranslationMode;
+}
+
+const DISPLAY_PREFS_KEY = "reader-display-prefs";
+
+const DEFAULT_DISPLAY_PREFS: ReaderDisplayPrefs = {
+  fontSize: "medium",
+  typeface: "serif",
+  translationMode: "tap",
+};
+
+function readDisplayPrefs(): ReaderDisplayPrefs {
+  if (typeof window === "undefined") return DEFAULT_DISPLAY_PREFS;
+  try {
+    const raw = window.localStorage.getItem(DISPLAY_PREFS_KEY);
+    if (!raw) return DEFAULT_DISPLAY_PREFS;
+    const parsed = JSON.parse(raw) as Partial<ReaderDisplayPrefs>;
+    return {
+      fontSize:
+        parsed.fontSize === "small" ||
+        parsed.fontSize === "medium" ||
+        parsed.fontSize === "large"
+          ? parsed.fontSize
+          : "medium",
+      typeface:
+        parsed.typeface === "serif" || parsed.typeface === "sans"
+          ? parsed.typeface
+          : "serif",
+      translationMode:
+        parsed.translationMode === "off" ||
+        parsed.translationMode === "tap" ||
+        parsed.translationMode === "parallel"
+          ? parsed.translationMode
+          : "tap",
+    };
+  } catch {
+    return DEFAULT_DISPLAY_PREFS;
+  }
+}
+
+function writeDisplayPrefs(prefs: ReaderDisplayPrefs): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(DISPLAY_PREFS_KEY, JSON.stringify(prefs));
+  } catch {
+    // Ignore storage errors
+  }
+}
 
 interface InteractiveReaderClientProps {
   story: Story;
@@ -50,6 +101,7 @@ interface InteractiveReaderClientProps {
   coverImage?: string;
   initialSentenceIndex: number;
   initialQuizScore: number | null;
+  initialCompleted?: boolean;
   initialKnownLemmas: string[];
   initialLearningLemmas: string[];
 }
@@ -90,7 +142,6 @@ function segmentSentenceTokens(
       if (idx === -1) break;
       const end = idx + target.length;
 
-      // Respect word boundaries so short tokens like 'è' don't match inside longer words
       const prevChar = idx > 0 ? italian[idx - 1] : undefined;
       const nextChar = end < italian.length ? italian[end] : undefined;
       const boundaryStartOk = !isWordChar(target[0]) || !isWordChar(prevChar);
@@ -138,41 +189,47 @@ export function InteractiveReaderClient({
   coverImage,
   initialSentenceIndex,
   initialQuizScore,
+  initialCompleted = false,
   initialKnownLemmas,
   initialLearningLemmas,
 }: InteractiveReaderClientProps) {
   const router = useRouter();
   const { settings } = useSettings();
-  const { t } = useTranslation();
-  const activeStory = story;
 
-  const maxIndex = Math.max(0, activeStory.sentences.length - 1);
-  const clampedStart = Math.min(maxIndex, Math.max(0, initialSentenceIndex));
-
-  const [translationMode, setTranslationMode] =
-    React.useState<TranslationMode>(settings.readerTranslationMode);
+  const [displayPrefs, setDisplayPrefs] = React.useState<ReaderDisplayPrefs>(
+    DEFAULT_DISPLAY_PREFS
+  );
+  const [settingsOpen, setSettingsOpen] = React.useState(false);
   const [tappedTranslations, setTappedTranslations] = React.useState<
     Record<number, boolean>
   >({});
 
-  const [activeSentenceIndex, setActiveSentenceIndex] =
-    React.useState<number>(clampedStart);
-  const [isPlaying, setIsPlaying] = React.useState(false);
-  const [playbackRate, setPlaybackRate] =
-    React.useState<TtsPlaybackRate>(1.0);
-  const [loopSentence, setLoopSentence] = React.useState(false);
-
-  const [knownLemmas, setKnownLemmas] = React.useState<Set<string>>(
-    () => new Set(initialKnownLemmas.map(normalizeLemma).filter(Boolean))
-  );
   const [learningLemmas, setLearningLemmas] = React.useState<Set<string>>(
-    () => new Set(initialLearningLemmas.map(normalizeLemma).filter(Boolean))
+    () =>
+      new Set(
+        [...initialLearningLemmas, ...initialKnownLemmas]
+          .map(normalizeLemma)
+          .filter(Boolean)
+      )
   );
-
   const [selectedToken, setSelectedToken] =
     React.useState<SelectedTokenContext | null>(null);
-  const [drawerError, setDrawerError] = React.useState<string | null>(null);
+  const [inspectorError, setInspectorError] = React.useState<string | null>(
+    null
+  );
+  const [savingSrs, setSavingSrs] = React.useState(false);
   const [isDesktop, setIsDesktop] = React.useState(false);
+
+  const [isCompleted, setIsCompleted] = React.useState(initialCompleted);
+  const [markingComplete, setMarkingComplete] = React.useState(false);
+  const [completionError, setCompletionError] = React.useState<string | null>(
+    null
+  );
+
+  // Hydrate display preferences from localStorage on client mount
+  React.useEffect(() => {
+    setDisplayPrefs(readDisplayPrefs());
+  }, []);
 
   React.useEffect(() => {
     const media = window.matchMedia("(min-width: 1024px)");
@@ -182,374 +239,553 @@ export function InteractiveReaderClient({
     return () => media.removeEventListener("change", sync);
   }, []);
 
-  const sentenceRefs = React.useRef<Record<number, HTMLDivElement | null>>({});
-  const isPlayingRef = React.useRef(false);
-  const loopRef = React.useRef(false);
-  const rateRef = React.useRef<TtsPlaybackRate>(1.0);
-  const playSessionIdRef = React.useRef(0);
-  const loopTimerRef = React.useRef<number | null>(null);
-  const wakeLockRef = React.useRef<WakeLockSentinel | null>(null);
-  const playFromSentenceRef = React.useRef<
-    ((idx: number, overrideRate?: TtsPlaybackRate) => void) | null
-  >(null);
+  const updateDisplayPref = <K extends keyof ReaderDisplayPrefs>(
+    key: K,
+    value: ReaderDisplayPrefs[K]
+  ) => {
+    setDisplayPrefs((prev) => {
+      const next = { ...prev, [key]: value };
+      writeDisplayPrefs(next);
+      return next;
+    });
+  };
 
+  // Track active reading/listening time (seconds) while tab is visible
+  const activeSecondsRef = React.useRef(0);
   React.useEffect(() => {
-    loopRef.current = loopSentence;
-  }, [loopSentence]);
-
-  React.useEffect(() => {
-    rateRef.current = playbackRate;
-  }, [playbackRate]);
-
-  // Screen Wake Lock management while audio is playing
-  const acquireWakeLock = React.useCallback(async () => {
-    if (
-      !settings.keepScreenAwake ||
-      typeof navigator === "undefined" ||
-      !("wakeLock" in navigator) ||
-      wakeLockRef.current !== null
-    ) {
-      return;
-    }
-    try {
-      wakeLockRef.current = await navigator.wakeLock.request("screen");
-      wakeLockRef.current.addEventListener("release", () => {
-        wakeLockRef.current = null;
-      });
-    } catch {
-      // Ignore if wakeLock is disallowed by battery saver or hidden tab
-    }
-  }, [settings.keepScreenAwake]);
-
-  const releaseWakeLock = React.useCallback(async () => {
-    if (wakeLockRef.current) {
-      try {
-        await wakeLockRef.current.release();
-      } catch {
-        // Ignore release errors
-      } finally {
-        wakeLockRef.current = null;
+    const interval = window.setInterval(() => {
+      if (document.visibilityState === "visible") {
+        activeSecondsRef.current += 1;
       }
-    }
+    }, 1000);
+    return () => window.clearInterval(interval);
   }, []);
 
-  React.useEffect(() => {
-    if (isPlaying) {
-      void acquireWakeLock();
-    } else {
-      void releaseWakeLock();
-    }
-  }, [isPlaying, acquireWakeLock, releaseWakeLock]);
+  const {
+    activeSentenceIndex,
+    isPlaying,
+    isWaitingPause,
+    loopSentence,
+    autoScroll,
+    speed,
+    pauseMode,
+    speakingWord,
+    pause,
+    togglePlay,
+    prevSentence,
+    nextSentence,
+    jumpToSentence,
+    selectSentence,
+    cycleSpeed,
+    cyclePauseMode,
+    toggleLoopSentence,
+    setAutoScroll,
+    toggleAutoScroll,
+    speakWord,
+  } = useStoryAudio({
+    sentences: story.sentences,
+    initialIndex: initialSentenceIndex,
+    keepScreenAwake: settings.keepScreenAwake,
+  });
 
+  const maxIndex = Math.max(0, story.sentences.length - 1);
+  const sentenceRefs = React.useRef<Record<number, HTMLDivElement | null>>({});
+  const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
+  const settingsPopoverRef = React.useRef<HTMLDivElement | null>(null);
+  const settingsButtonRef = React.useRef<HTMLButtonElement | null>(null);
+  const isProgrammaticScrollRef = React.useRef(false);
+
+  // Close Aa display popover on outside click or Escape
   React.useEffect(() => {
-    const onVisChange = () => {
-      if (document.visibilityState === "visible" && isPlayingRef.current) {
-        void acquireWakeLock();
+    if (!settingsOpen) return;
+
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null;
+      if (
+        settingsPopoverRef.current?.contains(target) ||
+        settingsButtonRef.current?.contains(target)
+      ) {
+        return;
+      }
+      setSettingsOpen(false);
+    };
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setSettingsOpen(false);
+        settingsButtonRef.current?.focus();
       }
     };
-    document.addEventListener("visibilitychange", onVisChange);
-    return () => {
-      document.removeEventListener("visibilitychange", onVisChange);
-    };
-  }, [acquireWakeLock]);
 
-  // Persist initial open / sentence position to story_progress
+    document.addEventListener("pointerdown", handlePointerDown);
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [settingsOpen]);
+
+  // Persist reading progress when activeSentenceIndex changes
   React.useEffect(() => {
     void updateStoryReadingProgress(story.storyId, activeSentenceIndex);
   }, [story.storyId, activeSentenceIndex]);
 
-  // Scroll active sentence smoothly into view
+  // Smooth auto-scroll active sentence into center of viewport while playing
   React.useEffect(() => {
+    if (!isPlaying || !autoScroll) return;
     const node = sentenceRefs.current[activeSentenceIndex];
-    node?.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  }, [activeSentenceIndex]);
+    if (!node) return;
+    isProgrammaticScrollRef.current = true;
+    node.scrollIntoView({ behavior: "smooth", block: "center" });
+    const timer = window.setTimeout(() => {
+      isProgrammaticScrollRef.current = false;
+    }, 650);
+    return () => window.clearTimeout(timer);
+  }, [activeSentenceIndex, isPlaying, autoScroll]);
 
-  const stopPlayback = React.useCallback(() => {
-    playSessionIdRef.current += 1;
-    isPlayingRef.current = false;
-    setIsPlaying(false);
-    if (loopTimerRef.current !== null) {
-      window.clearTimeout(loopTimerRef.current);
-      loopTimerRef.current = null;
+  // Gracefully pause auto-scroll if user manually scrolls away while playing
+  const handleUserManualScroll = React.useCallback(() => {
+    if (isPlaying && autoScroll && !isProgrammaticScrollRef.current) {
+      setAutoScroll(false);
     }
-    stopItalianSpeech();
-  }, []);
-
-  React.useEffect(() => {
-    return () => {
-      stopPlayback();
-      void releaseWakeLock();
-    };
-  }, [stopPlayback, releaseWakeLock]);
-
-  const playFromSentence = React.useCallback(
-    (indexToPlay: number, overrideRate?: TtsPlaybackRate) => {
-      const sentence = story.sentences[indexToPlay];
-      if (!sentence) {
-        stopPlayback();
-        return;
-      }
-
-      if (loopTimerRef.current !== null) {
-        window.clearTimeout(loopTimerRef.current);
-        loopTimerRef.current = null;
-      }
-
-      const sessionToken = ++playSessionIdRef.current;
-      isPlayingRef.current = true;
-      setIsPlaying(true);
-      setActiveSentenceIndex(indexToPlay);
-
-      const rateToUse = overrideRate ?? rateRef.current;
-
-      speakItalian(sentence.italian, {
-        rate: rateToUse,
-        onEnd: () => {
-          if (
-            !isPlayingRef.current ||
-            playSessionIdRef.current !== sessionToken
-          ) {
-            return;
-          }
-
-          if (loopRef.current) {
-            loopTimerRef.current = window.setTimeout(() => {
-              if (
-                isPlayingRef.current &&
-                playSessionIdRef.current === sessionToken
-              ) {
-                playFromSentenceRef.current?.(indexToPlay);
-              }
-            }, 350);
-            return;
-          }
-
-          const nextIdx = indexToPlay + 1;
-          if (nextIdx < story.sentences.length) {
-            playFromSentenceRef.current?.(nextIdx);
-          } else {
-            stopPlayback();
-          }
-        },
-        onError: () => {
-          if (playSessionIdRef.current === sessionToken) {
-            stopPlayback();
-          }
-        },
-      });
-    },
-    [story.sentences, stopPlayback]
-  );
-
-  React.useEffect(() => {
-    playFromSentenceRef.current = playFromSentence;
-  }, [playFromSentence]);
-
-  const handleTogglePlay = () => {
-    if (isPlaying) {
-      stopPlayback();
-    } else {
-      playFromSentence(activeSentenceIndex);
-    }
-  };
-
-  const handleStepSentence = (delta: -1 | 1) => {
-    const nextIdx = Math.min(maxIndex, Math.max(0, activeSentenceIndex + delta));
-    setActiveSentenceIndex(nextIdx);
-    if (isPlaying) {
-      playFromSentence(nextIdx);
-    }
-  };
+  }, [isPlaying, autoScroll, setAutoScroll]);
 
   useKeyboardShortcuts((event) => {
     if (event.key === " ") {
       event.preventDefault();
-      handleTogglePlay();
+      togglePlay();
     } else if (event.key === "ArrowLeft") {
       event.preventDefault();
-      if (activeSentenceIndex > 0) handleStepSentence(-1);
+      if (activeSentenceIndex > 0) prevSentence();
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
-      if (activeSentenceIndex < maxIndex) handleStepSentence(1);
+      if (activeSentenceIndex < maxIndex) nextSentence();
     } else if (event.key.toLowerCase() === "l") {
       event.preventDefault();
-      setLoopSentence((prev) => !prev);
+      toggleLoopSentence();
     }
   });
 
-  const handleToggleSpeed = () => {
-    const nextRate: TtsPlaybackRate = playbackRate === 1.0 ? 0.75 : 1.0;
-    setPlaybackRate(nextRate);
-    rateRef.current = nextRate;
-    if (isPlaying) {
-      playFromSentence(activeSentenceIndex, nextRate);
-    }
-  };
-
   const handleNavigate = (destination: "/reader" | "/today") => {
-    stopPlayback();
-    void releaseWakeLock();
+    pause();
     router.push(destination);
     router.refresh();
+  };
+
+  const handleTapWord = (
+    event: React.MouseEvent,
+    token: StoryToken,
+    sentence: StorySentence
+  ) => {
+    event.stopPropagation();
+    // Pause story playback (preserving activeSentenceIndex) and pronounce the tapped word
+    selectSentence(sentence.index);
+    speakWord(token.surface, 0.85);
+    setInspectorError(null);
+    setSelectedToken({ token, sentence });
   };
 
   const selectedNormLemma = selectedToken
     ? normalizeLemma(selectedToken.token.lemma || selectedToken.token.surface)
     : "";
-  const isSelectedKnown = Boolean(
-    selectedNormLemma && knownLemmas.has(selectedNormLemma)
-  );
   const isSelectedInSrs = Boolean(
     selectedNormLemma && learningLemmas.has(selectedNormLemma)
   );
 
-  const handleOptimisticSaveToSrs = async () => {
-    if (!selectedToken || !selectedNormLemma || isSelectedInSrs) return;
-    setDrawerError(null);
+  const handleSaveTokenToSrs = async (item: {
+    lemmaKey: string;
+    token: StoryToken;
+    contextSentence: string;
+  }) => {
+    if (!item.lemmaKey || learningLemmas.has(item.lemmaKey)) return;
+    setInspectorError(null);
 
     const prevLearning = new Set(learningLemmas);
-    setLearningLemmas((prev) => new Set(prev).add(selectedNormLemma));
+    setLearningLemmas((prev) => new Set(prev).add(item.lemmaKey));
 
     try {
       await saveReaderTokenToSrs({
-        lemma: selectedNormLemma,
-        surface: selectedToken.token.surface,
-        contextualMeaning: selectedToken.token.contextualMeaning,
-        contextSentence: selectedToken.sentence.italian,
-        grammarNote: selectedToken.token.grammarNote,
+        lemma: item.lemmaKey,
+        surface: item.token.surface,
+        contextualMeaning: item.token.contextualMeaning,
+        contextSentence: item.contextSentence,
+        grammarNote: item.token.grammarNote,
       });
     } catch (err) {
       setLearningLemmas(prevLearning);
-      setDrawerError(
-        err instanceof Error ? err.message : "Nije moguće spremiti riječ u SRS."
-      );
+      throw err;
     }
   };
 
-  const handleOptimisticMarkKnown = async () => {
-    if (!selectedToken || !selectedNormLemma || isSelectedKnown) return;
-    setDrawerError(null);
-
-    const prevKnown = new Set(knownLemmas);
-    setKnownLemmas((prev) => new Set(prev).add(selectedNormLemma));
-
+  const handleInspectorSaveToSrs = async () => {
+    if (!selectedToken || !selectedNormLemma || isSelectedInSrs || savingSrs) {
+      return;
+    }
+    setSavingSrs(true);
     try {
-      await markLemmaKnown(selectedNormLemma);
+      await handleSaveTokenToSrs({
+        lemmaKey: selectedNormLemma,
+        token: selectedToken.token,
+        contextSentence: selectedToken.sentence.italian,
+      });
     } catch (err) {
-      setKnownLemmas(prevKnown);
-      setDrawerError(
-        err instanceof Error ? err.message : "Nije moguće označiti riječ kao poznatu."
+      setInspectorError(
+        err instanceof Error
+          ? err.message
+          : "Nije moguće spremiti riječ u SRS kartice."
       );
+    } finally {
+      setSavingSrs(false);
     }
   };
+
+  const handleVocabCardSaveToSrs = async (item: StoryVocabularyItem) => {
+    await handleSaveTokenToSrs(item);
+  };
+
+  const handleMarkStoryCompleted = async () => {
+    if (markingComplete || isCompleted) return;
+    setMarkingComplete(true);
+    setCompletionError(null);
+    try {
+      await completeStoryAndIncrementWordsRead({
+        storyId: story.storyId,
+        lastSentenceIndex: maxIndex,
+        wordCount,
+        activeSeconds: Math.max(60, activeSecondsRef.current),
+      });
+      setIsCompleted(true);
+    } catch (err) {
+      setCompletionError(
+        err instanceof Error
+          ? err.message
+          : "Nije moguće označiti priču kao pročitanu."
+      );
+    } finally {
+      setMarkingComplete(false);
+    }
+  };
+
+  const progressPercent = Math.round(
+    ((activeSentenceIndex + 1) / Math.max(1, story.sentences.length)) * 100
+  );
+
+  const fontSizeClass =
+    displayPrefs.fontSize === "large"
+      ? "text-[21px] sm:text-[22px]"
+      : displayPrefs.fontSize === "small"
+        ? "text-[16px] sm:text-[17px]"
+        : "text-[18px] sm:text-[19px]";
+
+  const typefaceClass =
+    displayPrefs.typeface === "sans" ? "font-sans" : "font-serif";
+
+  const renderInspectorBody = (ctx: SelectedTokenContext) => (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0 flex-1">
+          <h3
+            lang="it"
+            className="font-serif text-2xl font-semibold tracking-tight text-foreground"
+          >
+            {ctx.token.surface}
+          </h3>
+          <p className="mt-1 text-xs text-muted-foreground">
+            <span className="font-medium text-foreground/80">
+              Osnovni oblik:
+            </span>{" "}
+            <span lang="it">{ctx.token.lemma || ctx.token.surface}</span>
+          </p>
+          {ctx.token.grammarNote && (
+            <p className="mt-0.5 text-xs text-muted-foreground">
+              <span className="font-medium text-foreground/80">
+                Gramatika:
+              </span>{" "}
+              {ctx.token.grammarNote}
+            </p>
+          )}
+        </div>
+
+        {/* Pronounce word: Normal & Slow */}
+        <div className="flex shrink-0 items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => speakWord(ctx.token.surface, 0.95)}
+            aria-label={`Izgovori ${ctx.token.surface} normalnom brzinom`}
+            className={cn(
+              "inline-flex size-11 items-center justify-center rounded-xl border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+              speakingWord === ctx.token.surface
+                ? "border-primary bg-primary text-primary-foreground"
+                : "border-border bg-secondary/70 text-foreground hover:bg-accent hover:text-primary"
+            )}
+          >
+            <Volume2 aria-hidden="true" className="size-4" />
+          </button>
+          <button
+            type="button"
+            onClick={() => speakWord(ctx.token.surface, 0.65)}
+            aria-label={`Izgovori ${ctx.token.surface} polako`}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-border bg-secondary/70 px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            Polako
+          </button>
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-border/80 bg-secondary/50 p-3.5">
+        <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+          Značenje u kontekstu
+        </span>
+        <p className="mt-1 text-base font-semibold text-foreground">
+          {ctx.token.contextualMeaning}
+        </p>
+      </div>
+
+      {inspectorError && (
+        <p className="text-xs text-destructive" role="alert">
+          {inspectorError}
+        </p>
+      )}
+
+      <Button
+        size="lg"
+        variant={isSelectedInSrs ? "secondary" : "default"}
+        disabled={isSelectedInSrs || savingSrs}
+        onClick={() => void handleInspectorSaveToSrs()}
+        className={cn(
+          "min-h-12 w-full",
+          isSelectedInSrs && "border border-primary/30 bg-accent text-primary"
+        )}
+      >
+        {isSelectedInSrs ? (
+          <>
+            <BookmarkCheck aria-hidden="true" className="size-4" />
+            <span>Spremljeno ✓</span>
+          </>
+        ) : savingSrs ? (
+          <>
+            <Loader2 aria-hidden="true" className="size-4 animate-spin" />
+            <span>Spremanje u kartice…</span>
+          </>
+        ) : (
+          <>
+            <BookmarkPlus aria-hidden="true" className="size-4" />
+            <span>Spremi u kartice (SRS)</span>
+          </>
+        )}
+      </Button>
+    </div>
+  );
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
-      {/* Top Focus Header */}
+      {/* Sticky Slim Top Reading Header */}
       <header
-        className="shrink-0 border-b border-black/5 bg-[#F8F7F4]/80 px-4 pb-3 backdrop-blur-xl backdrop-saturate-150 sm:px-6 dark:border-white/10 dark:bg-[#141413]/80"
+        className="relative z-30 shrink-0 border-b border-black/10 bg-[#F8F7F4]/90 backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#141413]/90"
         style={{
           paddingTop:
-            "max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.5rem))",
+            "max(0.5rem, calc(env(safe-area-inset-top, 0px) + 0.35rem))",
         }}
       >
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex items-center justify-between gap-2.5 lg:min-w-0 lg:flex-1">
-            <button
-              type="button"
-              onClick={() => handleNavigate("/reader")}
-              aria-label="Natrag na zbirku priča"
-              className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        <div className="mx-auto flex h-12 w-full max-w-6xl items-center justify-between gap-2 px-3 sm:px-6">
+          <button
+            type="button"
+            onClick={() => handleNavigate("/reader")}
+            aria-label="Natrag na čitač"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <ArrowLeft aria-hidden="true" className="size-4 shrink-0" />
+            <span className="hidden sm:inline">Čitač</span>
+          </button>
+
+          <div className="flex min-w-0 flex-1 items-center justify-center gap-2 px-1">
+            <h1
+              lang="it"
+              className="truncate font-serif text-sm font-semibold text-foreground sm:text-base"
             >
-              <ArrowLeft aria-hidden="true" className="size-5" />
-            </button>
-
-            <div className="min-w-0 flex-1 text-center lg:text-left">
-              <h1
-                lang="it"
-                className="truncate font-serif text-base font-semibold text-foreground lg:text-lg"
-              >
-                {story.title}
-              </h1>
-              <div className="text-[11px] text-muted-foreground">
-                {activeStory.topicTag} · {wordCount} {t.common.words}
-              </div>
-            </div>
-
+              {story.title}
+            </h1>
             <Badge variant="accent" className="shrink-0">
               {story.cefrLevel}
             </Badge>
           </div>
 
-          {/* Translation Mode Segmented Control: Off | Tap | Parallel */}
-          <div className="flex items-center justify-between gap-2 lg:shrink-0">
-            <span className="text-[11px] font-medium text-muted-foreground">
-              {t.reader.translationLabel}:
-            </span>
-            <div
-              role="group"
-              aria-label={t.reader.translationLabel}
-              className="inline-grid grid-cols-3 gap-1 rounded-lg border border-border/80 bg-secondary p-0.5"
+          {/* Display Settings Popover Trigger (Aa) */}
+          <div className="relative shrink-0">
+            <button
+              ref={settingsButtonRef}
+              type="button"
+              aria-expanded={settingsOpen}
+              aria-haspopup="dialog"
+              aria-label="Postavke prikaza teksta"
+              onClick={() => setSettingsOpen((prev) => !prev)}
+              className={cn(
+                "inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border px-3 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                settingsOpen
+                  ? "border-primary bg-accent text-primary"
+                  : "border-border bg-card text-foreground hover:bg-secondary"
+              )}
             >
-              {(
-                [
-                  { id: "off", label: t.reader.modeOff },
-                  { id: "tap", label: t.reader.modeTap },
-                  { id: "parallel", label: t.reader.modeParallel },
-                ] as const
-              ).map((mode) => {
-                const active = translationMode === mode.id;
-                return (
+              Aa
+            </button>
+
+            {settingsOpen && (
+              <div
+                ref={settingsPopoverRef}
+                role="dialog"
+                aria-label="Postavke prikaza čitača"
+                className="absolute right-0 top-[calc(100%+0.5rem)] z-50 w-72 rounded-2xl border border-border bg-popover p-4 text-popover-foreground shadow-xl sm:w-80"
+              >
+                <div className="mb-3 flex items-center justify-between border-b border-border/60 pb-2">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                    Postavke prikaza
+                  </span>
                   <button
-                    key={mode.id}
                     type="button"
-                    aria-pressed={active}
-                    onClick={() => setTranslationMode(mode.id)}
-                    className={cn(
-                      "min-h-9 min-w-14 rounded-md px-2.5 text-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-8 sm:min-w-15",
-                      active
-                        ? "bg-card font-semibold text-primary shadow-xs"
-                        : "font-medium text-muted-foreground hover:text-foreground"
-                    )}
+                    onClick={() => setSettingsOpen(false)}
+                    aria-label="Zatvori postavke prikaza"
+                    className="inline-flex size-8 items-center justify-center rounded-full text-muted-foreground hover:bg-secondary hover:text-foreground"
                   >
-                    {mode.label}
+                    <X aria-hidden="true" className="size-4" />
                   </button>
-                );
-              })}
-            </div>
+                </div>
+
+                <div className="flex flex-col gap-3.5">
+                  {/* Font Size */}
+                  <div className="flex flex-col gap-1.5">
+                    <span className="text-xs font-medium text-foreground">
+                      Veličina slova
+                    </span>
+                    <div className="grid grid-cols-3 gap-1 rounded-xl border border-border bg-secondary p-1">
+                      {(
+                        [
+                          { id: "small", label: "Malo" },
+                          { id: "medium", label: "Srednje" },
+                          { id: "large", label: "Veliko" },
+                        ] as const
+                      ).map((opt) => {
+                        const active = displayPrefs.fontSize === opt.id;
+                        return (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            aria-pressed={active}
+                            onClick={() => updateDisplayPref("fontSize", opt.id)}
+                            className={cn(
+                              "min-h-10 rounded-lg text-xs transition-all",
+                              active
+                                ? "bg-card font-semibold text-primary shadow-xs"
+                                : "font-medium text-muted-foreground hover:text-foreground"
+                            )}
+                          >
+                            {opt.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Typeface */}
+                  <div className="flex flex-col gap-1.5">
+                    <span className="text-xs font-medium text-foreground">
+                      Pismo
+                    </span>
+                    <div className="grid grid-cols-2 gap-1 rounded-xl border border-border bg-secondary p-1">
+                      {(
+                        [
+                          { id: "serif", label: "Klasični (Serif)" },
+                          { id: "sans", label: "Moderni (Sans)" },
+                        ] as const
+                      ).map((opt) => {
+                        const active = displayPrefs.typeface === opt.id;
+                        return (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            aria-pressed={active}
+                            onClick={() => updateDisplayPref("typeface", opt.id)}
+                            className={cn(
+                              "min-h-10 rounded-lg px-2 text-xs transition-all",
+                              active
+                                ? "bg-card font-semibold text-primary shadow-xs"
+                                : "font-medium text-muted-foreground hover:text-foreground"
+                            )}
+                          >
+                            {opt.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* Translation Mode */}
+                  <div className="flex flex-col gap-1.5">
+                    <span className="text-xs font-medium text-foreground">
+                      Hrvatski prijevod
+                    </span>
+                    <div className="grid grid-cols-3 gap-1 rounded-xl border border-border bg-secondary p-1">
+                      {(
+                        [
+                          { id: "off", label: "Skriveno" },
+                          { id: "tap", label: "Na dodir" },
+                          { id: "parallel", label: "Usporedno" },
+                        ] as const
+                      ).map((opt) => {
+                        const active = displayPrefs.translationMode === opt.id;
+                        return (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            aria-pressed={active}
+                            onClick={() =>
+                              updateDisplayPref("translationMode", opt.id)
+                            }
+                            className={cn(
+                              "min-h-10 rounded-lg text-xs transition-all",
+                              active
+                                ? "bg-card font-semibold text-primary shadow-xs"
+                                : "font-medium text-muted-foreground hover:text-foreground"
+                            )}
+                          >
+                            {opt.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
+        </div>
+
+        {/* Thin reading/audio progress indicator across bottom edge of header */}
+        <div className="h-[2px] w-full bg-border/50">
+          <div
+            className="h-full bg-primary transition-[width] duration-300"
+            style={{ width: `${progressPercent}%` }}
+          />
         </div>
       </header>
 
-      {/* Main Scrollable Reading Canvas (2-col Split Pane on Desktop lg:) */}
+      {/* Main Scrollable Reading Canvas */}
       <div
-        className="flex-1 overflow-y-auto overscroll-contain px-4 pt-5 sm:px-6 lg:pt-8"
+        ref={scrollContainerRef}
+        onWheel={handleUserManualScroll}
+        onTouchMove={handleUserManualScroll}
+        className="flex-1 overflow-y-auto overscroll-contain px-4 pt-6 sm:px-6 lg:pt-8"
         style={{
           paddingBottom:
-            "calc(6rem + env(safe-area-inset-bottom, 0px))",
+            "calc(8.5rem + env(safe-area-inset-bottom, 0px))",
         }}
       >
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] xl:grid-cols-[minmax(0,1fr)_24rem]">
-          {/* Left Column: Editorial Reading Surface + Quiz */}
-          <div className="mx-auto flex w-full max-w-2xl flex-col gap-6 lg:mx-0">
-            {/* Minimalist Underline Status Legend */}
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/75 bg-card/75 px-3.5 py-2 text-[11px] text-muted-foreground">
-              <span>Dodirni bilo koju riječ za zvuk i SRS</span>
-              <div className="flex items-center gap-3">
-                <span className="border-b border-dashed border-muted-foreground/65 pb-0.5">
-                  Novo
-                </span>
-                <span className="border-b-2 border-solid border-amber-600/75 pb-0.5 text-foreground/90">
-                  U učenju
-                </span>
-                <span className="pb-0.5 text-foreground">Poznato</span>
-              </div>
-            </div>
-
-            {/* Story Reading Surface (Editorial Serif Prose) */}
-            <article className="flex flex-col gap-3 rounded-2xl border border-border/80 bg-card p-5 shadow-[0_1px_2px_rgba(28,31,29,0.04)] sm:p-7">
+          {/* Left Column: Editorial Reading Surface + Post-Reading Flow */}
+          <div className="mx-auto flex w-full max-w-[65ch] flex-col gap-6 lg:mx-auto">
+            {/* Editorial Story Card */}
+            <article className="flex flex-col gap-5 rounded-2xl border border-border/80 bg-card px-5 py-6 shadow-[0_1px_3px_rgba(28,31,29,0.04)] sm:px-8 sm:py-8">
               {coverImage && (
-                <div className="mb-1 overflow-hidden rounded-xl border border-border/70 bg-secondary/35">
+                <div className="overflow-hidden rounded-xl border border-border/70 bg-secondary/35">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={coverImage}
@@ -558,142 +794,235 @@ export function InteractiveReaderClient({
                   />
                 </div>
               )}
-              <header className="mb-2 border-b border-border/60 pb-4">
-                <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                  <span>{activeStory.topicTag}</span>
+
+              <header className="border-b border-border/60 pb-5">
+                <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+                  <span>{story.topicTag}</span>
                   <span>·</span>
-                  <span>CEFR {story.cefrLevel}</span>
+                  <span>Razina {story.cefrLevel}</span>
+                  <span>·</span>
+                  <span>{wordCount} riječi</span>
                 </div>
                 <h2
                   lang="it"
-                  className="mt-1.5 font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-3xl"
+                  className="mt-2 font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-3xl"
                 >
                   {story.title}
                 </h2>
+                <p className="mt-2 text-xs text-muted-foreground">
+                  Dodirni bilo koju riječ za izgovor, značenje i spremanje u SRS kartice.
+                </p>
               </header>
 
-              {activeStory.sentences.map((sentence) => {
-                const isActive = activeSentenceIndex === sentence.index;
-                const segments = segmentSentenceTokens(
-                  sentence.italian,
-                  sentence.tokens
-                );
-                const showEnglish =
-                  translationMode === "parallel" ||
-                  (translationMode === "tap" &&
-                    Boolean(tappedTranslations[sentence.index]));
+              {/* Sentences */}
+              <div className="flex flex-col gap-3.5">
+                {story.sentences.map((sentence) => {
+                  const isActive = activeSentenceIndex === sentence.index;
+                  const segments = segmentSentenceTokens(
+                    sentence.italian,
+                    sentence.tokens
+                  );
+                  const isPeeked = Boolean(tappedTranslations[sentence.index]);
+                  const showTranslation =
+                    displayPrefs.translationMode === "parallel" ||
+                    (displayPrefs.translationMode === "tap" && isPeeked);
 
-                return (
-                  <div
-                    key={sentence.index}
-                    ref={(el) => {
-                      sentenceRefs.current[sentence.index] = el;
-                    }}
-                    onClick={() => {
-                      setActiveSentenceIndex(sentence.index);
-                      if (translationMode === "tap") {
-                        setTappedTranslations((prev) => ({
-                          ...prev,
-                          [sentence.index]: !prev[sentence.index],
-                        }));
-                      }
-                    }}
-                    className={cn(
-                      "rounded-xl px-3.5 py-2.5 transition-colors",
-                      isActive
-                        ? "bg-accent/70 ring-1 ring-primary/20"
-                        : "hover:bg-secondary/45",
-                      translationMode === "tap" && "cursor-pointer"
-                    )}
-                  >
-                    <p
-                      lang="it"
+                  return (
+                    <div
+                      key={sentence.index}
+                      ref={(el) => {
+                        sentenceRefs.current[sentence.index] = el;
+                      }}
                       className={cn(
-                        "font-serif leading-[1.7] text-foreground",
-                        settings.readerFontSize === "xl"
-                          ? "text-[22px]"
-                          : settings.readerFontSize === "large"
-                            ? "text-[20px]"
-                            : "text-[18px]"
+                        "group/sentence relative rounded-xl border-l-2 py-2.5 pl-3.5 pr-2 transition-colors sm:pl-4 sm:pr-3",
+                        isActive
+                          ? "border-primary bg-accent/55"
+                          : "border-transparent hover:bg-secondary/40"
                       )}
                     >
-                      {segments.map((seg, sIdx) => {
-                        if (seg.type === "plain") {
-                          return (
-                            <React.Fragment key={sIdx}>{seg.text}</React.Fragment>
-                          );
-                        }
+                      <div className="flex items-start gap-2">
+                        <p
+                          lang="it"
+                          className={cn(
+                            "min-w-0 flex-1 leading-[1.9] text-foreground",
+                            typefaceClass,
+                            fontSizeClass
+                          )}
+                        >
+                          {segments.map((seg, sIdx) => {
+                            if (seg.type === "plain") {
+                              return (
+                                <React.Fragment key={sIdx}>
+                                  {seg.text}
+                                </React.Fragment>
+                              );
+                            }
 
-                        const lemmaKey = normalizeLemma(
-                          seg.token.lemma || seg.token.surface
-                        );
-                        const isKnown = knownLemmas.has(lemmaKey);
-                        const isLearning =
-                          !isKnown && learningLemmas.has(lemmaKey);
+                            const lemmaKey = normalizeLemma(
+                              seg.token.lemma || seg.token.surface
+                            );
+                            const isInSrs = learningLemmas.has(lemmaKey);
 
-                        return (
+                            return (
+                              <button
+                                key={sIdx}
+                                type="button"
+                                onClick={(e) =>
+                                  handleTapWord(e, seg.token, sentence)
+                                }
+                                className={cn(
+                                  "inline min-h-0 min-w-0 rounded-xs px-0.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                                  isInSrs
+                                    ? "border-b-2 border-primary/70 hover:bg-accent/70"
+                                    : "hover:bg-accent/55 active:bg-accent/80"
+                                )}
+                              >
+                                {seg.text}
+                              </button>
+                            );
+                          })}
+                        </p>
+
+                        {/* Quiet inline sentence actions (Play from here + Peek translation) */}
+                        <div className="flex shrink-0 items-center gap-0.5 pt-1 opacity-75 transition-opacity lg:opacity-0 lg:group-hover/sentence:opacity-100 lg:group-focus-within/sentence:opacity-100">
                           <button
-                            key={sIdx}
                             type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              if (isPlaying) {
-                                stopPlayback();
-                              }
-                              setActiveSentenceIndex(sentence.index);
-                              setDrawerError(null);
-                              setSelectedToken({
-                                token: seg.token,
-                                sentence,
-                              });
-                            }}
-                            className={cn(
-                              "inline min-h-0 min-w-0 rounded-xs px-0.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                              isKnown && "hover:bg-secondary/80",
-                              isLearning &&
-                                "border-b-2 border-solid border-amber-600/75 hover:bg-amber-500/10",
-                              !isKnown &&
-                                !isLearning &&
-                                "border-b border-dashed border-muted-foreground/60 hover:border-primary hover:bg-accent/60"
-                            )}
+                            onClick={() => jumpToSentence(sentence.index, true)}
+                            aria-label={`Slušaj od ${sentence.index + 1}. rečenice`}
+                            title="Slušaj od ove rečenice"
+                            className="inline-flex size-8 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-card hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                           >
-                            {seg.text}
+                            <Play aria-hidden="true" className="size-3.5 fill-current" />
                           </button>
-                        );
-                      })}
-                    </p>
 
-                    {showEnglish && (
-                      <p className="mt-1.5 font-sans text-xs leading-relaxed text-muted-foreground">
-                        {sentence.english}
-                      </p>
-                    )}
-                  </div>
-                );
-              })}
+                          {displayPrefs.translationMode === "tap" && (
+                            <button
+                              type="button"
+                              aria-pressed={isPeeked}
+                              onClick={() =>
+                                setTappedTranslations((prev) => ({
+                                  ...prev,
+                                  [sentence.index]: !prev[sentence.index],
+                                }))
+                              }
+                              aria-label={
+                                isPeeked
+                                  ? "Sakrij hrvatski prijevod rečenice"
+                                  : "Prikaži hrvatski prijevod rečenice"
+                              }
+                              title={
+                                isPeeked ? "Sakrij prijevod" : "Prikaži prijevod"
+                              }
+                              className={cn(
+                                "inline-flex size-8 items-center justify-center rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                                isPeeked
+                                  ? "bg-card text-primary shadow-2xs"
+                                  : "text-muted-foreground hover:bg-card hover:text-foreground"
+                              )}
+                            >
+                              <Languages aria-hidden="true" className="size-3.5" />
+                            </button>
+                          )}
+                        </div>
+                      </div>
+
+                      {showTranslation && (
+                        <p className="mt-1.5 font-sans text-sm leading-relaxed text-muted-foreground">
+                          {sentence.english}
+                        </p>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
             </article>
 
-            {/* End-of-Story Comprehension Quiz */}
+            {/* Clean Divider */}
+            <div className="h-px w-full bg-border/80" role="separator" />
+
+            {/* Mark Story as Read Completion Action */}
+            <div className="flex flex-col gap-2 rounded-2xl border border-border/80 bg-card p-5">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <h3 className="text-sm font-semibold text-foreground">
+                    {isCompleted
+                      ? "Priča je označena kao pročitana"
+                      : "Završio/la si čitanje priče?"}
+                  </h3>
+                  <p className="mt-0.5 text-xs text-muted-foreground">
+                    {isCompleted
+                      ? "Pročitane riječi i vrijeme čitanja zabilježeni su u tvoj napredak."
+                      : "Označi priču pročitanom kako bi se zabilježila u tvoj dnevni napredak."}
+                  </p>
+                </div>
+
+                <Button
+                  size="lg"
+                  variant={isCompleted ? "secondary" : "default"}
+                  disabled={isCompleted || markingComplete}
+                  onClick={() => void handleMarkStoryCompleted()}
+                  className={cn(
+                    "min-h-11 w-full shrink-0 sm:w-auto",
+                    isCompleted && "border border-primary/30 bg-accent text-primary"
+                  )}
+                >
+                  {isCompleted ? (
+                    <>
+                      <CheckCircle2 aria-hidden="true" className="size-4" />
+                      <span>Priča pročitana ✓</span>
+                    </>
+                  ) : markingComplete ? (
+                    <>
+                      <Loader2 aria-hidden="true" className="size-4 animate-spin" />
+                      <span>Spremanje…</span>
+                    </>
+                  ) : (
+                    <>
+                      <Check aria-hidden="true" className="size-4" />
+                      <span>Označi priču kao pročitanu</span>
+                    </>
+                  )}
+                </Button>
+              </div>
+
+              {completionError && (
+                <p className="text-xs text-destructive" role="alert">
+                  {completionError}
+                </p>
+              )}
+            </div>
+
+            {/* Collapsible Key Vocabulary Card */}
+            <StoryVocabularyCard
+              sentences={story.sentences}
+              learningLemmas={learningLemmas}
+              onSpeakWord={(word) => speakWord(word, 0.85)}
+              onSaveToSrs={handleVocabCardSaveToSrs}
+            />
+
+            {/* Comprehension Quiz */}
             <StoryQuizCard
-              questions={activeStory.comprehensionQuestions}
+              questions={story.comprehensionQuestions}
               wordCount={wordCount}
               initialQuizScore={initialQuizScore}
               onQuizCompleted={async (quizScore) => {
-                stopPlayback();
+                pause();
                 await completeStoryAndIncrementWordsRead({
                   storyId: story.storyId,
                   lastSentenceIndex: maxIndex,
                   quizScore,
                   wordCount,
+                  activeSeconds: Math.max(60, activeSecondsRef.current),
                 });
+                setIsCompleted(true);
               }}
               onNavigate={handleNavigate}
             />
           </div>
 
-          {/* Right Column (Desktop lg:): Sticky Word & Sentence Inspector */}
+          {/* Right Column (Desktop lg:): Sticky Word Inspector */}
           <aside
-            aria-label="Inspektor riječi i rečenica"
+            aria-label="Inspektor riječi"
             className="hidden lg:sticky lg:top-6 lg:flex lg:flex-col lg:gap-4"
           >
             <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-[0_1px_2px_rgba(28,31,29,0.04)]">
@@ -707,196 +1036,45 @@ export function InteractiveReaderClient({
                     onClick={() => setSelectedToken(null)}
                     className="min-h-0 min-w-0 text-xs font-medium text-muted-foreground hover:text-foreground"
                   >
-                    Očisti
+                    Zatvori
                   </button>
                 )}
               </div>
 
               {selectedToken ? (
-                <div className="mt-4 flex flex-col gap-4">
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="min-w-0">
-                      <h3
-                        lang="it"
-                        className="font-serif text-2xl font-semibold tracking-tight text-foreground"
-                      >
-                        {selectedToken.token.surface}
-                      </h3>
-                      <p className="mt-0.5 text-xs text-muted-foreground">
-                        {selectedToken.token.lemma} ·{" "}
-                        {selectedToken.token.grammarNote}
-                      </p>
-                    </div>
-                    <AudioButton
-                      text={selectedToken.token.surface}
-                      showSlowButton={false}
-                    />
-                  </div>
-
-                  <div className="rounded-xl border border-border/80 bg-secondary/45 p-3.5">
-                    <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                      {t.reader.meaningInContext}
-                    </span>
-                    <p className="mt-0.5 text-base font-semibold text-foreground">
-                      {selectedToken.token.contextualMeaning}
-                    </p>
-                  </div>
-
-                  {drawerError && (
-                    <p className="text-xs text-destructive" role="alert">
-                      {drawerError}
-                    </p>
-                  )}
-
-                  <div className="grid grid-cols-2 gap-2.5">
-                    <Button
-                      variant={isSelectedInSrs ? "secondary" : "default"}
-                      disabled={isSelectedInSrs}
-                      onClick={() => void handleOptimisticSaveToSrs()}
-                      className="w-full"
-                    >
-                      {isSelectedInSrs ? (
-                        <>
-                          <BookmarkCheck aria-hidden="true" />
-                          <span>Spremljeno</span>
-                        </>
-                      ) : (
-                        <>
-                          <BookmarkPlus aria-hidden="true" />
-                          <span>Spremi u SRS</span>
-                        </>
-                      )}
-                    </Button>
-
-                    <Button
-                      variant={isSelectedKnown ? "secondary" : "outline"}
-                      disabled={isSelectedKnown}
-                      onClick={() => void handleOptimisticMarkKnown()}
-                      className="w-full"
-                    >
-                      <Check aria-hidden="true" />
-                      <span>{isSelectedKnown ? "Poznato" : "Označi poznatim"}</span>
-                    </Button>
-                  </div>
+                <div className="mt-4">
+                  {renderInspectorBody(selectedToken)}
                 </div>
               ) : (
                 <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                  Klikni bilo koju riječ u talijanskom tekstu za pregled osnovnog oblika, gramatičke bilješke, izgovora i spremanje u FSRS špil.
+                  Klikni bilo koju riječ u talijanskom tekstu za izgovor, osnovni oblik, gramatičku bilješku i spremanje u SRS kartice.
                 </p>
               )}
             </div>
-
-            {/* Active Sentence Context Card */}
-            {activeStory.sentences[activeSentenceIndex] && (
-              <div className="rounded-2xl border border-border/80 bg-card/85 p-5">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                    {t.reader.sentenceProgress} {activeSentenceIndex + 1} /{" "}
-                    {activeStory.sentences.length}
-                  </span>
-                  <AudioButton
-                    text={activeStory.sentences[activeSentenceIndex]!.italian}
-                    showSlowButton={false}
-                  />
-                </div>
-                <p
-                  lang="it"
-                  className="mt-2.5 font-serif text-base leading-relaxed text-foreground"
-                >
-                  {activeStory.sentences[activeSentenceIndex]!.italian}
-                </p>
-                <p className="mt-2 border-t border-border/60 pt-2.5 text-xs leading-relaxed text-muted-foreground">
-                  {activeStory.sentences[activeSentenceIndex]!.english}
-                </p>
-              </div>
-            )}
           </aside>
         </div>
       </div>
 
-      {/* Fixed Bottom Audio Dock (68px + safe-area-inset-bottom) */}
-      <div
-        className="fixed inset-x-0 bottom-0 z-30 border-t border-black/5 bg-[#F8F7F4]/80 shadow-[0_-8px_30px_rgba(28,31,29,0.06)] backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#141413]/80"
-        style={{
-          paddingBottom: "env(safe-area-inset-bottom, 0px)",
-          paddingLeft: "env(safe-area-inset-left, 0px)",
-          paddingRight: "env(safe-area-inset-right, 0px)",
-        }}
-      >
-        <div
-          role="region"
-          aria-label="Audio reproduktor priče"
-          className="mx-auto flex h-[68px] w-full max-w-2xl items-center justify-between gap-2 px-4"
-        >
-          {/* 0.75x / 1.0x Speed Toggle */}
-          <button
-            type="button"
-            onClick={handleToggleSpeed}
-            aria-label={`Brzina reprodukcije ${playbackRate}×. Dodirni za promjenu.`}
-            className="inline-flex min-h-11 min-w-14 items-center justify-center rounded-xl border border-border bg-secondary/75 px-2.5 font-mono text-xs font-semibold text-foreground transition-colors hover:bg-accent hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          >
-            {playbackRate === 1.0 ? "1.0×" : "0.75×"}
-          </button>
+      {/* Sticky Floating Audio Player Bar */}
+      <StoryAudioBar
+        activeSentenceIndex={activeSentenceIndex}
+        totalSentences={story.sentences.length}
+        isPlaying={isPlaying}
+        isWaitingPause={isWaitingPause}
+        loopSentence={loopSentence}
+        autoScroll={autoScroll}
+        speed={speed}
+        pauseMode={pauseMode}
+        onTogglePlay={togglePlay}
+        onPrevSentence={prevSentence}
+        onNextSentence={nextSentence}
+        onCycleSpeed={cycleSpeed}
+        onCyclePauseMode={cyclePauseMode}
+        onToggleLoop={toggleLoopSentence}
+        onToggleAutoScroll={toggleAutoScroll}
+      />
 
-          {/* Prev / Play-Pause / Next Sentence Controls */}
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              disabled={activeSentenceIndex <= 0}
-              onClick={() => handleStepSentence(-1)}
-              aria-label={t.reader.prevSentence}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-40"
-            >
-              <SkipBack aria-hidden="true" className="size-4" />
-            </button>
-
-            <button
-              type="button"
-              onClick={handleTogglePlay}
-              aria-label={isPlaying ? t.reader.pauseAudio : t.reader.listenAll}
-              className="inline-flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-            >
-              {isPlaying ? (
-                <Pause aria-hidden="true" className="size-5 fill-current" />
-              ) : (
-                <Play aria-hidden="true" className="size-5 fill-current ml-0.5" />
-              )}
-            </button>
-
-            <button
-              type="button"
-              disabled={activeSentenceIndex >= maxIndex}
-              onClick={() => handleStepSentence(1)}
-              aria-label={t.reader.nextSentence}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-40"
-            >
-              <SkipForward aria-hidden="true" className="size-4" />
-            </button>
-          </div>
-
-          {/* Loop Active Sentence Toggle */}
-          <button
-            type="button"
-            aria-pressed={loopSentence}
-            onClick={() => setLoopSentence((prev) => !prev)}
-            aria-label="Ponavljaj aktivnu rečenicu"
-            className={cn(
-              "inline-flex min-h-11 min-w-14 items-center justify-center gap-1 rounded-xl border px-2.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-              loopSentence
-                ? "border-primary bg-accent font-semibold text-primary"
-                : "border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground"
-            )}
-          >
-            <Repeat1 aria-hidden="true" className="size-4" />
-            <span>{t.reader.repeatSentence}</span>
-            <kbd className="hidden rounded border border-border bg-secondary px-1 py-0 font-mono text-[9px] text-muted-foreground lg:inline-flex">
-              L
-            </kbd>
-          </button>
-        </div>
-      </div>
-
-      {/* Token Inspection Bottom Sheet (Mobile < lg Drawer) */}
+      {/* Mobile Word Inspector Bottom Sheet (< lg) */}
       <Drawer
         open={!isDesktop && selectedToken !== null}
         onOpenChange={(open) => {
@@ -905,66 +1083,12 @@ export function InteractiveReaderClient({
         title={selectedToken?.token.surface ?? ""}
         subtitle={
           selectedToken
-            ? `${selectedToken.token.lemma} · ${selectedToken.token.grammarNote}`
+            ? `${selectedToken.token.lemma || selectedToken.token.surface}`
             : undefined
         }
-        className="min-h-[35dvh]"
+        className="min-h-[34dvh]"
       >
-        {selectedToken && (
-          <div className="flex flex-col gap-4">
-            <div className="flex items-center justify-between gap-3 rounded-xl border border-border/80 bg-secondary/55 p-3.5">
-              <div className="min-w-0 flex-1">
-                <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                  {t.reader.meaningInContext}
-                </span>
-                <p className="mt-0.5 text-base font-semibold text-foreground">
-                  {selectedToken.token.contextualMeaning}
-                </p>
-              </div>
-              <AudioButton
-                text={selectedToken.token.surface}
-                showSlowButton={false}
-              />
-            </div>
-
-            {drawerError && (
-              <p className="text-xs text-destructive" role="alert">
-                {drawerError}
-              </p>
-            )}
-
-            <div className="grid grid-cols-2 gap-2.5 pt-1">
-              <Button
-                variant={isSelectedInSrs ? "secondary" : "default"}
-                disabled={isSelectedInSrs}
-                onClick={() => void handleOptimisticSaveToSrs()}
-                className="min-h-12 w-full"
-              >
-                {isSelectedInSrs ? (
-                  <>
-                    <BookmarkCheck aria-hidden="true" />
-                    <span>{t.reader.savedToSrs}</span>
-                  </>
-                ) : (
-                  <>
-                    <BookmarkPlus aria-hidden="true" />
-                    <span>{t.reader.saveToSrs}</span>
-                  </>
-                )}
-              </Button>
-
-              <Button
-                variant={isSelectedKnown ? "secondary" : "outline"}
-                disabled={isSelectedKnown}
-                onClick={() => void handleOptimisticMarkKnown()}
-                className="min-h-12 w-full"
-              >
-                <Check aria-hidden="true" />
-                <span>{isSelectedKnown ? t.reader.markedKnown : t.reader.markKnown}</span>
-              </Button>
-            </div>
-          </div>
-        )}
+        {selectedToken && renderInspectorBody(selectedToken)}
       </Drawer>
     </div>
   );

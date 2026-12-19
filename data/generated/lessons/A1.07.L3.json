@@ -4,8 +4,8 @@
     "moduleId": "A1.07",
     "cefrLevel": "A1",
     "orderIndex": 3,
-    "title": "Practice: Demonstratives, Colors, and Quantifiers in Shopping",
-    "objective": "Consolidate mastery of demonstrative adjectives (questo/quello), color agreement, and quantifiers in real-world retail transactions.",
+    "title": "Vježba: Kupovina, boje i pokazni pridjevi u praksi",
+    "objective": "Integrirati pokazne pridjeve questo i quello, slaganje pridjeva boja te osnovne kvantifikatore u svakodnevnim situacijama kupovine odjeće i namirnica.",
     "estimatedMinutes": 16,
     "grammarTags": [
       "demonstratives",
@@ -15,213 +15,205 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Mastering Demonstratives, Colors, and Quantifiers",
-    "conciseRule": "Demonstrative adjectives agree in gender and number with the noun and change form before vowels or s-consonants (e.g., quello -> quell', quegli). Adjectives of color follow the noun and must match its gender and number. Quantifiers like molto, poco, and troppo function as adjectives agreeing with the noun or as invariable adverbs.",
-    "patternFormula": "questo/quello + noun + adjective(color) + quantifier",
+    "headline": "Sveobuhvatni podsjetnik: Pokazni pridjevi, boje i kvantifikatori",
+    "conciseRule": "U talijanskom jeziku pokazni pridjevi questo (ovaj) i quello (onaj) dolaze ispred imenice i moraju se slagati s rodom i brojem imenice na isti način kao i određeni članovi. Pridjevi za boje obično dolaze iza imenice i slažu se s njom u rodu i broju (npr. una camicia bianca). Kvantifikatori poput molto, poco i troppo mogu funkcionirati kao nepromjenjivi prilozi ili kao pridjevi koji se mijenjaju prema imenici koju modificiraju.",
+    "patternFormula": "questo/quello + imenica / imenica + pridjev boje / kvantifikator + (imenica)",
     "patternTable": [
       {
-        "cue": "Masculine singular (starting with consonant)",
-        "form": "questo / quel",
-        "example": "questo cappotto / quel vestito"
+        "cue": "Muppet / Muški rod (blizu)",
+        "form": "questo / questi",
+        "example": "questo maglione / questi pantaloni"
       },
       {
-        "cue": "Masculine plural (starting with vowel / s+consonant)",
-        "form": "questi / quegli",
-        "example": "questi stivali / quegli stivali"
+        "cue": "Ženski rod (daleko)",
+        "form": "quella / quelle",
+        "example": "quella giacca / quelle scarpe"
       },
       {
-        "cue": "Feminine singular (starting with vowel)",
-        "form": "questa / quell'",
-        "example": "questa camicia / quell'amica"
+        "cue": "Muški rod ispred s/z/st (daleko)",
+        "form": "quello / quegli",
+        "example": "quello zaino / quegli stivali"
       },
       {
-        "cue": "Feminine plural",
-        "form": "queste / quelle",
-        "example": "queste gonne / quelle scarpe"
+        "cue": "Boja (ženski rod jednine)",
+        "form": "-a -> -e",
+        "example": "la gonna rossa"
       },
       {
-        "cue": "Color agreement",
-        "form": "nero/-a/-i/-e",
-        "example": "scarpe nere, vestiti neri"
+        "cue": "Kvantifikator uz imenicu",
+        "form": "molto/a/i/e",
+        "example": "molti soldi / molta frutta"
       }
     ],
     "commonTraps": [
-      "Using 'quello' directly before a vowel without truncating it to 'quell'' or using the correct plural 'quei/queagli'.",
-      "Forgetting to make colors plural or feminine when describing plural/feminine nouns.",
-      "Confusing invariant adverbs of quantity with variable adjectives."
+      "Govornici hrvatskog jezika često zaboravljaju da quello ispred muških imenica koje počinju na s+suglasnik, z ili ps ima posebne oblike (quello, quegli), baš kao i određeni članovi (lo, gli).",
+      "Pripazite na položaj pridjeva: za razliku od hrvatskog, u talijanskom jeziku pridjevi za boju gotovo uvijek dolaze NAKON imenice (npr. 'crvena jakna' je 'una giacca rossa')."
     ],
     "examples": [
       {
-        "italian": "Vorrei quel cappotto nero, per favore.",
-        "english": "I would like that black coat, please.",
-        "highlight": "quel cappotto nero"
+        "italian": "Vorrei comprare questo cappotto blu.",
+        "english": "I would like to buy this blue coat.",
+        "highlight": "questo cappotto blu"
       },
       {
-        "italian": "Queste scarpe rosse costano troppo.",
-        "english": "These red shoes cost too much.",
-        "highlight": "Queste scarpe rosse"
+        "italian": "Quanto costano quelle scarpe nere?",
+        "english": "How much do those black shoes cost?",
+        "highlight": "quelle scarpe nere"
       },
       {
-        "italian": "Compro un po' di mele gialle.",
-        "english": "I am buying a few yellow apples.",
-        "highlight": "mele gialle"
+        "italian": "C'è troppo traffico in centro oggi.",
+        "english": "There is too much traffic downtown today.",
+        "highlight": "troppo traffico"
       }
     ]
   },
   "vocabulary": [
     {
+      "lemma": "provare",
+      "italian": "provare",
+      "english": "to try (on)",
+      "partOfSpeech": "verb",
+      "usageNote": "Koristi se u trgovini odjećom kada želite isprobati neki odjevni predmet.",
+      "exampleItalian": "Posso provare questa maglia?",
+      "exampleEnglish": "Can I try on this sweater?"
+    },
+    {
       "lemma": "cassa",
       "italian": "la cassa",
       "english": "cash register / checkout",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Used when paying for items in a store.",
-      "exampleItalian": "Paghiamo alla cassa, grazie.",
-      "exampleEnglish": "Let's pay at the checkout, thanks."
+      "usageNote": "Mjesto gdje se plaćaju kupljeni proizvodi u trgovini.",
+      "exampleItalian": "Paghiamo alla cassa, per favore.",
+      "exampleEnglish": "Let's pay at the checkout, please."
     },
     {
       "lemma": "sconto",
       "italian": "lo sconto",
-      "english": "discount",
+      "english": "discount / sale",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Takes masculine article 'lo' in the singular.",
-      "exampleItalian": "C'è uno sconto su questa giacca?",
-      "exampleEnglish": "Is there a discount on this jacket?"
+      "usageNote": "Često se koristi tijekom sezonskih sniženja (i saldi).",
+      "exampleItalian": "C'è uno sconto del trenta per cento?",
+      "exampleEnglish": "Is there a thirty percent discount?"
     },
     {
       "lemma": "misura",
       "italian": "la misura",
       "english": "size",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Used for clothing and footwear sizing.",
+      "usageNote": "Sinonim za taglia u kontekstu odjeće i obuće.",
       "exampleItalian": "Avete questa camicia in una misura più grande?",
       "exampleEnglish": "Do you have this shirt in a larger size?"
     },
     {
-      "lemma": "provare",
-      "italian": "provare",
-      "english": "to try on",
-      "partOfSpeech": "verb",
-      "usageNote": "Reflexive form 'provarsi' is used for trying on clothes.",
-      "exampleItalian": "Posso provare questo maglione?",
-      "exampleEnglish": "Can I try on this sweater?"
-    },
-    {
-      "lemma": "caro",
-      "italian": "caro",
-      "english": "expensive",
-      "partOfSpeech": "adjective",
-      "usageNote": "Agrees in gender and number with the noun.",
-      "exampleItalian": "Quel vestito è troppo caro.",
-      "exampleEnglish": "That dress is too expensive."
+      "lemma": "carrello",
+      "italian": "il carrello",
+      "english": "shopping cart",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se u supermarketima.",
+      "exampleItalian": "Prendo un carrello per fare la spesa.",
+      "exampleEnglish": "I'll grab a shopping cart to do the grocery shopping."
     },
     {
       "lemma": "contanti",
       "italian": "i contanti",
       "english": "cash",
       "partOfSpeech": "masculine plural noun",
-      "usageNote": "Always used in the plural form.",
-      "exampleItalian": "Pago in contanti.",
-      "exampleEnglish": "I am paying in cash."
+      "usageNote": "Plaćanje gotovinom umjesto karticom.",
+      "exampleItalian": "Pago in contanti o con la carta?",
+      "exampleEnglish": "Do I pay in cash or with a card?"
     }
   ],
   "dialogue": {
-    "setting": "A customer is shopping for winter clothes and interacting with a store assistant.",
+    "setting": "Marko i prodavačica razgovaraju u trgovini odjećom o kupovini jakne i hlača.",
     "register": "neutral",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Buongiorno, cerco un cappotto caldo.",
-        "english": "Good morning, I am looking for a warm coat.",
-        "note": "Standard polite greeting in a retail setting.",
+        "speaker": "Marko",
+        "italian": "Buongiorno, cerco una giacca pesante per l'inverno.",
+        "english": "Good morning, I am looking for a warm jacket for the winter.",
+        "note": "Uvodni izraz u trgovini.",
         "keyTokens": [
           {
-            "surface": "cappotto",
-            "lemma": "cappotto",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "coat",
-            "grammarNote": "Standard masculine noun taking 'un'."
+            "surface": "giacca",
+            "lemma": "giacca",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "jakna",
+            "grammarNote": "Ženski rod, završava na -a."
           }
         ]
       },
       {
-        "speaker": "Commessa",
-        "italian": "Buongiorno! Abbiamo questo modello blu o quel cappotto nero.",
-        "english": "Good morning! We have this blue model or that black coat.",
-        "note": "Contrasts 'questo' with 'quel'.",
+        "speaker": "Prodavačica",
+        "italian": "Buongiorno! Guarda questa giacca nera oppure quella blu.",
+        "english": "Good morning! Look at this black jacket or that blue one.",
+        "note": "Kombinacija pokaznih pridjeva i boja.",
         "keyTokens": [
           {
-            "surface": "questo",
-            "lemma": "questo",
-            "partOfSpeech": "demonstrative adjective",
-            "contextualMeaning": "this",
-            "grammarNote": "Demonstrative adjective modifying 'modello'."
-          },
+            "surface": "questa giacca",
+            "lemma": "questo giacca",
+            "partOfSpeech": "demonstrative phrase",
+            "contextualMeaning": "ova jakna",
+            "grammarNote": "Pokazni pridjev u ženskom rodu jednine."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Posso provare quella blu? Che taglia è?",
+        "english": "Can I try on that blue one? What size is it?",
+        "note": "Upotreba glagola potere i zamjenice quello.",
+        "keyTokens": [
           {
-            "surface": "quel",
+            "surface": "quella",
+            "lemma": "quello",
+            "partOfSpeech": "demonstrative pronoun",
+            "contextualMeaning": "ona (tamo)",
+            "grammarNote": "Samostalna pokazna zamjenica u ženskom rodu."
+          }
+        ]
+      },
+      {
+        "speaker": "Prodavačica",
+        "italian": "È una taglia M. Abbiamo anche troppi pantaloni abbinati se vuole.",
+        "english": "It's a size M. We also have too many matching trousers if you want.",
+        "note": "Uporaba kvantifikatora troppo.",
+        "keyTokens": [
+          {
+            "surface": "troppi pantaloni",
+            "lemma": "troppo pantalone",
+            "partOfSpeech": "quantifier phrase",
+            "contextualMeaning": "previše hlača",
+            "grammarNote": "Kvantifikator se slaže u rodu i broju s muškom množinom."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Prendo questa giacca e quei pantaloni grigi.",
+        "english": "I'll take this jacket and those grey trousers.",
+        "note": "Quei ispred muških imenica koje počinju na suglasnik.",
+        "keyTokens": [
+          {
+            "surface": "quei",
             "lemma": "quello",
             "partOfSpeech": "demonstrative adjective",
-            "contextualMeaning": "that",
-            "grammarNote": "Truncated form of 'quello' before a masculine consonant."
+            "contextualMeaning": "oni",
+            "grammarNote": "Oblik pokaznog pridjeva za mušku množinu ispred suglasnika."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Posso provare quello nero?",
-        "english": "Can I try on the black one?",
-        "note": "Uses demonstrative pronoun 'quello'.",
+        "speaker": "Prodavačica",
+        "italian": "Perfetto! Paghiamo alla cassa, sono centoventi euro in totale.",
+        "english": "Perfect! Let's pay at the checkout, it's one hundred twenty euros in total.",
+        "note": "Završetak kupovine.",
         "keyTokens": [
           {
-            "surface": "provare",
-            "lemma": "provare",
-            "partOfSpeech": "verb",
-            "contextualMeaning": "to try on",
-            "grammarNote": "Infinitive verb following modal 'posso'."
-          }
-        ]
-      },
-      {
-        "speaker": "Commessa",
-        "italian": "Certamente, i camerini sono in fondo a sinistra.",
-        "english": "Certainly, the fitting rooms are at the back on the left.",
-        "note": "Directional vocabulary for stores.",
-        "keyTokens": [
-          {
-            "surface": "camerini",
-            "lemma": "camerino",
-            "partOfSpeech": "masculine plural noun",
-            "contextualMeaning": "fitting rooms",
-            "grammarNote": "Plural noun formed with -i."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Sta benissimo! Quanto costa?",
-        "english": "It fits great! How much does it cost?",
-        "note": "Idiomatic use of 'stare bene' for fit and appearance.",
-        "keyTokens": [
-          {
-            "surface": "costa",
-            "lemma": "costare",
-            "partOfSpeech": "verb",
-            "contextualMeaning": "costs",
-            "grammarNote": "3rd person singular present indicative."
-          }
-        ]
-      },
-      {
-        "speaker": "Commessa",
-        "italian": "Costa centoventi euro, ma oggi c'è uno sconto del venti percento.",
-        "english": "It costs one hundred twenty euros, but today there is a twenty percent discount.",
-        "note": "Price and promotional vocabulary.",
-        "keyTokens": [
-          {
-            "surface": "sconto",
-            "lemma": "sconto",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "discount",
-            "grammarNote": "Takes masculine indefinite article 'uno'."
+            "surface": "alla cassa",
+            "lemma": "cassa",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "na blagajni",
+            "grammarNote": "Prijedlog a + određeni član la = alla."
           }
         ]
       }
@@ -230,198 +222,183 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Vorrei comprare ___ scarpe rosse.",
-      "answer": "quelle",
+      "sentenceWithBlank": "Compro ___ cappotto nero perché fa molto freddo.",
+      "answer": "questo",
       "distractors": [
-        "quello",
-        "quel",
-        "quell'"
+        "questa",
+        "questi",
+        "quel"
       ],
-      "englishTranslation": "I would like to buy those red shoes.",
+      "englishTranslation": "I am buying this black coat because it is very cold.",
       "grammarTag": "demonstratives",
-      "explanationEnglish": "Feminine plural noun 'scarpe' requires the feminine plural demonstrative 'quelle'."
+      "explanationEnglish": "Imenica 'cappotto' je muškog roda u jedniini i počinje na suglasnik, pa koristimo oblik 'questo'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Hai ___ vestito elegante per la festa?",
-      "answer": "un",
+      "sentenceWithBlank": "Guarda ___ zaino pesante sullo scaffale laggiù!",
+      "answer": "quello",
       "distractors": [
-        "uno",
-        "una",
-        "un'"
+        "quel",
+        "quella",
+        "quei"
       ],
-      "englishTranslation": "Do you have an elegant suit for the party?",
-      "grammarTag": "articles",
-      "explanationEnglish": "Masculine singular noun starting with a standard consonant takes the indefinite article 'un'."
+      "englishTranslation": "Look at that heavy backpack on the shelf over there!",
+      "grammarTag": "demonstratives",
+      "explanationEnglish": "Imenica 'zaino' počinje na slovo z, stoga se koristi puni oblik 'quello'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Compro ___ mele perché costano poco.",
-      "answer": "troppe",
+      "sentenceWithBlank": "Ho comprato tre camicie ___ per l'estate.",
+      "answer": "rosse",
       "distractors": [
-        "troppo",
-        "troppi",
-        "troppa"
+        "rosso",
+        "rossa",
+        "rossi"
       ],
-      "englishTranslation": "I am buying too many apples because they cost little.",
-      "grammarTag": "quantifiers",
-      "explanationEnglish": "The quantifier must agree in gender and number with the feminine plural noun 'mele'."
+      "englishTranslation": "I bought three red shirts for the summer.",
+      "grammarTag": "colors_agreement",
+      "explanationEnglish": "Imenica 'camicie' je ženskog roda u množini, pa pridjev za boju mora završavati na -e."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Guarda ___ stivali in vetrina!",
-      "answer": "quei",
+      "sentenceWithBlank": "C'è ___ gente al mercato oggi!",
+      "answer": "troppa",
       "distractors": [
-        "quelli",
-        "quel",
-        "quell'"
-      ],
-      "englishTranslation": "Look at those boots in the window!",
-      "grammarTag": "demonstratives",
-      "explanationEnglish": "Masculine plural noun starting with a standard consonant takes the demonstrative adjective 'quei'."
-    },
-    {
-      "id": "cloze-5",
-      "sentenceWithBlank": "Questa maglia gialla è ___ stretta.",
-      "answer": "troppo",
-      "distractors": [
-        "troppa",
+        "troppo",
         "troppi",
         "troppe"
       ],
-      "englishTranslation": "This yellow sweater is too tight.",
+      "englishTranslation": "There are too many people at the market today!",
       "grammarTag": "quantifiers",
-      "explanationEnglish": "Here 'troppo' acts as an invariable adverb modifying the adjective 'stretta'."
+      "explanationEnglish": "Imenica 'gente' je u talijanskom jeziku ženskog roda u jedniini, pa kvantifikator glasi 'troppa'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Non ho ___ soldi per comprare questa borsa di marca.",
+      "answer": "abbastanza",
+      "distractors": [
+        "molto",
+        "troppo",
+        "poco"
+      ],
+      "englishTranslation": "I don't have enough money to buy this brand bag.",
+      "grammarTag": "quantifiers",
+      "explanationEnglish": "Prilog 'abbastanza' (dovoljno) ostaje nepromijenjen kada se koristi u rečenici s niječnim oblikom."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ comprare un nuovo vestito elegante.",
+      "conjugatedAnswer": "voglio",
+      "distractors": [
+        "vuole",
+        "vogliamo",
+        "vuoi"
+      ],
+      "englishTranslation": "I want to buy a new elegant dress.",
+      "explanationEnglish": "Nepravilni glagol 'volere' u 1. licu jednine glasi 'voglio'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "potere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ provare questa camicia azzurra.",
+      "conjugatedAnswer": "puoi",
+      "distractors": [
+        "può",
+        "posso",
+        "potete"
+      ],
+      "englishTranslation": "You can try on this light blue shirt.",
+      "explanationEnglish": "Za 2. lice jednine (tu) glagol 'potere' glasi 'puoi'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "pagare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ con la carta di credito alla cassa.",
+      "conjugatedAnswer": "paghiamo",
+      "distractors": [
+        "pagiamo",
+        "pago",
+        "pagate"
+      ],
+      "englishTranslation": "We pay with a credit card at the cash register.",
+      "explanationEnglish": "Glagoli na -care u 1. licu množine zadržavaju slovo h da bi očuvali glas /k/, pa je oblik 'paghiamo'."
+    },
+    {
+      "id": "verb-4",
       "infinitive": "costare",
       "tense": "presente indicativo",
       "person": "loro",
-      "contextSentenceWithBlank": "Quanto ___ questi pantaloni?",
+      "contextSentenceWithBlank": "Quanto ___ queste scarpe sportive?",
       "conjugatedAnswer": "costano",
       "distractors": [
         "costa",
         "costate",
         "costiamo"
       ],
-      "englishTranslation": "How much do these trousers cost?",
-      "explanationEnglish": "The subject 'questi pantaloni' is plural, so the verb takes the 3rd person plural ending '-ano'."
-    },
-    {
-      "id": "verb-2",
-      "infinitive": "pagare",
-      "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ con la carta di credito.",
-      "conjugatedAnswer": "pago",
-      "distractors": [
-        "paghi",
-        "paga",
-        "paghiamo"
-      ],
-      "englishTranslation": "I am paying with the credit card.",
-      "explanationEnglish": "The 1st person singular present indicative of -are verbs ends in '-o'."
-    },
-    {
-      "id": "verb-3",
-      "infinitive": "volere",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ provare questa giacca?",
-      "conjugatedAnswer": "vuoi",
-      "distractors": [
-        "vola",
-        "volete",
-        "vogliono"
-      ],
-      "englishTranslation": "Do you want to try on this jacket?",
-      "explanationEnglish": "The modal verb 'volere' conjugates as 'vuoi' for the 2nd person singular 'tu'."
-    },
-    {
-      "id": "verb-4",
-      "infinitive": "cercare",
-      "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ una camicia bianca.",
-      "conjugatedAnswer": "cerchiamo",
-      "distractors": [
-        "cercate",
-        "cerco",
-        "cerca"
-      ],
-      "englishTranslation": "We are looking for a white shirt.",
-      "explanationEnglish": "Verbs ending in -care add an 'h' before endings starting with 'i' to maintain the hard /k/ sound."
-    },
-    {
-      "id": "verb-5",
-      "infinitive": "essere",
-      "tense": "presente indicativo",
-      "person": "essi",
-      "contextSentenceWithBlank": "I prezzi non ___ troppo alti.",
-      "conjugatedAnswer": "sono",
-      "distractors": [
-        "è",
-        "siamo",
-        "siete"
-      ],
-      "englishTranslation": "The prices are not too high.",
-      "explanationEnglish": "Plural subject 'i prezzi' requires the 3rd person plural form of essere ('sono')."
+      "englishTranslation": "How much do these sport shoes cost?",
+      "explanationEnglish": "Subjekt su 'queste scarpe' (množina), stoga glagol mora biti u 3. licu množine 'costano'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I would like to try on those black shoes, please.",
+      "englishCue": "Želim kupiti ove crvene cipele.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Vorrei provare quelle scarpe nere, per favore.",
+      "targetItalian": "Voglio comprare queste scarpe rosse.",
       "acceptableVariants": [
-        "Mi piacerebbe provare quelle scarpe nere, per favore."
+        "Desidero comprare queste scarpe rosse."
       ],
-      "keyGrammarPoint": "Combines conditional desire, demonstrative 'quelle', plural feminine noun and color agreement."
+      "keyGrammarPoint": "Uporaba glagola volere + pokaznog pridjeva (queste) + usklađene boje (rosse) u ženskom rodu množine."
     },
     {
       "id": "recall-2",
-      "englishCue": "How much do these yellow sweaters cost?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Quanto costano questi maglioni gialli?",
+      "englishCue": "Koliko košta onaj topli kaput?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quanto costa quel cappotto caldo?",
       "acceptableVariants": [
-        "Quanto vengono questi maglioni gialli?"
+        "Quanto costa quello zaino?"
       ],
-      "keyGrammarPoint": "Plural interrogative structure with demonstrative 'questi' and matching color adjective."
+      "keyGrammarPoint": "Upitna zamjenica quanto + glagol costare + pokazni pridjev quel ispred muške imenice na suglasnik."
     },
     {
       "id": "recall-3",
-      "englishCue": "This jacket is too expensive for me.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Questa giacca è troppo cara per me.",
+      "englishCue": "Imamo previše posla u trgovini danas.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Abbiamo troppo lavoro nel negozio oggi.",
       "acceptableVariants": [
-        "Questo giaccone è troppo caro per me."
+        "Abbiamo troppi impegni nel negozio oggi."
       ],
-      "keyGrammarPoint": "Feminine singular demonstrative 'questa', feminine adjective agreement, and adverbial quantifier 'troppo'."
+      "keyGrammarPoint": "Kvantifikator 'troppo' prilagođen muškom rodu jednine ispred nebrojive imenice 'lavoro'."
     },
     {
       "id": "recall-4",
-      "englishCue": "Can I pay by credit card at the checkout?",
+      "englishCue": "Mogu li isprobati ove plave hlače?",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Posso pagare con la carta di credito alla cassa?",
+      "targetItalian": "Posso provare questi pantaloni blu?",
       "acceptableVariants": [
-        "Posso pagare con il bancomat alla cassa?"
+        "Posso provare questi pantaloni azzurri?"
       ],
-      "keyGrammarPoint": "Modal verb 'potere', shopping vocabulary, and prepositional phrases."
+      "keyGrammarPoint": "Modalni glagol potere + provare + ovisni pokazni pridjev za mušku množinu (questi pantaloni)."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are at a clothing store in Italy. Write a short paragraph describing what you are buying: mention a specific coat you want to try on, its color, why you like it, and how you plan to pay.",
+    "prompt": "Zamislite da ste u talijanskoj trgovini odjećom. Napišite kratku poruku prijatelju u kojoj opisujete što ste kupili: spomenite jednu jaknu s pokaznim pridjevom i bojom, jedne hlače s kvantifikatorom (npr. previše ili dovoljno) te recite gdje ste obavili plaćanje.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Demonstrative adjectives (questo/quello)",
-      "Color adjective agreement",
-      "Quantifiers and pricing expressions"
+      "pokazni pridjevi (questo/quello)",
+      "slaganje pridjeva boja",
+      "upotreba kvantifikatora (molto/troppo)"
     ],
-    "modelResponseItalian": "Oggi vado in negozio perché cerco un cappotto caldo. Mi piace molto quel cappotto nero in vetrina. Voglio provarlo subito. Costa centocinquanta euro, ma pago con la carta di credito alla cassa.",
-    "modelResponseEnglish": "Today I am going to the store because I am looking for a warm coat. I really like that black coat in the window. I want to try it on right away. It costs one hundred fifty euros, but I am paying with a credit card at the checkout."
+    "modelResponseItalian": "Oggi sono andato in un negozio in centro. Ho comprato questa giacca nera molto calda e quei pantaloni comodi. C'erano troppe persone in fila, ma ho trovato tutto quello che volevo. Alla fine ho pagato alla cassa con la carta.",
+    "modelResponseEnglish": "Today I went to a shop downtown. I bought this very warm black jacket and those comfortable trousers. There were too many people in line, but I found everything I wanted. In the end I paid at the cash register with the card."
   }
 }

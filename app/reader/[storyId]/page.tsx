@@ -49,7 +49,7 @@ async function StoryReaderLoader({
       .maybeSingle(),
     supabase
       .from("story_progress")
-      .select("last_sentence_index, quiz_score")
+      .select("status, last_sentence_index, quiz_score")
       .eq("story_id", storyId)
       .maybeSingle(),
     supabase.from("known_words").select("lemma"),
@@ -90,6 +90,7 @@ async function StoryReaderLoader({
       coverImage={coverImage}
       initialSentenceIndex={progressRes.data?.last_sentence_index ?? 0}
       initialQuizScore={progressRes.data?.quiz_score ?? null}
+      initialCompleted={progressRes.data?.status === "completed"}
       initialKnownLemmas={knownLemmas}
       initialLearningLemmas={learningLemmas}
     />

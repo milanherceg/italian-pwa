@@ -4,253 +4,260 @@
     "moduleId": "A1.09",
     "cefrLevel": "A1",
     "orderIndex": 2,
-    "title": "Vocabulary: Scheduling & Daily Commitments",
-    "objective": "Learn essential high-frequency collocations and vocabulary for scheduling meetups, discussing obligations, and talking about personal availability in Italian.",
+    "title": "Rječnik: Dogovaranje susreta i planovi za vikend",
+    "objective": "Usvojiti vokabular i kolokacije vezane uz dogovaranje susreta, planiranje slobodnog vremena i izražavanje obaveza.",
     "estimatedMinutes": 14,
     "grammarTags": [
       "modal_verbs",
       "potere_volere_dovere",
       "sapere_vs_potere"
     ],
-    "register": "neutral"
+    "register": "informal"
   },
   "grammarNote": {
-    "headline": "Mastering High-Frequency Lexical Collocations",
-    "conciseRule": "In Italian, nouns and verbs form fixed pairs that sound unnatural if translated literally. For example, you 'make' a program (fare un programma) but 'take' time (prendere tempo). Always memorize nouns together with their native action verbs rather than in isolation.",
-    "patternFormula": "Verb (fare / avere / prendere) + Noun Phrase (un impegno / tempo / un caffè)",
+    "headline": "Leksičke kolokacije i izrazi za dogovaranje susreta",
+    "conciseRule": "U talijanskom jeziku glagoli poput 'volere', 'potere' i 'dovere' uvijek zahtijevaju infinitiv glavnog glagola bez ikakvog prijedloga između njih. Za razliku od hrvatskog jezika gdje često koristimo složenije izraze, Talijani koriste fiksne kolokacije (npr. fare un giro - prošetati se) koje je najbolje pamtiti u cijelosti.",
+    "patternFormula": "modalni glagol (volere/potere/dovere) + infinitiv glavnog glagola",
     "patternTable": [
       {
-        "cue": "Schedule a commitment",
-        "form": "avere un impegno",
-        "example": "Mi dispiace, ho un impegno stasera."
+        "cue": "Želja / Namjera",
+        "form": "volere + infinitiv",
+        "example": "Voglio prendere un caffè."
       },
       {
-        "cue": "Free time / availability",
-        "form": "essere libero / a",
-        "example": "Sei libero sabato pomeriggio?"
+        "cue": "Mogućnost / Dozvola",
+        "form": "potere + infinitiv",
+        "example": "Possiamo uscire stasera?"
       },
       {
-        "cue": "Make plans",
-        "form": "fare programmi",
-        "example": "Non facciamo programmi per il weekend."
+        "cue": "Obaveza / Nužnost",
+        "form": "dovere + infinitiv",
+        "example": "Devo lavorare domani."
       },
       {
-        "cue": "Take a moment / time",
-        "form": "prendere tempo",
-        "example": "Ho bisogno di prendere tempo."
+        "cue": "Sposobnost / Znanje",
+        "form": "sapere + infinitiv",
+        "example": "Sai cucinare la pizza?"
       },
       {
-        "cue": "Cancel an appointment",
-        "form": "disdire un appuntamento",
-        "example": "Devo disdire l'appuntamento di domani."
+        "cue": "Fiksna kolokacija",
+        "form": "fare un giro",
+        "example": "Facciamo un giro in centro."
       }
     ],
     "commonTraps": [
-      "Translating 'to have time' literally as a physical object instead of the idiomatic 'avere tempo'.",
-      "Confusing 'libero' (free/available) with 'gratuito' (free of charge)."
+      "Nemojte umetati prijedlog 'a' ili 'di' između modalnog glagola i infinitiva (pogrešno: *voglio a mangiare*, točno: voglio mangiare).",
+      "Pripazite na razliku između 'sapere' (znati vještinu) i 'potere' (moći, imati mogućnost). Govornici hrvatskog često miješaju 'ne mogu' i 'ne znam' kada govore o slobodnom vremenu."
     ],
     "examples": [
       {
-        "italian": "Purtroppo ho un impegno di lavoro molto importante.",
-        "english": "Unfortunately, I have a very important work commitment.",
-        "highlight": "un impegno"
+        "italian": "Vorrei prendere un caffè con te domani.",
+        "english": "I would like to have a coffee with you tomorrow.",
+        "highlight": "Vorrei prendere"
       },
       {
-        "italian": "Sei libero giovedì sera per un aperitivo?",
-        "english": "Are you free Thursday evening for an aperitif?",
-        "highlight": "sei libero"
+        "italian": "Mi dispiace, ma devo lavorare fino tardi.",
+        "english": "I'm sorry, but I have to work until late.",
+        "highlight": "devo lavorare"
       },
       {
-        "italian": "Preferisco non fare programmi troppo rigidi.",
-        "english": "I prefer not to make too rigid plans.",
-        "highlight": "fare programmi"
+        "italian": "Possiamo fare un giro in centro nel pomeriggio?",
+        "english": "Can we take a walk downtown in the afternoon?",
+        "highlight": "fare un giro"
       }
     ]
   },
   "vocabulary": [
     {
+      "lemma": "fare un giro",
+      "italian": "fare un giro",
+      "english": "to take a walk / go for a spin",
+      "partOfSpeech": "verbal collocation",
+      "usageNote": "Izuzetno čest izraz za neobavezno šetanje ili izlazak bez određenog cilja.",
+      "exampleItalian": "Ti va di fare un giro dopo cena?",
+      "exampleEnglish": "Would you like to go for a walk after dinner?"
+    },
+    {
       "lemma": "impegno",
       "italian": "l'impegno",
-      "english": "commitment / engagement",
+      "english": "commitment / engagement / obligation",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Frequently used in the plural 'impegni' to mean general busy schedule.",
-      "exampleItalian": "Ho troppi impegni questa settimana.",
-      "exampleEnglish": "I have too many commitments this week."
+      "usageNote": "Koristi se kada imate poslovnu ili privatnu obavezu koja vas sprječava u druženju.",
+      "exampleItalian": "Ho già un impegno importante stasera.",
+      "exampleEnglish": "I already have an important commitment tonight."
     },
     {
       "lemma": "libero",
       "italian": "libero / libera",
       "english": "free / available",
       "partOfSpeech": "adjective",
-      "usageNote": "Used to describe personal availability for appointments or seating.",
-      "exampleItalian": "Questo tavolo è libero?",
-      "exampleEnglish": "Is this table free?"
+      "usageNote": "Koristi se za pitati je li netko slobodan za sastanak.",
+      "exampleItalian": "Sei libero sabato mattina?",
+      "exampleEnglish": "Are you free on Saturday morning?"
     },
     {
-      "lemma": "programma",
-      "italian": "il programma",
-      "english": "plan / program",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Note the masculine gender ending in -a despite originating from Greek.",
-      "exampleItalian": "Qual è il programma per domani?",
-      "exampleEnglish": "What is the plan for tomorrow?"
+      "lemma": "rimandare",
+      "italian": "rimandare",
+      "english": "to postpone / put off",
+      "partOfSpeech": "verb",
+      "usageNote": "Korisno kada morate otkazati i odgoditi dogovor za drugi put.",
+      "exampleItalian": "Possiamo rimandare a settimana prossima?",
+      "exampleEnglish": "Can we postpone it to next week?"
+    },
+    {
+      "lemma": "volentieri",
+      "italian": "volentieri",
+      "english": "gladly / with pleasure",
+      "partOfSpeech": "adverb",
+      "usageNote": "Savršen izraz za pozitivan odgovor na poziv ('Vrlo rado!').",
+      "exampleItalian": "Accetto il tuo invito volentieri!",
+      "exampleEnglish": "I gladly accept your invitation!"
     },
     {
       "lemma": "disdire",
       "italian": "disdire",
-      "english": "to cancel / to call off",
+      "english": "to cancel",
       "partOfSpeech": "verb",
-      "usageNote": "Irregular third-conjugation verb used for appointments, reservations, and meetings.",
-      "exampleItalian": "Posso disdire la prenotazione?",
-      "exampleEnglish": "Can I cancel the reservation?"
+      "usageNote": "Često se koristi u kontekstu otkazivanja rezervacija, sastanaka ili termina.",
+      "exampleItalian": "Mi spiace, devo disdire il nostro appuntamento.",
+      "exampleEnglish": "I'm sorry, I have to cancel our appointment."
     },
     {
-      "lemma": "orario",
-      "italian": "l'orario",
-      "english": "schedule / timetable",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Refers to both public transportation schedules and personal working hours.",
-      "exampleItalian": "Il mio orario di lavoro è flessibile.",
-      "exampleEnglish": "My work schedule is flexible."
-    },
-    {
-      "lemma": "purtroppo",
-      "italian": "purtroppo",
-      "english": "unfortunately",
-      "partOfSpeech": "adverb",
-      "usageNote": "Placed at the beginning of a sentence when politely declining or explaining an obstacle.",
-      "exampleItalian": "Purtroppo non posso venire.",
-      "exampleEnglish": "Unfortunately I cannot come."
-    },
-    {
-      "lemma": "ritardo",
-      "italian": "il ritardo",
-      "english": "delay / lateness",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Used in the fixed phrase 'essere in ritardo' (to be late).",
-      "exampleItalian": "Scusa, sono in ritardo di dieci minuti.",
-      "exampleEnglish": "Sorry, I am ten minutes late."
+      "lemma": "tempo",
+      "italian": "il tempo libero",
+      "english": "free time",
+      "partOfSpeech": "masculine noun phrase",
+      "usageNote": "Sastoji se od imenice 'tempo' (vrijeme) i pridjeva 'libero' (slobodan).",
+      "exampleItalian": "Nel mio tempo libero mi piace leggere.",
+      "exampleEnglish": "In my free time I like to read."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Elena are chatting outside the office trying to coordinate their schedules for a coffee break.",
+    "setting": "Marco i Sara dogovaraju susret preko poruka ili telefona za vikend.",
     "register": "informal",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Ciao Elena, hai un minuto? Vorrei parlare del programma di oggi.",
-        "english": "Hi Elena, do you have a minute? I'd like to talk about today's schedule.",
-        "note": "A natural way to initiate a quick professional or casual coordination.",
+        "italian": "Ciao Sara, sei libera questo sabato per fare un giro insieme?",
+        "english": "Hi Sara, are you free this Saturday to take a walk together?",
+        "note": "Standardan neformalan poziv prijatelju.",
         "keyTokens": [
           {
-            "surface": "un minuto",
-            "lemma": "minuto",
-            "partOfSpeech": "masculine noun phrase",
-            "contextualMeaning": "a brief moment",
-            "grammarNote": "Standard collocation for asking for a brief conversation."
+            "surface": "libera",
+            "lemma": "libero",
+            "partOfSpeech": "adjective (feminine)",
+            "contextualMeaning": "slobodna",
+            "grammarNote": "Pridjev se slaže u rodu i broju s osobom kojoj se upućuje pitanje (Sara je žensko)."
           },
           {
-            "surface": "programma",
-            "lemma": "programma",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "schedule / plan",
-            "grammarNote": "Refers to the agenda or itinerary."
+            "surface": "fare un giro",
+            "lemma": "fare un giro",
+            "partOfSpeech": "verbal collocation",
+            "contextualMeaning": "prošetati se",
+            "grammarNote": "Neodvojiva kolokacija za opušteni izlazak."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Ciao Marco! Purtroppo ho un impegno di lavoro fino alle tre.",
-        "english": "Hi Marco! Unfortunately I have a work commitment until three o'clock.",
-        "note": "Using 'purtroppo' softens the negative response.",
+        "speaker": "Sara",
+        "italian": "Ciao Marco! Volentieri, ma purtroppo ho un impegno la mattina.",
+        "english": "Hi Marco! With pleasure, but unfortunately I have a commitment in the morning.",
+        "note": "Prihvaćanje uz malu ogradu o vremenu.",
         "keyTokens": [
           {
-            "surface": "Purtroppo",
-            "lemma": "purtroppo",
+            "surface": "Volentieri",
+            "lemma": "volentieri",
             "partOfSpeech": "adverb",
-            "contextualMeaning": "unfortunately",
-            "grammarNote": "Adverb introducing bad news or constraints."
+            "contextualMeaning": "vrlo rado",
+            "grammarNote": "Nepromjenjiv prilog koji označava oduševljenje nekim prijedlogom."
           },
           {
             "surface": "impegno",
             "lemma": "impegno",
             "partOfSpeech": "masculine noun",
-            "contextualMeaning": "commitment",
-            "grammarNote": "Indicates a prior obligation."
+            "contextualMeaning": "obaveza",
+            "grammarNote": "Dolazi s glagolom 'avere' (avere un impegno)."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Capisco. E sei libera verso le quattro del pomeriggio?",
-        "english": "I understand. And are you free around four in the afternoon?",
-        "note": "'Verso le' is standard for approximate times.",
+        "italian": "Nessun problema! Possiamo vederci direttamente nel pomeriggio?",
+        "english": "No problem! Can we meet directly in the afternoon?",
+        "note": "Fleksibilnost u dogovaranju.",
         "keyTokens": [
           {
-            "surface": "libera",
-            "lemma": "libero",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "available",
-            "grammarNote": "Agrees in gender with Elena (feminine singular)."
+            "surface": "Possiamo",
+            "lemma": "potere",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "možemo",
+            "grammarNote": "Modalni glagol praćen povratnim glagolom u infinitivu (vedersi)."
           },
           {
             "surface": "pomeriggio",
             "lemma": "pomeriggio",
             "partOfSpeech": "masculine noun",
-            "contextualMeaning": "afternoon",
-            "grammarNote": "Time of day marker."
+            "contextualMeaning": "poslijepodne",
+            "grammarNote": "Uobičajeni dio dana između ručka i večeri."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Sì, alle quattro il mio orario è libero. Possiamo prenderci un caffè.",
-        "english": "Yes, at four my schedule is clear. We can grab a coffee.",
-        "note": "Accepting the invitation with a specific time slot.",
+        "speaker": "Sara",
+        "italian": "Ottimo! Alle cinque per me va benissimo.",
+        "english": "Great! Five o'clock works very well for me.",
+        "note": "Preciziranje vremena.",
         "keyTokens": [
           {
-            "surface": "orario",
-            "lemma": "orario",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "schedule / timetable",
-            "grammarNote": "Refers to working hours or availability slot."
+            "surface": "Ottimo",
+            "lemma": "ottimo",
+            "partOfSpeech": "adjective / exclamation",
+            "contextualMeaning": "odlično",
+            "grammarNote": "Superlativ od 'buono', koristi se kao uzvik odobravanja."
           },
           {
-            "surface": "prenderci",
-            "lemma": "prendere",
-            "partOfSpeech": "reflexive verb construction",
-            "contextualMeaning": "to grab for ourselves",
-            "grammarNote": "Combines the infinitive prendere with the first-person plural clitic ci."
+            "surface": "va benissimo",
+            "lemma": "andare benissimo",
+            "partOfSpeech": "verbal phrase",
+            "contextualMeaning": "savršeno odgovara",
+            "grammarNote": "Pojačani oblik izraza 'va bene'."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Perfetto! Non vedo l'ora, odio essere in ritardo con le scadenze.",
-        "english": "Perfect! I can't wait, I hate being late with deadlines.",
-        "note": "'Non vedo l'ora' is a high-frequency idiom for excitement.",
+        "italian": "Perfetto, allora ci vediamo davanti al bar centrale.",
+        "english": "Perfect, then we'll see each other in front of the central bar.",
+        "note": "Definiranje lokacije sastanka.",
         "keyTokens": [
           {
-            "surface": "in ritardo",
-            "lemma": "ritardo",
-            "partOfSpeech": "idiomatic phrase",
-            "contextualMeaning": "late",
-            "grammarNote": "Fixed expression introduced by the verb essere."
+            "surface": "ci vediamo",
+            "lemma": "vedersi",
+            "partOfSpeech": "reflexive verb (1st pl.)",
+            "contextualMeaning": "nalazimo se / vidimo se",
+            "grammarNote": "Povratni glagol u značenju međusobnog susreta."
+          },
+          {
+            "surface": "davanti",
+            "lemma": "davanti",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "ispred",
+            "grammarNote": "Često zahtijeva prijedlog 'a' (davanti a -> davanti al)."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Tranquillo, ci vediamo alle sedici in punto.",
-        "english": "Don't worry, see you at sixteen hundred hours sharp.",
-        "note": "'In punto' emphasizes punctuality.",
+        "speaker": "Sara",
+        "italian": "Perfetto, a sabato!",
+        "english": "Perfect, see you Saturday!",
+        "note": "Kratak i srdačan pozdrav.",
         "keyTokens": [
           {
-            "surface": "Tranquillo",
-            "lemma": "tranquillo",
-            "partOfSpeech": "adjective as interjection",
-            "contextualMeaning": "don't worry / relax",
-            "grammarNote": "Extremely common conversational reassurance."
+            "surface": "a sabato",
+            "lemma": "a sabato",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "vidimo se u subotu",
+            "grammarNote": "Standardna kratica za pozdravljanje uz navođenje dana."
           }
         ]
       }
@@ -259,161 +266,161 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Scusa, ma stasera ho un ___ molto importante e non posso uscire.",
+      "sentenceWithBlank": "Sabato ho un grosso ___ e non posso uscire.",
       "answer": "impegno",
       "distractors": [
-        "orario",
-        "ritardo",
-        "programma"
+        "giro",
+        "tempo",
+        "bar"
       ],
-      "englishTranslation": "Sorry, but tonight I have a very important commitment and cannot go out.",
+      "englishTranslation": "On Saturday I have a big commitment and cannot go out.",
       "grammarTag": "vocabulary_collocation",
-      "explanationEnglish": "The noun 'impegno' collocates with 'avere' to express having a prior obligation."
+      "explanationEnglish": "Imenica 'impegno' označava obavezu ili dogovoreni posao."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Sei ___ domani mattina per una riunione veloce?",
-      "answer": "libero",
+      "sentenceWithBlank": "Ti va di fare un ___ in centro oggi pomeriggio?",
+      "answer": "giro",
       "distractors": [
-        "purtroppo",
-        "disdetto",
-        "ritardato"
+        "tempo",
+        "lavoro",
+        "impegno"
       ],
-      "englishTranslation": "Are you free tomorrow morning for a quick meeting?",
-      "grammarTag": "vocabulary_adjectives",
-      "explanationEnglish": "'Libero' is the correct adjective to ask about someone's availability."
+      "englishTranslation": "Would you like to take a walk downtown this afternoon?",
+      "grammarTag": "verbal_collocation",
+      "explanationEnglish": "Fiksna kolokacija je 'fare un giro' (prošetati se)."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "___ non posso partecipare alla festa perché lavoro fino tardi.",
-      "answer": "Purtroppo",
+      "sentenceWithBlank": "Accetto il tuo invito ___ perché amo il caffè!",
+      "answer": "volentieri",
       "distractors": [
-        "Tranquillo",
-        "Subito",
-        "Perfetto"
+        "libero",
+        "pomeriggio",
+        "domani"
       ],
-      "englishTranslation": "Unfortunately I cannot attend the party because I work until late.",
-      "grammarTag": "vocabulary_adverbs",
-      "explanationEnglish": "'Purtroppo' is the standard adverb used when expressing regret or bad news."
+      "englishTranslation": "I gladly accept your invitation because I love coffee!",
+      "grammarTag": "adverbs",
+      "explanationEnglish": "Prilog 'volentieri' znači rado ili s velikim zadovoljstvom."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Il treno arriva con dieci minuti di ___, dobbiamo correre.",
-      "answer": "ritardo",
+      "sentenceWithBlank": "Purtroppo dobbiamo ___ l'appuntamento a lunedì.",
+      "answer": "rimandare",
       "distractors": [
-        "impegno",
-        "orario",
-        "programma"
+        "volere",
+        "vedere",
+        "fare"
       ],
-      "englishTranslation": "The train is arriving ten minutes late, we must run.",
-      "grammarTag": "vocabulary_nouns",
-      "explanationEnglish": "'Essere in ritardo' or having a 'ritardo' refers to running late."
+      "englishTranslation": "Unfortunately we have to postpone the appointment to Monday.",
+      "grammarTag": "verbs",
+      "explanationEnglish": "Glagol 'rimandare' znači odgoditi ili premjestiti za kasnije."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
-      "infinitive": "avere",
-      "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Domani ___ un impegno alle dieci.",
-      "conjugatedAnswer": "ho",
-      "distractors": [
-        "hai",
-        "ha",
-        "abbiamo"
-      ],
-      "englishTranslation": "Tomorrow I have a commitment at ten.",
-      "explanationEnglish": "The first-person singular present of avere is 'ho'."
-    },
-    {
-      "id": "verb-2",
       "infinitive": "potere",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Quando ___ liberarti per un caffè?",
+      "contextSentenceWithBlank": "Ciao Marco, ___ venire con me stasera?",
       "conjugatedAnswer": "puoi",
       "distractors": [
-        "può",
         "posso",
+        "può",
         "potete"
       ],
-      "englishTranslation": "When can you free yourself for a coffee?",
-      "explanationEnglish": "The second-person singular present of potere is 'puoi'."
+      "englishTranslation": "Hi Marco, can you come with me tonight?",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagola potere oblik je 'puoi'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "dovere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Mi dispiace, ma non ___ uscire perché studio.",
+      "conjugatedAnswer": "devo",
+      "distractors": [
+        "devi",
+        "deve",
+        "dobbiamo"
+      ],
+      "englishTranslation": "I'm sorry, but I can't go out because I'm studying.",
+      "explanationEnglish": "Za prvo lice jednine (io) glagola dovere oblik je 'devo'."
     },
     {
       "id": "verb-3",
-      "infinitive": "dovere",
+      "infinitive": "volere",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ disdire l'appuntamento di giovedì.",
-      "conjugatedAnswer": "dobbiamo",
+      "contextSentenceWithBlank": " ___ prendere un caffè insieme?",
+      "conjugatedAnswer": "Vogliamo",
       "distractors": [
-        "devo",
-        "devono",
-        "dovete"
+        "Vogliono",
+        "Vuoi",
+        "Voglio"
       ],
-      "englishTranslation": "We have to cancel Thursday's appointment.",
-      "explanationEnglish": "The first-person plural present of dovere is 'dobbiamo'."
+      "englishTranslation": "Do we want to grab a coffee together?",
+      "explanationEnglish": "Za prvo lice množine (noi) glagola volere oblik je 'vogliamo'."
     },
     {
       "id": "verb-4",
       "infinitive": "sapere",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "Loro non ___ il nuovo orario della riunione.",
-      "conjugatedAnswer": "sanno",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ cucinare la pizza italiana?",
+      "conjugatedAnswer": "Sai",
       "distractors": [
-        "sappiamo",
-        "sai",
-        "sa"
+        "So",
+        "Sa",
+        "Sapete"
       ],
-      "englishTranslation": "They do not know the new meeting schedule.",
-      "explanationEnglish": "The third-person plural present of sapere is 'sanno'."
+      "englishTranslation": "Do you know how to cook Italian pizza?",
+      "explanationEnglish": "Za izražavanje vještine ili znanja u drugom licu jednine koristi se 'sai'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Unfortunately I have a work commitment tomorrow.",
+      "englishCue": "Recite na talijanskom: 'Vrlo rado prihvaćam tvoj poziv!'",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Purtroppo ho un impegno di lavoro domani.",
+      "targetItalian": "Accetto il tuo invito volentieri!",
       "acceptableVariants": [
-        "Domani purtroppo ho un impegno di lavoro."
+        "Accetto volentieri il tuo invito!"
       ],
-      "keyGrammarPoint": "Using 'purtroppo' combined with 'avere un impegno'."
+      "keyGrammarPoint": "Uporaba priloga volentieri za izražavanje oduševljenja."
     },
     {
       "id": "recall-2",
-      "englishCue": "Are you free on Friday afternoon for our plans?",
+      "englishCue": "Recite na talijanskom: 'Imam li obavezu ove subote?'",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Sei libero venerdì pomeriggio per i nostri programmi?",
+      "targetItalian": "Ho un impegno questo sabato?",
       "acceptableVariants": [
-        "Sei libera venerdì pomeriggio per i nostri programmi?"
+        "C'è un impegno questo sabato?"
       ],
-      "keyGrammarPoint": "Combining 'essere libero' with time expressions and 'programmi'."
+      "keyGrammarPoint": "Korištenje imenice impegno s glagolom avere."
     },
     {
       "id": "recall-3",
-      "englishCue": "We must cancel the appointment because we are late.",
+      "englishCue": "Recite na talijanskom: 'Možemo li odgoditi sastanak?'",
       "spokenPauseSeconds": 7,
-      "targetItalian": "Dobbiamo disdire l'appuntamento perché siamo in ritardo.",
+      "targetItalian": "Possiamo rimandare l'appuntamento?",
       "acceptableVariants": [
-        "Dobbiamo cancellare l'appuntamento perché siamo in ritardo."
+        "Dobbiamo rimandare l'appuntamento?"
       ],
-      "keyGrammarPoint": "Modal verb 'dovere' + infinitive 'disdire' + idiomatic 'essere in ritardo'."
+      "keyGrammarPoint": "Kombinacija modalnog glagola potere i glagola rimandare."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short message to a colleague explaining that you cannot attend a meeting. Mention that you have a work commitment, state that you are unfortunately late with your schedule, and propose being free tomorrow.",
+    "prompt": "Napišite kratku poruku prijatelju u kojoj ga pozivate na subotnju šetnju centrom. Objasnite da imate malo slobodnog vremena i pitajte ga je li slobodan, te predložite vrijeme sastanka.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "purtroppo",
-      "avere un impegno",
-      "essere in ritardo",
-      "essere libero"
+      "fare un giro",
+      "tempo libero / libero",
+      "potere + infinitiv",
+      "volentieri"
     ],
-    "modelResponseItalian": "Ciao! Purtroppo ho un impegno importante oggi pomeriggio. Sono in ritardo con il mio orario di lavoro e non posso partecipare alla riunione. Sei libero domani mattina per riprogrammare?",
-    "modelResponseEnglish": "Hi! Unfortunately I have an important commitment this afternoon. I am late with my work schedule and cannot attend the meeting. Are you free tomorrow morning to reschedule?"
+    "modelResponseItalian": "Ciao! Nel mio tempo libero questo sabato vorrei fare un giro in centro. Sei libero nel pomeriggio? Possiamo prenderci un caffè insieme. Fammi sapere se ti va!",
+    "modelResponseEnglish": "Hi! In my free time this Saturday I would like to take a walk downtown. Are you free in the afternoon? We can grab a coffee together. Let me know if you fancy it!"
   }
 }

@@ -4,8 +4,8 @@
     "moduleId": "A1.10",
     "cefrLevel": "A1",
     "orderIndex": 2,
-    "title": "Vocabulary: Home, Weather & Seasonal Routines",
-    "objective": "Master high-frequency household vocabulary, weather expressions, and daily routine collocations in natural conversational contexts.",
+    "title": "Rječnik: Kućanski poslovi i svakodnevna rutina",
+    "objective": "Usvojiti ključne izraze za kućanske poslove, svakodnevnu rutinu i opremanje doma uz pravilnu upotrebu povratnih glagola.",
     "estimatedMinutes": 14,
     "grammarTags": [
       "reflexive_present",
@@ -15,257 +15,213 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "High-Frequency Collocations: Home and Weather",
-    "conciseRule": "In Italian, everyday actions and environmental descriptions rely on fixed collocations rather than literal translation. Reflexive verbs like alzarsi require matching reflexive pronouns (mi, ti, si), while weather phrases often use impersonal verbs (piove, nevica) or 'fa' and 'c'è'. Pay attention to prepositions of place when describing where items are located in the home.",
-    "patternFormula": "Reflexive Pronoun + Conjugated Verb | Impersonal Weather Expression | Preposition + Definite Article + Noun",
+    "headline": "Uporaba povratnih glagola i kućnih kolokacija u talijanskom jeziku",
+    "conciseRule": "U talijanskom jeziku povratni glagoli (verbi riflessivi) koriste povratne zamjenice mi, ti, si, ci, vi, si koje dolaze ispred glagola. Za razliku od hrvatskog, gdje se povratna zamjenica 'se' često stavlja iza ili je enklitika, u talijanskom je obavezno smjestiti je neposredno prije konjugiranog glagola. Također, pri izražavanju svakodnevnih radnji u kući redovito koristimo specifične kolokacije s prijedlozima.",
+    "patternFormula": "subjekt + povratna zamjenica (mi/ti/si...) + glagol u prezentu",
     "patternTable": [
       {
-        "cue": "Daily Routine (io)",
-        "form": "mi + verb (-o)",
-        "example": "Mi sveglio presto la mattina."
+        "cue": "io (ja)",
+        "form": "mi + prezent",
+        "example": "Io mi sveglio presto."
       },
       {
-        "cue": "Weather (Temperature)",
-        "form": "fa + adjective",
-        "example": "Oggi fa molto caldo."
+        "cue": "tu (ti)",
+        "form": "ti + prezent",
+        "example": "Tu ti prepari per il lavoro."
       },
       {
-        "cue": "Weather (Condition)",
-        "form": "c'è + noun",
-        "example": "C'è il sole in giardino."
+        "cue": "lui/lei (on/ona)",
+        "form": "si + prezent",
+        "example": "Marco si riposa sul divano."
       },
       {
-        "cue": "Home Location",
-        "form": "in + room / sul + furniture",
-        "example": "Il libro è sul tavolo."
+        "cue": "noi (mi)",
+        "form": "ci + prezent",
+        "example": "Noi ci rilassiamo la sera."
       },
       {
-        "cue": "Daily Routine (tu)",
-        "form": "ti + verb (-i)",
-        "example": "A che ora ti vesti?"
+        "cue": "loro (oni/one)",
+        "form": "si + prezent",
+        "example": "Loro si addormentano tardi."
       }
     ],
     "commonTraps": [
-      "Translating weather conditions literally using 'essere' (e.g., saying 'sono freddo' instead of 'fa freddo' when talking about the weather).",
-      "Forgetting to change the reflexive pronoun to match the subject (e.g., using 'mi vesti' instead of 'ti vesti' for 'you get dressed').",
-      "Confusing 'in' and 'a' with room names; rooms inside the house take 'in' (in cucina, in camera da letto)."
+      "Pripazite da ne zaboravite povratnu zamjenicu; rečenica 'io alzo' je netočna, mora biti 'io mi alzo'.",
+      "Nemojte miješati talijanske prijedloge mjesta s hrvatskim lokativom; u talijanskom koristimo 'in' za zatvorene prostore (in cucina) i 'a' za specifična mjesta.",
+      "Lažni prijatelj: Talijanski glagol 'pulire' znači čistiti, a ne pucati ili trgati kao što bi sličnost u nekim slavenskim jezicima mogla sugerirati."
     ],
     "examples": [
       {
-        "italian": "Tutti i giorni mi alzo alle sette.",
-        "english": "Every day I get up at seven o'clock.",
-        "highlight": "mi alzo"
+        "italian": "La mattina mi sveglio alle sette e mi alzo subito.",
+        "english": "In the morning I wake up at seven and I get up immediately.",
+        "highlight": "mi sveglio"
       },
       {
-        "italian": "Nel pomeriggio fa bel tempo e c'è il sole.",
-        "english": "In the afternoon the weather is nice and it's sunny.",
-        "highlight": "fa bel tempo"
+        "italian": "Dopo il pranzo, pulisco la cucina con cura.",
+        "english": "After lunch, I clean the kitchen carefully.",
+        "highlight": "pulisco"
       },
       {
-        "italian": "I vestiti sono nell'armadio in camera da letto.",
-        "english": "The clothes are in the wardrobe in the bedroom.",
-        "highlight": "nell'armadio"
+        "italian": "La sera ci riposiamo nel soggiorno guardando la TV.",
+        "english": "In the evening we rest in the living room watching TV.",
+        "highlight": "ci riposiamo"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "alzarsi",
-      "italian": "alzarsi",
-      "english": "to get up",
-      "partOfSpeech": "reflexive verb",
-      "usageNote": "A core reflexive verb used for morning routines; drops final 'e' before adding reflexive pronouns.",
-      "exampleItalian": "La mattina mi alzo sempre alle sette.",
-      "exampleEnglish": "In the morning I always get up at seven."
+      "lemma": "pulire",
+      "italian": "pulire (la casa)",
+      "english": "to clean (the house)",
+      "partOfSpeech": "verb",
+      "usageNote": "Pravilan glagol s umetkom -isc- u prezentu (pulisco, pulisci...). Često se koristi u kućanskim poslovima.",
+      "exampleItalian": "Sabato mattina pulisco tutte le stanze.",
+      "exampleEnglish": "Saturday morning I clean all the rooms."
     },
     {
-      "lemma": "armadio",
-      "italian": "l'armadio",
-      "english": "wardrobe / closet",
+      "lemma": "stirare",
+      "italian": "stirare",
+      "english": "to iron",
+      "partOfSpeech": "verb",
+      "usageNote": "Standardni glagol prve konjugacije (-are). Označava glačanje rublja.",
+      "exampleItalian": "Mentre ascolto la radio, stiro le camicie.",
+      "exampleEnglish": "While I listen to the radio, I iron the shirts."
+    },
+    {
+      "lemma": "ordinare",
+      "italian": "ordinare",
+      "english": "to tidy up / to order",
+      "partOfSpeech": "verb",
+      "usageNote": "U kontekstu doma znači pospremati, ali u restoranu znači naručiti.",
+      "exampleItalian": "Prima di uscire, devo ordinare la mia camera.",
+      "exampleEnglish": "Before going out, I must tidy up my room."
+    },
+    {
+      "lemma": "il soggiorno",
+      "italian": "il soggiorno",
+      "english": "living room",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Takes the masculine article 'l'' before the vowel, combining to form 'nell'armadio'.",
-      "exampleItalian": "Metto i cappotti nell'armadio.",
-      "exampleEnglish": "I put the coats in the wardrobe."
+      "usageNote": "Glavna prostorija za boravak i druženje u stanu ili kući.",
+      "exampleItalian": "Il divano nuovo si trova nel soggiorno.",
+      "exampleEnglish": "The new sofa is located in the living room."
     },
     {
-      "lemma": "cucina",
+      "lemma": "la cucina",
       "italian": "la cucina",
       "english": "kitchen",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Used with the preposition 'in' (in cucina) to indicate location within the home.",
-      "exampleItalian": "Prepariamo la cena in cucina.",
-      "exampleEnglish": "We prepare dinner in the kitchen."
+      "usageNote": "Označava i prostoriju za kuhanje i kuhinjski namještaj.",
+      "exampleItalian": "La cucina è moderna e molto luminosa.",
+      "exampleEnglish": "The kitchen is modern and very bright."
     },
     {
-      "lemma": "tempo",
-      "italian": "il tempo",
-      "english": "weather / time",
+      "lemma": "il terrazzo",
+      "italian": "il terrazzo",
+      "english": "terrace / balcony",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Used in weather collocations such as 'fa bel tempo' (the weather is nice).",
-      "exampleItalian": "Oggi il tempo è magnifico.",
-      "exampleEnglish": "Today the weather is magnificent."
+      "usageNote": "Vanjski prostor stana, često korišten za odmor ljeti.",
+      "exampleItalian": "Beviamo il caffè sul terrazzo quando c'è il sole.",
+      "exampleEnglish": "We drink coffee on the terrace when it's sunny."
     },
     {
-      "lemma": "piovere",
-      "italian": "piovere",
-      "english": "to rain",
-      "partOfSpeech": "impersonal verb",
-      "usageNote": "Typically used only in the third-person singular ('piove') when describing weather.",
-      "exampleItalian": "Prendi l'ombrello perché piove.",
-      "exampleEnglish": "Take the umbrella because it's raining."
-    },
-    {
-      "lemma": "divano",
-      "italian": "il divano",
-      "english": "sofa / couch",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Combines with preposition 'su' to form 'sul divano' (on the sofa).",
-      "exampleItalian": "Il gatto dorme sul divano.",
-      "exampleEnglish": "The cat is sleeping on the sofa."
-    },
-    {
-      "lemma": "cappotto",
-      "italian": "il cappotto",
-      "english": "coat",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Essential seasonal clothing vocabulary for cold weather.",
-      "exampleItalian": "Fa freddo, indosso il cappotto pesante.",
-      "exampleEnglish": "It's cold, I'm wearing the heavy coat."
+      "lemma": "la lavatrice",
+      "italian": "la lavatrice",
+      "english": "washing machine",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Ključan kućanski aparat. Kolokacija: fare la lavatrice (prati rublje).",
+      "exampleItalian": "Metto i vestiti colorati nella lavatrice.",
+      "exampleEnglish": "I put the colored clothes in the washing machine."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia are discussing their morning routine and checking the weather before stepping out.",
+    "setting": "Marta i Luca razgovaraju subotom ujutro o podjeli kućanskih poslova u stanu.",
     "register": "informal",
     "lines": [
       {
-        "speaker": "Giulia",
-        "italian": "Buongiorno Marco! A che ora ti sei svegliato stamattina?",
-        "english": "Good morning Marco! What time did you wake up this morning?",
-        "note": "Uses the informal 'ti' for a close friend or family member.",
+        "speaker": "Marta",
+        "italian": "Buongiorno Luca! Oggi dobbiamo pulire bene tutta la casa.",
+        "english": "Good morning Luca! Today we must clean the whole house well.",
+        "note": "Izraz 'pulire bene' naglašava temeljito čišćenje.",
         "keyTokens": [
           {
-            "surface": "ti sei svegliato",
-            "lemma": "svegliarsi",
-            "partOfSpeech": "verb (reflexive past)",
-            "contextualMeaning": "you woke up",
-            "grammarNote": "Reflexive verb in the past tense taking 'essere' as auxiliary."
+            "surface": "pulire",
+            "lemma": "pulire",
+            "partOfSpeech": "verb (infinitive)",
+            "contextualMeaning": "očistiti",
+            "grammarNote": "Glagol treće konjugacije s -isc- u prezentu."
           },
           {
-            "surface": "stamattina",
-            "lemma": "stamattina",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "this morning",
-            "grammarNote": "Common time adverb formed from 'questa + mattina'."
+            "surface": "tutta la casa",
+            "lemma": "tutta la casa",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "cijela kuća",
+            "grammarNote": "Pridjev 'tutto' slaže se u rodu i broju s imenicom."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Mi sono alzato presto, verso le sei e mezza.",
-        "english": "I got up early, around half past six.",
-        "note": "Standard response using the first-person reflexive past.",
+        "speaker": "Luca",
+        "italian": "Va bene, Marta. Io posso stirare le camicie e ordinare il soggiorno.",
+        "english": "Alright, Marta. I can iron the shirts and tidy up the living room.",
+        "note": "Modalni glagol 'potere' (posso) dolazi uz infinitiv.",
         "keyTokens": [
           {
-            "surface": "Mi sono alzato",
-            "lemma": "alzarsi",
-            "partOfSpeech": "verb (reflexive past)",
-            "contextualMeaning": "I got up",
-            "grammarNote": "Reflexive structure requiring 'mi' and past participle 'alzato'."
+            "surface": "stirare",
+            "lemma": "stirare",
+            "partOfSpeech": "verb (infinitive)",
+            "contextualMeaning": "glačati",
+            "grammarNote": "Redoviti glagol na -are."
           },
           {
-            "surface": "presto",
-            "lemma": "presto",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "early",
-            "grammarNote": "Adverb of time; antonym of 'tardi' (late)."
+            "surface": "il soggiorno",
+            "lemma": "il soggiorno",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "dnevna soba",
+            "grammarNote": "Određeni član je 'il' jer počinje suglasnikom."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Com'è il tempo fuori? Guarda dalla finestra della cucina.",
-        "english": "What's the weather like outside? Look out the kitchen window.",
-        "note": "Combining weather inquiry with a home vocabulary location.",
+        "speaker": "Marta",
+        "italian": "Ottimo! Io intanto metto in moto la lavatrice e pulisco la cucina.",
+        "english": "Great! Meanwhile I'll start the washing machine and clean the kitchen.",
+        "note": "Kolokacija 'mettere in moto' ili 'fare' za perilicu rublja.",
         "keyTokens": [
           {
-            "surface": "Com'è",
-            "lemma": "come essere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "how is / what is like",
-            "grammarNote": " contraction of 'come è'."
-          },
-          {
-            "surface": "cucina",
-            "lemma": "cucina",
+            "surface": "lavatrice",
+            "lemma": "la lavatrice",
             "partOfSpeech": "feminine noun",
-            "contextualMeaning": "kitchen",
-            "grammarNote": "Room noun preceded by 'della' (of the)."
+            "contextualMeaning": "perilica rublja",
+            "grammarNote": "Ženski rod, počinje suglasnikom, član je 'la'."
+          },
+          {
+            "surface": "la cucina",
+            "lemma": "la cucina",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "kuhinja",
+            "grammarNote": "Označava prostoriju u kojoj se kuha."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Brutto tempo. Piove forte e fa freddo.",
-        "english": "Bad weather. It's raining hard and it's cold.",
-        "note": "Impersonal verbs used to describe weather conditions.",
+        "speaker": "Luca",
+        "italian": "Perfetto. Dopo facciamo una pausa sul terrazzo perché c'è il sole.",
+        "english": "Perfect. Afterwards we'll take a break on the terrace because it's sunny.",
+        "note": "Bezlični izraz 'c'è il sole' koristi se za opis sunčanog vremena.",
         "keyTokens": [
           {
-            "surface": "Piove",
-            "lemma": "piovere",
-            "partOfSpeech": "verb (impersonal)",
-            "contextualMeaning": "it is raining",
-            "grammarNote": "3rd person singular present of piovere."
+            "surface": "terrazzo",
+            "lemma": "il terrazzo",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "terasa",
+            "grammarNote": "Koristi se prijedlog 'sul' (su + il)."
           },
           {
-            "surface": "fa freddo",
-            "lemma": "fare freddo",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "it is cold",
-            "grammarNote": "Idiomatic weather expression using 'fare'."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Allora dobbiamo indossare il cappotto pesante.",
-        "english": "Then we need to wear the heavy coat.",
-        "note": "Modal verb 'dovere' followed by an infinitive.",
-        "keyTokens": [
-          {
-            "surface": "dobbiamo",
-            "lemma": "dovere",
-            "partOfSpeech": "verb (1st pl. present)",
-            "contextualMeaning": "we must / have to",
-            "grammarNote": "Modal verb expressing necessity."
-          },
-          {
-            "surface": "cappotto",
-            "lemma": "cappotto",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "coat",
-            "grammarNote": "Direct object of the verb indossare."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Sì, i cappotti sono nell'armadio all'ingresso.",
-        "english": "Yes, the coats are in the wardrobe in the hallway.",
-        "note": "Prepositional contraction 'nell'' for location inside an object.",
-        "keyTokens": [
-          {
-            "surface": "armadio",
-            "lemma": "armadio",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "wardrobe",
-            "grammarNote": "Combines with 'in' + 'il' to form 'nell''."
-          },
-          {
-            "surface": "ingresso",
-            "lemma": "ingresso",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "hallway / entrance",
-            "grammarNote": "Preceded by 'all'' (a + lo)."
+            "surface": "c'è il sole",
+            "lemma": "esserci il sole",
+            "partOfSpeech": "weather expression",
+            "contextualMeaning": "sunčano je",
+            "grammarNote": "Fiksni izraz s glagolom esserci."
           }
         ]
       }
@@ -274,160 +230,160 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "La mattina ___ presto per andare al lavoro.",
-      "answer": "mi alzo",
+      "sentenceWithBlank": "La mattina io ___ presto per iniziare i lavori domestici.",
+      "answer": "mi sveglio",
       "distractors": [
-        "ti alzo",
-        "si alza",
-        "mi alzi"
+        "ti svegli",
+        "si sveglia",
+        "ci svegliamo"
       ],
-      "englishTranslation": "In the morning I get up early to go to work.",
+      "englishTranslation": "In the morning I wake up early to start the housework.",
       "grammarTag": "reflexive_present",
-      "explanationEnglish": "The subject 'io' requires the first-person singular reflexive pronoun 'mi' and verb form 'alzo'."
+      "explanationEnglish": "Uz zamjenicu 'io' u prvoj osobi jednine povratni glagol traži oblik 'mi sveglio'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Oggi fa molto freddo e fuori ___.",
-      "answer": "piove",
+      "sentenceWithBlank": "Dopo il pranzo, Marco ___ la cucina con molta attenzione.",
+      "answer": "pulisce",
       "distractors": [
-        "piovono",
-        "piovere",
-        "piovevo"
+        "puliamo",
+        "pulite",
+        "pulisco"
       ],
-      "englishTranslation": "Today it is very cold and it is raining outside.",
-      "grammarTag": "weather_expressions",
-      "explanationEnglish": "Impersonal weather actions take the third-person singular present form 'piove'."
+      "englishTranslation": "After lunch, Marco cleans the kitchen with a lot of care.",
+      "grammarTag": "verb_conjugation",
+      "explanationEnglish": "Subjekt je Marco (treća osoba jednine, on), pa glagol pulire ima nastavak -isce odnosno oblik pulisce."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "I vestiti puliti sono dentro ___ in camera da letto.",
-      "answer": "l'armadio",
+      "sentenceWithBlank": "Oggi fa molto caldo e noi beviamo una bibita fresca sul ___.",
+      "answer": "terrazzo",
       "distractors": [
-        "il divano",
-        "la cucina",
-        "la finestra"
+        "soggiorno",
+        "cucina",
+        "lavatrice"
       ],
-      "englishTranslation": "The clean clothes are inside the wardrobe in the bedroom.",
-      "grammarTag": "home_prepositions",
-      "explanationEnglish": "Clothes are typically stored inside 'l'armadio' (the wardrobe)."
+      "englishTranslation": "Today it's very hot and we drink a cold drink on the terrace.",
+      "grammarTag": "home_vocabulary",
+      "explanationEnglish": "Piće se obično pije na otvorenom prostoru kao što je terasa (terrazzo)."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Nel pomeriggio c'è il sole e fa bel ___.",
-      "answer": "tempo",
+      "sentenceWithBlank": "Prima di uscire, devo assolutamente ___ tutte le camicie.",
+      "answer": "stirare",
       "distractors": [
-        "freddo",
-        "pioggia",
-        "stagione"
+        "stiriamo",
+        "stiri",
+        "stiro"
       ],
-      "englishTranslation": "In the afternoon it is sunny and the weather is nice.",
-      "grammarTag": "weather_expressions",
-      "explanationEnglish": "The standard collocation for nice weather is 'fare bel tempo'."
+      "englishTranslation": "Before going out, I absolutely must iron all the shirts.",
+      "grammarTag": "lexical_collocations",
+      "explanationEnglish": "Nakon modalnog glagola 'devo' glagol ostaje u izvornom obliku infinitiva (stirare)."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
-      "infinitive": "alzarsi",
+      "infinitive": "pulire",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Tutti i giorni ___ alle sette in punto.",
-      "conjugatedAnswer": "mi alzo",
+      "contextSentenceWithBlank": "Ogni sabato mattina io ___ tutte le stanze della casa.",
+      "conjugatedAnswer": "pulisco",
       "distractors": [
-        "ti alzi",
-        "si alza",
-        "ci alziamo"
+        "puliamo",
+        "pulisci",
+        "pulite"
       ],
-      "englishTranslation": "Every day I get up at seven o'clock sharp.",
-      "explanationEnglish": "The subject 'io' pairs with the reflexive pronoun 'mi' and the 1st person singular ending '-o'."
+      "englishTranslation": "Every Saturday morning I clean all the rooms of the house.",
+      "explanationEnglish": "Za prvo lice jednine (io) glagol pulire prima treće konjugacije dobiva umetak -isc- i oblik pulisco."
     },
     {
       "id": "verb-2",
-      "infinitive": "vestirsi",
+      "infinitive": "alzarsi",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "A che ora ___ prima di uscire di casa?",
-      "conjugatedAnswer": "ti vesti",
+      "contextSentenceWithBlank": "A che ora ___ la mattina per andare al lavoro?",
+      "conjugatedAnswer": "ti alzi",
       "distractors": [
-        "mi vesto",
-        "si veste",
-        "vi vestite"
+        "mi alzo",
+        "si alza",
+        "ci alziamo"
       ],
-      "englishTranslation": "What time do you get dressed before leaving the house?",
-      "explanationEnglish": "The subject 'tu' requires the reflexive pronoun 'ti' and the 2nd person singular ending '-i'."
+      "englishTranslation": "At what time do you get up in the morning to go to work?",
+      "explanationEnglish": "Za drugo lice jednine (tu) povratni glagol glasi ti alzi."
     },
     {
       "id": "verb-3",
-      "infinitive": "piovere",
+      "infinitive": "riposarsi",
       "tense": "presente indicativo",
-      "person": "lui/lei (impersonal)",
-      "contextSentenceWithBlank": "Prendi l'ombrello perché adesso ___ forte.",
-      "conjugatedAnswer": "piove",
+      "person": "noi",
+      "contextSentenceWithBlank": "Dopo il lavoro duro, noi ___ un po' nel soggiorno.",
+      "conjugatedAnswer": "ci riposiamo",
       "distractors": [
-        "piovono",
-        "piovevo",
-        "piovuto"
+        "vi riposate",
+        "si riposano",
+        "mi riposo"
       ],
-      "englishTranslation": "Take the umbrella because it is raining hard now.",
-      "explanationEnglish": "Impersonal verbs like 'piovere' only take the 3rd person singular form in the present tense."
+      "englishTranslation": "After hard work, we rest a bit in the living room.",
+      "explanationEnglish": "Za prvo lice množine (noi) povratna zamjenica je 'ci', a nastavak glagola na -are je -iamo."
     },
     {
       "id": "verb-4",
-      "infinitive": "fare",
+      "infinitive": "ordinare",
       "tense": "presente indicativo",
-      "person": "impersonal (weather)",
-      "contextSentenceWithBlank": "D'inverno in montagna ___ sempre molto freddo.",
-      "conjugatedAnswer": "fa",
+      "person": "loro",
+      "contextSentenceWithBlank": "I bambini non vogliono mai ___ la loro camera.",
+      "conjugatedAnswer": "ordinare",
       "distractors": [
-        "fanno",
-        "faccio",
-        "fate"
+        "ordino",
+        "ordini",
+        "ordina"
       ],
-      "englishTranslation": "In winter in the mountains it is always very cold.",
-      "explanationEnglish": "Weather conditions use the impersonal 3rd person singular 'fa' (from fare)."
+      "englishTranslation": "The children never want to tidy up their room.",
+      "explanationEnglish": "Iza modalnog glagola 'volere' (u obliku vogliono) glavni glagol ostaje u infinitivu (ordinare)."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "In the morning I get up early.",
+      "englishCue": "Svako jutro se budim rano i spremam se.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "La mattina mi alzo presto.",
+      "targetItalian": "Ogni mattina mi sveglio presto e mi preparo.",
       "acceptableVariants": [
-        "Mi alzo presto la mattina."
+        "Tutte le mattine mi sveglio presto e mi preparo."
       ],
-      "keyGrammarPoint": "Reflexive verb 'alzarsi' in the 1st person singular."
+      "keyGrammarPoint": "Uporaba povratnih glagola u prvom licu jednine s prilogom 'presto'."
     },
     {
       "id": "recall-2",
-      "englishCue": "Today the weather is nice and it's sunny.",
+      "englishCue": "Subotom čistim kuhinju i perem rublje.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Oggi fa bel tempo e c'è il sole.",
+      "targetItalian": "Il sabato pulisco la cucina e faccio la lavatrice.",
       "acceptableVariants": [
-        "C'è il sole e fa bel tempo oggi."
+        "Di sabato pulisco la cucina e metto in moto la lavatrice."
       ],
-      "keyGrammarPoint": "Impersonal weather collocations 'fa bel tempo' and 'c'è il sole'."
+      "keyGrammarPoint": "Kolokacije za kućne poslove (pulire la cucina, fare la lavatrice)."
     },
     {
       "id": "recall-3",
-      "englishCue": "The coats are in the wardrobe.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "I cappotti sono nell'armadio.",
+      "englishCue": "Danas je sunčano, odmorimo se na terasi.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Oggi c'è il sole, riposiamoci sul terrazzo.",
       "acceptableVariants": [
-        "I cappotti si trovano nell'armadio."
+        "Oggi c'è il sole, ci riposiamo sul terrazzo."
       ],
-      "keyGrammarPoint": "Prepositional contraction 'in + il' resulting in 'nell''."
+      "keyGrammarPoint": "Kombinacija bezličnog izraza za vrijeme (c'è il sole) i prijedloga mjesta (sul terrazzo)."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short paragraph in Italian describing your typical morning routine and the current weather outside your home. Mention what you wear and where items are stored.",
+    "prompt": "Napišite kratak sastavak (3 do 5 rečenica) na talijanskom jeziku o svojoj subotnjoj jutarnjoj rutini u stanu. Opišite kada se budite, koje kućne poslove obavljate (npr. čišćenje kuhinje, glačanje) i kako se opuštate na terasi kada je sunčano.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Reflexive verbs in the present tense (e.g., mi alzo, mi vesto)",
-      "Weather expressions (e.g., fa freddo, piove, c'è il sole)",
-      "Home vocabulary and prepositions (e.g., in cucina, nell'armadio, sul divano)"
+      "povratni glagoli u prezentu (mi sveglio, mi riposo)",
+      "nazivi prostorija i kućanskih aparata (cucina, lavatrice, terrazzo)",
+      "vremenski izrazi i kolokacije (c'è il sole, pulire bene)"
     ],
-    "modelResponseItalian": "La mattina mi alzo presto alle sette. Fuori fa freddo e c'è il sole in giardino. Prendo il mio cappotto pesante che è nell'armadio in camera da letto. Poi vado in cucina per fare colazione.",
-    "modelResponseEnglish": "In the morning I get up early at seven. Outside it is cold and it's sunny in the garden. I take my heavy coat which is in the wardrobe in the bedroom. Then I go into the kitchen to have breakfast."
+    "modelResponseItalian": "Il sabato mattina mi sveglio alle otto. Prima faccio la lavatrice e pulisco la cucina con cura. Poi stiro alcune camicie nel soggiorno. Quando c'è il sole, mi riposo volentieri sul terrazzo bevendo un caffè.",
+    "modelResponseEnglish": "Saturday morning I wake up at eight. First I do the washing machine and clean the kitchen carefully. Then I iron some shirts in the living room. When it's sunny, I gladly rest on the terrace drinking a coffee."
   }
 }

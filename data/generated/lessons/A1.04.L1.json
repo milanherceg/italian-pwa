@@ -4,8 +4,8 @@
     "moduleId": "A1.04",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Regular Verbs & Negation",
-    "objective": "Master the present indicative of regular -are, -ere, and -ire verbs (including -isc- verbs) and basic sentence negation with non.",
+    "title": "Gramatika: Prezent pravilnih glagola na -are, -ere, -ire i negacija",
+    "objective": "Naučiti konjugaciju pravilnih talijanskih glagola u prezentu indikativa za sve tri konjugacije (-are, -ere, -ire), uključujući proširene oblike s nastavkom -isc-, te tvorbu osnovne negacije pomoću riječi non.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "present_regular_are",
@@ -16,65 +16,55 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Present Indicative of Regular Verbs & Negation",
-    "conciseRule": "Italian regular verbs are divided into three conjugation families based on their infinitive endings: -are, -ere, and -ire. To conjugate them, remove the infinitive ending and add the appropriate personal endings. To make any sentence negative, simply place the word 'non' immediately before the conjugated verb.",
-    "patternFormula": "Subject Pronoun + [Verbal Stem + Conjugation Ending] | non + Verb",
+    "headline": "Prezent indikativa i negacija u talijanskom jeziku",
+    "conciseRule": "Talijanski prezent tvori se odbacivanjem infinitivnog nastavka (-are, -ere, -ire) i dodavanjem osobnih nastavaka. Za razliku od hrvatskoga koji rijetko koristi zamjenice jer glagolski nastavak jasno pokazuje lice (npr. 'govorim'), u talijanskom je obavezno ili barem vrlo često navoditi osobne zamjenice (io, tu, lui/lei...) jer su oblici za jedninu često isti. Negacija se tvori jednostavno stavljanjem čestice 'non' neposredno ispred glagola. Neki glagoli na -ire (poput capire) u prezentu ubacuju umetak -isc- u svim licima jednine i u 3. licu množine.",
+    "patternFormula": "Osnova glagola + Osobni nastavak (-o, -i, -a, -iamo, -ate, -ono / -iamo, -ete, -ono / -iamo, -ite, -ono)",
     "patternTable": [
       {
-        "cue": "io (-are / -ere / -ire)",
-        "form": "-o / -o / -o",
-        "example": "parlo / vendo / finisco"
+        "cue": "io (parlare -are)",
+        "form": "parlo",
+        "example": "Io parlo italiano."
       },
       {
-        "cue": "tu (-are / -ere / -ire)",
-        "form": "-i / -i / -isci",
-        "example": "parli / vendi / finisci"
+        "cue": "tu (leggere -ere)",
+        "form": "leggi",
+        "example": "Tu leggi un libro."
       },
       {
-        "cue": "lui/lei (-are / -ere / -ire)",
-        "form": "-a / -e / -isce",
-        "example": "parla / vende / finisce"
+        "cue": "lui/lei (dormire -ire)",
+        "form": "dorme",
+        "example": "Lui dorme molto."
       },
       {
-        "cue": "noi (-are / -ere / -ire)",
-        "form": "-iamo / -iamo / -iamo",
-        "example": "parliamo / vendiamo / finiamo"
+        "cue": "tu (capire -isc-)",
+        "form": "capisci",
+        "example": "Tu capisci la lezione."
       },
       {
-        "cue": "voi (-are / -ere / -ire)",
-        "form": "-ate / -ete / -ite",
-        "example": "parlate / vendete / finite"
-      },
-      {
-        "cue": "loro (-are / -ere / -ire)",
-        "form": "-ano / -ono / -iscono",
-        "example": "parlano / vendono / finiscono"
+        "cue": "negacija (non + glagol)",
+        "form": "non parlo",
+        "example": "Io non parlo inglese."
       }
     ],
     "commonTraps": [
-      "Forgetting to include the -isc- infix in verbs like capire and finire for the singular persons (io, tu, lui/lei) andloro.",
-      "Placing adverbs or subject pronouns between 'non' and the verb in negative sentences; 'non' must always sit directly adjacent to the verb."
+      "Izostavljanje zamjenice uzrokuje zabunu jer su oblici za io, tu i lui/lei u nekim konjugacijama (npr. na -ere i -ire) znatno sličniji nego u hrvatskome.",
+      "Zaboravljanje umetka -isc- kod glagola tipa capire (reći *capisco umjesto capisco je točno, ali reći *capio je pogrešno)."
     ],
     "examples": [
       {
-        "italian": "Io studio l'italiano ogni mattina.",
-        "english": "I study Italian every morning.",
+        "italian": "Io studio l'italiano ogni giorno.",
+        "english": "Ja studiram talijanski svaki dan.",
         "highlight": "studio"
       },
       {
-        "italian": "Tu non capisci questa regola.",
-        "english": "You don't understand this rule.",
-        "highlight": "non capisci"
+        "italian": "Tu non mangi la carne.",
+        "english": "Ti ne jedeš meso.",
+        "highlight": "non mangi"
       },
       {
         "italian": "Noi finiamo il lavoro alle cinque.",
-        "english": "We finish work at five.",
+        "english": "Mi završavamo posao u pet sati.",
         "highlight": "finiamo"
-      },
-      {
-        "italian": "Loro leggono un libro interessante.",
-        "english": "They read an interesting book.",
-        "highlight": "leggono"
       }
     ]
   },
@@ -84,163 +74,163 @@
       "italian": "lavorare",
       "english": "to work",
       "partOfSpeech": "verb",
-      "usageNote": "Regular -are verb.",
+      "usageNote": "Pravilan glagol 1. konjugacije na -are.",
       "exampleItalian": "Mio padre lavora in ufficio.",
-      "exampleEnglish": "My father works in an office."
+      "exampleEnglish": "Moj otac radi u uredu."
     },
     {
       "lemma": "studiare",
       "italian": "studiare",
       "english": "to study",
       "partOfSpeech": "verb",
-      "usageNote": "Regular -are verb.",
+      "usageNote": "Pravilan glagol na -are.",
       "exampleItalian": "Gli studenti studiano la lingua.",
-      "exampleEnglish": "The students study the language."
+      "exampleEnglish": "Studenti uče jezik."
     },
     {
       "lemma": "leggere",
       "italian": "leggere",
       "english": "to read",
       "partOfSpeech": "verb",
-      "usageNote": "Regular -ere verb.",
+      "usageNote": "Pravilan glagol 2. konjugacije na -ere.",
       "exampleItalian": "Io leggo il giornale la mattina.",
-      "exampleEnglish": "I read the newspaper in the morning."
+      "exampleEnglish": "Ja čitam novine ujutro."
     },
     {
       "lemma": "prendere",
       "italian": "prendere",
-      "english": "to take / to get",
+      "english": "to take / to have (food or drink)",
       "partOfSpeech": "verb",
-      "usageNote": "Regular -ere verb.",
-      "exampleItalian": "Prendiamo un caffè insieme?",
-      "exampleEnglish": "Shall we get a coffee together?"
+      "usageNote": "Često se koristi za naručivanje hrane ili pića u kafiću.",
+      "exampleItalian": "Prendo un caffè, per favore.",
+      "exampleEnglish": "Uzimam kavu, molim vas."
     },
     {
       "lemma": "capire",
       "italian": "capire",
       "english": "to understand",
       "partOfSpeech": "verb",
-      "usageNote": "Regular -ire verb requiring the -isc- infix.",
-      "exampleItalian": "Non capisco questa parola.",
-      "exampleEnglish": "I don't understand this word."
+      "usageNote": "Glagol na -ire koji ima umetak -isc- u prezentu.",
+      "exampleItalian": "Tu capisci tutto.",
+      "exampleEnglish": "Ti razumiješ sve."
     },
     {
-      "lemma": "finire",
-      "italian": "finire",
-      "english": "to finish",
+      "lemma": "dormire",
+      "italian": "dormire",
+      "english": "to sleep",
       "partOfSpeech": "verb",
-      "usageNote": "Regular -ire verb requiring the -isc- infix.",
-      "exampleItalian": "A che ora finisci di lavorare?",
-      "exampleEnglish": "At what time do you finish working?"
+      "usageNote": "Pravilan glagol 3. konjugacije na -ire bez umetka -isc-.",
+      "exampleItalian": "I bambini dormono otto ore.",
+      "exampleEnglish": "Djeca spavaju osam sati."
     },
     {
       "lemma": "non",
       "italian": "non",
       "english": "not",
       "partOfSpeech": "adverb",
-      "usageNote": "Placed directly before the verb for negation.",
-      "exampleItalian": "Oggi non lavoro.",
-      "exampleEnglish": "Today I am not working."
+      "usageNote": "Stavlja se neposredno ispred glagola za tvorbu negacije.",
+      "exampleItalian": "Io non parlo tedesco.",
+      "exampleEnglish": "Ja ne govorim njemački."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Sara discuss their daily routines and busy work schedules at a cafe.",
+    "setting": "Marco i Ana razgovaraju u uredu o svojim svakodnevnim radnim navikama i učenju jezika.",
     "register": "neutral",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Ciao Sara! Tu lavori molto questa settimana?",
-        "english": "Hi Sara! Do you work a lot this week?",
-        "note": "Asking about routine activities.",
+        "italian": "Buongiorno Anna, cosa fai la mattina?",
+        "english": "Dobro jutro Ana, što radiš ujutro?",
+        "note": "Upotreba glagola fare u 2. licu jednine.",
         "keyTokens": [
           {
-            "surface": "lavori",
-            "lemma": "lavorare",
+            "surface": "fai",
+            "lemma": "fare",
             "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you work",
-            "grammarNote": "Regular -are verb ending for 'tu'."
+            "contextualMeaning": "radiš",
+            "grammarNote": "Nepravilan glagol fare u 2. licu jednine glasi fai."
           }
         ]
       },
       {
-        "speaker": "Sara",
-        "italian": "Ciao Marco! Sì, lavoro tutti i giorni fino alle sei.",
-        "english": "Hi Marco! Yes, I work every day until six.",
-        "note": "Affirmative response with first-person singular.",
+        "speaker": "Anna",
+        "italian": "Buongiorno Marco! Io studio l'italiano e leggo il giornale.",
+        "english": "Dobro jutro Marco! Ja učim talijanski i čitam novine.",
+        "note": "Primjer pravilnog glagola na -are (studiare) i -ere (leggere).",
         "keyTokens": [
           {
-            "surface": "lavoro",
-            "lemma": "lavorare",
+            "surface": "studio",
+            "lemma": "studiare",
             "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I work",
-            "grammarNote": "Regular -are verb ending for 'io'."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Capisco. Io invece non lavoro il sabato.",
-        "english": "I understand. On the other hand, I don't work on Saturdays.",
-        "note": "Demonstrates negation and an -isc- verb.",
-        "keyTokens": [
-          {
-            "surface": "Capisco",
-            "lemma": "capire",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I understand",
-            "grammarNote": "Requires the -isc- infix for the first-person singular."
+            "contextualMeaning": "učim",
+            "grammarNote": "Odbacuje se -are i dodaje -o za prvo lice jednine."
           },
           {
-            "surface": "non lavoro",
-            "lemma": "non lavorare",
-            "partOfSpeech": "phrasal verb with adverb",
-            "contextualMeaning": "I do not work",
-            "grammarNote": "'Non' precedes the conjugated verb directly."
-          }
-        ]
-      },
-      {
-        "speaker": "Sara",
-        "italian": "Che bello! E la sera leggi libri o studi?",
-        "english": "How nice! And in the evening do you read books or study?",
-        "note": "Inquiring about evening habits.",
-        "keyTokens": [
-          {
-            "surface": "leggi",
+            "surface": "leggo",
             "lemma": "leggere",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you read",
-            "grammarNote": "Regular -ere verb ending for 'tu'."
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "čitam",
+            "grammarNote": "Pravilan glagol na -ere."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Studio un po' di italiano e finisco i miei progetti.",
-        "english": "I study a bit of Italian and finish my projects.",
-        "note": "Combining study habits with completion.",
+        "italian": "Capisci tutto quando leggi?",
+        "english": "Razumiješ li sve kad čitaš?",
+        "note": "Upotreba glagola capire s umetkom -isc-.",
         "keyTokens": [
           {
-            "surface": "finisco",
-            "lemma": "finire",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I finish",
-            "grammarNote": "Another -isc- verb in the first-person singular."
+            "surface": "Capisci",
+            "lemma": "capire",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "razumiješ",
+            "grammarNote": "Umetak -isc- se pojavljuje u cijelom jednosmjernom obliku osim mi i voi."
           }
         ]
       },
       {
-        "speaker": "Sara",
-        "italian": "Perfetto. Allora prendiamo un caffè adesso.",
-        "english": "Perfect. Let's grab a coffee now.",
-        "note": "First-person plural suggestion.",
+        "speaker": "Anna",
+        "italian": "Sì, capisco quasi tutto, ma non parlo ancora molto bene.",
+        "english": "Da, razumijem gotovo sve, ali još ne govorim jako dobro.",
+        "note": "Primjer negacije s 'non' ispred glagola.",
         "keyTokens": [
           {
-            "surface": "prendiamo",
-            "lemma": "prendere",
-            "partOfSpeech": "verb (1st pl. present)",
-            "contextualMeaning": "let's take / we take",
-            "grammarNote": "Regular -ere plural ending for 'noi'."
+            "surface": "non parlo",
+            "lemma": "parlare",
+            "partOfSpeech": "verb phrase with negation",
+            "contextualMeaning": "ne govorim",
+            "grammarNote": "Negacija non stoji direktno ispred konjugiranog glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Lavori molto durante il giorno?",
+        "english": "Radiš li puno tijekom dana?",
+        "note": "Upitni oblik s intonacijom.",
+        "keyTokens": [
+          {
+            "surface": "Lavori",
+            "lemma": "lavorare",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "radiš",
+            "grammarNote": "Nastavak -i za drugo lice jednine glagola na -are."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Sì, lavoro otto ore e la sera dormo presto.",
+        "english": "Da, radim osam sati i navečer rano spavam.",
+        "note": "Opis večernje rutine.",
+        "keyTokens": [
+          {
+            "surface": "dormo",
+            "lemma": "dormire",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "spavam",
+            "grammarNote": "Pravilni glagoli na -ire bez -isc- imaju nastavak -o."
           }
         ]
       }
@@ -249,68 +239,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Io ___ l'italiano ogni martedì.",
+      "sentenceWithBlank": "Io ___ l'italiano ogni giorno.",
       "answer": "studio",
       "distractors": [
-        "studi",
+        "studii",
         "studia",
         "studiamo"
       ],
-      "englishTranslation": "I study Italian every Tuesday.",
+      "englishTranslation": "Ja učim talijanski svaki dan.",
       "grammarTag": "present_regular_are",
-      "explanationEnglish": "The first-person singular (io) form of regular -are verbs drops the infinitive ending and takes '-o'."
+      "explanationEnglish": "Za prvo lice jednine (io) glagola na -are dodaje se nastavak -o."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Tu ___ una tazza di caffè la mattina.",
-      "answer": "prendi",
+      "sentenceWithBlank": "Tu non ___ la carne.",
+      "answer": "mangi",
       "distractors": [
-        "prendo",
-        "prende",
-        "prendiamo"
+        "mango",
+        "manga",
+        "mangiamo"
       ],
-      "englishTranslation": "You take a cup of coffee in the morning.",
-      "grammarTag": "present_regular_ere",
-      "explanationEnglish": "The second-person singular (tu) form of regular -ere verbs takes the ending '-i'."
+      "englishTranslation": "Ti ne jedeš meso.",
+      "grammarTag": "present_regular_are",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagola na -are nastavak je -i."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Noi non ___ questa regola grammaticale.",
-      "answer": "capiamo",
+      "sentenceWithBlank": "Noi ___ una tazza di caffè la mattina.",
+      "answer": "prendiamo",
       "distractors": [
-        "capisco",
-        "capite",
-        "capiscono"
+        "prendete",
+        "prendono",
+        "prendo"
       ],
-      "englishTranslation": "We don't understand this grammatical rule.",
-      "grammarTag": "present_regular_ire",
-      "explanationEnglish": "The first-person plural (noi) form for -ire verbs uses the standard '-iamo' ending without the -isc- infix."
+      "englishTranslation": "Mi uzimamo šalicu kave ujutro.",
+      "grammarTag": "present_regular_ere",
+      "explanationEnglish": "Za prvo lice množine (noi) glagola na -ere nastavak je uvijek -iamo."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Gli studenti ___ i loro libri sul banco.",
-      "answer": "mettono",
+      "sentenceWithBlank": "Voi ___ la lezione del professore.",
+      "answer": "capite",
       "distractors": [
-        "metti",
-        "mettiamo",
-        "metto"
+        "capisce",
+        "capisco",
+        "capiamo"
       ],
-      "englishTranslation": "The students put their books on the desk.",
-      "grammarTag": "present_regular_ere",
-      "explanationEnglish": "The third-person plural (loro) form for regular -ere verbs takes the ending '-ono'."
-    },
-    {
-      "id": "cloze-5",
-      "sentenceWithBlank": "Marco ___ il lavoro alle cinque e mezza.",
-      "answer": "finisce",
-      "distractors": [
-        "finisco",
-        "finisci",
-        "finiamo"
-      ],
-      "englishTranslation": "Marco finishes work at half past five.",
+      "englishTranslation": "Vi razumijete profesorovu lekciju.",
       "grammarTag": "present_regular_ire",
-      "explanationEnglish": "Verbs like finire require the -isc- infix for singular persons, giving 'finisce' for 'lui'."
+      "explanationEnglish": "Za drugo lice množine (voi) glagola na -ire nastavak je -ite, a kod ovih glagola se tu ne umeće -isc-."
     }
   ],
   "verbDrills": [
@@ -319,119 +296,106 @@
       "infinitive": "lavorare",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ in un grande ufficio in centro.",
+      "contextSentenceWithBlank": "Io ___ in un grande ufficio a Roma.",
       "conjugatedAnswer": "lavoro",
       "distractors": [
         "lavori",
         "lavora",
         "lavoriamo"
       ],
-      "englishTranslation": "I work in a large office downtown.",
-      "explanationEnglish": "For 'io', drop '-are' and add '-o'."
+      "englishTranslation": "Ja radim u velikom uredu u Rimu.",
+      "explanationEnglish": "Za lice 'io' kod glagola na -are nastavak je -o."
     },
     {
       "id": "verb-2",
       "infinitive": "leggere",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ molti libri di storia.",
+      "contextSentenceWithBlank": "Tu ___ molti libri gialli.",
       "conjugatedAnswer": "leggi",
       "distractors": [
         "leggo",
         "legge",
-        "leggono"
+        "leggiamo"
       ],
-      "englishTranslation": "You read many history books.",
-      "explanationEnglish": "For 'tu', regular -ere verbs take the '-i' ending."
+      "englishTranslation": "Ti čitaš puno kriminalističkih romana.",
+      "explanationEnglish": "Za lice 'tu' kod glagola na -ere nastavak je -i."
     },
     {
       "id": "verb-3",
       "infinitive": "capire",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "Loro ___ la spiegazione dell'insegnante.",
-      "conjugatedAnswer": "capiscono",
+      "person": "lui",
+      "contextSentenceWithBlank": "Lui non ___ bene questa regola.",
+      "conjugatedAnswer": "capisce",
       "distractors": [
-        "capire",
-        "capite",
+        "capisco",
+        "capisci",
         "capiamo"
       ],
-      "englishTranslation": "They understand the teacher's explanation.",
-      "explanationEnglish": "The 'loro' form of -isc- verbs takes the '-iscono' ending."
+      "englishTranslation": "On ne razumije dobro ovo pravilo.",
+      "explanationEnglish": "Glagoli s -isc- u 3. licu jednine (lui) imaju oblik sa završetkom -sce (capisce)."
     },
     {
       "id": "verb-4",
-      "infinitive": "parlare",
+      "infinitive": "dormire",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ italiano con gli amici.",
-      "conjugatedAnswer": "parliamo",
+      "contextSentenceWithBlank": "Noi ___ otto ore ogni notte.",
+      "conjugatedAnswer": "dormiamo",
       "distractors": [
-        "parlo",
-        "parlate",
-        "parlano"
+        "dormite",
+        "dormono",
+        "dormo"
       ],
-      "englishTranslation": "We speak Italian with friends.",
-      "explanationEnglish": "For 'noi', regular -are verbs take the '-iamo' ending."
-    },
-    {
-      "id": "verb-5",
-      "infinitive": "finire",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ i compiti tardi la sera.",
-      "conjugatedAnswer": "finisci",
-      "distractors": [
-        "finisco",
-        "finisce",
-        "finii"
-      ],
-      "englishTranslation": "You finish your homework late in the evening.",
-      "explanationEnglish": "The 'tu' form of -isc- verbs inserts '-isc-' before adding '-i'."
+      "englishTranslation": "Mi spavamo osam sati svake noći.",
+      "explanationEnglish": "Za lice 'noi' kod glagola na -ire standardni nastavak je -iamo."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I don't work on Sundays.",
+      "englishCue": "Ja ne radim danas.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Io non lavorano la domenica.",
+      "targetItalian": "Io non lavoraro",
       "acceptableVariants": [
-        "Non lavoro la domenica",
-        "Io non lavoro la domenica"
+        "Non lavoraro",
+        "Io non lavoro",
+        "Non lavoro"
       ],
-      "keyGrammarPoint": "Placement of 'non' directly before the conjugated first-person verb."
+      "keyGrammarPoint": "Tvorba negacije s 'non' i 1. lice jednine glagola lavorare."
     },
     {
       "id": "recall-2",
-      "englishCue": "Do you understand this sentence?",
+      "englishCue": "Ti razumiješ talijanski vrlo dobro.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Tu capisci questa frase?",
+      "targetItalian": "Tu capisci l'italiano molto bene",
       "acceptableVariants": [
-        "Capisci questa frase?"
+        "Capisci l'italiano molto bene"
       ],
-      "keyGrammarPoint": "Correct usage of the -isc- infix in the second-person singular."
+      "keyGrammarPoint": "Upotreba umetka -isc- u 2. licu jednine glagola capire."
     },
     {
       "id": "recall-3",
-      "englishCue": "We finish work at six o'clock.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Noi finiamo il lavoro alle sei.",
+      "englishCue": "Mi čitamo knjigu navečer.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Noi leggiamo un libro la sera",
       "acceptableVariants": [
-        "Finiamo il lavoro alle sei"
+        "Leggiamo un libro la sera"
       ],
-      "keyGrammarPoint": "Standard first-person plural ending '-iamo' for -ire verbs."
+      "keyGrammarPoint": "Konjugacija glagola leggere u 1. licu množine (-iamo)."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short paragraph in Italian describing your weekday routine. Mention what time you start or finish work/study, what you read or study, and one thing you do not do during the week.",
+    "prompt": "Napiši 3 do 4 rečenice na talijanskom jeziku u kojima opisuješ svoju jutarnju rutinu. Iskoristi najmanje jedan glagol na -are, jedan na -ere, jedan na -ire (po mogućnosti s -isc-) i barem jednu negaciju.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Present indicative of regular -are, -ere, or -ire verbs",
-      "Use of -isc- verbs (capire, finire)",
-      "Sentence negation with non"
+      "prezent glagola na -are",
+      "prezent glagola na -ere",
+      "prezent glagola na -ire s -isc-",
+      "osnovna negacija s non"
     ],
-    "modelResponseItalian": "La mattina io studio l'italiano e leggo il giornale. Non prendo mai il caffè tardi la sera. Alle cinque finisco il lavoro e parlo con i miei colleghi. Noi capiamo l'importanza della routine.",
-    "modelResponseEnglish": "In the morning I study Italian and read the newspaper. I never take coffee late in the evening. At five I finish work and talk with my colleagues. We understand the importance of routine."
+    "modelResponseItalian": "La mattina mi sveglio presto e studio l'italiano. Io non prendo il caffè amaro. Leggo un articolo di giornale e capisco tutte le parole nuove. Alle otto inizio a lavorare.",
+    "modelResponseEnglish": "Ujutro se rano budim i učim talijanski. Ja ne pijem gorku kavu. Čitam novinski članak i razumijem sve nove riječi. U osam sati počinjem raditi."
   }
 }

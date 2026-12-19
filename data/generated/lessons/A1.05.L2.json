@@ -4,8 +4,8 @@
     "moduleId": "A1.05",
     "cefrLevel": "A1",
     "orderIndex": 2,
-    "title": "Vocabulary: Family & Personality Traits",
-    "objective": "Expand vocabulary regarding family members, physical descriptions, and personality traits while mastering adjective agreement and possessive adjectives.",
+    "title": "Rječnik: Članovi obitelji i osnovni opisi",
+    "objective": "Usvojiti leksikon za opisivanje obitelji, fizičkog izgleda i osobina ličnosti uz pravilnu upotrebu posvojnih pridjeva.",
     "estimatedMinutes": 14,
     "grammarTags": [
       "adjective_agreement",
@@ -15,55 +15,50 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Describing Family and Personality",
-    "conciseRule": "Adjectives in Italian must match the gender and number of the noun they describe. When using singular, unmodified family members (like madre, padre, fratello), definite articles (il, la) are omitted before possessive adjectives.",
-    "patternFormula": "Possessive Adjective (mio/tuo/suo) + Singular Family Member (no article) -> es. mio fratello",
+    "headline": "Leksičke kolokacije i izostavljanje člana uz obitelj",
+    "conciseRule": "U talijanskom jeziku uz jedn.",
+    "patternFormula": "posvojni pridjev + član + imenica obitelji (npr. mio padre, ali la mia mamma)",
     "patternTable": [
       {
-        "cue": "Masculine Singular",
-        "form": "-o",
-        "example": "mio padre è alto"
+        "cue": "Jednina, muški rod",
+        "form": "mio padre / mio fratello",
+        "example": "Mio padre è alto."
       },
       {
-        "cue": "Feminine Singular",
-        "form": "-a",
-        "example": "mia madre è simpatica"
+        "cue": "Jednina, ženski rod",
+        "form": "mia madre / mia sorella",
+        "example": "Mia madre è gentile."
       },
       {
-        "cue": "Masculine Plural",
-        "form": "-i",
-        "example": "i miei fratelli sono alti"
+        "cue": "Množina (izuzetak za hipokoristike)",
+        "form": "la mia mamma / il mio papà",
+        "example": "La mia mamma lavora molto."
       },
       {
-        "cue": "Feminine Plural",
-        "form": "-e",
-        "example": "le mie sorelle sono simpatiche"
-      },
-      {
-        "cue": "Singular Family Member",
-        "form": "No article",
-        "example": "mio nonno (NOT il mio nonno)"
+        "cue": "Množina članova obitelji",
+        "form": "i miei genitori / i miei fratelli",
+        "example": "I miei genitori sono simpatici."
       }
     ],
     "commonTraps": [
-      "Do not put definite articles (il/la) before singular unmodified family members (e.g., say 'mio zio', not 'il mio zio').",
-      "Remember that adjectives ending in -e (like gentile or intelligente) have the same form for both masculine and feminine singular."
+      "Pogrešno korištenje određenog člana uz jedinične članove obitelji (reći *il mio padre* umjesto ispravnog *mio padre*).",
+      "Zaboravljanje da se posvojni pridjev u množini (miei, tue) uvijek koristi s određenim članom (*i miei fratelli*)."
     ],
     "examples": [
       {
-        "italian": "Mio fratello è molto alto e gentile.",
-        "english": "My brother is very tall and kind.",
-        "highlight": "mio fratello"
-      },
-      {
-        "italian": "Mia sorella è intelligente e simpatica.",
-        "english": "My sister is intelligent and nice.",
-        "highlight": "Mia sorella"
+        "italian": "Mio fratello minore ha vent'anni.",
+        "english": "My younger brother is twenty years old.",
+        "highlight": "Mio fratello"
       },
       {
         "italian": "I miei genitori vivono a Roma.",
         "english": "My parents live in Rome.",
         "highlight": "I miei genitori"
+      },
+      {
+        "italian": "Mia sorella maggiore è molto simpatica.",
+        "english": "My older sister is very nice.",
+        "highlight": "Mia sorella"
       }
     ]
   },
@@ -71,181 +66,174 @@
     {
       "lemma": "padre",
       "italian": "il padre",
-      "english": "father",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Often referred to colloquially as 'papà'. Takes no article with singular possessives.",
+      "english": "otac",
+      "partOfSpeech": "muški rod",
+      "usageNote": "Formalniji izraz, češće se u svakodnevnom govoru koristi 'il papà'.",
       "exampleItalian": "Mio padre lavora in ufficio.",
-      "exampleEnglish": "My father works in an office."
+      "exampleEnglish": "Moj otac radi u uredu."
     },
     {
       "lemma": "madre",
       "italian": "la madre",
-      "english": "mother",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Colloquially called 'mamma'. Takes no article with singular possessives.",
+      "english": "majka",
+      "partOfSpeech": "ženski rod",
+      "usageNote": "Formalniji izraz, dok je 'la mamma' češći u razgovoru.",
       "exampleItalian": "Mia madre cucina molto bene.",
-      "exampleEnglish": "My mother cooks very well."
+      "exampleEnglish": "Moja majka kuha jako dobro."
     },
     {
       "lemma": "fratello",
       "italian": "il fratello",
-      "english": "brother",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Plural is 'i fratelli'.",
+      "english": "brat",
+      "partOfSpeech": "muški rod",
+      "usageNote": "Dolazi u obliku 'fratelli' u množini.",
       "exampleItalian": "Ho un fratello minore.",
-      "exampleEnglish": "I have a younger brother."
+      "exampleEnglish": "Imam mlađeg brata."
     },
     {
       "lemma": "sorella",
       "italian": "la sorella",
-      "english": "sister",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Plural is 'le sorelle'.",
-      "exampleItalian": "Mia sorella studia legge.",
-      "exampleEnglish": "My sister studies law."
+      "english": "sestra",
+      "partOfSpeech": "ženski rod",
+      "usageNote": "Obavezno ženski rod, pridjevi se slažu s njom.",
+      "exampleItalian": "Mia sorella è bionda e simpatica.",
+      "exampleEnglish": "Moja sestra je plava i simpatična."
+    },
+    {
+      "lemma": "genitori",
+      "italian": "i genitori",
+      "english": "roditelji",
+      "partOfSpeech": "muški rod (množina)",
+      "usageNote": "Uvijek u množini, koristi se s određenim članom kad je uz posvojni pridjev.",
+      "exampleItalian": "I miei genitori sono anziani.",
+      "exampleEnglish": "Moji roditelji su stariji."
     },
     {
       "lemma": "simpatico",
-      "italian": "simpatico/a",
-      "english": "nice, friendly, pleasant",
-      "partOfSpeech": "adjective",
-      "usageNote": "Extremely common false friend; does NOT mean sympathetic, but rather likeable and fun.",
-      "exampleItalian": "I tuoi amici sono molto simpatici.",
-      "exampleEnglish": "Your friends are very nice."
-    },
-    {
-      "lemma": "intelligente",
-      "italian": "intelligente",
-      "english": "intelligent",
-      "partOfSpeech": "adjective",
-      "usageNote": "Ends in -e for both masculine and feminine singular.",
-      "exampleItalian": "È una ragazza molto intelligente.",
-      "exampleEnglish": "She is a very intelligent girl."
+      "italian": "simpatico",
+      "english": "simpatičan, drag",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Vrlo česta talijanska riječ koja znači 'simpatičan i ugodan', a ne samo 'drag'.",
+      "exampleItalian": "Il mio nuovo collega è molto simpatico.",
+      "exampleEnglish": "Moj novi kolega je jako simpatičan."
     },
     {
       "lemma": "alto",
-      "italian": "alto/a",
-      "english": "tall",
-      "partOfSpeech": "adjective",
-      "usageNote": "Used for both people and physical objects.",
-      "exampleItalian": "Mio padre è alto.",
-      "exampleEnglish": "My father is tall."
+      "italian": "alto",
+      "english": "visok",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Mijenja se po rodu i broju: alto, alta, alti, alte.",
+      "exampleItalian": "Mio padre è un uomo alto.",
+      "exampleEnglish": "Moj otac je visok čovjek."
     },
     {
-      "lemma": "generoso",
-      "italian": "generoso/a",
-      "english": "generous",
-      "partOfSpeech": "adjective",
-      "usageNote": "Describes personality.",
-      "exampleItalian": "Tua madre è una donna generosa.",
-      "exampleEnglish": "Your mother is a generous woman."
+      "lemma": "giovane",
+      "italian": "giovane",
+      "english": "mlad",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Ima isti oblik za muški i ženski rod u jednini (giovane).",
+      "exampleItalian": "Mia sorella è una ragazza giovane.",
+      "exampleEnglish": "Moja sestra je mlada djevojka."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia are looking at a family photo album together at a café.",
+    "setting": "Marko i Ana razgovaraju o svojim obiteljima i opisuju članove obitelji u ugodnom okruženju kafića.",
     "register": "informal",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Guarda, Giulia, questa è la foto della mia famiglia.",
-        "english": "Look, Giulia, this is the photo of my family.",
-        "note": "Guarda is the informal imperative of guardare.",
+        "speaker": "Marko",
+        "italian": "Ciao Ana! Questa è una foto della mia famiglia.",
+        "english": "Bok Ana! Ovo je fotografija moje obitelji.",
+        "note": "Uvod u razgovor o obitelji uz pokaznu zamjenicu 'questa'.",
         "keyTokens": [
           {
             "surface": "famiglia",
             "lemma": "famiglia",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "family",
-            "grammarNote": "Singular feminine noun."
+            "partOfSpeech": "ženski rod",
+            "contextualMeaning": "obitelj",
+            "grammarNote": "Imenica ženskog roda koja u množini glasi 'famiglie'."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Che bella! E lui chi è? È tuo fratello?",
-        "english": "How nice! And who is he? Is he your brother?",
-        "note": "Tuor fratello omits the article because it's a singular family member.",
+        "speaker": "Ana",
+        "italian": "Che bella! Chi è questo signore alto?",
+        "english": "Baš lijepa! Tko je ovaj visoki gospodin?",
+        "note": "Upotreba upitne zamjenice 'chi' i pridjeva 'alto'.",
         "keyTokens": [
-          {
-            "surface": "fratello",
-            "lemma": "fratello",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "brother",
-            "grammarNote": "Singular masculine noun, no article with 'tuo'."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Sì, lui è mio fratello Luca. È molto alto e simpatico.",
-        "english": "Yes, he is my brother Luca. He is very tall and nice.",
-        "note": "Alto and simpatico agree with 'fratello'.",
-        "keyTokens": [
-          {
-            "surface": "simpatico",
-            "lemma": "simpatico",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "nice / friendly",
-            "grammarNote": "Masculine singular adjective."
-          },
           {
             "surface": "alto",
             "lemma": "alto",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "tall",
-            "grammarNote": "Masculine singular adjective."
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "visok",
+            "grammarNote": "Pridjev se slaže u rodu i broju s imenicom 'signore'."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Invece la donna accanto a lui è tua madre?",
-        "english": "Instead, is the woman next to him your mother?",
-        "note": "Tua madre correctly lacks a definite article.",
+        "speaker": "Marko",
+        "italian": "Lui è mio padre. Ha cinquant'anni ed è molto simpatico.",
+        "english": "On je moj otac. Ima pedeset godina i jako je simpatičan.",
+        "note": "Izostavljanje člana ispred 'padre' jer je u jediničnom obliku.",
         "keyTokens": [
           {
-            "surface": "madre",
-            "lemma": "madre",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "mother",
-            "grammarNote": "Singular feminine noun."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Esatto, mia madre è una persona molto generosa e intelligente.",
-        "english": "Exactly, my mother is a very generous and intelligent person.",
-        "note": "Intelligente uses the -e ending for both genders.",
-        "keyTokens": [
-          {
-            "surface": "generosa",
-            "lemma": "generoso",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "generous",
-            "grammarNote": "Feminine singular adjective matching 'persona' or 'madre'."
+            "surface": "mio padre",
+            "lemma": "padre",
+            "partOfSpeech": "izraz s posvojnim pridjevom",
+            "contextualMeaning": "moj otac",
+            "grammarNote": "Ne koristi se član ispred jediničnih članova obitelji."
           },
           {
-            "surface": "intelligente",
-            "lemma": "intelligente",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "intelligent",
-            "grammarNote": "Invariable ending in singular for both genders."
+            "surface": "simpatico",
+            "lemma": "simpatico",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "simpatičan",
+            "grammarNote": "Opisuje osobinu ličnosti."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Si vede! Avete una bellissima famiglia.",
-        "english": "You can tell! You have a very beautiful family.",
-        "note": "Avete is the 2nd person plural of avere.",
+        "speaker": "Ana",
+        "italian": "E la ragazza bionda accanto a lui chi è?",
+        "english": "A tko je ona plava djevojka pored njega?",
+        "note": "Upotreba opisnog pridjeva 'bionda'.",
         "keyTokens": [
           {
-            "surface": "famiglia",
-            "lemma": "famiglia",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "family",
-            "grammarNote": "Direct object of the verb avere."
+            "surface": "bionda",
+            "lemma": "biondo",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "plava (kosa)",
+            "grammarNote": "Završava na -a jer se slaže s imenicom ženskog roda 'ragazza'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Lei è mia sorella minore, si chiama Sara.",
+        "english": "Ona je moja mlađa sestra, zove se Sara.",
+        "note": "Posvojni pridjev 'mia' zahtijeva izostavljanje člana uz 'sorella'.",
+        "keyTokens": [
+          {
+            "surface": "mia sorella",
+            "lemma": "sorella",
+            "partOfSpeech": "izraz s posvojnim pridjevom",
+            "contextualMeaning": "moja sestra",
+            "grammarNote": "Jednina člana obitelji bez određenog člana."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Avete i genitori molto giovani!",
+        "english": "Imate jako mlade roditelje!",
+        "note": "Glagol 'avere' u 2. licu množine.",
+        "keyTokens": [
+          {
+            "surface": "genitori",
+            "lemma": "genitori",
+            "partOfSpeech": "muški rod množine",
+            "contextualMeaning": "roditelji",
+            "grammarNote": "U množini uvijek zahtijeva član kada stoji s posvojnim pridjevom."
           }
         ]
       }
@@ -254,16 +242,16 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___ padre è un uomo molto alto e generoso.",
+      "sentenceWithBlank": "___ padre lavora in un grande ufficio a Milano.",
       "answer": "Mio",
       "distractors": [
         "Il mio",
         "La mia",
-        "I miei"
+        "Un mio"
       ],
-      "englishTranslation": "My father is a very tall and generous man.",
+      "englishTranslation": "Moj otac radi u velikom uredu u Milanu.",
       "grammarTag": "family_articles",
-      "explanationEnglish": "Singular unmodified family members take possessive adjectives without a definite article."
+      "explanationEnglish": "Uz jedinične članove obitelji u jednini (padre) ne stavlja se određeni član."
     },
     {
       "id": "cloze-2",
@@ -274,35 +262,35 @@
         "simpatici",
         "simpatiche"
       ],
-      "englishTranslation": "My sister is a very nice girl.",
+      "englishTranslation": "Moja sestra je jako simpatična djevojka.",
       "grammarTag": "adjective_agreement",
-      "explanationEnglish": "The adjective must be feminine singular (-a) to agree with 'ragazza' / 'sorella'."
+      "explanationEnglish": "Pridjev se mora slagati u rodu i broju s imenicom ženskog roda 'ragazza' (jednina)."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "I miei genitori sono gentili e ___.",
-      "answer": "intelligenti",
+      "sentenceWithBlank": "I miei ___ sono molto gentili.",
+      "answer": "genitori",
       "distractors": [
-        "intelligente",
-        "intelligento",
-        "intelligentas"
+        "genitore",
+        "padri",
+        "madri"
       ],
-      "englishTranslation": "My parents are kind and intelligent.",
-      "grammarTag": "adjective_agreement",
-      "explanationEnglish": "Plural adjectives ending in -e take the -i ending in the plural regardless of gender."
+      "englishTranslation": "Moji roditelji su jako ljubazni.",
+      "grammarTag": "possessives",
+      "explanationEnglish": "Posvojni pridjev u množini 'i miei' zahtijeva imenicu u množini 'genitori'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Dov'è ___ fratello, Marco?",
-      "answer": "tuo",
+      "sentenceWithBlank": "Mio fratello minore è alto e ___.",
+      "answer": "giovane",
       "distractors": [
-        "il tuo",
-        "la tua",
-        "i tuoi"
+        "giovano",
+        "giovanska",
+        "giovani"
       ],
-      "englishTranslation": "Where is your brother, Marco?",
-      "grammarTag": "family_articles",
-      "explanationEnglish": "Singular masculine noun 'fratello' with 'tuo' requires no article."
+      "englishTranslation": "Moj mlađi brat je visok i mlad.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "Pridjev 'giovane' ima isti oblik za muški i ženski rod u jednini."
     }
   ],
   "verbDrills": [
@@ -310,105 +298,104 @@
       "id": "verb-1",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ un ragazzo molto simpatico.",
-      "conjugatedAnswer": "sono",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Mio padre ___ molto alto.",
+      "conjugatedAnswer": "è",
       "distractors": [
+        "sono",
         "sei",
-        "è",
-        "siamo"
+        "siete"
       ],
-      "englishTranslation": "I am a very nice guy.",
-      "explanationEnglish": "The 1st person singular (io) of essere is 'sono'."
+      "englishTranslation": "Moj otac je jako visok.",
+      "explanationEnglish": "Za treće lice jednine (mio padre) koristi se oblik 'è'."
     },
     {
       "id": "verb-2",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ una sorella alta.",
-      "conjugatedAnswer": "hai",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un fratello minore e una sorella.",
+      "conjugatedAnswer": "ho",
       "distractors": [
-        "ho",
+        "hai",
         "ha",
         "avete"
       ],
-      "englishTranslation": "You have a tall sister.",
-      "explanationEnglish": "The 2nd person singular (tu) of avere is 'hai'."
+      "englishTranslation": "Imam mlađeg brata i sestru.",
+      "explanationEnglish": "Za prvo lice jednine (io) glagol avere glasi 'ho'."
     },
     {
       "id": "verb-3",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ una famiglia generosa.",
-      "conjugatedAnswer": "siamo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei genitori ___ molto simpatici.",
+      "conjugatedAnswer": "sono",
       "distractors": [
-        "sono",
-        "siete",
-        "sei"
+        "è",
+        "siamo",
+        "sete"
       ],
-      "englishTranslation": "We are a generous family.",
-      "explanationEnglish": "The 1st person plural (noi) of essere is 'siamo'."
+      "englishTranslation": "Moji roditelji su jako simpatični.",
+      "explanationEnglish": "Za treće lice množine (i miei genitori) koristi se oblik 'sono'."
     },
     {
       "id": "verb-4",
-      "infinitive": "avere",
+      "infinitive": "chiamarsi",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "I miei genitori ___ due figli.",
-      "conjugatedAnswer": "hanno",
+      "person": "lei",
+      "contextSentenceWithBlank": "Mia sorella si ___ Sara.",
+      "conjugatedAnswer": "chiama",
       "distractors": [
-        "abbiamo",
-        "avete",
-        "ha"
+        "chiamo",
+        "chiami",
+        "chiamano"
       ],
-      "englishTranslation": "My parents have two children.",
-      "explanationEnglish": "The 3rd person plural (loro) of avere is 'hanno'."
+      "englishTranslation": "Moja sestra se zove Sara.",
+      "explanationEnglish": "Za treće lice jednine povratnog glagola chiamarsi koristi se oblik 'si chiama'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "My father is tall and generous.",
+      "englishCue": "Moj otac je visok i simpatičan.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Mio padre è alto e generoso.",
+      "targetItalian": "Mio padre è alto e simpatico.",
       "acceptableVariants": [
-        "Il mio papà è alto e generoso."
+        "Il mio papà è alto e simpatico."
       ],
-      "keyGrammarPoint": "Possessive without article for singular family member + adjective agreement."
+      "keyGrammarPoint": "Izostavljanje člana uz jedinični naziv oca te slaganje pridjeva u muškom rodu."
     },
     {
       "id": "recall-2",
-      "englishCue": "Do you have a brother?",
+      "englishCue": "Imam mlađu sestru.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Hai un fratello?",
+      "targetItalian": "Ho una sorella minore.",
       "acceptableVariants": [
-        "Tu hai un fratello?"
+        "Ho una sorella più giovane."
       ],
-      "keyGrammarPoint": "Present tense of avere (tu) + indefinite article."
+      "keyGrammarPoint": "Korištenje glagola avere u 1. licu jednine i pridjeva minore."
     },
     {
       "id": "recall-3",
-      "englishCue": "My mother is very intelligent and nice.",
+      "englishCue": "Moji roditelji žive u Rimu.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Mia madre è molto intelligente e simpatica.",
+      "targetItalian": "I miei genitori vivono a Roma.",
       "acceptableVariants": [
-        "La mia mamma è molto intelligente e simpatica."
+        "I miei genitori abitan a Roma."
       ],
-      "keyGrammarPoint": "Feminine agreement and invariable -e adjective (intelligente)."
+      "keyGrammarPoint": "Obavezna upotreba člana uz posvojni pridjev u množini (i miei genitori)."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short description of your family members in Italian. Mention at least your mother or father, a sibling, and describe their physical appearance or personality using adjectives learned in this lesson.",
+    "prompt": "Napišite kratak sastavak od 3 do 5 rečenica u kojem ćete predstaviti članove svoje obitelji. Opišite tko su oni, kako se zovu te kakvi su prema vašem opisu (koristite naučene pridjeve poput alto, simpatico, giovane).",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Possessive adjectives without article (mio padre / mia madre)",
-      "Adjective agreement (-o/-a/-i/-e)",
-      "Use of essere and avere in present tense",
-      "Personality vocabulary (simpatico, generoso, intelligente)"
+      "mio padre / mia madre bez člana",
+      "i miei genitori s članom",
+      "slaganje pridjeva u rodu i broju (-o/-a)"
     ],
-    "modelResponseItalian": "Mia madre è una donna generosa e intelligente. Mio padre è alto e molto simpatico. Ho anche un fratello minore che è molto gentile. La mia famiglia è fantastica!",
-    "modelResponseEnglish": "My mother is a generous and intelligent woman. My father is tall and very nice. I also have a younger brother who is very kind. My family is fantastic!"
+    "modelResponseItalian": "La mia famiglia è grande. Mio padre è alto e simpatico. Mia madre è una donna molto gentile. I miei genitori vivono in una bella casa.",
+    "modelResponseEnglish": "Moja obitelj je velika. Moj otac je visok i simpatičan. Moja majka je jako ljubazna žena. Moji roditelji žive u lijepoj kući."
   }
 }

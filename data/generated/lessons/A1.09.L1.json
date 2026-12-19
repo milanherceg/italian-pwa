@@ -4,8 +4,8 @@
     "moduleId": "A1.09",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Modal Verbs Potere, Volere, Dovere & Sapere",
-    "objective": "Learn how to use modal verbs followed by an infinitive to express ability, necessity, desire, and permission.",
+    "title": "Gramatika: Modalni glagoli potere, volere, dovere i sapere",
+    "objective": "Savladati konjugaciju i upotrebu talijanskih modalnih glagola (potere, volere, dovere, sapere) s infinitivom za izražavanje želje, mogućnosti, obveze i sposobnosti.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "modal_verbs",
@@ -15,55 +15,65 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Mastering Italian Modal Verbs with Infinitives",
-    "conciseRule": "Modal verbs (potere, volere, dovere, sapere) are followed directly by an infinitive verb without any prepositions. The modal verb takes the personal conjugation while the main action verb remains in its base infinitive form.",
-    "patternFormula": "Subject + [Conjugated Modal Verb] + [Verb in Infinitive]",
+    "headline": "Izražavanje modalnosti s glagolima potere, volere, dovere i sapere",
+    "conciseRule": "Talijanski modalni glagoli (potere - moći, volere - htjeti, dovere - morati, sapere - znati/umjeti) dolaze ispred glavnog glagola u infinitivu, slično kao u hrvatskome jeziku. Za razliku od hrvatskoga, u složenim vremenima modalni glagoli preuzimaju pomoćni glagol (solarno ili avere) ovisno o glavnome glagolu koji slijedi. Pripazite na razliku između sapere (znati stečenu vještinu) i potere (moći u smislu fizičke ili trenutne mogućnosti).",
+    "patternFormula": "modalni glagol (konjugirani) + glavni glagol (infinitiv)",
     "patternTable": [
       {
-        "cue": "io (volere)",
+        "cue": "io (volere - želja)",
         "form": "voglio",
-        "example": "Voglio dormire."
+        "example": "Voglio studiare l'italiano."
       },
       {
-        "cue": "tu (potere)",
+        "cue": "tu (potere - mogućnost)",
         "form": "puoi",
-        "example": "Puoi venire?"
+        "example": "Puoi venire stasera?"
       },
       {
-        "cue": "lui/lei (dovere)",
+        "cue": "lui/lei (dovere - obveza)",
         "form": "deve",
-        "example": "Deve lavorare."
+        "example": "Marco deve lavorare domani."
       },
       {
-        "cue": "noi (sapere)",
+        "cue": "noi (sapere - vještina)",
         "form": "sappiamo",
-        "example": "Sappiamo cucinare."
+        "example": "Sappiamo parlare inglese."
       },
       {
-        "cue": "loro (volere)",
-        "form": "vogliono",
-        "example": "Vogliono uscire."
+        "cue": "voi (volere - želja)",
+        "form": "volete",
+        "example": "Volete un caffè?"
+      },
+      {
+        "cue": "loro (potere - mogućnost)",
+        "form": "possono",
+        "example": "Non possono uscire ora."
       }
     ],
     "commonTraps": [
-      "Do not insert prepositions like 'a' or 'di' between the modal verb and the infinitive (e.g., incorrect: voglio a mangiare; correct: voglio mangiare).",
-      "Do not confuse 'potere' (permission/physical ability) with 'sapere' (learned skill or knowledge)."
+      "Miješanje glagola sapere i potere: 'Sapere' koristimo za stečene vještine (znati plivati, govoriti jezik), a 'potere' za trenutnu mogućnost ili dopuštenje.",
+      "Zaboravljanje da se nakon modalnog glagola glavni glagol uvijek stavlja u infinitiv (bez prijedloga 'a' ili 'di' neposredno ispred njega)."
     ],
     "examples": [
       {
-        "italian": "Non posso venire stasera perché devo studiare.",
-        "english": "I cannot come tonight because I have to study.",
-        "highlight": "posso venire"
+        "italian": "Voglio prenotare un tavolo per due.",
+        "english": "Želim rezervirati stol za dvoje.",
+        "highlight": "Voglio prenotare"
       },
       {
-        "italian": "Vuoi prendere un caffè con me?",
-        "english": "Do you want to grab a coffee with me?",
-        "highlight": "Vuoi prendere"
+        "italian": "Non posso venire alla riunione.",
+        "english": "Ne mogu doći na sastanak.",
+        "highlight": "Non posso venire"
       },
       {
-        "italian": "Sai parlare lo spagnolo?",
-        "english": "Do you know how to speak Spanish?",
-        "highlight": "Sai parlare"
+        "italian": "Devi finire questo report entro oggi.",
+        "english": "Moraš završiti ovaj izvještaj do danas.",
+        "highlight": "Devi finire"
+      },
+      {
+        "italian": "Sai guidare la macchina?",
+        "english": "Znaš li voziti auto?",
+        "highlight": "Sai guidare"
       }
     ]
   },
@@ -71,156 +81,156 @@
     {
       "lemma": "volere",
       "italian": "volere",
-      "english": "to want",
-      "partOfSpeech": "verb",
-      "usageNote": "Irregular modal verb expressing desire or will.",
+      "english": "htjeti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilni modalni glagol; koristi se za izražavanje želja.",
       "exampleItalian": "Voglio comprare un biglietto.",
-      "exampleEnglish": "I want to buy a ticket."
+      "exampleEnglish": "Želim kupiti kartu."
     },
     {
       "lemma": "potere",
       "italian": "potere",
-      "english": "to be able to / can",
-      "partOfSpeech": "verb",
-      "usageNote": "Expresses permission or physical capability.",
-      "exampleItalian": "Posso entrare?",
-      "exampleEnglish": "May I come in?"
+      "english": "moći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražava mogućnost, dopuštenje ili sposobnost.",
+      "exampleItalian": "Posso aiutarti?",
+      "exampleEnglish": "Mogu li ti pomoći?"
     },
     {
       "lemma": "dovere",
       "italian": "dovere",
-      "english": "to have to / must",
-      "partOfSpeech": "verb",
-      "usageNote": "Expresses obligation, necessity, or duty.",
-      "exampleItalian": "Devo finire questo report.",
-      "exampleEnglish": "I have to finish this report."
+      "english": "morati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražava obvezu, nužnost ili moralnu dužnost.",
+      "exampleItalian": "Devo partire presto.",
+      "exampleEnglish": "Moram rano krenuti."
     },
     {
       "lemma": "sapere",
       "italian": "sapere",
-      "english": "to know how to",
-      "partOfSpeech": "verb",
-      "usageNote": "Used with an infinitive to denote a learned skill or ability.",
-      "exampleItalian": "Sai guidare la macchina?",
-      "exampleEnglish": "Do you know how to drive a car?"
+      "english": "znati / umjeti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za vještine i usvojena znanja (npr. govoriti jezik, svirati instrument).",
+      "exampleItalian": "Sai suonare la chitarra?",
+      "exampleEnglish": "Znaš li svirati gitaru?"
     },
     {
-      "lemma": "uscire",
-      "italian": "uscire",
-      "english": "to go out",
-      "partOfSpeech": "verb",
-      "usageNote": "Irregular third-conjugation verb.",
-      "exampleItalian": "Usciamo sabato sera?",
-      "exampleEnglish": "Shall we go out Saturday evening?"
+      "lemma": "riunione",
+      "italian": "la riunione",
+      "english": "sastanak",
+      "partOfSpeech": "ženski imenica",
+      "usageNote": "Česta poslovna riječ, ženskog roda.",
+      "exampleItalian": "La riunione inizia alle dieci.",
+      "exampleEnglish": "Sastanak počinje u deset."
     },
     {
-      "lemma": "domani",
-      "italian": "domani",
-      "english": "tomorrow",
-      "partOfSpeech": "adverb",
-      "usageNote": "Time marker used frequently with future plans.",
-      "exampleItalian": "Domani devo lavorare presto.",
-      "exampleEnglish": "Tomorrow I have to work early."
+      "lemma": "prenotare",
+      "italian": "prenotare",
+      "english": "rezervirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilni glagol prve konjugacije (-are).",
+      "exampleItalian": "Voglio prenotare una stanza.",
+      "exampleEnglish": "Želim rezervirati sobu."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia talk on the phone about making weekend plans.",
-    "register": "informal",
+    "setting": "Ana i Marko dogovaraju poslovni sastanak preko telefona.",
+    "register": "neutral",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Ciao Giulia, vuoi uscire stasera?",
-        "english": "Hi Giulia, do you want to go out tonight?",
-        "note": "Using 'vuoi uscire' to make an invitation.",
+        "speaker": "Ana",
+        "italian": "Ciao Marco, possiamo parlare della riunione di domani?",
+        "english": "Bok Marko, možemo li razgovarati o sutrašnjem sastanku?",
+        "note": "Upotreba glagola potere za traženje mogućnosti.",
         "keyTokens": [
           {
-            "surface": "vuoi",
-            "lemma": "volere",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you want",
-            "grammarNote": "Present tense singular informal of volere."
-          },
-          {
-            "surface": "uscire",
-            "lemma": "uscire",
-            "partOfSpeech": "verb (infinitive)",
-            "contextualMeaning": "to go out",
-            "grammarNote": "Main verb in infinitive following the modal."
+            "surface": "possiamo",
+            "lemma": "potere",
+            "partOfSpeech": "glagol (1. lice množine)",
+            "contextualMeaning": "možemo",
+            "grammarNote": "Prezent glagola potere za 1. lice množine (noi)."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Ciao Marco! Vorrei tanto, ma devo lavorare fino tardi.",
-        "english": "Hi Marco! I would love to, but I have to work until late.",
-        "note": "Using 'devo lavorare' to state an obligation.",
+        "speaker": "Marko",
+        "italian": "Ciao Ana! Certo, adesso ho tempo. Vuoi fare il punto della situazione?",
+        "english": "Bok Ana! Naravno, sada imam vremena. Želiš li napraviti pregled situacije?",
+        "note": "Upotreba glagola volere.",
+        "keyTokens": [
+          {
+            "surface": "Vuoi",
+            "lemma": "volere",
+            "partOfSpeech": "glagol (2. lice jednine)",
+            "contextualMeaning": "želiš",
+            "grammarNote": "Prezent glagola volere za 2. lice jednine (tu)."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Sì, devo finire la presentazione, ma non so usare bene questo software.",
+        "english": "Da, moram završiti prezentaciju, ali ne znam dobro koristiti ovaj softver.",
+        "note": "Kombinacija dovere i sapere.",
         "keyTokens": [
           {
             "surface": "devo",
             "lemma": "dovere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I must / I have to",
-            "grammarNote": "Expresses obligation or necessity."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Peccato! E domani puoi venire alla festa di Anna?",
-        "english": "What a pity! And tomorrow can you come to Anna's party?",
-        "note": "Checking availability using 'puoi venire'.",
-        "keyTokens": [
+            "partOfSpeech": "glagol (1. lice jednine)",
+            "contextualMeaning": "moram",
+            "grammarNote": "Izražava obvezu."
+          },
           {
-            "surface": "puoi",
-            "lemma": "potere",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you can",
-            "grammarNote": "Expresses capability or permission."
+            "surface": "so",
+            "lemma": "sapere",
+            "partOfSpeech": "glagol (1. lice jednine)",
+            "contextualMeaning": "znam",
+            "grammarNote": "Pokazuje poznavanje vještine."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Sì, domani posso venire volentieri!",
-        "english": "Yes, tomorrow I can come gladly!",
-        "note": "Accepting the invitation.",
+        "speaker": "Marko",
+        "italian": "Non ti preoccupare, ti posso aiutare io nel pomeriggio.",
+        "english": "Ne brini, mogu ti ja pomoći poslijepodne.",
+        "note": "Ponuda pomoći pomoću glagola potere.",
         "keyTokens": [
           {
             "surface": "posso",
             "lemma": "potere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I can",
-            "grammarNote": "First person singular present of potere."
+            "partOfSpeech": "glagol (1. lice jednine)",
+            "contextualMeaning": "mogu",
+            "grammarNote": "Slijedi ga infinitiv 'aiutare'."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Ottimo! Sai suonare la chitarra?",
-        "english": "Great! Do you know how to play the guitar?",
-        "note": "Asking about a learned skill using 'sai'.",
+        "speaker": "Ana",
+        "italian": "Ottimo! Allora vogliamo spostare l'orario del meeting alle undice?",
+        "english": "Odlično! Želimo li onda pomaknuti vrijeme sastanka na jedanaest sati?",
+        "note": "Prijedlog promjene plana.",
         "keyTokens": [
           {
-            "surface": "Sai",
-            "lemma": "sapere",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you know how to",
-            "grammarNote": "Used for acquired abilities."
+            "surface": "vogliamo",
+            "lemma": "volere",
+            "partOfSpeech": "glagol (1. lice množine)",
+            "contextualMeaning": "želimo",
+            "grammarNote": "Oblik za noi."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "No, non so suonare nessuno strumento, ma posso cantare!",
-        "english": "No, I don't know how to play any instrument, but I can sing!",
-        "note": "Contrasting 'sapere' (skill) with 'potere' (ability/permission).",
+        "speaker": "Marko",
+        "italian": "Perfetto, per me va benissimo. Ci vediamo domani!",
+        "english": "Savršeno, meni odgovara. Vidimo se sutra!",
+        "note": "Zaključenje dogovora.",
         "keyTokens": [
           {
-            "surface": "so",
-            "lemma": "sapere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I know how to",
-            "grammarNote": "First person singular present of sapere."
+            "surface": "vediamo",
+            "lemma": "vedere",
+            "partOfSpeech": "glagol (1. lice množine)",
+            "contextualMeaning": "vidimo",
+            "grammarNote": "Povratni glagol vedersi."
           }
         ]
       }
@@ -229,161 +239,160 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Scusa, non ___ venire alla riunione perché ho un impegno.",
-      "answer": "posso",
+      "sentenceWithBlank": "Domani io ___ lavorare fino tardi per finire il progetto.",
+      "answer": "devo",
       "distractors": [
-        "devo",
+        "posso",
         "voglio",
-        "so"
+        "sappiamo"
       ],
-      "englishTranslation": "Sorry, I cannot come to the meeting because I have a commitment.",
+      "englishTranslation": "Sutra moram raditi do kasno kako bih završio projekt.",
       "grammarTag": "modal_verbs",
-      "explanationEnglish": "Use 'posso' (can/am able to) to express physical ability or availability."
+      "explanationEnglish": "Za izražavanje obveze ili nužnosti u 1. licu jednine koristimo oblik glagola dovere ('devo')."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Domani mattina tu ___ alzarti presto per andare in ufficio.",
-      "answer": "devi",
+      "sentenceWithBlank": "Scusa, tu ___ venire al cinema con noi stasera?",
+      "answer": "puoi",
       "distractors": [
-        "puoi",
+        "devi",
         "vuoi",
         "sai"
       ],
-      "englishTranslation": "Tomorrow morning you have to get up early to go to the office.",
-      "grammarTag": "dovere",
-      "explanationEnglish": "Use 'devi' (you must / have to) for obligations and duties."
+      "englishTranslation": "Oprosti, možeš li večeras doći s nama u kino?",
+      "grammarTag": "modal_verbs",
+      "explanationEnglish": "Za upit o mogućnosti ili dopuštenju u 2. licu jednine koristi se 'puoi'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Noi non ___ parlare il giapponese.",
+      "sentenceWithBlank": "Noi non ___ parlare giapponese, parlemos solo inglese.",
       "answer": "sappiamo",
       "distractors": [
-        "possiamo",
-        "vogliamo",
-        "dobbiamo"
+        "possono",
+        "volete",
+        "devono"
       ],
-      "englishTranslation": "We don't know how to speak Japanese.",
+      "englishTranslation": "Mi ne znamo govoriti japanski, govorimo samo engleski.",
       "grammarTag": "sapere_vs_potere",
-      "explanationEnglish": "Use 'sappiamo' (from sapere) when referring to a learned skill or knowledge."
+      "explanationEnglish": "Za usvojene vještine i znanja (poput govora jezika) koristi se glagol sapere ('sappiamo')."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Marco e Luca ___ comprare una macchina nuova.",
-      "answer": "vogliono",
+      "sentenceWithBlank": "I ragazzi ___ prenotare un tavolo per quattro persone.",
+      "answer": "voliono",
       "distractors": [
         "possono",
         "devono",
-        "sanno"
+        "sappiamo"
       ],
-      "englishTranslation": "Marco and Luca want to buy a new car.",
+      "englishTranslation": "Momci žele rezervirati stol za četiri osobe.",
       "grammarTag": "modal_verbs",
-      "explanationEnglish": "Use 'vogliono' (they want) to express strong desire or intention."
+      "explanationEnglish": "Za iskazivanje želje u 3. licu množine (loro) koristi se oblik 'vogliono'."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
-      "infinitive": "volere",
-      "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ ordinare una pizza.",
-      "conjugatedAnswer": "voglio",
-      "distractors": [
-        "vuole",
-        "vogliamo",
-        "vogliono"
-      ],
-      "englishTranslation": "I want to order a pizza.",
-      "explanationEnglish": "The first-person singular present of volere is voglio."
-    },
-    {
-      "id": "verb-2",
       "infinitive": "potere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ aiutarmi con i bagagli?",
-      "conjugatedAnswer": "puoi",
+      "person": "io",
+      "contextSentenceWithBlank": "Io non ___ venire alla festa perché ho molto lavoro.",
+      "conjugatedAnswer": "posso",
       "distractors": [
-        "posso",
+        "puoi",
         "può",
         "possiamo"
       ],
-      "englishTranslation": "Can you help me with the luggage?",
-      "explanationEnglish": "The second-person singular present of potere is puoi."
+      "englishTranslation": "Ja ne mogu doći na zabavu jer imam puno posla.",
+      "explanationEnglish": "Za 1. lice jednine (io) glagol potere glasi 'posso'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ ordinare una pizza o preferisci la pasta?",
+      "conjugatedAnswer": "vuoi",
+      "distractors": [
+        "vogliamo",
+        "volete",
+        "vuole"
+      ],
+      "englishTranslation": "Želiš li naručiti pizzu ili preferiraš tjesteninu?",
+      "explanationEnglish": "Za 2. lice jednine (tu) glagol volere glasi 'vuoi'."
     },
     {
       "id": "verb-3",
       "infinitive": "dovere",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ partire alle sette in punto.",
+      "contextSentenceWithBlank": "Noi ___ partire presto domattina per evitare il traffico.",
       "conjugatedAnswer": "dobbiamo",
       "distractors": [
         "devono",
-        "deve",
-        "dovete"
+        "dovete",
+        "deve"
       ],
-      "englishTranslation": "We have to leave at seven sharp.",
-      "explanationEnglish": "The first-person plural present of dovere is dobbiamo."
+      "englishTranslation": "Mi moramo rano krenuti sutra ujutro kako bismo izbjegli gužvu.",
+      "explanationEnglish": "Za 1. lice množine (noi) glagol dovere glasi 'dobbiamo'."
     },
     {
       "id": "verb-4",
       "infinitive": "sapere",
       "tense": "presente indicativo",
-      "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Signor Rossi, Lei ___ dove si trova la stazione?",
-      "conjugatedAnswer": "sa",
+      "person": "voi",
+      "contextSentenceWithBlank": "Voi ___ nuotare così bene?",
+      "conjugatedAnswer": "sapete",
       "distractors": [
         "sappiamo",
         "sanno",
         "sai"
       ],
-      "englishTranslation": "Mr. Rossi, do you know where the station is?",
-      "explanationEnglish": "The formal third-person singular present of sapere is sa."
+      "englishTranslation": "Znate li vas dvoje plivati tako dobro?",
+      "explanationEnglish": "Za 2. lice množine (voi) glagol sapere glasi 'sapete'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I want to speak with the manager.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Voglio parlare con il direttore.",
+      "englishCue": "Želim rezervirati stol za dvoje.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Voglio prenotare un tavolo per due.",
       "acceptableVariants": [
-        "Desidero parlare con il direttore."
+        "Desidero prenotare un tavolo per due."
       ],
-      "keyGrammarPoint": "Use conjugated volere followed by an infinitive verb."
+      "keyGrammarPoint": "Upotreba glagola volere u 1. licu jednine s infinitivom."
     },
     {
       "id": "recall-2",
-      "englishCue": "Can you come to my house tomorrow?",
+      "englishCue": "Možeš li mi pomoći s ovim izvještajem?",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Puoi venire a casa mia domani?",
+      "targetItalian": "Puoi aiutarmi con questo report?",
       "acceptableVariants": [
-        "Venite a casa mia domani?"
+        "Mi puoi aiutare con questo report?"
       ],
-      "keyGrammarPoint": "Use puoi (from potere) + infinitive venire."
+      "keyGrammarPoint": "Upotreba glagola potere za traženje usluge/mogućnosti."
     },
     {
       "id": "recall-3",
-      "englishCue": "We must finish this project today.",
+      "englishCue": "Ne znam govoriti talijanski, ali učim.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Dobbiamo finire questo progetto oggi.",
+      "targetItalian": "Non so parlare italiano, ma sto imparando.",
       "acceptableVariants": [
-        "Oggi dobbiamo finire questo progetto."
+        "Non so parlare l'italiano, ma studio."
       ],
-      "keyGrammarPoint": "Use dobbiamo (from dovere) + infinitive finire."
+      "keyGrammarPoint": "Upotreba glagola sapere za stečene vještine."
     }
   ],
   "productionTask": {
-    "prompt": "Write 3-4 sentences in Italian describing your plans for the weekend using modal verbs (volere, potere, dovere, sapere). Mention what you want to do, what you must do, and what skills you have.",
-    "targetSentencesCount": 4,
+    "prompt": "Napišite kratku poruku kolegi u kojoj objašnjavate svoje planove i obveze za sutra. Upotrijebite najmanje tri modalna glagola (npr. volere, potere, dovere ili sapere) kako biste izrazili što želite učiniti, što morate obaviti i što možete ili znate napraviti.",
+    "targetSentencesCount": 3,
     "targetStructures": [
-      "volere + infinitive",
-      "dovere + infinitive",
-      "potere + infinitive",
-      "sapere + infinitive"
+      "Voglio + infinitiv",
+      "Devo + infinitiv",
+      "Posso / Sappiamo + infinitiv"
     ],
-    "modelResponseItalian": "Questo fine settimana voglio riposare un po'. Sabato devo fare la spesa e pulire la casa. Domenica posso uscire con gli amici se fa bel tempo. Io so cucinare molto bene, quindi preparo la cena per tutti.",
-    "modelResponseEnglish": "This weekend I want to rest a bit. Saturday I have to go grocery shopping and clean the house. Sunday I can go out with friends if the weather is nice. I know how to cook very well, so I will prepare dinner for everyone."
+    "modelResponseItalian": "Ciao Marco! Domani devo finire un report urgente per il capo. Però voglio anche pranzare insieme alle dodici e mezza. Possiamo parlarne dopo?",
+    "modelResponseEnglish": "Bok Marko! Sutra moram završiti hitan izvještaj za šefa. No, također želim ručati zajedno u dvanaest i pol. Možemo li razgovarati o tome kasnije?"
   }
 }

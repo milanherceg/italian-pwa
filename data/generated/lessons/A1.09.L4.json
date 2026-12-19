@@ -4,8 +4,8 @@
     "moduleId": "A1.09",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Making and Rescheduling Weekend Plans",
-    "objective": "Practice real-world conversation strategies using modal verbs to coordinate schedules, invite friends, and politely decline or reschedule in natural spoken Italian.",
+    "title": "Razgovor: Dogovaranje kave i izlazak s kolegama",
+    "objective": "Ovladati strukturama za pozivanje, izražavanje želja i obaveza te spontano dogovaranje susreta u svakodnevnoj talijanskoj komunikaciji.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "modal_verbs",
@@ -15,50 +15,56 @@
     "register": "informal"
   },
   "grammarNote": {
-    "headline": "Spoken Pragmatics and Polite Conversational Turns",
-    "conciseRule": "In casual Italian conversation, direct refusals are softened using modal verbs combined with introductory discourse markers like 'magari' or 'purtroppo'. When inviting someone, use 'ti va di' or 'vogliamo' to sound natural rather than rigid text-book phrasing. Always pair your modal verbs (volere, potere, dovere, sapere) directly with an unconjugated infinitive verb.",
-    "patternFormula": "Discourse Marker (e.g., Purtroppo) + Modal Verb (e.g., posso) + Infinitive (e.g., venire)",
+    "headline": "Uporaba modalnih glagola i prirodne fraze u talijanskom razgovoru",
+    "conciseRule": "Modalni glagoli (potere, volere, dovere, sapere) dolaze ispred osnovnog glagola (infinitiva) bez ikakvog prijedloga, baš kao u hrvatskom. U živom razgovoru često koristimo čestice i izraze poput 'ti dispiace' ili 'magari' kako bismo zvučali prirodno i uljudno, izbjegavajući previše direktne izraze.",
+    "patternFormula": "modalni glagol (konjugiran) + glavni glagol (infinitiv)",
     "patternTable": [
       {
-        "cue": "Soften a refusal",
-        "form": "Purtroppo non posso + infinitive",
-        "example": "Purtroppo non posso venire stasera."
+        "cue": "Izražavanje mogućnosti",
+        "form": "potere + infinitiv",
+        "example": "Non posso venire stasera."
       },
       {
-        "cue": "Propose an alternative",
-        "form": "Che ne dici di + infinitive/noun",
-        "example": "Che ne dici di domani?"
+        "cue": "Izražavanje želje",
+        "form": "volere + infinitiv",
+        "example": "Voglio prendere un caffè."
       },
       {
-        "cue": "Express a strong desire",
-        "form": "Vorrei tanto + infinitive",
-        "example": "Vorrei tanto partecipare!"
+        "cue": "Izražavanje obaveze",
+        "form": "dovere + infinitiv",
+        "example": "Devo finire questo lavoro."
       },
       {
-        "cue": "State an obligation",
-        "form": "Devo finire + noun",
-        "example": "Devo finire un lavoro urgente."
+        "cue": "Izražavanje vještine ili znanja",
+        "form": "sapere + infinitiv",
+        "example": "Sai parlare italiano?"
+      },
+      {
+        "cue": "Ublažavanje odbijanja",
+        "form": "magari un'altra volta!",
+        "example": "Mi piacerebbe, ma non posso."
       }
     ],
     "commonTraps": [
-      "Translating English 'I want' as 'Voglio' in all situations, which can sound too blunt or demanding in polite social invitations.",
-      "Forgetting that 'sapere' means knowing a fact or having a learned skill, whereas 'potere' refers to physical or situational permission/ability."
+      "Pazite da nakon modalnih glagola ne stavljate prijedlog 'a' ili 'di' (pogrešno: voglio a mangiare -> točno: voglio mangiare).",
+      "Nemojte miješati 'sapere' (znati vještinu/informaciju) i 'potere' (moći, imati mogućnost).",
+      "U talijanskom se često izostavlja zamjenica (io, tu, lui) jer nastavak glagola jasno govori o kome je riječ, slično kao u hrvatskom."
     ],
     "examples": [
       {
-        "italian": "Purtroppo non posso venire stasera perché devo lavorare.",
-        "english": "Unfortunately I can't come tonight because I have to work.",
-        "highlight": "non posso venire"
+        "italian": "Vorrei un caffè, per favore.",
+        "english": "I would like a coffee, please.",
+        "highlight": "Vorrei"
       },
       {
-        "italian": "Ti va di prendere un caffè insieme domani?",
-        "english": "Do you feel like grabbing a coffee together tomorrow?",
-        "highlight": "Ti va di"
+        "italian": "Possiamo organizzarci per giovedì?",
+        "english": "Can we arrange it for Thursday?",
+        "highlight": "Possiamo"
       },
       {
-        "italian": "Vorrei tanto aiutarti, ma non ho tempo.",
-        "english": "I'd really love to help you, but I don't have time.",
-        "highlight": "Vorrei tanto"
+        "italian": "Devo proprio andare adesso.",
+        "english": "I really have to go now.",
+        "highlight": "Devo"
       }
     ]
   },
@@ -66,156 +72,179 @@
     {
       "lemma": "magari",
       "italian": "magari",
-      "english": "maybe / if only / I wish",
+      "english": "maybe, I'd love to (interjection)",
       "partOfSpeech": "adverb",
-      "usageNote": "Extremely common conversational filler expressing a strong positive desire or hopeful possibility.",
+      "usageNote": "Izuzetno česta uzrečica u talijanskom za izražavanje velike želje ili 'možda'.",
       "exampleItalian": "Magari potessi venire con voi!",
-      "exampleEnglish": "If only I could come with you!"
-    },
-    {
-      "lemma": "purtroppo",
-      "italian": "purtroppo",
-      "english": "unfortunately",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used right before delivering bad news or declining an invitation politely.",
-      "exampleItalian": "Purtroppo sono impegnato sabato.",
-      "exampleEnglish": "Unfortunately I am busy on Saturday."
-    },
-    {
-      "lemma": "impegnato",
-      "italian": "impegnato",
-      "english": "busy / occupied",
-      "partOfSpeech": "adjective",
-      "usageNote": "Standard way to say you already have plans or obligations.",
-      "exampleItalian": "Domani sono impegnato tutto il giorno.",
-      "exampleEnglish": "Tomorrow I am busy all day."
+      "exampleEnglish": "I wish I could come with you!"
     },
     {
       "lemma": "volentieri",
       "italian": "volentieri",
-      "english": "gladly / with pleasure",
+      "english": "gladly, with pleasure",
       "partOfSpeech": "adverb",
-      "usageNote": "The go-to response when accepting an invitation enthusiastically.",
-      "exampleItalian": "Accetto il tuo invito volentieri!",
-      "exampleEnglish": "I accept your invitation gladly!"
+      "usageNote": "Koristi se kao savršen odgovor na poziv (Rado!).",
+      "exampleItalian": "Accetto volentieri il tuo invito.",
+      "exampleEnglish": "I gladly accept your invitation."
+    },
+    {
+      "lemma": "impegnato",
+      "italian": "impegnato",
+      "english": "busy, engaged",
+      "partOfSpeech": "adjective",
+      "usageNote": "Koristi se kada opravdavate zašto ne možete negdje doći.",
+      "exampleItalian": "Mi dispiace, ma sono impegnato.",
+      "exampleEnglish": "I'm sorry, but I'm busy."
+    },
+    {
+      "lemma": "disdire",
+      "italian": "disdire",
+      "english": "to cancel",
+      "partOfSpeech": "verb",
+      "usageNote": "Korisno kod otkazivanja dogovora ili sastanaka.",
+      "exampleItalian": "Devo disdire l'appuntamento.",
+      "exampleEnglish": "I have to cancel the appointment."
+    },
+    {
+      "lemma": "appuntamento",
+      "italian": "l'appuntamento",
+      "english": "appointment, date",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se i za poslovne susrete i za privatne spojeve.",
+      "exampleItalian": "Ho un appuntamento alle dieci.",
+      "exampleEnglish": "I have an appointment at ten."
     },
     {
       "lemma": "libero",
       "italian": "libero",
-      "english": "free / available",
+      "english": "free, available",
       "partOfSpeech": "adjective",
-      "usageNote": "Refers to having free time in your schedule.",
-      "exampleItalian": "Sei libero questo fine settimana?",
-      "exampleEnglish": "Are you free this weekend?"
-    },
-    {
-      "lemma": "rimandare",
-      "italian": "rimandare",
-      "english": "to postpone / to put off",
-      "partOfSpeech": "verb",
-      "usageNote": "Used when rescheduling an event to a later date.",
-      "exampleItalian": "Dobbiamo rimandare a settimana prossima.",
-      "exampleEnglish": "We have to postpone until next week."
+      "usageNote": "Opisuje slobodno vrijeme ili dostupnost.",
+      "exampleItalian": "Sei libero domani pomeriggio?",
+      "exampleEnglish": "Are you free tomorrow afternoon?"
     }
   ],
   "dialogue": {
-    "setting": "Marco calls Giulia to invite her to an outdoor concert this weekend, but Giulia has scheduling conflicts.",
+    "setting": "Marco i Sara razgovaraju ispred ureda o planovima za pauzu za kavu i nadolazeći vikend.",
     "register": "informal",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Ciao Giulia! Senti, questo sabato sera ci sono i concerti in piazza. Ti va di venire?",
-        "english": "Hi Giulia! Listen, this Saturday night there are concerts in the town square. Do you feel like coming?",
-        "note": "Ti va di is a friendly, idiomatic way to invite someone.",
+        "italian": "Ciao Sara, scusa, hai un secondo? Volevo chiederti una cosa.",
+        "english": "Hi Sara, sorry, do you have a second? I wanted to ask you something.",
+        "note": "Korištenje imperfekta 'volevo' umjesto prezenta zvuči puno ljuće i pristojnije.",
         "keyTokens": [
           {
-            "surface": "Ti va di",
-            "lemma": "andare",
-            "partOfSpeech": "idiomatic verbal phrase",
-            "contextualMeaning": "Do you feel like / Would you like to",
-            "grammarNote": "Followed directly by an infinitive verb."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Ciao Marco! Oh, vorrei tanto venire, ma purtroppo devo studiare per un esame importante.",
-        "english": "Hi Marco! Oh, I'd really love to come, but unfortunately I have to study for an important exam.",
-        "note": "Using 'vorrei tanto' softens the rejection immediately.",
-        "keyTokens": [
-          {
-            "surface": "vorrei tanto",
+            "surface": "Volevo",
             "lemma": "volere",
-            "partOfSpeech": "verb (1st sg. conditional)",
-            "contextualMeaning": "I would really love to",
-            "grammarNote": "Conditional mood expresses polite desire."
-          },
-          {
-            "surface": "devo studiare",
-            "lemma": "dovere",
-            "partOfSpeech": "modal verb + infinitive",
-            "contextualMeaning": "I have to study",
-            "grammarNote": "Expresses an unavoidable obligation."
+            "partOfSpeech": "verb (1st sg. imperfect)",
+            "contextualMeaning": "I wanted",
+            "grammarNote": "Imperfekt glagola volere ublažava zahtjev."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Peccato! E domenica pomeriggio sei libera? Possiamo fare una passeggiata al parco.",
-        "english": "What a pity! And are you free Sunday afternoon? We can take a walk in the park.",
-        "note": "Offering an alternative is a key conversational strategy.",
-        "keyTokens": [
-          {
-            "surface": "Possiamo",
-            "lemma": "potere",
-            "partOfSpeech": "verb (1st pl. present)",
-            "contextualMeaning": "We can",
-            "grammarNote": "Indicates shared capability or permission."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Domenica sì, volentieri! A che ora ci vediamo?",
-        "english": "Sunday yes, gladly! What time shall we meet?",
-        "note": "Volentieri is the standard enthusiastic response for acceptance.",
+        "speaker": "Sara",
+        "italian": "Dimmi pure Marco, ti ascolto volentieri!",
+        "english": "Tell me Marco, I'm glad to listen to you!",
+        "note": "'Dimmi pure' je tipična fraza za poticanje sugovornika na govor.",
         "keyTokens": [
           {
             "surface": "volentieri",
             "lemma": "volentieri",
             "partOfSpeech": "adverb",
             "contextualMeaning": "gladly",
-            "grammarNote": "Used alone or with a verb to accept an offer."
+            "grammarNote": "Izraz oduševljenja i spremnosti."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Che ne dici delle quattro davanti al bar centrale?",
-        "english": "How about four o'clock in front of the central cafe?",
-        "note": "Che ne dici di is the standard phrase for proposing time and location.",
+        "italian": "Stasera possiamo prendere un caffè insieme dopo il lavoro?",
+        "english": "Can we grab a coffee together after work this evening?",
+        "note": "Standardni prijedlog druženja uz modalni glagol potere.",
         "keyTokens": [
           {
-            "surface": "Che ne dici",
-            "lemma": "dire",
-            "partOfSpeech": "idiomatic phrase",
-            "contextualMeaning": "What do you say / How about",
-            "grammarNote": "Used to ask for someone's opinion on a plan."
+            "surface": "possiamo",
+            "lemma": "potere",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "we can",
+            "grammarNote": "Prezent glagola potere za izražavanje mogućnosti."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Perfetto per me. Non vedo l'ora!",
-        "english": "Perfect for me. I can't wait!",
-        "note": "Non vedo l'ora is an essential idiom meaning 'I'm looking forward to it'.",
+        "speaker": "Sara",
+        "italian": "Mi piacerebbe molto, ma purtroppo stasera sono molto impegnata.",
+        "english": "I would love to very much, but unfortunately this evening I am very busy.",
+        "note": "Klasičan primjer uljudnog odbijanja uz žaljenje.",
         "keyTokens": [
           {
-            "surface": "Non vedo l'ora",
-            "lemma": "vedere l'ora",
-            "partOfSpeech": "idiomatic expression",
-            "contextualMeaning": "I can't wait",
-            "grammarNote": "Literal translation: I don't see the hour."
+            "surface": "impegnata",
+            "lemma": "impegnato",
+            "partOfSpeech": "adjective (feminine)",
+            "contextualMeaning": "busy",
+            "grammarNote": "Slaganja pridjeva u ženskom rodu sa Sarom."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ah, peccato! E domani? Sei libera?",
+        "english": "Ah, what a pity! And tomorrow? Are you free?",
+        "note": "'Peccato' znači šteta.",
+        "keyTokens": [
+          {
+            "surface": "libera",
+            "lemma": "libero",
+            "partOfSpeech": "adjective (feminine)",
+            "contextualMeaning": "free",
+            "grammarNote": "Pridjev u ženskom rodu koji se odnosi na Saru."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Domani sì, volentieri! A che ora facciamo?",
+        "english": "Tomorrow yes, gladly! What time shall we make it?",
+        "note": "Prihvaćanje poziva s protupitanjem o vremenu.",
+        "keyTokens": [
+          {
+            "surface": "volentieri",
+            "lemma": "volentieri",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "gladly",
+            "grammarNote": "Brz i pozitivan pristanak."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Per me le cinque vanno benissimo. Devo solo finire una riunione prima.",
+        "english": "Five o'clock is great for me. I just have to finish a meeting first.",
+        "note": "Kombinacija izraza 'andare benissimo' i modala 'devono/devo'.",
+        "keyTokens": [
+          {
+            "surface": "Devo",
+            "lemma": "dovere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I must / I have to",
+            "grammarNote": "Izražavanje neodložne radne obaveze."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Perfetto, allora a domani!",
+        "english": "Perfect, see you tomorrow then!",
+        "note": "Kratak i jasan završetak dogovora.",
+        "keyTokens": [
+          {
+            "surface": "Perfetto",
+            "lemma": "perfetto",
+            "partOfSpeech": "adjective / exclamation",
+            "contextualMeaning": "perfect",
+            "grammarNote": "Izraz konačne potvrde dogovora."
           }
         ]
       }
@@ -224,55 +253,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Purtroppo non ___ venire alla festa perché ho troppo lavoro.",
+      "sentenceWithBlank": "Mi piacerebbe venire, ma purtroppo ___ impegnato stasera.",
+      "answer": "sono",
+      "distractors": [
+        "ho",
+        "faccio",
+        "vado"
+      ],
+      "englishTranslation": "I would like to come, but unfortunately I am busy tonight.",
+      "grammarTag": "essere_vs_avere",
+      "explanationEnglish": "Uz pridjev 'impegnato' u talijanskom koristimo glagol essere (biti), a ne avere."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Non ___ venire alla festa perché ho troppo lavoro.",
       "answer": "posso",
       "distractors": [
         "voglio",
         "devo",
         "so"
       ],
-      "englishTranslation": "Unfortunately I cannot come to the party because I have too much work.",
+      "englishTranslation": "I cannot come to the party because I have too much work.",
       "grammarTag": "modal_verbs",
-      "explanationEnglish": "Use 'posso' (from potere) to express inability due to scheduling conflicts."
-    },
-    {
-      "id": "cloze-2",
-      "sentenceWithBlank": "___ tanto andare in vacanza al mare quest'estate!",
-      "answer": "Vorrei",
-      "distractors": [
-        "Posso",
-        "Devo",
-        "Voglio"
-      ],
-      "englishTranslation": "I would really love to go on a beach vacation this summer!",
-      "grammarTag": "potere_volere_dovere",
-      "explanationEnglish": "'Vorrei' (conditional of volere) is the polite and natural way to express a strong personal desire."
+      "explanationEnglish": "Za izražavanje nemogućnosti dolaska zbog vanjskih okolnosti koristi se glagol potere (posso)."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Domani ho un esame importante e ___ studiare tutto il giorno.",
+      "sentenceWithBlank": "___ un'altra volta! Magari domani.",
+      "answer": "Sarà",
+      "distractors": [
+        "Ho",
+        "Faccio",
+        "Vado"
+      ],
+      "englishTranslation": "Maybe next time! Perhaps tomorrow.",
+      "grammarTag": "idiomatic_phrases",
+      "explanationEnglish": "Fiksna fraza 'Sarà un'altra volta' koristi se za odgađanje susreta za drugu priliku."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Domani ho un appuntamento importante e ___ arrivare in orario.",
       "answer": "devo",
       "distractors": [
         "posso",
         "voglio",
         "so"
       ],
-      "englishTranslation": "Tomorrow I have an important exam and I have to study all day.",
+      "englishTranslation": "Tomorrow I have an important appointment and I must arrive on time.",
       "grammarTag": "modal_verbs",
-      "explanationEnglish": "Use 'devo' (from dovere) to indicate necessity or obligation."
-    },
-    {
-      "id": "cloze-4",
-      "sentenceWithBlank": "Hai impegni sabato? Che ne dici di ___ una pizza insieme?",
-      "answer": "mangiare",
-      "distractors": [
-        "mangi",
-        "mangiando",
-        "mangiato"
-      ],
-      "englishTranslation": "Are you busy Saturday? How about eating a pizza together?",
-      "grammarTag": "modal_verbs",
-      "explanationEnglish": "Expressions like 'che ne dici di' must be followed by an infinitive verb."
+      "explanationEnglish": "Za nužnost i strogu obavezu koristi se glagol dovere (devo)."
     }
   ],
   "verbDrills": [
@@ -285,99 +314,99 @@
       "conjugatedAnswer": "posso",
       "distractors": [
         "puoi",
-        "può",
-        "possiamo"
+        "potete",
+        "possono"
       ],
       "englishTranslation": "Sorry, but tonight I cannot go out with you.",
-      "explanationEnglish": "The first-person singular present of potere is 'posso'."
+      "explanationEnglish": "Za prvo lice jednine (io) glagola potere oblik glasi 'posso'."
     },
     {
       "id": "verb-2",
+      "infinitive": "volere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ prendere un caffè insieme?",
+      "conjugatedAnswer": "Vuoi",
+      "distractors": [
+        "Voglio",
+        "Vogliono",
+        "Vogliamo"
+      ],
+      "englishTranslation": "Do you want to grab a coffee together?",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagola volere oblik glasi 'vuoi'."
+    },
+    {
+      "id": "verb-3",
       "infinitive": "dovere",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Domani mattina ___ partire molto presto.",
+      "contextSentenceWithBlank": "Oggi ___ lavorare fino alle otto.",
       "conjugatedAnswer": "dobbiamo",
       "distractors": [
         "devono",
         "devi",
         "deve"
       ],
-      "englishTranslation": "Tomorrow morning we have to leave very early.",
-      "explanationEnglish": "The first-person plural present of dovere is 'dobbiamo'."
-    },
-    {
-      "id": "verb-3",
-      "infinitive": "volere",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Dimmi, ___ un caffè o preferisci un tè?",
-      "conjugatedAnswer": "vuoi",
-      "distractors": [
-        "voglio",
-        "vuole",
-        "vogliamo"
-      ],
-      "englishTranslation": "Tell me, do you want a coffee or do you prefer tea?",
-      "explanationEnglish": "The second-person singular present of volere is 'vuoi'."
+      "englishTranslation": "Today we have to work until eight o'clock.",
+      "explanationEnglish": "Za prvo lice množine (noi) glagola dovere oblik glasi 'dobbiamo'."
     },
     {
       "id": "verb-4",
       "infinitive": "sapere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Non ___ cucinare la pasta alla carbonara.",
-      "conjugatedAnswer": "so",
+      "person": "voi",
+      "contextSentenceWithBlank": "___ parlare inglese?",
+      "conjugatedAnswer": "sapete",
       "distractors": [
-        "sai",
-        "sa",
-        "sappiamo"
+        " sappiamo",
+        " sanno",
+        " sai"
       ],
-      "englishTranslation": "I don't know how to cook carbonara pasta.",
-      "explanationEnglish": "The first-person singular present of sapere indicating a learned skill is 'so'."
+      "englishTranslation": "Do you (pl.) know how to speak English?",
+      "explanationEnglish": "Za drugo lice množine (voi) glagola sapere oblik glasi 'sapete'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Unfortunately I cannot come tonight because I am busy.",
+      "englishCue": "Želio bih popiti kavu, molim te.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Purtroppo non posso venire stasera perché sono impegnato.",
+      "targetItalian": "Vorrei prendere un caffè, per favore.",
       "acceptableVariants": [
-        "Purtroppo non posso venire stasera perché sono occupato."
+        "Vorrei un caffè, per favore."
       ],
-      "keyGrammarPoint": "Using purtroppo, non posso + infinitive, and sono impegnato."
+      "keyGrammarPoint": "Uporaba kondizionala glagola volere (vorrei) za uljudno naručivanje."
     },
     {
       "id": "recall-2",
-      "englishCue": "Would you like to grab a coffee together tomorrow afternoon?",
+      "englishCue": "Možemo li se dogovoriti za sutra?",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Ti va di prendere un caffè insieme domani pomeriggio?",
+      "targetItalian": "Possiamo organizzarci per domani?",
       "acceptableVariants": [
-        "Vogliamo prendere un caffè insieme domani pomeriggio?"
+        "Ci possiamo organizzare per domani?"
       ],
-      "keyGrammarPoint": "Using the idiomatic phrase 'Ti va di' for friendly invitations."
+      "keyGrammarPoint": "Uporaba modala potere (possiamo) uz povratni glagol organizarsi."
     },
     {
       "id": "recall-3",
-      "englishCue": "I'd really love to, but I have to finish an urgent report.",
+      "englishCue": "Rado prihvaćam tvoj poziv!",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Vorrei tanto, ma devo finire un rapporto urgente.",
+      "targetItalian": "Accetto volentieri il tuo invito!",
       "acceptableVariants": [
-        "Mi piacerebbe molto, ma devo finire un lavoro urgente."
+        "Accetto volentieri il vostro invito!"
       ],
-      "keyGrammarPoint": "Combining 'vorrei tanto' with 'devo + infinitive'."
+      "keyGrammarPoint": "Spontano korištenje priloga 'volentieri' za izražavanje pristanka."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine a friend invites you to a birthday dinner this Friday, but you have a work obligation and cannot attend. Write a short message in Italian declining politely, explaining your excuse, and proposing an alternative meetup next week.",
+    "prompt": "Nazovite svog kolegu/kolegicu u mislima i dogovorite sastanak za kavu. Napišite 3-4 rečenice u kojima ćete predložiti vrijeme, izraziti želju za susretom te odgovoriti na moguće zauzeće.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "purtroppo non posso",
-      "devo + infinitive",
-      "che ne dici di + alternative time"
+      "modalni glagoli (potere, volere, dovere)",
+      "izrazi za vrijeme (domani, stasera)",
+      "uljudne fraze (volentieri, mi piacerebbe)"
     ],
-    "modelResponseItalian": "Ciao Marco! Vorrei tanto venire alla tua festa di compleanno venerdì, ma purtroppo devo finire un progetto importante al lavoro. Che ne dici di prenderci un aperitivo insieme martedì prossimo per festeggiare?",
-    "modelResponseEnglish": "Hi Marco! I would really love to come to your birthday party on Friday, but unfortunately I have to finish an important project at work. How about getting an aperitif together next Tuesday to celebrate?"
+    "modelResponseItalian": "Ciao! Vorrei prendere un caffè con te stasera dopo il lavoro. Possiamo vederci alle sei? Mi piacerebbe molto, ma purtroppo sono impegnato. Allora va bene domani alla stessa ora!",
+    "modelResponseEnglish": "Hi! I would like to have a coffee with you tonight after work. Can we meet at six? I would like that very much, but unfortunately I am busy. Then tomorrow at the same time is fine!"
   }
 }

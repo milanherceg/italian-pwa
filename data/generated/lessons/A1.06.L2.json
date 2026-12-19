@@ -4,8 +4,8 @@
     "moduleId": "A1.06",
     "cefrLevel": "A1",
     "orderIndex": 2,
-    "title": "Vocabulary: City Landmarks and Urban Navigation",
-    "objective": "Learn essential urban vocabulary, public transit terms, and locational prepositions to navigate an Italian city with confidence.",
+    "title": "Rječnik: Gradske znamenitosti i snalaženje u gradu",
+    "objective": "Usvojiti ključni vokabular za opisivanje gradskih lokacija, korištenje javnog prijevoza i traženje smjera u talijanskom gradu.",
     "estimatedMinutes": 14,
     "grammarTags": [
       "andare_venire_fare",
@@ -15,244 +15,246 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Navigating the City Lexicon & Spatial Expressions",
-    "conciseRule": "When describing where places are located in Italian, always pair spatial prepositions like vicino a or davanti a with the correct definite article (e.g., vicino alla stazione). Remember that compound prepositions contract with articles, just like basic prepositions. Use high-frequency verbs like andare (to go), venire (to come), and fare (to do/make) to describe movement and activities around town.",
-    "patternFormula": "Preposition (vicino / davanti / tra) + a/di + Article + Noun",
+    "headline": "Kolokacije i leksičke fraze za kretanje po gradu",
+    "conciseRule": "Za razliku od hrvatskog jezika gdje često koristimo samo jedan glagol kretanja, u talijanskom se lokacija i kretanje strogo vezuju uz prijedloge (in, a, da) i specifične kolokacije. Na primjer, za prijevozna sredstva koristimo prijedlog 'in' (in trenu, in autobus), dok za vlastita imena gradova koristimo 'a' (a Roma, a Milano).",
+    "patternFormula": "glagol kretanja (andare/venire) + prijedlog (in/a/da) + lokacija",
     "patternTable": [
       {
-        "cue": "Vicino + a (near)",
-        "form": "vicino alla / vicino al",
-        "example": "La banca è vicino alla farmacia."
+        "cue": "Prijevozno sredstvo (vlak, auto)",
+        "form": "in + vozilo",
+        "example": "Vado in trenu."
       },
       {
-        "cue": "Davanti + a (in front of)",
-        "form": "davanti al / davanti alla",
-        "example": "Il bar è davanti al museo."
+        "cue": "Grad ili manji otok",
+        "form": "a + grad",
+        "example": "Vado a Roma."
       },
       {
-        "cue": "Tra / Fra (between)",
-        "form": "tra il / tra la",
-        "example": "Il cinema è tra il parco e la piazza."
+        "cue": "Kod nekoga ili od nekoga",
+        "form": "da + osoba/mjesto",
+        "example": "Vado da Marco."
       },
       {
-        "cue": "Su (on / upon)",
-        "form": "sul / sulla",
-        "example": "Il biglietto è sul tavolo."
+        "cue": "Blizu nečega (lokacija)",
+        "form": "vicino a + imenica",
+        "example": "La banca è vicino alla stazione."
       }
     ],
     "commonTraps": [
-      "Forgetting to contract prepositions with articles (e.g., writing 'vicino a la banca' instead of 'vicino alla banca').",
-      "Confusing 'andare' (going away from speaker) with 'venire' (coming toward the speaker)."
+      "Pažnja s lažnim prijateljem: talijanska riječ 'camera' ne znači fotoaparat nego soba, dok se fotoaparat kaže 'macchina fotografica'.",
+      "Nemojte miješati prijedloge 'in' i 'a' kod lokacija: gradovi uvijek idu s 'a', a države i veće regije s 'in'."
     ],
     "examples": [
       {
-        "italian": "La fermata dell'autobus è vicina alla stazione.",
-        "english": "The bus stop is close to the station.",
+        "italian": "Vado in centro con l'autobus.",
+        "english": "Idem u centar autobusom.",
+        "highlight": "in centro"
+      },
+      {
+        "italian": "La farmacia è vicina alla stazione.",
+        "english": "Ljekarna je blizu kolodvora.",
         "highlight": "vicina alla stazione"
       },
       {
-        "italian": "Vado in centro con la metropolitana.",
-        "english": "I am going downtown by subway.",
-        "highlight": "Vado in centro"
-      },
-      {
-        "italian": "C'è una farmacia aperta vicino alla piazza?",
-        "english": "Is there an open pharmacy near the square?",
-        "highlight": "C'è una farmacia"
+        "italian": "Dov'è la fermata del tram?",
+        "english": "Gdje je tramvajska stanica?",
+        "highlight": "fermata del tram"
       }
     ]
   },
   "vocabulary": [
     {
+      "lemma": "la stazione",
+      "italian": "la stazione",
+      "english": "railway station",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Koristi se za željeznički kolodvor. Množina je 'le stazioni'.",
+      "exampleItalian": "La stazione centrale è molto grande.",
+      "exampleEnglish": "Glavni kolodvor je vrlo velik."
+    },
+    {
       "lemma": "la fermata",
-      "italian": "la fermata dell'autobus",
-      "english": "bus stop",
+      "italian": "la fermata",
+      "english": "bus/tram stop",
       "partOfSpeech": "feminine noun",
-      "usageNote": "Used for buses and trams; for trains, use 'la stazione'.",
-      "exampleItalian": "La fermata dell'autobus è davanti al museo.",
-      "exampleEnglish": "The bus stop is in front of the museum."
-    },
-    {
-      "lemma": "la metropolitana",
-      "italian": "la metropolitana",
-      "english": "subway / underground",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Often abbreviated colloquially as 'la metro'.",
-      "exampleItalian": "Prendo la metropolitana per andare in centro.",
-      "exampleEnglish": "I take the subway to go downtown."
-    },
-    {
-      "lemma": "la farmacia",
-      "italian": "la farmacia",
-      "english": "pharmacy",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Identified in Italy by a glowing green cross sign.",
-      "exampleItalian": "C'è una farmacia aperta in questa via?",
-      "exampleEnglish": "Is there an open pharmacy on this street?"
-    },
-    {
-      "lemma": "la piazza",
-      "italian": "la piazza",
-      "english": "public square / plaza",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "The social heart of Italian towns and cities.",
-      "exampleItalian": "Ci vediamo in piazza Duomo stasera.",
-      "exampleEnglish": "Let's meet in the cathedral square tonight."
-    },
-    {
-      "lemma": "la banca",
-      "italian": "la banca",
-      "english": "bank",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Standard banking hours in Italy are typically mornings only.",
-      "exampleItalian": "La banca è chiusa il sabato.",
-      "exampleEnglish": "The bank is closed on Saturdays."
+      "usageNote": "Označava stajalište za gradski prijevoz (autobus, tramvaj).",
+      "exampleItalian": "La fermata del bus è davanti al bar.",
+      "exampleEnglish": "Autobusna stanica je ispred kafića."
     },
     {
       "lemma": "il biglietto",
       "italian": "il biglietto",
       "english": "ticket",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Must be validated (obliterato) upon boarding public transit.",
-      "exampleItalian": "Dove posso comprare un biglietto per l'autobus?",
-      "exampleEnglish": "Where can I buy a bus ticket?"
+      "usageNote": "Obavezno kupiti prije ulaska u tramvaj ili autobus.",
+      "exampleItalian": "Dove posso comprare il biglietto?",
+      "exampleEnglish": "Gdje mogu kupiti kartu?"
+    },
+    {
+      "lemma": "il centro",
+      "italian": "il centro",
+      "english": "city centre",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Često se koristi u frazi 'in centro' (u centru).",
+      "exampleItalian": "Andiamo a piedi in centro.",
+      "exampleEnglish": "Idemo pješice u centar."
+    },
+    {
+      "lemma": "la banca",
+      "italian": "la banca",
+      "english": "bank",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Standardna poslovna banka.",
+      "exampleItalian": "La banca è aperta la mattina.",
+      "exampleEnglish": "Banka je otvorena ujutro."
+    },
+    {
+      "lemma": "la farmacia",
+      "italian": "la farmacia",
+      "english": "pharmacy",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Ljekarna se obično prepoznaje po zelenom ili crvenom križu.",
+      "exampleItalian": "C'è una farmacia qui vicino?",
+      "exampleEnglish": "Ima li ljekarna ovdje blizu?"
     },
     {
       "lemma": "vicino",
-      "italian": "vicino a",
-      "english": "near / close to",
+      "italian": "vicino",
+      "english": "nearby / close",
+      "partOfSpeech": "adverb / preposition",
+      "usageNote": "Kao prijedlog uvijek traži 'a' (vicino a).",
+      "exampleItalian": "Abito vicino al mare.",
+      "exampleEnglish": "Živim blizu mora."
+    },
+    {
+      "lemma": "davanti",
+      "italian": "davanti",
+      "english": "in front of",
       "partOfSpeech": "prepositional phrase",
-      "usageNote": "Requires contraction with definite articles (e.g., vicino al, vicino alla).",
-      "exampleItalian": "Il mio albergo è vicino alla stazione.",
-      "exampleEnglish": "My hotel is near the station."
+      "usageNote": "Kombinira se s prijedlogom 'a' -> 'davanti a'.",
+      "exampleItalian": "Ci vediamo davanti al cinema.",
+      "exampleEnglish": "Vidimo se ispred kina."
     }
   ],
   "dialogue": {
-    "setting": "Marco asks a friendly local for directions to the nearest pharmacy and subway stop.",
+    "setting": "Marko pita prolaznicu za smjer do željezničkog kolodvora i obližnje ljekarne u centru grada.",
     "register": "neutral",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Scusi, c'è una farmacia vicino a questa piazza?",
-        "english": "Excuse me, is there a pharmacy near this square?",
-        "note": "Using 'Scusi' for polite, formal address with strangers.",
+        "speaker": "Marko",
+        "italian": "Scusi, signora, dov'è la stazione centrale?",
+        "english": "Oprostite, gospođo, gdje je glavni kolodvor?",
+        "note": "Korištenje formalnog oblika 'Scusi' i 'signora' za obraćanje nepoznatoj osobi.",
         "keyTokens": [
           {
-            "surface": "farmacia",
-            "lemma": "la farmacia",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "pharmacy",
-            "grammarNote": "Singular feminine noun taking 'una'."
+            "surface": "Scusi",
+            "lemma": "scusare",
+            "partOfSpeech": "verb (imperative formal)",
+            "contextualMeaning": "excuse me",
+            "grammarNote": "Imperativ glagola scusare u formalnom obliku (Lei)."
           },
           {
-            "surface": "vicino a",
-            "lemma": "vicino",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "near to",
-            "grammarNote": "Always followed by 'a'."
+            "surface": "stazione",
+            "lemma": "stazione",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "station",
+            "grammarNote": "Ženski rod, u množini glasi le stazioni."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Sì, ce n'è una proprio davanti alla banca.",
-        "english": "Yes, there is one right in front of the bank.",
-        "note": "Use 'ce n'è' when specifying 'there is of it' (quantity/item).",
+        "speaker": "Signora",
+        "italian": "La stazione è lontana a piedi, deve prendere il tram.",
+        "english": "Kolodvor je daleko pješice, morate uzeti tramvaj.",
+        "note": "Izraz 'a piedi' znači pješice.",
         "keyTokens": [
           {
-            "surface": "davanti alla",
-            "lemma": "davanti a",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "in front of the",
-            "grammarNote": "Combination of 'davanti a' and 'alla' (a + la)."
+            "surface": "lontana",
+            "lemma": "lontano",
+            "partOfSpeech": "adjective",
+            "contextualMeaning": "far",
+            "grammarNote": "Pridjev se slaže u rodu i broju s imenicom 'stazione'."
           },
           {
-            "surface": "banca",
-            "lemma": "la banca",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "bank",
-            "grammarNote": "Feminine noun with definite article la."
+            "surface": "tram",
+            "lemma": "tram",
+            "partOfSpeech": "masculine noun",
+            "contextualMeaning": "tram",
+            "grammarNote": "Strana riječ u talijanskom, ne mijenja se u množini (i tram)."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Ottimo. E invece la fermata della metropolitana?",
-        "english": "Great. And what about the subway stop?",
-        "note": "'Invece' is a great connector meaning 'instead' or 'as for'.",
+        "speaker": "Marko",
+        "italian": "Capisco. C'è una fermata qui vicino?",
+        "english": "Razumijem. Ima li ovdje blizu stanica?",
+        "note": "Egzistencijalna struktura 'c'è' za jedninu.",
         "keyTokens": [
           {
             "surface": "fermata",
-            "lemma": "la fermata",
+            "lemma": "fermata",
             "partOfSpeech": "feminine noun",
             "contextualMeaning": "stop",
-            "grammarNote": "Derived from the verb fermare."
+            "grammarNote": "Dolazi od glagola fermare (zaustaviti)."
           },
           {
-            "surface": "metropolitana",
-            "lemma": "la metropolitana",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "subway",
-            "grammarNote": "Often shortened to metro in daily speech."
+            "surface": "vicino",
+            "lemma": "vicino",
+            "partOfSpeech": "adverb",
+            "contextualMeaning": "nearby",
+            "grammarNote": "Prilog za mjesto koji označava blizinu."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Quella è più lontana, tra il museo e il parco.",
-        "english": "That one is further away, between the museum and the park.",
-        "note": "Notice the use of 'tra' for intermediate position.",
+        "speaker": "Signora",
+        "italian": "Sì, la fermata è proprio davanti alla banca.",
+        "english": "Da, stanica je upravo ispred banke.",
+        "note": "Kombinacija prijedloga 'davanti' i člana 'alla'.",
         "keyTokens": [
           {
-            "surface": "tra",
-            "lemma": "tra",
-            "partOfSpeech": "preposition",
-            "contextualMeaning": "between",
-            "grammarNote": "Synonymous with 'fra'."
+            "surface": "davanti",
+            "lemma": "davanti",
+            "partOfSpeech": "prepositional phrase",
+            "contextualMeaning": "in front of",
+            "grammarNote": "Uvijek zahtijeva prijedlog 'a' (davanti a)."
           },
           {
-            "surface": "museo",
-            "lemma": "il museo",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "museum",
-            "grammarNote": "Masculine noun taking 'il'."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Perfetto, vado prima in farmacia e poi prendo la metro.",
-        "english": "Perfect, I'll go to the pharmacy first and then take the subway.",
-        "note": "Using present tense 'vado' for immediate future intentions.",
-        "keyTokens": [
-          {
-            "surface": "vado",
-            "lemma": "andare",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I go",
-            "grammarNote": "Irregular present indicative of andare."
-          },
-          {
-            "surface": "metro",
-            "lemma": "la metropolitana",
+            "surface": "banca",
+            "lemma": "banca",
             "partOfSpeech": "feminine noun",
-            "contextualMeaning": "subway",
-            "grammarNote": "Shortened colloquial form."
+            "contextualMeaning": "bank",
+            "grammarNote": "Ženski rod, množina le banche."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Buona giornata! Ricordati di comprare il biglietto.",
-        "english": "Have a nice day! Remember to buy a ticket.",
-        "note": "Friendly closing with an imperative reminder.",
+        "speaker": "Marko",
+        "italian": "Ottimo! Devo anche comprare un biglietto.",
+        "english": "Odlično! Moram kupiti i kartu.",
+        "note": "Modalni glagol dovere u prvom licu jednine.",
         "keyTokens": [
           {
             "surface": "biglietto",
-            "lemma": "il biglietto",
+            "lemma": "biglietto",
             "partOfSpeech": "masculine noun",
             "contextualMeaning": "ticket",
-            "grammarNote": "Essential travel vocabulary."
+            "grammarNote": "Muški rod, množina i biglietti."
+          }
+        ]
+      },
+      {
+        "speaker": "Signora",
+        "italian": "C'è un'edicola vicino alla fermata dove può comprarlo.",
+        "english": "Ima kiosk blizu stanice gdje ga možete kupiti.",
+        "note": "Edicola je kiosk s novinama i kartama za prijevoz.",
+        "keyTokens": [
+          {
+            "surface": "edicola",
+            "lemma": "edicola",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "newsstand",
+            "grammarNote": "Mjesto gdje se u Italiji kupuju karte i novine."
           }
         ]
       }
@@ -261,55 +263,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "La banca è aperta e si trova ___ alla piazza principale.",
-      "answer": "vicino",
+      "sentenceWithBlank": "La fermata dell'autobus è ___ alla banca.",
+      "answer": "vicina",
       "distractors": [
-        "sopra",
-        "durante",
-        "senza"
+        "lontana",
+        "dentro",
+        "sopra"
       ],
-      "englishTranslation": "The bank is open and is located near the main square.",
+      "englishTranslation": "Autobusna stanica je blizu banke.",
       "grammarTag": "place_prepositions",
-      "explanationEnglish": "The prepositional phrase 'vicino a' is used to express proximity to a place."
+      "explanationEnglish": "Uz izraz 'vicino a' koristimo oblik pridjeva koji se slaže s imenicom fermata (vicina)."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Devo comprare un ___ per prendere la metropolitana.",
+      "sentenceWithBlank": "Dove posso comprare un ___ per il tram?",
       "answer": "biglietto",
       "distractors": [
-        "tavolo",
-        "giornale",
-        "frigorifero"
+        "treno",
+        "centro",
+        "banca"
       ],
-      "englishTranslation": "I need to buy a ticket to take the subway.",
-      "grammarTag": "city_vocabulary",
-      "explanationEnglish": "'Biglietto' is the correct Italian word for a transit ticket."
+      "englishTranslation": "Gdje mogu kupiti kartu za tramvaj?",
+      "grammarTag": "andare_venire_fare",
+      "explanationEnglish": "Za vožnju javnim prijevozom kupuje se biglietto (karta)."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "La farmacia è situata proprio ___ al museo civico.",
-      "answer": "davanti",
+      "sentenceWithBlank": "___ una farmacia aperta in questo quartiere?",
+      "answer": "C'è",
       "distractors": [
-        "contro",
-        "dietro",
-        "entro"
+        "Ci sono",
+        "Ecco",
+        "Sono"
       ],
-      "englishTranslation": "The pharmacy is located right in front of the civic museum.",
-      "grammarTag": "place_prepositions",
-      "explanationEnglish": "'Davanti al' means 'in front of the' for masculine singular nouns."
+      "englishTranslation": "Postoji li otvorena ljekarna u ovom kvartu?",
+      "grammarTag": "ce_ci_sono",
+      "explanationEnglish": "Za jedninu (una farmacia) koristimo oblik 'C'è'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Il nuovo ristorante italiano è ___ il cinema e la banca.",
-      "answer": "tra",
+      "sentenceWithBlank": "La macchina è parcheggiata ___ al ristorante.",
+      "answer": "davanti",
       "distractors": [
-        "su",
-        "per",
+        "in",
+        "a",
         "da"
       ],
-      "englishTranslation": "The new Italian restaurant is between the cinema and the bank.",
+      "englishTranslation": "Auto je parkiran ispred restorana.",
       "grammarTag": "place_prepositions",
-      "explanationEnglish": "'Tra' (or 'fra') is used to indicate a position between two points."
+      "explanationEnglish": "Fiksna struktura za 'ispred nečega' je 'davanti a'."
     }
   ],
   "verbDrills": [
@@ -318,106 +320,114 @@
       "infinitive": "andare",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ in centro con la metropolitana.",
+      "contextSentenceWithBlank": "Domani ___ in centro con i miei amici.",
       "conjugatedAnswer": "vado",
       "distractors": [
-        "vieni",
-        "andiamo",
-        "vanno"
+        "vai",
+        "va",
+        "andiamo"
       ],
-      "englishTranslation": "I am going downtown by subway.",
-      "explanationEnglish": "The first-person singular present of 'andare' is irregular: 'vado'."
+      "englishTranslation": "Sutra idem u centar sa svojim prijateljima.",
+      "explanationEnglish": "Nepravilni glagol andare u 1. licu jednine (io) glasi 'vado'."
     },
     {
       "id": "verb-2",
       "infinitive": "venire",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ con me alla fermata dell'autobus?",
+      "contextSentenceWithBlank": "Da dove ___ tu?",
       "conjugatedAnswer": "vieni",
       "distractors": [
         "vado",
-        "venite",
-        "viene"
+        "viene",
+        "veniamo"
       ],
-      "englishTranslation": "Are you coming with me to the bus stop?",
-      "explanationEnglish": "The second-person singular present of 'venire' is 'vieni'."
+      "englishTranslation": "Odakle ti dolaziš?",
+      "explanationEnglish": "Nepravilni glagol venire u 2. licu jednine (tu) glasi 'vieni'."
     },
     {
       "id": "verb-3",
       "infinitive": "fare",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ una passeggiata in piazza.",
+      "contextSentenceWithBlank": "Noi ___ una passeggiata in centro.",
       "conjugatedAnswer": "facciamo",
       "distractors": [
         "fate",
         "fanno",
         "faccio"
       ],
-      "englishTranslation": "We are taking a walk in the square.",
-      "explanationEnglish": "The first-person plural present of 'fare' is 'facciamo'."
+      "englishTranslation": "Mi idemo u šetnju u centar.",
+      "explanationEnglish": "Glagol fare u 1. licu množine (noi) glasi 'facciamo'."
     },
     {
       "id": "verb-4",
       "infinitive": "andare",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "Loro ___ spesso in banca la mattina.",
-      "conjugatedAnswer": "vanno",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Signora, come ___ alla stazione?",
+      "conjugatedAnswer": "va",
       "distractors": [
         "vado",
-        "andiamo",
-        "andate"
+        "vieni",
+        "vanno"
       ],
-      "englishTranslation": "They often go to the bank in the morning.",
-      "explanationEnglish": "The third-person plural present of 'andare' is 'vanno'."
+      "englishTranslation": "Gospođo, kako idete do kolodvora?",
+      "explanationEnglish": "Za formalno obraćanje (Lei) glagol andare ima oblik 'va'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Excuse me, is there a pharmacy near the station?",
+      "englishCue": "Gdje je glavna željeznička stanica?",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Scusi, c'è una farmacia vicino alla stazione?",
+      "targetItalian": "Dov'è la stazione centrale?",
       "acceptableVariants": [
-        "Scusi, esiste una farmacia vicino alla stazione?",
-        "Mi scusi, c'è una farmacia vicina alla stazione?"
+        "Dove si trova la stazione centrale?"
       ],
-      "keyGrammarPoint": "Use of 'c'è' for existence and 'vicino alla' with contracted preposition."
+      "keyGrammarPoint": "Upotreba upitne riječi Dov'è i naziva za kolodvor."
     },
     {
       "id": "recall-2",
-      "englishCue": "I am going to the subway stop by bus.",
+      "englishCue": "Autobusna stanica je ispred banke.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Vado alla fermata della metropolitana in autobus.",
+      "targetItalian": "La fermata dell'autobus è davanti alla banca.",
       "acceptableVariants": [
-        "Vado alla fermata della metro in autobus",
-        "Vado alla fermata con l'autobus"
+        "La fermata è davanti alla banca."
       ],
-      "keyGrammarPoint": "Irregular verb 'vado' combined with prepositional destination 'alla'."
+      "keyGrammarPoint": "Korištenje prijedloga mjesta davanti a + definirani član."
     },
     {
       "id": "recall-3",
-      "englishCue": "The bank is in front of the public square.",
+      "englishCue": "Moram kupiti kartu za tramvaj.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "La banca è davanti alla piazza.",
+      "targetItalian": "Devo comprare un biglietto per il tram.",
       "acceptableVariants": [
-        "La banca si trova davanti alla piazza"
+        "Ho bisogno di comprare un biglietto per il tram."
       ],
-      "keyGrammarPoint": "Using spatial preposition 'davanti alla' with feminine nouns."
+      "keyGrammarPoint": "Modalni glagol dovere + infinitiv + imenica biglietto."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Ima li ovdje blizu ljekarna?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "C'è una farmacia qui vicino?",
+      "acceptableVariants": [
+        "Esiste una farmacia qui vicino?"
+      ],
+      "keyGrammarPoint": "Egzistencijalna fraza C'è + neodređeni član + vicino."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short paragraph describing your neighborhood in Italian. Mention where the bank, the pharmacy, the bus stop, and the main square are located relative to each other.",
+    "prompt": "Napišite kratak opis (3-4 rečenice) na talijanskom jeziku o tome kako dolazite do centra grada. Koristite izraze za prijevoz, lokacije (poput banke ili kolodvora) i prijedloge mjesta (vicino, davanti).",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "c'è / ci sono",
-      "vicino a / davanti a",
-      "andare / venire / fare",
-      "city vocabulary nouns"
+      "vado in centro",
+      "la fermata del tram",
+      "vicino alla stazione",
+      "c'è un'edicola"
     ],
-    "modelResponseItalian": "Nel mio quartiere c'è una bella piazza centrale. La banca è proprio davanti alla piazza e vicino c'è una farmacia aperta. Per andare in centro, prendo la metropolitana alla fermata vicino al parco.",
-    "modelResponseEnglish": "In my neighborhood there is a lovely central square. The bank is right in front of the square and nearby there is an open pharmacy. To go downtown, I take the subway at the stop near the park."
+    "modelResponseItalian": "Ogni mattina vado in centro con il tram. La fermata è vicina a casa mia, proprio davanti alla banca. Alla stazione centrale prendo il treno per andare al lavoro. C'è anche un'edicola dove compro sempre il biglietto.",
+    "modelResponseEnglish": "Svako jutro idem u centar tramvajem. Stanica je blizu moje kuće, upravo ispred banke. Na glavnoj stanici hvatam vlak za posel. Tu je i kiosk gdje uvijek kupujem kartu."
   }
 }

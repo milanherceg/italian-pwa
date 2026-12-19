@@ -4,67 +4,67 @@
     "moduleId": "A1.03",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Booking an Appointment and Asking for Time",
-    "objective": "Practice real-world spoken interactions for scheduling, asking the time, and using natural Italian conversational fillers and pragmatic markers.",
+    "title": "Razgovor: Dogovaranje sastanka i izmjena vremena",
+    "objective": "Ovladati osnovnim frazama za dogovaranje vremena sastanka, korištenje prijedloga za sat (alle) i dane (di/a), te prirodnim talijanskim konverzacijskim uzorcima i poštapalicama.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "numbers",
       "telling_time",
       "prepositions_a_in_di"
     ],
-    "register": "neutral"
+    "register": "informal"
   },
   "grammarNote": {
-    "headline": "Conversational Pragmatics and Spoken Turn-Taking",
-    "conciseRule": "When speaking Italian in daily life, conversations rely heavily on polite introductory markers, softeners like 'allora' or 'sì, certo', and precise time prepositions. Using exact structures rather than literal English translations makes your Italian sound significantly more natural.",
-    "patternFormula": "Filler / Softener + Core Request (e.g., 'Scusi, a che ora...') + Polite Closing ('Grazie!').",
+    "headline": "Pragmatika dogovaranja vremena i prirodne poštapalice",
+    "conciseRule": "U svakodnevnom talijanskom razgovoru vrijeme se izražava uz ženski određeni član (sono le tre, è l'una), dok se za točan sat u kojem se nešto odvja koristi prijedlog alle (alle due). Za dane u tjednu često rabimo prijedlog di (di lunedì) ili a (a volte, il lunedì), a govornici s hrvatskoga govornog područja moraju paziti da ne prevode doslovno prijedloge za vrijeme jer se talijanski sustav oslanja na fiksne kolokacije.",
+    "patternFormula": "Sono le [sat] / È l'una + alle [sat] + di [dan] / in [mjesec]",
     "patternTable": [
       {
-        "cue": "Getting attention politely",
-        "form": "Scusi / Mi scusi",
-        "example": "Scusi, a che ora apre il negozio?"
+        "cue": "Točno vrijeme (1 sat)",
+        "form": "È l'una.",
+        "example": "È l'una e un quarto."
       },
       {
-        "cue": "Conversational pause / filler",
-        "form": "Allora / Dunque",
-        "example": "Allora, ci vediamo alle dieci."
+        "cue": "Točno vrijeme (više sati)",
+        "form": "Sono le [broj].",
+        "example": "Sono le otto."
       },
       {
-        "cue": "Affirming with enthusiasm",
-        "form": "Sì, certo / Perfetto",
-        "example": "Perfetto, a domani!"
+        "cue": "U koliko sati (radnja)",
+        "form": "Alle + [vrijeme]",
+        "example": "Ci vediamo alle dieci."
       },
       {
-        "cue": "Expressing time of an event",
-        "form": "Alle + [ora]",
-        "example": "Ci incontriamo alle tre e mezza."
+        "cue": "Uobičajeni dan u tjednu",
+        "form": "Il / Di + [dan]",
+        "example": "Il martedì lavoro sempre."
       },
       {
-        "cue": "Expressing months or years",
-        "form": "A + [mese] / In + [anno]",
-        "example": "Arrivo a marzo in Italia."
+        "cue": "Konverzacijska poštapalica",
+        "form": "Allora / Ascolta / Senti",
+        "example": "Allora, ci vediamo domani?"
       }
     ],
     "commonTraps": [
-      "Translating 'at what time' literally as 'a che tempo' instead of the correct Italian expression 'a che ora'.",
-      "Omitting the mandatory feminine article 'le' when stating hours past one o'clock (e.g., saying 'sono tre' instead of 'sono le tre').",
-      "Forgetting to use 'alle' for exact clock times, confusing it with 'a' used for cities."
+      "Doslovno prevođenje hrvatskog prijedloga 'u' kao 'in' ispred satova (umjesto pogrešnog 'in due', uvijek se kaže 'alle due').",
+      "Korištenje muškog roda za sate umjesto ženskog (talijanski zahtijeva ženski rod 'le ore', pa imamo 'le tre' ili 'le otto').",
+      "Izostavljanje člana ispred sati kada je to obavezno ('sono le cinque' umjesto 'sono cinque')."
     ],
     "examples": [
       {
-        "italian": "Scusi, a che ora apre l'ufficio domani?",
-        "english": "Excuse me, what time does the office open tomorrow?",
-        "highlight": "a che ora"
+        "italian": "Scusa, che ore sono?",
+        "english": "Oprosti, koliko je sati?",
+        "highlight": "che ore sono"
       },
       {
-        "italian": "Allora, ci vediamo martedì alle quattro.",
-        "english": "So, we'll see each other Tuesday at four.",
+        "italian": "Ci vediamo mercoledì alle quattro.",
+        "english": "Vidimo se u srijedu u četiri.",
+        "highlight": "alle quattro"
+      },
+      {
+        "italian": "Allora, va bene per domani?",
+        "english": "Dakle, odgovara li za sutra?",
         "highlight": "Allora"
-      },
-      {
-        "italian": "Perfetto, grazie mille per l'aiuto.",
-        "english": "Perfect, thank you very much for the help.",
-        "highlight": "Perfetto"
       }
     ]
   },
@@ -72,186 +72,179 @@
     {
       "lemma": "allora",
       "italian": "allora",
-      "english": "so / well (conversation filler)",
-      "partOfSpeech": "adverb",
-      "usageNote": "Extremely common at the beginning of sentences to transition topics or start a reply.",
-      "exampleItalian": "Allora, andiamo?",
-      "exampleEnglish": "So, shall we go?"
-    },
-    {
-      "lemma": "scusi",
-      "italian": "scusi",
-      "english": "excuse me (formal)",
-      "partOfSpeech": "verb",
-      "usageNote": "Used to get the attention of strangers, service staff, or in formal settings.",
-      "exampleItalian": "Scusi, che ore sono?",
-      "exampleEnglish": "Excuse me, what time is it?"
-    },
-    {
-      "lemma": "perfetto",
-      "italian": "perfetto",
-      "english": "perfect",
-      "partOfSpeech": "adjective",
-      "usageNote": "Used frequently to confirm plans or agree on a time.",
-      "exampleItalian": "Perfetto, a lunedì!",
-      "exampleEnglish": "Perfect, see you Monday!"
+      "english": "dakle, onda",
+      "partOfSpeech": "prilog / veznik",
+      "usageNote": "Izuzetno česta početna poštapalica u talijanskom razgovoru za prelazak na novu temu ili potvrdu dogovora.",
+      "exampleItalian": "Allora, a che ora ci vediamo?",
+      "exampleEnglish": "Dakle, u koliko se sati nalazimo?"
     },
     {
       "lemma": "appuntamento",
       "italian": "l'appuntamento",
-      "english": "appointment",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Takes the preposition 'per' or 'con' depending on context.",
-      "exampleItalian": "Ho un appuntamento alle dieci.",
-      "exampleEnglish": "I have an appointment at ten."
+      "english": "sastanak, termin",
+      "partOfSpeech": "muški imenica",
+      "usageNote": "Koristi se za poslovne, liječničke ili privatne susrete. Množina je gli appuntamenti.",
+      "exampleItalian": "Ho un appuntamento importante.",
+      "exampleEnglish": "Imam važan sastanak."
     },
     {
-      "lemma": "orario",
-      "italian": "l'orario",
-      "english": "schedule / timetable / hours",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Refers to opening hours of businesses or transport schedules.",
-      "exampleItalian": "Qual è l'orario di apertura?",
-      "exampleEnglish": "What are the opening hours?"
+      "lemma": "libero",
+      "italian": "libero",
+      "english": "slobodan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Označava slobodno vrijeme ili slobodno mjesto. Ženski rod je libera.",
+      "exampleItalian": "Sei libero giovedì sera?",
+      "exampleEnglish": "Jesi li slobodan u četvrtak navečer?"
+    },
+    {
+      "lemma": "perfetto",
+      "italian": "perfetto",
+      "english": "savršeno, može",
+      "partOfSpeech": "uzvik / pridjev",
+      "usageNote": "Koristi se kao brza potvrda dogovora ili slaganja s nečijom idejom.",
+      "exampleItalian": "Perfetto, a presto!",
+      "exampleEnglish": "Savršeno, vidimo se uskoro!"
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "kašnjenje",
+      "partOfSpeech": "muški imenica",
+      "usageNote": "U frazi 'essere in ritardo' znači kasniti.",
+      "exampleItalian": "Scusa, sono in ritardo di dieci minuti.",
+      "exampleEnglish": "Oprosti, kasnim deset minuta."
     },
     {
       "lemma": "domani",
       "italian": "domani",
-      "english": "tomorrow",
-      "partOfSpeech": "adverb",
-      "usageNote": "Often paired with expressions like 'a domani' (see you tomorrow).",
-      "exampleItalian": "Ci vediamo domani.",
-      "exampleEnglish": "We'll see each other tomorrow."
+      "english": "sutra",
+      "partOfSpeech": "prilog",
+      "usageNote": "Ne zahtijeva prijedlog ispred sebe kada označava dan koji dolazi.",
+      "exampleItalian": "Ci vediamo domani mattina.",
+      "exampleEnglish": "Vidimo se sutra ujutro."
     }
   ],
   "dialogue": {
-    "setting": "Marco enters a local dental clinic to schedule an appointment with the receptionist, Giulia.",
-    "register": "neutral",
+    "setting": "Marco i Sara razgovaraju na ulici i pokušavaju uskladiti raspored za kavu i kratki poslovni dogovor.",
+    "register": "informal",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Buongiorno! Scusi, vorrei prendere un appuntamento.",
-        "english": "Good morning! Excuse me, I would like to book an appointment.",
-        "note": "Using 'vorrei' (I would like) is a polite way to make a request in Italian.",
+        "italian": "Ciao Sara! Senti, hai un attimo per un caffè?",
+        "english": "Bok Sara! Slušaj, imaš li trenutak za kavu?",
+        "note": "Upotreba glagola sentire u imperativu ('senti') kao uvodna poštapalica.",
         "keyTokens": [
           {
-            "surface": "Scusi",
-            "lemma": "scusare",
-            "partOfSpeech": "verb (formal imperative)",
-            "contextualMeaning": "excuse me",
-            "grammarNote": "Formal imperative form of scusare used with strangers."
-          },
-          {
-            "surface": "appuntamento",
-            "lemma": "appuntamento",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "appointment",
-            "grammarNote": "Direct object of the verb prendere."
+            "surface": "Senti",
+            "lemma": "sentire",
+            "partOfSpeech": "glagol (2. l. jd. imperativ)",
+            "contextualMeaning": "slušaj",
+            "grammarNote": "Čest govorni uvod za privlačenje sugovornikove pažnje."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Buongiorno. Certo, con piacere. Quando preferisce?",
-        "english": "Good morning. Certainly, with pleasure. When do you prefer?",
-        "note": "Certo is a friendly, affirmative response.",
+        "speaker": "Sara",
+        "italian": "Ciao Marco! Volentieri, ma purtroppo adesso sono un po' di fretta.",
+        "english": "Bok Marco! Vrlo rado, ali nažalost sada sam malo u žurbi.",
+        "note": "Izraz 'essere di fretta' znači žuriti se.",
         "keyTokens": [
           {
-            "surface": "Certo",
-            "lemma": "certo",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "certainly",
-            "grammarNote": "Standard affirmative conversational filler."
+            "surface": "Volentieri",
+            "lemma": "volentieri",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "vrlo rado",
+            "grammarNote": "Standardan pozitivan odgovor na poziv."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Allora, per me va bene giovedì mattina.",
-        "english": "Well, Thursday morning works for me.",
-        "note": "'Va bene' is the universal Italian phrase for 'that's fine / works for me'.",
+        "italian": "Capisco. Allora, quando sei libera questa settimana?",
+        "english": "Razumijem. Dakle, kada si slobodna ovaj tjedan?",
+        "note": "Upotreba riječi 'allora' za prelazak na rješenje problema.",
         "keyTokens": [
           {
             "surface": "Allora",
             "lemma": "allora",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "well / so",
-            "grammarNote": "Used here as a soft conversational opener."
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "dakle",
+            "grammarNote": "Povezuje prijašnju izjavu s novim pitanjem."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Vediamo... Giovedì abbiamo libero alle dieci e mezza.",
-        "english": "Let's see... Thursday we are free at ten thirty.",
-        "note": "Notice 'alle dieci e mezza' combining the preposition 'a' and article 'le'.",
+        "speaker": "Sara",
+        "italian": "Giovedì sono libera tutto il pomeriggio. Che ne dici?",
+        "english": "U četvrtak sam slobodna cijelo popodne. Što kažeš?",
+        "note": "Frazem 'Che ne dici?' koristi se za traženje mišljenja.",
         "keyTokens": [
           {
-            "surface": "libero",
-            "lemma": "libero",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "free / available",
-            "grammarNote": "Predicate adjective agreeing with the clinic availability."
+            "surface": "pomeriggio",
+            "lemma": "pomeriggio",
+            "partOfSpeech": "muški imenica",
+            "contextualMeaning": "popodne",
+            "grammarNote": "Dio dana koji počinje nakon ručka."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Perfetto! Alle dieci e mezza è ideale per me.",
-        "english": "Perfect! At ten thirty is ideal for me.",
-        "note": "Reiterating the time for confirmation.",
+        "italian": "Giovedì va benissimo. Ci vediamo alle cinque del pomeriggio?",
+        "english": "Četvrtak odgovara odlično. Nalazimo se u pet popodne?",
+        "note": "Upotreba prijedloga 'alle' za točan sat.",
+        "keyTokens": [
+          {
+            "surface": "alle cinque",
+            "lemma": "cinque",
+            "partOfSpeech": "izraz za vrijeme",
+            "contextualMeaning": "u pet sati",
+            "grammarNote": "Prijedlog a + članski spoj le daje alle ispred sati u ženskom rodu."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Perfetto! Ti va bene al bar della stazione?",
+        "english": "Savršeno! Odgovara li ti u kafiću na kolodvoru?",
+        "note": "Frazem 'Ti va bene?' znači 'Odgovara li ti? / Paše li ti?'.",
         "keyTokens": [
           {
             "surface": "Perfetto",
             "lemma": "perfetto",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "perfect",
-            "grammarNote": "Exclamatory agreement marker."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Ottimo. Allora giovedì alle dieci e mezza. Ha bisogno di altro?",
-        "english": "Great. So Thursday at ten thirty. Do you need anything else?",
-        "note": "'Di altro' translates to 'else anything' in Italian structure.",
-        "keyTokens": [
-          {
-            "surface": "Ottimo",
-            "lemma": "ottimo",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "great / excellent",
-            "grammarNote": "Superlative adjective used enthusiastically."
+            "partOfSpeech": "pridjev / uzvik",
+            "contextualMeaning": "savršeno",
+            "grammarNote": "Izražava potpuno slaganje s prijedlogom."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "No, grazie mille. Arrivederci!",
-        "english": "No, thank you very much. Goodbye!",
-        "note": "Standard polite closing formula.",
+        "italian": "Benissimo. Allora a giovedì!",
+        "english": "Odlično. Onda se vidimo u četvrtak!",
+        "note": "Pozdrav s 'a + dan' znači vidimo se određenog dana.",
         "keyTokens": [
           {
-            "surface": "grazie mille",
-            "lemma": "grazie mille",
-            "partOfSpeech": "expression",
-            "contextualMeaning": "thanks a lot",
-            "grammarNote": "Common intensified gratitude expression."
+            "surface": "a giovedì",
+            "lemma": "giovedì",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "u četvrtak",
+            "grammarNote": "Skraćeni oblik za vidimo se u četvrtak."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Di nulla, buona giornata!",
-        "english": "You're welcome, have a good day!",
-        "note": "'Di nulla' is a standard polite reply to 'grazie'.",
+        "speaker": "Sara",
+        "italian": "D'accordo, a presto. Ciao!",
+        "english": "Dogovoreno, vidimo se uskoro. Bok!",
+        "note": "D'accordo je univerzalni izraz za slaganje.",
         "keyTokens": [
           {
-            "surface": "buona giornata",
-            "lemma": "buona giornata",
-            "partOfSpeech": "expression",
-            "contextualMeaning": "have a good day",
-            "grammarNote": "Used specifically for daytime farewells."
+            "surface": "D'accordo",
+            "lemma": "d'accordo",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "dogovoreno",
+            "grammarNote": "Doslovno 'u slaganju'."
           }
         ]
       }
@@ -260,161 +253,160 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___, a che ora parte il treno per Milano?",
-      "answer": "Scusi",
+      "sentenceWithBlank": "Scusa, che ore ___?",
+      "answer": "sono",
       "distractors": [
-        "Prego",
-        "Grazie",
-        "Buonanotte"
+        "è",
+        "fanno",
+        "hai"
       ],
-      "englishTranslation": "Excuse me, what time does the train for Milan leave?",
-      "grammarTag": "pragmatics",
-      "explanationEnglish": "'Scusi' is the correct polite formal expression to get someone's attention before asking a question."
+      "englishTranslation": "Oprosti, koliko je sati?",
+      "grammarTag": "telling_time",
+      "explanationEnglish": "Za sate veće od jedan (osim podneva i ponoći) koristimo množinu 'sono le'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "___, ci vediamo domani mattina alle nove.",
+      "sentenceWithBlank": "Ci vediamo ___ quattro del pomeriggio.",
+      "answer": "alle",
+      "distractors": [
+        "in",
+        "a",
+        "di"
+      ],
+      "englishTranslation": "Nalazimo se u četiri popodne.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "Točno vrijeme u koje se nešto događa zahtijeva prijedlog 'alle' (a + le)."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___, a che ora partiamo domani?",
       "answer": "Allora",
       "distractors": [
         "Perché",
         "Dove",
-        "Mentre"
+        "Molto"
       ],
-      "englishTranslation": "So, we'll see each other tomorrow morning at nine.",
-      "grammarTag": "conversational_fillers",
-      "explanationEnglish": "'Allora' is used as a conversational filler to summarize and conclude plans."
-    },
-    {
-      "id": "cloze-3",
-      "sentenceWithBlank": "L'appuntamento è fissato ___ martedì alle quindici.",
-      "answer": "per",
-      "distractors": [
-        "in",
-        "su",
-        "tra"
-      ],
-      "englishTranslation": "The appointment is scheduled for Tuesday at three PM.",
-      "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "'Per' is used to designate a scheduled time or appointment for a specific day."
+      "englishTranslation": "Dakle, u koliko sati krećemo sutra?",
+      "grammarTag": "numbers",
+      "explanationEnglish": "Riječ 'allora' koristi se na početku rečenice kao tipična konverzacijska poštapalica."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "— Ti va bene alle otto? — ___, a domani!",
-      "answer": "Perfetto",
+      "sentenceWithBlank": "Sei ___ giovedì sera?",
+      "answer": "libero",
       "distractors": [
-        "Dispiace",
-        "Forse",
-        "Mai"
+        "stanco",
+        "grande",
+        "tardivo"
       ],
-      "englishTranslation": "— Does eight o'clock work for you? — Perfect, see you tomorrow!",
-      "grammarTag": "pragmatics",
-      "explanationEnglish": "'Perfetto' is the natural enthusiastic response to confirm an agreed time."
+      "englishTranslation": "Jesi li slobodan u četvrtak navečer?",
+      "grammarTag": "numbers",
+      "explanationEnglish": "Pridjev 'libero' koristi se kada pitamo nekoga ima li vremena za susret."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
-      "infinitive": "aprire",
+      "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "lui / lei",
-      "contextSentenceWithBlank": "A che ora ___ la farmacia?",
-      "conjugatedAnswer": "apre",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ libero domani?",
+      "conjugatedAnswer": "sei",
       "distractors": [
-        "aprono",
-        "apriamo",
-        "apri"
+        "è",
+        "sono",
+        "siamo"
       ],
-      "englishTranslation": "What time does the pharmacy open?",
-      "explanationEnglish": "The subject 'la farmacia' is singular third-person (lei), taking the regular -ire verb ending 'apre'."
+      "englishTranslation": "Jesi li ti slobodan sutra?",
+      "explanationEnglish": "Glagol essere u 2. licu jednine glasi 'sei'."
     },
     {
       "id": "verb-2",
-      "infinitive": "volere",
+      "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Scusi, io ___ prenotare un tavolo per due.",
-      "conjugatedAnswer": "vorrei",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ un appuntamento alle dieci.",
+      "conjugatedAnswer": "abbiamo",
       "distractors": [
-        "voglio",
-        "vuole",
-        "vogliamo"
+        "avete",
+        "hanno",
+        "hai"
       ],
-      "englishTranslation": "Excuse me, I would like to book a table for two.",
-      "explanationEnglish": "'Vorrei' (conditional of volere) is the polite modal form used for requests in service interactions."
+      "englishTranslation": "Mi imamo sastanak u deset.",
+      "explanationEnglish": "Glagol avere u 1. licu množine glasi 'abbiamo'."
     },
     {
       "id": "verb-3",
-      "infinitive": "essere",
+      "infinitive": "vedersi",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "A che ora ___ disponibili domani?",
-      "conjugatedAnswer": "sono",
+      "person": "noi",
+      "contextSentenceWithBlank": "Ci ___ davanti al bar.",
+      "conjugatedAnswer": "vediamo",
       "distractors": [
-        "è",
-        "siamo",
-        "siete"
+        "vedono",
+        "vedite",
+        "vedo"
       ],
-      "englishTranslation": "What time are you all available tomorrow?",
-      "explanationEnglish": "The plural pronoun/implied subject requires the third-person plural form 'sono'."
+      "englishTranslation": "Nalazimo se ispred kafića.",
+      "explanationEnglish": "Povratni glagol vedersi u 1. licu množine ima oblik 'ci vediamo'."
     },
     {
       "id": "verb-4",
-      "infinitive": "incontrarsi",
+      "infinitive": "volere",
       "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "___ al bar centrale alle quattro.",
-      "conjugatedAnswer": "Ci incontriamo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io non ___ fare tardi.",
+      "conjugatedAnswer": "voglio",
       "distractors": [
-        "Mi incontro",
-        "Si incontrano",
-        "Vi incontrate"
+        "vuole",
+        "vogliamo",
+        "vuoi"
       ],
-      "englishTranslation": "We'll meet at the central cafe at four.",
-      "explanationEnglish": "The first-person plural reflexive verb requires 'ci' followed by 'incontriamo'."
+      "englishTranslation": "Ja ne želim zakasniti.",
+      "explanationEnglish": "Modalni glagol volere u 1. licu jednine glasi 'voglio'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Excuse me, what time is it?",
+      "englishCue": "Oprosti, koliko je sati?",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Scusi, che ore sono?",
+      "targetItalian": "Scusa, che ore sono?",
       "acceptableVariants": [
-        "Mi scusi, che ora è?"
+        "Mi scusi, che ore sono?"
       ],
-      "keyGrammarPoint": "Asking time politely using 'scusi' and 'che ore sono'."
+      "keyGrammarPoint": "Pitanje za vrijeme u neformalnom registru."
     },
     {
       "id": "recall-2",
-      "englishCue": "So, we'll see each other on Friday at ten.",
+      "englishCue": "Nalazimo se u utorak u tri sata.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Allora, ci vediamo venerdì alle dieci.",
+      "targetItalian": "Ci vediamo martedì alle tre.",
       "acceptableVariants": [
-        "Dunque, ci incontriamo venerdì alle dieci."
+        "Ci vediamo di martedì alle tre."
       ],
-      "keyGrammarPoint": "Using 'allora' filler, reflexive verb 'ci vediamo', and 'alle + time'."
+      "keyGrammarPoint": "Kombinacija dana u tjednu i točnog sata s prijedlogom alle."
     },
     {
       "id": "recall-3",
-      "englishCue": "Perfect, thank you and have a good day!",
+      "englishCue": "Dakle, odgovara li ti sutra?",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Perfetto, grazie e buona giornata!",
+      "targetItalian": "Allora, ti va bene domani?",
       "acceptableVariants": [
-        "Ottimo, grazie mille e buona giornata!"
+        "Quindi, ti va bene domani?"
       ],
-      "keyGrammarPoint": "Combining confirmation, gratitude, and daytime farewell."
+      "keyGrammarPoint": "Uporaba poštapalice allora i izraza ti va bene."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are calling a reception desk to arrange a meeting. Write 4-5 sentences in Italian greeting the receptionist, asking what time they are free tomorrow, confirming an appointment at 3:30 PM, and politely closing the conversation.",
-    "targetSentencesCount": 4,
+    "prompt": "Zamisli da dogovaraš susret s talijanskim kolegom. Napiši kratku poruku (3 do 4 rečenice) u kojoj pitaš za slobodno vrijeme u srijedu, predlažeš sastanak u pet popodne i potvrđuješ lokaciju.",
+    "targetSentencesCount": 3,
     "targetStructures": [
-      "Polite opening with 'Scusi' or 'Buongiorno'",
-      "Asking for time/availability using 'A che ora' or 'quando'",
-      "Specifying exact time with 'alle' (e.g., alle tre e mezza)",
-      "Polite closing with 'Grazie' and 'Buona giornata'"
+      "uporaba dana u tjednu",
+      "izražavanje točnog sata s 'alle'",
+      "konverzacijska formula za dogovor"
     ],
-    "modelResponseItalian": "Buongiorno! Scusi, vorrei prendere un appuntamento per domani. A che ora siete liberi? Per me va bene alle tre e mezza del pomeriggio. Perfetto, grazie mille e buona giornata!",
-    "modelResponseEnglish": "Good morning! Excuse me, I would like to book an appointment for tomorrow. What time are you free? Three thirty in the afternoon works for me. Perfect, thank you very much and have a good day!"
+    "modelResponseItalian": "Ciao! Senti, sei libero mercoledì pomeriggio? Che ne dici di un caffè alle cinque? Perfetto, ci vediamo al bar della stazione!",
+    "modelResponseEnglish": "Bok! Slušaj, jesi li slobodan u srijedu popodne? Što kažeš na kavu u pet? Savršeno, vidimo se u kafiću na kolodvoru!"
   }
 }

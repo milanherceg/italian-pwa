@@ -443,13 +443,27 @@ export async function updateStoryReadingProgress(
 export async function completeStoryAndIncrementWordsRead(params: {
   storyId: string;
   lastSentenceIndex: number;
-  quizScore: number;
+  quizScore?: number | null;
   wordCount: number;
-}): Promise<void> {
+  activeSeconds?: number;
+}): Promise<{ alreadyCompleted: boolean }> {
   const supabase = createClient();
   const userId = await requireAuthUserId(supabase);
   const now = new Date();
   const nowIso = now.toISOString();
+
+  const { data: existingProgress } = await supabase
+    .from("story_progress")
+    .select("status, quiz_score")
+    .eq("user_id", userId)
+    .eq("story_id", params.storyId)
+    .maybeSingle();
+
+  const alreadyCompleted = existingProgress?.status === "completed";
+  const nextQuizScore =
+    params.quizScore !== undefined && params.quizScore !== null
+      ? Math.round(params.quizScore)
+      : existingProgress?.quiz_score ?? null;
 
   const { error: progressError } = await supabase.from("story_progress").upsert(
     {
@@ -457,7 +471,7 @@ export async function completeStoryAndIncrementWordsRead(params: {
       story_id: params.storyId,
       status: "completed",
       last_sentence_index: Math.max(0, params.lastSentenceIndex),
-      quiz_score: Math.round(params.quizScore),
+      quiz_score: nextQuizScore,
       completed_at: nowIso,
       updated_at: nowIso,
     },
@@ -466,6 +480,10 @@ export async function completeStoryAndIncrementWordsRead(params: {
 
   if (progressError) {
     throw new Error(progressError.message);
+  }
+
+  if (alreadyCompleted) {
+    return { alreadyCompleted: true };
   }
 
   const today = getLocalDateString(now);
@@ -480,14 +498,17 @@ export async function completeStoryAndIncrementWordsRead(params: {
     throw new Error(fetchError.message);
   }
 
-  const estimatedReadMinutes = Math.max(1, Math.round(params.wordCount / 95));
+  const trackedMinutes =
+    typeof params.activeSeconds === "number" && params.activeSeconds > 0
+      ? Math.max(1, Math.min(60, Math.round(params.activeSeconds / 60)))
+      : Math.max(1, Math.round(params.wordCount / 95));
 
   const { error: dailyError } = await supabase.from("daily_activity").upsert(
     {
       user_id: userId,
       activity_date: today,
       minutes_studied:
-        (existingDaily?.minutes_studied ?? 0) + estimatedReadMinutes,
+        (existingDaily?.minutes_studied ?? 0) + trackedMinutes,
       lessons_completed: existingDaily?.lessons_completed ?? 0,
       reviews_completed: existingDaily?.reviews_completed ?? 0,
       words_read:
@@ -499,4 +520,6 @@ export async function completeStoryAndIncrementWordsRead(params: {
   if (dailyError) {
     throw new Error(dailyError.message);
   }
+
+  return { alreadyCompleted: false };
 }

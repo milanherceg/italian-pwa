@@ -4,8 +4,8 @@
     "moduleId": "A1.02",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Ordering Coffee and Pastries at the Bar",
-    "objective": "Master polite cafe ordering using 'vorrei', conversational fillers, and natural spoken turns al banco.",
+    "title": "Razgovor: Naručivanje kave i croissanta u talijanskom kafiću",
+    "objective": "Savladati uljudno naručivanje i svakodnevnu konverzaciju u talijanskom kafiću koristeći 'vorrei', odgovarajuće članove i izraze za snalaženje.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "articles",
@@ -13,231 +13,242 @@
       "vorrei",
       "polite_requests"
     ],
-    "register": "informal"
+    "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Pragmatic Ordering and Conversational Fillers at the Italian Bar",
-    "conciseRule": "In Italy, ordering at the bar requires specific polite formulas like 'vorrei' (I would like) rather than direct commands. Natural spoken exchanges rely on polite greetings, conversational fillers like 'allora' and 'sì, ecco', and specifying payment preference ('al banco' or 'al tavolo').",
-    "patternFormula": "Greeting + Polite Request (Vorrei + noun) + Specification + Payment Confirmation",
+    "headline": "Pragmatika u talijanskom kafiću i uljudne zamolbe",
+    "conciseRule": "U svakodnevnom razgovoru Talijani rijetko koriste stroga pravila u svom izvornom obliku već se služe ublaženim oblicima poput 'vorrei' (htio/htjela bih) umjesto izravnog 'voglio'. Kao govornici hrvatskog jezika, pazite da ne prevodite doslovno glagole želje bez uljudnih modifikatora koji su u Italiji društveni imperativ.",
+    "patternFormula": "Vorrei + [određeni/neodređeni član] + [imenica] + [molim vas / per favore]",
     "patternTable": [
       {
-        "cue": "Greeting the Barista",
-        "form": "Buongiorno / Salve",
-        "example": "Buongiorno, un cornetto per favore."
+        "cue": "Izražavanje želje (1. lice)",
+        "form": "vorrei",
+        "example": "Vorrei un caffè."
       },
       {
-        "cue": "Polite Desire",
-        "form": "Vorrei + noun",
-        "example": "Vorrei un caffè macchiato."
+        "cue": "Određeni član (muški rod, suglasnik)",
+        "form": "il / un",
+        "example": "Il cornetto / un cornetto"
       },
       {
-        "cue": "Conversational Filler",
-        "form": "Allora / Senti",
-        "example": "Allora, prendo anche un bicchiere d'acqua."
+        "cue": "Određeni član (ženski rod, suglasnik)",
+        "form": "la / una",
+        "example": "La brioche / una brioche"
       },
       {
-        "cue": "Payment Location",
-        "form": "Pago alla cassa / Al banco",
-        "example": "Pago alla cassa, grazie."
-      },
-      {
-        "cue": "Expressing Thanks",
-        "form": "Grazie mille / Gentilissimo",
-        "example": "Grazie, buona giornata!"
+        "cue": "Uljudna potvrda / pozdrav",
+        "form": "Ecco a Lei / Prego",
+        "example": "Ecco a Lei il conto."
       }
     ],
     "commonTraps": [
-      "Translating English 'I want' directly as 'Voglio', which sounds overly blunt and demanding in an Italian cafe.",
-      "Forgetting to pay at the cash register (la cassa) first in many busy traditional Italian bars before ordering from the barista.",
-      "Confusing 'un' and 'uno' when ordering masculine nouns beginning with s+consonant or z."
+      "Korištenje preizravnog 'Voglio' (ja želim) umjesto 'Vorrei' (htio/htjela bih), što zvuči nepristojno u talijanskom uslužnom sektoru.",
+      "Zaboravljanje glasačke i rodne usklađenosti članova (npr. pogrešno korištenje 'un' ispred ženskih imenica umjesto 'una')."
     ],
     "examples": [
       {
-        "italian": "Buongiorno, vorrei un cappuccino e una brioche alla marmellata.",
-        "english": "Good morning, I would like a cappuccino and a jam croissant.",
-        "highlight": "vorrei"
+        "italian": "Buongiorno, vorrei un caffè macchiato e un cornetto vuoto.",
+        "english": "Dobar dan, htio bih makijato i obični kroasan.",
+        "highlight": "vorrei un caffè"
       },
       {
-        "italian": "Scusi, pago alla cassa o direttamente qui?",
-        "english": "Excuse me, do I pay at the cash register or directly here?",
-        "highlight": "pago alla cassa"
+        "italian": "Quanto costa tutto insieme?",
+        "english": "Koliko sve zajedno košta?",
+        "highlight": "Quanto costa"
       },
       {
-        "italian": "Ecco a Lei, un caffè macchiato caldo.",
-        "english": "Here you go, a hot macchiato coffee.",
+        "italian": "Ecco a Lei lo scontrino.",
+        "english": "Izvolite račun.",
         "highlight": "Ecco a Lei"
       }
     ]
   },
   "vocabulary": [
     {
+      "lemma": "vorrei",
+      "italian": "vorrei",
+      "english": "I would like",
+      "partOfSpeech": "verb",
+      "usageNote": "Kondicional glagola volere; koristi se za iznimno uljudno naručivanje.",
+      "exampleItalian": "Vorrei un cappuccino.",
+      "exampleEnglish": "Htio bih kapučino."
+    },
+    {
+      "lemma": "il caffè",
+      "italian": "il caffè",
+      "english": "espresso coffee",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "U Italiji 'un caffè' uvijek podrazumijeva espresso.",
+      "exampleItalian": "Prendo un caffè al banco.",
+      "exampleEnglish": "Uzimam espresso za šankom."
+    },
+    {
+      "lemma": "il cornetto",
+      "italian": "il cornetto",
+      "english": "croissant",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Uobičajeni naziv za kroasan u srednjoj i južnoj Italiji (na sjeveru često 'la brioche').",
+      "exampleItalian": "Un cornetto alla crema, per favore.",
+      "exampleEnglish": "Kroasan s kremom, molim vas."
+    },
+    {
       "lemma": "il banco",
       "italian": "il banco",
-      "english": "counter",
+      "english": "counter / bar",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Drinking coffee al banco is typically cheaper than sitting at a table (al tavolo).",
-      "exampleItalian": "Prendo il caffè al banco.",
-      "exampleEnglish": "I'll have my coffee at the counter."
+      "usageNote": "Kofein s nogu (al banco) u Italiji je redovito jeftiniji nego sjedenje za stolom (al tavolo).",
+      "exampleItalian": "Prendiamo il caffè al banco?",
+      "exampleEnglish": "Hoćemo li popiti kavu za šankom?"
     },
     {
-      "lemma": "la cassa",
-      "italian": "la cassa",
-      "english": "cash register / checkout",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "In many Italian bars, you pay here first and bring your receipt to the barman.",
-      "exampleItalian": "Pago il conto alla cassa.",
-      "exampleEnglish": "I'll pay the bill at the cash register."
-    },
-    {
-      "lemma": "allora",
-      "italian": "allora",
-      "english": "so / then",
-      "partOfSpeech": "adverb / filler",
-      "usageNote": "Extremely common spoken filler used to pause or transition thoughts.",
-      "exampleItalian": "Allora, prendo un espresso.",
-      "exampleEnglish": "So, I'll have an espresso."
-    },
-    {
-      "lemma": "ecco",
-      "italian": "ecco",
-      "english": "here is / here are",
-      "partOfSpeech": "interjection",
-      "usageNote": "Used when handing items over or confirming something.",
-      "exampleItalian": "Ecco lo scontrino.",
-      "exampleEnglish": "Here is the receipt."
+      "lemma": "il conto",
+      "italian": "il conto",
+      "english": "bill / check",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se na kraju boravka u kafiću ili restoranu.",
+      "exampleItalian": "Il conto, per favore.",
+      "exampleEnglish": "Račun, molim vas."
     },
     {
       "lemma": "lo scontrino",
       "italian": "lo scontrino",
-      "english": "receipt",
+      "english": "cash register receipt",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Must be kept and shown to the barista after paying.",
-      "exampleItalian": "Dov'è lo scontrino?",
-      "exampleEnglish": "Where is the receipt?"
+      "usageNote": "U mnogim talijanskim barovima prvo plaćate na blagajni, dobijete scontrino, pa s njim idete šankeru.",
+      "exampleItalian": "Prima paga alla cassa e mostra lo scontrino.",
+      "exampleEnglish": "Prvo platite na blagajni i pokažite račun."
     },
     {
-      "lemma": "caldo",
-      "italian": "caldo",
-      "english": "hot",
-      "partOfSpeech": "adjective",
-      "usageNote": "Used frequently to specify temperature of milk or drinks.",
-      "exampleItalian": "Vorrei il latte caldo.",
-      "exampleEnglish": "I would like hot milk."
+      "lemma": "insieme",
+      "italian": "insieme",
+      "english": "together",
+      "partOfSpeech": "adverb",
+      "usageNote": "Koristi se pri upitu o ukupnoj cijeni narudžbe.",
+      "exampleItalian": "Quanto fa tutto insieme?",
+      "exampleEnglish": "Koliko je sve zajedno?"
     }
   ],
   "dialogue": {
-    "setting": "Marco steps into a busy morning cafe in Rome to grab a quick breakfast before work.",
+    "setting": "Gost ulazi u živahni talijanski bar ujutro i razgovara s konobarom o doručku.",
     "register": "neutral",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Buongiorno! Scusi, vorrei un caffè macchiato e un cornetto.",
-        "english": "Good morning! Excuse me, I would like a macchiato coffee and a croissant.",
-        "note": "Starting with a polite 'Scusi' is essential in a crowded bar.",
+        "speaker": "Barista",
+        "italian": "Buongiorno! Dica pure, cosa desidera?",
+        "english": "Dobar dan! Recite slobodno, što želite?",
+        "note": "Standardni uslužni pozdrav u kafiću.",
+        "keyTokens": [
+          {
+            "surface": "desidera",
+            "lemma": "desiderare",
+            "partOfSpeech": "verb (3rd sg. present / polite Lei)",
+            "contextualMeaning": "želite / trebate",
+            "grammarNote": "Formalni oblik (Lei) glagola desiderare koji konobari često koriste."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Buongiorno, vorrei un cappuccino e un cornetto alla marmellata.",
+        "english": "Dobar dan, htio bih kapučino i kroasan s marmeladom.",
+        "note": "Klasična i najčešća talijanska narudžba za doručak.",
         "keyTokens": [
           {
             "surface": "vorrei",
             "lemma": "volere",
             "partOfSpeech": "verb (1st sg. conditional)",
-            "contextualMeaning": "I would like",
-            "grammarNote": "Conditional of volere used for polite requests."
-          },
-          {
-            "surface": "cornetto",
-            "lemma": "cornetto",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "croissant",
-            "grammarNote": "The standard Italian breakfast pastry."
+            "contextualMeaning": "htio bih",
+            "grammarNote": "Ublaženi oblik za uljudno izražavanje želja."
           }
         ]
       },
       {
         "speaker": "Barista",
-        "italian": "Buongiorno. Vuole il cornetto vuoto o ripieno?",
-        "english": "Good morning. Do you want an empty or filled croissant?",
-        "note": "Baristas often ask clarifying questions rapidly.",
+        "italian": "Certo! Cornetto caldo, appena sfornato?",
+        "english": "Naravno! Topli kroasan, upravo pečen?",
+        "note": "Konobar nudi dodatnu svježinu pečenog proizvoda.",
         "keyTokens": [
           {
-            "surface": "ripieno",
-            "lemma": "ripieno",
+            "surface": "caldo",
+            "lemma": "caldo",
             "partOfSpeech": "adjective",
-            "contextualMeaning": "filled",
-            "grammarNote": "Refers to jam, chocolate, or custard filling."
+            "contextualMeaning": "topao",
+            "grammarNote": "Pridjev se slaže u rodu i broju s 'il cornetto'."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Ripieno alla crema, per favore. Quanto costa?",
-        "english": "Filled with custard, please. How much does it cost?",
-        "note": "Specifying filling type immediately.",
+        "speaker": "Cliente",
+        "italian": "Sì, grazie! E vorrei anche un bicchiere d'acqua fresca.",
+        "english": "Da, hvala! I htio bih još jednu čašu svježe vode.",
+        "note": "Uobičajeno je u Italiji uz kavu naručiti i čašu vode.",
         "keyTokens": [
           {
-            "surface": "alla crema",
-            "lemma": "crema",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "with custard filling",
-            "grammarNote": "'Alla' combines preposition a + la."
+            "surface": "acqua",
+            "lemma": "acqua",
+            "partOfSpeech": "feminine noun",
+            "contextualMeaning": "voda",
+            "grammarNote": "Imenica ženskog roda koja počinje samoglasnikom pa traži elidirani član."
           }
         ]
       },
       {
         "speaker": "Barista",
-        "italian": "Sono due euro e cinquanta. Paga alla cassa, per cortesia.",
-        "english": "It's two euros and fifty cents. Pay at the cash register, please.",
-        "note": "Standard prompt to settle payment first.",
+        "italian": "Subito. Prende al banco o si siede al tavolo?",
+        "english": "Odmah. Uzimate za šankom ili sjedate za stol?",
+        "note": "Ključno pitanje u talijanskim barovima zbog razlike u cijeni.",
         "keyTokens": [
           {
-            "surface": "alla cassa",
-            "lemma": "cassa",
-            "partOfSpeech": "feminine noun phrase",
-            "contextualMeaning": "at the cash register",
-            "grammarNote": "Location indicator with preposition a."
+            "surface": "al banco",
+            "lemma": "il banco",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "za šankom",
+            "grammarNote": "Kombinacija prijedloga 'a' i određenog člana 'il'."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Va bene, ecco lo scontrino.",
-        "english": "Alright, here is the receipt.",
-        "note": "Marco returns from the register with his receipt.",
+        "speaker": "Cliente",
+        "italian": "Prendo al banco, grazie.",
+        "english": "Uzet ću za šankom, hvala.",
+        "note": "Kratka i brza potvrda za konzumaciju s nogu.",
         "keyTokens": [
           {
-            "surface": "scontrino",
-            "lemma": "scontrino",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "receipt",
-            "grammarNote": "Required proof of payment."
+            "surface": "al banco",
+            "lemma": "il banco",
+            "partOfSpeech": "masculine noun phrase",
+            "contextualMeaning": "za šankom",
+            "grammarNote": "Ponavljanje izraza za potvrdu lokacije."
           }
         ]
       },
       {
         "speaker": "Barista",
-        "italian": "Perfetto. Ecco a Lei il caffè e il cornetto caldo.",
-        "english": "Perfect. Here is your coffee and the warm croissant.",
-        "note": "Polite delivery using formal Lei.",
+        "italian": "Ecco a Lei il cappuccino e il cornetto. Sono tre euro e cinquanta.",
+        "english": "Izvolite kapučino i kroasan. To je tri eura i pedeset centi.",
+        "note": "Prilikom posluživanja konobar izgovara 'Ecco a Lei'.",
         "keyTokens": [
           {
             "surface": "Ecco a Lei",
             "lemma": "ecco",
-            "partOfSpeech": "interjection phrase",
-            "contextualMeaning": "Here you are",
-            "grammarNote": "Polite formula when handing items to a customer."
+            "partOfSpeech": "interjection + pronoun",
+            "contextualMeaning": "Izvolite (formalno)",
+            "grammarNote": "Standardna fraza pri davanju nečega uz korištenje zamjenice Lei."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Grazie mille, buona giornata!",
-        "english": "Thanks a lot, have a good day!",
-        "note": "Friendly parting wish.",
+        "speaker": "Cliente",
+        "italian": "Ecco i soldi. Buona giornata!",
+        "english": "Izvolite novac. Ugodan dan!",
+        "note": "Završni pozdrav pri odlasku iz lokala.",
         "keyTokens": [
           {
-            "surface": "buona giornata",
+            "surface": "Buona giornata",
             "lemma": "buona giornata",
             "partOfSpeech": "feminine noun phrase",
-            "contextualMeaning": "have a good day",
-            "grammarNote": "Standard daytime farewell."
+            "contextualMeaning": "ugodan dan",
+            "grammarNote": "Ženski rod jer se podrazumijeva '(ti auguro una) buona giornata'."
           }
         ]
       }
@@ -246,160 +257,161 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Buongiorno, ___ un caffè espresso e un bicchiere d'acqua.",
+      "sentenceWithBlank": "Buongiorno, ___ un caffè macchiato, per favore.",
       "answer": "vorrei",
       "distractors": [
         "voglio",
-        "vorrebbe",
+        "vuole",
         "vogliamo"
       ],
-      "englishTranslation": "Good morning, I would like an espresso and a glass of water.",
+      "englishTranslation": "Dobar dan, htio bih jedan makijato, molim vas.",
       "grammarTag": "vorrei",
-      "explanationEnglish": "'Vorrei' is the polite conditional form of volere used for ordering."
+      "explanationEnglish": "Glagol 'vorrei' (kondicional) koristi se za uljudno naručivanje u kafićima i restoranima."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Scusi, dove posso pagare? Alla ___",
-      "answer": "cassa",
+      "sentenceWithBlank": "Prendo ___ cornetto alla cioccolata.",
+      "answer": "un",
       "distractors": [
-        "banco",
-        "tavolo",
-        "scontrino"
+        "uno",
+        "una",
+        "il"
       ],
-      "englishTranslation": "Excuse me, where can I pay? At the cash register.",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "'La cassa' is the cash register where payment is made in Italian cafes."
+      "englishTranslation": "Uzimam kroasan s čokoladom.",
+      "grammarTag": "articles",
+      "explanationEnglish": "Uz mušku imenicu 'cornetto' koja počinje suglasnikom ide neodređeni član 'un'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Prendo il caffè al ___, grazie.",
-      "answer": "banco",
+      "sentenceWithBlank": "Quanto costa tutto ___?",
+      "answer": "insieme",
       "distractors": [
-        "cassa",
-        "tazza",
-        "brioche"
+        "banco",
+        "conto",
+        "presto"
       ],
-      "englishTranslation": "I'll take my coffee at the counter, thanks.",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "'Al banco' refers to consuming food or drink standing at the bar counter."
+      "englishTranslation": "Koliko sve zajedno košta?",
+      "grammarTag": "polite_requests",
+      "explanationEnglish": "Prilog 'insieme' znači 'zajedno' i koristi se za izračun ukupnog računa."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Ecco ___ per il pagamento.",
-      "answer": "lo scontrino",
+      "sentenceWithBlank": "Ecco a Lei ___ scontrino della cassa.",
+      "answer": "lo",
       "distractors": [
-        "il banco",
-        "la tazza",
-        "un cornetto"
+        "il",
+        "la",
+        "un"
       ],
-      "englishTranslation": "Here is the receipt for the payment.",
+      "englishTranslation": "Izvolite račun s blagajne.",
       "grammarTag": "articles",
-      "explanationEnglish": "Masculine nouns starting with s+consonant take the article 'lo' and become 'lo scontrino'."
+      "explanationEnglish": "Imenica 'scontrino' počinje s 's' + suglasnik (skupina s-impura), stoga zahtijeva određeni član 'lo'."
     }
   ],
   "verbDrills": [
     {
       "id": "verb-1",
       "infinitive": "volere",
-      "tense": "condizionale presente",
+      "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Salve, ___ un cappuccino tiepido.",
-      "conjugatedAnswer": "vorrei",
+      "contextSentenceWithBlank": "Io ___ un cappuccino caldo.",
+      "conjugatedAnswer": "voglio",
       "distractors": [
-        "voglio",
         "vuole",
-        "vogliamo"
+        "vogliamo",
+        "vogliono"
       ],
-      "englishTranslation": "Hello, I would like a lukewarm cappuccino.",
-      "explanationEnglish": "The first person singular conditional of volere is 'vorrei'."
+      "englishTranslation": "Ja želim jedan topao kapučino.",
+      "explanationEnglish": "Prezent glagola volere za prvo lice jednine (io) glasi 'voglio'."
     },
     {
       "id": "verb-2",
-      "infinitive": "pagare",
+      "infinitive": "prendere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Dove ___ io? Alla cassa?",
-      "conjugatedAnswer": "pago",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ un caffè o un tè?",
+      "conjugatedAnswer": "prendi",
       "distractors": [
-        "paghi",
-        "paga",
-        "paghiamo"
+        "prende",
+        "prendiamo",
+        "prendono"
       ],
-      "englishTranslation": "Where do I pay? At the cash register?",
-      "explanationEnglish": "Regular -are verbs take -o for the first person singular: pago."
+      "englishTranslation": "Uzimaš li ti kavu ili čaj?",
+      "explanationEnglish": "Za drugo lice jednine (tu) pravilnih -ere glagola nastavak je '-i'."
     },
     {
       "id": "verb-3",
-      "infinitive": "prendere",
+      "infinitive": "pagare",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Allora, ___ un succo d'arancia.",
-      "conjugatedAnswer": "prendo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signore, dove ___?",
+      "conjugatedAnswer": "paga",
       "distractors": [
-        "prendi",
-        "prende",
-        "prendiamo"
+        "pago",
+        "paghi",
+        "paghiamo"
       ],
-      "englishTranslation": "So, I'll take an orange juice.",
-      "explanationEnglish": "Regular -ere verbs take -o for the first person singular: prendo."
+      "englishTranslation": "Gospodine, gdje plaćate?",
+      "explanationEnglish": "Za formalno obraćanje (Lei) u prvoj konjugaciji (-are) nastavak je '-a'."
     },
     {
       "id": "verb-4",
-      "infinitive": "volere",
+      "infinitive": "sedersi",
       "tense": "presente indicativo",
-      "person": "Lei",
-      "contextSentenceWithBlank": "Scusi, che cosa ___?",
-      "conjugatedAnswer": "vuole",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ al tavolo vicino alla finestra.",
+      "conjugatedAnswer": "ci sediamo",
       "distractors": [
-        "voglio",
-        "vuoi",
-        "vogliamo"
+        "si siede",
+        "vi sedete",
+        "mi siedo"
       ],
-      "englishTranslation": "Excuse me, what would you like?",
-      "explanationEnglish": "The polite formal third person singular present of volere is 'vuole'."
+      "englishTranslation": "Mi sjedamo za stol blizu prozora.",
+      "explanationEnglish": "Povratni glagol sedersi u 1. licu množine (noi) glasi 'ci sediamo'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Good morning, I would like an espresso and a croissant with jam.",
+      "englishCue": "Htio bih jedan espresso i čašu vode, molim vas.",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Buongiorno, vorrei un caffè espresso e un cornetto alla marmellata.",
+      "targetItalian": "Vorrei un caffè e un bicchiere d'acqua, per favore.",
       "acceptableVariants": [
-        "Salve, vorrei un espresso e una brioche alla marmellata."
+        "Vorrei un espresso e un bicchiere d'acqua per favore."
       ],
-      "keyGrammarPoint": "Use 'vorrei' for polite ordering and 'alla marmellata' for jam filling."
+      "keyGrammarPoint": "Korištenje kondicionala 'vorrei' za uljudnu narudžbu."
     },
     {
       "id": "recall-2",
-      "englishCue": "Excuse me, where do I pay? At the cash register?",
+      "englishCue": "Pijemo li kavu za šankom ili za stolom?",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Scusi, dove pago? Alla cassa?",
+      "targetItalian": "Prendiamo il caffè al banco o al tavolo?",
       "acceptableVariants": [
-        "Scusi, dove devo pagare? Alla cassa?"
+        "Beviamo il caffè al banco o al tavolo?"
       ],
-      "keyGrammarPoint": "Inquiry about payment location in Italian bars."
+      "keyGrammarPoint": "Suprostavljanje lokacija 'al banco' i 'al tavolo'."
     },
     {
       "id": "recall-3",
-      "englishCue": "Here is the receipt. I'll take my coffee at the counter.",
+      "englishCue": "Koliko košta sve zajedno? Izvolite račun.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Ecco lo scontrino. Prendo il caffè al banco.",
+      "targetItalian": "Quanto costa tutto insieme? Ecco a Lei il conto.",
       "acceptableVariants": [
-        "Ecco lo scontrino, prendo un caffè al banco."
+        "Quanto fa tutto insieme? Ecco il conto."
       ],
-      "keyGrammarPoint": "Combining 'Ecco lo scontrino' with 'al banco' specification."
+      "keyGrammarPoint": "Upit o ukupnoj cijeni i fraza za davanje računa."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you walk into a busy Roman cafe on your way to work. Write a short conversation (3-4 sentences) where you greet the barista, politely order a coffee and a pastry, ask where to pay, and thank them.",
+    "prompt": "Zamislite da ste u rimskom kafiću ujutro. Naručite kod šanka jedan kapučino i kroasan s čokoladom, pitajte konobara za čašu svježe vode te zatražite račun. Napišite 4 do 5 rečenica.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "vorrei + noun",
-      "pago alla cassa",
-      "al banco vs al tavolo"
+      "vorrei + narudžba",
+      "al banco",
+      "il conto, per favore",
+      "un bicchiere d'acqua"
     ],
-    "modelResponseItalian": "Buongiorno! Scusi, vorrei un cappuccino e un cornetto alla cioccolata. Pago alla cassa? Ecco lo scontrino. Grazie mille, buona giornata!",
-    "modelResponseEnglish": "Good morning! Excuse me, I would like a cappuccino and a chocolate croissant. Do I pay at the cash register? Here is the receipt. Thanks a lot, have a good day!"
+    "modelResponseItalian": "Buongiorno! Vorrei un cappuccino e un cornetto al cioccolato, per favore. Prendo tutto al banco. Vorrei anche un bicchiere d'acqua fresca. Quanto costa tutto insieme? Ecco a Lei i soldi, grazie e buona giornata!",
+    "modelResponseEnglish": "Dobar dan! Htio bih kapučino i kroasan s čokoladom, molim vas. Uzimam sve za šankom. Htio bih i čašu svježe vode. Koliko košta sve zajedno? Izvolite novac, hvala i ugodan dan!"
   }
 }

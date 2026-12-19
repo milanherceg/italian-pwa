@@ -6,6 +6,7 @@ import {
   BookOpenCheck,
   CheckCircle2,
   Loader2,
+  RotateCcw,
   XCircle,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -19,7 +20,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import type { StoryComprehensionQuestion } from "@/lib/schemas/story";
-import { useTranslation } from "@/lib/i18n/useTranslation";
 import { cn } from "@/lib/utils";
 
 interface StoryQuizCardProps {
@@ -37,7 +37,6 @@ export function StoryQuizCard({
   onQuizCompleted,
   onNavigate,
 }: StoryQuizCardProps) {
-  const { t } = useTranslation();
   const [started, setStarted] = React.useState(false);
   const [questionIndex, setQuestionIndex] = React.useState(0);
   const [selectedOption, setSelectedOption] = React.useState<number | null>(
@@ -48,44 +47,51 @@ export function StoryQuizCard({
   const [saveError, setSaveError] = React.useState<string | null>(null);
   const [finishedScore, setFinishedScore] = React.useState<number | null>(null);
 
+  if (questions.length === 0) return null;
+
   const currentQuestion = questions[questionIndex];
+
+  const handleStartQuiz = () => {
+    setStarted(true);
+    setQuestionIndex(0);
+    setSelectedOption(null);
+    setCorrectCount(0);
+    setSaveError(null);
+    setFinishedScore(null);
+  };
 
   if (!started) {
     return (
-      <Card className="border-primary/30 bg-card">
+      <Card className="border-primary/25 bg-card">
         <CardHeader>
-          <div className="flex items-center justify-between gap-2">
-            <Badge variant="accent">{t.storyQuiz.badge}</Badge>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <Badge variant="accent">Provjera razumijevanja</Badge>
             {initialQuizScore !== null && (
-              <span className="text-xs font-medium text-primary">
-                {t.storyQuiz.bestScore}: {initialQuizScore}%
+              <span className="text-xs font-semibold text-primary">
+                Najbolji rezultat: {initialQuizScore}%
               </span>
             )}
           </div>
           <CardTitle className="pt-1 text-base">
-            {t.storyQuiz.promptTitle} ({questions.length})
+            Provjeri razumijevanje priče ({questions.length}{" "}
+            {questions.length === 1 ? "pitanje" : "pitanja"})
           </CardTitle>
-          <CardDescription className="text-xs">
-            {t.storyQuiz.promptDescription} ({wordCount} {t.common.words})
+          <CardDescription className="text-xs leading-relaxed">
+            Rješavanjem kviza automatski se bilježi završetak priče ({wordCount}{" "}
+            riječi) u tvoj dnevni napredak.
           </CardDescription>
         </CardHeader>
         <CardFooter>
           <Button
             size="lg"
-            onClick={() => {
-              setStarted(true);
-              setQuestionIndex(0);
-              setSelectedOption(null);
-              setCorrectCount(0);
-              setFinishedScore(null);
-            }}
-            className="w-full justify-between"
+            onClick={handleStartQuiz}
+            className="min-h-12 w-full justify-between"
           >
             <span className="inline-flex items-center gap-2">
-              <BookOpenCheck aria-hidden="true" />
-              {t.storyQuiz.startButton}
+              <BookOpenCheck aria-hidden="true" className="size-4" />
+              {initialQuizScore !== null ? "Ponovi kviz" : "Pokreni kviz"}
             </span>
-            <ArrowRight aria-hidden="true" />
+            <ArrowRight aria-hidden="true" className="size-4" />
           </Button>
         </CardFooter>
       </Card>
@@ -96,39 +102,49 @@ export function StoryQuizCard({
     return (
       <Card className="border-primary/35 bg-accent/45 text-center">
         <CardHeader className="items-center">
-          <div className="flex size-11 items-center justify-center rounded-full bg-primary text-primary-foreground">
+          <div className="flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xs">
             <CheckCircle2 aria-hidden="true" className="size-6" />
           </div>
           <CardTitle className="pt-2 text-lg">
-            {t.storyQuiz.completedTitle} · {finishedScore}%
+            Rezultat kviza: {finishedScore}%
           </CardTitle>
-          <CardDescription className="text-xs text-foreground/85">
-            <strong>+{wordCount}</strong> {t.storyQuiz.completedDescription}
+          <CardDescription className="text-xs leading-relaxed text-foreground/85">
+            Točnih odgovora: <strong>{correctCount}</strong> od{" "}
+            <strong>{questions.length}</strong> · Priča je označena kao
+            pročitana ({wordCount} riječi).
           </CardDescription>
         </CardHeader>
         <CardFooter className="flex flex-col gap-2.5">
           <Button
             size="lg"
             onClick={() => onNavigate("/reader")}
-            className="w-full"
+            className="min-h-12 w-full"
           >
-            {t.storyQuiz.backToReader}
+            Natrag na čitač
           </Button>
-          <Button
-            variant="outline"
-            onClick={() => onNavigate("/today")}
-            className="w-full"
-          >
-            {t.storyQuiz.backToToday}
-          </Button>
+          <div className="grid w-full grid-cols-2 gap-2.5">
+            <Button
+              variant="outline"
+              onClick={handleStartQuiz}
+              className="min-h-11 w-full"
+            >
+              <RotateCcw aria-hidden="true" className="size-4" />
+              <span>Ponovi kviz</span>
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => onNavigate("/today")}
+              className="min-h-11 w-full"
+            >
+              Natrag na Danas
+            </Button>
+          </div>
         </CardFooter>
       </Card>
     );
   }
 
-  if (!currentQuestion) {
-    return null;
-  }
+  if (!currentQuestion) return null;
 
   const isAnswered = selectedOption !== null;
   const isCorrect = selectedOption === currentQuestion.correctIndex;
@@ -159,7 +175,7 @@ export function StoryQuizCard({
       setSaveError(
         err instanceof Error
           ? err.message
-          : t.storyQuiz.saveErrorFallback
+          : "Nije moguće spremiti rezultat kviza."
       );
     } finally {
       setSavingCompletion(false);
@@ -171,10 +187,13 @@ export function StoryQuizCard({
       <CardHeader>
         <div className="flex items-center justify-between gap-2">
           <Badge variant="accent">
-            {t.storyQuiz.questionOf} {questionIndex + 1} / {questions.length}
+            Pitanje {questionIndex + 1} / {questions.length}
           </Badge>
+          <span className="font-mono text-xs text-muted-foreground">
+            {correctCount} točno
+          </span>
         </div>
-        <CardTitle className="pt-1 text-base leading-snug">
+        <CardTitle className="pt-1.5 text-base leading-snug">
           {currentQuestion.question}
         </CardTitle>
       </CardHeader>
@@ -191,9 +210,9 @@ export function StoryQuizCard({
               disabled={isAnswered || savingCompletion}
               onClick={() => handleSelectOption(idx)}
               className={cn(
-                "flex min-h-12 w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                "flex min-h-12 w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-3 text-left text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                 !isAnswered &&
-                  "border-border bg-card text-foreground hover:border-primary/45 hover:bg-accent/35",
+                  "border-border bg-card text-foreground hover:border-primary/45 hover:bg-accent/35 active:scale-[0.99]",
                 isAnswered &&
                   isThisCorrect &&
                   "border-primary bg-accent font-semibold text-primary",
@@ -225,9 +244,9 @@ export function StoryQuizCard({
         })}
 
         {isAnswered && (
-          <div className="mt-1 rounded-xl bg-secondary/65 p-3 text-xs leading-relaxed text-foreground/90">
+          <div className="mt-1 rounded-xl bg-secondary/70 p-3.5 text-xs leading-relaxed text-foreground/90">
             <strong className="font-semibold">
-              {isCorrect ? t.storyQuiz.correctPrefix : t.storyQuiz.notePrefix}
+              {isCorrect ? "Točno — " : "Objašnjenje — "}
             </strong>
             {currentQuestion.explanationEnglish}
           </div>
@@ -245,13 +264,13 @@ export function StoryQuizCard({
           <Button
             onClick={() => void handleAdvance()}
             disabled={savingCompletion}
-            className="w-full justify-between"
+            className="min-h-12 w-full justify-between"
           >
             {savingCompletion ? (
               <>
                 <span className="inline-flex items-center gap-2">
-                  <Loader2 aria-hidden="true" className="animate-spin" />
-                  {t.storyQuiz.savingProgress}
+                  <Loader2 aria-hidden="true" className="size-4 animate-spin" />
+                  Spremanje rezultata…
                 </span>
                 <span />
               </>
@@ -259,10 +278,10 @@ export function StoryQuizCard({
               <>
                 <span>
                   {questionIndex + 1 < questions.length
-                    ? t.storyQuiz.nextQuestion
-                    : t.storyQuiz.completeStory}
+                    ? "Sljedeće pitanje"
+                    : "Završi kviz"}
                 </span>
-                <ArrowRight aria-hidden="true" />
+                <ArrowRight aria-hidden="true" className="size-4" />
               </>
             )}
           </Button>

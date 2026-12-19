@@ -4,8 +4,8 @@
     "moduleId": "A1.03",
     "cefrLevel": "A1",
     "orderIndex": 1,
-    "title": "Grammar: Numbers, Telling Time and Time Prepositions",
-    "objective": "Learn to count past 100, tell time accurately in Italian, and correctly use the prepositions a, in, and di for time expressions.",
+    "title": "Gramatika: Brojevi, vrijeme i prijedlozi a, in, di",
+    "objective": "Naučiti glavne brojeve od 1 do 100, izraziti točno vrijeme i koristiti osnovne prijedloge a, in, di za vrijeme i podrijetlo.",
     "estimatedMinutes": 15,
     "grammarTags": [
       "numbers",
@@ -15,206 +15,215 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Telling Time and Time Prepositions in Italian",
-    "conciseRule": "To ask the time, use 'Che ore sono?' (It is plural) or 'Che ora è?' (for 1 o'clock). For exact hours, use 'è l'una' for one o'clock and 'sono le' followed by the number for other hours, combined with 'alle'. Use 'di' for parts of the day like 'di mattina'.",
-    "patternFormula": "Che ore sono? + sono le + [numero] oppure alle + [ora]",
+    "headline": "Izražavanje vremena i osnovni prijedlozi",
+    "conciseRule": "U talijanskom jeziku za pitati koliko je sati koristimo izraz 'Che ore sono?' (za množinu) ili 'Che ora è?' (za 1 sat). Za satove koristimo ženski određen član (l'una, le due, le tre), a ispred sata stavljamo prijedlog 'alle'. Prijedlog 'di' koristimo za pripadnost ili podrijetlo, dok 'in' i 'a' koristimo za mjesece, godišnja doba i gradove, slično kao u hrvatskom jeziku.",
+    "patternFormula": "Sono le + [broj] / È l'una | Alle + [broj sata] | Prijedlozi: a (gradovi, sati), in (zemlje, mjeseci), di (posvojnost)",
     "patternTable": [
       {
-        "cue": "1:00 o'clock",
-        "form": "è l'una",
+        "cue": "1:00 (jedan sat)",
+        "form": "È l'una",
         "example": "È l'una in punto."
       },
       {
-        "cue": "2:00 o'clock",
-        "form": "sono le due",
-        "example": "Sono le due."
+        "cue": "2:00 do 12:00",
+        "form": "Sono le [broj]",
+        "example": "Sono le tre e un quarto."
       },
       {
-        "cue": "At 3:00 o'clock",
-        "form": "alle tre",
-        "example": "Arrivo alle tre."
+        "cue": "U koliko sati?",
+        "form": "Alle + [broj]",
+        "example": "Arrivo alle otto."
       },
       {
-        "cue": "In the morning",
-        "form": "di mattina",
-        "example": "Studio di mattina."
+        "cue": "Mjeseci / Godišnja doba",
+        "form": "In + [mjesec/godišnje doba]",
+        "example": "In gennaio, in estate."
       },
       {
-        "cue": "In the afternoon",
-        "form": "di pomeriggio",
-        "example": "Lavoro di pomeriggio."
+        "cue": "Gradovi",
+        "form": "A + [grad]",
+        "example": "Vivo a Roma."
       }
     ],
     "commonTraps": [
-      "Using singular 'è' for all hours instead of 'sono le' for hours 2 through 12.",
-      "Forgetting to contract the preposition 'a' with article plural hours ('alle' instead of 'a le').",
-      "Translating 'in the morning' literally as 'nel mattina' instead of 'di mattina'."
+      "Govornici često zaborave da se za 1 sat koristi jednina 'È l'una', a za sve ostale sate množina 'Sono le...'.",
+      "Pripazite na izgovor i pisanje brojeva poput 'undici' i 'dodici' koji nemaju pravila kao desatice.",
+      "Prijedlog 'in' se koristi ispred mjeseci i većih regija/država, dok se 'a' koristi ispred gradova."
     ],
     "examples": [
       {
-        "italian": "Che ore sono? Sono le quattro e un quarto.",
-        "english": "What time is it? It is a quarter past four.",
-        "highlight": "Sono le quattro"
+        "italian": "Che ore sono? Sono le quattro e mezza.",
+        "english": "Koliko je sati? Četiri je i pol.",
+        "highlight": "Sono le quattro e mezza"
       },
       {
-        "italian": "La riunione è alle dieci e mezza.",
-        "english": "The meeting is at half past ten.",
-        "highlight": "alle dieci e mezza"
+        "italian": "Il treno parte alle otto e un quarto.",
+        "english": "Vlak polazi u osam i četvrt.",
+        "highlight": "alle otto e un quarto"
       },
       {
-        "italian": "Lavoro sempre di pomeriggio.",
-        "english": "I always work in the afternoon.",
-        "highlight": "di pomeriggio"
+        "italian": "Sono di Milano ma vivo a Roma.",
+        "english": "Ja sam iz Milana, ali živim u Rimu.",
+        "highlight": "Sono di Milano"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "l'ora",
+      "lemma": "ora",
       "italian": "l'ora",
-      "english": "hour / time",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Used in the plural 'le ore' when telling time.",
-      "exampleItalian": "Che ora è adesso?",
-      "exampleEnglish": "What time is it now?"
+      "english": "sat (vrijeme)",
+      "partOfSpeech": "ženski imenica",
+      "usageNote": "Koristi se u pitanjima o vremenu i rasporedima.",
+      "exampleItalian": "Che ora è?",
+      "exampleEnglish": "Koliko je sati?"
     },
     {
-      "lemma": "il minuto",
+      "lemma": "minuto",
       "italian": "il minuto",
-      "english": "minute",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Regular masculine noun (-o, -i).",
-      "exampleItalian": "Aspetta un minuto, per favore.",
-      "exampleEnglish": "Wait a minute, please."
+      "english": "minuta",
+      "partOfSpeech": "muški imenica",
+      "usageNote": "Standardna mjera za vrijeme.",
+      "exampleItalian": "Aspetta dieci minuti.",
+      "exampleEnglish": "Pričekaj deset minuta."
+    },
+    {
+      "lemma": "quarto",
+      "italian": "un quarto",
+      "english": "četvrt (15 minuta)",
+      "partOfSpeech": "imenica / broj",
+      "usageNote": "Koristi se u izražavanju vremena (e un quarto / meno un quarto).",
+      "exampleItalian": "Sono le dieci e un quarto.",
+      "exampleEnglish": "Deset je i petnaest."
     },
     {
       "lemma": "mezzo",
       "italian": "mezzo / mezza",
-      "english": "half",
-      "partOfSpeech": "adjective",
-      "usageNote": "Agrees in gender with 'l'ora' when referring to 'half past'.",
-      "exampleItalian": "Sono le due e mezza.",
-      "exampleEnglish": "It is half past two."
+      "english": "pola",
+      "partOfSpeech": "pridjev",
+      "usageNote": "U izrazima za vrijeme koristi se ženski oblik 'e mezza'.",
+      "exampleItalian": "Sono le cinque e mezza.",
+      "exampleEnglish": "Pet je i pol."
     },
     {
-      "lemma": "un quarto",
-      "italian": "un quarto",
-      "english": "a quarter",
-      "partOfSpeech": "masculine noun phrase",
-      "usageNote": "Used to add 15 minutes to the hour.",
-      "exampleItalian": "Sono le cinque un quarto.",
-      "exampleEnglish": "It is a quarter past five."
+      "lemma": "treno",
+      "italian": "il treno",
+      "english": "vlak",
+      "partOfSpeech": "muški imenica",
+      "usageNote": "Čest kontekst za rasporede i vrijeme.",
+      "exampleItalian": "Il treno arriva alle nove.",
+      "exampleEnglish": "Vlak stiže u devet."
     },
     {
-      "lemma": "mattina",
-      "italian": "la mattina",
-      "english": "morning",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Combined with 'di' to mean 'in the morning'.",
-      "exampleItalian": "Studio italiano di mattina.",
-      "exampleEnglish": "I study Italian in the morning."
+      "lemma": "partire",
+      "italian": "partire",
+      "english": "otići, polaziti",
+      "partOfSpeech": "glagol (3. konjugacija)",
+      "usageNote": "Nepravilni ili standardni prijelazni glagol koji često ide uz prijedlog 'per'.",
+      "exampleItalian": "Parto alle otto.",
+      "exampleEnglish": "Krećem u osam."
     },
     {
-      "lemma": "pomeriggio",
-      "italian": "il pomeriggio",
-      "english": "afternoon",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Combined with 'di' to mean 'in the afternoon'.",
-      "exampleItalian": "Ci vediamo di pomeriggio.",
-      "exampleEnglish": "Let's meet in the afternoon."
+      "lemma": "arrivare",
+      "italian": "arrivare",
+      "english": "stići",
+      "partOfSpeech": "glagol (1. konjugacija)",
+      "usageNote": "Povezuje se s prijedlogom 'a' za mjesta.",
+      "exampleItalian": "Arrivo a Roma alle sei.",
+      "exampleEnglish": "Stižem u Rim u šest."
     }
   ],
   "dialogue": {
-    "setting": "Two colleagues discussing schedule coordination in an office lobby.",
+    "setting": "Marco i Ana razgovaraju na željezničkoj stanici o vremenu polaska vlaka.",
     "register": "neutral",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Scusa, sai che ore sono?",
-        "english": "Excuse me, do you know what time it is?",
-        "note": "Standard polite opening when asking strangers or colleagues.",
+        "italian": "Scusa, che ore sono?",
+        "english": "Oprosti, koliko je sati?",
+        "note": "Standardni upit za vrijeme u svakodnevnom govoru.",
         "keyTokens": [
           {
-            "surface": "che ore sono",
-            "lemma": "che ore essere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "what time is it",
-            "grammarNote": "Always plural in Italian when asking for hours other than one."
+            "surface": "ore sono",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (3. l. mn.)",
+            "contextualMeaning": "su sati",
+            "grammarNote": "Uvijek u množini osim za 1 sat."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Sì, sono le dieci e mezza.",
-        "english": "Yes, it is half past ten.",
-        "note": "Use 'sono le' for hours 2 through 12.",
+        "speaker": "Ana",
+        "italian": "Sono le dieci e mezza.",
+        "english": "Deset je i pol.",
+        "note": "Korištenje izraza 'e mezza' za polovicu sata.",
         "keyTokens": [
           {
-            "surface": "sono le dieci e mezza",
-            "lemma": "essere le dieci e mezzo",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "it is half past ten",
-            "grammarNote": "'mezza' agrees with the feminine noun 'ora'."
+            "surface": "dieci e mezza",
+            "lemma": "mezzo",
+            "partOfSpeech": "broj i pridjev",
+            "contextualMeaning": "deset i pol",
+            "grammarNote": "Ženski rod jer se odnosi na 'le ore'."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Perfetto. A che ora è la riunione?",
-        "english": "Perfect. At what time is the meeting?",
-        "note": "Use preposition 'a' combined with article for 'at what time'.",
+        "italian": "A che ora parte il treno per Milano?",
+        "english": "U koliko sati polazi vlak za Milano?",
+        "note": "Upotreba prijedloga 'a' ispred 'che ora'.",
         "keyTokens": [
           {
             "surface": "A che ora",
-            "lemma": "a che ora",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "At what time",
-            "grammarNote": "Combines preposition 'a' with 'che ora'."
+            "lemma": "ora",
+            "partOfSpeech": "ženska imenica",
+            "contextualMeaning": "U koliko sati",
+            "grammarNote": "Prijedlog 'a' spaja se s upitnom zamjenicom."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "La riunione è alle undici in punto.",
-        "english": "The meeting is at eleven sharp.",
-        "note": "'in punto' means sharp or on the dot.",
+        "speaker": "Ana",
+        "italian": "Il treno parte alle undici in punto.",
+        "english": "Vlak polazi točno u jedanaest.",
+        "note": "Izraz 'in punto' znači 'točno'.",
         "keyTokens": [
           {
             "surface": "alle undici",
-            "lemma": "a le undici",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "at eleven o'clock",
-            "grammarNote": "Preposition 'a' contracts with 'le' to form 'alle'."
+            "lemma": "undici",
+            "partOfSpeech": "broj",
+            "contextualMeaning": "u jedanaest",
+            "grammarNote": "Spoj prijedloga 'a' i određenog člana 'le' daje 'alle'."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Ottimo, ho tempo fino a mezzogiorno.",
-        "english": "Great, I have time until noon.",
-        "note": "'mezzogiorno' means midday/noon.",
+        "italian": "Perfetto. Io sono di Firenze, tu di dove sei?",
+        "english": "Savršeno. Ja sam iz Firence, ti odakle si?",
+        "note": "Korištenje prijedloga 'di' za podrijetlo.",
         "keyTokens": [
           {
-            "surface": "mezzogiorno",
-            "lemma": "mezzogiorno",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "noon",
-            "grammarNote": "Compound word: mezzo (half) + giorno (day)."
+            "surface": "sono di Firenze",
+            "lemma": "essere di",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "sam iz Firence",
+            "grammarNote": "Prijedlog 'di' označava podrijetlo ili rodni grad."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Ci vediamo dopo allora!",
-        "english": "See you later then!",
-        "note": "Casual closing.",
+        "speaker": "Ana",
+        "italian": "Io sono di Venezia, ma vivo a Roma.",
+        "english": "Ja sam iz Venecije, ali živim u Rimu.",
+        "note": "Razlika između 'di' (podrijetlo) i 'a' (trenutno prebivalište u gradu).",
         "keyTokens": [
           {
-            "surface": "Ci vediamo",
-            "lemma": "vedersi",
-            "partOfSpeech": "reflexive verb",
-            "contextualMeaning": "Let's see each other / See you",
-            "grammarNote": "1st person plural reflexive of vedere."
+            "surface": "vivo a Roma",
+            "lemma": "vivere",
+            "partOfSpeech": "glagol i prijedlog",
+            "contextualMeaning": "živim u Rimu",
+            "grammarNote": "Uz gradove uvijek koristimo prijedlog 'a'."
           }
         ]
       }
@@ -223,55 +232,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Scusa, mi dici che ore ___?",
+      "sentenceWithBlank": "Scusa, che ore ___?",
       "answer": "sono",
       "distractors": [
         "è",
-        "hai",
-        "fanno"
+        "sei",
+        "ho"
       ],
-      "englishTranslation": "Excuse me, can you tell me what time it is?",
+      "englishTranslation": "Oprosti, koliko je sati?",
       "grammarTag": "telling_time",
-      "explanationEnglish": "When asking or stating time in Italian for hours other than one, the plural verb 'sono' is required with 'le'."
+      "explanationEnglish": "Za sate veće od jedan koristimo glagol u množini 'sono'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Il treno parte ___ due e mezza.",
+      "sentenceWithBlank": "Il corso comincia ___ otto.",
       "answer": "alle",
       "distractors": [
-        "nel",
         "a",
-        "in"
+        "in",
+        "di"
       ],
-      "englishTranslation": "The train leaves at half past two.",
+      "englishTranslation": "Tečaj počinje u osam.",
       "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "The preposition for 'at' a specific hour combines with the feminine plural article 'le' to become 'alle'."
+      "explanationEnglish": "Ispred određenog sata koristimo spoj prijedloga 'a' i člana 'le', što daje 'alle'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Studio sempre ___ mattina.",
+      "sentenceWithBlank": "Marco è ___ Roma.",
       "answer": "di",
       "distractors": [
         "a",
         "in",
-        "per"
+        "da"
       ],
-      "englishTranslation": "I always study in the morning.",
+      "englishTranslation": "Marco je iz Rima.",
       "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "General parts of the day like morning and afternoon take the preposition 'di'."
+      "explanationEnglish": "Prijedlog 'di' označava podrijetlo ili grad iz kojeg netko potječe."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "La lezione comincia alle nove ___ un quarto.",
-      "answer": "e",
+      "sentenceWithBlank": "Lavoriamo ___ Firenze.",
+      "answer": "a",
       "distractors": [
-        "o",
-        "ma",
-        "con"
+        "in",
+        "di",
+        "su"
       ],
-      "englishTranslation": "The lesson starts at a quarter past nine.",
-      "grammarTag": "telling_time",
-      "explanationEnglish": "Minutes past the hour are added using the conjunction 'e'."
+      "englishTranslation": "Radimo u Firenci.",
+      "grammarTag": "prepositions_a_in_di",
+      "explanationEnglish": "Ispred imena gradova za lokaciju koristimo prijedlog 'a'."
     }
   ],
   "verbDrills": [
@@ -280,103 +289,103 @@
       "infinitive": "essere",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ pronto per andare.",
+      "contextSentenceWithBlank": "Io ___ di Milano.",
       "conjugatedAnswer": "sono",
       "distractors": [
         "sei",
         "è",
         "siamo"
       ],
-      "englishTranslation": "I am ready to go.",
-      "explanationEnglish": "The first-person singular of 'essere' is 'sono'."
+      "englishTranslation": "Ja sam iz Milana.",
+      "explanationEnglish": "Oblik glagola essere za prvo lice jednine (io) jest 'sono'."
     },
     {
       "id": "verb-2",
-      "infinitive": "avere",
+      "infinitive": "partire",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ l'orologio?",
-      "conjugatedAnswer": "hai",
+      "contextSentenceWithBlank": "Tu ___ domani mattina.",
+      "conjugatedAnswer": "parti",
       "distractors": [
-        "ho",
-        "ha",
-        "avete"
+        "parte",
+        "partiamo",
+        "partite"
       ],
-      "englishTranslation": "Do you have the watch?",
-      "explanationEnglish": "The second-person singular of 'avere' is 'hai'."
+      "englishTranslation": "Ti krećeš sutra ujutro.",
+      "explanationEnglish": "Za glagole treće konjugacije na -ire, drugo lice jednine (tu) završava na -i."
     },
     {
       "id": "verb-3",
-      "infinitive": "partire",
+      "infinitive": "arrivare",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ alle otto.",
-      "conjugatedAnswer": "partiamo",
+      "contextSentenceWithBlank": "Noi ___ alle nove.",
+      "conjugatedAnswer": "arriviamo",
       "distractors": [
-        "partite",
-        "parto",
-        "partono"
+        "arrivate",
+        "arrivano",
+        "arrivo"
       ],
-      "englishTranslation": "We leave at eight o'clock.",
-      "explanationEnglish": "Regular -ire verbs take '-iamo' for the first-person plural 'noi'."
+      "englishTranslation": "Mi stižemo u devet.",
+      "explanationEnglish": "Prvo lice množine (noi) za glagole prve konjugacije glasi '-iamo'."
     },
     {
       "id": "verb-4",
-      "infinitive": "arrivare",
+      "infinitive": "vivere",
       "tense": "presente indicativo",
       "person": "loro",
-      "contextSentenceWithBlank": "Loro ___ tardi la sera.",
-      "conjugatedAnswer": "arrivano",
+      "contextSentenceWithBlank": "Loro ___ a Roma.",
+      "conjugatedAnswer": "vivono",
       "distractors": [
-        "arriviamo",
-        "arrivate",
-        "arrivo"
+        "vivi",
+        "vive",
+        "viviamo"
       ],
-      "englishTranslation": "They arrive late in the evening.",
-      "explanationEnglish": "Regular -are verbs take '-ano' for the third-person plural 'loro'."
+      "englishTranslation": "Oni žive u Rimu.",
+      "explanationEnglish": "Treće lice množine (loro) za redovite glagole često završava na -ono."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "What time is it? It is three o'clock.",
+      "englishCue": "Koliko je sati? Tri je i četvrt.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Che ore sono? Sono le tre.",
+      "targetItalian": "Che ore sono? Sono le tre e un quarto.",
       "acceptableVariants": [
-        "Che ore sono? Sono le tre in punto."
+        "Che ore sono? Son le tre e un quarto."
       ],
-      "keyGrammarPoint": "Use 'Che ore sono?' and 'sono le' for hours."
+      "keyGrammarPoint": "Izražavanje vremena u množini uz razlomke (un quarto)."
     },
     {
       "id": "recall-2",
-      "englishCue": "The bank opens at half past eight.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "La banca apre alle otto e mezza.",
+      "englishCue": "Vlak polazi u osam sati.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Il treno parte alle otto.",
       "acceptableVariants": [
-        "La banca apre alle otto e mezzo."
+        "Il treno parte alle ore otto."
       ],
-      "keyGrammarPoint": "Use 'alle' + hour and 'e mezza'."
+      "keyGrammarPoint": "Upotreba spojenog prijedloga 'alle' ispred sata."
     },
     {
       "id": "recall-3",
-      "englishCue": "I work in the morning and study in the afternoon.",
+      "englishCue": "Ja sam iz Venecije, ali živim u Milanu.",
       "spokenPauseSeconds": 7,
-      "targetItalian": "Lavoro di mattina e studio di pomeriggio.",
+      "targetItalian": "Io sono di Venezia, ma vivo a Milano.",
       "acceptableVariants": [
-        "Io lavoro di mattina e studio di pomeriggio."
+        "Sono di Venezia, ma vivo a Milano."
       ],
-      "keyGrammarPoint": "Use preposition 'di' with parts of the day."
+      "keyGrammarPoint": "Kombinacija prijedloga 'di' za podrijetlo i 'a' za grad prebivališta."
     }
   ],
   "productionTask": {
-    "prompt": "Write 3-4 sentences in Italian describing your typical morning schedule. Mention what time you wake up, when you have breakfast, and what time you leave the house.",
+    "prompt": "Napišite kratki opis svog rasporeda i podrijetla. Recite odakle ste, gdje živite te u koliko sati obično krećete na posao ili faks.",
     "targetSentencesCount": 3,
     "targetStructures": [
-      "Telling exact time with 'sono le' or 'alle'",
-      "Using prepositions like 'di mattina' or 'a'",
-      "Present tense verbs of daily routine"
+      "Sono di + [grad]",
+      "Vivo a + [grad]",
+      "Parto alle + [sat]"
     ],
-    "modelResponseItalian": "La mattina mi sveglio alle sette in punto. Faccio colazione alle sette e mezza. Poi esco di casa alle otto.",
-    "modelResponseEnglish": "In the morning I wake up at seven sharp. I have breakfast at half-time past seven. Then I leave the house at eight."
+    "modelResponseItalian": "Io sono di Spalato, ma adesso vivo a Roma. Ogni giorno la mattina mi sveglio presto e parto alle otto in punto. Il treno arriva sempre alle otto e mezza.",
+    "modelResponseEnglish": "Ja sam iz Splita, ali sada živim u Rimu. Svaki dan se ujutro rano budim i krećem točno u osam. Vlak uvijek stiže u osam i pol."
   }
 }

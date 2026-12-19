@@ -4,8 +4,8 @@
     "moduleId": "A1.10",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Discussing the Morning Routine and Weather",
-    "objective": "Practice everyday spoken interactions about daily routines, household tasks, and weather conditions using natural pragmatic markers and correct reflexive verbs.",
+    "title": "Razgovor: Svakodnevna jutarnja rutina i razgovor o vremenu",
+    "objective": "Naučiti voditi jednostavan svakodnevni razgovor o jutarnjoj rutini i vremenskim prilikama na talijanskom jeziku.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "reflexive_present",
@@ -15,206 +15,214 @@
     "register": "informal"
   },
   "grammarNote": {
-    "headline": "Natural Conversational Flow in Italian",
-    "conciseRule": "When speaking casually in Italian, native speakers frequently use conversational fillers like 'allora', 'insomma', and 'guarda' to buy time and soften statements. Additionally, reflexive pronouns (mi, ti, si, ci, vi, si) must always precede the conjugated verb in simple tenses.",
-    "patternFormula": "Filler/Marker + Reflexive Pronoun + Verb + Complement / Weather Expression",
+    "headline": "Pragmatični izrazi u svakodnevnom razgovoru",
+    "conciseRule": "U talijanskom svakodnevnom razgovoru često koristimo povratne glagole (riflessivi) s povratnim zamjenicama (mi, ti, si, ci, vi, si) koje se pišu ispred glagola. Za razliku od hrvatskog, gdje se povratna zamjenica 'se' često stavlja iza ili se izostavlja, u talijanskom je obavezna. Također, za opisivanje vremena koristimo izraze poput 'fa caldo' ili 'piove' koji ne traže subjekt.",
+    "patternFormula": "subjekt (opcionalno) + povratna zamjenica (mi/ti/si...) + glagol u prezentu",
     "patternTable": [
       {
-        "cue": "Buying time in speech",
-        "form": "allora / dunque",
-        "example": "Allora, che fai stamattina?"
+        "cue": "ja (ustajati se)",
+        "form": "mi alzo",
+        "example": "Io mi alzo presto la mattina."
       },
       {
-        "cue": "Expressing weather",
-        "form": "fa + adjective / c'è + noun",
-        "example": "Fa freddo e c'è il sole."
+        "cue": "ti (prati se)",
+        "form": "ti lavi",
+        "example": "Tu ti lavi la faccia."
       },
       {
-        "cue": "Morning reflexive action",
-        "form": "mi sveglio / ti alzi",
-        "example": "Mi sveglio presto ogni giorno."
+        "cue": "on/ona (odijevati se)",
+        "form": "si veste",
+        "example": "Lui si veste velocemente."
       },
       {
-        "cue": "Softening an opinion",
-        "form": "secondo me / insomma",
-        "example": "Insomma, preferisco restare a casa."
+        "cue": "vrijeme (toplo je)",
+        "form": "fa caldo",
+        "example": "Oggi fa caldo fuori."
+      },
+      {
+        "cue": "vrijeme (pada kiša)",
+        "form": "piove",
+        "example": "Ecco perché piove spesso."
       }
     ],
     "commonTraps": [
-      "Forgetting to place the reflexive pronoun before the verb (saying 'io sveglio' instead of 'mi sveglio').",
-      "Translating English weather constructions directly as 'fa sole' instead of the correct Italian 'c'è il sole'."
+      "Doslovno prevođenje hrvatskog 'ja se dižem' bez promjene zamjenice za svako lice (npr. zaboravljanje da je za 'ti' oblik 'ti ti lavi' odnosno 'ti lavi').",
+      "Korištenje glagola 'essere' umjesto 'fare' za izraze o vremenu (npr. pogrešno 'è caldo' umjesto 'fa caldo')."
     ],
     "examples": [
       {
-        "italian": "Allora, ti alzi presto la mattina?",
-        "english": "So, do you get up early in the morning?",
-        "highlight": "ti alzi"
+        "italian": "Ogni mattina mi alzo alle sette.",
+        "english": "Every morning I get up at seven.",
+        "highlight": "mi alzo"
       },
       {
-        "italian": "Guarda, oggi fa proprio freddo fuori.",
-        "english": "Look, today it is really cold outside.",
-        "highlight": "fa proprio freddo"
+        "italian": "Che tempo fa oggi? Fa freddo.",
+        "english": "What's the weather like today? It's cold.",
+        "highlight": "fa freddo"
       },
       {
-        "italian": "Insomma, dipende dal tempo.",
-        "english": "Well, it depends on the weather.",
-        "highlight": "Insomma"
+        "italian": "Prima mi lavo e poi faccio colazione.",
+        "english": "First I wash up and then I have breakfast.",
+        "highlight": "mi lavo"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "allora",
-      "italian": "allora",
-      "english": "so / well",
-      "partOfSpeech": "adverb",
-      "usageNote": "Extremely common conversational filler used to start a sentence or turn.",
-      "exampleItalian": "Allora, andiamo?",
-      "exampleEnglish": "So, shall we go?"
+      "lemma": "alzarsi",
+      "italian": "alzarsi",
+      "english": "ustajati se",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Povratni glagol koji se konjugira s pomoćnim glagolom 'essere' u složenim vremenima.",
+      "exampleItalian": "Mi alzo sempre presto.",
+      "exampleEnglish": "Uvijek ustajem rano."
     },
     {
-      "lemma": "insomma",
-      "italian": "insomma",
-      "english": "in short / well / so-so",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to express hesitation, summarize, or indicate a mixed feeling.",
-      "exampleItalian": "Insomma, non è facile.",
-      "exampleEnglish": "Well, it's not easy."
+      "lemma": "lavarsi",
+      "italian": "lavarsi",
+      "english": "prati se",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Često se koristi u kontekstu jutarnje higijene.",
+      "exampleItalian": "Dopo la sveglia, mi lavo.",
+      "exampleEnglish": "Nakon buđenja, perem se."
     },
     {
-      "lemma": "guarda",
-      "italian": "guarda",
-      "english": "look (here)",
-      "partOfSpeech": "verb",
-      "usageNote": "Imperative form of guardare used to draw attention to a point.",
-      "exampleItalian": "Guarda che bel tempo!",
-      "exampleEnglish": "Look what nice weather!"
+      "lemma": "vestirsi",
+      "italian": "vestirsi",
+      "english": "odijevati se",
+      "partOfSpeech": "reflexive verb",
+      "usageNote": "Nepravilni povratni glagol u prezentu (io mi vesto, tu ti vesti...).",
+      "exampleItalian": "Mi vesto velocemente.",
+      "exampleEnglish": "Brzo se odijevam."
     },
     {
-      "lemma": "magari",
-      "italian": "magari",
-      "english": "maybe / I wish",
-      "partOfSpeech": "adverb",
-      "usageNote": "Expresses strong desire or a tentative possibility.",
-      "exampleItalian": "Magari andiamo al mare domani.",
-      "exampleEnglish": "Maybe we'll go to the seaside tomorrow."
+      "lemma": "tempo",
+      "italian": "il tempo",
+      "english": "vrijeme",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se i u značenju vremenske prognoze i u značenju vremena (sati/dani).",
+      "exampleItalian": "Com'è il tempo oggi?",
+      "exampleEnglish": "Kakvo je vrijeme danas?"
     },
     {
-      "lemma": "neanche",
-      "italian": "neanche",
-      "english": "not even / neither",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to negate inclusively in conversation.",
-      "exampleItalian": "Non ho tempo, e neanche voglia.",
-      "exampleEnglish": "I don't have time, nor the desire."
+      "lemma": "caldo",
+      "italian": "caldo",
+      "english": "toplo / vruće",
+      "partOfSpeech": "adjective / noun",
+      "usageNote": "U vremenskim izrazima ide uz glagol 'fare' (fa caldo).",
+      "exampleItalian": "Oggi fa molto caldo.",
+      "exampleEnglish": "Danas je jako vruće."
     },
     {
-      "lemma": "comunque",
-      "italian": "comunque",
-      "english": "anyway / however",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to pivot back to a main point or dismiss a side detail.",
-      "exampleItalian": "Comunque, devo scappare.",
-      "exampleEnglish": "Anyway, I have to run."
+      "lemma": "freddo",
+      "italian": "freddo",
+      "english": "hladno / hladnoća",
+      "partOfSpeech": "adjective / noun",
+      "usageNote": "Također ide uz glagol 'fare' (fa freddo).",
+      "exampleItalian": "In inverno fa freddo.",
+      "exampleEnglish": "Zimi je hladno."
+    },
+    {
+      "lemma": "sole",
+      "italian": "il sole",
+      "english": "sunce",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Koristi se u izrazu 'c'è il sole' (sunčano je).",
+      "exampleItalian": "Fuori c'è il sole.",
+      "exampleEnglish": "Vani je sunčano."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia meet outside their apartment building on a brisk autumn morning and chat about their routines and the weather.",
+    "setting": "Marco i Ana razgovaraju ujutro u kuhinji o planovima i vremenu vani.",
     "register": "informal",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Buongiorno Giulia! Allora, ti sei alzata presto stamattina?",
-        "english": "Good morning Giulia! So, did you get up early this morning?",
-        "note": "Informal greeting using 'allora' to engage the interlocutor.",
+        "italian": "Buongiorno Ana! A che ora ti alzi di solito?",
+        "english": "Good morning Ana! What time do you usually get up?",
+        "note": "Klasično jutarnje pitanje s povratnim glagolom.",
         "keyTokens": [
           {
-            "surface": "Allora",
-            "lemma": "allora",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "so",
-            "grammarNote": "Standard conversational opener."
-          },
-          {
-            "surface": "ti sei alzata",
+            "surface": "ti alzi",
             "lemma": "alzarsi",
-            "partOfSpeech": "verb (passato prossimo)",
-            "contextualMeaning": "did you get up",
-            "grammarNote": "Reflexive verb taking essere in the compound past."
+            "partOfSpeech": "reflexive verb (2nd sg.)",
+            "contextualMeaning": "ti se dižeš",
+            "grammarNote": "Povratni glagol u 2. licu jednine prezenta."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Guarda, sì! Mi sveglio sempre alle sei perché devo correre.",
-        "english": "Look, yes! I always wake up at six because I have to rush.",
-        "note": "Uses 'guarda' for emphasis.",
+        "speaker": "Ana",
+        "italian": "Buongiorno Marco! Di solito mi alzo alle sette in punto.",
+        "english": "Good morning Marco! Usually I get up at seven sharp.",
+        "note": "Odgovor na pitanje o rutini.",
         "keyTokens": [
           {
-            "surface": "Guarda",
-            "lemma": "guardare",
-            "partOfSpeech": "verb (imperative)",
-            "contextualMeaning": "look",
-            "grammarNote": "Used here purely as a pragmatic filler."
-          },
-          {
-            "surface": "Mi sveglio",
-            "lemma": "svegliarsi",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I wake up",
-            "grammarNote": "Reflexive verb in the present tense."
+            "surface": "mi alzo",
+            "lemma": "alzarsi",
+            "partOfSpeech": "reflexive verb (1st sg.)",
+            "contextualMeaning": "ja se dižem",
+            "grammarNote": "Povratna zamjenica 'mi' stoji ispred glagola."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Ti capisco. Fuori fa un freddo cane e c'è anche la nebbia.",
-        "english": "I understand you. Outside it's freezing cold and there is also fog.",
-        "note": "Idiomatic weather expression 'fa un freddo cane'.",
+        "italian": "Hai già guardato che tempo fa fuori?",
+        "english": "Have you already checked what the weather is like outside?",
+        "note": "Uvođenje teme o vremenu.",
         "keyTokens": [
           {
-            "surface": "fa un freddo cane",
-            "lemma": "fare un freddo cane",
-            "partOfSpeech": "idiomatic phrase",
-            "contextualMeaning": "it's freezing cold",
-            "grammarNote": "Common informal Italian weather idiom."
+            "surface": "che tempo fa",
+            "lemma": "fare tempo",
+            "partOfSpeech": "phrasal expression",
+            "contextualMeaning": "kakvo je vrijeme",
+            "grammarNote": "Bezlični izraz s glagolom fare."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Insomma, preferivo l'estate. Comunque, adesso devo proprio andare in ufficio.",
-        "english": "Well, I preferred summer. Anyway, now I really have to go to the office.",
-        "note": "Transitioning with 'comunque'.",
+        "speaker": "Ana",
+        "italian": "No, adesso vado alla finestra. Oh, guarda, c'è il sole!",
+        "english": "No, now I'm going to the window. Oh, look, it's sunny!",
+        "note": "Reakcija na trenutačnu situaciju.",
         "keyTokens": [
           {
-            "surface": "Insomma",
-            "lemma": "insomma",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "well / all in all",
-            "grammarNote": "Expresses a sigh or mixed feeling."
-          },
-          {
-            "surface": "Comunque",
-            "lemma": "comunque",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "anyway",
-            "grammarNote": "Used to change the subject or wrap up."
+            "surface": "c'è il sole",
+            "lemma": "esserci",
+            "partOfSpeech": "idiomatic expression",
+            "contextualMeaning": "sunčano je",
+            "grammarNote": "Izraz za postojanje nečega (ima sunca)."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Va bene, buona giornata allora! Copriti bene!",
-        "english": "Alright, have a good day then! Bundle up well!",
-        "note": "Using the reflexive 'coprirsi'.",
+        "italian": "Che bello! Allora oggi fa caldo, non serve la giacca pesante.",
+        "english": "How nice! So today it's warm, we don't need a heavy jacket.",
+        "note": "Zaključak o odjeći.",
         "keyTokens": [
           {
-            "surface": "Copriti",
-            "lemma": "coprirsi",
-            "partOfSpeech": "verb (imperative)",
-            "contextualMeaning": "bundle yourself up",
-            "grammarNote": "Reflexive imperative for 'tu'."
+            "surface": "fa caldo",
+            "lemma": "fare caldo",
+            "partOfSpeech": "weather expression",
+            "contextualMeaning": "toplo je",
+            "grammarNote": "Standardni opis toplog vremena."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Esatto. Vado a prepararmi un buon caffè.",
+        "english": "Exactly. I'm going to prepare a good coffee for myself.",
+        "note": "Prijelaz na radnju u kući.",
+        "keyTokens": [
+          {
+            "surface": "prepararmi",
+            "lemma": "prepararsi",
+            "partOfSpeech": "reflexive infinitive",
+            "contextualMeaning": "pripremiti sebi",
+            "grammarNote": "Povratna zamjenica spojena je na infinitiv glagola."
           }
         ]
       }
@@ -223,55 +231,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___, che facciamo stasera? Restiamo a casa?",
-      "answer": "Allora",
+      "sentenceWithBlank": "Ogni mattina io ___ alle sei e mezza.",
+      "answer": "mi alzo",
       "distractors": [
-        "Invece",
-        "Neanche",
-        "Mentre"
+        "ti alzi",
+        "si alza",
+        "ci alziamo"
       ],
-      "englishTranslation": "So, what are we doing tonight? Are we staying home?",
-      "grammarTag": "conversational_fillers",
-      "explanationEnglish": "'Allora' is the ideal conversational opener to initiate a question or proposal."
+      "englishTranslation": "Every morning I get up at half past six.",
+      "grammarTag": "reflexive_present",
+      "explanationEnglish": "Uz subjekt 'io' u prvoj osobi jednine povratni glagol 'alzarsi' glasi 'mi alzo'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Fuori piove e ___ il sole.",
-      "answer": "non c'è",
+      "sentenceWithBlank": "Oggi il tempo è brutto e ___.",
+      "answer": "piove",
       "distractors": [
-        "non fa",
-        "non è",
-        "non sta"
+        "fa sole",
+        "è caldo",
+        "c'è caldo"
       ],
-      "englishTranslation": "Outside it's raining and there is no sun.",
+      "englishTranslation": "Today the weather is bad and it's raining.",
       "grammarTag": "weather_expressions",
-      "explanationEnglish": "Existence of weather elements like the sun uses 'c'è' (there is), negated as 'non c'è'."
+      "explanationEnglish": "Za kišu koristimo bezlični glagol 'piove'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "___, non è il massimo, ma possiamo farlo.",
-      "answer": "Insomma",
+      "sentenceWithBlank": "Guarda fuori dalla finestra, ___ il sole!",
+      "answer": "c'è",
       "distractors": [
-        "Magari",
-        "Dunque",
-        "Presto"
+        "fa",
+        "è",
+        "ha"
       ],
-      "englishTranslation": "Well, it's not the best, but we can do it.",
-      "grammarTag": "pragmatic_markers",
-      "explanationEnglish": "'Insomma' is used to express hesitation or a lukewarm assessment."
+      "englishTranslation": "Look out the window, it's sunny!",
+      "grammarTag": "weather_expressions",
+      "explanationEnglish": "Izraz za sunčano vrijeme glasi 'c'è il sole'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "La mattina ___ presto per fare colazione con calma.",
-      "answer": "mi alzo",
+      "sentenceWithBlank": "Prima di uscire, tu ___ con una giacca pesante.",
+      "answer": "ti vesti",
       "distractors": [
-        "alzo mi",
-        "mi alzi",
-        "ti alzo"
+        "mi vesto",
+        "si veste",
+        "ci vestiamo"
       ],
-      "englishTranslation": "In the morning I get up early to have breakfast calmly.",
+      "englishTranslation": "Before going out, you dress with a heavy jacket.",
       "grammarTag": "reflexive_present",
-      "explanationEnglish": "The first-person singular reflexive present of 'alzarsi' is 'mi alzo'."
+      "explanationEnglish": "Uz zamjenicu 'tu' koristimo oblik 'ti vesti'."
     }
   ],
   "verbDrills": [
@@ -280,103 +288,102 @@
       "infinitive": "alzarsi",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Tutti i giorni ___ alle sette in punto.",
+      "contextSentenceWithBlank": "Io ___ sempre presto la mattina.",
       "conjugatedAnswer": "mi alzo",
       "distractors": [
         "ti alzi",
         "si alza",
-        "ci alziamo"
+        "vi alzate"
       ],
-      "englishTranslation": "Every day I get up at seven sharp.",
-      "explanationEnglish": "For 'io' with 'alzarsi', the reflexive pronoun is 'mi' and the verb ending is '-o'."
+      "englishTranslation": "I always get up early in the morning.",
+      "explanationEnglish": "Prva osoba jednine povratnog glagola 'alzarsi' je 'mi alzo'."
     },
     {
       "id": "verb-2",
-      "infinitive": "prepararsi",
+      "infinitive": "lavarsi",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Quanto tempo impieghi quando ___ per uscire?",
-      "conjugatedAnswer": "ti prepari",
+      "contextSentenceWithBlank": "Tu ___ la faccia con acqua fredda.",
+      "conjugatedAnswer": "ti lavi",
       "distractors": [
-        "mi preparo",
-        "si prepara",
-        "vi preparate"
+        "mi lavo",
+        "si lava",
+        "ci laviamo"
       ],
-      "englishTranslation": "How much time do you take when you get ready to go out?",
-      "explanationEnglish": "For 'tu', the reflexive pronoun is 'ti' and the verb ending for -are verbs is '-i'."
+      "englishTranslation": "You wash your face with cold water.",
+      "explanationEnglish": "Druga osoba jednine glasi 'ti lavi'."
     },
     {
       "id": "verb-3",
       "infinitive": "vestirsi",
       "tense": "presente indicativo",
       "person": "lui / lei",
-      "contextSentenceWithBlank": "Prima di uscire, Marco ___ con un maglione pesante.",
+      "contextSentenceWithBlank": "Maria ___ con un abito elegante.",
       "conjugatedAnswer": "si veste",
       "distractors": [
         "ti vesti",
         "mi vesto",
-        "ci vestiamo"
+        "si vestono"
       ],
-      "englishTranslation": "Before going out, Marco gets dressed in a heavy sweater.",
-      "explanationEnglish": "For third-person singular (lui/lei), the reflexive pronoun is 'si' and 'vestirsi' conjugates to 'veste'."
+      "englishTranslation": "Maria dresses in an elegant outfit.",
+      "explanationEnglish": "Treća osoba jednine (ona) koristi oblik 'si veste'."
     },
     {
       "id": "verb-4",
       "infinitive": "addormentarsi",
       "tense": "presente indicativo",
       "person": "noi",
-      "contextSentenceWithBlank": "La sera guardiamo la TV e tardi ___ sul divano.",
+      "contextSentenceWithBlank": "Noi ___ tardi la sera.",
       "conjugatedAnswer": "ci addormentiamo",
       "distractors": [
         "vi addormentate",
         "si addormentano",
         "mi addormento"
       ],
-      "englishTranslation": "In the evening we watch TV and fall asleep late on the couch.",
-      "explanationEnglish": "For 'noi', the reflexive pronoun is 'ci' and the verb ending is '-iamo'."
+      "englishTranslation": "We fall asleep late in the evening.",
+      "explanationEnglish": "Prva osoba množine glasi 'ci addormentiamo'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "So, do you get up early every morning?",
+      "englishCue": "Recite na talijanskom: 'Ja ustajem rano ujutro.'",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Allora, ti alzi presto ogni mattina?",
+      "targetItalian": "Mi alzo presto la mattina.",
       "acceptableVariants": [
-        "Allora, ti svegli presto la mattina?"
+        "Io mi alzo presto la mattina."
       ],
-      "keyGrammarPoint": "Use of 'allora' filler and second-person reflexive 'ti alzi'."
+      "keyGrammarPoint": "Uporaba povratnog glagola u 1. licu jednine."
     },
     {
       "id": "recall-2",
-      "englishCue": "Look, today it's raining and it's cold outside.",
+      "englishCue": "Recite na talijanskom: 'Kakvo je vrijeme danas? Vruće je.'",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Guarda, oggi piove e fa freddo fuori.",
+      "targetItalian": "Che tempo fa oggi? Fa caldo.",
       "acceptableVariants": [
-        "Guarda, oggi piove e fa freddo."
+        "Com'è il tempo oggi? Fa caldo."
       ],
-      "keyGrammarPoint": "Combining 'guarda', weather verb 'piove', and impersonal 'fa freddo'."
+      "keyGrammarPoint": "Bezlični izrazi za vrijeme (fare tempo / fare caldo)."
     },
     {
       "id": "recall-3",
-      "englishCue": "Well, I wash up and get dressed quickly.",
+      "englishCue": "Recite na talijanskom: 'Vani je sunčano.'",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Insomma, mi lavo e mi vesto velocemente.",
+      "targetItalian": "Fuori c'è il sole.",
       "acceptableVariants": [
-        "Insomma, mi lavo e mi vesto in fretta."
+        "C'è il sole fuori."
       ],
-      "keyGrammarPoint": "Use of 'insomma' and chained reflexive verbs 'mi lavo' and 'mi vesto'."
+      "keyGrammarPoint": "Izraz s 'esserci' za sunčano vrijeme."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are talking to a colleague about your morning routine and today's weather. Write 3 to 4 sentences in Italian describing when you wake up, how the weather is outside, and how you get ready.",
+    "prompt": "Zamislite da razgovarate s prijateljem i opisujete svoju jutarnju rutinu te kakvo je vrijeme vani. Napišite kratak dijalog od 3 do 4 rečenice koristeći povratne glagole i izraze za vrijeme.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "Conversational opener (allora / insomma)",
-      "Reflexive present verbs (mi sveglio, mi preparo)",
-      "Weather expressions (fa freddo / piove / c'è il sole)"
+      "reflexive verbs (mi alzo, mi lavo)",
+      "weather expressions (fa caldo, c'è il sole)"
     ],
-    "modelResponseItalian": "Allora, stamattina mi sveglio alle sette. Fuori c'è il sole ma fa un po' freddo. Prima di uscire, mi lavo rapidamente e mi vesto con una giacca pesante.",
-    "modelResponseEnglish": "So, this morning I wake up at seven. Outside there is sun but it's a bit cold. Before going out, I wash quickly and get dressed with a heavy jacket."
+    "modelResponseItalian": "Buongiorno! Io mi alzo alle sette ogni giorno. Prima mi lavo e poi faccio colazione. Guarda fuori, oggi c'è il sole e fa molto caldo.",
+    "modelResponseEnglish": "Good morning! I get up at seven every day. First I wash up and then I have breakfast. Look outside, today it's sunny and very warm."
   }
 }

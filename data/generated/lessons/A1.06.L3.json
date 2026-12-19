@@ -4,8 +4,8 @@
     "moduleId": "A1.06",
     "cefrLevel": "A1",
     "orderIndex": 3,
-    "title": "Practice: City Landmarks and Movement Verbs",
-    "objective": "Consolidate the irregular verbs andare, venire, and fare alongside existential c'è / ci sono and spatial prepositions in urban contexts.",
+    "title": "Vježba: Integrirana praksa kretanja i smještaja u gradu",
+    "objective": "Vježbati nepravilne glagole andare, venire i fare, prostorne izraze c'è / ci sono te prijedloge mjesta u praktičnim kontekstima gradske svakodnevice.",
     "estimatedMinutes": 16,
     "grammarTags": [
       "andare_venire_fare",
@@ -15,213 +15,206 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Mastering Movement, Existence, and Position in the City",
-    "conciseRule": "Combine high-frequency irregular verbs (andare, venire, fare) with the existential forms c'è and ci sono to describe and navigate urban environments. Use exact spatial prepositions like davanti a, vicino a, and tra to anchor places precisely.",
-    "patternFormula": "Subject + [andare/venire/fare] + preposition + place  //  C'è / Ci sono + noun + prepositional phrase",
+    "headline": "Pregled nepravilnih glagola, lokacije i postojanja",
+    "conciseRule": "U ovoj lekciji spajamo tri ključna elementa: nepravilne glagole (andare, venire, fare), izraze za postojanje (c'è / ci sono) te prijedloge mjesta. Za razliku od hrvatskog, talijanski koristi obvezne spojene prijedloge (articolate preposizioni) kada se spajaju s određenim članovima.",
+    "patternFormula": "Lokacija: C'è / Ci sono + odrednica + prijedlog (in, a, su, tra) + član + imenica",
     "patternTable": [
       {
-        "cue": "andare (to go)",
-        "form": "vado / vai / va / andiamo / andate / vanno",
-        "example": "Vado in centro con il tram."
+        "cue": "Idem u centar (andare)",
+        "form": "vado in centro",
+        "example": "Io vado in centro a piedi."
       },
       {
-        "cue": "venire (to come)",
-        "form": "vengo / vieni / viene / veniamo / venite / vengono",
-        "example": "Vieni con me al museo?"
+        "cue": "Dolaziš li iz grada? (venire)",
+        "form": "vieni da...",
+        "example": "Vieni da casa mia?"
       },
       {
-        "cue": "fare (to do/make)",
-        "form": "faccio / fai / fa / facciamo / fate / fanno",
-        "example": "Facciamo una passeggiata."
+        "cue": "Što radiš? (fare)",
+        "form": "che fai?",
+        "example": "Cosa fai stasera?"
       },
       {
-        "cue": "Existence (singular/plural)",
-        "form": "c'è / ci sono",
-        "example": "C'è una banca vicino alla piazza."
+        "cue": "Postoji / Nalazi se (jednina)",
+        "form": "c'è",
+        "example": "C'è una banca vicina."
       },
       {
-        "cue": "Spatial Preposition",
-        "form": "davanti a / vicino a / tra / su",
-        "example": "Il bar è tra la farmacia e la banca."
+        "cue": "Postoje / Nalaze se (množina)",
+        "form": "ci sono",
+        "example": "Ci sono molti negozi."
       }
     ],
     "commonTraps": [
-      "Confusing andare (vado) with venire (vengo) when talking about motion toward the speaker.",
-      "Using c'è with plural nouns instead of ci sono.",
-      "Forgetting to combine prepositions with definite articles (e.g., a + il = al, di + la = della)."
+      "Miješanje oblika glagola andare (vado) i venire (vengo) – zapamtite da andare znači kretanje prema nečemu, a venire kretanje prema govorniku.",
+      "Korištenje samo prijedloga bez člana (npr. 'in banca' umjesto ispravnog spajanja kad je potrebno, ili zaboravljanje da se 'a' pretvara u 'al' pred muškim rodom).",
+      "Korištenje oblika 'c'è' uz imenice u množini – za množinu uvijek koristite 'ci sono'."
     ],
     "examples": [
       {
-        "italian": "Vado al supermercato che è vicino alla stazione.",
-        "english": "I am going to the supermarket which is near the station.",
-        "highlight": "Vado al"
+        "italian": "Vicino alla stazione c'è un grande albergo.",
+        "english": "Near the station there is a big hotel.",
+        "highlight": "c'è"
       },
       {
-        "italian": "Ci sono molti negozi famosi in questa strada.",
-        "english": "There are many famous shops on this street.",
-        "highlight": "Ci sono"
+        "italian": "Noi andiamo in centro perché facciamo shopping.",
+        "english": "We are going downtown because we are doing shopping.",
+        "highlight": "andiamo"
       },
       {
-        "italian": "Cosa fai stasera? Vengo in centro.",
-        "english": "What are you doing tonight? I'm coming downtown.",
-        "highlight": "fai"
+        "italian": "Da dove vieni?",
+        "english": "Where do you come from?",
+        "highlight": "vieni"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "la piazza",
-      "italian": "la piazza",
-      "english": "square / plaza",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Central social hub in Italian towns and cities.",
-      "exampleItalian": "La piazza principale è molto animata.",
-      "exampleEnglish": "The main square is very lively."
+      "lemma": "il semaforo",
+      "italian": "il semaforo",
+      "english": "semafor",
+      "partOfSpeech": "muški rod (noun)",
+      "usageNote": "Koristi se kod davanja uputa u prometu.",
+      "exampleItalian": "Al semaforo gira a sinistra.",
+      "exampleEnglish": "Kod semafora skreni lijevo."
     },
     {
-      "lemma": "il tram",
-      "italian": "il tram",
-      "english": "tram / streetcar",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Invariable noun borrowed from English.",
-      "exampleItalian": "Prendiamo il tram numero nove.",
-      "exampleEnglish": "Let's take tram number nine."
+      "lemma": "diritto",
+      "italian": "diritto",
+      "english": "ravno",
+      "partOfSpeech": "prilog (adverb)",
+      "usageNote": "Često se koristi u kombinaciji s glagolom andare.",
+      "exampleItalian": "Vai sempre diritto.",
+      "exampleEnglish": "Idi uvijek ravno."
     },
     {
       "lemma": "la fermata",
       "italian": "la fermata",
-      "english": "stop (bus/tram)",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Used for buses and trams, unlike stazione for trains.",
-      "exampleItalian": "La fermata dell'autobus è davanti al teatro.",
-      "exampleEnglish": "The bus stop is in front of the theater."
+      "english": "stajalište / stanica (autobusna)",
+      "partOfSpeech": "ženski rod (noun)",
+      "usageNote": "Odnosi se na javni prijevoz, ne na željezničku stanicu (stazione).",
+      "exampleItalian": "La fermata del bus è davanti al bar.",
+      "exampleEnglish": "Autobusna stanica je ispred kafića."
     },
     {
-      "lemma": "vicino a",
-      "italian": "vicino a",
-      "english": "near / close to",
-      "partOfSpeech": "prepositional phrase",
-      "usageNote": "Combines with definite articles (e.g., vicino alla banca).",
-      "exampleItalian": "Abito vicino al parco cittadino.",
-      "exampleEnglish": "I live near the city park."
+      "lemma": "attraversare",
+      "italian": "attraversare",
+      "english": "prijeći / prelaziti",
+      "partOfSpeech": "glagol (verb)",
+      "usageNote": "Pravilni glagol prve konjugacije (-are).",
+      "exampleItalian": "Devi attraversare la strada qui.",
+      "exampleEnglish": "Moraš prijeći ulicu ovdje."
     },
     {
-      "lemma": "davanti a",
-      "italian": "davanti a",
-      "english": "in front of",
-      "partOfSpeech": "prepositional phrase",
-      "usageNote": "Indicates physical orientation facing something.",
-      "exampleItalian": "Ci incontriamo davanti alla cattedrale.",
-      "exampleEnglish": "We are meeting in front of the cathedral."
+      "lemma": "la mappa",
+      "italian": "la mappa",
+      "english": "karta / plan grada",
+      "partOfSpeech": "ženski rod (noun)",
+      "usageNote": "Sinonim je i 'la piantina' za plan grada.",
+      "exampleItalian": "Guarda la mappa della città.",
+      "exampleEnglish": "Pogledaj kartu grada."
     },
     {
-      "lemma": "tra",
-      "italian": "tra",
-      "english": "between / among",
-      "partOfSpeech": "preposition",
-      "usageNote": "Interchangeable with 'fra' in most spatial contexts.",
-      "exampleItalian": "La farmacia è tra la banca e il bar.",
-      "exampleEnglish": "The pharmacy is between the bank and the café."
+      "lemma": "lontano",
+      "italian": "lontano",
+      "english": "daleko",
+      "partOfSpeech": "prilog / pridjev (adverb/adjective)",
+      "usageNote": "Često dolazi s prijedlogom da (lontano da).",
+      "exampleItalian": "Il museo non è lontano da qui.",
+      "exampleEnglish": "Muzej nije daleko od ovdje."
     }
   ],
   "dialogue": {
-    "setting": "Marco and Giulia meet near the central square to plan their afternoon in the city.",
-    "register": "informal",
+    "setting": "Turist pita prolaznika za upute do glavnog trga u gradu.",
+    "register": "neutral",
     "lines": [
       {
         "speaker": "Marco",
-        "italian": "Ciao Giulia! Dove vai adesso?",
-        "english": "Hi Giulia! Where are you going now?",
-        "note": "Uses the second-person singular of andare (vai).",
+        "italian": "Scusi, sa dove c'è una fermata del tram?",
+        "english": "Ispričajte me, znate li gdje je tramvajsko stajalište?",
+        "note": "Korištenje izraza 'c'è' za traženje lokacije u jednini.",
         "keyTokens": [
-          {
-            "surface": "vai",
-            "lemma": "andare",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "are you going",
-            "grammarNote": "Irregular present indicative form of andare."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Vado al supermercato perché non c'è latte a casa.",
-        "english": "I'm going to the supermarket because there is no milk at home.",
-        "note": "Combines vado al (andare + a + il) and existential c'è.",
-        "keyTokens": [
-          {
-            "surface": "Vado al",
-            "lemma": "andare",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "I am going to the",
-            "grammarNote": "Contraction of preposition a and masculine article il."
-          },
           {
             "surface": "c'è",
             "lemma": "ci essere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "there is",
-            "grammarNote": "Singular existential construction."
+            "partOfSpeech": "verb (expression)",
+            "contextualMeaning": "ima / postoji",
+            "grammarNote": "Bezlična konstrukcija za jedninu."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Sì, certo! Vai diritto fino al semaforo e poi gira a sinistra.",
+        "english": "Da, naravno! Idi ravno do semafora i onda skreni lijevo.",
+        "note": "Imperativ glagola andare (vai) u neformalnom obraćanju.",
+        "keyTokens": [
+          {
+            "surface": "Vai",
+            "lemma": "andare",
+            "partOfSpeech": "verb (2nd sg. present)",
+            "contextualMeaning": "idi",
+            "grammarNote": "Nepravilni prezent glagola andare."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Ah, capisco. Ti va bene se vengo con te?",
-        "english": "Ah, I see. Do you mind if I come with you?",
-        "note": "Ti va bene is a common idiom for 'do you agree / suit you'.",
+        "italian": "E per andare al duomo? È molto lontano?",
+        "english": "A za ići do katedrale? Je li jako daleko?",
+        "note": "Upotreba prijedloga 'al' (a + il).",
         "keyTokens": [
           {
-            "surface": "vengo",
-            "lemma": "venire",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I come",
-            "grammarNote": "First-person singular of venire."
+            "surface": "andare",
+            "lemma": "andare",
+            "partOfSpeech": "verb (infinitive)",
+            "contextualMeaning": "ići",
+            "grammarNote": "Osnovni oblik glagola kretanja."
           }
         ]
       },
       {
-        "speaker": "Giulia",
-        "italian": "Certamente! Il supermercato è vicino alla fermata del tram.",
-        "english": "Certainly! The supermarket is near the tram stop.",
-        "note": "Uses the spatial preposition vicino alla.",
-        "keyTokens": [
-          {
-            "surface": "vicino alla",
-            "lemma": "vicino a",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "near the",
-            "grammarNote": "Prepositional phrase combining vicino a with feminine la."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Perfetto. Dopo facciamo una passeggiata in centro?",
-        "english": "Perfect. Shall we take a walk downtown afterwards?",
-        "note": "Uses fare in the collocation fare una passeggiata.",
-        "keyTokens": [
-          {
-            "surface": "facciamo",
-            "lemma": "fare",
-            "partOfSpeech": "verb (1st pl. present)",
-            "contextualMeaning": "we do / we take",
-            "grammarNote": "First-person plural present of fare."
-          }
-        ]
-      },
-      {
-        "speaker": "Giulia",
-        "italian": "Ottima idea! Ci sono molti posti belli da vedere.",
-        "english": "Great idea! There are many beautiful places to see.",
-        "note": "Uses plural ci sono with molti posti.",
+        "speaker": "Anna",
+        "italian": "No, non è lontano. Ci sono molti negozi belli lungo la strada.",
+        "english": "Ne, nije daleko. Ima mnogo lijepih trgovina duž puta.",
+        "note": "Upotreba 'ci sono' za množinu.",
         "keyTokens": [
           {
             "surface": "Ci sono",
             "lemma": "ci essere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "there are",
-            "grammarNote": "Plural existential construction."
+            "partOfSpeech": "verb (expression)",
+            "contextualMeaning": "ima / postoje",
+            "grammarNote": "Bezlična konstrukcija za množinu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto. Io e i miei amici veniamo da Roma oggi.",
+        "english": "Savršeno. Moji prijatelji i ja dolazimo iz Rima danas.",
+        "note": "Glagol venire u prvom licu množine (veniamo).",
+        "keyTokens": [
+          {
+            "surface": "veniamo",
+            "lemma": "venire",
+            "partOfSpeech": "verb (1st pl. present)",
+            "contextualMeaning": "dolazimo",
+            "grammarNote": "Prezent glagola venire."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Benvenuti! Fate attenzione quando attraversate la strada.",
+        "english": "Dobrodošli! Pazite kada prelazite cestu.",
+        "note": "Glagol fare u izrazu 'fare attenzione' (paziti).",
+        "keyTokens": [
+          {
+            "surface": "Fate",
+            "lemma": "fare",
+            "partOfSpeech": "verb (2nd pl. imperative)",
+            "contextualMeaning": "činite / radite",
+            "grammarNote": "Imperativ množine glagola fare."
           }
         ]
       }
@@ -230,68 +223,68 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Domani mattina io ___ in centro con gli amici.",
-      "answer": "vado",
+      "sentenceWithBlank": "Vicino alla banca ___ un bancomat.",
+      "answer": "c'è",
       "distractors": [
-        "vengo",
-        "faccio",
-        "sono"
+        "ci sono",
+        "sei",
+        "è"
       ],
-      "englishTranslation": "Tomorrow morning I am going downtown with friends.",
-      "grammarTag": "andare_venire_fare",
-      "explanationEnglish": "Use the first-person singular 'vado' for the verb andare with destination 'in centro'."
+      "englishTranslation": "Blizu banke postoji bankomat.",
+      "grammarTag": "ce_ci_sono",
+      "explanationEnglish": "Koristimo 'c'è' jer je imenica 'un bancomat' u jednini."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "___ tre farmacie aperte in questa strada.",
-      "answer": "Ci sono",
+      "sentenceWithBlank": "Noi ___ in centro con l'autobus.",
+      "answer": "andiamo",
       "distractors": [
-        "C'è",
-        "Ecco",
-        "Vanno"
+        "vengo",
+        "fate",
+        "vanno"
       ],
-      "englishTranslation": "There are three open pharmacies on this street.",
-      "grammarTag": "ce_ci_sono",
-      "explanationEnglish": "Use plural 'ci sono' because the following noun ('tre farmacie') is plural."
+      "englishTranslation": "Mi idemo u centar autobusom.",
+      "grammarTag": "andare_venire_fare",
+      "explanationEnglish": "Za subjekt 'noi' nepravilan glagol andare glasi 'andiamo'."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Il teatro si trova ___ la banca e l'ufficio postale.",
+      "sentenceWithBlank": "La farmacia si trova ___ la banca e il bar.",
       "answer": "tra",
       "distractors": [
         "su",
-        "davanti",
-        "in"
+        "in",
+        "da"
       ],
-      "englishTranslation": "The theater is located between the bank and the post office.",
+      "englishTranslation": "Ljekarna se nalazi između banke i kafića.",
       "grammarTag": "place_prepositions",
-      "explanationEnglish": "Use 'tra' (or fra) to indicate a position between two distinct locations."
+      "explanationEnglish": "Prijedlog 'tra' ili 'fra' znači 'između' kada se govori o dvije ili više točaka."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Che cosa ___ stasera per cena?",
-      "answer": "fai",
+      "sentenceWithBlank": "Scusi, da dove ___?",
+      "answer": "venite",
       "distractors": [
-        "vai",
-        "vieni",
-        "sei"
+        "andate",
+        "fai",
+        "c'è"
       ],
-      "englishTranslation": "What are you doing tonight for dinner?",
+      "englishTranslation": "Oprostite, odakle dolazite?",
       "grammarTag": "andare_venire_fare",
-      "explanationEnglish": "Use the second-person singular 'fai' of the verb fare when asking what someone is doing."
+      "explanationEnglish": "Za formalno ili množinsko pitanje 'odakle dolazite (vi)' koristi se oblik glagola venire 'venite'."
     },
     {
       "id": "cloze-5",
-      "sentenceWithBlank": "La fermata del bus è ___ alla stazione centrale.",
-      "answer": "davanti",
+      "sentenceWithBlank": "In questa piazza ___ molti ristoranti storici.",
+      "answer": "ci sono",
       "distractors": [
-        "tra",
-        "su",
-        "in"
+        "c'è",
+        "è",
+        "fanno"
       ],
-      "englishTranslation": "The bus stop is in front of the central station.",
-      "grammarTag": "place_prepositions",
-      "explanationEnglish": "The prepositional phrase 'davanti a' requires 'davanti' before 'alla'."
+      "englishTranslation": "Na ovom trgu ima mnogo povijesnih restorana.",
+      "grammarTag": "ce_ci_sono",
+      "explanationEnglish": "Imenica 'molti ristoranti' je u množini, stoga koristimo 'ci sono'."
     }
   ],
   "verbDrills": [
@@ -299,129 +292,131 @@
       "id": "verb-1",
       "infinitive": "andare",
       "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Sabato ___ tutti insieme al mercato rionale.",
-      "conjugatedAnswer": "andiamo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Dove ___ stasera?",
+      "conjugatedAnswer": "vai",
       "distractors": [
-        "andate",
-        "vanno",
-        "andiamo via"
+        "vado",
+        "va",
+        "andiamo"
       ],
-      "englishTranslation": "On Saturday we are all going together to the neighborhood market.",
-      "explanationEnglish": "The first-person plural of andare is 'andiamo'."
+      "englishTranslation": "Kamo ideš večeras?",
+      "explanationEnglish": "Za zamjenicu 'tu' prezent glagola andare je 'vai'."
     },
     {
       "id": "verb-2",
-      "infinitive": "fare",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu cosa ___ quando arrivi in piazza?",
-      "conjugatedAnswer": "fai",
-      "distractors": [
-        "fanno",
-        "facciamo",
-        "fate"
-      ],
-      "englishTranslation": "What do you do when you arrive in the square?",
-      "explanationEnglish": "The second-person singular of fare is 'fai'."
-    },
-    {
-      "id": "verb-3",
       "infinitive": "venire",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ volentieri con te al parco.",
+      "contextSentenceWithBlank": "Io ___ con te al museo.",
       "conjugatedAnswer": "vengo",
       "distractors": [
         "vieni",
-        "viene",
-        "veniamo"
+        "veniamo",
+        "vengono"
       ],
-      "englishTranslation": "I gladly come with you to the park.",
-      "explanationEnglish": "The first-person singular of venire is 'vengo'."
+      "englishTranslation": "Ja dolazim s tobom u muzej.",
+      "explanationEnglish": "Za prvo lice jednine ('io') glagol venire glasi 'vengo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I ragazzi ___ una passeggiata.",
+      "conjugatedAnswer": "fanno",
+      "distractors": [
+        "fate",
+        "fai",
+        "facciamo"
+      ],
+      "englishTranslation": "Mladi šeću (rade šetnju).",
+      "explanationEnglish": "Za treće lice množine ('loro') glagol fare ima oblik 'fanno'."
     },
     {
       "id": "verb-4",
       "infinitive": "andare",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "I bambini ___ a scuola a piedi ogni mattina.",
-      "conjugatedAnswer": "vanno",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signore, dove ___?",
+      "conjugatedAnswer": "va",
       "distractors": [
+        "vai",
         "vado",
-        "andiamo",
-        "andate"
+        "vanno"
       ],
-      "englishTranslation": "The children go to school on foot every morning.",
-      "explanationEnglish": "The third-person plural of andare is 'vanno'."
+      "englishTranslation": "Gospodine, kamo idete?",
+      "explanationEnglish": "Formalno obraćanje u jedni koriste oblik za treće lice jednine ('Lei va')."
     },
     {
       "id": "verb-5",
       "infinitive": "fare",
       "tense": "presente indicativo",
-      "person": "voi",
-      "contextSentenceWithBlank": "Ragazzi, cosa ___ questo fine settimana?",
-      "conjugatedAnswer": "fate",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ tardi.",
+      "conjugatedAnswer": "facciamo",
       "distractors": [
         "fanno",
-        "fai",
-        "facciamo"
+        "fate",
+        "faccio"
       ],
-      "englishTranslation": "Guys, what are you doing this weekend?",
-      "explanationEnglish": "The second-person plural of fare is 'fate'."
+      "englishTranslation": "Mi kasnimo (doslovno: činimo kasno).",
+      "explanationEnglish": "Za prvo lice množine ('noi') glagol fare glasi 'facciamo'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "I am going to the bank because there is no money in my wallet.",
+      "englishCue": "Ideš li ti u centar grada?",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Vado in banca perché non c'è denaro nel portafoglio.",
+      "targetItalian": "Vai in centro?",
       "acceptableVariants": [
-        "Vado alla banca perché non ci sono soldi nel portafoglio."
+        "Tu vai in centro?",
+        "Vai verso il centro?"
       ],
-      "keyGrammarPoint": "Combines vado (andare) and c'è (existential) with appropriate places."
+      "keyGrammarPoint": "Glagol andare (tu vai) i prijedlog in bez člana ispred gradskih četvrti/centra."
     },
     {
       "id": "recall-2",
-      "englishCue": "Are you coming with me to the central square?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Vieni con me in piazza centrale?",
+      "englishCue": "Iza ugla se nalazi knjižara.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dietro l'angolo c'è una libreria.",
       "acceptableVariants": [
-        "Vieni con me alla piazza principale?"
+        "Dietro l'angolo si trova una libreria."
       ],
-      "keyGrammarPoint": "Uses second-person singular of venire (vieni)."
+      "keyGrammarPoint": "Prijedlog mjesta 'dietro' i bezlični oblik jednine 'c'è'."
     },
     {
       "id": "recall-3",
-      "englishCue": "There are many nice cafes near the theater.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Ci sono molti bar belli vicino al teatro.",
+      "englishCue": "Odakle dolazite?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Da dove venite?",
       "acceptableVariants": [
-        "Vi sono tanti caffè carini vicino al teatro."
+        "Da dove viene?"
       ],
-      "keyGrammarPoint": "Plural existential 'ci sono' paired with spatial preposition 'vicino al'."
+      "keyGrammarPoint": "Korištenje glagola venire u drugom licu množine (ili formalnom obliku viene)."
     },
     {
       "id": "recall-4",
-      "englishCue": "What are you doing tonight? Let's take a walk.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Cosa fai stasera? Facciamo una passeggiata.",
+      "englishCue": "Što radiš ovdje?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Cosa fai qui?",
       "acceptableVariants": [
-        "Che cosa fai stasera? Facciamo una passeggiata."
+        "Che fai qui?",
+        "Che cosa fai qui?"
       ],
-      "keyGrammarPoint": "Combines fare (fai/facciamo) in both question and idiomatic expression."
+      "keyGrammarPoint": "Upitna zamjenica cosa/che i nepravilni glagol fare (tu fai)."
     }
   ],
   "productionTask": {
-    "prompt": "Write a short paragraph in Italian describing your neighborhood. Mention where you go, what facilities exist (using c'è / ci sono), and the spatial relations between at least two landmarks.",
-    "targetSentencesCount": 4,
+    "prompt": "Napišite kratak opis svog dolaska u novi grad i onoga što se nalazi u vašoj ulici. Upotrijebite glagole andare ili venire, izraz c'è / ci sono te barem dva prijedloga mjesta (npr. vicino a, davanti a).",
+    "targetSentencesCount": 3,
     "targetStructures": [
-      "andare / venire / fare conjugation",
-      "c'è / ci sono existential forms",
-      "spatial prepositions (davanti a, vicino a, tra)"
+      "andare / venire oblici",
+      "c'è / ci sono",
+      "prijedlozi mjesta (vicino, davanti, tra)"
     ],
-    "modelResponseItalian": "Abito in un quartiere tranquillo. Vicino a casa mia c'è una grande piazza con una fontana antica. La farmacia si trova tra il supermercato e la fermata del tram. Ogni mattina vado al bar per fare colazione.",
-    "modelResponseEnglish": "I live in a quiet neighborhood. Near my house there is a large square with an old fountain. The pharmacy is located between the supermarket and the tram stop. Every morning I go to the café to have breakfast."
+    "modelResponseItalian": "Oggi vado in centro con il treno. Vicino alla stazione c'è un grande albergo moderno. Davanti all'albergo ci sono molti negozi e un bel parco.",
+    "modelResponseEnglish": "Danas idem u centar vlakom. Blizu stanice nalazi se veliki moderan hotel. Ispred hotela ima mnogo trgovina i lijep park."
   }
 }

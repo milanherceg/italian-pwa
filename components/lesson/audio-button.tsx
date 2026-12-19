@@ -52,8 +52,8 @@ export function AudioButton({
         onClick={() => handlePlay(1.0)}
         aria-label={
           activeRate === 1.0
-            ? "Stop Italian audio"
-            : "Play Italian audio at normal speed"
+            ? "Zaustavi talijanski zvuk"
+            : "Reproduciraj talijanski zvuk normalnom brzinom"
         }
         className={cn(
           "inline-flex size-11 items-center justify-center rounded-lg border transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
@@ -75,8 +75,8 @@ export function AudioButton({
           onClick={() => handlePlay(0.75)}
           aria-label={
             activeRate === 0.75
-              ? "Stop slow Italian audio"
-              : "Play Italian audio at 0.75x speed"
+              ? "Zaustavi usporeni talijanski zvuk"
+              : "Reproduciraj talijanski zvuk brzinom 0.75×"
           }
           className={cn(
             "inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border px-2 text-xs font-medium transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",

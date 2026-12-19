@@ -152,7 +152,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
       setSavedKeys((prev) => ({ ...prev, [tokenStorageKey]: true }));
     } catch (err) {
       setSaveError(
-        err instanceof Error ? err.message : "Could not save card to SRS."
+        err instanceof Error ? err.message : "Nije moguće spremiti karticu u SRS."
       );
     } finally {
       setSaving(false);
@@ -164,10 +164,10 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
       <div className="flex items-start justify-between gap-3">
         <div>
           <span className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
-            Step 2 · Contextual Dialogue
+            Korak 2 · Dijalog u kontekstu
           </span>
           <h1 className="mt-1 text-xl font-semibold tracking-tight text-foreground">
-            Listen & Inspect in Context
+            Slušaj i istraži u kontekstu
           </h1>
         </div>
         <Badge variant="secondary" className="capitalize shrink-0 mt-1">
@@ -181,7 +181,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-border/70 pt-2.5">
           <span className="text-[11px] text-muted-foreground">
-            Tap <span className="underline decoration-primary decoration-dotted font-medium text-primary">highlighted words</span> for grammar & SRS
+            Dodirni <span className="underline decoration-primary decoration-dotted font-medium text-primary">istaknute riječi</span> za gramatiku i SRS
           </span>
           <button
             type="button"
@@ -191,12 +191,12 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
             {allRevealed ? (
               <>
                 <EyeOff aria-hidden="true" className="size-3.5" />
-                Hide English
+                Sakrij prijevode
               </>
             ) : (
               <>
                 <Eye aria-hidden="true" className="size-3.5" />
-                Show all English
+                Prikaži sve prijevode
               </>
             )}
           </button>
@@ -256,7 +256,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
                     <span className="text-foreground">{line.english}</span>
                   ) : (
                     <span className="font-medium text-muted-foreground">
-                      Tap to reveal English translation
+                      Dodirni za prikaz prijevoda
                     </span>
                   )}
                 </button>
@@ -264,7 +264,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
                 {isRevealed && line.note && (
                   <p className="mt-2 px-1 text-xs leading-relaxed text-muted-foreground">
                     <strong className="font-medium text-foreground/85">
-                      Note:
+                      Napomena:
                     </strong>{" "}
                     {line.note}
                   </p>
@@ -284,7 +284,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
         title={selectedToken?.token.surface ?? ""}
         subtitle={
           selectedToken
-            ? `Lemma: ${selectedToken.token.lemma} · ${selectedToken.token.partOfSpeech}`
+            ? `Osnovni oblik: ${selectedToken.token.lemma} · ${selectedToken.token.partOfSpeech}`
             : undefined
         }
       >
@@ -293,7 +293,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
             <div className="flex items-center justify-between gap-3 rounded-xl border border-border/80 bg-secondary/50 p-3.5">
               <div>
                 <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                  Contextual Meaning
+                  Značenje u kontekstu
                 </span>
                 <p className="mt-0.5 text-base font-semibold text-foreground">
                   {selectedToken.token.contextualMeaning}
@@ -308,7 +308,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
             {selectedToken.token.grammarNote && (
               <div className="text-xs leading-relaxed text-muted-foreground">
                 <strong className="font-semibold text-foreground">
-                  Grammar & Usage:
+                  Gramatika i upotreba:
                 </strong>{" "}
                 {selectedToken.token.grammarNote}
               </div>
@@ -336,12 +336,12 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
               {isCurrentTokenSaved ? (
                 <>
                   <BookmarkCheck aria-hidden="true" />
-                  <span>Saved to SRS</span>
+                  <span>Spremljeno u SRS</span>
                 </>
               ) : (
                 <>
                   <BookmarkPlus aria-hidden="true" />
-                  <span>{saving ? "Saving..." : "Save to SRS"}</span>
+                  <span>{saving ? "Spremanje…" : "Spremi u SRS"}</span>
                 </>
               )}
             </Button>

@@ -74,7 +74,7 @@ export function StepDrills({
     const clozeItems: UnifiedDrillItem[] = clozeDrills.map((c) => ({
       key: `cloze-${c.id}`,
       kind: "cloze",
-      badgeLabel: "Cloze Drill",
+      badgeLabel: "Dopunjavanje",
       sentenceWithBlank: c.sentenceWithBlank,
       answer: c.answer,
       options: deterministicShuffle(
@@ -186,17 +186,17 @@ export function StepDrills({
       <div className="flex items-center justify-between gap-3">
         <div>
           <span className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
-            Step 3 · Cloze & Verb Drills
+            Korak 3 · Vježbe i glagoli
           </span>
           <h1 className="mt-1 text-xl font-semibold tracking-tight text-foreground">
-            Drill {currentIndex + 1} of {drills.length}
+            Zadatak {currentIndex + 1} od {drills.length}
           </h1>
         </div>
 
         {/* Tap | Type Segmented Control */}
         <div
           role="group"
-          aria-label="Answer input mode"
+          aria-label="Način unosa odgovora"
           className="inline-flex rounded-xl border border-border bg-secondary p-1"
         >
           {(["tap", "type"] as const).map((m) => {
@@ -213,13 +213,13 @@ export function StepDrills({
                   }
                 }}
                 className={cn(
-                  "min-h-9 min-w-14 rounded-lg px-3 text-xs capitalize transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  "min-h-9 min-w-14 rounded-lg px-3 text-xs transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                   active
                     ? "bg-card font-semibold text-primary shadow-xs"
                     : "font-medium text-muted-foreground hover:text-foreground"
                 )}
               >
-                {m}
+                {m === "tap" ? "Odabir" : "Upis"}
               </button>
             );
           })}
@@ -328,7 +328,7 @@ export function StepDrills({
                 submitAnswer(typedValue);
               }
             }}
-            placeholder="Type the missing Italian word..."
+            placeholder="Upiši talijansku riječ koja nedostaje…"
             autoCapitalize="none"
             autoComplete="off"
             autoCorrect="off"
@@ -349,7 +349,7 @@ export function StepDrills({
               disabled={typedValue.trim().length === 0}
               className="w-full"
             >
-              Check Answer
+              Provjeri odgovor
             </Button>
           )}
         </div>
@@ -381,8 +381,8 @@ export function StepDrills({
             <div className="min-w-0 flex-1">
               <p className="text-sm font-semibold text-foreground">
                 {isCorrect
-                  ? "Correct"
-                  : `Answer: “${currentDrill.answer}”`}
+                  ? "Točno!"
+                  : `Točan odgovor: „${currentDrill.answer}”`}
               </p>
               <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
                 {currentDrill.explanationEnglish}
@@ -393,8 +393,8 @@ export function StepDrills({
           <Button onClick={handleNext} className="w-full justify-between">
             <span>
               {currentIndex + 1 < drills.length
-                ? "Next Drill"
-                : "Continue to Active Recall"}
+                ? "Sljedeći zadatak"
+                : "Nastavi na aktivno prisjećanje"}
             </span>
             <ArrowRight aria-hidden="true" />
           </Button>

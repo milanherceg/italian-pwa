@@ -20,7 +20,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
     <div className="flex flex-col gap-4">
       <div>
         <span className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
-          Step 1 · Grammar Briefing
+          Korak 1 · Pregled gramatike
         </span>
         <h1 className="mt-1 text-xl font-semibold tracking-tight text-foreground">
           {grammarNote.headline}
@@ -30,7 +30,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
       {/* Concise Rule + Pattern Formula */}
       <Card>
         <CardHeader>
-          <CardTitle className="text-sm">Core Rule</CardTitle>
+          <CardTitle className="text-sm">Glavno pravilo</CardTitle>
           <CardDescription className="text-sm leading-relaxed text-foreground/90">
             {grammarNote.conciseRule}
           </CardDescription>
@@ -49,7 +49,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
         <Card className="overflow-hidden p-0">
           <div className="border-b border-border/80 bg-secondary/55 px-4 py-2.5">
             <h2 className="text-xs font-semibold uppercase tracking-[0.07em] text-muted-foreground">
-              Pattern Reference
+              Pregled oblika
             </h2>
           </div>
           <div className="overflow-x-auto">
@@ -84,7 +84,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
       {/* Examples with Play-Audio Buttons */}
       <section className="flex flex-col gap-2.5">
         <h2 className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-          Examples in Context
+          Primjeri u kontekstu
         </h2>
         {grammarNote.examples.map((ex, idx) => (
           <Card key={`${ex.italian}-${idx}`} className="p-4">
@@ -104,7 +104,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
                     lang="it"
                     className="mt-2 inline-block rounded-md bg-accent px-2 py-0.5 text-[11px] font-medium text-primary"
                   >
-                    Focus: {ex.highlight}
+                    Fokus: {ex.highlight}
                   </span>
                 )}
               </div>
@@ -123,7 +123,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
                 aria-hidden="true"
                 className="size-4 text-primary shrink-0"
               />
-              <CardTitle className="text-sm">Common Traps to Avoid</CardTitle>
+              <CardTitle className="text-sm">Česte zamke</CardTitle>
             </div>
           </CardHeader>
           <CardContent>

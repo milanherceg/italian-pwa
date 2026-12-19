@@ -81,8 +81,8 @@ export function rowToFsrsCard(row: SessionSrsCard): FsrsCard {
 }
 
 /**
- * Formats a timestamp difference in milliseconds into human-readable `<1m`,
- * `Xm`, `Xh`, or `Xd` labels.
+ * Formats a timestamp difference in milliseconds into human-readable Croatian
+ * labels (`<1 min`, `X min`, `X sat/sata/sati`, or `X dan/dana`).
  */
 export function formatIntervalMs(diffMs: number): string {
   const clampedMs = Math.max(0, diffMs);
@@ -91,19 +91,29 @@ export function formatIntervalMs(diffMs: number): string {
   const dayMs = 24 * hourMs;
 
   if (clampedMs < minuteMs) {
-    return "<1m";
+    return "<1 min";
   }
   if (clampedMs < hourMs) {
     const mins = Math.max(1, Math.round(clampedMs / minuteMs));
-    return mins >= 60 ? "1h" : `${mins}m`;
+    return mins >= 60 ? "1 sat" : `${mins} min`;
   }
   if (clampedMs < dayMs) {
     const hours = Math.max(1, Math.round(clampedMs / hourMs));
-    return hours >= 24 ? "1d" : `${hours}h`;
+    if (hours >= 24) return "1 dan";
+    const mod10 = hours % 10;
+    const mod100 = hours % 100;
+    const unit =
+      mod10 === 1 && mod100 !== 11
+        ? "sat"
+        : mod10 >= 2 && mod10 <= 4 && (mod100 < 10 || mod100 >= 20)
+          ? "sata"
+          : "sati";
+    return `${hours} ${unit}`;
   }
 
   const days = Math.max(1, Math.round(clampedMs / dayMs));
-  return `${days}d`;
+  const unit = days % 10 === 1 && days % 100 !== 11 ? "dan" : "dana";
+  return `${days} ${unit}`;
 }
 
 export interface PreviewIntervals {

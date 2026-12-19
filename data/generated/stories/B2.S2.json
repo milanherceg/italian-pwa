@@ -2,654 +2,273 @@
   "storyId": "B2.S2",
   "cefrLevel": "B2",
   "title": "I promessi sposi: Don Abbondio e i bravi",
-  "topicTag": "Letteratura Italiana",
+  "topicTag": "Talijanska književnost",
   "register": "formal",
   "sentences": [
     {
       "index": 0,
-      "italian": "Quel ramo del lago di Como, che volge a mezzogiorno, si trattiene tra due catene non interrotte di monti.",
-      "english": "That branch of Lake Como, which curves toward the south, is held between two unbroken chains of mountains.",
+      "italian": "Quel ramo del lago di Como, che volge a mezzogiorno tra due catene non interrotte di monti, offriva al tramonto un paesaggio di straordinaria quiete.",
+      "english": "Taj rukavac jezera Como, što se okreće prema jugu između dvaju neprekinutih planinskih lanaca, pružao je u sumrak krajolik iznimnog mira.",
       "tokens": [
-        {
-          "surface": "ramo",
-          "lemma": "ramo",
-          "contextualMeaning": "branch",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "lago",
-          "lemma": "lago",
-          "contextualMeaning": "lake",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "volge",
-          "lemma": "volgere",
-          "contextualMeaning": "turns / curves",
-          "grammarNote": "present indicative, 3rd sg."
-        },
-        {
-          "surface": "monti",
-          "lemma": "monte",
-          "contextualMeaning": "mountains",
-          "grammarNote": "masculine plural noun"
-        }
+        { "surface": "ramo", "lemma": "ramo", "contextualMeaning": "rukavac / grana", "grammarNote": "muški rod, imenica" },
+        { "surface": "mezzogiorno", "lemma": "mezzogiorno", "contextualMeaning": "jug / podne", "grammarNote": "muški rod, imenica" },
+        { "surface": "catene", "lemma": "catena", "contextualMeaning": "lanci", "grammarNote": "ženski rod, množina" },
+        { "surface": "paesaggio", "lemma": "paesaggio", "contextualMeaning": "krajolik", "grammarNote": "muški rod, imenica" },
+        { "surface": "quiete", "lemma": "quiete", "contextualMeaning": "mir / tišina", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 1,
-      "italian": "La sera del sette novembre dell'anno mille seicentoventotto, don Abbondio stava camminando tranquillamente lungo un sentiero.",
-      "english": "On the evening of November seventh in the year sixteen hundred and twenty-eight, Don Abbondio was walking quietly along a path.",
+      "italian": "La sera del sette novembre 1628, don Abbondio, curato di uno di quei piccoli borghi, tornava lentamente verso casa lungo un sentiero solitario.",
+      "english": "Navečer sedmoga studenoga 1628., don Abbondio, župnik jednog od tih malih mjesta, polako se vraćao kući osamljenom stazom.",
       "tokens": [
-        {
-          "surface": "sera",
-          "lemma": "sera",
-          "contextualMeaning": "evening",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "stava",
-          "lemma": "stare",
-          "contextualMeaning": "was (doing)",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "camminando",
-          "lemma": "camminare",
-          "contextualMeaning": "walking",
-          "grammarNote": "gerund"
-        },
-        {
-          "surface": "sentiero",
-          "lemma": "sentiero",
-          "contextualMeaning": "path",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "curato", "lemma": "curato", "contextualMeaning": "župnik", "grammarNote": "muški rod, imenica" },
+        { "surface": "borghi", "lemma": "borgo", "contextualMeaning": "mjesta / gradići", "grammarNote": "muški rod, množina" },
+        { "surface": "sentiero", "lemma": "sentiero", "contextualMeaning": "staza", "grammarNote": "muški rod, imenica" },
+        { "surface": "solitario", "lemma": "solitario", "contextualMeaning": "osamljen", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 2,
-      "italian": "Il curato teneva aperto il breviario davanti a sé, recitando sottovoce le preghiere prescritte dal rituale.",
-      "english": "The parish priest kept his breviary open in front of him, reciting in a low voice the prayers prescribed by the ritual.",
+      "italian": "Recitava pacatamente il suo breviario, tenendo tra una pagina e l'altra l'indice della mano destra per non perdere il segno.",
+      "english": "Mirno je molio svoj časoslov, držeći između dviju stranica kažiprst desne ruke kako ne bi izgubio mjesto.",
       "tokens": [
-        {
-          "surface": "curato",
-          "lemma": "curato",
-          "contextualMeaning": "curate / priest",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "teneva",
-          "lemma": "tenere",
-          "contextualMeaning": "kept",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "breviario",
-          "lemma": "breviario",
-          "contextualMeaning": "breviary",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "preghiere",
-          "lemma": "preghiera",
-          "contextualMeaning": "prayers",
-          "grammarNote": "feminine plural noun"
-        }
+        { "surface": "recitava", "lemma": "recitare", "contextualMeaning": "molio je / izgovarao", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "pacatamente", "lemma": "pacatamente", "contextualMeaning": "mirno / staloženo", "grammarNote": "prilog načina" },
+        { "surface": "breviario", "lemma": "breviario", "contextualMeaning": "časoslov", "grammarNote": "muški rod, imenica" },
+        { "surface": "indice", "lemma": "indice", "contextualMeaning": "kažiprst", "grammarNote": "muški rod, imenica" },
+        { "surface": "segno", "lemma": "segno", "contextualMeaning": "oznaka / mjesto", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 3,
-      "italian": "Di tanto in tanto, alzava gli occhi per osservare il paesaggio che lentamente si tingeva dei colori del crepuscolo.",
-      "english": "From time to time, he raised his eyes to observe the landscape which slowly tinted itself with the colors of twilight.",
+      "italian": "Per abitudine, sollevava di tanto in tanto lo sguardo dal libro e respingeva col piede i ciottoli che ingombravano la strada.",
+      "english": "Iz navike je s vremena na vrijeme podizao pogled s knjige i nogom odgurivao oblutke koji su smetali na putu.",
       "tokens": [
-        {
-          "surface": "alzava",
-          "lemma": "alzare",
-          "contextualMeaning": "raised",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "occhi",
-          "lemma": "occhio",
-          "contextualMeaning": "eyes",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "paesaggio",
-          "lemma": "paesaggio",
-          "contextualMeaning": "landscape",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "crepuscolo",
-          "lemma": "crepuscolo",
-          "contextualMeaning": "twilight",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "abitudine", "lemma": "abitudine", "contextualMeaning": "navika", "grammarNote": "ženski rod, imenica" },
+        { "surface": "sguardo", "lemma": "sguardo", "contextualMeaning": "pogled", "grammarNote": "muški rod, imenica" },
+        { "surface": "respingeva", "lemma": "respingere", "contextualMeaning": "odgurivao je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "ciottoli", "lemma": "ciottolo", "contextualMeaning": "obluci / kamenčići", "grammarNote": "muški rod, množina" },
+        { "surface": "ingombravano", "lemma": "ingombrare", "contextualMeaning": "zakrčivali su", "grammarNote": "imperfetto, 3. lice množine" }
       ]
     },
     {
       "index": 4,
-      "italian": "Mentre procedeva così assorto nei suoi devoti pensieri, giunse a una svolta della strada dove la parete rocciosa stringeva il passaggio.",
-      "english": "As he proceeded thus absorbed in his devout thoughts, he reached a bend in the road where the rocky wall narrowed the passage.",
+      "italian": "Giunto a una svolta stretta tra due muri di pietra, vide d'un tratto qualcosa che non avrebbe mai voluto incontrare.",
+      "english": "Stigavši do uskog zavoja između dvaju kamenih zidova, odjednom je ugledao nešto što nikada ne bi želio sresti.",
       "tokens": [
-        {
-          "surface": "assorto",
-          "lemma": "assorto",
-          "contextualMeaning": "absorbed",
-          "grammarNote": "past participle / adjective"
-        },
-        {
-          "surface": "pensieri",
-          "lemma": "pensiero",
-          "contextualMeaning": "thoughts",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "svolta",
-          "lemma": "svolta",
-          "contextualMeaning": "bend / turn",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "parete",
-          "lemma": "parete",
-          "contextualMeaning": "wall",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "svolta", "lemma": "svolta", "contextualMeaning": "zavoj / skretanje", "grammarNote": "ženski rod, imenica" },
+        { "surface": "pietra", "lemma": "pietra", "contextualMeaning": "kamen", "grammarNote": "ženski rod, imenica" },
+        { "surface": "d'un tratto", "lemma": "d'un tratto", "contextualMeaning": "odjednom", "grammarNote": "priložna oznaka" },
+        { "surface": "avrebbe", "lemma": "avere", "contextualMeaning": "bi", "grammarNote": "condizionale passato pomoćni" }
       ]
     },
     {
       "index": 5,
-      "italian": "Lì, all'improvviso, vide qualcosa che ruppe bruscamente la quiete di quella sera autunnale.",
-      "english": "There, suddenly, he saw something that abruptly broke the quiet of that autumn evening.",
+      "italian": "Due uomini dall'aspetto minaccioso stavano fermi presso un tabernacolo, appoggiati con spavalderia ai rispettivi lati del muro.",
+      "english": "Dvojica muškaraca prijetećeg izgleda stajala su nepomično pokraj kapelice, drsko oslonjena na suprotne strane zida.",
       "tokens": [
-        {
-          "surface": "improvviso",
-          "lemma": "improvviso",
-          "contextualMeaning": "sudden",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "vide",
-          "lemma": "vedere",
-          "contextualMeaning": "saw",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "ruppe",
-          "lemma": "rompere",
-          "contextualMeaning": "broke",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "quiete",
-          "lemma": "quiete",
-          "contextualMeaning": "quiet",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "aspetto", "lemma": "aspetto", "contextualMeaning": "izgled", "grammarNote": "muški rod, imenica" },
+        { "surface": "minaccioso", "lemma": "minaccioso", "contextualMeaning": "prijeteći", "grammarNote": "pridjev, muški rod" },
+        { "surface": "tabernacolo", "lemma": "tabernacolo", "contextualMeaning": "kapelica / svetohranište", "grammarNote": "muški rod, imenica" },
+        { "surface": "spavalderia", "lemma": "spavalderia", "contextualMeaning": "drskost / bahatost", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 6,
-      "italian": "Due uomini stavano fermi proprio in mezzo al sentiero, bloccando l'accesso con fare minaccioso.",
-      "english": "Two men were standing right in the middle of the path, blocking access with a menacing manner.",
+      "italian": "Dalle lunghe ciocche di capelli raccolte sotto una rete e dalle armi ben visibili, il sacerdote riconobbe subito due bravi.",
+      "english": "Po dugim uvojcima kose skupljenima pod mrežicom i po jasno vidljivom oružju, svećenik je odmah prepoznao dvojicu plaćenika.",
       "tokens": [
-        {
-          "surface": "uomini",
-          "lemma": "uomo",
-          "contextualMeaning": "men",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "fermi",
-          "lemma": "fermo",
-          "contextualMeaning": "stopped / standing",
-          "grammarNote": "masculine plural adjective"
-        },
-        {
-          "surface": "sentiero",
-          "lemma": "sentiero",
-          "contextualMeaning": "path",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "minaccioso",
-          "lemma": "minaccioso",
-          "contextualMeaning": "menacing",
-          "grammarNote": "adjective"
-        }
+        { "surface": "ciocche", "lemma": "ciocca", "contextualMeaning": "uvojci / pramenovi", "grammarNote": "ženski rod, množina" },
+        { "surface": "armi", "lemma": "arma", "contextualMeaning": "oružje", "grammarNote": "ženski rod, množina" },
+        { "surface": "sacerdote", "lemma": "sacerdote", "contextualMeaning": "svećenik", "grammarNote": "muški rod, imenica" },
+        { "surface": "riconobbe", "lemma": "riconoscere", "contextualMeaning": "prepoznao je", "grammarNote": "passato remoto, 3. lice jednine" },
+        { "surface": "bravi", "lemma": "bravo", "contextualMeaning": "plaćenici / nasilnici", "grammarNote": "muški rod, množina" }
       ]
     },
     {
       "index": 7,
-      "italian": "Indossavano lunghi mantelli che drappeggiavano pesantemente attorno alle loro robuste spalle.",
-      "english": "They wore long cloaks that draped heavily around their sturdy shoulders.",
+      "italian": "Non appena i due lo scorsero, si scambiarono un'occhiata d'intesa e si staccarono dal muro come se lo stessero aspettando da tempo.",
+      "english": "Čim su ga opazili, razmijenili su značajan pogled i odvojili se od zida kao da su ga već dugo čekali.",
       "tokens": [
-        {
-          "surface": "mantelli",
-          "lemma": "mantello",
-          "contextualMeaning": "cloaks",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "pesantemente",
-          "lemma": "pesantemente",
-          "contextualMeaning": "heavily",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "spalle",
-          "lemma": "spalla",
-          "contextualMeaning": "shoulders",
-          "grammarNote": "feminine plural noun"
-        }
+        { "surface": "scorsero", "lemma": "scorgere", "contextualMeaning": "opazili su", "grammarNote": "passato remoto, 3. lice množine" },
+        { "surface": "occhiata", "lemma": "occhiata", "contextualMeaning": "pogled", "grammarNote": "ženski rod, imenica" },
+        { "surface": "intesa", "lemma": "intesa", "contextualMeaning": "sporazum / razumijevanje", "grammarNote": "ženski rod, imenica" },
+        { "surface": "staccarono", "lemma": "staccare", "contextualMeaning": "odvojili su se", "grammarNote": "passato remoto, 3. lice množine" },
+        { "surface": "stessero", "lemma": "stare", "contextualMeaning": "su ga čekali", "grammarNote": "congiuntivo imperfetto" }
       ]
     },
     {
       "index": 8,
-      "italian": "Avevano grandi spade pendenti ai fianchi e portavano acconce retine a rete sopra le folte chiome.",
-      "english": "They had large swords hanging at their sides and wore hairnets over their thick hair.",
+      "italian": "Il cuore di don Abbondio cominciò a battere forte, ed egli si domandò con angoscia se avesse mai offeso qualche signore potente.",
+      "english": "Srce don Abbondija počelo je snažno lupati te se s tjeskobom zapitao je li ikada uvrijedio nekog moćnog gospodara.",
       "tokens": [
-        {
-          "surface": "spade",
-          "lemma": "spada",
-          "contextualMeaning": "swords",
-          "grammarNote": "feminine plural noun"
-        },
-        {
-          "surface": "fianchi",
-          "lemma": "fianco",
-          "contextualMeaning": "sides / hips",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "folte",
-          "lemma": "folto",
-          "contextualMeaning": "thick",
-          "grammarNote": "feminine plural adjective"
-        }
+        { "surface": "angoscia", "lemma": "angoscia", "contextualMeaning": "tjeskoba", "grammarNote": "ženski rod, imenica" },
+        { "surface": "avesse", "lemma": "avere", "contextualMeaning": "je li", "grammarNote": "congiuntivo imperfetto" },
+        { "surface": "offeso", "lemma": "offendere", "contextualMeaning": "uvrijedio", "grammarNote": "particip prošli" },
+        { "surface": "potente", "lemma": "potente", "contextualMeaning": "moćan", "grammarNote": "pridjev" }
       ]
     },
     {
       "index": 9,
-      "italian": "Don Abbondio capì immediatamente che si trattava di quei famigerati bravi che seminavano il terrore nella regione.",
-      "english": "Don Abbondio understood immediately that they were those notorious ruffians who sowed terror in the region.",
+      "italian": "Avrebbe voluto tornare indietro o scappare per i campi, ma capì subito che la fuga sarebbe stata impossibile senza destare sospetti.",
+      "english": "Htio se vratiti natrag ili pobjeći preko polja, ali je odmah shvatio da bi bijeg bio nemoguć a da ne pobudi sumnju.",
       "tokens": [
-        {
-          "surface": "capì",
-          "lemma": "capire",
-          "contextualMeaning": "understood",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "famigerati",
-          "lemma": "famigerato",
-          "contextualMeaning": "notorious",
-          "grammarNote": "masculine plural adjective"
-        },
-        {
-          "surface": "bravi",
-          "lemma": "bravo",
-          "contextualMeaning": "ruffians / thugs",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "terrore",
-          "lemma": "terrore",
-          "contextualMeaning": "terror",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "scappare", "lemma": "scappare", "contextualMeaning": "pobjeći", "grammarNote": "infinitiv" },
+        { "surface": "fuga", "lemma": "fuga", "contextualMeaning": "bijeg", "grammarNote": "ženski rod, imenica" },
+        { "surface": "destare", "lemma": "destare", "contextualMeaning": "pobuditi / izazvati", "grammarNote": "infinitiv" },
+        { "surface": "sospetti", "lemma": "sospetto", "contextualMeaning": "sumnje", "grammarNote": "muški rod, množina" }
       ]
     },
     {
       "index": 10,
-      "italian": "Un brivido freddo gli percorse la spina dorsale, mentre il suo cuore cominciava a battere all'impazzata.",
-      "english": "A cold shiver ran down his spine, while his heart began to beat wildly.",
+      "italian": "Perciò affrettò il passo, finse un'aria serena e cercò di mostrarsi il più tranquillo possibile mentre si avvicinava ai due uomini.",
+      "english": "Stoga je ubrzao korak, odglumio vedar izraz i pokušao se pokazati što mirnijim dok se približavao dvojici muškaraca.",
       "tokens": [
-        {
-          "surface": "brivido",
-          "lemma": "brivido",
-          "contextualMeaning": "shiver",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "percorse",
-          "lemma": "percorrere",
-          "contextualMeaning": "traversed / ran down",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "spina",
-          "lemma": "spina",
-          "contextualMeaning": "spine",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "cuore",
-          "lemma": "cuore",
-          "contextualMeaning": "heart",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "affrettò", "lemma": "affrettare", "contextualMeaning": "ubrzao je", "grammarNote": "passato remoto, 3. lice jednine" },
+        { "surface": "finse", "lemma": "fingere", "contextualMeaning": "odglumio je", "grammarNote": "passato remoto, 3. lice jednine" },
+        { "surface": "serena", "lemma": "sereno", "contextualMeaning": "vedar / smiren", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "tranquillo", "lemma": "tranquillo", "contextualMeaning": "miran", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 11,
-      "italian": "Il povero prete cercò mentalmente una via di fuga, domandandosi se potesse tornare indietro senza farsi notare.",
-      "english": "The poor priest mentally sought an escape route, wondering if he could turn back without being noticed.",
+      "italian": "Quando fu a pochi metri di distanza, i bravi gli sbarrarono la strada con arroganza, lasciando chiaramente intendere che volevano parlare con lui.",
+      "english": "Kad je bio na nekoliko metara udaljenosti, plaćenici su mu bahato prepriječili put, jasno dajući do znanja da žele razgovarati s njim.",
       "tokens": [
-        {
-          "surface": "prete",
-          "lemma": "prete",
-          "contextualMeaning": "priest",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "cercò",
-          "lemma": "cercare",
-          "contextualMeaning": "sought",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "fuga",
-          "lemma": "fuga",
-          "contextualMeaning": "escape",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "tornare",
-          "lemma": "tornare",
-          "contextualMeaning": "to return",
-          "grammarNote": "infinitive"
-        }
+        { "surface": "distanza", "lemma": "distanza", "contextualMeaning": "udaljenost", "grammarNote": "ženski rod, imenica" },
+        { "surface": "sbarrarono", "lemma": "sbarrare", "contextualMeaning": "prepriječili su", "grammarNote": "passato remoto, 3. lice množine" },
+        { "surface": "arroganza", "lemma": "arroganza", "contextualMeaning": "bahatost / oholost", "grammarNote": "ženski rod, imenica" },
+        { "surface": "intendere", "lemma": "intendere", "contextualMeaning": "dati do znanja / razumjeti", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 12,
-      "italian": "Purtroppo si rese conto che la strada era troppo stretta e che un tentativo di fuga sarebbe risultato inutile.",
-      "english": "Unfortunately, he realized that the road was too narrow and that an escape attempt would prove useless.",
+      "italian": "«Signor curato, lei ha intenzione di celebrare domani il matrimonio tra Renzo Tramaglino e Lucia Mondella?», domandò il primo con tono gelido.",
+      "english": "«Gospodine župniče, namjeravate li sutra vjenčati Renza Tramaglina i Luciju Mondellu?», upitao je prvi ledenim tonom.",
       "tokens": [
-        {
-          "surface": "rese",
-          "lemma": "rendere",
-          "contextualMeaning": "made / rendered",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "strada",
-          "lemma": "strada",
-          "contextualMeaning": "road",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "stretta",
-          "lemma": "stretto",
-          "contextualMeaning": "narrow",
-          "grammarNote": "feminine adjective"
-        },
-        {
-          "surface": "inutile",
-          "lemma": "inutile",
-          "contextualMeaning": "useless",
-          "grammarNote": "adjective"
-        }
+        { "surface": "intenzione", "lemma": "intenzione", "contextualMeaning": "namjera", "grammarNote": "ženski rod, imenica" },
+        { "surface": "celebrare", "lemma": "celebrare", "contextualMeaning": "obaviti / proslaviti", "grammarNote": "infinitiv" },
+        { "surface": "matrimonio", "lemma": "matrimonio", "contextualMeaning": "vjenčanje / brak", "grammarNote": "muški rod, imenica" },
+        { "surface": "gelido", "lemma": "gelido", "contextualMeaning": "leden", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 13,
-      "italian": "Non c'era alcuna via d'uscita onorevole, poiché voltare le spalle avrebbe destato immediatamente sospetti.",
-      "english": "There was no honorable way out, since turning his back would have immediately aroused suspicions.",
+      "italian": "Don Abbondio balbettò una risposta incerta, cercando invano di nascondere il tremore che gli aveva invaso le mani.",
+      "english": "Don Abbondio je promucao nesiguran odgovor, uzalud pokušavajući sakriti drhtanje koje mu je obuzelo ruke.",
       "tokens": [
-        {
-          "surface": "uscita",
-          "lemma": "uscita",
-          "contextualMeaning": "exit / way out",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "onorevole",
-          "lemma": "onorevole",
-          "contextualMeaning": "honorable",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "spalle",
-          "lemma": "spalla",
-          "contextualMeaning": "shoulders / back",
-          "grammarNote": "feminine plural noun"
-        },
-        {
-          "surface": "sospetti",
-          "lemma": "sospetto",
-          "contextualMeaning": "suspicions",
-          "grammarNote": "masculine plural noun"
-        }
+        { "surface": "balbettò", "lemma": "balbettare", "contextualMeaning": "promucao je", "grammarNote": "passato remoto, 3. lice jednine" },
+        { "surface": "incerta", "lemma": "incerto", "contextualMeaning": "nesiguran", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "nascondere", "lemma": "nascondere", "contextualMeaning": "sakriti", "grammarNote": "infinitiv" },
+        { "surface": "tremore", "lemma": "tremore", "contextualMeaning": "drhtanje", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 14,
-      "italian": "Così, stringendo convulsamente il libro tra le dita, decise di farsi coraggio e di proseguire il cammino.",
-      "english": "Thus, clenching the book convulsively between his fingers, he decided to take courage and continue his journey.",
+      "italian": "«Ebbene, questo matrimonio non s'ha da fare, né domani, né mai», intimò l'uomo fissandolo diritto negli occhi.",
+      "english": "«Pa dobro, ovo se vjenčanje ne smije održati, ni sutra, ni nikada», zaprijetio je čovjek gledajući ga ravno u oči.",
       "tokens": [
-        {
-          "surface": "stringendo",
-          "lemma": "stringere",
-          "contextualMeaning": "clenching",
-          "grammarNote": "gerund"
-        },
-        {
-          "surface": "libro",
-          "lemma": "libro",
-          "contextualMeaning": "book",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "dita",
-          "lemma": "dito",
-          "contextualMeaning": "fingers",
-          "grammarNote": "feminine plural noun"
-        },
-        {
-          "surface": "decise",
-          "lemma": "decidere",
-          "contextualMeaning": "decided",
-          "grammarNote": "passato remoto, 3rd sg."
-        }
+        { "surface": "ebbene", "lemma": "ebbene", "contextualMeaning": "pa dobro", "grammarNote": "uzvik / veznik" },
+        { "surface": "intimò", "lemma": "intimare", "contextualMeaning": "zaprijetio je / naredio", "grammarNote": "passato remoto, 3. lice jednine" },
+        { "surface": "fissandolo", "lemma": "fissare", "contextualMeaning": "gledajući ga netremice", "grammarNote": "gerund + lo" },
+        { "surface": "diritto", "lemma": "diritto", "contextualMeaning": "ravno", "grammarNote": "prilog" }
       ]
     },
     {
       "index": 15,
-      "italian": "Mentre si avvicinava, vide che i due sgherri confabulavano tra loro con aria di aperta sfida.",
-      "english": "As he approached, he saw that the two thugs were conferring among themselves with an air of open defiance.",
+      "italian": "Alle proteste timide del prete, che citava il dovere del proprio ufficio, i bravi aggiunsero che l'ordine veniva direttamente da don Rodrigo.",
+      "english": "Na plaha protivljenja svećenika, koji je navodio dužnost svoje službe, plaćenici su dodali da zapovijed dolazi izravno od don Rodriga.",
       "tokens": [
-        {
-          "surface": "avvicinava",
-          "lemma": "avvicinare",
-          "contextualMeaning": "approached",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "sgherri",
-          "lemma": "sgherro",
-          "contextualMeaning": "thugs / henchmen",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "confabulavano",
-          "lemma": "confabulare",
-          "contextualMeaning": "were conferring",
-          "grammarNote": "imperfetto, 3rd pl."
-        },
-        {
-          "surface": "sfida",
-          "lemma": "sfida",
-          "contextualMeaning": "defiance",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "proteste", "lemma": "protesta", "contextualMeaning": "prosvjedi / protivljenja", "grammarNote": "ženski rod, množina" },
+        { "surface": "timide", "lemma": "timido", "contextualMeaning": "plaha / stidljiva", "grammarNote": "pridjev, ženski rod množina" },
+        { "surface": "dovere", "lemma": "dovere", "contextualMeaning": "dužnost", "grammarNote": "muški rod, imenica" },
+        { "surface": "ordine", "lemma": "ordine", "contextualMeaning": "zapovijed / naredba", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 16,
-      "italian": "Uno di essi fece un passo in avanti, piantandogli gli occhi addosso con uno sguardo tagliente.",
-      "english": "One of them stepped forward, fixing his eyes upon him with a sharp glare.",
+      "italian": "Se don Abbondio avesse avuto più coraggio, avrebbe difeso gli sposi, ma la paura della violenza ebbe subito la meglio sulla coscienza.",
+      "english": "Da je don Abbondio imao više hrabrosti, branio bi zaručnike, ali je strah od nasilja odmah nadvladao savjest.",
       "tokens": [
-        {
-          "surface": "passo",
-          "lemma": "passo",
-          "contextualMeaning": "step",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "avanti",
-          "lemma": "avanti",
-          "contextualMeaning": "forward",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "occhi",
-          "lemma": "occhio",
-          "contextualMeaning": "eyes",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "sguardo",
-          "lemma": "sguardo",
-          "contextualMeaning": "glare / gaze",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "avesse avuto", "lemma": "avere", "contextualMeaning": "da je imao", "grammarNote": "congiuntivo trapassato" },
+        { "surface": "sposi", "lemma": "sposo", "contextualMeaning": "zaručnici / mladenci", "grammarNote": "muški rod, množina" },
+        { "surface": "violenza", "lemma": "violenza", "contextualMeaning": "nasilje", "grammarNote": "ženski rod, imenica" },
+        { "surface": "coscienza", "lemma": "coscienza", "contextualMeaning": "savjest", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 17,
-      "italian": "Con tono autoritario e sprezzante, il bravo svelò finalmente il motivo di quella agghiacciante imboscata.",
-      "english": "In an authoritative and contemptuous tone, the ruffian finally revealed the reason for that chilling ambush.",
+      "italian": "Sotto la minaccia esplicita della vita, il curato promise di ubbidire e di non rivelare a nessuno quel colloquio segreto.",
+      "english": "Pod izričitom prijetnjom smrću, župnik je obećao poslušati i nikome ne otkriti taj tajni razgovor.",
       "tokens": [
-        {
-          "surface": "tono",
-          "lemma": "tono",
-          "contextualMeaning": "tone",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "autoritario",
-          "lemma": "autoritario",
-          "contextualMeaning": "authoritative",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "svelò",
-          "lemma": "svelare",
-          "contextualMeaning": "revealed",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "imboscata",
-          "lemma": "imboscata",
-          "contextualMeaning": "ambush",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "minaccia", "lemma": "minaccia", "contextualMeaning": "prijetnja", "grammarNote": "ženski rod, imenica" },
+        { "surface": "esplicita", "lemma": "esplicito", "contextualMeaning": "izričita", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "ubbidire", "lemma": "ubbidire", "contextualMeaning": "poslušati", "grammarNote": "infinitiv" },
+        { "surface": "rivelare", "lemma": "rivelare", "contextualMeaning": "otkriti", "grammarNote": "infinitiv" },
+        { "surface": "colloquio", "lemma": "colloquio", "contextualMeaning": "razgovor", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 18,
-      "italian": "Egli ordinò perentoriamente che il matrimonio tra Renzo Tramaglino e Lucia Mondella non dovesse assolutamente celebrarsi.",
-      "english": "He peremptorily ordered that the wedding between Renzo Tramaglino and Lucia Mondella must absolutely not take place.",
+      "italian": "Rimasto finalmente solo nel crepuscolo silenzioso, don Abbondio riprese il cammino verso casa con l'animo sconvolto, chiedendosi come avrebbe affrontato l'indomani.",
+      "english": "Ostavši napokon sam u tihom sumraku, don Abbondio je nastavio put prema kući uznemirene duše, pitajući se kako će se suočiti sa sutrašnjim danom.",
       "tokens": [
-        {
-          "surface": "ordinò",
-          "lemma": "ordinare",
-          "contextualMeaning": "ordered",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "matrimonio",
-          "lemma": "matrimonio",
-          "contextualMeaning": "wedding",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "assolutamente",
-          "lemma": "assolutamente",
-          "contextualMeaning": "absolutely",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "celebrarsi",
-          "lemma": "celebrare",
-          "contextualMeaning": "to be celebrated",
-          "grammarNote": "reflexive infinitive"
-        }
-      ]
-    },
-    {
-      "index": 19,
-      "italian": "Quell'ordine perentorio, pronunciato nel nome di don Rodrigo, gettò l'infelice sacerdote in un abisso di disperazione.",
-      "english": "That peremptory order, pronounced in the name of Don Rodrigo, plunged the unhappy priest into an abyss of despair.",
-      "tokens": [
-        {
-          "surface": "ordine",
-          "lemma": "ordine",
-          "contextualMeaning": "order",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "pronunciato",
-          "lemma": "pronunciato",
-          "contextualMeaning": "pronounced",
-          "grammarNote": "past participle"
-        },
-        {
-          "surface": "sacerdote",
-          "lemma": "sacerdote",
-          "contextualMeaning": "priest",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "abisso",
-          "lemma": "abisso",
-          "contextualMeaning": "abyss",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "crepuscolo", "lemma": "crepuscolo", "contextualMeaning": "sumrak", "grammarNote": "muški rod, imenica" },
+        { "surface": "animo", "lemma": "animo", "contextualMeaning": "duša / duh", "grammarNote": "muški rod, imenica" },
+        { "surface": "sconvolto", "lemma": "sconvolto", "contextualMeaning": "uznemiren / potresen", "grammarNote": "pridjev, muški rod" },
+        { "surface": "indomani", "lemma": "indomani", "contextualMeaning": "sutrašnji dan", "grammarNote": "muški rod, imenica" }
       ]
     }
   ],
   "comprehensionQuestions": [
     {
       "id": "q1",
-      "question": "What was Don Abbondio doing when he first encountered the two men?",
+      "question": "Što je don Abbondio radio kad je spazio plaćenike na stazi?",
       "options": [
-        "Walking home from the market",
-        "Reading his breviary while strolling along a path",
-        "Waiting for Renzo and Lucia",
-        "Fishing by the lake of Como"
+        "Razgovarao je s mještanima",
+        "Molio je svoj časoslov vraćajući se kući",
+        "Pripremao je vjenčanje u crkvi",
+        "Sjedio je kraj jezera Como"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "The text states that Don Abbondio was walking quietly along a path while keeping his breviary open and reciting prayers."
+      "explanationEnglish": "Župnik se navečer polako vraćao kući osamljenom stazom i mirno molio svoj časoslov."
     },
     {
       "id": "q2",
-      "question": "Why didn't Don Abbondio turn back when he saw the ruffians?",
+      "question": "Zašto don Abbondio nije pobjegao kad je vidio dvojicu brava?",
       "options": [
-        "Because he wanted to confront them bravely",
-        "Because he didn't see them until it was too late",
-        "Because the road was too narrow and turning back would arouse suspicion",
-        "Because he forgot his keys and had to return"
+        "Jer ih je želio upoznati",
+        "Jer je shvatio da bi bijeg bio nemoguć bez izazivanja sumnje",
+        "Jer nije vidio njihovo oružje",
+        "Jer je bio previše umoran za trčanje"
       ],
-      "correctIndex": 2,
-      "explanationEnglish": "Don Abbondio realized the path was too narrow and turning his back would immediately arouse suspicions."
+      "correctIndex": 1,
+      "explanationEnglish": "Iako je htio pobjeći, odmah je shvatio da ne može umaknuti a da ne pobudi sumnju pa je nastavio hodati."
     },
     {
       "id": "q3",
-      "question": "Whose name was invoked to forbid the upcoming wedding?",
+      "question": "Što su plaćenici zabranili don Abbondiju u ime don Rodriga?",
       "options": [
-        "Don Rodrigo",
-        "Renzo Tramaglino",
-        "Lucia Mondella",
-        "Cardinal Federigo"
+        "Napustiti župu",
+        "Vjenčati Renza i Luciju",
+        "Zvoniti u crkvena zvona",
+        "Održati nedjeljnu misu"
       ],
-      "correctIndex": 0,
-      "explanationEnglish": "The ruffian delivered the chilling order forbidding the wedding in the name of Don Rodrigo."
+      "correctIndex": 1,
+      "explanationEnglish": "Ledeno su mu poručili da se vjenčanje između Renza Tramaglina i Lucije Mondelle ne smije održati ni sutra ni nikada."
+    },
+    {
+      "id": "q4",
+      "question": "Kako je don Abbondio reagirao na prijetnju?",
+      "options": [
+        "Odlučno je odbio poslušati don Rodriga",
+        "Iz straha je obećao poslušati i šutjeti",
+        "Odmah je upozorio Renza i Luciju",
+        "Pozvao je vojnike u pomoć"
+      ],
+      "correctIndex": 1,
+      "explanationEnglish": "Strah od nasilja nadvladao je njegovu savjest te je obećao poslušati i nikome ne otkriti razgovor."
     }
   ]
 }

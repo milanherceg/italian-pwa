@@ -19,14 +19,6 @@ import {
 import { stopItalianSpeech } from "@/lib/tts";
 import { cn } from "@/lib/utils";
 
-const STEP_TITLES = [
-  "Grammar Briefing",
-  "Contextual Dialogue",
-  "Cloze & Verb Drills",
-  "Active Recall",
-  "AI Production",
-] as const;
-
 interface LessonPlayerProps {
   lesson: Lesson;
   initialStep?: number;
@@ -169,7 +161,7 @@ export function LessonPlayer({
               <button
                 type="button"
                 onClick={() => goToStep(step - 1)}
-                aria-label="Previous step"
+                aria-label="Prethodni korak"
                 className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <ArrowLeft aria-hidden="true" className="size-4" />
@@ -182,10 +174,10 @@ export function LessonPlayer({
           {/* 5-Segment Progress Bar */}
           <div
             role="group"
-            aria-label="Lesson step progress"
+            aria-label="Napredak koraka lekcije"
             className="grid grid-cols-5 gap-1.5"
           >
-            {STEP_TITLES.map((label, idx) => {
+            {stepTitles.map((label, idx) => {
               const stepNum = idx + 1;
               const isCompletedOrActive = stepNum <= step;
               const isReachable = stepNum <= furthestStep;
@@ -198,7 +190,7 @@ export function LessonPlayer({
                   onClick={() => {
                     if (isReachable) goToStep(stepNum);
                   }}
-                  aria-label={`Step ${stepNum}: ${label}`}
+                  aria-label={`Korak ${stepNum}: ${label}`}
                   aria-current={stepNum === step ? "step" : undefined}
                   className="group flex min-h-6 items-center py-2 focus-visible:outline-none"
                 >

@@ -42,7 +42,7 @@ export async function POST(request: Request) {
       data: { user },
     } = await supabase.auth.getUser();
     if (!user) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+      return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
     const contentType = request.headers.get("content-type") ?? "";
@@ -58,7 +58,7 @@ export async function POST(request: Request) {
       const parsedLevel = z.enum(CEFR_LEVELS).safeParse(rawLevel);
       if (!parsedLevel.success) {
         return NextResponse.json(
-          { error: "Invalid CEFR target level." },
+          { error: "Neispravna ciljna CEFR razina." },
           { status: 400 }
         );
       }
@@ -70,7 +70,7 @@ export async function POST(request: Request) {
       if (imageFile instanceof File && imageFile.size > 0) {
         if (imageFile.size > 6 * 1024 * 1024) {
           return NextResponse.json(
-            { error: "Image is too large even after compression (max 6 MB)." },
+            { error: "Slika je prevelika čak i nakon sažimanja (maks. 6 MB)." },
             { status: 400 }
           );
         }
@@ -81,7 +81,7 @@ export async function POST(request: Request) {
 
       if (!imageBase64 && textInput.length < 10) {
         return NextResponse.json(
-          { error: "Provide an image or at least 10 characters of text." },
+          { error: "Priloži sliku ili unesi najmanje 10 znakova teksta." },
           { status: 400 }
         );
       }
@@ -92,7 +92,7 @@ export async function POST(request: Request) {
         return NextResponse.json(
           {
             error:
-              parsed.error.issues[0]?.message ?? "Invalid import payload.",
+              parsed.error.issues[0]?.message ?? "Neispravni podaci za uvoz.",
           },
           { status: 400 }
         );
@@ -176,7 +176,7 @@ Include 2 to 3 comprehensionQuestions[].`;
     });
 
     if (insertError) {
-      throw new Error(`Failed to save imported story: ${insertError.message}`);
+      throw new Error(`Nije moguće spremiti uvezenu priču: ${insertError.message}`);
     }
 
     return NextResponse.json({
@@ -189,7 +189,7 @@ Include 2 to 3 comprehensionQuestions[].`;
     const message =
       error instanceof Error
         ? error.message
-        : "Failed to import content into Reader.";
+        : "Uvoz sadržaja u čitač nije uspio.";
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }

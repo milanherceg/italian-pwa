@@ -25,11 +25,11 @@ export interface NavTab {
 }
 
 export const APP_TABS: readonly NavTab[] = [
-  { href: "/today", labelKey: "today", label: "Today", icon: Sun },
-  { href: "/path", labelKey: "path", label: "Path", icon: Compass },
-  { href: "/reader", labelKey: "reader", label: "Reader", icon: BookOpen },
-  { href: "/review", labelKey: "review", label: "Review", icon: Layers },
-  { href: "/progress", labelKey: "progress", label: "Progress", icon: BarChart3 },
+  { href: "/today", labelKey: "today", label: "Danas", icon: Sun },
+  { href: "/path", labelKey: "path", label: "Tečaj", icon: Compass },
+  { href: "/reader", labelKey: "reader", label: "Čitač", icon: BookOpen },
+  { href: "/review", labelKey: "review", label: "Ponavljanje", icon: Layers },
+  { href: "/progress", labelKey: "progress", label: "Napredak", icon: BarChart3 },
 ] as const;
 
 export function useDueReviewsCount(): number {

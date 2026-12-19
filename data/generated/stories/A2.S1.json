@@ -2,533 +2,218 @@
   "storyId": "A2.S1",
   "cefrLevel": "A2",
   "title": "Pinocchio: Il pezzo di legno che ride",
-  "topicTag": "Classico Italiano",
+  "topicTag": "Talijanski klasik",
   "register": "neutral",
   "sentences": [
     {
       "index": 0,
-      "italian": "C'era una volta un pezzo di legno molto speciale nella bottega di un vecchio falegname.",
-      "english": "Once upon a time there was a very special piece of wood in an old carpenter's workshop.",
+      "italian": "C'era una volta un vecchio falegname che si chiamava Mastro Antonio.",
+      "english": "Bio jednom jedan stari stolar koji se zvao majstor Antonio.",
       "tokens": [
-        {
-          "surface": "volta",
-          "lemma": "volta",
-          "contextualMeaning": "time",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "pezzo",
-          "lemma": "pezzo",
-          "contextualMeaning": "piece",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "legno",
-          "lemma": "legno",
-          "contextualMeaning": "wood",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "speciale",
-          "lemma": "speciale",
-          "contextualMeaning": "special",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "falegname",
-          "lemma": "falegname",
-          "contextualMeaning": "carpenter",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "falegname", "lemma": "falegname", "contextualMeaning": "stolar", "grammarNote": "muški rod, imenica" },
+        { "surface": "chiamava", "lemma": "chiamare", "contextualMeaning": "zvao se", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "vecchio", "lemma": "vecchio", "contextualMeaning": "stari", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 1,
-      "italian": "Tutti chiamavano il povero maestro Antonio con il soprannome di Mastro Ciliegia.",
-      "english": "Everyone called the poor master Antonio by the nickname of Master Cherry.",
+      "italian": "Tutti nel paese lo chiamavano Mastro Ciliegia perché aveva un naso sempre rosso e lucido.",
+      "english": "Svi u selu zvali su ga majstor Trešnja jer je imao uvijek crven i sjajan nos.",
       "tokens": [
-        {
-          "surface": "chiamavano",
-          "lemma": "chiamare",
-          "contextualMeaning": "called",
-          "grammarNote": "imperfetto, 3rd pl."
-        },
-        {
-          "surface": "povero",
-          "lemma": "povero",
-          "contextualMeaning": "poor",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "maestro",
-          "lemma": "maestro",
-          "contextualMeaning": "master",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "soprannome",
-          "lemma": "soprannome",
-          "contextualMeaning": "nickname",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "Ciliegia",
-          "lemma": "ciliegia",
-          "contextualMeaning": "Cherry",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "paese", "lemma": "paese", "contextualMeaning": "selo / mjesto", "grammarNote": "muški rod, imenica" },
+        { "surface": "chiamavano", "lemma": "chiamare", "contextualMeaning": "zvali su", "grammarNote": "imperfetto, 3. lice množine" },
+        { "surface": "aveva", "lemma": "avere", "contextualMeaning": "imao je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "naso", "lemma": "naso", "contextualMeaning": "nos", "grammarNote": "muški rod, imenica" },
+        { "surface": "lucido", "lemma": "lucido", "contextualMeaning": "sjajan", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 2,
-      "italian": "Questo nome simpatico arrivava direttamente dal colore del suo naso che era sempre lucido e rosso.",
-      "english": "This nice name came directly from the color of his nose which was always shiny and red.",
+      "italian": "Un giorno, nella sua bottega, l'artigiano ha trovato un semplice pezzo di legno.",
+      "english": "Jednog je dana u svojoj radionici majstor pronašao običan komad drva.",
       "tokens": [
-        {
-          "surface": "simpatico",
-          "lemma": "simpatico",
-          "contextualMeaning": "nice",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "arrivava",
-          "lemma": "arrivare",
-          "contextualMeaning": "arrived",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "colore",
-          "lemma": "colore",
-          "contextualMeaning": "color",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "naso",
-          "lemma": "naso",
-          "contextualMeaning": "nose",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "rosso",
-          "lemma": "rosso",
-          "contextualMeaning": "red",
-          "grammarNote": "adjective"
-        }
+        { "surface": "bottega", "lemma": "bottega", "contextualMeaning": "radionica", "grammarNote": "ženski rod, imenica" },
+        { "surface": "artigiano", "lemma": "artigiano", "contextualMeaning": "obrtnik / majstor", "grammarNote": "muški rod, imenica" },
+        { "surface": "ha trovato", "lemma": "trovare", "contextualMeaning": "pronašao je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "pezzo", "lemma": "pezzo", "contextualMeaning": "komad", "grammarNote": "muški rod, imenica" },
+        { "surface": "legno", "lemma": "legno", "contextualMeaning": "drvo", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 3,
-      "italian": "Appena entrato nella sua piccola stanza da lavoro, Mastro Ciliegia vide quel bel pezzo di legno.",
-      "english": "As soon as he entered his small workshop, Master Cherry saw that nice piece of wood.",
+      "italian": "Sembrava un legno comune, adatto soltanto per accendere il fuoco nel camino.",
+      "english": "Činio se kao obično drvo, prikladno samo za potpalu vatre u kaminu.",
       "tokens": [
-        {
-          "surface": "entrato",
-          "lemma": "entrare",
-          "contextualMeaning": "entered",
-          "grammarNote": "past participle"
-        },
-        {
-          "surface": "stanza",
-          "lemma": "stanza",
-          "contextualMeaning": "room",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "stanza",
-          "lemma": "stanza",
-          "contextualMeaning": "room",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "vide",
-          "lemma": "vedere",
-          "contextualMeaning": "saw",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "legno",
-          "lemma": "legno",
-          "contextualMeaning": "wood",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "sembrava", "lemma": "sembrare", "contextualMeaning": "činio se", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "adatto", "lemma": "adatto", "contextualMeaning": "prikladan", "grammarNote": "pridjev, muški rod" },
+        { "surface": "accendere", "lemma": "accendere", "contextualMeaning": "upaliti / potpaliti", "grammarNote": "infinitiv" },
+        { "surface": "fuoco", "lemma": "fuoco", "contextualMeaning": "vatra", "grammarNote": "muški rod, imenica" },
+        { "surface": "camino", "lemma": "camino", "contextualMeaning": "kamin", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 4,
-      "italian": "Subito fu molto felice e disse tra sé e sé che quel materiale era perfetto per costruire qualcosa.",
-      "english": "Immediately he was very happy and said to himself that that material was perfect to build something.",
+      "italian": "Però Mastro Ciliegia era molto contento e voleva costruire una gamba per un tavolino.",
+      "english": "Međutim, majstor Trešnja bio je jako sretan i htio je izraditi nogu za stolić.",
       "tokens": [
-        {
-          "surface": "Subito",
-          "lemma": "subito",
-          "contextualMeaning": "immediately",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "felice",
-          "lemma": "felice",
-          "contextualMeaning": "happy",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "disse",
-          "lemma": "dire",
-          "contextualMeaning": "said",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "materiale",
-          "lemma": "materiale",
-          "contextualMeaning": "material",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "perfetto",
-          "lemma": "perfetto",
-          "contextualMeaning": "perfect",
-          "grammarNote": "adjective"
-        }
+        { "surface": "contento", "lemma": "contento", "contextualMeaning": "sretan / zadovoljan", "grammarNote": "pridjev, muški rod" },
+        { "surface": "voleva", "lemma": "volere", "contextualMeaning": "htio je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "costruire", "lemma": "costruire", "contextualMeaning": "izraditi / sagraditi", "grammarNote": "infinitiv" },
+        { "surface": "gamba", "lemma": "gamba", "contextualMeaning": "noga", "grammarNote": "ženski rod, imenica" },
+        { "surface": "tavolino", "lemma": "tavolino", "contextualMeaning": "stolić", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 5,
-      "italian": "Prese quindi la sua scure affilata per togliere la corteccia e dare una bella forma regolare.",
-      "english": "He then took his sharp axe to remove the bark and give it a nice regular shape.",
+      "italian": "Così ha preso l'ascia con entrambe le mani per dare il primo colpo.",
+      "english": "Tako je uzeo sjekiru objema rukama kako bi zadao prvi udarac.",
       "tokens": [
-        {
-          "surface": "Prese",
-          "lemma": "prendere",
-          "contextualMeaning": "took",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "scure",
-          "lemma": "scure",
-          "contextualMeaning": "axe",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "affilata",
-          "lemma": "affilato",
-          "contextualMeaning": "sharp",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "togliere",
-          "lemma": "togliere",
-          "contextualMeaning": "to remove",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "forma",
-          "lemma": "forma",
-          "contextualMeaning": "shape",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "ha preso", "lemma": "prendere", "contextualMeaning": "uzeo je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "ascia", "lemma": "ascia", "contextualMeaning": "sjekira", "grammarNote": "ženski rod, imenica" },
+        { "surface": "mani", "lemma": "mano", "contextualMeaning": "ruke", "grammarNote": "ženski rod, množina" },
+        { "surface": "colpo", "lemma": "colpo", "contextualMeaning": "udarac", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 6,
-      "italian": "Ma proprio quando stava per dare il primo colpo, il falegname si fermò improvvisamente.",
-      "english": "But just when he was about to give the first blow, the carpenter stopped suddenly.",
+      "italian": "All'improvviso una vocina sottile ha gridato di non picchiare tanto forte.",
+      "english": "Odjednom je tanak glasić povikao da ne udara tako jako.",
       "tokens": [
-        {
-          "surface": "colpo",
-          "lemma": "colpo",
-          "contextualMeaning": "blow",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "falegname",
-          "lemma": "falegname",
-          "contextualMeaning": "carpenter",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "fermò",
-          "lemma": "fermare",
-          "contextualMeaning": "stopped",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "improvvisamente",
-          "lemma": "improvvisamente",
-          "contextualMeaning": "suddenly",
-          "grammarNote": "adverb"
-        }
+        { "surface": "all'improvviso", "lemma": "all'improvviso", "contextualMeaning": "odjednom", "grammarNote": "priložna oznaka" },
+        { "surface": "vocina", "lemma": "vocina", "contextualMeaning": "glasić", "grammarNote": "ženski rod, umanjenica" },
+        { "surface": "sottile", "lemma": "sottile", "contextualMeaning": "tanak", "grammarNote": "pridjev" },
+        { "surface": "ha gridato", "lemma": "gridare", "contextualMeaning": "povikao je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "picchiare", "lemma": "picchiare", "contextualMeaning": "udarati", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 7,
-      "italian": "Dall'interno del legno una voce piccolissima disse con molta attenzione una frase strana.",
-      "english": "From inside the wood a tiny voice said very carefully a strange sentence.",
+      "italian": "Il povero falegname è rimasto di sasso e ha lasciato cadere l'attrezzo.",
+      "english": "Jadni se stolar skamenio i ispustio alat.",
       "tokens": [
-        {
-          "surface": "interno",
-          "lemma": "interno",
-          "contextualMeaning": "inside",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "voce",
-          "lemma": "voce",
-          "contextualMeaning": "voice",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "piccolissima",
-          "lemma": "piccolo",
-          "contextualMeaning": "tiny",
-          "grammarNote": "superlative adjective"
-        },
-        {
-          "surface": "disse",
-          "lemma": "dire",
-          "contextualMeaning": "said",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "frase",
-          "lemma": "frase",
-          "contextualMeaning": "sentence",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "è rimasto", "lemma": "rimanere", "contextualMeaning": "ostao je", "grammarNote": "passato prossimo s essere" },
+        { "surface": "sasso", "lemma": "sasso", "contextualMeaning": "kamen", "grammarNote": "muški rod, imenica" },
+        { "surface": "ha lasciato", "lemma": "lasciare", "contextualMeaning": "ispustio je / pustio je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "attrezzo", "lemma": "attrezzo", "contextualMeaning": "alat", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 8,
-      "italian": "La voce supplicava l'uomo di non colpire troppo forte con quell'attrezzo pesante.",
-      "english": "The voice begged the man not to hit too hard with that heavy tool.",
+      "italian": "Ha girato gli occhi spaventati intorno alla stanza per capire chi avesse parlato.",
+      "english": "Prestrašeno je pogledao po prostoriji kako bi shvatio tko je progovorio.",
       "tokens": [
-        {
-          "surface": "supplicava",
-          "lemma": "supplicare",
-          "contextualMeaning": "begged",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "uomo",
-          "lemma": "uomo",
-          "contextualMeaning": "man",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "colpire",
-          "lemma": "colpire",
-          "contextualMeaning": "to hit",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "forte",
-          "lemma": "forte",
-          "contextualMeaning": "hard",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "attrezzo",
-          "lemma": "attrezzo",
-          "contextualMeaning": "tool",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "ha girato", "lemma": "girare", "contextualMeaning": "okrenuo je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "occhi", "lemma": "occhio", "contextualMeaning": "oči", "grammarNote": "muški rod, množina" },
+        { "surface": "spaventati", "lemma": "spaventato", "contextualMeaning": "prestrašeni", "grammarNote": "pridjev, množina" },
+        { "surface": "stanza", "lemma": "stanza", "contextualMeaning": "soba / prostorija", "grammarNote": "ženski rod, imenica" },
+        { "surface": "capire", "lemma": "capire", "contextualMeaning": "shvatiti", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 9,
-      "italian": "Mastro Ciliegia aprì gli occhi grandissimi per la grande sorpresa e guardò intorno a sé.",
-      "english": "Master Cherry opened his very big eyes from great surprise and looked around himself.",
+      "italian": "Non c'era nessuno sotto il banco, dietro la porta o dentro il grande armadio.",
+      "english": "Nije bilo nikoga ispod stola, iza vrata ili unutar velikog ormara.",
       "tokens": [
-        {
-          "surface": "aprì",
-          "lemma": "aprire",
-          "contextualMeaning": "opened",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "occhi",
-          "lemma": "occhio",
-          "contextualMeaning": "eyes",
-          "grammarNote": "masculine noun, plural"
-        },
-        {
-          "surface": "grande",
-          "lemma": "grande",
-          "contextualMeaning": "great",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "sorpresa",
-          "lemma": "sorpresa",
-          "contextualMeaning": "surprise",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "guardò",
-          "lemma": "guardare",
-          "contextualMeaning": "looked",
-          "grammarNote": "passato remoto, 3rd sg."
-        }
+        { "surface": "nessuno", "lemma": "nessuno", "contextualMeaning": "nitko", "grammarNote": "odrična zamjenica" },
+        { "surface": "banco", "lemma": "banco", "contextualMeaning": "radni stol", "grammarNote": "muški rod, imenica" },
+        { "surface": "dietro", "lemma": "dietro", "contextualMeaning": "iza", "grammarNote": "prijedlog mjesta" },
+        { "surface": "armadio", "lemma": "armadio", "contextualMeaning": "ormar", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 10,
-      "italian": "Nella stanza vuota non c'era assolutamente nessuno che potesse parlare in quel modo.",
-      "english": "In the empty room there was absolutely no one who could speak in that way.",
+      "italian": "Allora ha pensato di avere immaginato quella voce strana ed è tornato al lavoro.",
+      "english": "Tada je pomislio da je umislio taj čudni glas i vratio se poslu.",
       "tokens": [
-        {
-          "surface": "stanza",
-          "lemma": "stanza",
-          "contextualMeaning": "room",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "vuota",
-          "lemma": "vuoto",
-          "contextualMeaning": "empty",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "nessuno",
-          "lemma": "nessuno",
-          "contextualMeaning": "no one",
-          "grammarNote": "pronoun"
-        },
-        {
-          "surface": "parlare",
-          "lemma": "parlare",
-          "contextualMeaning": "to speak",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "modo",
-          "lemma": "modo",
-          "contextualMeaning": "way",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "ha pensato", "lemma": "pensare", "contextualMeaning": "pomislio je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "immaginato", "lemma": "immaginare", "contextualMeaning": "umislio / zamislio", "grammarNote": "particip prošli" },
+        { "surface": "strana", "lemma": "strano", "contextualMeaning": "čudna", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "è tornato", "lemma": "tornare", "contextualMeaning": "vratio se", "grammarNote": "passato prossimo s essere" }
       ]
     },
     {
       "index": 11,
-      "italian": "Allora guardò sotto il banco da lavoro ma non trovò assolutamente alcuna anima viva.",
-      "english": "Then he looked under the workbench but did not find absolutely any living soul.",
+      "italian": "Appena ha iniziato a piallare il legno, la stessa vocina ha iniziato a ridere.",
+      "english": "Čim je počeo blanjati drvo, isti se glasić počeo smijati.",
       "tokens": [
-        {
-          "surface": "guardò",
-          "lemma": "guardare",
-          "contextualMeaning": "looked",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "banco",
-          "lemma": "banco",
-          "contextualMeaning": "bench",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "trovò",
-          "lemma": "trovare",
-          "contextualMeaning": "found",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "anima",
-          "lemma": "anima",
-          "contextualMeaning": "soul",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "viva",
-          "lemma": "vivo",
-          "contextualMeaning": "living",
-          "grammarNote": "adjective"
-        }
+        { "surface": "appena", "lemma": "appena", "contextualMeaning": "čim", "grammarNote": "vremenski veznik" },
+        { "surface": "ha iniziato", "lemma": "iniziare", "contextualMeaning": "počeo je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "piallare", "lemma": "piallare", "contextualMeaning": "blanjati", "grammarNote": "infinitiv" },
+        { "surface": "ridere", "lemma": "ridere", "contextualMeaning": "smijati se", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 12,
-      "italian": "Più tardi, quando riprovò a piallare il legno, sentì una risata sottile che veniva proprio da lì.",
-      "english": "Later, when he tried again to plane the wood, he heard a subtle laugh coming right from there.",
+      "italian": "La vocina ha chiesto di smettere perché la pialla gli faceva il solletico.",
+      "english": "Glasić je zamolio da prestane jer ga je blanja škakljala.",
       "tokens": [
-        {
-          "surface": "tardi",
-          "lemma": "tardi",
-          "contextualMeaning": "late",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "piallare",
-          "lemma": "piallare",
-          "contextualMeaning": "to plane",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "legno",
-          "lemma": "legno",
-          "contextualMeaning": "wood",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "sentì",
-          "lemma": "sentire",
-          "contextualMeaning": "heard",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "risata",
-          "lemma": "risata",
-          "contextualMeaning": "laugh",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "ha chiesto", "lemma": "chiedere", "contextualMeaning": "zamolio je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "smettere", "lemma": "smettere", "contextualMeaning": "prestati", "grammarNote": "infinitiv" },
+        { "surface": "pialla", "lemma": "pialla", "contextualMeaning": "blanja", "grammarNote": "ženski rod, imenica" },
+        { "surface": "faceva", "lemma": "fare", "contextualMeaning": "činila je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "solletico", "lemma": "solletico", "contextualMeaning": "škakljanje", "grammarNote": "muški rod, imenica" }
+      ]
+    },
+    {
+      "index": 13,
+      "italian": "Questa volta Mastro Ciliegia ha capito che quel pezzo di legno parlava davvero.",
+      "english": "Ovog puta majstor Trešnja je shvatio da taj komad drva doista govori.",
+      "tokens": [
+        { "surface": "volta", "lemma": "volta", "contextualMeaning": "put", "grammarNote": "ženski rod, imenica" },
+        { "surface": "ha capito", "lemma": "capire", "contextualMeaning": "shvatio je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "parlava", "lemma": "parlare", "contextualMeaning": "govorio je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "davvero", "lemma": "davvero", "contextualMeaning": "doista / stvarno", "grammarNote": "prilog" }
       ]
     }
   ],
   "comprehensionQuestions": [
     {
       "id": "q1",
-      "question": "Why was Mastro Antonio called Mastro Ciliegia?",
+      "question": "Zašto su svi u selu zvali stolara majstor Trešnja?",
       "options": [
-        "Because he grew cherries in his yard",
-        "Because of his shiny and red nose",
-        "Because he loved eating cherry pie",
-        "Because his workshop was painted red"
+        "Jer je volio jesti trešnje",
+        "Jer je imao uvijek crven i sjajan nos",
+        "Jer je izrađivao namještaj od trešnje",
+        "Jer je živio kraj voćnjaka"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "The text states that his nickname came directly from the color of his nose which was always shiny and red."
+      "explanationEnglish": "Svi su ga zvali Mastro Ciliegia jer mu je vrh nosa uvijek bio crven i sjajan poput trešnje."
     },
     {
       "id": "q2",
-      "question": "What did Mastro Ciliegia want to do with the piece of wood?",
+      "question": "Što je stolar želio napraviti od pronađenog komada drva?",
       "options": [
-        "Burn it in the fireplace",
-        "Build something useful with it",
-        "Sell it to another carpenter",
-        "Paint it green and blue"
+        "Drvenu lutku",
+        "Nogu za stolić",
+        "Vrata za radionicu",
+        "Kutiju za alat"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "He thought the material was perfect to build something."
+      "explanationEnglish": "Majstor Trešnja razveselio se jer je od tog drva želio izraditi nogu za stolić."
     },
     {
       "id": "q3",
-      "question": "What happened when the carpenter was about to hit the wood?",
+      "question": "Što se dogodilo kad je uzeo sjekiru da udari drvo?",
       "options": [
-        "The axe broke into pieces",
-        "A tiny voice begged him not to hit too hard",
-        "The lights in the room went out",
-        "A dog barked outside the window"
+        "Drvo se slomilo napola",
+        "Netko je pokucao na vrata",
+        "Tanak glasić zamolio ga je da ne udara tako jako",
+        "Sjekira mu se polomila"
       ],
-      "correctIndex": 1,
-      "explanationEnglish": "A tiny voice from inside the wood begged him not to hit too hard."
+      "correctIndex": 2,
+      "explanationEnglish": "Baš prije prvog udarca sjekirom, tanak glasić iz drva povikao je da ne udara tako jako."
     },
     {
       "id": "q4",
-      "question": "Did Mastro Ciliegia find anyone in the room when he looked around?",
+      "question": "Zašto je glasić počeo se smijati kad je majstor uzeo blanju?",
       "options": [
-        "Yes, a little boy hiding under the table",
-        "Yes, another carpenter visiting him",
-        "No, the room was completely empty",
-        "No, but he found a cat instead"
+        "Jer ga je blanja škakljala",
+        "Jer je majstor pao na pod",
+        "Jer je drvo bilo pretvrdo",
+        "Jer je majstor pjevao"
       ],
-      "correctIndex": 2,
-      "explanationEnglish": "The room was empty and he found no living soul."
+      "correctIndex": 0,
+      "explanationEnglish": "Glasić se smijao i molio da stane jer ga je blanjanje škakljalo."
     }
   ]
 }

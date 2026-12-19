@@ -2,17 +2,17 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Italiano Studio — Learn Italian (A1–B2)",
+    name: "Italiano Studio — Učenje talijanskog (A1–B2)",
     short_name: "Italiano",
     description:
-      "Minimalist daily Italian study companion from CEFR A1 to B2 with structured reading, spaced repetition, and AI coaching.",
+      "Minimalistički suputnik za svakodnevno učenje talijanskog jezika (CEFR A1–B2) uz čitanje, FSRS ponavljanje i AI vježbe.",
     start_url: "/today",
     scope: "/",
     display: "standalone",
     orientation: "portrait",
     background_color: "#F8F7F4",
     theme_color: "#1B4332",
-    lang: "en",
+    lang: "hr",
     categories: ["education", "books"],
     icons: [
       {

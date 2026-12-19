@@ -230,7 +230,7 @@ export function ReaderLibraryClient() {
         error:
           err instanceof Error
             ? err.message
-            : "Failed to load stories library.",
+            : "Nije moguće učitati zbirku priča.",
       }));
     }
   }, [supabaseReady]);
@@ -287,7 +287,7 @@ export function ReaderLibraryClient() {
         error:
           err instanceof Error
             ? err.message
-            : "Could not delete imported story.",
+            : "Nije moguće obrisati uvezenu priču.",
       }));
     } finally {
       setDeletingId(null);
@@ -372,13 +372,13 @@ export function ReaderLibraryClient() {
             />
             <p className="text-sm font-medium text-foreground">
               {selectedFilter === "ALL"
-                ? "No stories seeded yet"
-                : `No CEFR ${selectedFilter} stories available yet`}
+                ? t.reader.emptyAllTitle
+                : t.reader.emptyLevelTitle}
             </p>
             <p className="max-w-xs text-xs leading-relaxed text-muted-foreground">
               {selectedFilter === "ALL"
-                ? "Run npx tsx scripts/generate-stories.ts to populate the Graded Reader library."
-                : "Select All, A1, A2, or B1 to browse the seeded Italian stories."}
+                ? t.reader.emptyAllDescription
+                : t.reader.emptyLevelDescription}
             </p>
           </CardContent>
         </Card>
@@ -473,7 +473,7 @@ export function ReaderLibraryClient() {
                   <CardContent className="flex flex-col gap-2 border-t border-border/60 pt-3.5">
                     <Progress
                       value={story.percentKnown}
-                      label={`${story.title} known vocabulary percentage`}
+                      label={`Postotak poznatih riječi za ${story.title}`}
                     />
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
                       <span className="font-medium text-foreground/90">

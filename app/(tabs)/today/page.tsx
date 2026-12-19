@@ -7,7 +7,7 @@ import { Card } from "@/components/ui/card";
 import { isGeminiConfigured } from "@/lib/gemini";
 
 export const metadata: Metadata = {
-  title: "Today",
+  title: "Danas",
 };
 
 async function TodayServerEntry() {
@@ -21,9 +21,9 @@ export default function TodayPage() {
     <>
       <PageHeader
         i18nKey="today"
-        eyebrow="Daily Study"
-        title="Today’s Focus"
-        description="A calm 20-minute sequence balancing grammar, FSRS recall, and authentic Italian reading."
+        eyebrow="Dnevni plan"
+        title="Današnji fokus"
+        description="Miran 20-minutni slijed koji spaja gramatiku, FSRS ponavljanje i autentično čitanje na talijanskom."
         cefrBadge="A1–A2"
       />
 

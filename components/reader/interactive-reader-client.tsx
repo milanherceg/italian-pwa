@@ -421,7 +421,7 @@ export function InteractiveReaderClient({
     } catch (err) {
       setLearningLemmas(prevLearning);
       setDrawerError(
-        err instanceof Error ? err.message : "Could not save word to SRS."
+        err instanceof Error ? err.message : "Nije moguće spremiti riječ u SRS."
       );
     }
   };
@@ -438,7 +438,7 @@ export function InteractiveReaderClient({
     } catch (err) {
       setKnownLemmas(prevKnown);
       setDrawerError(
-        err instanceof Error ? err.message : "Could not mark word as known."
+        err instanceof Error ? err.message : "Nije moguće označiti riječ kao poznatu."
       );
     }
   };
@@ -458,7 +458,7 @@ export function InteractiveReaderClient({
             <button
               type="button"
               onClick={() => handleNavigate("/reader")}
-              aria-label="Back to Reader Library"
+              aria-label="Natrag na zbirku priča"
               className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <ArrowLeft aria-hidden="true" className="size-5" />
@@ -534,15 +534,15 @@ export function InteractiveReaderClient({
           <div className="mx-auto flex w-full max-w-2xl flex-col gap-6 lg:mx-0">
             {/* Minimalist Underline Status Legend */}
             <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/75 bg-card/75 px-3.5 py-2 text-[11px] text-muted-foreground">
-              <span>Tap any word for audio &amp; SRS</span>
+              <span>Dodirni bilo koju riječ za zvuk i SRS</span>
               <div className="flex items-center gap-3">
                 <span className="border-b border-dashed border-muted-foreground/65 pb-0.5">
-                  New
+                  Novo
                 </span>
                 <span className="border-b-2 border-solid border-amber-600/75 pb-0.5 text-foreground/90">
-                  Learning
+                  U učenju
                 </span>
-                <span className="pb-0.5 text-foreground">Known</span>
+                <span className="pb-0.5 text-foreground">Poznato</span>
               </div>
             </div>
 
@@ -693,13 +693,13 @@ export function InteractiveReaderClient({
 
           {/* Right Column (Desktop lg:): Sticky Word & Sentence Inspector */}
           <aside
-            aria-label="Word and sentence inspector"
+            aria-label="Inspektor riječi i rečenica"
             className="hidden lg:sticky lg:top-6 lg:flex lg:flex-col lg:gap-4"
           >
             <div className="rounded-2xl border border-border/80 bg-card p-5 shadow-[0_1px_2px_rgba(28,31,29,0.04)]">
               <div className="flex items-center justify-between border-b border-border/60 pb-3">
                 <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                  Word Inspector
+                  Inspektor riječi
                 </span>
                 {selectedToken && (
                   <button
@@ -707,7 +707,7 @@ export function InteractiveReaderClient({
                     onClick={() => setSelectedToken(null)}
                     className="min-h-0 min-w-0 text-xs font-medium text-muted-foreground hover:text-foreground"
                   >
-                    Clear
+                    Očisti
                   </button>
                 )}
               </div>
@@ -735,7 +735,7 @@ export function InteractiveReaderClient({
 
                   <div className="rounded-xl border border-border/80 bg-secondary/45 p-3.5">
                     <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                      Contextual Meaning
+                      {t.reader.meaningInContext}
                     </span>
                     <p className="mt-0.5 text-base font-semibold text-foreground">
                       {selectedToken.token.contextualMeaning}
@@ -758,12 +758,12 @@ export function InteractiveReaderClient({
                       {isSelectedInSrs ? (
                         <>
                           <BookmarkCheck aria-hidden="true" />
-                          <span>Saved</span>
+                          <span>Spremljeno</span>
                         </>
                       ) : (
                         <>
                           <BookmarkPlus aria-hidden="true" />
-                          <span>Save SRS</span>
+                          <span>Spremi u SRS</span>
                         </>
                       )}
                     </Button>
@@ -775,15 +775,13 @@ export function InteractiveReaderClient({
                       className="w-full"
                     >
                       <Check aria-hidden="true" />
-                      <span>{isSelectedKnown ? "Known" : "Mark Known"}</span>
+                      <span>{isSelectedKnown ? "Poznato" : "Označi poznatim"}</span>
                     </Button>
                   </div>
                 </div>
               ) : (
                 <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                  Click any word in the Italian text to inspect its dictionary
-                  lemma, grammatical note, pronunciation, and save it to your
-                  FSRS review deck.
+                  Klikni bilo koju riječ u talijanskom tekstu za pregled osnovnog oblika, gramatičke bilješke, izgovora i spremanje u FSRS špil.
                 </p>
               )}
             </div>
@@ -793,7 +791,7 @@ export function InteractiveReaderClient({
               <div className="rounded-2xl border border-border/80 bg-card/85 p-5">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                    Sentence {activeSentenceIndex + 1} of{" "}
+                    {t.reader.sentenceProgress} {activeSentenceIndex + 1} /{" "}
                     {activeStory.sentences.length}
                   </span>
                   <AudioButton
@@ -827,14 +825,14 @@ export function InteractiveReaderClient({
       >
         <div
           role="region"
-          aria-label="Story audio player"
+          aria-label="Audio reproduktor priče"
           className="mx-auto flex h-[68px] w-full max-w-2xl items-center justify-between gap-2 px-4"
         >
           {/* 0.75x / 1.0x Speed Toggle */}
           <button
             type="button"
             onClick={handleToggleSpeed}
-            aria-label={`Playback speed ${playbackRate}x. Tap to toggle.`}
+            aria-label={`Brzina reprodukcije ${playbackRate}×. Dodirni za promjenu.`}
             className="inline-flex min-h-11 min-w-14 items-center justify-center rounded-xl border border-border bg-secondary/75 px-2.5 font-mono text-xs font-semibold text-foreground transition-colors hover:bg-accent hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             {playbackRate === 1.0 ? "1.0×" : "0.75×"}
@@ -846,7 +844,7 @@ export function InteractiveReaderClient({
               type="button"
               disabled={activeSentenceIndex <= 0}
               onClick={() => handleStepSentence(-1)}
-              aria-label="Previous sentence"
+              aria-label={t.reader.prevSentence}
               className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-40"
             >
               <SkipBack aria-hidden="true" className="size-4" />
@@ -855,7 +853,7 @@ export function InteractiveReaderClient({
             <button
               type="button"
               onClick={handleTogglePlay}
-              aria-label={isPlaying ? "Pause story audio" : "Play story audio"}
+              aria-label={isPlaying ? t.reader.pauseAudio : t.reader.listenAll}
               className="inline-flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               {isPlaying ? (
@@ -869,7 +867,7 @@ export function InteractiveReaderClient({
               type="button"
               disabled={activeSentenceIndex >= maxIndex}
               onClick={() => handleStepSentence(1)}
-              aria-label="Next sentence"
+              aria-label={t.reader.nextSentence}
               className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-40"
             >
               <SkipForward aria-hidden="true" className="size-4" />
@@ -881,7 +879,7 @@ export function InteractiveReaderClient({
             type="button"
             aria-pressed={loopSentence}
             onClick={() => setLoopSentence((prev) => !prev)}
-            aria-label="Loop active sentence for shadowing"
+            aria-label="Ponavljaj aktivnu rečenicu"
             className={cn(
               "inline-flex min-h-11 min-w-14 items-center justify-center gap-1 rounded-xl border px-2.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
               loopSentence
@@ -890,7 +888,7 @@ export function InteractiveReaderClient({
             )}
           >
             <Repeat1 aria-hidden="true" className="size-4" />
-            <span>Loop</span>
+            <span>{t.reader.repeatSentence}</span>
             <kbd className="hidden rounded border border-border bg-secondary px-1 py-0 font-mono text-[9px] text-muted-foreground lg:inline-flex">
               L
             </kbd>
@@ -917,7 +915,7 @@ export function InteractiveReaderClient({
             <div className="flex items-center justify-between gap-3 rounded-xl border border-border/80 bg-secondary/55 p-3.5">
               <div className="min-w-0 flex-1">
                 <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                  Contextual Meaning
+                  {t.reader.meaningInContext}
                 </span>
                 <p className="mt-0.5 text-base font-semibold text-foreground">
                   {selectedToken.token.contextualMeaning}
@@ -945,12 +943,12 @@ export function InteractiveReaderClient({
                 {isSelectedInSrs ? (
                   <>
                     <BookmarkCheck aria-hidden="true" />
-                    <span>Saved to SRS</span>
+                    <span>{t.reader.savedToSrs}</span>
                   </>
                 ) : (
                   <>
                     <BookmarkPlus aria-hidden="true" />
-                    <span>Save to SRS</span>
+                    <span>{t.reader.saveToSrs}</span>
                   </>
                 )}
               </Button>
@@ -962,7 +960,7 @@ export function InteractiveReaderClient({
                 className="min-h-12 w-full"
               >
                 <Check aria-hidden="true" />
-                <span>{isSelectedKnown ? "Marked Known" : "Mark Known"}</span>
+                <span>{isSelectedKnown ? t.reader.markedKnown : t.reader.markKnown}</span>
               </Button>
             </div>
           </div>

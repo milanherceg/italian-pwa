@@ -28,9 +28,9 @@ import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
 
 const CARD_TYPE_LABELS: Record<SrsCardRow["card_type"], string> = {
-  vocabulary: "Vocabulary",
-  cloze: "Cloze",
-  mistake_repair: "Mistake Repair",
+  vocabulary: "Vokabular",
+  cloze: "Dopunjavanje",
+  mistake_repair: "Ispravak pogrešaka",
 };
 
 interface DeckState {
@@ -105,7 +105,7 @@ export function ReviewHubClient() {
         error:
           err instanceof Error
             ? err.message
-            : "Failed to load SRS review deck.",
+            : "Nije moguće učitati FSRS špil za ponavljanje.",
       }));
     }
   }, [supabaseReady]);
@@ -136,7 +136,7 @@ export function ReviewHubClient() {
       setDeck((prev) => ({
         ...prev,
         error:
-          err instanceof Error ? err.message : "Could not load starter cards.",
+          err instanceof Error ? err.message : "Nije moguće učitati početne kartice.",
       }));
     } finally {
       setSeeding(false);
@@ -192,27 +192,27 @@ export function ReviewHubClient() {
           <div className="flex items-center justify-between gap-2">
             <CardTitle>
               {loading
-                ? "Checking Queue..."
+                ? "Provjera kartica…"
                 : dueCount > 0
-                  ? `${dueCount} Card${dueCount === 1 ? "" : "s"} Ready for Review`
+                  ? `${dueCount} ${dueCount === 1 ? "kartica spremna" : dueCount >= 2 && dueCount <= 4 ? "kartice spremne" : "kartica spremno"} za ponavljanje`
                   : cards.length > 0
-                    ? "All Caught Up · 0 Due"
-                    : "Your SRS Deck Is Empty"}
+                    ? "Sve je ponovljeno · 0 na čekanju"
+                    : "Tvoj FSRS špil je prazan"}
             </CardTitle>
             <Badge variant={dueCount > 0 ? "default" : "secondary"}>
-              {cards.length} total
+              {cards.length} ukupno
             </Badge>
           </div>
           <CardDescription>
             {loading
-              ? "Loading your latest FSRS schedules from Supabase..."
+              ? "Učitavanje FSRS rasporeda iz baze…"
               : dueCount > 0
-                ? "Adaptive FSRS v6 scheduling targeting 90% recall. Missed cards stay in-session until recalled."
+                ? "Prilagodljivi FSRS v6 raspored s ciljem 90% dugoročnog pamćenja. Propuštene kartice ostaju u sesiji dok ih ne znaš."
                 : cards.length > 0
                   ? nextDueInLabel
-                    ? `Next scheduled card becomes due in ~${nextDueInLabel}.`
-                    : "Every card in your deck is scheduled in the future."
-                  : "Tap highlighted dialogue words or add AI repair cards in a lesson—or load a 5-card starter Italian deck below."}
+                    ? `Sljedeća zakazana kartica stiže za ~${nextDueInLabel}.`
+                    : "Sve kartice u špilu zakazane su za kasnije."
+                  : "Dodirni istaknute riječi u dijalogu ili dodaj AI kartice za ispravak u lekciji — ili učitaj 5 početnih kartica u nastavku."}
           </CardDescription>
         </CardHeader>
 
@@ -222,7 +222,7 @@ export function ReviewHubClient() {
               <Button size="lg" className="w-full justify-between">
                 <span className="inline-flex items-center gap-2">
                   <Layers aria-hidden="true" />
-                  Start Review Session ({dueCount})
+                  Započni ponavljanje ({dueCount})
                 </span>
                 <ArrowRight aria-hidden="true" />
               </Button>
@@ -237,18 +237,18 @@ export function ReviewHubClient() {
                 {seeding ? (
                   <>
                     <Loader2 aria-hidden="true" className="animate-spin" />
-                    <span>Loading Starter Deck...</span>
+                    <span>{t.review.seedingStarter}</span>
                   </>
                 ) : (
                   <>
                     <Plus aria-hidden="true" />
-                    <span>Load 5 Starter A1–A2 Cards</span>
+                    <span>{t.review.seedStarterButton}</span>
                   </>
                 )}
               </Button>
               <Link href="/path" prefetch={false} className="w-full">
                 <Button variant="outline" className="w-full">
-                  Browse Lessons on Path
+                  Pregledaj lekcije na tečaju
                 </Button>
               </Link>
             </>
@@ -256,7 +256,7 @@ export function ReviewHubClient() {
             <div className="flex w-full items-center justify-between rounded-xl border border-primary/25 bg-accent/50 px-3.5 py-3 text-xs text-primary">
               <span className="inline-flex items-center gap-2 font-medium">
                 <CheckCircle2 aria-hidden="true" className="size-4" />
-                Queue cleared for now
+                Sve je riješeno za sada
               </span>
               {nextDueInLabel && (
                 <span className="inline-flex items-center gap-1 font-mono">
@@ -275,19 +275,18 @@ export function ReviewHubClient() {
           <div className="flex items-center justify-between gap-2">
             <CardTitle className="inline-flex items-center gap-2">
               <Dumbbell aria-hidden="true" className="size-4 text-primary" />
-              <span>Verb Conjugation Trainer</span>
+              <span>{t.review.practiceVerbTrainer}</span>
             </CardTitle>
-            <Badge variant="accent">Focused Drill</Badge>
+            <Badge variant="accent">Fokusirana vježba</Badge>
           </div>
           <CardDescription>
-            Drill Presente, Passato Prossimo, Imperfetto, Congiuntivo, and
-            irregulars with instant morphology rules and SRS capture.
+            Vježbaj Presente, Passato Prossimo, Imperfetto, Congiuntivo i nepravilne glagole uz brza pravila i spremanje u SRS.
           </CardDescription>
         </CardHeader>
         <CardFooter>
           <Link href="/review/verbs" prefetch={false} className="w-full">
             <Button variant="outline" size="lg" className="w-full justify-between">
-              <span>Launch Verb Trainer</span>
+              <span>{t.review.openVerbTrainer}</span>
               <ArrowRight aria-hidden="true" />
             </Button>
           </Link>
@@ -304,7 +303,7 @@ export function ReviewHubClient() {
             id="deck-preview-heading"
             className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground"
           >
-            Deck Queue ({cards.length})
+            Redoslijed špila ({cards.length})
           </h2>
 
           <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">

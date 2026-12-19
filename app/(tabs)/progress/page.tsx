@@ -5,7 +5,7 @@ import { ProgressAnalyticsClient } from "@/components/progress/progress-analytic
 import { Card } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "Learning Analytics",
+  title: "Napredak u učenju",
 };
 
 /**

@@ -3,7 +3,7 @@ import { ReviewHubClient } from "@/components/review/review-hub-client";
 import { PageHeader } from "@/components/shell/page-header";
 
 export const metadata: Metadata = {
-  title: "Review",
+  title: "Ponavljanje",
 };
 
 export default function ReviewPage() {
@@ -11,9 +11,9 @@ export default function ReviewPage() {
     <>
       <PageHeader
         i18nKey="review"
-        eyebrow="Spaced Repetition"
-        title="FSRS Review"
-        description="Adaptive memory scheduling powered by ts-fsrs targeting 90% long-term recall."
+        eyebrow="Ponavljanje s razmakom"
+        title="FSRS ponavljanje"
+        description="Prilagodljivi raspored pamćenja temeljen na ts-fsrs algoritmu za dugoročno zadržavanje znanja."
         cefrBadge="A1–B2"
       />
 

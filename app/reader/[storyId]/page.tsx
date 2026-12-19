@@ -11,7 +11,7 @@ import {
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
-  title: "Reader Story",
+  title: "Priča u čitaču",
 };
 
 function ReaderLoadingFallback() {
@@ -19,7 +19,7 @@ function ReaderLoadingFallback() {
     <div
       className="flex h-dvh flex-col bg-background p-4"
       aria-busy="true"
-      aria-label="Loading Italian story"
+      aria-label="Učitavanje talijanske priče"
     >
       <div className="mx-auto flex w-full max-w-lg flex-col gap-4 pt-3">
         <div className="h-16 rounded-xl bg-secondary animate-pulse" />

@@ -126,6 +126,7 @@ export function SettingsTrigger({
 }: SettingsTriggerProps) {
   const [open, setOpen] = React.useState(false);
   const { preference, resolved, mounted, choose } = useThemeSync();
+  const { t } = useTranslation();
   const systemResolved = mounted ? resolveTheme("system") : "light";
 
   return (
@@ -133,8 +134,8 @@ export function SettingsTrigger({
       <button
         type="button"
         onClick={() => setOpen(true)}
-        aria-label="Open study settings"
-        title="Study settings"
+        aria-label={t.nav.openSettings}
+        title={t.nav.settings}
         className={cn(
           "inline-flex min-h-11 items-center gap-2.5 rounded-xl border border-border/80 bg-background/70 px-3 text-xs font-medium text-muted-foreground transition-all hover:border-primary/35 hover:bg-accent/60 hover:text-foreground active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
           compact && "w-11 justify-center px-0",
@@ -142,30 +143,30 @@ export function SettingsTrigger({
         )}
       >
         <Settings2 aria-hidden="true" className="size-4 shrink-0" />
-        {!compact && <span className="truncate">Settings</span>}
+        {!compact && <span className="truncate">{t.nav.settings}</span>}
       </button>
 
       <Drawer
         open={open}
         onOpenChange={setOpen}
-        title="Studio Preferences"
-        subtitle="Appearance & study defaults"
+        title={t.theme.preferencesTitle}
+        subtitle={t.theme.preferencesSubtitle}
       >
         <div className="flex flex-col gap-5">
           <div className="flex flex-col gap-2">
             <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-              Appearance
+              {t.theme.appearance}
             </span>
             <div
               role="group"
-              aria-label="Color theme preference"
+              aria-label={t.settings.themeLabel}
               className="grid grid-cols-3 gap-1.5 rounded-xl border border-border bg-secondary p-1"
             >
               {(
                 [
-                  { id: "system", label: "System", icon: Monitor },
-                  { id: "light", label: "Light", icon: Sun },
-                  { id: "dark", label: "Dark", icon: Moon },
+                  { id: "system", label: t.theme.system, icon: Monitor },
+                  { id: "light", label: t.theme.light, icon: Sun },
+                  { id: "dark", label: t.theme.dark, icon: Moon },
                 ] as const
               ).map(({ id, label, icon: Icon }) => {
                 const active = preference === id;
@@ -190,18 +191,18 @@ export function SettingsTrigger({
             </div>
             <p className="text-[11px] text-muted-foreground">
               {preference === "system"
-                ? `Following system preference (currently ${systemResolved}).`
-                : `Pinned to ${resolved} mode.`}
+                ? `${t.theme.followingSystem} (${systemResolved === "dark" ? t.theme.dark.toLowerCase() : t.theme.light.toLowerCase()}).`
+                : `${t.theme.pinnedMode}: ${resolved === "dark" ? t.theme.dark.toLowerCase() : t.theme.light.toLowerCase()}.`}
             </p>
           </div>
 
           <div className="flex items-center justify-between rounded-xl border border-border/80 bg-background px-3.5 py-3">
             <div>
               <p className="text-xs font-semibold text-foreground">
-                Active Curriculum Track
+                {t.theme.activeTrack}
               </p>
               <p className="text-[11px] text-muted-foreground">
-                FSRS v6 target retention: 90%
+                {t.theme.targetRetentionNote}
               </p>
             </div>
             <Badge variant="accent">CEFR {cefrSummary}</Badge>

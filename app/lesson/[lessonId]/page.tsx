@@ -10,7 +10,7 @@ import { createClient } from "@/lib/supabase/server";
 import type { CefrLevel } from "@/lib/types";
 
 export const metadata: Metadata = {
-  title: "Lesson",
+  title: "Lekcija",
 };
 
 function LessonLoadingScreen() {
@@ -18,7 +18,7 @@ function LessonLoadingScreen() {
     <div
       className="flex h-dvh flex-col bg-background p-4"
       aria-busy="true"
-      aria-label="Loading lesson"
+      aria-label="Učitavanje lekcije"
     >
       <div className="mx-auto flex w-full max-w-lg flex-col gap-4 pt-4">
         <div className="h-10 rounded-xl bg-secondary animate-pulse" />

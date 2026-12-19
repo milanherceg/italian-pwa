@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import dotenv from "dotenv";
 import { GoogleGenAI } from "@google/genai";
@@ -17,11 +17,20 @@ import type { CefrLevel } from "../lib/types";
 dotenv.config({ path: path.resolve(process.cwd(), ".env.local") });
 
 const DEFAULT_MODEL =
-  process.env.GEMINI_STORY_MODEL?.trim() || "gemini-4-hydrogen";
+  process.env.GEMINI_STORY_MODEL?.trim() || "gemini-3.5-flash-lite";
 const FALLBACK_MODEL = "gemini-3.5-flash";
 const TERTIARY_MODEL = "gemini-3.5-flash-lite";
 const STORIES_DIR = path.resolve(process.cwd(), "data", "generated", "stories");
 const MAX_ATTEMPTS = 4;
+const REQUEST_TIMEOUT_MS = 90_000;
+
+function formatApiError(err: unknown): string {
+  if (!err || typeof err !== "object") return String(err);
+  const rec = err as Record<string, unknown>;
+  const status = rec.status ?? rec.code ?? rec.statusCode;
+  const msg = err instanceof Error ? err.message : String(err);
+  return status !== undefined ? `[status ${String(status)}] ${msg}` : msg;
+}
 
 interface StoryBlueprint {
   storyId: string;
@@ -255,14 +264,17 @@ Ensure every sentence has 5–9 rich tokens[] matching exact substrings in sente
       let interaction;
       const activePrimary = preferFallbackModel ? FALLBACK_MODEL : DEFAULT_MODEL;
       try {
-        const primaryTimeout =
-          activePrimary === FALLBACK_MODEL ? 75_000 : 25_000;
         interaction = await Promise.race([
           callModel(activePrimary),
           new Promise<never>((_, reject) =>
             setTimeout(
-              () => reject(new Error("timeout waiting for primary model")),
-              primaryTimeout
+              () =>
+                reject(
+                  new Error(
+                    `timeout after ${REQUEST_TIMEOUT_MS}ms waiting for ${activePrimary}`
+                  )
+                ),
+              REQUEST_TIMEOUT_MS
             )
           ),
         ]);
@@ -270,29 +282,39 @@ Ensure every sentence has 5–9 rich tokens[] matching exact substrings in sente
         if (activePrimary !== FALLBACK_MODEL && isTransientCapacityError(err)) {
           preferFallbackModel = true;
           console.warn(
-            `  [${blueprint.storyId}] ${activePrimary} busy; switching to ${FALLBACK_MODEL}...`
+            `  [${blueprint.storyId}] ${activePrimary} failed (${formatApiError(err)}); switching to ${FALLBACK_MODEL}...`
           );
           try {
             interaction = await Promise.race([
               callModel(FALLBACK_MODEL),
               new Promise<never>((_, reject) =>
                 setTimeout(
-                  () => reject(new Error("timeout waiting for fallback model")),
-                  75_000
+                  () =>
+                    reject(
+                      new Error(
+                        `timeout after ${REQUEST_TIMEOUT_MS}ms waiting for ${FALLBACK_MODEL}`
+                      )
+                    ),
+                  REQUEST_TIMEOUT_MS
                 )
               ),
             ]);
           } catch (fbErr) {
             if (isTransientCapacityError(fbErr)) {
               console.warn(
-                `  [${blueprint.storyId}] ${FALLBACK_MODEL} busy; switching to ${TERTIARY_MODEL}...`
+                `  [${blueprint.storyId}] ${FALLBACK_MODEL} failed (${formatApiError(fbErr)}); switching to ${TERTIARY_MODEL}...`
               );
               interaction = await Promise.race([
                 callModel(TERTIARY_MODEL),
                 new Promise<never>((_, reject) =>
                   setTimeout(
-                    () => reject(new Error("timeout waiting for tertiary model")),
-                    75_000
+                    () =>
+                      reject(
+                        new Error(
+                          `timeout after ${REQUEST_TIMEOUT_MS}ms waiting for ${TERTIARY_MODEL}`
+                        )
+                      ),
+                    REQUEST_TIMEOUT_MS
                   )
                 ),
               ]);
@@ -323,9 +345,9 @@ Ensure every sentence has 5–9 rich tokens[] matching exact substrings in sente
       });
     } catch (err) {
       lastError = err;
-      const msg = err instanceof Error ? err.message : String(err);
+      const msg = formatApiError(err);
       console.warn(
-        `  [Attempt ${attempt}/${MAX_ATTEMPTS}] ${blueprint.storyId} issue:`,
+        `  [Attempt ${attempt}/${MAX_ATTEMPTS}] ${blueprint.storyId} error:`,
         msg
       );
       if (/429|rate limit/i.test(msg) && attempt < MAX_ATTEMPTS) {
@@ -367,62 +389,120 @@ async function loadCachedStory(
   }
 }
 
+async function loadAllLocalStories(): Promise<
+  Array<{ story: Story; wordCount: number }>
+> {
+  const entries = await readdir(STORIES_DIR, { withFileTypes: true });
+  const jsonFiles = entries
+    .filter((e) => e.isFile() && e.name.endsWith(".json"))
+    .map((e) => e.name)
+    .sort();
+
+  if (jsonFiles.length === 0) {
+    throw new Error(`No *.json story files found in ${STORIES_DIR}.`);
+  }
+
+  const results: Array<{ story: Story; wordCount: number }> = [];
+  for (const fileName of jsonFiles) {
+    const filePath = path.join(STORIES_DIR, fileName);
+    const raw = await readFile(filePath, "utf8");
+    const parsed = StorySchema.parse(JSON.parse(raw));
+    const blueprint = STORY_BLUEPRINTS.find((b) => b.storyId === parsed.storyId);
+    const validated = normalizeAndValidateStory(parsed, {
+      storyId: parsed.storyId,
+      cefrLevel: parsed.cefrLevel,
+      minWords: blueprint?.validationWordBounds[0],
+      maxWords: blueprint?.validationWordBounds[1],
+    });
+    results.push(validated);
+  }
+  return results;
+}
+
 async function main() {
+  const seedOnly = process.argv.includes("--seed-only");
   const reuseCache = process.argv.includes("--reuse-cache");
+  const force = process.argv.includes("--force");
   const shouldReset = process.argv.includes("--reset");
   const geminiApiKey = process.env.GEMINI_API_KEY?.trim();
 
-  if (!geminiApiKey && !reuseCache) {
+  if (!seedOnly && !geminiApiKey && !reuseCache) {
     throw new Error("Missing GEMINI_API_KEY in .env.local.");
   }
 
   await mkdir(STORIES_DIR, { recursive: true });
-  const ai = geminiApiKey
-    ? new GoogleGenAI({
-        apiKey: geminiApiKey,
-        httpOptions: { timeout: 45_000 },
-      })
-    : null;
-
-  console.log(
-    `Preparing ${STORY_BLUEPRINTS.length} curated classic Italian stories (primary model: ${DEFAULT_MODEL})...`
-  );
 
   const generated: Array<{ story: Story; wordCount: number }> = [];
-  for (const blueprint of STORY_BLUEPRINTS) {
-    if (reuseCache) {
-      const cached = await loadCachedStory(blueprint);
-      if (cached) {
-        console.log(
-          `✓ Loaded cached ${blueprint.storyId} (${cached.wordCount} words) — "${cached.story.title}"`
-        );
-        generated.push(cached);
-        continue;
-      }
-    }
 
-    if (!ai) {
-      throw new Error(
-        `Cannot generate ${blueprint.storyId} without GEMINI_API_KEY.`
+  if (seedOnly) {
+    console.log(
+      `Seeding stories directly from ${path.relative(process.cwd(), STORIES_DIR)}/*.json (--seed-only, no Gemini API calls)...`
+    );
+    const localStories = await loadAllLocalStories();
+    for (const item of localStories) {
+      console.log(
+        `✓ Loaded ${item.story.storyId} (${item.wordCount} words, ${item.story.sentences.length} sentences) — "${item.story.title}"`
       );
+      generated.push(item);
     }
+  } else {
+    const ai = geminiApiKey
+      ? new GoogleGenAI({
+          apiKey: geminiApiKey,
+          httpOptions: { timeout: REQUEST_TIMEOUT_MS },
+        })
+      : null;
 
     console.log(
-      `→ Generating ${blueprint.storyId} (${blueprint.cefrLevel}, "${blueprint.title}", target ${blueprint.targetWordRange[0]}–${blueprint.targetWordRange[1]} words)...`
+      `Preparing ${STORY_BLUEPRINTS.length} curated classic Italian stories (primary model: ${DEFAULT_MODEL}, timeout: ${REQUEST_TIMEOUT_MS}ms)...`
     );
-    const result = await generateSingleStory(ai, blueprint);
 
-    const outPath = path.join(STORIES_DIR, `${blueprint.storyId}.json`);
-    await writeFile(
-      outPath,
-      `${JSON.stringify(result.story, null, 2)}\n`,
-      "utf8"
-    );
-    console.log(
-      `✓ Saved ${blueprint.storyId} (${result.wordCount} words, ${result.story.sentences.length} sentences) -> ${path.relative(process.cwd(), outPath)}`
-    );
-    generated.push(result);
-    await sleep(2500);
+    for (const blueprint of STORY_BLUEPRINTS) {
+      if (!force) {
+        const existing = await loadCachedStory(blueprint);
+        if (existing) {
+          console.log(
+            `✓ Skipping ${blueprint.storyId} (already on disk: ${existing.wordCount} words) — "${existing.story.title}"`
+          );
+          generated.push(existing);
+          continue;
+        }
+      }
+
+      if (reuseCache) {
+        const cached = await loadCachedStory(blueprint);
+        if (cached) {
+          console.log(
+            `✓ Loaded cached ${blueprint.storyId} (${cached.wordCount} words) — "${cached.story.title}"`
+          );
+          generated.push(cached);
+          continue;
+        }
+      }
+
+      if (!ai) {
+        throw new Error(
+          `Cannot generate ${blueprint.storyId} without GEMINI_API_KEY.`
+        );
+      }
+
+      console.log(
+        `→ Generating ${blueprint.storyId} (${blueprint.cefrLevel}, "${blueprint.title}", target ${blueprint.targetWordRange[0]}–${blueprint.targetWordRange[1]} words)...`
+      );
+      const result = await generateSingleStory(ai, blueprint);
+
+      const outPath = path.join(STORIES_DIR, `${blueprint.storyId}.json`);
+      await writeFile(
+        outPath,
+        `${JSON.stringify(result.story, null, 2)}\n`,
+        "utf8"
+      );
+      console.log(
+        `✓ Saved ${blueprint.storyId} (${result.wordCount} words, ${result.story.sentences.length} sentences) -> ${path.relative(process.cwd(), outPath)}`
+      );
+      generated.push(result);
+      await sleep(2500);
+    }
   }
 
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim();
@@ -456,11 +536,14 @@ async function main() {
   const storyRows: Database["public"]["Tables"]["stories"]["Insert"][] =
     generated.map(({ story, wordCount }) => ({
       id: story.storyId,
+      user_id: null,
       cefr_level: story.cefrLevel,
       title: story.title,
       topic_tag: story.topicTag,
       register: story.register,
       word_count: computeStoryWordCount(story) || wordCount,
+      source_type: "classic",
+      cover_image: `/images/stories/${story.storyId}.svg`,
       content: story,
     }));
 

@@ -64,23 +64,19 @@ interface CurriculumPathClientProps {
 const STATUS_META: Record<
   LessonStatus,
   {
-    label: "Not Started" | "In Progress" | "Completed";
     badgeVariant: "secondary" | "accent" | "default";
     icon: typeof Circle;
   }
 > = {
   not_started: {
-    label: "Not Started",
     badgeVariant: "secondary",
     icon: Circle,
   },
   in_progress: {
-    label: "In Progress",
     badgeVariant: "accent",
     icon: PlayCircle,
   },
   completed: {
-    label: "Completed",
     badgeVariant: "default",
     icon: CheckCircle2,
   },
@@ -293,7 +289,7 @@ export function CurriculumPathClient({
       ) : (
         <>
           <div
-            aria-label={`CEFR ${selectedLevel} modules`}
+            aria-label={`CEFR ${selectedLevel} moduli`}
             className="grid grid-cols-1 items-start gap-4 lg:grid-cols-2"
           >
             {filteredModules.map((mod) => {

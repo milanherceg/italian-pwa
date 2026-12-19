@@ -2,428 +2,177 @@
   "storyId": "A1.S2",
   "cefrLevel": "A1",
   "title": "La cicala e la formica",
-  "topicTag": "Favola",
+  "topicTag": "Basna",
   "register": "neutral",
   "sentences": [
     {
       "index": 0,
-      "italian": "L'estate è calda e la cicala canta felicemente tutto il giorno nel sole.",
-      "english": "Summer is warm and the cicada sings happily all day in the sun.",
+      "italian": "È estate e il sole brilla forte sopra il grande prato verde.",
+      "english": "Ljeto je i sunce snažno sja iznad velike zelene livade.",
       "tokens": [
-        {
-          "surface": "estate",
-          "lemma": "estate",
-          "contextualMeaning": "summer",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "calda",
-          "lemma": "caldo",
-          "contextualMeaning": "warm",
-          "grammarNote": "feminine adjective"
-        },
-        {
-          "surface": "cicala",
-          "lemma": "cicala",
-          "contextualMeaning": "cicada",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "canta",
-          "lemma": "cantare",
-          "contextualMeaning": "sings",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "giorno",
-          "lemma": "giorno",
-          "contextualMeaning": "day",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "estate", "lemma": "estate", "contextualMeaning": "ljeto", "grammarNote": "ženski rod, imenica" },
+        { "surface": "sole", "lemma": "sole", "contextualMeaning": "sunce", "grammarNote": "muški rod, imenica" },
+        { "surface": "brilla", "lemma": "brillare", "contextualMeaning": "sja", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "prato", "lemma": "prato", "contextualMeaning": "livada", "grammarNote": "muški rod, imenica" },
+        { "surface": "verde", "lemma": "verde", "contextualMeaning": "zelena", "grammarNote": "pridjev" }
       ]
     },
     {
       "index": 1,
-      "italian": "Lei non lavora mai e passa il tempo senza nessuna preoccupazione.",
-      "english": "She never works and spends her time without any worries.",
+      "italian": "Una cicala allegra canta tutto il giorno sopra un albero alto.",
+      "english": "Veseli cvrčak pjeva cijeli dan na visokom drvetu.",
       "tokens": [
-        {
-          "surface": "lavora",
-          "lemma": "lavorare",
-          "contextualMeaning": "works",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "mai",
-          "lemma": "mai",
-          "contextualMeaning": "never",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "passa",
-          "lemma": "passare",
-          "contextualMeaning": "spends",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "tempo",
-          "lemma": "tempo",
-          "contextualMeaning": "time",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "preoccupazione",
-          "lemma": "preoccupazione",
-          "contextualMeaning": "worry",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "cicala", "lemma": "cicala", "contextualMeaning": "cvrčak", "grammarNote": "ženski rod, imenica" },
+        { "surface": "allegra", "lemma": "allegro", "contextualMeaning": "veseo", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "canta", "lemma": "cantare", "contextualMeaning": "pjeva", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "giorno", "lemma": "giorno", "contextualMeaning": "dan", "grammarNote": "muški rod, imenica" },
+        { "surface": "albero", "lemma": "albero", "contextualMeaning": "drvo", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 2,
-      "italian": "Invece, la piccola formica laboriosa trasporta pesanti chicchi di grano.",
-      "english": "Instead, the hardworking little ant carries heavy grains of wheat.",
+      "italian": "Sotto l'albero passa una piccola formica che lavora con molta pazienza.",
+      "english": "Ispod drveta prolazi mali mrav koji radi s puno strpljenja.",
       "tokens": [
-        {
-          "surface": "piccola",
-          "lemma": "piccolo",
-          "contextualMeaning": "little",
-          "grammarNote": "feminine adjective"
-        },
-        {
-          "surface": "formica",
-          "lemma": "formica",
-          "contextualMeaning": "ant",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "laboriosa",
-          "lemma": "laborioso",
-          "contextualMeaning": "hardworking",
-          "grammarNote": "feminine adjective"
-        },
-        {
-          "surface": "trasporta",
-          "lemma": "trasportare",
-          "contextualMeaning": "carries",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "grano",
-          "lemma": "grano",
-          "contextualMeaning": "wheat",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "passa", "lemma": "passare", "contextualMeaning": "prolazi", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "piccola", "lemma": "piccolo", "contextualMeaning": "mali", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "formica", "lemma": "formica", "contextualMeaning": "mrav", "grammarNote": "ženski rod, imenica" },
+        { "surface": "lavora", "lemma": "lavorare", "contextualMeaning": "radi", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "pazienza", "lemma": "pazienza", "contextualMeaning": "strpljenje", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 3,
-      "italian": "Ogni giorno la formica cammina molto per preparare la sua casa.",
-      "english": "Every day the ant walks a lot to prepare her home.",
+      "italian": "Ogni mattina la formica porta chicchi di grano pesanti nella sua casa.",
+      "english": "Svakog jutra mrav nosi teška zrna pšenice u svoju kuću.",
       "tokens": [
-        {
-          "surface": "giorno",
-          "lemma": "giorno",
-          "contextualMeaning": "day",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "formica",
-          "lemma": "formica",
-          "contextualMeaning": "ant",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "cammina",
-          "lemma": "camminare",
-          "contextualMeaning": "walks",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "preparare",
-          "lemma": "preparare",
-          "contextualMeaning": "to prepare",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "casa",
-          "lemma": "casa",
-          "contextualMeaning": "home",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "mattina", "lemma": "mattina", "contextualMeaning": "jutro", "grammarNote": "ženski rod, imenica" },
+        { "surface": "porta", "lemma": "portare", "contextualMeaning": "nosi", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "chicchi", "lemma": "chicco", "contextualMeaning": "zrna", "grammarNote": "muški rod, množina" },
+        { "surface": "grano", "lemma": "grano", "contextualMeaning": "pšenica", "grammarNote": "muški rod, imenica" },
+        { "surface": "pesanti", "lemma": "pesante", "contextualMeaning": "teška", "grammarNote": "pridjev, množina" },
+        { "surface": "casa", "lemma": "casa", "contextualMeaning": "kuća", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 4,
-      "italian": "La formica mette il cibo dentro la tana per la stagione fredda.",
-      "english": "The ant puts the food inside the burrow for the cold season.",
+      "italian": "La cicala ride e chiede perché lei lavora invece di riposare.",
+      "english": "Cvrčak se smije i pita zašto radi umjesto da se odmara.",
       "tokens": [
-        {
-          "surface": "mette",
-          "lemma": "mettere",
-          "contextualMeaning": "puts",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "cibo",
-          "lemma": "cibo",
-          "contextualMeaning": "food",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "dentro",
-          "lemma": "dentro",
-          "contextualMeaning": "inside",
-          "grammarNote": "preposition"
-        },
-        {
-          "surface": "tana",
-          "lemma": "tana",
-          "contextualMeaning": "burrow",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "fredda",
-          "lemma": "freddo",
-          "contextualMeaning": "cold",
-          "grammarNote": "feminine adjective"
-        }
+        { "surface": "ride", "lemma": "ridere", "contextualMeaning": "smije se", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "chiede", "lemma": "chiedere", "contextualMeaning": "pita", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "perché", "lemma": "perché", "contextualMeaning": "zašto", "grammarNote": "upitni prilog" },
+        { "surface": "riposare", "lemma": "riposare", "contextualMeaning": "odmarati se", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 5,
-      "italian": "Finalmente arriva l'inverno con il vento gelido e la neve bianca.",
-      "english": "Finally winter arrives with the freezing wind and white snow.",
+      "italian": "La formica risponde che prepara il cibo per i mesi freddi.",
+      "english": "Mrav odgovara da priprema hranu za hladne mjesece.",
       "tokens": [
-        {
-          "surface": "arriva",
-          "lemma": "arrivare",
-          "contextualMeaning": "arrives",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "inverno",
-          "lemma": "inverno",
-          "contextualMeaning": "winter",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "vento",
-          "lemma": "vento",
-          "contextualMeaning": "wind",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "gelido",
-          "lemma": "gelido",
-          "contextualMeaning": "freezing",
-          "grammarNote": "masculine adjective"
-        },
-        {
-          "surface": "neve",
-          "lemma": "neve",
-          "contextualMeaning": "snow",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "risponde", "lemma": "rispondere", "contextualMeaning": "odgovara", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "prepara", "lemma": "preparare", "contextualMeaning": "priprema", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "cibo", "lemma": "cibo", "contextualMeaning": "hrana", "grammarNote": "muški rod, imenica" },
+        { "surface": "mesi", "lemma": "mese", "contextualMeaning": "mjeseci", "grammarNote": "muški rod, množina" },
+        { "surface": "freddi", "lemma": "freddo", "contextualMeaning": "hladni", "grammarNote": "pridjev, muški rod množina" }
       ]
     },
     {
       "index": 6,
-      "italian": "La cicala ha molta fame e non trova niente da mangiare fuori.",
-      "english": "The cicada is very hungry and finds nothing to eat outside.",
+      "italian": "Poi arriva l'inverno con il vento gelato e la neve bianca.",
+      "english": "Zatim dolazi zima s ledenim vjetrom i bijelim snijegom.",
       "tokens": [
-        {
-          "surface": "cicala",
-          "lemma": "cicala",
-          "contextualMeaning": "cicada",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "fame",
-          "lemma": "fame",
-          "contextualMeaning": "hunger",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "trova",
-          "lemma": "trovare",
-          "contextualMeaning": "finds",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "niente",
-          "lemma": "niente",
-          "contextualMeaning": "nothing",
-          "grammarNote": "pronoun"
-        },
-        {
-          "surface": "mangiare",
-          "lemma": "mangiare",
-          "contextualMeaning": "to eat",
-          "grammarNote": "infinitive"
-        }
+        { "surface": "arriva", "lemma": "arrivare", "contextualMeaning": "dolazi", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "inverno", "lemma": "inverno", "contextualMeaning": "zima", "grammarNote": "muški rod, imenica" },
+        { "surface": "vento", "lemma": "vento", "contextualMeaning": "vjetar", "grammarNote": "muški rod, imenica" },
+        { "surface": "gelato", "lemma": "gelato", "contextualMeaning": "leden", "grammarNote": "pridjev, muški rod" },
+        { "surface": "neve", "lemma": "neve", "contextualMeaning": "snijeg", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 7,
-      "italian": "Lei va dalla formica e bussa alla porta con grande tristezza.",
-      "english": "She goes to the ant and knocks on the door with great sadness.",
+      "italian": "Adesso la cicala ha molta fame e non trova niente da mangiare.",
+      "english": "Sada je cvrčak jako gladan i ne pronalazi ništa za jelo.",
       "tokens": [
-        {
-          "surface": "va",
-          "lemma": "andare",
-          "contextualMeaning": "goes",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "formica",
-          "lemma": "formica",
-          "contextualMeaning": "ant",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "bussa",
-          "lemma": "bussare",
-          "contextualMeaning": "knocks",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "porta",
-          "lemma": "porta",
-          "contextualMeaning": "door",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "tristezza",
-          "lemma": "tristezza",
-          "contextualMeaning": "sadness",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "adesso", "lemma": "adesso", "contextualMeaning": "sada", "grammarNote": "prilog vremena" },
+        { "surface": "fame", "lemma": "fame", "contextualMeaning": "glad", "grammarNote": "ženski rod, imenica" },
+        { "surface": "trova", "lemma": "trovare", "contextualMeaning": "pronalazi", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "niente", "lemma": "niente", "contextualMeaning": "ništa", "grammarNote": "neodređena zamjenica" },
+        { "surface": "mangiare", "lemma": "mangiare", "contextualMeaning": "jesti", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 8,
-      "italian": "La formica chiede che cosa fa la cicala durante l'estate.",
-      "english": "The ant asks what the cicada does during the summer.",
+      "italian": "Bussa alla porta della formica e chiede un piccolo aiuto.",
+      "english": "Kuca na mravlja vrata i moli za malu pomoć.",
       "tokens": [
-        {
-          "surface": "formica",
-          "lemma": "formica",
-          "contextualMeaning": "ant",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "chiede",
-          "lemma": "chiedere",
-          "contextualMeaning": "asks",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "fa",
-          "lemma": "fare",
-          "contextualMeaning": "does / did",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "estate",
-          "lemma": "estate",
-          "contextualMeaning": "summer",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "povera",
-          "lemma": "povero",
-          "contextualMeaning": "poor",
-          "grammarNote": "feminine adjective"
-        }
+        { "surface": "bussa", "lemma": "bussare", "contextualMeaning": "kuca", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "porta", "lemma": "porta", "contextualMeaning": "vrata", "grammarNote": "ženski rod, imenica" },
+        { "surface": "chiede", "lemma": "chiedere", "contextualMeaning": "moli / traži", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "aiuto", "lemma": "aiuto", "contextualMeaning": "pomoć", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 9,
-      "italian": "Alla fine la saggia formica risponde che il lavoro viene prima.",
-      "english": "In the end the wise ant replies that work comes first.",
+      "italian": "La formica ricorda che prima viene il lavoro e poi la festa.",
+      "english": "Mrav podsjeća da prvo dolazi rad, a tek onda zabava.",
       "tokens": [
-        {
-          "surface": "fine",
-          "lemma": "fine",
-          "contextualMeaning": "end",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "saggia",
-          "lemma": "saggio",
-          "contextualMeaning": "wise",
-          "grammarNote": "feminine adjective"
-        },
-        {
-          "surface": "formica",
-          "lemma": "formica",
-          "contextualMeaning": "ant",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "risponde",
-          "lemma": "rispondere",
-          "contextualMeaning": "replies",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "lavoro",
-          "lemma": "lavoro",
-          "contextualMeaning": "work",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "ricorda", "lemma": "ricordare", "contextualMeaning": "podsjeća", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "prima", "lemma": "prima", "contextualMeaning": "prvo / najprije", "grammarNote": "prilog vremena" },
+        { "surface": "viene", "lemma": "venire", "contextualMeaning": "dolazi", "grammarNote": "prezent, 3. lice jednine" },
+        { "surface": "lavoro", "lemma": "lavoro", "contextualMeaning": "rad", "grammarNote": "muški rod, imenica" },
+        { "surface": "festa", "lemma": "festa", "contextualMeaning": "zabava / slavlje", "grammarNote": "ženski rod, imenica" }
       ]
     }
   ],
   "comprehensionQuestions": [
     {
       "id": "q1",
-      "question": "What does the cicada do all summer?",
+      "question": "Što cvrčak radi cijelo ljeto?",
       "options": [
-        "She collects wheat",
-        "She sings in the sun",
-        "She builds a house",
-        "She sleeps in a cave"
+        "Skuplja pšenicu",
+        "Pjeva na drvetu",
+        "Gradi kućicu",
+        "Spava u travi"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "The story states that the cicada sings happily all day in the sun."
+      "explanationEnglish": "Tijekom ljeta veseli cvrčak pjeva cijeli dan na visokom drvetu."
     },
     {
       "id": "q2",
-      "question": "What does the ant do during the summer?",
+      "question": "Zašto mrav nosi teška zrna pšenice u svoju kuću?",
       "options": [
-        "She carries heavy grains of wheat",
-        "She dances with the cicada",
-        "She travels far away",
-        "She rests all day long"
+        "Jer priprema hranu za hladnu zimu",
+        "Jer želi prodati pšenicu",
+        "Jer mu se ne sviđa sunce",
+        "Jer traži cvrčka"
       ],
       "correctIndex": 0,
-      "explanationEnglish": "The ant works hard and carries heavy grains of wheat to her home."
+      "explanationEnglish": "Mrav objašnjava da marljivo skuplja i priprema hranu za hladne zimske mjesece."
     },
     {
       "id": "q3",
-      "question": "What happens when winter arrives?",
+      "question": "Što se dogodi kad stigne zima?",
       "options": [
-        "The weather becomes very hot",
-        "The cicada has plenty of food",
-        "The cicada is hungry and has nothing to eat",
-        "The ant stops working completely"
+        "Cvrčak ima puno hrane",
+        "Mrav napušta svoju kuću",
+        "Cvrčak ogladni i kuca mravu na vrata",
+        "Sunce ponovno jako sja"
       ],
       "correctIndex": 2,
-      "explanationEnglish": "When winter comes, the cicada is very hungry and finds nothing to eat outside."
+      "explanationEnglish": "Kad padne snijeg, cvrčak nema ništa za jelo pa kuca na mravlja vrata i traži pomoć."
     },
     {
       "id": "q4",
-      "question": "What is the lesson at the end of the story?",
+      "question": "Koja je poruka ove basne?",
       "options": [
-        "Singing is more important than food",
-        "Winter never lasts very long",
-        "Work comes before song",
-        "Nobody needs to prepare for winter"
+        "Zimi je najbolje spavati",
+        "Prvo dolazi rad, a tek onda zabava",
+        "Pjesma je važnija od hrane",
+        "Mravi ne vole ljeto"
       ],
-      "correctIndex": 2,
-      "explanationEnglish": "The wise ant reminds everyone that work comes first."
+      "correctIndex": 1,
+      "explanationEnglish": "Na kraju priče mrav podsjeća cvrčka da prvo dolazi rad, a tek onda zabava."
     }
   ]
 }

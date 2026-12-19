@@ -25,7 +25,7 @@ export async function POST(request: Request) {
       data: { user },
     } = await supabase.auth.getUser();
     if (!user) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+      return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
     const rawBody: unknown = await request.json();
@@ -36,7 +36,7 @@ export async function POST(request: Request) {
         {
           error:
             parsedRequest.error.issues[0]?.message ??
-            "Invalid evaluation request payload.",
+            "Neispravan zahtjev za ocjenjivanje.",
         },
         { status: 400 }
       );
@@ -85,7 +85,7 @@ Evaluate this response and return structured JSON.`;
     const message =
       error instanceof Error
         ? error.message
-        : "Failed to evaluate Italian response.";
+        : "Ocjenjivanje odgovora nije uspjelo.";
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }

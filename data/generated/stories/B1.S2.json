@@ -2,650 +2,243 @@
   "storyId": "B1.S2",
   "cefrLevel": "B1",
   "title": "La giara",
-  "topicTag": "Novella Italiana",
+  "topicTag": "Talijanska novela",
   "register": "neutral",
   "sentences": [
     {
       "index": 0,
-      "italian": "Don Lollò Zirafa era un proprietario terriero ricco ma molto litigioso della campagna siciliana.",
-      "english": "Don Lollò Zirafa was a rich but very litigious landowner in the Sicilian countryside.",
+      "italian": "Don Lollò Zirafa era un proprietario terriero siciliano famoso per il suo carattere difficile e per la passione delle cause legali.",
+      "english": "Don Lollò Zirafa bio je sicilijanski zemljoposjednik poznat po teškom karakteru i strasti prema sudskim sporovima.",
       "tokens": [
-        {
-          "surface": "proprietario",
-          "lemma": "proprietario",
-          "contextualMeaning": "landowner",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "ricco",
-          "lemma": "ricco",
-          "contextualMeaning": "rich",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "litigioso",
-          "lemma": "litigioso",
-          "contextualMeaning": "litigious",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "campagna",
-          "lemma": "campagna",
-          "contextualMeaning": "countryside",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "era",
-          "lemma": "essere",
-          "contextualMeaning": "was",
-          "grammarNote": "imperfetto, 3rd sg."
-        }
+        { "surface": "proprietario", "lemma": "proprietario", "contextualMeaning": "vlasnik", "grammarNote": "muški rod, imenica" },
+        { "surface": "siciliano", "lemma": "siciliano", "contextualMeaning": "sicilijanski", "grammarNote": "pridjev, muški rod" },
+        { "surface": "carattere", "lemma": "carattere", "contextualMeaning": "karakter / narav", "grammarNote": "muški rod, imenica" },
+        { "surface": "cause", "lemma": "causa", "contextualMeaning": "parnice / sporovi", "grammarNote": "ženski rod, množina" },
+        { "surface": "legali", "lemma": "legale", "contextualMeaning": "pravne / sudske", "grammarNote": "pridjev, množina" }
       ]
     },
     {
       "index": 1,
-      "italian": "Per raccogliere la sua grande quantità di olio, aveva comprato una nuova giara enorme e bellissima.",
-      "english": "To gather his large quantity of oil, he had bought a huge and beautiful new jar.",
+      "italian": "Quell'anno, temendo un raccolto eccezionale di olive, aveva comprato una giara di terracotta enorme per conservare tutto l'olio nuovo.",
+      "english": "Te je godine, bojeći se iznimne berbe maslina, kupio golemi ćup od terakote kako bi sačuvao svo novo ulje.",
       "tokens": [
-        {
-          "surface": "raccogliere",
-          "lemma": "raccogliere",
-          "contextualMeaning": "to gather",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "quantità",
-          "lemma": "quantità",
-          "contextualMeaning": "quantity",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "olio",
-          "lemma": "olio",
-          "contextualMeaning": "oil",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "comprato",
-          "lemma": "comprare",
-          "contextualMeaning": "bought",
-          "grammarNote": "passato prossimo participle"
-        },
-        {
-          "surface": "giara",
-          "lemma": "giara",
-          "contextualMeaning": "jar",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "temendo", "lemma": "temere", "contextualMeaning": "bojeći se", "grammarNote": "gerund" },
+        { "surface": "raccolto", "lemma": "raccolto", "contextualMeaning": "berba / urod", "grammarNote": "muški rod, imenica" },
+        { "surface": "giara", "lemma": "giara", "contextualMeaning": "ćup / vrč", "grammarNote": "ženski rod, imenica" },
+        { "surface": "terracotta", "lemma": "terracotta", "contextualMeaning": "terakota / pečena glina", "grammarNote": "ženski rod, imenica" },
+        { "surface": "conservare", "lemma": "conservare", "contextualMeaning": "sačuvati / čuvati", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 2,
-      "italian": "Purtroppo, dopo pochi giorni, quella meravigliosa giara di terracotta si spaccò improvvisamente in due.",
-      "english": "Unfortunately, after a few days, that wonderful terracotta jar suddenly split in half.",
+      "italian": "Purtroppo, pochi giorni dopo l'arrivo nella tenuta, la giara nuova si è spaccata misteriosamente in due grandi pezzi.",
+      "english": "Nažalost, nekoliko dana nakon dolaska na imanje, novi se ćup tajanstveno prepolovio na dva velika dijela.",
       "tokens": [
-        {
-          "surface": "giorni",
-          "lemma": "giorno",
-          "contextualMeaning": "days",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "meravigliosa",
-          "lemma": "meraviglioso",
-          "contextualMeaning": "wonderful",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "terracotta",
-          "lemma": "terracotta",
-          "contextualMeaning": "terracotta",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "spaccò",
-          "lemma": "spaccare",
-          "contextualMeaning": "split",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "improvvisamente",
-          "lemma": "improvvisamente",
-          "contextualMeaning": "suddenly",
-          "grammarNote": "adverb"
-        }
+        { "surface": "arrivo", "lemma": "arrivo", "contextualMeaning": "dolazak", "grammarNote": "muški rod, imenica" },
+        { "surface": "tenuta", "lemma": "tenuta", "contextualMeaning": "imanje", "grammarNote": "ženski rod, imenica" },
+        { "surface": "si è spaccata", "lemma": "spaccarsi", "contextualMeaning": "raspuknuo se", "grammarNote": "povratni passato prossimo" },
+        { "surface": "misteriosamente", "lemma": "misteriosamente", "contextualMeaning": "tajanstveno", "grammarNote": "prilog načina" }
       ]
     },
     {
       "index": 3,
-      "italian": "Disperato e furioso, Don Lollò cercò una soluzione economica per riparare il prezioso recipiente senza comprarne un'altra.",
-      "english": "Desperate and furious, Don Lollò looked for an economical solution to repair the precious container without buying another one.",
+      "italian": "Don Lollò è andato su tutte le furie e ha gridato ai contadini che qualcuno doveva pagare per quel danno.",
+      "english": "Don Lollò je pobjesnio i vikao seljacima da netko mora platiti tu štetu.",
       "tokens": [
-        {
-          "surface": "Disperato",
-          "lemma": "disperato",
-          "contextualMeaning": "desperate",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "furioso",
-          "lemma": "furioso",
-          "contextualMeaning": "furious",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "cercò",
-          "lemma": "cercare",
-          "contextualMeaning": "looked for",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "soluzione",
-          "lemma": "soluzione",
-          "contextualMeaning": "solution",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "riparare",
-          "lemma": "riparare",
-          "contextualMeaning": "to repair",
-          "grammarNote": "infinitive"
-        }
+        { "surface": "furie", "lemma": "furia", "contextualMeaning": "bijes", "grammarNote": "ženski rod, množina" },
+        { "surface": "ha gridato", "lemma": "gridare", "contextualMeaning": "vikao je", "grammarNote": "passato prossimo" },
+        { "surface": "contadini", "lemma": "contadino", "contextualMeaning": "seljaci / težaci", "grammarNote": "muški rod, množina" },
+        { "surface": "danno", "lemma": "danno", "contextualMeaning": "šteta", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 4,
-      "italian": "Gli amici gli consigliarono di chiamare Zi' Dima Licasi, un vecchio artigiano molto abile.",
-      "english": "His friends advised him to call Uncle Dima Licasi, a very skilled old craftsman.",
+      "italian": "Poiché non voleva spendere soldi inutilmente, ha mandato a chiamare Zi' Dima Licasi, un vecchio conciabrocche molto astuto.",
+      "english": "Budući da nije htio uzalud trošiti novac, poslao je po strica Dimu Licasija, vrlo lukavog starog krpača posuda.",
       "tokens": [
-        {
-          "surface": "amici",
-          "lemma": "amico",
-          "contextualMeaning": "friends",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "consigliarono",
-          "lemma": "consigliare",
-          "contextualMeaning": "advised",
-          "grammarNote": "passato remoto, 3rd pl."
-        },
-        {
-          "surface": "chiamare",
-          "lemma": "chiamare",
-          "contextualMeaning": "to call",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "artigiano",
-          "lemma": "artigiano",
-          "contextualMeaning": "craftsman",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "abile",
-          "lemma": "abile",
-          "contextualMeaning": "skilled",
-          "grammarNote": "adjective"
-        }
+        { "surface": "poiché", "lemma": "poiché", "contextualMeaning": "budući da", "grammarNote": "uzročni veznik" },
+        { "surface": "spendere", "lemma": "spendere", "contextualMeaning": "trošiti", "grammarNote": "infinitiv" },
+        { "surface": "inutilmente", "lemma": "inutilmente", "contextualMeaning": "uzalud", "grammarNote": "prilog" },
+        { "surface": "conciabrocche", "lemma": "conciabrocche", "contextualMeaning": "krpač posuda", "grammarNote": "muški rod, imenica" },
+        { "surface": "astuto", "lemma": "astuto", "contextualMeaning": "lukav", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 5,
-      "italian": "Zi' Dima aveva inventato una colla miracolosa che teneva insieme qualsiasi oggetto rotto per sempre.",
-      "english": "Uncle Dima had invented a miraculous glue that held any broken object together forever.",
+      "italian": "L'artigiano portava sempre con sé un mastice miracoloso di sua invenzione che, a suo dire, resisteva a qualsiasi urto.",
+      "english": "Majstor je uvijek sa sobom nosio čudesno ljepilo vlastitog izuma koje je, prema njegovim riječima, odolijevalo svakom udarcu.",
       "tokens": [
-        {
-          "surface": "inventato",
-          "lemma": "inventare",
-          "contextualMeaning": "invented",
-          "grammarNote": "passato prossimo participle"
-        },
-        {
-          "surface": "colla",
-          "lemma": "colla",
-          "contextualMeaning": "glue",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "miracolosa",
-          "lemma": "miracoloso",
-          "contextualMeaning": "miraculous",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "oggetto",
-          "lemma": "oggetto",
-          "contextualMeaning": "object",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "rotto",
-          "lemma": "rotto",
-          "contextualMeaning": "broken",
-          "grammarNote": "adjective"
-        }
+        { "surface": "mastice", "lemma": "mastice", "contextualMeaning": "ljepilo / kit", "grammarNote": "muški rod, imenica" },
+        { "surface": "miracoloso", "lemma": "miracoloso", "contextualMeaning": "čudesan", "grammarNote": "pridjev, muški rod" },
+        { "surface": "invenzione", "lemma": "invenzione", "contextualMeaning": "izum", "grammarNote": "ženski rod, imenica" },
+        { "surface": "resisteva", "lemma": "resistere", "contextualMeaning": "odolijevalo je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "urto", "lemma": "urto", "contextualMeaning": "udarac", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 6,
-      "italian": "L'artigiano arrivò nella fattoria con i suoi attrezzi e la speciale colla dentro una piccola scatola di latta.",
-      "english": "The craftsman arrived at the farm with his tools and the special glue inside a small tin box.",
+      "italian": "Tuttavia Don Lollò non si fidava completamente e ha insistito affinché Zi' Dima mettesse anche dei punti metallici lungo la crepa.",
+      "english": "Međutim, Don Lollò mu nije potpuno vjerovao i inzistirao je da stric Dima stavi i metalne spojnice duž pukotine.",
       "tokens": [
-        {
-          "surface": "arrivò",
-          "lemma": "arrivare",
-          "contextualMeaning": "arrived",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "fattoria",
-          "lemma": "fattoria",
-          "contextualMeaning": "farm",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "attrezzi",
-          "lemma": "attrezzo",
-          "contextualMeaning": "tools",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "speciale",
-          "lemma": "speciale",
-          "contextualMeaning": "special",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "scatola",
-          "lemma": "scatola",
-          "contextualMeaning": "box",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "tuttavia", "lemma": "tuttavia", "contextualMeaning": "međutim", "grammarNote": "suprotni veznik" },
+        { "surface": "si fidava", "lemma": "fidarsi", "contextualMeaning": "vjerovao je", "grammarNote": "povratni imperfetto" },
+        { "surface": "ha insistito", "lemma": "insistere", "contextualMeaning": "inzistirao je", "grammarNote": "passato prossimo" },
+        { "surface": "mettesse", "lemma": "mettere", "contextualMeaning": "stavi", "grammarNote": "congiuntivo imperfetto" },
+        { "surface": "crepa", "lemma": "crepa", "contextualMeaning": "pukotina", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 7,
-      "italian": "Dopo aver esaminato la grande giara, Zi' Dima spiegò che bisognava fare dei fori lungo la frattura.",
-      "english": "After examining the large jar, Uncle Dima explained that they needed to make holes along the crack.",
+      "italian": "Senza dire una parola, Zi' Dima si è infilato dentro la pancia larga della giara per lavorarci dall'interno.",
+      "english": "Ne rekavši ni riječi, stric Dima uvukao se u široki trbuh ćupa kako bi radio iznutra.",
       "tokens": [
-        {
-          "surface": "esaminato",
-          "lemma": "esaminare",
-          "contextualMeaning": "examined",
-          "grammarNote": "past participle"
-        },
-        {
-          "surface": "spiegò",
-          "lemma": "spiegare",
-          "contextualMeaning": "explained",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "bisognava",
-          "lemma": "bisognare",
-          "contextualMeaning": "it was necessary",
-          "grammarNote": "imperfetto, impersonal"
-        },
-        {
-          "surface": "fori",
-          "lemma": "foro",
-          "contextualMeaning": "holes",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "frattura",
-          "lemma": "frattura",
-          "contextualMeaning": "fracture",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "senza", "lemma": "senza", "contextualMeaning": "bez", "grammarNote": "prijedlog" },
+        { "surface": "si è infilato", "lemma": "infilarsi", "contextualMeaning": "uvukao se", "grammarNote": "povratni passato prossimo" },
+        { "surface": "pancia", "lemma": "pancia", "contextualMeaning": "trbuh", "grammarNote": "ženski rod, imenica" },
+        { "surface": "lavorarci", "lemma": "lavorare", "contextualMeaning": "raditi u njemu", "grammarNote": "infinitiv + ci" }
       ]
     },
     {
       "index": 8,
-      "italian": "Poi avrebbe cucito i due pezzi con del filo di ferro e applicato la sua colla portentosa.",
-      "english": "Then he would have sewn the two pieces together with iron wire and applied his portentous glue.",
+      "italian": "Ha applicato il mastice con cura, ha fissato il filo di ferro e ha atteso che la colla si asciugasse bene.",
+      "english": "Pažljivo je nanio ljepilo, pričvrstio željeznu žicu i pričekao da se ljepilo dobro osuši.",
       "tokens": [
-        {
-          "surface": "cucito",
-          "lemma": "cucire",
-          "contextualMeaning": "sewn",
-          "grammarNote": "past participle"
-        },
-        {
-          "surface": "pezzi",
-          "lemma": "pezzo",
-          "contextualMeaning": "pieces",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "filo",
-          "lemma": "filo",
-          "contextualMeaning": "wire",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "ferro",
-          "lemma": "ferro",
-          "contextualMeaning": "iron",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "colla",
-          "lemma": "colla",
-          "contextualMeaning": "glue",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "ha applicato", "lemma": "applicare", "contextualMeaning": "nanio je", "grammarNote": "passato prossimo" },
+        { "surface": "cura", "lemma": "cura", "contextualMeaning": "pažnja / briga", "grammarNote": "ženski rod, imenica" },
+        { "surface": "filo di ferro", "lemma": "filo di ferro", "contextualMeaning": "željezna žica", "grammarNote": "imenični izraz" },
+        { "surface": "si asciugasse", "lemma": "asciugarsi", "contextualMeaning": "osuši se", "grammarNote": "congiuntivo imperfetto" }
       ]
     },
     {
       "index": 9,
-      "italian": "Per fare un lavoro perfetto, l'uomo dovette entrare persino dentro la giara per lavorare dall'interno.",
-      "english": "To do a perfect job, the man even had to go inside the jar to work from the inside.",
+      "italian": "Quando il lavoro è finito, però, il vecchio si è accorto che il collo della giara era troppo stretto per lasciarlo uscire.",
+      "english": "Kad je posao bio gotov, međutim, starac je shvatio da je grlo ćupa preuzak otvor da bi izašao.",
       "tokens": [
-        {
-          "surface": "lavoro",
-          "lemma": "lavoro",
-          "contextualMeaning": "job",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "perfetto",
-          "lemma": "perfetto",
-          "contextualMeaning": "perfect",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "dovette",
-          "lemma": "dovere",
-          "contextualMeaning": "had to",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "entrare",
-          "lemma": "entrare",
-          "contextualMeaning": "to enter",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "lavorare",
-          "lemma": "lavorare",
-          "contextualMeaning": "to work",
-          "grammarNote": "infinitive"
-        }
+        { "surface": "si è accorto", "lemma": "accorgersi", "contextualMeaning": "primijetio je / shvatio", "grammarNote": "povratni passato prossimo" },
+        { "surface": "collo", "lemma": "collo", "contextualMeaning": "grlo / vrat", "grammarNote": "muški rod, imenica" },
+        { "surface": "stretto", "lemma": "stretto", "contextualMeaning": "uzak", "grammarNote": "pridjev, muški rod" },
+        { "surface": "uscire", "lemma": "uscire", "contextualMeaning": "izaći", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 10,
-      "italian": "Don Lollò accettò la proposta e guardò l'artigiano infilarsi nell'apertura stretta del recipiente.",
-      "english": "Don Lollò accepted the proposal and watched the craftsman slip into the narrow opening of the container.",
+      "italian": "Don Lollò ha provato a tirarlo fuori per le spalle, ma ogni sforzo è risultato inutile.",
+      "english": "Don Lollò ga je pokušao izvući za ramena, ali svaki je napor bio uzaludan.",
       "tokens": [
-        {
-          "surface": "accettò",
-          "lemma": "accettare",
-          "contextualMeaning": "accepted",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "proposta",
-          "lemma": "proposta",
-          "contextualMeaning": "proposal",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "guardò",
-          "lemma": "guardare",
-          "contextualMeaning": "watched",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "apertura",
-          "lemma": "apertura",
-          "contextualMeaning": "opening",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "stretta",
-          "lemma": "stretto",
-          "contextualMeaning": "narrow",
-          "grammarNote": "adjective"
-        }
+        { "surface": "ha provato", "lemma": "provare", "contextualMeaning": "pokušao je", "grammarNote": "passato prossimo" },
+        { "surface": "tirarlo", "lemma": "tirare", "contextualMeaning": "izvući ga", "grammarNote": "infinitiv + lo" },
+        { "surface": "spalle", "lemma": "spalla", "contextualMeaning": "ramena", "grammarNote": "ženski rod, množina" },
+        { "surface": "sforzo", "lemma": "sforzo", "contextualMeaning": "napor / trud", "grammarNote": "muški rod, imenica" },
+        { "surface": "inutile", "lemma": "inutile", "contextualMeaning": "uzaludan", "grammarNote": "pridjev" }
       ]
     },
     {
       "index": 11,
-      "italian": "Zi' Dima lavorò con grande pazienza per ore, unendo i pezzi e spalmando la colla magica.",
-      "english": "Uncle Dima worked with great patience for hours, joining the pieces and spreading the magic glue.",
+      "italian": "«Credo che ci sia una sola soluzione: devi pagare i danni e io la rompo!», ha urlato il padrone furioso.",
+      "english": "«Mislim da postoji samo jedno rješenje: moraš platiti štetu i ja ću ga razbiti!», zaurlao je bijesni gospodar.",
       "tokens": [
-        {
-          "surface": "pazienza",
-          "lemma": "pazienza",
-          "contextualMeaning": "patience",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "ore",
-          "lemma": "ora",
-          "contextualMeaning": "hours",
-          "grammarNote": "feminine plural noun"
-        },
-        {
-          "surface": "unendo",
-          "lemma": "unire",
-          "contextualMeaning": "joining",
-          "grammarNote": "gerund"
-        },
-        {
-          "surface": "pezzi",
-          "lemma": "pezzo",
-          "contextualMeaning": "pieces",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "spalmando",
-          "lemma": "spalmare",
-          "contextualMeaning": "spreading",
-          "grammarNote": "gerund"
-        }
+        { "surface": "ci sia", "lemma": "esserci", "contextualMeaning": "postoji / ima", "grammarNote": "congiuntivo presente" },
+        { "surface": "soluzione", "lemma": "soluzione", "contextualMeaning": "rješenje", "grammarNote": "ženski rod, imenica" },
+        { "surface": "rompo", "lemma": "rompere", "contextualMeaning": "razbijem / slomim", "grammarNote": "prezent, 1. lice jednine" },
+        { "surface": "ha urlato", "lemma": "urlare", "contextualMeaning": "zaurlao je", "grammarNote": "passato prossimo" },
+        { "surface": "furioso", "lemma": "furioso", "contextualMeaning": "bijesan", "grammarNote": "pridjev, muški rod" }
       ]
     },
     {
       "index": 12,
-      "italian": "Quando ebbe finito, cercò di uscire, ma si rese conto di essere rimasto intrappolato dentro.",
-      "english": "When he had finished, he tried to get out, but he realized he had remained trapped inside.",
+      "italian": "Ma Zi' Dima non ha ceduto: ha tirato fuori la sua pipa, l'ha accesa con calma e ha detto che lì dentro stava benissimo.",
+      "english": "Ali stric Dima nije popustio: izvadio je svoju lulu, mirno je zapalio i rekao da mu je unutra sasvim dobro.",
       "tokens": [
-        {
-          "surface": "finito",
-          "lemma": "finire",
-          "contextualMeaning": "finished",
-          "grammarNote": "past participle"
-        },
-        {
-          "surface": "uscire",
-          "lemma": "uscire",
-          "contextualMeaning": "to go out",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "rese",
-          "lemma": "rendere",
-          "contextualMeaning": "made (realize)",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "conto",
-          "lemma": "conto",
-          "contextualMeaning": "account/realization",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "intrappolato",
-          "lemma": "intrappolato",
-          "contextualMeaning": "trapped",
-          "grammarNote": "adjective"
-        }
+        { "surface": "ha ceduto", "lemma": "cedere", "contextualMeaning": "popustio je", "grammarNote": "passato prossimo" },
+        { "surface": "pipa", "lemma": "pipa", "contextualMeaning": "lula", "grammarNote": "ženski rod, imenica" },
+        { "surface": "l'ha accesa", "lemma": "accendere", "contextualMeaning": "zapalio ju je", "grammarNote": "passato prossimo + la" },
+        { "surface": "calma", "lemma": "calma", "contextualMeaning": "mir / smirenost", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 13,
-      "italian": "Il collo della giara era troppo stretto e la colla si era già asciugata completamente.",
-      "english": "The neck of the jar was too narrow and the glue had already dried completely.",
+      "italian": "«Sembra che tu voglia tenermi prigioniero, ma io non esco finché non mi paghi il lavoro», ha risposto sorridendo.",
+      "english": "«Čini se da me želiš držati zarobljenim, ali ja ne izlazim dok mi ne platiš posao», odgovorio je smiješeći se.",
       "tokens": [
-        {
-          "surface": "collo",
-          "lemma": "collo",
-          "contextualMeaning": "neck",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "giara",
-          "lemma": "giara",
-          "contextualMeaning": "jar",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "stretto",
-          "lemma": "stretto",
-          "contextualMeaning": "narrow",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "colla",
-          "lemma": "colla",
-          "contextualMeaning": "glue",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "asciugata",
-          "lemma": "asciugare",
-          "contextualMeaning": "dried",
-          "grammarNote": "past participle"
-        }
+        { "surface": "voglia", "lemma": "volere", "contextualMeaning": "želiš", "grammarNote": "congiuntivo presente" },
+        { "surface": "prigioniero", "lemma": "prigioniero", "contextualMeaning": "zarobljenik", "grammarNote": "muški rod, imenica" },
+        { "surface": "esco", "lemma": "uscire", "contextualMeaning": "izlazim", "grammarNote": "prezent, 1. lice jednine" },
+        { "surface": "finché", "lemma": "finché", "contextualMeaning": "dok", "grammarNote": "vremenski veznik" },
+        { "surface": "sorridendo", "lemma": "sorridere", "contextualMeaning": "smiješeći se", "grammarNote": "gerund" }
       ]
     },
     {
       "index": 14,
-      "italian": "Don Lollò arrivò furibondo, rifiutandosi categoricamente di rompere di nuovo la sua preziosissima giara.",
-      "english": "Don Lollò arrived furious, flatly refusing to break his very precious jar again.",
+      "italian": "Così Don Lollò si è trovato intrappolato dalla sua stessa testardaggine, costretto a guardare il vecchio fumare dentro la giara.",
+      "english": "Tako se Don Lollò našao zarobljen vlastitom tvrdoglavošću, prisiljen gledati starca kako puši u ćupu.",
       "tokens": [
-        {
-          "surface": "furibondo",
-          "lemma": "furibondo",
-          "contextualMeaning": "furious",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "rifiutandosi",
-          "lemma": "rifiutarsi",
-          "contextualMeaning": "refusing",
-          "grammarNote": "gerund reflexive"
-        },
-        {
-          "surface": "rompere",
-          "lemma": "rompere",
-          "contextualMeaning": "to break",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "di",
-          "lemma": "di",
-          "contextualMeaning": "again",
-          "grammarNote": "preposition"
-        },
-        {
-          "surface": "giara",
-          "lemma": "giara",
-          "contextualMeaning": "jar",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "intrappolato", "lemma": "intrappolare", "contextualMeaning": "zarobljen / uhvaćen", "grammarNote": "particip prošli" },
+        { "surface": "testardaggine", "lemma": "testardaggine", "contextualMeaning": "tvrdoglavost", "grammarNote": "ženski rod, imenica" },
+        { "surface": "costretto", "lemma": "costringere", "contextualMeaning": "prisiljen", "grammarNote": "particip prošli" },
+        { "surface": "fumare", "lemma": "fumare", "contextualMeaning": "pušiti", "grammarNote": "infinitiv" }
       ]
     },
     {
       "index": 15,
-      "italian": "Alla fine, l'artigiano rimase prigioniero dentro il vaso, fumando tranquillamente la sua pipa in mezzo ai campi.",
-      "english": "In the end, the craftsman remained a prisoner inside the pot, calmly smoking his pipe in the middle of the fields.",
+      "italian": "Alla fine, tra le risate dei braccianti, è stato proprio il padrone furioso a perdere la pazienza e a pagare il conto.",
+      "english": "Na kraju je, uz smijeh nadničara, upravo bijesni gospodar izgubio strpljenje i platio račun.",
       "tokens": [
-        {
-          "surface": "artigiano",
-          "lemma": "artigiano",
-          "contextualMeaning": "craftsman",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "prigioniero",
-          "lemma": "prigioniero",
-          "contextualMeaning": "prisoner",
-          "grammarNote": "adjective/noun"
-        },
-        {
-          "surface": "vaso",
-          "lemma": "vaso",
-          "contextualMeaning": "pot/jar",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "fumando",
-          "lemma": "fumare",
-          "contextualMeaning": "smoking",
-          "grammarNote": "gerund"
-        },
-        {
-          "surface": "pipa",
-          "lemma": "pipa",
-          "contextualMeaning": "pipe",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "risate", "lemma": "risata", "contextualMeaning": "smijeh", "grammarNote": "ženski rod, množina" },
+        { "surface": "braccianti", "lemma": "bracciante", "contextualMeaning": "nadničari / radnici", "grammarNote": "muški rod, množina" },
+        { "surface": "perdere", "lemma": "perdere", "contextualMeaning": "izgubiti", "grammarNote": "infinitiv" },
+        { "surface": "pazienza", "lemma": "pazienza", "contextualMeaning": "strpljenje", "grammarNote": "ženski rod, imenica" },
+        { "surface": "conto", "lemma": "conto", "contextualMeaning": "račun", "grammarNote": "muški rod, imenica" }
       ]
     }
   ],
   "comprehensionQuestions": [
     {
       "id": "q1",
-      "question": "What happened to Don Lollò's new jar?",
+      "question": "Zašto je Don Lollò kupio golemi ćup od terakote?",
       "options": [
-        "It was stolen by thieves.",
-        "It split in half.",
-        "It was accidentally painted green.",
-        "It was sold to a museum."
+        "Da u njemu drži vino",
+        "Da u njemu sačuva maslinovo ulje",
+        "Da ukrasi dvorište",
+        "Da ga pokloni sudu"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "The story mentions that the wonderful terracotta jar suddenly split in half."
+      "explanationEnglish": "Don Lollò očekivao je iznimnu berbu maslina pa je kupio ćup za čuvanje novog maslinovog ulja."
     },
     {
       "id": "q2",
-      "question": "Who was Zi' Dima Licasi?",
+      "question": "Zašto stric Dima nije mogao izaći iz popravljenog ćupa?",
       "options": [
-        "A rich olive oil merchant",
-        "A clever old tinker and craftsman",
-        "A judge from the nearest town",
-        "Don Lollò's lazy nephew"
+        "Jer je zaspao unutra",
+        "Jer mu je grlo ćupa bilo preusko",
+        "Jer ga je Don Lollò zaključao",
+        "Jer se ljepilo zalijepilo za njegovu odjeću"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "Zi' Dima was a skilled old artisan known for his miraculous glue."
+      "explanationEnglish": "Nakon što je popravio ćup iznutra, shvatio je da je grlo ćupa preusko da bi prošao van."
     },
     {
       "id": "q3",
-      "question": "Why did Zi' Dima get stuck inside the jar?",
+      "question": "Kako se stric Dima ponašao dok je bio zarobljen u ćupu?",
       "options": [
-        "He fell asleep while eating lunch.",
-        "He grew too fast inside it.",
-        "The neck was too narrow and the glue hardened.",
-        "Don Lollò locked him inside intentionally."
+        "Plakao je i molio za pomoć",
+        "Mirno je zapalio lulu i odbio izaći bez plaće",
+        "Razbio je ćup iznutra",
+        "Vikao je na radnike"
       ],
-      "correctIndex": 2,
-      "explanationEnglish": "Once he finished working inside and the powerful glue dried, he realized the neck was too narrow for him to get out."
+      "correctIndex": 1,
+      "explanationEnglish": "Stric Dima mirno je zapalio lulu i poručio da mu je unutra sasvim dobro dok ne dobije plaću."
     },
     {
       "id": "q4",
-      "question": "How did the story conclude for Zi' Dima?",
+      "question": "Kako završava sukob između Don Lollòa i strica Dime?",
       "options": [
-        "He escaped by breaking the jar.",
-        "He stayed inside smoking his pipe peacefully.",
-        "He was arrested by the local police.",
-        "He paid Don Lollò for a new jar."
+        "Stric Dima ostaje u ćupu zauvijek",
+        "Don Lollò gubi strpljenje i na kraju plaća",
+        "Odlaze zajedno na sud",
+        "Radnici bacaju ćup u more"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "Since Don Lollò refused to break his precious jar, Zi' Dima calmly stayed inside smoking his pipe."
+      "explanationEnglish": "Uz smijeh radnika, bijesni gospodar gubi strpljenje i na kraju mora platiti majstoru."
     }
   ]
 }

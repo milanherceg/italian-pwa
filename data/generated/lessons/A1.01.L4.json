@@ -4,8 +4,8 @@
     "moduleId": "A1.01",
     "cefrLevel": "A1",
     "orderIndex": 4,
-    "title": "Conversation: Meeting Someone New at a Professional Event",
-    "objective": "Navigate formal and informal introductions, use conversational fillers, and apply tu vs. Lei correctly in a real-world networking scenario.",
+    "title": "Razgovor: Prvi susret, upoznavanje i uljudno obraćanje",
+    "objective": "Savladati osnovne obrasce za upoznavanje, prelazak s neformalnog na formalni registar te primjenu glagola essere i avere u svakodnevnom razgovoru.",
     "estimatedMinutes": 18,
     "grammarTags": [
       "essere",
@@ -16,250 +16,243 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Pragmatic Shifts: Managing Register and Conversational Turn-Taking in Italian",
-    "conciseRule": "In professional and unfamiliar Italian social contexts, always initiate conversations using the polite 'Lei' form rather than 'tu'. Use natural conversational fillers like 'scusi', 'allora', and 'piacere' to soften requests and maintain a smooth conversational rhythm.",
-    "patternFormula": "Polite Address: Scusi + Polite Verb (Lei) | Informal Address: Ciao + Familiar Verb (tu)",
+    "headline": "Pragmatika razgovora i odabir registra (Tu vs. Lei)",
+    "conciseRule": "U talijanskom jeziku, za razliku od hrvatskog, ne koristimo zamjenicu vi (Voi) za obraćanje jednoj nepoznatoj osobi, već treće lice jednine ženskog roda uz zamjenicu Lei. Prijelaz s formalnog obraćanja na neformalno (davanje tu) događa se automatski uz pristanak sugovornika (Diamoci del tu?).",
+    "patternFormula": "Formalno: Lei + 3. lice jednine (Verb-a / Verb-e)  ||  Neformalno: tu + 2. lice jednine (Verb-i / Verb-i)",
     "patternTable": [
       {
-        "cue": "Polite Introduction",
-        "form": "Lei è / Ha",
-        "example": "Scusi, Lei è il signor Rossi?"
+        "cue": "Formalno pitanje (ime)",
+        "form": "Come si chiama, Lei?",
+        "example": "Come si chiama, Signor Rossi?"
       },
       {
-        "cue": "Informal Introduction",
-        "form": "tu sei / hai",
-        "example": "Ciao, tu sei di Roma?"
+        "cue": "Neformalno pitanje (ime)",
+        "form": "Come ti chiami?",
+        "example": "Come ti chiami, Marco?"
       },
       {
-        "cue": "Attention Getter (Formal)",
-        "form": "Scusi",
-        "example": "Scusi, un'informazione."
+        "cue": "Formalno stanje (godine/avere)",
+        "form": "Quanti anni ha, Lei?",
+        "example": "Quanti anni ha, Professore?"
       },
       {
-        "cue": "Discourse Marker",
-        "form": "Allora",
-        "example": "Allora, come va il lavoro?"
+        "cue": "Uvodna fraza (ljubaznost)",
+        "form": "Piacere di conoscerLa",
+        "example": "Drago mi je što Vas upoznajem."
       },
       {
-        "cue": "Agreement / Filler",
-        "form": "Ah, capisco",
-        "example": "Ah, capisco perfettamente."
+        "cue": "Diskurzni marker (slažem se)",
+        "form": "Anche per me",
+        "example": "Također / I za mene."
       }
     ],
     "commonTraps": [
-      "Using the informal 'tu' with strangers or older individuals in professional settings, which sounds overly presumptuous in Italy.",
-      "Translating English 'How are you?' literally as 'Come sei?' instead of the correct Italian formula 'Come sta?' (formal) or 'Come stai?' (informal).",
-      "Omitting polite openers like 'Scusi' when approaching someone new, which can appear abrupt."
+      "Korištenje zamjenice Voi u jednini (poput hrvatskog Vi) umjesto talijanskog Lei, što zvuči zastarjelo ili pretjerano ukočeno.",
+      "Doslovno prevođenje hrvatskog 'Kako se zovete?' kao 'Come si chiamate?' (što znači 'Kako se zovete vi u množini?').",
+      "Izostavljanje pomoćnog glagola avere kod izražavanja godina, jer Talijani 'imaju' godine (Ho 30 anni), a ne 'jesu' kao u nekim drugim jezicima."
     ],
     "examples": [
       {
-        "italian": "Scusi, Lei è il dottor Bianchi?",
-        "english": "Excuse me, are you Dr. Bianchi?",
-        "highlight": "Scusi, Lei è"
+        "italian": "Buongiorno, Lei è il nuovo collega?",
+        "english": "Dobar dan, jeste li Vi novi kolega?",
+        "highlight": "Lei è"
       },
       {
-        "italian": "Piacere di conoscerLa, signore.",
-        "english": "Pleased to meet you, sir.",
-        "highlight": "conoscerLa"
+        "italian": "Sì, sono io. Piacere di conoscerLa!",
+        "english": "Da, to sam ja. Drago mi je što Vas upoznajem!",
+        "highlight": "Piacere di conoscerLa"
       },
       {
-        "italian": "Allora, di dov'è Lei esattamente?",
-        "english": "So, where are you from exactly?",
-        "highlight": "Allora, di dov'è"
+        "italian": "Ho trent'anni e tu?",
+        "english": "Imam trideset godina, a ti?",
+        "highlight": "Ho"
       }
     ]
   },
   "vocabulary": [
     {
-      "lemma": "scusi",
-      "italian": "scusi",
-      "english": "excuse me (formal)",
-      "partOfSpeech": "verb / interjection",
-      "usageNote": "Used to get the attention of a stranger or someone to whom you speak with 'Lei'.",
-      "exampleItalian": "Scusi, questo posto è libero?",
-      "exampleEnglish": "Excuse me, is this seat free?"
-    },
-    {
-      "lemma": "allora",
-      "italian": "allora",
-      "english": "so / well then",
-      "partOfSpeech": "adverb",
-      "usageNote": "Extremely common conversational filler used to transition topics or start a sentence.",
-      "exampleItalian": "Allora, che lavoro fa?",
-      "exampleEnglish": "So, what work do you do?"
-    },
-    {
       "lemma": "piacere",
       "italian": "il piacere",
-      "english": "pleasure / nice to meet you",
+      "english": "zadovoljstvo, drago mi je",
       "partOfSpeech": "masculine noun",
-      "usageNote": "Used alone or in full phrases when shaking hands upon meeting someone.",
-      "exampleItalian": "Piacere, Marco Rossi.",
-      "exampleEnglish": "Pleased to meet you, Marco Rossi."
+      "usageNote": "Koristi se samostalno pri upoznavanju kao skraćenica od 'Piacere di conoscerti'.",
+      "exampleItalian": "Piacere, Marco.",
+      "exampleEnglish": "Drago mi je, Marko."
     },
     {
-      "lemma": "capisco",
-      "italian": "capisco",
-      "english": "I understand",
-      "partOfSpeech": "verb",
-      "usageNote": "Indicates active listening during a conversation.",
-      "exampleItalian": "Ah, capisco, lavori nel marketing.",
-      "exampleEnglish": "Ah, I understand, you work in marketing."
+      "lemma": "collega",
+      "italian": "il collega",
+      "english": "kolega",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Množina je i kolege (i colleghi) ovisno o rodu, ali oblik za muški rod u jednini završava na -a.",
+      "exampleItalian": "Lui è un mio collega.",
+      "exampleEnglish": "On je moj kolega."
     },
     {
-      "lemma": "veramente",
-      "italian": "veramente",
-      "english": "really / actually",
-      "partOfSpeech": "adverb",
-      "usageNote": "Used to emphasize a point or soften a clarification.",
-      "exampleItalian": "Sono veramente felice di essere qui.",
-      "exampleEnglish": "I am really happy to be here."
+      "lemma": "straniero",
+      "italian": "straniero / straniera",
+      "english": "stranac / strankinja",
+      "partOfSpeech": "adjective / noun",
+      "usageNote": "Prilagođava se rodu osobe o kojoj se govori.",
+      "exampleItalian": "Sei straniero?",
+      "exampleEnglish": "Jesi li stranac?"
     },
     {
       "lemma": "anche",
       "italian": "anche",
-      "english": "also / too",
+      "english": "također",
       "partOfSpeech": "adverb",
-      "usageNote": "Placed right before the word it modifies or at the clause level.",
-      "exampleItalian": "Anch'io lavoro a Milano.",
-      "exampleEnglish": "I also work in Milan."
+      "usageNote": "Vrlo česta riječ u razgovoru za potvrdu sličnosti.",
+      "exampleItalian": "Anch'io sono di Zagabria.",
+      "exampleEnglish": "I ja sam iz Zagreba."
+    },
+    {
+      "lemma": "davvero",
+      "italian": "davvero",
+      "english": "stvarno, zbilja",
+      "partOfSpeech": "adverb",
+      "usageNote": "Koristi se kao uzrečica za izražavanje iznenađenja ili potvrde.",
+      "exampleItalian": "Davvero? Non ci credo!",
+      "exampleEnglish": "Stvarno? Ne vjerujem!"
+    },
+    {
+      "lemma": "domani",
+      "italian": "domani",
+      "english": "sutra",
+      "partOfSpeech": "adverb",
+      "usageNote": "Ne traži prijedlog ispred sebe.",
+      "exampleItalian": "A domani!",
+      "exampleEnglish": "Vidimo se sutra!"
     }
   ],
   "dialogue": {
-    "setting": "Marco and Dottor Ferri meet near the entrance of a business conference in Milan.",
-    "register": "formal",
+    "setting": "U uredu, nova kolegica Anna upoznaje starijeg kolegu Roberta. Razgovor počinje formalno, ali prelazi u opušteniji ton.",
+    "register": "neutral",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Scusi, Lei è il dottor Ferri?",
-        "english": "Excuse me, are you Dr. Ferri?",
-        "note": "Marco uses 'Scusi' and 'Lei' to maintain proper professional register.",
+        "speaker": "Anna",
+        "italian": "Buongiorno! Scusi, Lei è il signor Rossi?",
+        "english": "Dobar dan! Oprostite, jeste li Vi gospodin Rossi?",
+        "note": "Formalno obraćanje s 'Lei' i glagolom u 3. licu jednine.",
         "keyTokens": [
           {
             "surface": "Scusi",
             "lemma": "scusare",
-            "partOfSpeech": "verb (formal imperative)",
-            "contextualMeaning": "excuse me",
-            "grammarNote": "Formal imperative of scusare addressed to Lei."
+            "partOfSpeech": "verb (imperative formal)",
+            "contextualMeaning": "oprostite (formalno)",
+            "grammarNote": "Imperativ glagola scusare za formalno Vi (Lei)."
           },
           {
-            "surface": "Lei",
-            "lemma": "lei",
-            "partOfSpeech": "pronoun",
-            "contextualMeaning": "you (formal)",
-            "grammarNote": "Capitalized to denote formal second-person address."
+            "surface": "Lei è",
+            "lemma": "essere",
+            "partOfSpeech": "pronoun + verb",
+            "contextualMeaning": "Vi ste",
+            "grammarNote": "Formalna zamjenica Lei piše se velikim slovom."
           }
         ]
       },
       {
-        "speaker": "Ferri",
-        "italian": "Sì, sono io. Piacere di conoscerLa.",
-        "english": "Yes, that's me. Pleased to meet you.",
-        "note": "Note the attached polite pronoun '-La' in 'conoscerLa'.",
+        "speaker": "Roberto",
+        "italian": "Buongiorno! Sì, sono io. E Lei deve essere la nuova collega, vero?",
+        "english": "Dobar dan! Da, to sam ja. A Vi morate biti nova kolegica, zar ne?",
+        "note": "Uporaba izraza 'vero' na kraju rečenice za provjeru informiranosti.",
         "keyTokens": [
           {
-            "surface": "Piacere",
+            "surface": "sono io",
+            "lemma": "essere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "to sam ja",
+            "grammarNote": "Naglašeni oblik osobne zamjenice io koristi se za potvrdu identiteta."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Esatto! Mi chiamo Anna. Piacere di conoscerLa.",
+        "english": "Tako je! Zovem se Anna. Drago mi je što Vas upoznajem.",
+        "note": "Standardna formula uljudnosti pri prvom susretu.",
+        "keyTokens": [
+          {
+            "surface": "Piacere di conoscerLa",
             "lemma": "piacere",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "pleasure",
-            "grammarNote": "Standard shorthand greeting meaning 'nice to meet you'."
+            "partOfSpeech": "phrase",
+            "contextualMeaning": "drago mi je što Vas upoznajem",
+            "grammarNote": "Nastavak -La na kraju infinitiva označava formalni objekt."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Il piacere è mio. Io sono Marco Neri.",
-        "english": "The pleasure is mine. I am Marco Neri.",
-        "note": "Standard polite response to a greeting.",
+        "speaker": "Roberto",
+        "italian": "Piacere mio, Anna. Senti, ti dispiace se ci diamo del tu?",
+        "english": "Također zadovoljstvo, Anna. Slušaj, smeta li ti da prijeđemo na 'ti'?",
+        "note": "Tipična talijanska fraza za prijelaz na neformalni registar.",
         "keyTokens": [
           {
-            "surface": "mio",
-            "lemma": "mio",
-            "partOfSpeech": "possessive adjective",
-            "contextualMeaning": "mine",
-            "grammarNote": "Agrees with the masculine noun 'piacere'."
+            "surface": "ci diamo del tu",
+            "lemma": "darsi del tu",
+            "partOfSpeech": "reflexive verb phrase",
+            "contextualMeaning": "tišemo se, obraćamo se s ti",
+            "grammarNote": "Idiomatski izraz za međusobno neformalno obraćanje."
           }
         ]
       },
       {
-        "speaker": "Ferri",
-        "italian": "Allora, signor Neri, Lei è di Milano?",
-        "english": "So, Mr. Neri, are you from Milan?",
-        "note": "Ferri uses 'Allora' to open the conversational inquiry.",
+        "speaker": "Anna",
+        "italian": "Ma certamentemente! Con piacere.",
+        "english": "Ma apsolutno! Sa zadovoljstvom.",
+        "note": "Prihvaćanje prelaza na neformalni registar.",
         "keyTokens": [
           {
-            "surface": "Allora",
-            "lemma": "allora",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "so",
-            "grammarNote": "Common conversational filler."
+            "surface": "Con piacere",
+            "lemma": "piacere",
+            "partOfSpeech": "noun phrase",
+            "contextualMeaning": "sa zadovoljstvom",
+            "grammarNote": "Kratak i elegantan način potvrde."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "No, non sono di qui. Io sono di Bologna, ma abito a Roma.",
-        "english": "No, I am not from here. I am from Bologna, but I live in Rome.",
-        "note": "Contrasting origin and current residence.",
+        "speaker": "Roberto",
+        "italian": "Dimmi, Anna, di dove sei?",
+        "english": "Reci mi, Anna, odakle si?",
+        "note": "Prelazak na 'tu' odmah mijenja glagolski oblik u 2. lice jednine.",
         "keyTokens": [
           {
-            "surface": "di qui",
-            "lemma": "di qui",
-            "partOfSpeech": "adverbial phrase",
-            "contextualMeaning": "from here",
-            "grammarNote": "Refers to the current location."
+            "surface": "Dimmi",
+            "lemma": "dire",
+            "partOfSpeech": "verb (imperative informal)",
+            "contextualMeaning": "reci mi",
+            "grammarNote": "Nepravilan imperativ glagola dire spojeni s enklitikom mi."
           }
         ]
       },
       {
-        "speaker": "Ferri",
-        "italian": "Ah, capisco. E ha molta esperienza in questo settore?",
-        "english": "Ah, I understand. And do you have a lot of experience in this sector?",
-        "note": "Switching to the verb 'avere' in formal second person ('ha').",
+        "speaker": "Anna",
+        "italian": "Sono di Milano, ma abito qui a Roma da due anni.",
+        "english": "Iz Milana sam, ali živim ovdje u Rimu već dvije godine.",
+        "note": "Korištenje glagola essere za podrijetlo.",
         "keyTokens": [
           {
-            "surface": "capisco",
-            "lemma": "capire",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I understand",
-            "grammarNote": "Used to signal active comprehension."
-          },
-          {
-            "surface": "ha",
-            "lemma": "avere",
-            "partOfSpeech": "verb (3rd sg. present / formal Lei)",
-            "contextualMeaning": "you have",
-            "grammarNote": "Third-person singular conjugation used for formal Lei."
+            "surface": "Sono di",
+            "lemma": "essere",
+            "partOfSpeech": "verb phrase",
+            "contextualMeaning": "iz sam",
+            "grammarNote": "Prijedlog di označava pripadnost ili podrijetlo."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Sì, ho lavorato per cinque anni nel campo digitale.",
-        "english": "Yes, I have worked for five years in the digital field.",
-        "note": "Passing smoothly into professional background.",
+        "speaker": "Roberto",
+        "italian": "Che bello! Allora ben arrivata in squadra!",
+        "english": "Baš lijepo! Onda dobro nam došla u tim!",
+        "note": "Srdačan završetak uvodnog razgovora.",
         "keyTokens": [
           {
-            "surface": "ho",
-            "lemma": "avere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I have",
-            "grammarNote": "First person singular of avere."
-          }
-        ]
-      },
-      {
-        "speaker": "Ferri",
-        "italian": "Ottimo! Allora buon proseguimento di conferenza.",
-        "english": "Excellent! Well then, enjoy the rest of the conference.",
-        "note": "A polite professional closing line.",
-        "keyTokens": [
-          {
-            "surface": "Ottimo",
-            "lemma": "ottimo",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "excellent",
-            "grammarNote": "Superlative form of buono."
+            "surface": "ben arrivata",
+            "lemma": "arrivare",
+            "partOfSpeech": "adjective phrase",
+            "contextualMeaning": "dobro došla",
+            "grammarNote": "Pridjev se slaže u rodu s osobom (arrivata za ženski rod)."
           }
         ]
       }
@@ -268,55 +261,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "___, Lei è il direttore della fiera?",
-      "answer": "Scusi",
+      "sentenceWithBlank": "Buongiorno, Signora Bianchi, come ___?",
+      "answer": "sta",
       "distractors": [
-        "Ciao",
-        "Prego",
-        "Grazie"
+        "stai",
+        "state",
+        "sono"
       ],
-      "englishTranslation": "Excuse me, are you the director of the fair?",
-      "grammarTag": "register",
-      "explanationEnglish": "Use 'Scusi' when addressing a stranger formally at the start of a conversation."
+      "englishTranslation": "Dobar dan, gospođo Bianchi, kako ste?",
+      "grammarTag": "tu_vs_lei",
+      "explanationEnglish": "Uz formalno obraćanje gospođi Bianchi (Lei) koristi se 3. lice jednine glagola stare (sta)."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "___, signor Rossi, di dov'è esattamente?",
-      "answer": "Allora",
+      "sentenceWithBlank": "Scusi, ___ sei tu il nuovo collega?",
+      "answer": "ma",
       "distractors": [
-        "Per favore",
-        "Ecco",
-        "Magari"
+        "perché",
+        "dove",
+        "anche"
       ],
-      "englishTranslation": "So, Mr. Rossi, where are you from exactly?",
-      "grammarTag": "discourse_markers",
-      "explanationEnglish": "'Allora' is the ideal conversational filler to transition into a question."
+      "englishTranslation": "Oprosti, ali jesi li ti novi kolega?",
+      "grammarTag": "essere",
+      "explanationEnglish": "Veznik 'ma' koristi se za ublažavanje ili dodavanje govornog zastoja u razgovoru."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Il piacere è ___.",
-      "answer": "mio",
+      "sentenceWithBlank": "Io sono di Roma, e tu di dove ___?",
+      "answer": "sei",
       "distractors": [
-        "tuo",
-        "suo",
-        "nostro"
+        "è",
+        "siete",
+        "ho"
       ],
-      "englishTranslation": "The pleasure is mine.",
-      "grammarTag": "pronouns_possessive",
-      "explanationEnglish": "When replying to 'Il piacere di conoscerLa', the standard polite response is 'Il piacere è mio'."
+      "englishTranslation": "Ja sam iz Rima, a ti, odakle si?",
+      "grammarTag": "essere",
+      "explanationEnglish": "Uz zamjenicu 'tu' u prezentu glagola essere uvijek ide oblik 'sei'."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Ah, capisco perfettamente. Anche ___ sono di Roma.",
-      "answer": "io",
+      "sentenceWithBlank": "Piacere di conoscer___!",
+      "answer": "La",
       "distractors": [
-        "tu",
-        "Lei",
-        "noi"
+        "ti",
+        "lo",
+        "le"
       ],
-      "englishTranslation": "Ah, I understand completely. I am also from Rome.",
-      "grammarTag": "subject_pronouns",
-      "explanationEnglish": "The subject pronoun 'io' matches the first-person verb form 'sono'."
+      "englishTranslation": "Drago mi je što Vas upoznajem!",
+      "grammarTag": "tu_vs_lei",
+      "explanationEnglish": "Formalni sufiks za direktni objekt u izrazu upoznavanja je veliko slovo -La."
     }
   ],
   "verbDrills": [
@@ -325,103 +318,104 @@
       "infinitive": "essere",
       "tense": "presente indicativo",
       "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Scusi, signora, ___ Lei la nuova responsabile?",
+      "contextSentenceWithBlank": "Signor Rossi, di dov'___?",
       "conjugatedAnswer": "è",
       "distractors": [
         "sei",
         "sono",
         "siete"
       ],
-      "englishTranslation": "Excuse me, ma'am, are you the new manager?",
-      "explanationEnglish": "Formal 'Lei' takes the third-person singular verb form 'è'."
+      "englishTranslation": "Gospodine Rossi, odakle ste?",
+      "explanationEnglish": "Formalno obraćanje u 3. licu jednine zahtijeva oblik 'è'."
     },
     {
       "id": "verb-2",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Dottor Neri, ___ un minuto per parlare?",
-      "conjugatedAnswer": "ha",
+      "person": "tu",
+      "contextSentenceWithBlank": "Quanti anni ___?",
+      "conjugatedAnswer": "hai",
       "distractors": [
-        "hai",
+        "ha",
         "ho",
         "avete"
       ],
-      "englishTranslation": "Dr. Neri, do you have a minute to talk?",
-      "explanationEnglish": "Formal 'Lei' takes the third-person singular verb 'ha' for avere."
+      "englishTranslation": "Koliko imaš godina?",
+      "explanationEnglish": "Uz neformalno 'tu' glagol avere u drugom licu glasi 'hai'."
     },
     {
       "id": "verb-3",
       "infinitive": "essere",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Buongiorno, io ___ Marco Bianchi del settore marketing.",
+      "contextSentenceWithBlank": "Io ___ molto felice di conoscerti.",
       "conjugatedAnswer": "sono",
       "distractors": [
         "sei",
         "è",
         "siamo"
       ],
-      "englishTranslation": "Good morning, I am Marco Bianchi from the marketing department.",
-      "explanationEnglish": "The first-person singular pronoun 'io' requires the verb form 'sono'."
+      "englishTranslation": "Ja sam jako sretan što te upoznajem.",
+      "explanationEnglish": "Prvo lice jednine glagola essere jest 'sono'."
     },
     {
       "id": "verb-4",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Scusi, ___ una domanda sulla conferenza.",
-      "conjugatedAnswer": "ho",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Scusi, Lei ___ un momento?",
+      "conjugatedAnswer": "ha",
       "distractors": [
-        "ha",
         "hai",
+        "ho",
         "avete"
       ],
-      "englishTranslation": "Excuse me, I have a question about the conference.",
-      "explanationEnglish": "The first-person singular form of avere is 'ho'."
+      "englishTranslation": "Oprostite, imate li trenutak?",
+      "explanationEnglish": "Formalno obraćanje (Lei) koristi 3. lice jednine glagola avere, što je 'ha'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Excuse me, are you Mr. Verdi?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Scusi, Lei è il signor Verdi?",
+      "englishCue": "Recite na talijanskom: 'Dobar dan, gospodine, kako se zovete?' (formalno)",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Buongiorno, signore, come si chiama?",
       "acceptableVariants": [
-        "Scusi, è Lei il signor Verdi?"
+        "Salve, come si chiama, signore?"
       ],
-      "keyGrammarPoint": "Use 'Scusi' and 'Lei è' for formal address."
+      "keyGrammarPoint": "Formalno pitanje s glagolom chiamarsi u 3. licu (si chiama) i zamjenicom Lei."
     },
     {
       "id": "recall-2",
-      "englishCue": "So, where are you from?",
+      "englishCue": "Recite na talijanskom: 'Ja imam dvadeset i pet godina.'",
       "spokenPauseSeconds": 5,
-      "targetItalian": "Allora, di dov'è?",
+      "targetItalian": "Io ho venticinque anni.",
       "acceptableVariants": [
-        "Allora, di dove è Lei?"
+        "Ho venticinque anni."
       ],
-      "keyGrammarPoint": "Use 'allora' as a conversational starter and 'è' for formal inquiry."
+      "keyGrammarPoint": "Uporaba glagola avere za izraze godina starosti."
     },
     {
       "id": "recall-3",
-      "englishCue": "Pleased to meet you. The pleasure is mine.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Piacere di conoscerLa. Il piacere è mio.",
+      "englishCue": "Recite na talijanskom: 'Drago mi je što te upoznajem!' (neformalno)",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Piacere di conoscerti!",
       "acceptableVariants": [
-        "Piacere. Il piacere è mio."
+        "Piacere!"
       ],
-      "keyGrammarPoint": "Formal polite formula with attached pronoun '-La'."
+      "keyGrammarPoint": "Neformalni nastavak -ti u infinitivnoj frazi za upoznavanje."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are attending an international business seminar in Milan. Write a short 3-sentence introduction addressing a professional colleague for the first time using the formal 'Lei' register, stating your name, your origin, and asking a polite question.",
-    "targetSentencesCount": 3,
+    "prompt": "Zamislite da ste na poslovnoj konferenciji u Rimu. Pristupite novoj osobi, predstavite se formalno, recite joj odakle ste i pitajte je kako je.",
+    "targetSentencesCount": 4,
     "targetStructures": [
-      "Scusi / Formal greeting",
-      "Verb essere / avere with Lei",
-      "Conversational filler (allora)"
+      "Buongiorno / Salve",
+      "Lei è / Mi chiamo",
+      "Sono di...",
+      "Come sta?"
     ],
-    "modelResponseItalian": "Scusi, Lei è il nuovo direttore? Allora, io sono Anna Rossi e vengo da Firenze. Ha un attimo per parlare?",
-    "modelResponseEnglish": "Excuse me, are you the new director? So, I am Anna Rossi and I come from Florence. Do you have a moment to talk?"
+    "modelResponseItalian": "Buongiorno! Scusi, Lei è il nuovo relatore? Mi chiamo Marco e sono di Firenze. Piacere di conoscerLa. Come sta?",
+    "modelResponseEnglish": "Dobar dan! Oprostite, jeste li Vi novi predavač? Zovem se Marco i iz Firentina sam. Drago mi je što Vas upoznajem. Kako ste?"
   }
 }

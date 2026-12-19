@@ -6,7 +6,7 @@ import {
 } from "@/components/review/review-session-client";
 
 export const metadata: Metadata = {
-  title: "Review Session",
+  title: "Sesija ponavljanja",
 };
 
 const CARD_TYPES = ["vocabulary", "cloze", "mistake_repair"] as const;

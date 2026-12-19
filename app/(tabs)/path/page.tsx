@@ -13,7 +13,7 @@ import { createClient } from "@/lib/supabase/server";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 
 export const metadata: Metadata = {
-  title: "Path",
+  title: "Tečaj",
 };
 
 function PathLoadingSkeleton() {
@@ -45,8 +45,8 @@ async function CurriculumPathData({
   if (!isSupabaseConfigured()) {
     return (
       <Card className="text-sm text-muted-foreground">
-        Configure <code className="font-mono text-foreground">.env.local</code>{" "}
-        with your Supabase URL and key to load the live curriculum.
+        Postavi <code className="font-mono text-foreground">.env.local</code>{" "}
+        sa Supabase URL-om i ključem za učitavanje kurikuluma.
       </Card>
     );
   }
@@ -72,7 +72,7 @@ async function CurriculumPathData({
   if (modulesRes.error) {
     return (
       <Card className="text-sm text-destructive">
-        Unable to load modules: {modulesRes.error.message}
+        Nije moguće učitati module: {modulesRes.error.message}
       </Card>
     );
   }
@@ -147,9 +147,9 @@ export default function PathPage({
     <>
       <PageHeader
         i18nKey="path"
-        eyebrow="Curriculum"
-        title="Structured Path"
-        description="Expand a module to inspect its grammar focus and launch any 5-step lesson."
+        eyebrow="Kurikulum"
+        title="Strukturirani tečaj"
+        description="Proširi modul za pregled gramatičkog fokusa i pokreni bilo koju lekciju u 5 koraka."
         cefrBadge="A1–B2"
       />
 

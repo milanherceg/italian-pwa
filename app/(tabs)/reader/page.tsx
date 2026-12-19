@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/shell/page-header";
 import { Card } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "Reader",
+  title: "Čitač",
 };
 
 /**
@@ -25,9 +25,9 @@ export default function ReaderPage() {
     <>
       <PageHeader
         i18nKey="reader"
-        eyebrow="Comprehensible Input"
-        title="Graded Reader"
-        description="Read culturally authentic Italian stories with live vocabulary tracking, sentence audio, and tap-to-gloss lookups."
+        eyebrow="Čitanje s razumijevanjem"
+        title="Čitač priča"
+        description="Čitaj autentične talijanske priče uz praćenje poznatog vokabulara, audio snimke i brzi prijevod na dodir."
         cefrBadge="A1–B2"
       />
 

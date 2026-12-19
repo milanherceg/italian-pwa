@@ -28,14 +28,14 @@ export async function POST(request: Request) {
       data: { user },
     } = await supabase.auth.getUser();
     if (!user) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+      return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
     const rawBody: unknown = await request.json();
     const parsed = ReferenceRequestSchema.safeParse(rawBody);
     if (!parsed.success) {
       return NextResponse.json(
-        { error: parsed.error.issues[0]?.message ?? "Invalid lookup query." },
+        { error: parsed.error.issues[0]?.message ?? "Neispravan upit za pretragu." },
         { status: 400 }
       );
     }
@@ -86,7 +86,7 @@ export async function POST(request: Request) {
     });
   } catch (err) {
     const message =
-      err instanceof Error ? err.message : "Failed to look up reference.";
+      err instanceof Error ? err.message : "Pretraga priručnika nije uspjela.";
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }

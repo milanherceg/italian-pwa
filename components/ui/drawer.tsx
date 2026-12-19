@@ -123,7 +123,7 @@ export function Drawer({
         <button
           type="button"
           onClick={() => dialogRef.current?.close()}
-          aria-label="Close details"
+          aria-label="Zatvori detalje"
           className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <X aria-hidden="true" className="size-5" />

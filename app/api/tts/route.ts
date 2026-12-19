@@ -19,14 +19,14 @@ export async function POST(request: Request) {
       data: { user },
     } = await supabase.auth.getUser();
     if (!user) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+      return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
     const rawBody: unknown = await request.json();
     const parsed = TtsRequestSchema.safeParse(rawBody);
     if (!parsed.success) {
       return NextResponse.json(
-        { error: "Invalid TTS request payload." },
+        { error: "Neispravan zahtjev za sintezu govora." },
         { status: 400 }
       );
     }

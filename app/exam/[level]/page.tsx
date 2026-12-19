@@ -8,7 +8,7 @@ import { loadServerProgressionContext } from "@/lib/progression-server";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 
 export const metadata: Metadata = {
-  title: "Level Mastery Exam",
+  title: "Završni ispit razine",
 };
 
 function ExamLoadingScreen() {
@@ -16,7 +16,7 @@ function ExamLoadingScreen() {
     <div
       className="flex h-dvh flex-col bg-background p-4"
       aria-busy="true"
-      aria-label="Loading exam"
+      aria-label="Učitavanje ispita"
     >
       <div className="mx-auto flex w-full max-w-lg flex-col gap-4 pt-4">
         <div className="h-10 rounded-xl bg-secondary animate-pulse" />

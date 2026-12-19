@@ -13,7 +13,7 @@ async function requireAuthUserId(
   } = await supabase.auth.getUser();
 
   if (error || !user) {
-    throw new Error("Authentication required. Please sign in again.");
+    throw new Error("Potrebna je prijava. Prijavi se ponovno.");
   }
 
   return user.id;
@@ -378,7 +378,7 @@ export async function markLemmaKnown(lemma: string): Promise<string> {
   const userId = await requireAuthUserId(supabase);
   const normLemma = normalizeLemma(lemma);
   if (!normLemma) {
-    throw new Error("Cannot mark an empty lemma as known.");
+    throw new Error("Nije moguće označiti praznu riječ kao poznatu.");
   }
 
   const { error } = await supabase.from("known_words").upsert(

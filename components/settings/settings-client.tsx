@@ -62,14 +62,6 @@ import {
 import { CEFR_LEVELS } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
-const SECTIONS = [
-  { id: "learning", label: "Learning", icon: GraduationCap },
-  { id: "srs", label: "Spaced Repetition", icon: Layers },
-  { id: "audio-reader", label: "Audio & Reader", icon: BookOpen },
-  { id: "appearance", label: "Appearance", icon: Palette },
-  { id: "data", label: "Data & Storage", icon: Database },
-] as const;
-
 function ToggleSwitch({
   checked,
   onChange,
@@ -216,7 +208,7 @@ export function SettingsClient({
       router.push("/login");
     } catch (err) {
       setDataError(
-        err instanceof Error ? err.message : "Failed to sign out."
+        err instanceof Error ? err.message : t.settings.signOutError
       );
       setSigningOut(false);
     }
@@ -339,7 +331,7 @@ export function SettingsClient({
     setDataError(null);
     try {
       if (!isSupabaseConfigured()) {
-        throw new Error("Supabase is not configured.");
+        throw new Error(t.settings.supabaseMissing);
       }
       const supabase = createClient();
       const [
@@ -381,7 +373,7 @@ export function SettingsClient({
       URL.revokeObjectURL(url);
     } catch (err) {
       setDataError(
-        err instanceof Error ? err.message : "Failed to export backup."
+        err instanceof Error ? err.message : t.settings.exportError
       );
     } finally {
       setExporting(false);

@@ -2,554 +2,247 @@
   "storyId": "B1.S1",
   "cefrLevel": "B1",
   "title": "Pinocchio, il Gatto e la Volpe",
-  "topicTag": "Classico Italiano",
+  "topicTag": "Talijanski klasik",
   "register": "neutral",
   "sentences": [
     {
       "index": 0,
-      "italian": "Camminando lungo la strada maestra, il piccolo burattino stringeva forte nelle mani le quattro monete d'oro che Mangiafoco gli aveva generosamente regalato.",
-      "english": "Walking along the main road, the little puppet tightly clutched in his hands the four gold coins that Mangiafoco had generously given him.",
+      "italian": "Pinocchio camminava fiero lungo la strada polverosa, stringendo in mano le quattro monete d'oro ricevute da Mangiafoco.",
+      "english": "Pinocchio je ponosno koračao prašnjavom cestom, stežući u ruci četiri zlatnika koja je dobio od Mangiafoca.",
       "tokens": [
-        {
-          "surface": "Camminando",
-          "lemma": "camminare",
-          "contextualMeaning": "walking",
-          "grammarNote": "gerundio"
-        },
-        {
-          "surface": "burattino",
-          "lemma": "burattino",
-          "contextualMeaning": "puppet",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "monete",
-          "lemma": "moneta",
-          "contextualMeaning": "coins",
-          "grammarNote": "feminine plural noun"
-        },
-        {
-          "surface": "regalato",
-          "lemma": "regalare",
-          "contextualMeaning": "given",
-          "grammarNote": "participio passato"
-        }
+        { "surface": "fiero", "lemma": "fiero", "contextualMeaning": "ponosan", "grammarNote": "pridjev, muški rod" },
+        { "surface": "polverosa", "lemma": "polveroso", "contextualMeaning": "prašnjava", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "stringendo", "lemma": "stringere", "contextualMeaning": "stežući", "grammarNote": "gerund" },
+        { "surface": "monete", "lemma": "moneta", "contextualMeaning": "novčići / kovanice", "grammarNote": "ženski rod, množina" },
+        { "surface": "ricevute", "lemma": "ricevere", "contextualMeaning": "dobivena", "grammarNote": "particip prošli, ženski rod množina" }
       ]
     },
     {
       "index": 1,
-      "italian": "Pinocchio sognava di correre subito da Geppetto per comprare una giacca nuova e aiutare il povero babbo.",
-      "english": "Pinocchio dreamed of running immediately to Geppetto to buy a new jacket and help the poor father.",
+      "italian": "Non vedeva l'ora di portarle a casa per comprare una giacca nuova al suo povero babbo Geppetto.",
+      "english": "Jedva je čekao odnijeti ih kući kako bi kupio novi kaput svom jadnom ocu Geppettu.",
       "tokens": [
-        {
-          "surface": "sognava",
-          "lemma": "sognare",
-          "contextualMeaning": "dreamed",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "correre",
-          "lemma": "correre",
-          "contextualMeaning": "to run",
-          "grammarNote": "infinitive"
-        },
-        {
-          "surface": "giacca",
-          "lemma": "giacca",
-          "contextualMeaning": "jacket",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "babbo",
-          "lemma": "babbo",
-          "contextualMeaning": "father",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "non vedeva l'ora", "lemma": "vedere l'ora", "contextualMeaning": "jedva je čekao", "grammarNote": "idiomatski izraz" },
+        { "surface": "portarle", "lemma": "portare", "contextualMeaning": "odnijeti ih", "grammarNote": "infinitiv + zamjenica le" },
+        { "surface": "giacca", "lemma": "giacca", "contextualMeaning": "kaput / jakna", "grammarNote": "ženski rod, imenica" },
+        { "surface": "babbo", "lemma": "babbo", "contextualMeaning": "otac / tata", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 2,
-      "italian": "Improvvisamente, lungo il sentiero isolato, incontrò una Volpe zoppa e un Gatto cieco che camminavano aiutandosi a vicenda.",
-      "english": "Suddenly, along the isolated path, he met a lame Fox and a blind Cat who were walking helping each other.",
+      "italian": "A un tratto ha incontrato una Volpe zoppa e un Gatto cieco che avanzavano lentamente appoggiandosi l'uno all'altro.",
+      "english": "Odjednom je sreo šepavu Lisicu i slijepog Mačka koji su polako napredovali oslanjajući se jedno na drugo.",
       "tokens": [
-        {
-          "surface": "Improvvisamente",
-          "lemma": "improvvisamente",
-          "contextualMeaning": "suddenly",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "incontrò",
-          "lemma": "incontrare",
-          "contextualMeaning": "met",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "Volpe",
-          "lemma": "volpe",
-          "contextualMeaning": "fox",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "Gatto",
-          "lemma": "gatto",
-          "contextualMeaning": "cat",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "a un tratto", "lemma": "a un tratto", "contextualMeaning": "odjednom", "grammarNote": "priložna oznaka" },
+        { "surface": "zoppa", "lemma": "zoppo", "contextualMeaning": "šepava", "grammarNote": "pridjev, ženski rod" },
+        { "surface": "cieco", "lemma": "cieco", "contextualMeaning": "slijep", "grammarNote": "pridjev, muški rod" },
+        { "surface": "avanzavano", "lemma": "avanzare", "contextualMeaning": "napredovali su", "grammarNote": "imperfetto, 3. lice množine" },
+        { "surface": "appoggiandosi", "lemma": "appoggiarsi", "contextualMeaning": "oslanjajući se", "grammarNote": "povratni gerund" }
       ]
     },
     {
       "index": 3,
-      "italian": "Buongiorno, nobile Pinocchio, dissero i due malandrini con falsa gentilezza per guadagnarsi la sua fiducia.",
-      "english": "Good morning, noble Pinocchio, said the two scoundrels with false kindness to gain his trust.",
+      "italian": "Appena hanno sentito il suono metallico delle monete, i due furfanti si sono subito avvicinati con un falso sorriso.",
+      "english": "Čim su čuli metalni zvuk novčića, dvojica varalica odmah su se približila s lažnim osmijehom.",
       "tokens": [
-        {
-          "surface": "nobile",
-          "lemma": "nobile",
-          "contextualMeaning": "noble",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "dissero",
-          "lemma": "dire",
-          "contextualMeaning": "said",
-          "grammarNote": "passato remoto, 3rd pl."
-        },
-        {
-          "surface": "malandrini",
-          "lemma": "malandrino",
-          "contextualMeaning": "scoundrels",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "fiducia",
-          "lemma": "fiducia",
-          "contextualMeaning": "trust",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "suono", "lemma": "suono", "contextualMeaning": "zvuk", "grammarNote": "muški rod, imenica" },
+        { "surface": "furfanti", "lemma": "furfante", "contextualMeaning": "varalice / hulje", "grammarNote": "muški rod, množina" },
+        { "surface": "si sono", "lemma": "avvicinarsi", "contextualMeaning": "približili su se", "grammarNote": "passato prossimo s essere" },
+        { "surface": "falso", "lemma": "falso", "contextualMeaning": "lažan", "grammarNote": "pridjev, muški rod" },
+        { "surface": "sorriso", "lemma": "sorriso", "contextualMeaning": "osmijeh", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 4,
-      "italian": "Il burattino si fermò incuriosito e domandò loro dove stessero andando a quell'ora del mattino.",
-      "english": "The puppet stopped, curious, and asked them where they were going at that hour of the morning.",
+      "italian": "La Volpe gli ha chiesto dove andasse così di fretta e perché avesse tanta gioia sul volto.",
+      "english": "Lisica ga je upitala kamo ide tako žurno i zašto ima toliko radosti na licu.",
       "tokens": [
-        {
-          "surface": "fermò",
-          "lemma": "fermare",
-          "contextualMeaning": "stopped",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "incuriosito",
-          "lemma": "incuriosito",
-          "contextualMeaning": "curious",
-          "grammarNote": "participio passato"
-        },
-        {
-          "surface": "domandò",
-          "lemma": "domandare",
-          "contextualMeaning": "asked",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "stessero",
-          "lemma": "stare",
-          "contextualMeaning": "were",
-          "grammarNote": "congiuntivo imperfetto, 3rd pl."
-        }
+        { "surface": "ha chiesto", "lemma": "chiedere", "contextualMeaning": "upitala je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "andasse", "lemma": "andare", "contextualMeaning": "ide / išao je", "grammarNote": "congiuntivo imperfetto" },
+        { "surface": "di fretta", "lemma": "fretta", "contextualMeaning": "u žurbi", "grammarNote": "priložni izraz" },
+        { "surface": "gioia", "lemma": "gioia", "contextualMeaning": "radost", "grammarNote": "ženski rod, imenica" },
+        { "surface": "volto", "lemma": "volto", "contextualMeaning": "lice", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 5,
-      "italian": "La Volpe sospirò profondamente e spiegò che stavano tornando alla loro dimora.",
-      "english": "The Fox sighed deeply and explained that they were returning to their dwelling.",
+      "italian": "L'ingenuo burattino ha mostrato loro tutto il tesoro, spiegando che quei soldi bastavano per aiutare suo padre.",
+      "english": "Naivni lutak pokazao im je cijelo blago, objašnjavajući da je taj novac dovoljan za pomoć njegovu ocu.",
       "tokens": [
-        {
-          "surface": "sospirò",
-          "lemma": "sospirare",
-          "contextualMeaning": "sighed",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "profondamente",
-          "lemma": "profondamente",
-          "contextualMeaning": "deeply",
-          "grammarNote": "adverb"
-        },
-        {
-          "surface": "spiegò",
-          "lemma": "spiegare",
-          "contextualMeaning": "explained",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "dimora",
-          "lemma": "dimora",
-          "contextualMeaning": "dwelling",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "ingenuo", "lemma": "ingenuo", "contextualMeaning": "naivan", "grammarNote": "pridjev, muški rod" },
+        { "surface": "burattino", "lemma": "burattino", "contextualMeaning": "lutak", "grammarNote": "muški rod, imenica" },
+        { "surface": "ha mostrato", "lemma": "mostrare", "contextualMeaning": "pokazao je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "spiegando", "lemma": "spiegare", "contextualMeaning": "objašnjavajući", "grammarNote": "gerund" },
+        { "surface": "bastavano", "lemma": "bastare", "contextualMeaning": "bili su dovoljni", "grammarNote": "imperfetto, 3. lice množine" }
       ]
     },
     {
       "index": 6,
-      "italian": "Credo che sia una buona idea raccontargli tutto sui nostri progetti finanziari, disse maliziosamente il Gatto.",
-      "english": "I think it is a good idea to tell him everything about our financial projects, said the Cat mischievously.",
+      "italian": "La Volpe allora ha scosso la testa e gli ha detto: «Credo che sia un peccato accontentarsi di così poco!»",
+      "english": "Lisica je tada odmahnula glavom i rekla mu: «Mislim da je šteta zadovoljiti se s tako malo!»",
       "tokens": [
-        {
-          "surface": "Credo",
-          "lemma": "credere",
-          "contextualMeaning": "I believe",
-          "grammarNote": "presente, 1st sg."
-        },
-        {
-          "surface": "sia",
-          "lemma": "essere",
-          "contextualMeaning": "is",
-          "grammarNote": "congiuntivo presente, 3rd sg."
-        },
-        {
-          "surface": "progetti",
-          "lemma": "progetto",
-          "contextualMeaning": "projects",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "maliziosamente",
-          "lemma": "maliziosamente",
-          "contextualMeaning": "mischievously",
-          "grammarNote": "adverb"
-        }
+        { "surface": "ha scosso", "lemma": "scuotere", "contextualMeaning": "odmahnula je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "credo che sia", "lemma": "essere", "contextualMeaning": "mislim da je", "grammarNote": "okidač + congiuntivo presente" },
+        { "surface": "peccato", "lemma": "peccato", "contextualMeaning": "šteta", "grammarNote": "muški rod, imenica" },
+        { "surface": "accontentarsi", "lemma": "accontentarsi", "contextualMeaning": "zadovoljiti se", "grammarNote": "povratni infinitiv" }
       ]
     },
     {
       "index": 7,
-      "italian": "Pinocchio, che ascoltava con grande attenzione, volle sapere quale fosse questo favoloso segreto.",
-      "english": "Pinocchio, who was listening with great attention, wanted to know what this fabulous secret was.",
+      "italian": "Gli ha promesso che, se li avesse seguiti fino al Campo dei Miracoli, le monete si sarebbero moltiplicate.",
+      "english": "Obećala mu je da će se, ako ih bude slijedio do Polja čuda, novčići umnožiti.",
       "tokens": [
-        {
-          "surface": "ascoltava",
-          "lemma": "ascoltare",
-          "contextualMeaning": "was listening",
-          "grammarNote": "imperfetto, 3rd sg."
-        },
-        {
-          "surface": "attenzione",
-          "lemma": "attenzione",
-          "contextualMeaning": "attention",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "volle",
-          "lemma": "volere",
-          "contextualMeaning": "wanted",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "segreto",
-          "lemma": "segreto",
-          "contextualMeaning": "secret",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "ha promesso", "lemma": "promettere", "contextualMeaning": "obećala je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "seguiti", "lemma": "seguire", "contextualMeaning": "slijedio", "grammarNote": "particip prošli, množina" },
+        { "surface": "campo", "lemma": "campo", "contextualMeaning": "polje", "grammarNote": "muški rod, imenica" },
+        { "surface": "miracoli", "lemma": "miracolo", "contextualMeaning": "čuda", "grammarNote": "muški rod, množina" },
+        { "surface": "moltiplicate", "lemma": "moltiplicare", "contextualMeaning": "umnožili", "grammarNote": "particip prošli, ženski rod množina" }
       ]
     },
     {
       "index": 8,
-      "italian": "I due imbroglioni parlarono allora del famoso Campo dei Miracoli situato nel paese dei Barbagianni.",
-      "english": "The two swindlers then spoke of the famous Field of Miracles located in the town of the Simpletons.",
+      "italian": "«Basta sotterrare gli zecchini sotto un albero e domani troverai un albero carico d'oro», ha aggiunto il Gatto.",
+      "english": "«Dovoljno je zakopati zlatnike pod drvo i sutra ćeš pronaći stablo puno zlata», dodao je Mačak.",
       "tokens": [
-        {
-          "surface": "imbroglioni",
-          "lemma": "imbroglione",
-          "contextualMeaning": "swindlers",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "parlarono",
-          "lemma": "parlare",
-          "contextualMeaning": "spoke",
-          "grammarNote": "passato remoto, 3rd pl."
-        },
-        {
-          "surface": "famoso",
-          "lemma": "famoso",
-          "contextualMeaning": "famous",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "situato",
-          "lemma": "situato",
-          "contextualMeaning": "located",
-          "grammarNote": "participio passato"
-        }
+        { "surface": "basta", "lemma": "bastare", "contextualMeaning": "dovoljno je", "grammarNote": "bezlični glagol" },
+        { "surface": "sotterrare", "lemma": "sotterrare", "contextualMeaning": "zakopati", "grammarNote": "infinitiv" },
+        { "surface": "zecchini", "lemma": "zecchino", "contextualMeaning": "zlatnici", "grammarNote": "muški rod, množina" },
+        { "surface": "carico", "lemma": "carico", "contextualMeaning": "pun / krcat", "grammarNote": "pridjev, muški rod" },
+        { "surface": "ha aggiunto", "lemma": "aggiungere", "contextualMeaning": "dodao je", "grammarNote": "passato prossimo, 3. lice jednine" }
       ]
     },
     {
       "index": 9,
-      "italian": "Se pianti una moneta d'oro nel terreno, la mattina dopo troverai un magnifico albero pieno di rami carichi di soldi.",
-      "english": "If you plant a gold coin in the ground, the next morning you will find a magnificent tree full of branches loaded with money.",
+      "italian": "Pinocchio ha ascoltato affascinato, ma dentro di sé un piccolo Grillo Parlante lo ha avvertito del pericolo.",
+      "english": "Pinocchio je slušao očarano, ali ga je u sebi mali Govoreći Cvrčak upozorio na opasnost.",
       "tokens": [
-        {
-          "surface": "pianti",
-          "lemma": "piantare",
-          "contextualMeaning": "you plant",
-          "grammarNote": "presente, 2nd sg."
-        },
-        {
-          "surface": "terreno",
-          "lemma": "terreno",
-          "contextualMeaning": "ground",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "troverai",
-          "lemma": "trovare",
-          "contextualMeaning": "you will find",
-          "grammarNote": "futuro, 2nd sg."
-        },
-        {
-          "surface": "albero",
-          "lemma": "albero",
-          "contextualMeaning": "tree",
-          "grammarNote": "masculine noun"
-        }
+        { "surface": "affascinato", "lemma": "affascinato", "contextualMeaning": "očaran", "grammarNote": "pridjev, muški rod" },
+        { "surface": "grillo", "lemma": "grillo", "contextualMeaning": "cvrčak", "grammarNote": "muški rod, imenica" },
+        { "surface": "ha avvertito", "lemma": "avvertire", "contextualMeaning": "upozorio je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "pericolo", "lemma": "pericolo", "contextualMeaning": "opasnost", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 10,
-      "italian": "Il burattino rimase a bocca aperta, incredulo davanti a una prospettiva così vantaggiosa.",
-      "english": "The puppet remained open-mouthed, incredulous in front of such an advantageous prospect.",
+      "italian": "«Non fidarti di chi promette ricchezze facili! Sembra che abbiano solo cattive intenzioni», ha sussurrato la voce.",
+      "english": "«Ne vjeruj onima koji obećavaju lako bogatstvo! Čini se da imaju samo loše namjere», šapnuo je glas.",
       "tokens": [
-        {
-          "surface": "rimase",
-          "lemma": "rimanere",
-          "contextualMeaning": "remained",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "bocca",
-          "lemma": "bocca",
-          "contextualMeaning": "mouth",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "incredulo",
-          "lemma": "incredulo",
-          "contextualMeaning": "incredulous",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "vantaggiosa",
-          "lemma": "vantaggioso",
-          "contextualMeaning": "advantageous",
-          "grammarNote": "adjective"
-        }
+        { "surface": "fidarti", "lemma": "fidarsi", "contextualMeaning": "vjerovati / pouzdati se", "grammarNote": "imperativ s zamjenicom" },
+        { "surface": "ricchezze", "lemma": "ricchezza", "contextualMeaning": "bogatstva", "grammarNote": "ženski rod, množina" },
+        { "surface": "abbiano", "lemma": "avere", "contextualMeaning": "imaju", "grammarNote": "congiuntivo presente, 3. lice množine" },
+        { "surface": "intenzioni", "lemma": "intenzione", "contextualMeaning": "namjere", "grammarNote": "ženski rod, množina" },
+        { "surface": "ha sussurrato", "lemma": "sussurrare", "contextualMeaning": "šapnuo je", "grammarNote": "passato prossimo, 3. lice jednine" }
       ]
     },
     {
       "index": 11,
-      "italian": "Sembra che abbiano inventato questo metodo straordinario apposta per me, pensò ingenuamente il povero Pinocchio.",
-      "english": "It seems that they invented this extraordinary method especially for me, poor Pinocchio thought naively.",
+      "italian": "Purtroppo il burattino ha preferito ignorare il consiglio saggio e ha chiesto ai due compagni dove si trovasse quel campo.",
+      "english": "Nažalost, lutak je radije zanemario mudar savjet i upitao dvojicu pratitelja gdje se nalazi to polje.",
       "tokens": [
-        {
-          "surface": "Sembra",
-          "lemma": "sembrare",
-          "contextualMeaning": "it seems",
-          "grammarNote": "presente, 3rd sg."
-        },
-        {
-          "surface": "abbiano",
-          "lemma": "avere",
-          "contextualMeaning": "they have",
-          "grammarNote": "congiuntivo presente, 3rd pl."
-        },
-        {
-          "surface": "metodo",
-          "lemma": "metodo",
-          "contextualMeaning": "method",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "pensò",
-          "lemma": "pensare",
-          "contextualMeaning": "thought",
-          "grammarNote": "passato remoto, 3rd sg."
-        }
+        { "surface": "ha preferito", "lemma": "preferire", "contextualMeaning": "radije je", "grammarNote": "passato prossimo, 3. lice jednine" },
+        { "surface": "ignorare", "lemma": "ignorare", "contextualMeaning": "zanemariti", "grammarNote": "infinitiv" },
+        { "surface": "consiglio", "lemma": "consiglio", "contextualMeaning": "savjet", "grammarNote": "muški rod, imenica" },
+        { "surface": "saggio", "lemma": "saggio", "contextualMeaning": "mudar", "grammarNote": "pridjev, muški rod" },
+        { "surface": "si trovasse", "lemma": "trovarsi", "contextualMeaning": "nalazi se", "grammarNote": "congiuntivo imperfetto" }
       ]
     },
     {
       "index": 12,
-      "italian": "Tuttavia, prima che faccia notte fonda, dobbiamo fermarci a mangiare qualcosa all'Osteria del Gambero Rosso.",
-      "english": "However, before it gets deeply dark, we must stop to eat something at the Red Lobster Inn.",
+      "italian": "La Volpe gli ha risposto di sbrigarsi prima che faccia notte, perché l'Osteria del Gambero Rosso li aspettava.",
+      "english": "Lisica mu je odgovorila da požuri prije nego što padne noć, jer ih čeka gostionica Crveni rak.",
       "tokens": [
-        {
-          "surface": "faccia",
-          "lemma": "fare",
-          "contextualMeaning": "it makes/gets",
-          "grammarNote": "congiuntivo presente, 3rd sg."
-        },
-        {
-          "surface": "notte",
-          "lemma": "notte",
-          "contextualMeaning": "night",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "fermarci",
-          "lemma": "fermare",
-          "contextualMeaning": "to stop us",
-          "grammarNote": "infinitive + reflexive"
-        },
-        {
-          "surface": "mangiare",
-          "lemma": "mangiare",
-          "contextualMeaning": "to eat",
-          "grammarNote": "infinitive"
-        }
+        { "surface": "sbrigarsi", "lemma": "sbrigarsi", "contextualMeaning": "požuriti", "grammarNote": "povratni infinitiv" },
+        { "surface": "prima che", "lemma": "prima che", "contextualMeaning": "prije nego što", "grammarNote": "veznik + congiuntivo" },
+        { "surface": "faccia", "lemma": "fare", "contextualMeaning": "padne / nastane", "grammarNote": "congiuntivo presente" },
+        { "surface": "osteria", "lemma": "osteria", "contextualMeaning": "gostionica", "grammarNote": "ženski rod, imenica" },
+        { "surface": "aspettava", "lemma": "aspettare", "contextualMeaning": "čekala je", "grammarNote": "imperfetto, 3. lice jednine" }
       ]
     },
     {
       "index": 13,
-      "italian": "Mentre camminavano verso la locanda, il Grillo Parlante apparve improvvisamente sul muro ammonendo severamente il burattino.",
-      "english": "While they were walking towards the inn, the Talking Cricket suddenly appeared on the wall severely warning the puppet.",
+      "italian": "Convinto dalle loro parole dolci, Pinocchio glieli ha fatti quasi contare e si è incamminato felice verso l'inganno.",
+      "english": "Uvjeren njihovim slatkim riječima, Pinocchio im ih je gotovo dao prebrojati i sretan krenuo prema prijevari.",
       "tokens": [
-        {
-          "surface": "locanda",
-          "lemma": "locanda",
-          "contextualMeaning": "inn",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "Grillo",
-          "lemma": "grillo",
-          "contextualMeaning": "cricket",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "apparve",
-          "lemma": "apparire",
-          "contextualMeaning": "appeared",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "ammonendo",
-          "lemma": "ammonire",
-          "contextualMeaning": "warning",
-          "grammarNote": "gerundio"
-        }
+        { "surface": "convinto", "lemma": "convincere", "contextualMeaning": "uvjeren", "grammarNote": "particip prošli" },
+        { "surface": "glieli", "lemma": "glieli", "contextualMeaning": "im ih", "grammarNote": "sastavljena zamjenica" },
+        { "surface": "contare", "lemma": "contare", "contextualMeaning": "prebrojati", "grammarNote": "infinitiv" },
+        { "surface": "si è incamminato", "lemma": "incamminarsi", "contextualMeaning": "krenuo je na put", "grammarNote": "passato prossimo s essere" },
+        { "surface": "inganno", "lemma": "inganno", "contextualMeaning": "prijevara / zamka", "grammarNote": "muški rod, imenica" }
       ]
     },
     {
       "index": 14,
-      "italian": "Non dare retta a quei due truffatori, gridò il saggio insetto ricordandogli di tornare subito da suo padre.",
-      "english": "Do not listen to those two fraudsters, shouted the wise insect reminding him to return immediately to his father.",
+      "italian": "Non sapeva ancora che, fidandosi degli sconosciuti, avrebbe presto imparato una lezione molto dura.",
+      "english": "Još nije znao da će, vjerujući strancima, uskoro naučiti vrlo tešku lekciju.",
       "tokens": [
-        {
-          "surface": "retta",
-          "lemma": "retta",
-          "contextualMeaning": "heed",
-          "grammarNote": "feminine noun"
-        },
-        {
-          "surface": "truffatori",
-          "lemma": "truffatore",
-          "contextualMeaning": "fraudsters",
-          "grammarNote": "masculine plural noun"
-        },
-        {
-          "surface": "gridò",
-          "lemma": "gridare",
-          "contextualMeaning": "shouted",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "insetto",
-          "lemma": "insetto",
-          "contextualMeaning": "masculine noun",
-          "grammarNote": "insect"
-        }
+        { "surface": "sapeva", "lemma": "sapere", "contextualMeaning": "znao je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "fidandosi", "lemma": "fidarsi", "contextualMeaning": "vjerujući", "grammarNote": "povratni gerund" },
+        { "surface": "sconosciuti", "lemma": "sconosciuto", "contextualMeaning": "stranci / nepoznati", "grammarNote": "muški rod, množina" },
+        { "surface": "avrebbe", "lemma": "avere", "contextualMeaning": "bi / će", "grammarNote": "condizionale passato pomoćni" },
+        { "surface": "lezione", "lemma": "lezione", "contextualMeaning": "lekcija / pouka", "grammarNote": "ženski rod, imenica" }
       ]
     },
     {
       "index": 15,
-      "italian": "Ma Pinocchio, sordo a ogni saggio consiglio, preferì seguire ciecamente i suoi falsi amici verso una nuova pericolosa avventura.",
-      "english": "But Pinocchio, deaf to every wise advice, preferred to blindly follow his false friends towards a new dangerous adventure.",
+      "italian": "Mentre il sole tramontava dietro le colline, i tre viaggiatori sparivano insieme nella direzione sbagliata.",
+      "english": "Dok je sunce zalazilo iza brežuljaka, troje putnika zajedno je nestajalo u pogrešnom smjeru.",
       "tokens": [
-        {
-          "surface": "sordo",
-          "lemma": "sordo",
-          "contextualMeaning": "deaf",
-          "grammarNote": "adjective"
-        },
-        {
-          "surface": "consiglio",
-          "lemma": "consiglio",
-          "contextualMeaning": "advice",
-          "grammarNote": "masculine noun"
-        },
-        {
-          "surface": "preferì",
-          "lemma": "preferire",
-          "contextualMeaning": "preferred",
-          "grammarNote": "passato remoto, 3rd sg."
-        },
-        {
-          "surface": "avventura",
-          "lemma": "avventura",
-          "contextualMeaning": "adventure",
-          "grammarNote": "feminine noun"
-        }
+        { "surface": "tramontava", "lemma": "tramontare", "contextualMeaning": "zalazilo je", "grammarNote": "imperfetto, 3. lice jednine" },
+        { "surface": "colline", "lemma": "collina", "contextualMeaning": "brežuljci", "grammarNote": "ženski rod, množina" },
+        { "surface": "viaggiatori", "lemma": "viaggiatore", "contextualMeaning": "putnici", "grammarNote": "muški rod, množina" },
+        { "surface": "sparivano", "lemma": "sparire", "contextualMeaning": "nestajali su", "grammarNote": "imperfetto, 3. lice množine" },
+        { "surface": "sbagliata", "lemma": "sbagliato", "contextualMeaning": "pogrešan", "grammarNote": "pridjev, ženski rod" }
       ]
     }
   ],
   "comprehensionQuestions": [
     {
       "id": "q1",
-      "question": "What did Pinocchio have in his hands at the beginning of the story?",
+      "question": "Zašto je Pinocchio nosio četiri zlatnika kući?",
       "options": [
-        "Four gold coins given by Mangiafoco",
-        "A book and a loaf of bread",
-        "Some silver coins found on the road",
-        "A jacket for Geppetto"
+        "Da kupi novi kaput ocu Geppettu",
+        "Da plati večeru u gostionici",
+        "Da ih zakopa u vrtu",
+        "Da kupi igračke za sebe"
       ],
       "correctIndex": 0,
-      "explanationEnglish": "Pinocchio was carrying four gold coins given to him by Mangiafoco to bring home."
+      "explanationEnglish": "Pinocchio je žurio kući kako bi zlatnicima pomogao svom siromašnom ocu Geppettu i kupio mu novi kaput."
     },
     {
       "id": "q2",
-      "question": "Who did Pinocchio meet along the road?",
+      "question": "Što su Lisica i Mačak obećali Pinocchiju?",
       "options": [
-        "Two honest merchants",
-        "A lame Fox and a blind Cat",
-        "The Blue Fairy and a pigeon",
-        "Geppetto and the schoolmaster"
+        "Da će mu pokazati najkraći put kući",
+        "Da će se zlatnici umnožiti u Polju čuda",
+        "Da će mu dati novi kaput",
+        "Da će pronaći Mangiafoca"
       ],
       "correctIndex": 1,
-      "explanationEnglish": "He met a lame Fox and a blind Cat pretending to be honest travelers."
+      "explanationEnglish": "Varalice su mu obećale da će, zakopa li novčiće u Polju čuda, preko noći izrasti stablo puno zlata."
     },
     {
       "id": "q3",
-      "question": "What was the promise of the Field of Miracles?",
+      "question": "Tko je pokušao upozoriti Pinocchija na opasnost?",
       "options": [
-        "It would cure the Cat's blindness",
-        "It would turn wood into real flesh",
-        "It would grow a money tree overnight from planted coins",
-        "It would grant three secret wishes"
+        "Mangiafoco",
+        "Geppetto",
+        "Govoreći Cvrčak",
+        "Gostioničar"
       ],
       "correctIndex": 2,
-      "explanationEnglish": "The pair convinced Pinocchio that planting a gold coin would grow a money tree full of branches loaded with money."
+      "explanationEnglish": "Unutar njega javio se Govoreći Cvrčak koji ga je upozorio da ne vjeruje onima koji obećavaju laku zaradu."
     },
     {
       "id": "q4",
-      "question": "Who tried to warn Pinocchio against the two imposters?",
+      "question": "Što je Pinocchio na kraju odlučio učiniti?",
       "options": [
-        "The innkeeper of the Red Lobster",
-        "Mangiafoco",
-        "Geppetto",
-        "The Talking Cricket"
+        "Vratio se odmah ocu",
+        "Zanemario je savjet i pošao s Lisicom i Mačkom",
+        "Bacio je zlatnike u rijeku",
+        "Prijavio ih je policiji"
       ],
-      "correctIndex": 3,
-      "explanationEnglish": "The Talking Cricket appeared on the wall and warned Pinocchio not to listen to the fraudsters."
+      "correctIndex": 1,
+      "explanationEnglish": "Pinocchio je nažalost zanemario mudar savjet i krenuo s prevarantima prema gostionici Crveni rak."
     }
   ]
 }

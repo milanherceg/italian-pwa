@@ -4,8 +4,8 @@
     "moduleId": "A1.01",
     "cefrLevel": "A1",
     "orderIndex": 3,
-    "title": "Practice: Essere and Avere Mastery",
-    "objective": "Consolidate present indicative forms of essere and avere while successfully navigating informal tu and formal Lei registers in professional and social interactions.",
+    "title": "Vježba: Essere, avere i kontrast tu / Lei u praksi",
+    "objective": "Integrirati znanje glagola essere i avere te svladati razliku između neformalnog (tu) i formalnog (Lei) ophođenja uz svakodnevni rječnik.",
     "estimatedMinutes": 16,
     "grammarTags": [
       "essere",
@@ -16,55 +16,56 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Mastering Essere, Avere, and Social Register",
-    "conciseRule": "Use 'essere' for states of being, identity, and origins, and 'avere' for possession and age. Always select 'tu' for peers and friends, and 'Lei' for formal professional or stranger interactions.",
-    "patternFormula": "Subject Pronoun + Essere/Avere Conjugation + Complement",
+    "headline": "Sveobuhvatni podsjetnik: Essere, Avere i registri obraćanja",
+    "conciseRule": "Talijanski jezik razlikuje neformalno obraćanje s 'tu' (ti) i formalno s 'Lei' (Vi, pisano velikim slovom). Glagoli 'essere' (biti) i 'avere' (imati) nepravilni su i temelj su svake talijanske rečenice. Za razliku od hrvatskoga, osobne zamjenice se u talijanskom često ispuštaju jer nastavak glagola jasno pokazuje lice, osim kod 'Lei' gdje je zamjenica obavezna radi jasnoće.",
+    "patternFormula": "Osobna zamjenica/Subjekt + Conjugated essere/avere + Ostatak rečenice",
     "patternTable": [
       {
-        "cue": "io (essere)",
-        "form": "sono",
-        "example": "Io sono Marco."
+        "cue": "io (ja)",
+        "form": "sono / ho",
+        "example": "Io sono medico e ho fame."
       },
       {
-        "cue": "tu (avere)",
-        "form": "hai",
-        "example": "Tu hai vent'anni."
+        "cue": "tu (ti - neformalno)",
+        "form": "sei / hai",
+        "example": "Tu sei croato e hai vent'anni."
       },
       {
-        "cue": "Lei (essere)",
-        "form": "è",
-        "example": "Lei è il signor Rossi?"
+        "cue": "Lei (Vi - formalno)",
+        "form": "è / ha",
+        "example": "Lei è il signor Rossi? Ha il passaporto?"
       },
       {
-        "cue": "noi (avere)",
-        "form": "abbiamo",
-        "example": "Noi abbiamo un appuntamento."
+        "cue": "noi (mi)",
+        "form": "siamo / abbiamo",
+        "example": "Noi siamo a Roma e abbiamo tempo."
       },
       {
-        "cue": "loro (essere)",
-        "form": "sono",
-        "example": "Loro sono italiani."
+        "cue": "loro (oni/one)",
+        "form": "sono / hanno",
+        "example": "Loro sono simpatici e hanno un'auto."
       }
     ],
     "commonTraps": [
-      "Confusing age in Italian: Italians use 'avere' (to have years), not 'essere' (to be years old).",
-      "Mixing up 'tu' verb endings with 'Lei' verb endings in formal situations."
+      "Miješanje formalnog 'Lei' (koje gramatički ide u 3. lice jednine) s hrvatskim pluralom 'Vi'. U talijanskom se koristi treće lice jednine ženskog roda.",
+      "Korištenje glagola 'essere' umjesto 'avere' za izraze poput 'imati godina' (u talijanskom se kaže 'avere anni', npr. 'ho 30 anni').",
+      "Zaboravljanje velikog slova kod formalnog 'Lei' u pisanju, čime se gubi razlika od zamjenice 'lei' (ona)."
     ],
     "examples": [
       {
-        "italian": "Lei è la dottoressa Bianchi?",
-        "english": "Are you Dr. Bianchi?",
+        "italian": "Buongiorno, Lei è la dottoressa Bianchi?",
+        "english": "Good morning, are you (formal) Dr. Bianchi?",
         "highlight": "Lei è"
       },
       {
-        "italian": "Ho trent'anni e sono di Roma.",
-        "english": "I am thirty years old and I am from Rome.",
-        "highlight": "Ho"
+        "italian": "Io ho trent'anni e tu sei molto giovane.",
+        "english": "I am thirty years old and you are very young.",
+        "highlight": "ho"
       },
       {
-        "italian": "Tu hai una macchina nuova?",
-        "english": "Do you have a new car?",
-        "highlight": "hai"
+        "italian": "Siamo italiani e abbiamo una casa a Milano.",
+        "english": "We are Italians and we have a house in Milan.",
+        "highlight": "abbiamo"
       }
     ]
   },
@@ -74,154 +75,147 @@
       "italian": "anche",
       "english": "also, too",
       "partOfSpeech": "adverb",
-      "usageNote": "Placed right before the verb or noun it modifies.",
-      "exampleItalian": "Io sono di Milano e anche tu.",
-      "exampleEnglish": "I am from Milan and you are too."
-    },
-    {
-      "lemma": "molto",
-      "italian": "molto",
-      "english": "very, a lot",
-      "partOfSpeech": "adverb",
-      "usageNote": "Invariable when modifying adjectives or verbs.",
-      "exampleItalian": "Piacere, sono molto felice.",
-      "exampleEnglish": "Nice to meet you, I am very happy."
+      "usageNote": "Koristi se za potvrdu ili dodavanje informacija, obično dolazi neposredno prije ili poslije glagola.",
+      "exampleItalian": "Io sono di Zagabria e anche tu sei croato.",
+      "exampleEnglish": "I am from Zagreb and you are also Croatian."
     },
     {
       "lemma": "ma",
       "italian": "ma",
       "english": "but",
       "partOfSpeech": "conjunction",
-      "usageNote": "Used to introduce a contrasting clause.",
-      "exampleItalian": "Ho vent'anni, ma sono serio.",
-      "exampleEnglish": "I am twenty years old, but I am serious."
+      "usageNote": "Veznik za izražavanje suprotnosti, potpuno isto kao hrvatsko 'ali'.",
+      "exampleItalian": "Ho una macchina, ma non ho benzina.",
+      "exampleEnglish": "I have a car, but I don't have gas."
     },
     {
-      "lemma": "di",
-      "italian": "di",
-      "english": "of, from",
-      "partOfSpeech": "preposition",
-      "usageNote": "Used to indicate origin or possession.",
-      "exampleItalian": "Di dove sei?",
-      "exampleEnglish": "Where are you from?"
+      "lemma": "molto",
+      "italian": "molto",
+      "english": "very, a lot",
+      "partOfSpeech": "adverb",
+      "usageNote": "Pojačava pridjeve ili priloge, ne mijenja se kada stoji uz pridjev.",
+      "exampleItalian": "Il caffè è molto caldo.",
+      "exampleEnglish": "The coffee is very hot."
     },
     {
-      "lemma": "con",
-      "italian": "con",
-      "english": "with",
-      "partOfSpeech": "preposition",
-      "usageNote": "Combines with definite articles (e.g., con + il = col).",
-      "exampleItalian": "Lavoro con un collega.",
-      "exampleEnglish": "I work with a colleague."
+      "lemma": "signore",
+      "italian": "il signore",
+      "english": "mister, gentleman",
+      "partOfSpeech": "masculine noun",
+      "usageNote": "Ispred imena gubi završni samoglasnik (npr. il signor Rossi).",
+      "exampleItalian": "Il signore è in ufficio.",
+      "exampleEnglish": "The gentleman is in the office."
     },
     {
-      "lemma": "per",
-      "italian": "per",
-      "english": "for, in order to",
-      "partOfSpeech": "preposition",
-      "usageNote": "Indicates destination, duration, or purpose.",
-      "exampleItalian": "Questo biglietto è per Roma.",
-      "exampleEnglish": "This ticket is for Rome."
+      "lemma": "signora",
+      "italian": "la signora",
+      "english": "madam, mrs.",
+      "partOfSpeech": "feminine noun",
+      "usageNote": "Koristi se za ugodno obraćanje udanoj ili starijoj ženi.",
+      "exampleItalian": "Buongiorno, signora Bianchi.",
+      "exampleEnglish": "Good morning, Mrs. Bianchi."
+    },
+    {
+      "lemma": "prego",
+      "italian": "prego",
+      "english": "you're welcome, please",
+      "partOfSpeech": "interjection",
+      "usageNote": "Višenamjenska riječ: koristi se kao odgovor na 'grazie' ili kao uljudno 'izvolite'.",
+      "exampleItalian": "— Grazie! — Prego.",
+      "exampleEnglish": "— Thank you! — You're welcome."
     }
   ],
   "dialogue": {
-    "setting": "Two professionals meet briefly at a conference reception desk in Milan.",
+    "setting": "U uredu tvrtke u Milanu, novi zaposlenik se formalno predstavlja starijem kolegi.",
     "register": "formal",
     "lines": [
       {
-        "speaker": "Marco",
-        "italian": "Buongiorno, Lei è il nuovo direttore?",
-        "english": "Good morning, are you the new director?",
-        "note": "Uses formal 'Lei' and third-person verb 'è'.",
+        "speaker": "Direktor",
+        "italian": "Buongiorno, signore. Lei è il nuovo collega?",
+        "english": "Good morning, sir. Are you the new colleague?",
+        "note": "Formalno obraćanje s 'Lei è'.",
         "keyTokens": [
           {
-            "surface": "Lei",
-            "lemma": "Lei",
-            "partOfSpeech": "pronoun (formal 2nd person)",
-            "contextualMeaning": "you (formal)",
-            "grammarNote": "Capitalized to distinguish from 'lei' (she)."
-          },
-          {
-            "surface": "è",
+            "surface": "Lei è",
             "lemma": "essere",
-            "partOfSpeech": "verb (3rd sg. present)",
-            "contextualMeaning": "are",
-            "grammarNote": "Matches the formal 'Lei' pronoun."
+            "partOfSpeech": "pronoun + verb",
+            "contextualMeaning": "you are (formal)",
+            "grammarNote": "Formalna zamjenica 'Lei' zahtijeva treće lice jednine glagola essere."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Sì, buongiorno. Io sono Elena Rossi.",
-        "english": "Yes, good morning. I am Elena Rossi.",
-        "note": "Stating identity with 'essere'.",
+        "speaker": "Marko",
+        "italian": "Buongiorno. Sì, io sono Marko.",
+        "english": "Good morning. Yes, I am Marko.",
+        "note": "Osobna zamjenica 'io' dodaje se radi naglaska.",
         "keyTokens": [
           {
-            "surface": "sono",
+            "surface": "io sono",
             "lemma": "essere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "am",
-            "grammarNote": "First person singular of essere."
+            "partOfSpeech": "pronoun + verb",
+            "contextualMeaning": "I am",
+            "grammarNote": "Prvo lice jednine glagola essere."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Piacere. Io ho un appuntamento con Lei.",
-        "english": "Pleased to meet you. I have an appointment with you.",
-        "note": "Demonstrates 'avere' for having an appointment.",
-        "keyTokens": [
-          {
-            "surface": "ho",
-            "lemma": "avere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "have",
-            "grammarNote": "First person singular of avere (h is silent)."
-          }
-        ]
-      },
-      {
-        "speaker": "Elena",
-        "italian": "Ottimo. Lei ha tutti i documenti?",
-        "english": "Excellent. Do you have all the documents?",
-        "note": "Inquiring about possession with 'avere'.",
+        "speaker": "Direktor",
+        "italian": "Piacere. Quanti anni ha?",
+        "english": "Nice to meet you. How old are you?",
+        "note": "U talijanskom se za godine koristi glagol avere.",
         "keyTokens": [
           {
             "surface": "ha",
             "lemma": "avere",
             "partOfSpeech": "verb (3rd sg. present)",
-            "contextualMeaning": "have",
-            "grammarNote": "Formal second person singular verb form."
+            "contextualMeaning": "you have (formal)",
+            "grammarNote": "Treće lice jednine glagola avere za formalno 'Lei'."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Sì, ho tutto qui nella borsa.",
-        "english": "Yes, I have everything right here in the bag.",
-        "note": "Affirmative response.",
+        "speaker": "Marko",
+        "italian": "Ho trent'anni.",
+        "english": "I am thirty years old.",
+        "note": "Doslovno: 'Imam trideset godina'.",
         "keyTokens": [
           {
-            "surface": "tutto",
-            "lemma": "tutto",
-            "partOfSpeech": "pronoun",
-            "contextualMeaning": "everything",
-            "grammarNote": "Indefinite pronoun."
+            "surface": "Ho",
+            "lemma": "avere",
+            "partOfSpeech": "verb (1st sg. present)",
+            "contextualMeaning": "I have",
+            "grammarNote": "Prvo lice jednine glagola avere."
           }
         ]
       },
       {
-        "speaker": "Elena",
-        "italian": "Perfetto, entriamo subito.",
-        "english": "Perfect, let's go in immediately.",
-        "note": "Moving to action.",
+        "speaker": "Direktor",
+        "italian": "Molto bene. Ha anche la patente?",
+        "english": "Very well. Do you also have a driver's license?",
+        "note": "Upotreba priloga 'anche'.",
         "keyTokens": [
           {
-            "surface": "subito",
-            "lemma": "subito",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "immediately",
-            "grammarNote": "Common time adverb."
+            "surface": "Ha",
+            "lemma": "avere",
+            "partOfSpeech": "verb (3rd sg. present)",
+            "contextualMeaning": "you have (formal)",
+            "grammarNote": "Pitanje upućeno sugovorniku u formalnom registru."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Sì, ce l'ho. Prego, ecco i miei documenti.",
+        "english": "Yes, I do. Here, my documents.",
+        "note": "Završni izraz uljudnosti.",
+        "keyTokens": [
+          {
+            "surface": "Prego",
+            "lemma": "prego",
+            "partOfSpeech": "interjection",
+            "contextualMeaning": "here you go / you're welcome",
+            "grammarNote": "Koristi se pri predaji nečega uz 'izvolite'."
           }
         ]
       }
@@ -230,68 +224,68 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Scusi, Lei ___ il signor Bianchi?",
-      "answer": "è",
+      "sentenceWithBlank": "Buongiorno, signore, ___ è il signor Rossi?",
+      "answer": "Lei",
       "distractors": [
-        "hai",
-        "sono",
-        "abbiamo"
+        "tu",
+        "lui",
+        "voi"
       ],
-      "englishTranslation": "Excuse me, are you Mr. Bianchi?",
-      "grammarTag": "essere",
-      "explanationEnglish": "The formal pronoun 'Lei' requires the third-person singular form 'è' of the verb essere."
+      "englishTranslation": "Good morning, sir, are you Mr. Rossi?",
+      "grammarTag": "tu_vs_lei",
+      "explanationEnglish": "Uz obraćanje 'signore' u formalnom kontekstu koristi se zamjenica 'Lei'."
     },
     {
       "id": "cloze-2",
-      "sentenceWithBlank": "Io ___ venticinque anni.",
+      "sentenceWithBlank": "Io ___ trentacinque anni.",
       "answer": "ho",
       "distractors": [
         "sono",
         "hai",
-        "ha"
+        "è"
       ],
-      "englishTranslation": "I am twenty-five years old.",
+      "englishTranslation": "I am thirty-five years old.",
       "grammarTag": "avere",
-      "explanationEnglish": "In Italian, expressing age requires the verb 'avere' (ho), not 'essere'."
+      "explanationEnglish": "Za iskazivanje godina u talijanskom obavezno koristimo glagol avere ('ho')."
     },
     {
       "id": "cloze-3",
-      "sentenceWithBlank": "Tu di dove ___?",
-      "answer": "sei",
+      "sentenceWithBlank": "Maria e Anna ___ molto simpatiche.",
+      "answer": "sono",
       "distractors": [
-        "è",
-        "siete",
-        "ho"
+        "hanno",
+        "siamo",
+        "è"
       ],
-      "englishTranslation": "Where are you from?",
+      "englishTranslation": "Maria and Anna are very nice.",
       "grammarTag": "essere",
-      "explanationEnglish": "The informal pronoun 'tu' takes the second-person singular form 'sei' of essere."
+      "explanationEnglish": "Subjekt u množini (Maria e Anna) traži oblik glagola essere u 3. licu množine ('sono')."
     },
     {
       "id": "cloze-4",
-      "sentenceWithBlank": "Noi ___ una macchina nuova.",
+      "sentenceWithBlank": "Tu ___ una bellissima macchina!",
+      "answer": "hai",
+      "distractors": [
+        "sei",
+        "ho",
+        "avete"
+      ],
+      "englishTranslation": "You have a very beautiful car!",
+      "grammarTag": "avere",
+      "explanationEnglish": "Uz zamjenicu 'tu' glagol avere glasi 'hai'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Noi non ___ tempo oggi.",
       "answer": "abbiamo",
       "distractors": [
         "siamo",
         "avete",
         "hanno"
       ],
-      "englishTranslation": "We have a new car.",
+      "englishTranslation": "We don't have time today.",
       "grammarTag": "avere",
-      "explanationEnglish": "The subject 'noi' pairs with the first-person plural form 'abbiamo' of avere."
-    },
-    {
-      "id": "cloze-5",
-      "sentenceWithBlank": "Marco e Giulia ___ molto simpatici.",
-      "answer": "sono",
-      "distractors": [
-        "hanno",
-        "siamo",
-        "avete"
-      ],
-      "englishTranslation": "Marco and Giulia are very nice.",
-      "grammarTag": "essere",
-      "explanationEnglish": "Plural subject 'Marco e Giulia' requires the third-person plural 'sono' of essere."
+      "explanationEnglish": "Uz zamjenicu 'noi' (mi) odgovarajući oblik glagola avere je 'abbiamo'."
     }
   ],
   "verbDrills": [
@@ -300,113 +294,128 @@
       "infinitive": "essere",
       "tense": "presente indicativo",
       "person": "io",
-      "contextSentenceWithBlank": "Io ___ un ingegnere.",
+      "contextSentenceWithBlank": "Io ___ di Spalato.",
       "conjugatedAnswer": "sono",
       "distractors": [
         "sei",
         "è",
         "siamo"
       ],
-      "englishTranslation": "I am an engineer.",
-      "explanationEnglish": "First person singular of essere is 'sono'."
+      "englishTranslation": "I am from Split.",
+      "explanationEnglish": "Prvo lice jednine glagola essere jest 'sono'."
     },
     {
       "id": "verb-2",
       "infinitive": "avere",
       "tense": "presente indicativo",
       "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ una domanda?",
+      "contextSentenceWithBlank": "Tu ___ un cane o un gatto?",
       "conjugatedAnswer": "hai",
       "distractors": [
         "ho",
         "ha",
         "avete"
       ],
-      "englishTranslation": "Do you have a question?",
-      "explanationEnglish": "Second person singular informal of avere is 'hai'."
+      "englishTranslation": "Do you have a dog or a cat?",
+      "explanationEnglish": "Drugo lice jednine glagola avere jest 'hai'."
     },
     {
       "id": "verb-3",
       "infinitive": "essere",
       "tense": "presente indicativo",
       "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Signora, Lei ___ molto gentile.",
+      "contextSentenceWithBlank": "Signora, di dove ___?",
       "conjugatedAnswer": "è",
       "distractors": [
         "sei",
         "sono",
         "siamo"
       ],
-      "englishTranslation": "Ma'am, you are very kind.",
-      "explanationEnglish": "Formal 'Lei' takes the third-person singular form 'è'."
+      "englishTranslation": "Madam, where are you from?",
+      "explanationEnglish": "Formalno 'Lei' koristi 3. lice jednine glagola essere ('è')."
     },
     {
       "id": "verb-4",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "Loro ___ un appartamento a Roma.",
-      "conjugatedAnswer": "hanno",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una lezione di italiano.",
+      "conjugatedAnswer": "abbiamo",
       "distractors": [
-        "sono",
-        "abbiamo",
-        "avete"
+        "siamo",
+        "avete",
+        "hanno"
       ],
-      "englishTranslation": "They have an apartment in Rome.",
-      "explanationEnglish": "Third person plural of avere is 'hanno'."
+      "englishTranslation": "We have an Italian lesson.",
+      "explanationEnglish": "Prvo lice množine glagola avere jest 'abbiamo'."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ studenti universitari.",
+      "conjugatedAnswer": "sono",
+      "distractors": [
+        "hanno",
+        "siamo",
+        "è"
+      ],
+      "englishTranslation": "They are university students.",
+      "explanationEnglish": "Treće lice množine glagola essere jest 'sono'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Excuse me, are you Mr. Verdi? (formal)",
+      "englishCue": "Ja imam dvadeset godina i iz Zagreba sam.",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Scusi, Lei è il signor Verdi?",
+      "targetItalian": "Io ho vent'anni e sono di Zagabria.",
       "acceptableVariants": [
-        "Mi scusi, Lei è il signor Verdi?"
+        "Ho vent'anni e sono di Zagabria."
       ],
-      "keyGrammarPoint": "Use formal 'Lei' with 'è' and 'Scusi'."
+      "keyGrammarPoint": "Kombinacija glagola avere (godine) i essere (podrijetlo)."
     },
     {
       "id": "recall-2",
-      "englishCue": "I am thirty years old and I am from Florence.",
+      "englishCue": "Oprostite, jeste li Vi gospodin Rossi?",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Ho trent'anni e sono di Firenze.",
+      "targetItalian": "Scusi, Lei è il signor Rossi?",
       "acceptableVariants": [
-        "Io ho trent'anni e sono di Firenze."
+        "Mi scusi, Lei è il signor Rossi?"
       ],
-      "keyGrammarPoint": "Combine avere for age ('ho') and essere for origin ('sono')."
+      "keyGrammarPoint": "Formalno pitanje s 'Lei è'."
     },
     {
       "id": "recall-3",
-      "englishCue": "Do you (informal) have a pen?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Hai una penna?",
+      "englishCue": "Mi nemamo vremena, ali vi imate.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Noi non abbiamo tempo, ma voi avete.",
       "acceptableVariants": [
-        "Tu hai una penna?"
+        "Non abbiamo tempo, ma voi avete tempo."
       ],
-      "keyGrammarPoint": "Use informal 'tu' with 'hai'."
+      "keyGrammarPoint": "Korištenje veznika 'ma' i oblika glagola avere za noi i voi."
     },
     {
       "id": "recall-4",
-      "englishCue": "We are Italian and we have time.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Siamo italiani e abbiamo tempo.",
+      "englishCue": "Ti si jako simpatična!",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Tu sei molto simpatica!",
       "acceptableVariants": [
-        "Noi siamo italiani e abbiamo tempo."
+        "Sei molto simpatica!"
       ],
-      "keyGrammarPoint": "First-person plural forms: 'siamo' (essere) and 'abbiamo' (avere)."
+      "keyGrammarPoint": "Neformalno obrađivanje u ženskom rodu (tu sei + prilog molto + pridjev)."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are meeting a new professional contact at a business dinner in Milan. Write a short introduction (3 to 5 sentences) stating your name, your age, where you are from, and asking your partner a polite question using the formal register.",
+    "prompt": "Napišite kratko predstavljanje (3-4 rečenice) u kojem ćete reći tko ste, odakle ste, koliko imate godina i imate li brata ili sestru. Koristite glagole essere i avere.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "essere for identity and origin",
-      "avere for age",
-      "formal Lei register"
+      "essere za nacionalnost/podrijetlo",
+      "avere za godine i članove obitelji",
+      "točna upotreba osobnih zamjenica"
     ],
-    "modelResponseItalian": "Buongiorno, signore. Io sono Marco e ho trent'anni. Sono di Roma, ma adesso abito a Milano. E Lei, di dov'è?",
-    "modelResponseEnglish": "Good morning, sir. I am Marco and I am thirty years old. I am from Rome, but now I live in Milan. And you, where are you from?"
+    "modelResponseItalian": "Buongiorno! Io sono Ana e sono di Rijeka. Ho ventotto anni e ho un fratello. Anche lui è studente.",
+    "modelResponseEnglish": "Good morning! I am Ana and I am from Rijeka. I am twenty-eight years old and I have a brother. He is also a student."
   }
 }

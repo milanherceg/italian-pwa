@@ -7,7 +7,7 @@ import { Card } from "@/components/ui/card";
 import { loadServerProgressionContext } from "@/lib/progression-server";
 
 export const metadata: Metadata = {
-  title: "Settings",
+  title: "Postavke",
 };
 
 async function SettingsDynamicEntry() {
@@ -21,9 +21,9 @@ export default function SettingsPage() {
     <>
       <PageHeader
         i18nKey="settings"
-        eyebrow="Preferences"
-        title="Settings"
-        description="Customize your daily goals, FSRS retention target, Italian voices, and reading typography."
+        eyebrow="Postavke"
+        title="Postavke"
+        description="Prilagodi dnevne ciljeve, ciljano pamćenje FSRS-a, talijanske glasove i izgled čitača."
       />
 
       <Suspense

@@ -87,27 +87,27 @@ export function StepRecall({
       <div className="flex items-center justify-between gap-2">
         <div>
           <span className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
-            Step 4 · Active Recall
+            Korak 4 · Aktivno prisjećanje
           </span>
           <h1 className="mt-1 text-xl font-semibold tracking-tight text-foreground">
-            Prompt {currentIndex + 1} of {drills.length}
+            Zadatak {currentIndex + 1} od {drills.length}
           </h1>
         </div>
-        <Badge variant="secondary">Speak Aloud</Badge>
+        <Badge variant="secondary">Izgovori naglas</Badge>
       </div>
 
       {/* English Cue Card */}
       <Card>
         <CardHeader>
           <span className="text-xs font-medium text-muted-foreground">
-            Express in Italian:
+            Izrazi na talijanskom:
           </span>
           <CardTitle className="text-lg leading-snug">
-            “{current.englishCue}”
+            „{current.englishCue}”
           </CardTitle>
           {current.keyGrammarPoint && (
             <CardDescription className="text-xs">
-              Focus: {current.keyGrammarPoint}
+              Fokus: {current.keyGrammarPoint}
             </CardDescription>
           )}
         </CardHeader>
@@ -117,7 +117,7 @@ export function StepRecall({
             <div className="flex flex-col gap-3 rounded-xl border border-border/80 bg-secondary/50 p-4">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-medium text-foreground">
-                  Say it out loud before reveal...
+                  Izgovori naglas prije prikaza…
                 </span>
                 <span className="font-mono text-sm font-semibold text-primary">
                   {secondsLeft}s
@@ -125,7 +125,7 @@ export function StepRecall({
               </div>
               <Progress
                 value={elapsedPercent}
-                label="Spoken recall pause countdown"
+                label="Odbrojavanje za izgovor"
               />
               <Button
                 variant="outline"
@@ -134,7 +134,7 @@ export function StepRecall({
                 className="w-full"
               >
                 <Eye aria-hidden="true" />
-                <span>Reveal Answer Now</span>
+                <span>Prikaži odgovor</span>
               </Button>
             </div>
           ) : (
@@ -142,7 +142,7 @@ export function StepRecall({
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0 flex-1">
                   <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
-                    Target Italian
+                    Ciljni talijanski
                   </span>
                   <p
                     lang="it"
@@ -157,7 +157,7 @@ export function StepRecall({
               {current.acceptableVariants.length > 0 && (
                 <div className="border-t border-primary/15 pt-2.5 text-xs text-muted-foreground">
                   <span className="font-medium text-foreground/85">
-                    Also natural:
+                    Također prirodno:
                   </span>{" "}
                   <span lang="it">
                     {current.acceptableVariants.join(" · ")}
@@ -179,7 +179,7 @@ export function StepRecall({
             className="w-full"
           >
             <RotateCcw aria-hidden="true" />
-            <span>Missed it</span>
+            <span>Nisam znao/la</span>
           </Button>
           <Button
             variant="default"
@@ -188,7 +188,7 @@ export function StepRecall({
             className="w-full"
           >
             <Check aria-hidden="true" />
-            <span>Nailed it</span>
+            <span>Znao/la sam</span>
           </Button>
         </div>
       )}

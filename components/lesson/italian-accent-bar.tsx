@@ -44,7 +44,7 @@ export function ItalianAccentBar({
   return (
     <div
       role="group"
-      aria-label="Italian accented characters"
+      aria-label="Talijanska slova s naglascima"
       className={cn("grid grid-cols-6 gap-1.5", className)}
     >
       {ITALIAN_ACCENTS.map((char) => (
@@ -57,7 +57,7 @@ export function ItalianAccentBar({
             e.preventDefault();
           }}
           onClick={() => handleInsert(char)}
-          aria-label={`Insert ${char}`}
+          aria-label={`Umetni ${char}`}
           className="inline-flex min-h-11 items-center justify-center rounded-lg border border-border bg-secondary/75 font-mono text-base font-medium text-foreground transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-45"
         >
           {char}

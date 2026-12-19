@@ -4,8 +4,8 @@
     "moduleId": "A1.01",
     "cefrLevel": "A1",
     "orderIndex": 2,
-    "title": "Vocabulary: Professional Introductions & Nationalities",
-    "objective": "Learn essential vocabulary for stating name, profession, and nationality while navigating the informal tu and formal Lei registers.",
+    "title": "Rječnik: Nacionalnosti, zanimanja i osobni podaci",
+    "objective": "Usvojiti osnovni vokabular za predstavljanje, izražavanje nacionalnosti i zanimanja te primijeniti pravila uljudnog oslovljavanja (tu vs. Lei).",
     "estimatedMinutes": 14,
     "grammarTags": [
       "essere",
@@ -16,50 +16,51 @@
     "register": "neutral"
   },
   "grammarNote": {
-    "headline": "Navigating Register: Informal tu vs. Formal Lei",
-    "conciseRule": "In Italian, choosing between the informal 'tu' and formal 'Lei' is crucial for adult communication. Use 'tu' with friends, peers, and children, and 'Lei' (capitalized in writing, conjugated in the third-person feminine) with strangers, professionals, and superiors.",
-    "patternFormula": "Subject Pronoun + Verb (essere/avere) + Noun / Adjective of Nationality / Profession",
+    "headline": "Izražavanje osobnih podataka i registar (tu vs. Lei)",
+    "conciseRule": "U talijanskom jeziku, kao i u hrvatskom, postoji razlika između neformalnog oslovljavanja s 'tu' (ti) i formalnog s 'Lei' (Vi). Za razliku od hrvatskog, zamjenica 'Lei' piše se velikim slovom i zahtijeva treće lice jednine glagola. Pri izražavanju nacionalnosti i zanimanja, talijanski pridjevi i imenice slažu se u rodu i broju s osobom koja govori.",
+    "patternFormula": "Osobna zamjenica + glagol (essere/avere) + nacionalnost / zanimanje",
     "patternTable": [
       {
-        "cue": "Informal Peer (tu)",
-        "form": "tu sei / tu hai",
-        "example": "Tu sei di Roma?"
+        "cue": "Neformalno (ti)",
+        "form": "tu (ti) + 2. lice jednine",
+        "example": "Tu di dove sei?"
       },
       {
-        "cue": "Formal Superior (Lei)",
-        "form": "Lei è / Lei ha",
-        "example": "Lei è di Roma, dottore?"
+        "cue": "Formalno (Vi)",
+        "form": "Lei (Vi) + 3. lice jednine",
+        "example": "Lei di dov'è?"
       },
       {
-        "cue": "Nationalities (Male)",
-        "form": "-o / -ista",
-        "example": "Sono italiano / turista."
+        "cue": "Muški rod (nacionalnost)",
+        "form": "Završetak na -o",
+        "example": "Sono croato."
       },
       {
-        "cue": "Nationalities (Female)",
-        "form": "-a / -ista",
-        "example": "Sono italiana / turista."
+        "cue": "Ženski rod (nacionalnost)",
+        "form": "Završetak na -a",
+        "example": "Sono croata."
       }
     ],
     "commonTraps": [
-      "Forgetting to capitalize 'Lei' when writing formally, which changes it to the third-person pronoun 'she'.",
-      "Translating English profession articles directly (e.g., saying 'sono un medico' vs 'sono medico'—both are used, but dropping the indefinite article with professions after essere is very common in Italian)."
+      "Korištenje malog slova 'lei' umjesto 'Lei' kada se obraćate nekome u formalnom kontekstu.",
+      "Zaboravljanje promjene roda kod nacionalnosti (npr. žena kaže 'sono croato' umjesto 'sono croata').",
+      "Doslovno prevođenje glagola 'imati' za godine; u talijanskom se koristi 'avere' (Ho 30 anni), a ne 'essere'."
     ],
     "examples": [
       {
-        "italian": "Buongiorno, Lei è il signor Rossi?",
-        "english": "Good morning, are you Mr. Rossi?",
-        "highlight": "Lei è"
+        "italian": "Piacere, io sono Marco e sono ingegnere.",
+        "english": "Drago mi je, ja sam Marco i ja sam inženjer.",
+        "highlight": "sono ingegnere"
       },
       {
-        "italian": "Ciao Marco, sei di Milano?",
-        "english": "Hi Marco, are you from Milan?",
-        "highlight": "sei"
+        "italian": "Di dov'è Lei, signora Rossi?",
+        "english": "Odakle ste Vi, gospođo Rossi?",
+        "highlight": "Di dov'è Lei"
       },
       {
-        "italian": "Piacere, ho trent'anni.",
-        "english": "Nice to meet you, I am thirty years old.",
-        "highlight": "ho"
+        "italian": "Ho trent'anni e abito a Roma.",
+        "english": "Imam trideset godina i živim u Rimu.",
+        "highlight": "Ho trent'anni"
       }
     ]
   },
@@ -67,202 +68,195 @@
     {
       "lemma": "piacere",
       "italian": "piacere",
-      "english": "nice to meet you / pleasure",
-      "partOfSpeech": "interjection / masculine noun",
-      "usageNote": "Used alone as a standard greeting when meeting someone new.",
-      "exampleItalian": "Piacere, mi chiamo Elena.",
-      "exampleEnglish": "Nice to meet you, my name is Elena."
+      "english": "drago mi je",
+      "partOfSpeech": "uzvik / imenica",
+      "usageNote": "Koristi se pri upoznavanju kao skraćenica od 'Molto piacere'.",
+      "exampleItalian": "Piacere, sono Anna.",
+      "exampleEnglish": "Drago mi je, ja sam Anna."
     },
     {
-      "lemma": "essere",
-      "italian": "essere",
-      "english": "to be",
-      "partOfSpeech": "verb",
-      "usageNote": "Essential auxiliary and stative verb used for origins, traits, and professions.",
-      "exampleItalian": "Io sono ingegnere.",
-      "exampleEnglish": "I am an engineer."
+      "lemma": "croato",
+      "italian": "croato / croata",
+      "english": "hrvatski / hrvatska (državljanin)",
+      "partOfSpeech": "pridjev / imenica",
+      "usageNote": "Mijenja se ovisno o rodu: croato za muškarce, croata za žene.",
+      "exampleItalian": "Lui è croato, lei è croata.",
+      "exampleEnglish": "On je Hrvat, ona je Hrvatica."
     },
     {
-      "lemma": "avere",
-      "italian": "avere",
-      "english": "to have",
-      "partOfSpeech": "verb",
-      "usageNote": "Used to state age (e.g., ho vent'anni) and possess items.",
+      "lemma": "ingegnere",
+      "italian": "l'ingegnere",
+      "english": "inženjer / inženjerka",
+      "partOfSpeech": "imenica",
+      "usageNote": "U talijanskom se ispred zanimanja često ne stavlja neodređeni član (un/una) kada glagol 'essere' stoji ispred.",
+      "exampleItalian": "Sono ingegnere.",
+      "exampleEnglish": "Ja sam inženjer."
+    },
+    {
+      "lemma": "studente",
+      "italian": "lo studente / la studentessa",
+      "english": "student / studentica",
+      "partOfSpeech": "imenica",
+      "usageNote": "Pazite na muški član 'lo' jer riječ počinje na s+suglasnik.",
+      "exampleItalian": "Marco è uno studente universitario.",
+      "exampleEnglish": "Marco je sveučilišni student."
+    },
+    {
+      "lemma": "medico",
+      "italian": "il medico",
+      "english": "liječnik / liječnica",
+      "partOfSpeech": "imenica",
+      "usageNote": "Oblik za ženski rod u svakodnevnom govoru često ostaje 'il medico' ili 'la medico'.",
+      "exampleItalian": "Mia madre è medico.",
+      "exampleEnglish": "Moja majka je liječnica."
+    },
+    {
+      "lemma": "anni",
+      "italian": "gli anni",
+      "english": "godine (starosti)",
+      "partOfSpeech": "imenica (množina)",
+      "usageNote": "Uvijek se koristi s glagolom 'avere' (Imati godine).",
       "exampleItalian": "Quanti anni hai?",
-      "exampleEnglish": "How old are you?"
+      "exampleEnglish": "Koliko imaš godina?"
     },
     {
-      "lemma": "straniero",
-      "italian": "straniero",
-      "english": "foreign / foreigner",
-      "partOfSpeech": "adjective / masculine noun",
-      "usageNote": "Agrees in gender and number: straniera (f.sg.), stranieri (m.pl.).",
-      "exampleItalian": "Lui è uno studente straniero.",
-      "exampleEnglish": "He is a foreign student."
+      "lemma": "sposato",
+      "italian": "sposato / sposata",
+      "english": "oženjen / udana",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje bračni status, slaže se u rodu i broju s subjektom.",
+      "exampleItalian": "Sono sposato con Giulia.",
+      "exampleEnglish": "Oženjen sam Giulijom."
     },
     {
-      "lemma": "collega",
-      "italian": "il collega",
-      "english": "colleague",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Feminine form is 'la collega' in the singular.",
-      "exampleItalian": "Lei è una mia collega.",
-      "exampleEnglish": "She is a colleague of mine."
-    },
-    {
-      "lemma": "impiegato",
-      "italian": "l'impiegato",
-      "english": "office worker / employee",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Feminine form is 'l'impiegata'.",
-      "exampleItalian": "Marco è un impiegato bravo.",
-      "exampleEnglish": "Marco is a skilled office worker."
-    },
-    {
-      "lemma": "signore",
-      "italian": "il signore",
-      "english": "sir / Mr. / gentleman",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Truncates to 'signor' before a proper last name (e.g., signor Rossi).",
-      "exampleItalian": "Buongiorno, signor Bianchi.",
-      "exampleEnglish": "Good morning, Mr. Bianchi."
-    },
-    {
-      "lemma": "avvocato",
-      "italian": "l'avvocato",
-      "english": "lawyer",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Can refer to both male and female practitioners in formal legal settings, though 'avvocata' is increasingly used.",
-      "exampleItalian": "L'avvocato Rossi è in ufficio.",
-      "exampleEnglish": "Lawyer Rossi is in the office."
+      "lemma": "lingua",
+      "italian": "la lingua",
+      "english": "jezik",
+      "partOfSpeech": "imenica",
+      "usageNote": "Označava govorni jezik ili anatomski organ.",
+      "exampleItalian": "Parlo tre lingue.",
+      "exampleEnglish": "Govorim tri jezika."
     }
   ],
   "dialogue": {
-    "setting": "At a corporate conference check-in desk, two professionals meet formally before switching to a more relaxed tone.",
+    "setting": "U uredu za međunarodne odnose, kolega i nova suradnica razmjenjuju osnovne osobne podatke.",
     "register": "formal",
     "lines": [
       {
-        "speaker": "Direttore",
-        "italian": "Buongiorno, Lei è il nuovo collega straniero?",
-        "english": "Good morning, are you the new foreign colleague?",
-        "note": "The director uses the formal 'Lei' and polite profession terminology.",
-        "keyTokens": [
-          {
-            "surface": "Lei",
-            "lemma": "Lei",
-            "partOfSpeech": "pronoun (formal 3rd sg.)",
-            "contextualMeaning": "you (formal)",
-            "grammarNote": "Capitalized formal subject pronoun."
-          },
-          {
-            "surface": "collega",
-            "lemma": "collega",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "colleague",
-            "grammarNote": "Refers to a professional coworker."
-          }
-        ]
-      },
-      {
         "speaker": "Marco",
-        "italian": "Buongiorno! Sì, sono io, sono impiegato qui.",
-        "english": "Good morning! Yes, that's me, I am an employee here.",
-        "note": "Marco responds using 'sono' (essere).",
-        "keyTokens": [
-          {
-            "surface": "sono",
-            "lemma": "essere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I am",
-            "grammarNote": "First-person singular of essere."
-          },
-          {
-            "surface": "impiegato",
-            "lemma": "impiegato",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "employee",
-            "grammarNote": "Standard term for an office worker."
-          }
-        ]
-      },
-      {
-        "speaker": "Direttore",
-        "italian": "Piacere, mi chiamo Giovanni Verdi. Lei quanti anni ha?",
-        "english": "Pleased to meet you, my name is Giovanni Verdi. How old are you?",
-        "note": "Age is expressed with 'avere' in Italian, not 'essere'.",
+        "italian": "Buongiorno! Piacere, io sono Marco.",
+        "english": "Dobar dan! Drago mi je, ja sam Marco.",
+        "note": "Standardni formalni i neutralni pozdrav.",
         "keyTokens": [
           {
             "surface": "Piacere",
             "lemma": "piacere",
-            "partOfSpeech": "interjection",
-            "contextualMeaning": "pleased to meet you",
-            "grammarNote": "Standard greeting formula."
+            "partOfSpeech": "uzvik",
+            "contextualMeaning": "drago mi je",
+            "grammarNote": "Skraćeni oblik izraza zadovoljstva pri upoznavanju."
           },
           {
-            "surface": "ha",
-            "lemma": "avere",
-            "partOfSpeech": "verb (3rd sg. formal present)",
-            "contextualMeaning": "you have",
-            "grammarNote": "Third-person singular form used with 'Lei'."
+            "surface": "sono",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (1. l. jd.)",
+            "contextualMeaning": "sam",
+            "grammarNote": "Prezent glagola essere za prvo lice jednine."
           }
         ]
       },
       {
-        "speaker": "Marco",
-        "italian": "Ho trentacinque anni, signore.",
-        "english": "I am thirty-five years old, sir.",
-        "note": "Use of 'avere' followed by the number and 'anni'.",
+        "speaker": "Ana",
+        "italian": "Buongiorno, signore. Io sono Ana, molto piacere.",
+        "english": "Dobar dan, gospodine. Ja sam Ana, vrlo mi je drago.",
+        "note": "Korištenje izraza 'signore' pokazuje formalni registar.",
         "keyTokens": [
-          {
-            "surface": "Ho",
-            "lemma": "avere",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I have",
-            "grammarNote": "First-person singular of avere."
-          },
           {
             "surface": "signore",
             "lemma": "signore",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "sir",
-            "grammarNote": "Respectful address for an adult male."
-          }
-        ]
-      },
-      {
-        "speaker": "Direttore",
-        "italian": "Bene! Adesso possiamo darci del tu. Sei pronto?",
-        "english": "Great! Now we can use 'tu' with each other. Are you ready?",
-        "note": "Darci del tu means switching to the informal register.",
-        "keyTokens": [
-          {
-            "surface": "darci del tu",
-            "lemma": "dare del tu",
-            "partOfSpeech": "idiomatic verb phrase",
-            "contextualMeaning": "to address each other informally",
-            "grammarNote": "Common cultural milestone in Italian workplaces."
-          },
-          {
-            "surface": "Sei",
-            "lemma": "essere",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you are",
-            "grammarNote": "Informal second-person singular of essere."
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "gospodin",
+            "grammarNote": "Gubi završni -e ispred vlastitog imena (signor Rossi)."
           }
         ]
       },
       {
         "speaker": "Marco",
-        "italian": "Certamente, sono prontissimo!",
-        "english": "Certainly, I am very ready!",
-        "note": "Use of the elative suffix -issimo for emphasis.",
+        "italian": "Di dov'è Lei, signora Ana?",
+        "english": "Odakle ste Vi, gospođo Ana?",
+        "note": "Korištenje zamjenice 'Lei' i trećeg lica jednine (è) označava formalnost.",
         "keyTokens": [
           {
-            "surface": "prontissimo",
-            "lemma": "pronto",
-            "partOfSpeech": "adjective (superlative)",
-            "contextualMeaning": "very ready",
-            "grammarNote": "Absolute superlative formed with -issimo."
+            "surface": "Lei",
+            "lemma": "Lei",
+            "partOfSpeech": "osobna zamjenica",
+            "contextualMeaning": "Vi (formalno)",
+            "grammarNote": "Uvijek se piše velikim slovom u obraćanju jednoj osobi."
+          },
+          {
+            "surface": "dov'è",
+            "lemma": "dove essere",
+            "partOfSpeech": "skup glagola i priloga",
+            "contextualMeaning": "gdje je",
+            "grammarNote": "Elizija riječi dove i glagola è."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Io sono croata, di Zagabria. E Lei?",
+        "english": "Ja sam Hrvatica, iz Zagreba. A Vi?",
+        "note": "Pridjev 'croata' usklađen je sa ženskim rodom.",
+        "keyTokens": [
+          {
+            "surface": "croata",
+            "lemma": "croato",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "hrvatska / Hrvatica",
+            "grammarNote": "Ženski rod nacionalnosti završava na -a."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Io sono italiano, di Roma. Che lavoro fa?",
+        "english": "Ja sam Talijan, iz Rima. Što radite?",
+        "note": "Pitanje o zanimanju upućeno u formalnom obliku (fa od fare).",
+        "keyTokens": [
+          {
+            "surface": "lavoro",
+            "lemma": "lavoro",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "posao",
+            "grammarNote": "Muški rod, množina je lavori."
+          },
+          {
+            "surface": "fa",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (3. l. jd.)",
+            "contextualMeaning": "čini / radi",
+            "grammarNote": "Koristi se u pitanjima o zanimanju."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Sono ingegnere. E ho trent'anni.",
+        "english": "Inženjerka sam. I imam trideset godina.",
+        "note": "Ispred zanimanja ingegnere nema člana.",
+        "keyTokens": [
+          {
+            "surface": "ingegnere",
+            "lemma": "ingegnere",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "inženjerka",
+            "grammarNote": "Neutralan oblik za zanimanje u ovom kontekstu."
+          },
+          {
+            "surface": "ho",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (1. l. jd.)",
+            "contextualMeaning": "imam",
+            "grammarNote": "Prezent glagola avere za izražavanje godina."
           }
         ]
       }
@@ -271,55 +265,55 @@
   "clozeDrills": [
     {
       "id": "cloze-1",
-      "sentenceWithBlank": "Buongiorno, signor Bianchi, Lei ___ il nuovo avvocato?",
+      "sentenceWithBlank": "Piacere, io ___ Marco.",
+      "answer": "sono",
+      "distractors": [
+        "sei",
+        "è",
+        "ho"
+      ],
+      "englishTranslation": "Drago mi je, ja sam Marco.",
+      "grammarTag": "essere",
+      "explanationEnglish": "Za prvo lice jednine (io) glagola essere koristi se oblik 'sono'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Signora Rossi, di dov'___ Lei?",
       "answer": "è",
+      "distractors": [
+        "sei",
+        "sono",
+        "avete"
+      ],
+      "englishTranslation": "Gospođo Rossi, odakle ste Vi?",
+      "grammarTag": "tu_vs_lei",
+      "explanationEnglish": "Formalno obraćanje 'Lei' zahtijeva treće lice jednine glagola essere, odnosno 'è'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Io sono croat___.",
+      "answer": "a",
+      "distractors": [
+        "o",
+        "i",
+        "e"
+      ],
+      "englishTranslation": "Ja sam Hrvatica.",
+      "grammarTag": "subject_pronouns",
+      "explanationEnglish": "Budući da se radi o ženskoj osobi (implicitno iz konteksta), nacionalnost završava na -a."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Quanti anni ___?",
+      "answer": "hai",
       "distractors": [
         "sei",
         "ho",
         "ha"
       ],
-      "englishTranslation": "Good morning, Mr. Bianchi, are you the new lawyer?",
-      "grammarTag": "essere",
-      "explanationEnglish": "The formal pronoun 'Lei' requires the third-person singular form 'è'."
-    },
-    {
-      "id": "cloze-2",
-      "sentenceWithBlank": "Piacere, io sono un impiegato ___, vengo dalla Francia.",
-      "answer": "straniero",
-      "distractors": [
-        "italiano",
-        "romano",
-        "giovane"
-      ],
-      "englishTranslation": "Nice to meet you, I am a foreign employee, I come from France.",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "Coming from France makes someone a 'straniero' (foreign) employee in Italy."
-    },
-    {
-      "id": "cloze-3",
-      "sentenceWithBlank": "Scusi, signore, quanti anni ___?",
-      "answer": "ha",
-      "distractors": [
-        "hai",
-        "è",
-        "avete"
-      ],
-      "englishTranslation": "Excuse me, sir, how old are you?",
+      "englishTranslation": "Koliko imaš godina?",
       "grammarTag": "avere",
-      "explanationEnglish": "Asking age in the formal 'Lei' register uses the third-person verb 'ha'."
-    },
-    {
-      "id": "cloze-4",
-      "sentenceWithBlank": "Lei e la mia nuova ___ in ufficio.",
-      "answer": "collega",
-      "distractors": [
-        "straniero",
-        "avvocato",
-        "signore"
-      ],
-      "englishTranslation": "She is my new colleague at the office.",
-      "grammarTag": "vocabulary",
-      "explanationEnglish": "The feminine noun 'collega' correctly pairs with the feminine subject 'Lei'."
+      "explanationEnglish": "Za izražavanje godina s neformalnim 'tu' koristi se drugo lice glagola avere ('hai')."
     }
   ],
   "verbDrills": [
@@ -327,105 +321,105 @@
       "id": "verb-1",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Signora Rossi, ___ di Roma?",
-      "conjugatedAnswer": "è",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ un medico.",
+      "conjugatedAnswer": "sono",
       "distractors": [
         "sei",
-        "sono",
+        "è",
         "siamo"
       ],
-      "englishTranslation": "Mrs. Rossi, are you from Rome?",
-      "explanationEnglish": "The formal address 'Signora Rossi' pairs with the polite 'Lei' verb form 'è'."
+      "englishTranslation": "Ja sam liječnik.",
+      "explanationEnglish": "Prvo lice jednine glagola essere jest 'sono'."
     },
     {
       "id": "verb-2",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ trent'anni e lavoro a Milano.",
-      "conjugatedAnswer": "ho",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ trent'anni.",
+      "conjugatedAnswer": "hai",
       "distractors": [
-        "hai",
+        "ho",
         "ha",
-        "ho azzerato"
+        "avete"
       ],
-      "englishTranslation": "I am thirty years old and I work in Milan.",
-      "explanationEnglish": "First-person singular of avere is 'ho'."
+      "englishTranslation": "Ti imaš trideset godina.",
+      "explanationEnglish": "Drugo lice jednine glagola avere jest 'hai'."
     },
     {
       "id": "verb-3",
       "infinitive": "essere",
       "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ un collega molto bravo.",
-      "conjugatedAnswer": "sei",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Signore, Lei ___ croato?",
+      "conjugatedAnswer": "è",
       "distractors": [
-        "è",
+        "sei",
         "sono",
         "siete"
       ],
-      "englishTranslation": "You are a very good colleague.",
-      "explanationEnglish": "Second-person informal singular of essere is 'sei'."
+      "englishTranslation": "Gospodine, jeste li Vi Hrvat?",
+      "explanationEnglish": "Formalno obraćanje 'Lei' koristi treće lice jednine 'è'."
     },
     {
       "id": "verb-4",
       "infinitive": "avere",
       "tense": "presente indicativo",
-      "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Dottore, ___ un minuto per me?",
-      "conjugatedAnswer": "ha",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ molti amici italiani.",
+      "conjugatedAnswer": "abbiamo",
       "distractors": [
-        "hai",
-        "ho",
-        "avete"
+        "avete",
+        "hanno",
+        "ho"
       ],
-      "englishTranslation": "Doctor, do you have a minute for me?",
-      "explanationEnglish": "Formal 'Lei' takes the third-person form 'ha'."
+      "englishTranslation": "Mi imamo mnogo talijanskih prijatelja.",
+      "explanationEnglish": "Prvo lice množine glagola avere jest 'abbiamo'."
     }
   ],
   "activeRecallDrills": [
     {
       "id": "recall-1",
-      "englishCue": "Nice to meet you, my name is Marco.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Piacere, mi chiamo Marco.",
+      "englishCue": "Recite: 'Drago mi je, ja sam inženjer.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Piacere, sono ingegnere.",
       "acceptableVariants": [
-        "Piacere, io sono Marco."
+        "Molto piacere, sono un ingegnere."
       ],
-      "keyGrammarPoint": "Standard introductory phrase."
+      "keyGrammarPoint": "Upotreba izraza piacere i naziva zanimanja bez člana."
     },
     {
       "id": "recall-2",
-      "englishCue": "Excuse me, sir, are you a foreign lawyer?",
+      "englishCue": "Upitajte formalno osobu: 'Odakle ste Vi?'",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Scusi, signore, Lei è un avvocato straniero?",
+      "targetItalian": "Di dov'è Lei?",
       "acceptableVariants": [
-        "Scusi, signore, è un avvocato straniero?"
+        "Da dove viene Lei?"
       ],
-      "keyGrammarPoint": "Formal register with 'Lei' and noun-adjective agreement."
+      "keyGrammarPoint": "Formalni upit s zamjenicom Lei i glagolom essere."
     },
     {
       "id": "recall-3",
-      "englishCue": "I am thirty years old and I am an employee.",
+      "englishCue": "Recite: 'Imam dvadeset i pet godina.'",
       "spokenPauseSeconds": 6,
-      "targetItalian": "Ho trent'anni e sono impiegato.",
+      "targetItalian": "Ho venticinque anni.",
       "acceptableVariants": [
-        "Ho trent'anni e sono un impiegato."
+        "Io ho venticinque anni."
       ],
-      "keyGrammarPoint": "Combining avere for age and essere for profession."
+      "keyGrammarPoint": "Izražavanje godina pomoću glagola avere."
     }
   ],
   "productionTask": {
-    "prompt": "Imagine you are meeting a new professional acquaintance at a conference in Rome. Write a short introduction stating your name, your age, your profession, and whether you are a local or a foreign colleague.",
+    "prompt": "Napišite kratko predstavljanje od 3 do 5 rečenica. Predstavite se, navedite svoju nacionalnost, zanimanje i koliko imate godina, koristeći naučene oblike glagola essere i avere.",
     "targetSentencesCount": 4,
     "targetStructures": [
-      "essere / avere conjugation",
-      "formal vs informal register",
-      "profession vocabulary",
-      "nationality / foreign status"
+      "essere (sono)",
+      "avere (ho)",
+      "nacionalnost (croato/croata)",
+      "zanimanje bez člana"
     ],
-    "modelResponseItalian": "Buongiorno! Piacere, mi chiamo Anna. Ho trent'anni e sono un avvocato straniero. E Lei chi è?",
-    "modelResponseEnglish": "Good morning! Pleased to meet you, my name is Anna. I am thirty years old and I am a foreign lawyer. And who are you?"
+    "modelResponseItalian": "Buongiorno! Piacere, io sono Ana. Sono croata di Zagreb e sono ingegnere. Ho trent'anni e sono sposata. Piacere di conoscervi!",
+    "modelResponseEnglish": "Dobar dan! Drago mi je, ja sam Ana. Hrvatica sam iz Zagreba i inženjerka. Imam trideset godina i udana sam. Drago mi je što smo se upoznali!"
   }
 }

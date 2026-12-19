@@ -271,7 +271,7 @@ export function QuickLookupModal() {
                 <div className="flex flex-col gap-3">
                   <div
                     role="tablist"
-                    aria-label="Verb tenses"
+                    aria-label="Glagolska vremena"
                     className="flex flex-wrap gap-1.5"
                   >
                     {result.verb.conjugations.map((conj, idx) => (

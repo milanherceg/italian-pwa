@@ -36,7 +36,7 @@ async function compressImageOnCanvas(file: File): Promise<{
     const img = await new Promise<HTMLImageElement>((resolve, reject) => {
       const el = new Image();
       el.onload = () => resolve(el);
-      el.onerror = () => reject(new Error("Could not decode image."));
+      el.onerror = () => reject(new Error("Nije moguće dekodirati sliku."));
       el.src = objectUrl;
     });
 
@@ -50,7 +50,7 @@ async function compressImageOnCanvas(file: File): Promise<{
     canvas.height = height;
     const ctx = canvas.getContext("2d");
     if (!ctx) {
-      throw new Error("Canvas 2D context is unavailable.");
+      throw new Error("2D kontekst platna nije dostupan.");
     }
     ctx.drawImage(img, 0, 0, width, height);
 
@@ -58,7 +58,7 @@ async function compressImageOnCanvas(file: File): Promise<{
       canvas.toBlob(
         (result) => {
           if (result) resolve(result);
-          else reject(new Error("Failed to compress image."));
+          else reject(new Error("Sažimanje slike nije uspjelo."));
         },
         "image/jpeg",
         0.8
@@ -111,7 +111,7 @@ export function ImportStoryModal({
       setPreviewUrl(nextPreview);
     } catch (err) {
       setError(
-        err instanceof Error ? err.message : "Could not process selected image."
+        err instanceof Error ? err.message : "Nije moguće obraditi odabranu sliku."
       );
     } finally {
       setCompressing(false);
@@ -170,7 +170,7 @@ export function ImportStoryModal({
       router.refresh();
     } catch (err) {
       setError(
-        err instanceof Error ? err.message : "Could not import content."
+        err instanceof Error ? err.message : "Nije moguće uvesti sadržaj."
       );
       setSubmitting(false);
     }
@@ -188,7 +188,7 @@ export function ImportStoryModal({
         {/* Two Tabs: Paste Text | Photo / Camera */}
         <div
           role="tablist"
-          aria-label="Import source"
+          aria-label="Izvor uvoza"
           className="grid grid-cols-2 gap-1 rounded-xl border border-border bg-secondary p-1"
         >
           {(
@@ -288,21 +288,20 @@ export function ImportStoryModal({
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={previewUrl}
-                  alt="Selected import preview"
+                  alt="Pregled odabrane slike"
                   className="max-h-48 w-full object-contain"
                 />
                 <span className="absolute bottom-2 right-2 rounded-md bg-card/90 px-2 py-0.5 font-mono text-[10px] text-muted-foreground shadow-xs">
                   {compressedBlob
                     ? `${Math.round(compressedBlob.size / 1024)} KB`
-                    : "Ready"}
+                    : "Spremno"}
                 </span>
               </div>
             ) : (
               <div className="flex h-32 flex-col items-center justify-center gap-1.5 rounded-xl border border-dashed border-border bg-secondary/30 px-4 text-center text-xs text-muted-foreground">
                 <ImagePlus aria-hidden="true" className="size-5" />
                 <span>
-                  Snap a book page, sign, or menu. Photos are compressed
-                  automatically before upload.
+                  Fotografiraj stranicu knjige, natpis ili jelovnik. Fotografije se automatski sažimaju prije slanja.
                 </span>
               </div>
             )}
@@ -317,7 +316,7 @@ export function ImportStoryModal({
             </span>
             <div
               role="group"
-              aria-label="Target CEFR level"
+              aria-label="Ciljna CEFR razina"
               className="grid grid-cols-4 gap-1 rounded-xl border border-border bg-secondary p-1"
             >
               {CEFR_LEVELS.map((lvl) => {

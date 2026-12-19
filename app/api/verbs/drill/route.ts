@@ -23,14 +23,14 @@ export async function POST(request: Request) {
       data: { user },
     } = await supabase.auth.getUser();
     if (!user) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+      return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
     const rawBody: unknown = await request.json();
     const parsed = VerbDrillRequestSchema.safeParse(rawBody);
     if (!parsed.success) {
       return NextResponse.json(
-        { error: parsed.error.issues[0]?.message ?? "Invalid verb drill request." },
+        { error: parsed.error.issues[0]?.message ?? "Neispravan zahtjev za vježbu glagola." },
         { status: 400 }
       );
     }
@@ -54,13 +54,13 @@ Write translations and rules in Croatian.`,
       .slice(0, count);
 
     if (validDrills.length === 0) {
-      throw new Error("Generated drills did not contain valid blanks.");
+      throw new Error("Generirani zadaci nisu sadržavali valjane praznine.");
     }
 
     return NextResponse.json({ drills: validDrills });
   } catch (err) {
     const message =
-      err instanceof Error ? err.message : "Failed to generate verb drills.";
+      err instanceof Error ? err.message : "Nije moguće generirati vježbe glagola.";
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }

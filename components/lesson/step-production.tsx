@@ -83,14 +83,14 @@ export function StepProduction({
           "error" in payload &&
           typeof (payload as { error: unknown }).error === "string"
             ? (payload as { error: string }).error
-            : "Evaluation request failed.";
+            : "Zahtjev za ocjenjivanje nije uspio.";
         throw new Error(errMsg);
       }
 
       setEvaluation(payload as EvaluationResponse);
     } catch (err) {
       setEvalError(
-        err instanceof Error ? err.message : "Unable to reach AI evaluator."
+        err instanceof Error ? err.message : "AI ocjenjivač trenutno nije dostupan."
       );
     } finally {
       setEvaluating(false);
@@ -109,7 +109,7 @@ export function StepProduction({
       setRepairsSavedCount(inserted);
     } catch (err) {
       setRepairError(
-        err instanceof Error ? err.message : "Failed to save repair cards."
+        err instanceof Error ? err.message : "Nije moguće spremiti kartice za ispravak."
       );
     } finally {
       setSavingRepairs(false);
@@ -120,17 +120,17 @@ export function StepProduction({
     <div className="flex flex-col gap-4">
       <div>
         <span className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
-          Step 5 · AI Production
+          Korak 5 · AI pisanje
         </span>
         <h1 className="mt-1 text-xl font-semibold tracking-tight text-foreground">
-          Write in Italian
+          Piši na talijanskom
         </h1>
       </div>
 
       {/* Scenario & Target Structures */}
       <Card>
         <CardHeader>
-          <CardTitle className="text-sm">Prompt</CardTitle>
+          <CardTitle className="text-sm">Zadatak</CardTitle>
           <CardDescription className="text-sm leading-relaxed text-foreground/90">
             {productionTask.prompt}
           </CardDescription>
@@ -139,7 +139,7 @@ export function StepProduction({
         {productionTask.targetStructures.length > 0 && (
           <CardContent className="flex flex-col gap-2">
             <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-              Include These Structures
+              Uključi ove strukture
             </span>
             <ul className="flex flex-col gap-1.5 text-xs text-muted-foreground">
               {productionTask.targetStructures.map((item, idx) => (
@@ -158,7 +158,7 @@ export function StepProduction({
       {/* Response Textarea + Italian Accent Bar */}
       <div className="flex flex-col gap-2.5">
         <label htmlFor="production-textarea" className="sr-only">
-          Your Italian response
+          Tvoj odgovor na talijanskom
         </label>
         <textarea
           id="production-textarea"
@@ -168,7 +168,14 @@ export function StepProduction({
           value={userResponse}
           disabled={evaluating || completing}
           onChange={(e) => setUserResponse(e.target.value)}
-          placeholder={`Write ${productionTask.targetSentencesCount} sentences in Italian...`}
+          placeholder={`Napiši ${productionTask.targetSentencesCount} ${
+            productionTask.targetSentencesCount === 1
+              ? "rečenicu"
+              : productionTask.targetSentencesCount >= 2 &&
+                  productionTask.targetSentencesCount <= 4
+                ? "rečenice"
+                : "rečenica"
+          } na talijanskom…`}
           className="w-full rounded-xl border border-border bg-card p-3.5 text-base leading-relaxed text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-60 lg:text-sm"
         />
 
@@ -188,13 +195,13 @@ export function StepProduction({
           {evaluating ? (
             <>
               <Loader2 aria-hidden="true" className="animate-spin" />
-              <span>Evaluating with Gemini...</span>
+              <span>Gemini ocjenjuje…</span>
             </>
           ) : (
             <>
               <Sparkles aria-hidden="true" />
               <span>
-                {evaluation ? "Re-submit Edited Response" : "Submit for Review"}
+                {evaluation ? "Ponovno pošalji uređeni odgovor" : "Pošalji na pregled"}
               </span>
             </>
           )}

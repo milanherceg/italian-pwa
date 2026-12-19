@@ -25,6 +25,15 @@ const LESSONS_DIR = path.resolve(process.cwd(), "data", "generated", "lessons");
 const DEFAULT_DELAY_MS = 4500;
 const MAX_RETRIES = 3; // Up to 3 retries (4 total attempts)
 const BASE_BACKOFF_MS = 4000;
+const REQUEST_TIMEOUT_MS = 90_000;
+
+function formatApiError(err: unknown): string {
+  if (!err || typeof err !== "object") return String(err);
+  const rec = err as Record<string, unknown>;
+  const status = rec.status ?? rec.code ?? rec.statusCode;
+  const msg = err instanceof Error ? err.message : String(err);
+  return status !== undefined ? `[status ${String(status)}] ${msg}` : msg;
+}
 
 type LessonTypeKey = "Gramatika" | "Rječnik" | "Vježba" | "Razgovor";
 
@@ -375,20 +384,33 @@ ${spec.pedagogicalBrief}${retryNote}`;
 
     try {
       const isGemini4 = model.startsWith("gemini-4-");
-      const interaction = await ai.interactions.create({
-        model,
-        system_instruction: SYSTEM_INSTRUCTION,
-        input: prompt,
-        store: false,
-        generation_config: isGemini4
-          ? { thinking_level: "medium" }
-          : { temperature: 0.25 },
-        response_format: {
-          type: "text",
-          mime_type: "application/json",
-          schema: LESSON_JSON_SCHEMA,
-        },
-      });
+      const interaction = await Promise.race([
+        ai.interactions.create({
+          model,
+          system_instruction: SYSTEM_INSTRUCTION,
+          input: prompt,
+          store: false,
+          generation_config: isGemini4
+            ? { thinking_level: "medium" }
+            : { temperature: 0.25 },
+          response_format: {
+            type: "text",
+            mime_type: "application/json",
+            schema: LESSON_JSON_SCHEMA,
+          },
+        }),
+        new Promise<never>((_, reject) =>
+          setTimeout(
+            () =>
+              reject(
+                new Error(
+                  `timeout after ${REQUEST_TIMEOUT_MS}ms waiting for ${model}`
+                )
+              ),
+            REQUEST_TIMEOUT_MS
+          )
+        ),
+      ]);
 
       const rawText = interaction.output_text;
       if (!rawText) {
@@ -426,7 +448,7 @@ ${spec.pedagogicalBrief}${retryNote}`;
         : 1500 * attempt;
 
       console.warn(
-        `  [Retry ${attempt}/${MAX_RETRIES}] ${spec.lessonId} failed (${err instanceof Error ? err.message : String(err)}). Waiting ${backoffMs}ms...`
+        `  [Retry ${attempt}/${MAX_RETRIES}] ${spec.lessonId} failed (${formatApiError(err)}). Waiting ${backoffMs}ms...`
       );
       await sleep(backoffMs);
     }
@@ -532,7 +554,12 @@ async function main() {
     }
   }
 
-  const ai = geminiApiKey ? new GoogleGenAI({ apiKey: geminiApiKey }) : null;
+  const ai = geminiApiKey
+    ? new GoogleGenAI({
+        apiKey: geminiApiKey,
+        httpOptions: { timeout: REQUEST_TIMEOUT_MS },
+      })
+    : null;
 
   console.log(
     `Model: ${options.model} | Modules: ${targetModules.length} | Lessons queued: ${specs.length} | Delay: ${options.delayMs}ms | Force: ${options.force}`
@@ -595,9 +622,7 @@ async function main() {
         }
         madeApiCallPreviously = true;
         failedCount++;
-        console.log(
-          `FAILED (${err instanceof Error ? err.message : String(err)})`
-        );
+        console.log(`FAILED (${formatApiError(err)})`);
         continue;
       }
     }

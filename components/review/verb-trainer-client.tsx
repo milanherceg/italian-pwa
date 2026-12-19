@@ -151,7 +151,7 @@ export function VerbTrainerClient() {
       queueMicrotask(() => inputRef.current?.focus());
     } catch (err) {
       setSetupError(
-        err instanceof Error ? err.message : "Could not start verb trainer."
+        err instanceof Error ? err.message : "Nije moguće pokrenuti vježbač glagola."
       );
     } finally {
       setGenerating(false);
@@ -249,7 +249,7 @@ export function VerbTrainerClient() {
                 stopItalianSpeech();
                 router.push("/review");
               }}
-              aria-label="Exit verb trainer"
+              aria-label={t.verbTrainer.exitAria}
               className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
             >
               <X aria-hidden="true" className="size-5" />
@@ -257,14 +257,14 @@ export function VerbTrainerClient() {
 
             <div className="min-w-0 flex-1 text-center">
               <div className="text-xs font-semibold text-foreground">
-                Verb Conjugation Trainer
+                {t.verbTrainer.title}
               </div>
               <div className="text-[11px] text-muted-foreground">
                 {inSession
-                  ? `Drill ${currentIdx + 1} of ${drills.length} · CEFR ${cefrLevel}`
+                  ? `Zadatak ${currentIdx + 1} od ${drills.length} · CEFR ${cefrLevel}`
                   : completed
-                    ? "Session complete"
-                    : "Configure tense focus & difficulty"}
+                    ? "Vježba završena"
+                    : "Odaberi glagolska vremena i razinu"}
               </div>
             </div>
 
@@ -272,7 +272,7 @@ export function VerbTrainerClient() {
           </div>
 
           {inSession && (
-            <Progress value={progressPercent} label="Verb drill progress" />
+            <Progress value={progressPercent} label="Napredak vježbe glagola" />
           )}
         </div>
       </header>
@@ -287,18 +287,18 @@ export function VerbTrainerClient() {
                 <div className="flex items-center gap-2">
                   <Dumbbell aria-hidden="true" className="size-4 text-primary" />
                   <CardTitle className="font-serif text-2xl">
-                    Configure Your Verb Drill
+                    Postavi vježbu glagola
                   </CardTitle>
                 </div>
                 <CardDescription>
-                  Practice targeted Italian verb morphology in natural sentences.
+                  {t.verbTrainer.description}
                 </CardDescription>
               </CardHeader>
 
               <CardContent className="flex flex-col gap-5">
                 <div className="flex flex-col gap-2">
                   <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                    Target Tenses &amp; Focus
+                    {t.verbTrainer.tensesLabel}
                   </span>
                   <div className="flex flex-wrap gap-2">
                     {VERB_TENSE_OPTIONS.map((tense) => {
@@ -326,7 +326,7 @@ export function VerbTrainerClient() {
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div className="flex flex-col gap-2">
                     <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                      CEFR Difficulty
+                      {t.verbTrainer.levelLabel}
                     </span>
                     <div className="grid grid-cols-4 gap-1 rounded-xl border border-border bg-secondary p-1">
                       {CEFR_LEVELS.map((lvl) => {
@@ -353,7 +353,7 @@ export function VerbTrainerClient() {
 
                   <div className="flex flex-col gap-2">
                     <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                      Session Length
+                      {t.verbTrainer.countLabel}
                     </span>
                     <div className="grid grid-cols-2 gap-1 rounded-xl border border-border bg-secondary p-1">
                       {([5, 10] as const).map((len) => {
@@ -371,7 +371,7 @@ export function VerbTrainerClient() {
                                 : "font-medium text-muted-foreground hover:text-foreground"
                             )}
                           >
-                            {len} drills
+                            {len} {t.verbTrainer.drillsSuffix}
                           </button>
                         );
                       })}
@@ -396,11 +396,11 @@ export function VerbTrainerClient() {
                   {generating ? (
                     <>
                       <Loader2 aria-hidden="true" className="animate-spin" />
-                      <span>Generating {drillCount} Drills...</span>
+                      <span>Generiranje {drillCount} zadataka…</span>
                     </>
                   ) : (
                     <>
-                      <span>Start Drill</span>
+                      <span>{t.verbTrainer.startButton}</span>
                       <ArrowRight aria-hidden="true" />
                     </>
                   )}
@@ -441,7 +441,7 @@ export function VerbTrainerClient() {
                     value={typedAnswer}
                     disabled={checkedResult !== null}
                     onChange={(e) => setTypedAnswer(e.target.value)}
-                    placeholder={`Conjugate "${currentDrill.infinitive}"...`}
+                    placeholder={`Konjugiraj „${currentDrill.infinitive}”…`}
                     autoComplete="off"
                     autoCapitalize="none"
                     spellCheck={false}
@@ -462,7 +462,7 @@ export function VerbTrainerClient() {
                         disabled={!typedAnswer.trim()}
                         className="w-full"
                       >
-                        Check Conjugation
+                        Provjeri konjugaciju
                       </Button>
                     </>
                   )}
@@ -494,9 +494,9 @@ export function VerbTrainerClient() {
                           <p className="text-sm font-semibold text-foreground">
                             {checkedResult.isCorrect
                               ? checkedResult.accentWarning
-                                ? `Correct! Mind the accent: "${currentDrill.answer}"`
-                                : `Correct: "${currentDrill.answer}"`
-                              : `Expected: "${currentDrill.answer}"`}
+                                ? `Točno! Pazi na naglasak: „${currentDrill.answer}”`
+                                : `Točno: „${currentDrill.answer}”`
+                              : `Točan oblik: „${currentDrill.answer}”`}
                           </p>
                           <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
                             {currentDrill.shortRule}
@@ -529,12 +529,12 @@ export function VerbTrainerClient() {
                           {savedIndices[currentIdx] ? (
                             <>
                               <BookmarkCheck aria-hidden="true" />
-                              <span>Saved to SRS</span>
+                              <span>{t.verbTrainer.savedToSrs}</span>
                             </>
                           ) : (
                             <>
                               <BookmarkPlus aria-hidden="true" />
-                              <span>Save to SRS</span>
+                              <span>{t.verbTrainer.saveToSrs}</span>
                             </>
                           )}
                         </Button>
@@ -547,8 +547,8 @@ export function VerbTrainerClient() {
                       >
                         <span>
                           {currentIdx + 1 < drills.length
-                            ? "Next Verb"
-                            : "Finish Drill"}
+                            ? t.verbTrainer.nextDrill
+                            : t.verbTrainer.finishSession}
                         </span>
                         <ArrowRight aria-hidden="true" />
                       </Button>
@@ -568,14 +568,14 @@ export function VerbTrainerClient() {
 
               <CardHeader className="items-center">
                 <CardTitle className="font-serif text-2xl">
-                  Verb Session Complete
+                  {t.verbTrainer.completeTitle}
                 </CardTitle>
                 <CardDescription className="max-w-xs text-sm">
-                  Accuracy:{" "}
+                  Točnost:{" "}
                   <strong className="text-foreground">
                     {Math.round((correctCount / drills.length) * 100)}%
                   </strong>{" "}
-                  ({correctCount} of {drills.length} correct)
+                  ({correctCount} od {drills.length} točno)
                 </CardDescription>
               </CardHeader>
 
@@ -589,14 +589,14 @@ export function VerbTrainerClient() {
                   className="w-full"
                 >
                   <RotateCcw aria-hidden="true" />
-                  <span>New Verb Session</span>
+                  <span>{t.verbTrainer.newSession}</span>
                 </Button>
                 <Button
                   variant="outline"
                   onClick={() => router.push("/review")}
                   className="w-full"
                 >
-                  Back to Review Hub
+                  {t.verbTrainer.backToReview}
                 </Button>
               </CardFooter>
             </Card>

@@ -442,7 +442,7 @@ export function TodayDashboardClient({
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                 <Layers aria-hidden="true" className="size-4 text-primary" />
-                Spaced Repetition
+                Ponavljanje s razmakom
               </span>
               <Badge
                 variant={state.dueReviewsCount > 0 ? "default" : "secondary"}
@@ -502,15 +502,15 @@ export function TodayDashboardClient({
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                   <BookOpen aria-hidden="true" className="size-3.5 text-primary" />
                   {state.continueStory?.isInProgress
-                    ? "Continue Reading"
-                    : "Graded Reader"}
+                    ? t.today.continueReading
+                    : t.headers.reader.title}
                 </span>
                 <Badge
                   variant={state.continueStory?.isInProgress ? "accent" : "secondary"}
                 >
                   {state.continueStory
                     ? `CEFR ${state.continueStory.cefrLevel}`
-                    : "Library"}
+                    : "Zbirka"}
                 </Badge>
               </div>
 
@@ -521,12 +521,12 @@ export function TodayDashboardClient({
                 >
                   {state.continueStory
                     ? state.continueStory.title
-                    : "Explore Italian Stories"}
+                    : "Istraži talijanske priče"}
                 </h3>
                 <p className="mt-1 text-xs text-muted-foreground">
                   {state.continueStory
-                    ? `${state.continueStory.topicTag} · ${state.continueStory.wordCount} words`
-                    : "Tap words for live glosses, audio, and SRS capture."}
+                    ? `${state.continueStory.topicTag} · ${state.continueStory.wordCount} ${t.common.words}`
+                    : "Dodirni riječi za prijevod, zvuk i spremanje u SRS."}
                 </p>
               </div>
             </div>
@@ -534,8 +534,8 @@ export function TodayDashboardClient({
             <div className="mt-4 flex items-center justify-between border-t border-border/60 pt-3 text-xs font-medium text-primary">
               <span>
                 {state.continueStory?.isInProgress
-                  ? "Resume story"
-                  : "Start reading"}
+                  ? t.today.continueStory
+                  : t.today.readStory}
               </span>
               <ArrowRight
                 aria-hidden="true"
@@ -549,10 +549,10 @@ export function TodayDashboardClient({
         <Card className="h-full justify-between p-5 lg:col-span-4">
           <div className="flex items-center justify-between gap-2">
             <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
-              This Week
+              {t.today.thisWeek}
             </span>
             <Badge variant="secondary">
-              {activeDaysThisWeek}/7 active days
+              {activeDaysThisWeek}/7 {activeDaysThisWeek === 1 ? t.today.activeDaySingular : t.today.activeDayPlural}
             </Badge>
           </div>
 
@@ -577,7 +577,7 @@ export function TodayDashboardClient({
                   </span>
                   <div
                     aria-label={`${slot.dayName} (${slot.dateStr}): ${
-                      isActive ? "Active study day" : "No activity recorded"
+                      isActive ? "Aktivan dan učenja" : "Nema zabilježene aktivnosti"
                     }`}
                     className={cn(
                       "flex size-8 items-center justify-center rounded-full text-xs transition-colors sm:size-9",
@@ -606,8 +606,8 @@ export function TodayDashboardClient({
           </div>
 
           <p className="border-t border-border/60 pt-3 text-xs text-muted-foreground">
-            Today: {state.minutesToday} / {dailyGoalMinutes} min · Steady
-            sessions build durable FSRS stability.
+            Danas: {state.minutesToday} / {dailyGoalMinutes} min · Redovito
+            vježbanje gradi dugoročnu FSRS stabilnost.
           </p>
         </Card>
 
@@ -622,30 +622,30 @@ export function TodayDashboardClient({
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                   <BarChart3 aria-hidden="true" className="size-3.5 text-primary" />
-                  Vocabulary &amp; Focus
+                  Vokabular i fokus
                 </span>
-                <Badge variant="outline">Analytics</Badge>
+                <Badge variant="outline">Analitika</Badge>
               </div>
 
               <div className="flex items-baseline gap-2.5">
                 <span className="font-serif text-3xl font-semibold tabular-nums tracking-tight text-foreground">
                   {state.loading
                     ? "–"
-                    : state.knownLemmasCount.toLocaleString("en-US")}
+                    : state.knownLemmasCount.toLocaleString("hr-HR")}
                 </span>
                 <span className="text-xs text-muted-foreground">
-                  known lemmas
+                  poznatih riječi
                 </span>
               </div>
 
               <p className="text-xs leading-relaxed text-muted-foreground">
-                Today: {state.reviewsToday} reviews · {state.wordsReadToday} words
-                read · {state.minutesToday} min studied.
+                Danas: {state.reviewsToday} ponavljanja · {state.wordsReadToday} pročitanih
+                riječi · {state.minutesToday} min učenja.
               </p>
             </div>
 
             <div className="mt-4 flex items-center justify-between border-t border-border/60 pt-3 text-xs font-medium text-primary">
-              <span>View CEFR profile &amp; heatmap</span>
+              <span>Vidi CEFR profil i aktivnost</span>
               <ArrowRight
                 aria-hidden="true"
                 className="size-4 transition-transform group-hover:translate-x-0.5"
@@ -657,7 +657,7 @@ export function TodayDashboardClient({
 
       {/* Subtle Environment Status Strip */}
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/60 bg-secondary/40 px-4 py-2.5 text-xs text-muted-foreground">
-        <span className="font-medium text-foreground/80">Studio Sync</span>
+        <span className="font-medium text-foreground/80">Sinkronizacija</span>
         <div className="flex flex-wrap items-center gap-4">
           <span className="inline-flex items-center gap-1.5">
             {geminiReady ? (
@@ -666,7 +666,7 @@ export function TodayDashboardClient({
               <Circle aria-hidden="true" className="size-3.5" />
             )}
             <span>
-              Gemini AI {geminiReady ? "Ready" : "Awaiting key"}
+              Gemini AI: {geminiReady ? "Aktivan" : "Čeka ključ"}
             </span>
           </span>
           <span className="inline-flex items-center gap-1.5">
@@ -676,7 +676,7 @@ export function TodayDashboardClient({
               <Circle aria-hidden="true" className="size-3.5" />
             )}
             <span>
-              Supabase {supabaseReady ? "Connected" : "Awaiting keys"}
+              Supabase: {supabaseReady ? "Povezan" : "Čeka ključeve"}
             </span>
           </span>
         </div>

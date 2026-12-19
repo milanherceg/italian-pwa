@@ -37,12 +37,6 @@ import { createClient } from "@/lib/supabase/client";
 import { speakItalian, stopItalianSpeech } from "@/lib/tts";
 import { cn } from "@/lib/utils";
 
-const CARD_TYPE_LABELS: Record<SessionSrsCard["card_type"], string> = {
-  vocabulary: "Vocabulary",
-  cloze: "Cloze",
-  mistake_repair: "Mistake Repair",
-};
-
 export interface ReviewSessionFilter {
   cardType: SessionSrsCard["card_type"] | null;
   /** When set, loads ALL matching cards (due or not) for a targeted refresh. */
@@ -113,7 +107,7 @@ export function ReviewSessionClient({
 
         if (error) {
           console.error("[review/session] Failed to load due srs_cards:", error);
-          setSyncError(`Failed to load due cards: ${error.message}`);
+          setSyncError(`Nije moguće učitati kartice: ${error.message}`);
           setQueue([]);
           setInitialDueCount(0);
           return;
@@ -146,7 +140,7 @@ export function ReviewSessionClient({
         if (!active) return;
         console.error("[review/session] Unexpected error loading cards:", err);
         setSyncError(
-          err instanceof Error ? err.message : "Failed to load due cards."
+          err instanceof Error ? err.message : "Nije moguće učitati kartice."
         );
       } finally {
         if (active) {
@@ -210,7 +204,7 @@ export function ReviewSessionClient({
           "[review/session] Supabase srs_cards update error:",
           updateError
         );
-        throw new Error(`Could not save card schedule: ${updateError.message}`);
+        throw new Error(`Nije moguće spremiti raspored kartice: ${updateError.message}`);
       }
 
       if (!updatedRows || updatedRows.length === 0) {
@@ -219,7 +213,7 @@ export function ReviewSessionClient({
           currentCard.id
         );
         throw new Error(
-          "Card update returned 0 updated rows (check Supabase RLS UPDATE policy on srs_cards)."
+          "Ažuriranje kartice nije promijenilo nijedan redak."
         );
       }
 
@@ -261,7 +255,7 @@ export function ReviewSessionClient({
       const message =
         err instanceof Error
           ? err.message
-          : "Failed to save review progress to Supabase.";
+          : "Nije moguće spremiti napredak ponavljanja.";
       setSyncError(message);
     } finally {
       setSubmittingGrade(null);
@@ -337,7 +331,7 @@ export function ReviewSessionClient({
             <button
               type="button"
               onClick={() => navigateOut(isTargeted ? "/progress" : "/review")}
-              aria-label="Exit review session"
+              aria-label={t.reviewSession.exitAria}
               className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <X aria-hidden="true" className="size-5" />
@@ -346,9 +340,9 @@ export function ReviewSessionClient({
             <div className="min-w-0 flex-1 text-center">
               <div className="text-xs font-semibold text-foreground">
                 {isTargeted
-                  ? "Quick Refresh"
+                  ? t.reviewSession.targetedRefresh
                   : filterCardType
-                    ? `Ponavljanje: ${CARD_TYPE_LABELS[filterCardType]}`
+                    ? `Ponavljanje: ${cardTypeLabels[filterCardType]}`
                     : "FSRS ponavljanje"}
               </div>
               <div className="text-[11px] text-muted-foreground">
@@ -548,25 +542,25 @@ export function ReviewSessionClient({
                       [
                         {
                           grade: Rating.Again,
-                          label: "Again",
+                          label: t.reviewSession.again,
                           interval: previewIntervals.again,
                           highlight: false,
                         },
                         {
                           grade: Rating.Hard,
-                          label: "Hard",
+                          label: t.reviewSession.hard,
                           interval: previewIntervals.hard,
                           highlight: false,
                         },
                         {
                           grade: Rating.Good,
-                          label: "Good",
+                          label: t.reviewSession.good,
                           interval: previewIntervals.good,
                           highlight: true,
                         },
                         {
                           grade: Rating.Easy,
-                          label: "Easy",
+                          label: t.reviewSession.easy,
                           interval: previewIntervals.easy,
                           highlight: false,
                         },
@@ -623,8 +617,7 @@ export function ReviewSessionClient({
                     })}
                   </div>
                   <p className="text-center text-[11px] text-muted-foreground">
-                    Selecting <strong>Again</strong> requeues this card in the
-                    current session until recalled.
+                    Odabir <strong>{t.reviewSession.again}</strong> vraća karticu u trenutnu sesiju dok je ne zapamtiš.
                   </p>
                 </>
               )

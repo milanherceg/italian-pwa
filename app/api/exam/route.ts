@@ -60,14 +60,14 @@ export async function POST(request: Request) {
       data: { user },
     } = await supabase.auth.getUser();
     if (!user) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+      return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
     const rawBody: unknown = await request.json();
     const parsed = ExamRequestSchema.safeParse(rawBody);
     if (!parsed.success) {
       return NextResponse.json(
-        { error: parsed.error.issues[0]?.message ?? "Invalid exam request." },
+        { error: parsed.error.issues[0]?.message ?? "Neispravan zahtjev za ispit." },
         { status: 400 }
       );
     }
@@ -82,7 +82,7 @@ export async function POST(request: Request) {
 
     if (modulesError) {
       return NextResponse.json(
-        { error: `Failed to load ${level} modules: ${modulesError.message}` },
+        { error: `Nije moguće učitati module razine ${level}: ${modulesError.message}` },
         { status: 500 }
       );
     }
@@ -114,13 +114,13 @@ Requirements:
 
     const questions = normalizeExamQuestions(data.questions);
     if (questions.length < 6) {
-      throw new Error("Generated exam did not contain enough valid questions.");
+      throw new Error("Generirani ispit nije sadržavao dovoljno valjanih pitanja.");
     }
 
     return NextResponse.json({ level, questions });
   } catch (err) {
     const message =
-      err instanceof Error ? err.message : "Failed to generate level exam.";
+      err instanceof Error ? err.message : "Nije moguće generirati ispit razine.";
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }

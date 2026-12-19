@@ -58,7 +58,7 @@ import {
   clearTtsSessionCache,
   speakItalian,
   type TtsPlaybackRate,
-} from "@/lib/tts";
+} from "@/lib/audio/italian-tts";
 import { CEFR_LEVELS } from "@/lib/types";
 import { cn } from "@/lib/utils";
 

@@ -14,7 +14,7 @@ import {
 } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import type { ActiveRecallDrill } from "@/lib/schemas/lesson";
-import { speakItalian, stopItalianSpeech } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 
 interface StepRecallProps {
   drills: readonly ActiveRecallDrill[];
@@ -37,6 +37,12 @@ export function StepRecall({
     setSecondsLeft(0);
     setRevealed(true);
     speakItalian(italianText, { rate: 1.0 });
+  }, []);
+
+  React.useEffect(() => {
+    return () => {
+      stopItalianSpeech();
+    };
   }, []);
 
   React.useEffect(() => {

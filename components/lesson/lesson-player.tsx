@@ -33,9 +33,9 @@ import {
   setSfxMuted,
 } from "@/lib/audio/sfx";
 import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
+import { gradeItalianAnswer } from "@/lib/italian/answer-grader";
 import {
   buildExerciseQueue,
-  normalizeItalianForCompare,
   type LessonExercise,
 } from "@/lib/lesson/buildExerciseQueue";
 import { convertExerciseFallback } from "@/lib/lesson/convertExerciseFallback";
@@ -44,7 +44,7 @@ import {
   completeLessonAndIncrementActivity,
   saveVocabularyCardToSrs,
 } from "@/lib/study-db";
-import { speakItalian, stopItalianSpeech } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
 interface LessonPlayerProps {
@@ -417,12 +417,15 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
         break;
       }
       case "word_bank": {
-        const assembled = normalizeItalianForCompare(selectedTokens.join(" "));
-        const candidates = [
+        const graded = gradeItalianAnswer(
+          selectedTokens.join(" "),
           currentExercise.targetItalian,
-          ...currentExercise.acceptableVariants,
-        ].map(normalizeItalianForCompare);
-        const ok = candidates.includes(assembled);
+          {
+            mode: "typing",
+            acceptableVariants: currentExercise.acceptableVariants,
+          }
+        );
+        const ok = graded.isCorrect;
         recordOutcome(
           ok,
           currentExercise.targetItalian,
@@ -433,12 +436,15 @@ export function LessonPlayer({ lesson }: LessonPlayerProps) {
       }
       case "speak_mic": {
         if (!speakFallbackMode) return;
-        const assembled = normalizeItalianForCompare(selectedTokens.join(" "));
-        const candidates = [
+        const graded = gradeItalianAnswer(
+          selectedTokens.join(" "),
           currentExercise.targetItalian,
-          ...currentExercise.acceptableVariants,
-        ].map(normalizeItalianForCompare);
-        const ok = candidates.includes(assembled);
+          {
+            mode: "typing",
+            acceptableVariants: currentExercise.acceptableVariants,
+          }
+        );
+        const ok = graded.isCorrect;
         recordOutcome(
           ok,
           currentExercise.targetItalian,

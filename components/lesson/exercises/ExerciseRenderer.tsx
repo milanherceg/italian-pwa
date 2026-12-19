@@ -20,7 +20,7 @@ import type {
   ReadSelectExercise,
   WordBankExercise,
 } from "@/lib/lesson/buildExerciseQueue";
-import { speakItalian } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 import { SpeakMicCard } from "./SpeakMicCard";
 
@@ -372,9 +372,28 @@ function ListenSelectCard({
   onSwitchNoAudio: () => void;
 }) {
   const [playingRate, setPlayingRate] = React.useState<number | null>(null);
+  const playingRateRef = React.useRef<number | null>(null);
+
+  React.useEffect(() => {
+    playingRateRef.current = playingRate;
+  }, [playingRate]);
+
+  React.useEffect(() => {
+    setPlayingRate(null);
+    return () => {
+      if (playingRateRef.current !== null) {
+        stopItalianSpeech();
+      }
+    };
+  }, [exercise.id]);
 
   const playAudio = (rate: 1.0 | 0.75) => {
-    speakItalian(exercise.audioTextItalian, {
+    if (playingRate === rate) {
+      stopItalianSpeech();
+      setPlayingRate(null);
+      return;
+    }
+    void speakItalian(exercise.audioTextItalian, {
       rate,
       onStart: () => setPlayingRate(rate),
       onEnd: () => setPlayingRate(null),
@@ -525,6 +544,36 @@ function DialogueChoiceCard({
   selectedOption: string | null;
   onSelectOption: (value: string) => void;
 }) {
+  const [isPlayingContext, setIsPlayingContext] = React.useState(false);
+  const isPlayingContextRef = React.useRef(false);
+
+  React.useEffect(() => {
+    isPlayingContextRef.current = isPlayingContext;
+  }, [isPlayingContext]);
+
+  React.useEffect(() => {
+    setIsPlayingContext(false);
+    return () => {
+      if (isPlayingContextRef.current) {
+        stopItalianSpeech();
+      }
+    };
+  }, [exercise.id]);
+
+  const handlePlayContext = () => {
+    if (isPlayingContext) {
+      stopItalianSpeech();
+      setIsPlayingContext(false);
+      return;
+    }
+    void speakItalian(exercise.contextItalian, {
+      rate: 1.0,
+      onStart: () => setIsPlayingContext(true),
+      onEnd: () => setIsPlayingContext(false),
+      onError: () => setIsPlayingContext(false),
+    });
+  };
+
   return (
     <div className="space-y-4">
       <div className="rounded-2xl border border-border bg-card p-5 shadow-xs">
@@ -542,9 +591,18 @@ function DialogueChoiceCard({
         <div className="mt-4 flex items-start gap-2.5">
           <button
             type="button"
-            onClick={() => speakItalian(exercise.contextItalian, { rate: 1.0 })}
-            aria-label="Poslušaj sugovornika"
-            className="mt-1 inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-border bg-secondary text-primary hover:bg-accent"
+            onClick={handlePlayContext}
+            aria-label={
+              isPlayingContext
+                ? "Zaustavi zvuk sugovornika"
+                : "Poslušaj sugovornika"
+            }
+            className={cn(
+              "mt-1 inline-flex size-10 shrink-0 items-center justify-center rounded-full border transition-colors",
+              isPlayingContext
+                ? "border-primary bg-primary text-primary-foreground"
+                : "border-border bg-secondary text-primary hover:bg-accent"
+            )}
           >
             <Volume2 aria-hidden="true" className="size-4" />
           </button>

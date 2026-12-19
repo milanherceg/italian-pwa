@@ -34,7 +34,7 @@ import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import { recordReviewActivity } from "@/lib/study-db";
 import { createClient } from "@/lib/supabase/client";
-import { speakItalian, stopItalianSpeech } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
 export interface ReviewSessionFilter {

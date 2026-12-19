@@ -8,16 +8,16 @@ import {
   type SpeakMicExercise,
   type SpeechEvalResult,
 } from "@/lib/lesson/buildExerciseQueue";
-import { speakItalian } from "@/lib/tts";
+import { speakItalian } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
 interface SpeechRecognitionAlternativeLike {
   transcript: string;
 }
 
-interface SpeechRecognitionResultLike {
+interface SpeechRecognitionResultLike extends ArrayLike<SpeechRecognitionAlternativeLike> {
   isFinal: boolean;
-  0: SpeechRecognitionAlternativeLike;
+  length: number;
 }
 
 interface SpeechRecognitionEventLike extends Event {
@@ -78,6 +78,9 @@ export function SpeakMicCard({
   const recognitionRef = React.useRef<SpeechRecognitionInstanceLike | null>(
     null
   );
+  const latestTranscriptRef = React.useRef<string>("");
+  const latestAlternativesRef = React.useRef<string[]>([]);
+  const evaluatedCurrentTurnRef = React.useRef<boolean>(false);
 
   // Fallback word_bank state
   const [chosenIndices, setChosenIndices] = React.useState<number[]>([]);
@@ -88,6 +91,9 @@ export function SpeakMicCard({
     setEvalResult(null);
     setMicUnsupportedNotice(null);
     setChosenIndices([]);
+    latestTranscriptRef.current = "";
+    latestAlternativesRef.current = [];
+    evaluatedCurrentTurnRef.current = false;
     return () => {
       recognitionRef.current?.abort();
       recognitionRef.current = null;
@@ -114,31 +120,90 @@ export function SpeakMicCard({
     playTilePop();
     setTranscript("");
     setEvalResult(null);
+    latestTranscriptRef.current = "";
+    latestAlternativesRef.current = [];
+    evaluatedCurrentTurnRef.current = false;
 
     const recognition = new Ctor();
     recognition.lang = "it-IT";
     recognition.interimResults = true;
     recognition.continuous = false;
-    recognition.maxAlternatives = 1;
+    recognition.maxAlternatives = 3;
     recognitionRef.current = recognition;
 
-    let latestText = "";
+    const evaluateBestAlternative = (
+      primaryText: string,
+      alternatives: string[]
+    ): { bestEval: SpeechEvalResult; bestText: string } => {
+      const candidates = Array.from(
+        new Set([primaryText, ...alternatives].map((s) => s.trim()).filter(Boolean))
+      );
+      let bestEval = evaluateSpokenItalian(
+        primaryText,
+        exercise.targetItalian,
+        exercise.acceptableVariants
+      );
+      let bestText = primaryText;
+
+      for (const cand of candidates) {
+        const res = evaluateSpokenItalian(
+          cand,
+          exercise.targetItalian,
+          exercise.acceptableVariants
+        );
+        if (res.passed && (!bestEval.passed || res.similarity > bestEval.similarity)) {
+          bestEval = res;
+          bestText = cand;
+        } else if (!bestEval.passed && res.similarity > bestEval.similarity) {
+          bestEval = res;
+          bestText = cand;
+        }
+      }
+      return { bestEval, bestText };
+    };
+
+    const finalizeIfNeeded = () => {
+      if (evaluatedCurrentTurnRef.current) return;
+      const latestText = latestTranscriptRef.current.trim();
+      if (!latestText) return;
+      evaluatedCurrentTurnRef.current = true;
+      const { bestEval, bestText } = evaluateBestAlternative(
+        latestText,
+        latestAlternativesRef.current
+      );
+      setTranscript(bestText);
+      setEvalResult(bestEval);
+      onSpeechEvaluated(bestEval.passed, bestText);
+    };
 
     recognition.onresult = (event: SpeechRecognitionEventLike) => {
-      let combined = "";
+      let combinedPrimary = "";
+      const altCount = 3;
+      const altBuffers = ["", "", ""];
+
       for (let i = 0; i < event.results.length; i++) {
-        combined += event.results[i][0]?.transcript ?? "";
+        const res = event.results[i];
+        const first = res[0]?.transcript ?? "";
+        combinedPrimary += (combinedPrimary ? " " : "") + first.trim();
+        for (let a = 0; a < altCount; a++) {
+          const alt = res[a]?.transcript ?? first;
+          altBuffers[a] += (altBuffers[a] ? " " : "") + alt.trim();
+        }
       }
-      latestText = combined.trim();
-      setTranscript(latestText);
-      if (latestText) {
-        setEvalResult(
-          evaluateSpokenItalian(
-            latestText,
-            exercise.targetItalian,
-            exercise.acceptableVariants
-          )
+
+      const primary = combinedPrimary.trim();
+      latestTranscriptRef.current = primary;
+      latestAlternativesRef.current = altBuffers
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      if (primary) {
+        const { bestEval, bestText } = evaluateBestAlternative(
+          primary,
+          latestAlternativesRef.current
         );
+        setTranscript(bestText);
+        setEvalResult(bestEval);
       }
     };
 
@@ -152,20 +217,14 @@ export function SpeakMicCard({
         onSwitchToFallback(
           "Pristup mikrofonu nije dostupan — prebaci se na slaganje rečenice."
         );
+      } else {
+        finalizeIfNeeded();
       }
     };
 
     recognition.onend = () => {
       setIsListening(false);
-      if (latestText.trim()) {
-        const finalEval = evaluateSpokenItalian(
-          latestText,
-          exercise.targetItalian,
-          exercise.acceptableVariants
-        );
-        setEvalResult(finalEval);
-        onSpeechEvaluated(finalEval.passed, latestText);
-      }
+      finalizeIfNeeded();
     };
 
     try {

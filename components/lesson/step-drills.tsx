@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
 import type { ClozeDrill, VerbDrill } from "@/lib/schemas/lesson";
-import { speakItalian } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
 interface StepDrillsProps {
@@ -139,6 +139,7 @@ export function StepDrills({
   };
 
   const handleNext = () => {
+    stopItalianSpeech();
     if (currentIndex + 1 < drills.length) {
       setCurrentIndex((idx) => idx + 1);
       setSubmittedAnswer(null);
@@ -148,6 +149,12 @@ export function StepDrills({
       onAllDrillsCompleted(accuracy);
     }
   };
+
+  React.useEffect(() => {
+    return () => {
+      stopItalianSpeech();
+    };
+  }, []);
 
   useKeyboardShortcuts(
     (event) => {

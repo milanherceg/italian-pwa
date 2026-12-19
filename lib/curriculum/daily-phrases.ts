@@ -311,3 +311,10 @@ export function getDailyPhrasesForLevel(
   }
   return result;
 }
+
+export const ALL_DAILY_PHRASES: readonly DailyPhraseItem[] = [
+  ...DAILY_PHRASES_BY_LEVEL.A1,
+  ...DAILY_PHRASES_BY_LEVEL.A2,
+  ...DAILY_PHRASES_BY_LEVEL.B1,
+  ...DAILY_PHRASES_BY_LEVEL.B2,
+];

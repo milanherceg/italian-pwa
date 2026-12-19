@@ -14,7 +14,7 @@ import {
   X,
 } from "lucide-react";
 import type { ModuleGrammarGuide } from "@/lib/grammar/module-guides";
-import { speakItalian, stopItalianSpeech } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
 type GuideTab = "ukratko" | "tablica" | "kontrast" | "primjeri" | "zamke";

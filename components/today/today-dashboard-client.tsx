@@ -7,7 +7,9 @@ import {
   ArrowRight,
   BookCheck,
   Compass,
+  Search,
 } from "lucide-react";
+import { openQuickLookupModal } from "@/components/features/reference/QuickLookupModal";
 import {
   AnimatedNumber,
   AnimatedProgressBar,
@@ -364,6 +366,25 @@ export function TodayDashboardClient({
       )}
 
       <PwaInstallBanner />
+
+      {/* Inline Quick Search Pill */}
+      <StaggerItem>
+        <button
+          type="button"
+          onClick={openQuickLookupModal}
+          className="flex min-h-11 w-full items-center justify-between gap-3 rounded-2xl border border-black/[0.07] bg-white/80 px-4 py-2.5 text-left shadow-xs backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-white active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:border-white/[0.08] dark:bg-[#121D19]/80 dark:hover:bg-[#121D19]"
+        >
+          <span className="flex min-w-0 items-center gap-2.5">
+            <Search aria-hidden="true" className="size-4 shrink-0 text-primary" />
+            <span className="truncate text-sm text-muted-foreground">
+              Pretraži glagole, gramatiku, lekcije ili AI rječnik…
+            </span>
+          </span>
+          <kbd className="hidden shrink-0 rounded-md border border-border bg-secondary px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-flex">
+            ⌘K
+          </kbd>
+        </button>
+      </StaggerItem>
 
       {/* 1. Greeting & Interactive Daily Goal Ring Header Card */}
       <StaggerItem>

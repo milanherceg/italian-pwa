@@ -105,7 +105,7 @@ export function TopStatusBar() {
             onClick={openQuickLookupModal}
             aria-label={t.nav.quickLookupAria}
             title={`${t.nav.quickLookup} (Ctrl+K / Cmd+K)`}
-            className="inline-flex size-9 items-center justify-center rounded-full border border-black/[0.08] bg-white/80 text-foreground transition-all hover:border-primary/35 hover:bg-accent/60 active:scale-[0.96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:border-white/[0.1] dark:bg-[#121D19]/80"
+            className="inline-flex size-10 items-center justify-center rounded-full border border-black/[0.08] bg-white/80 text-foreground transition-all hover:border-primary/35 hover:bg-accent/60 active:scale-[0.96] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:border-white/[0.1] dark:bg-[#121D19]/80"
           >
             <Search aria-hidden="true" className="size-4 text-primary" />
           </button>

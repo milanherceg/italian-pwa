@@ -6,7 +6,7 @@ import {
   speakItalian,
   stopItalianSpeech,
   type TtsPlaybackRate,
-} from "@/lib/tts";
+} from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
 interface AudioButtonProps {
@@ -23,12 +23,20 @@ export function AudioButton({
   const [activeRate, setActiveRate] = React.useState<TtsPlaybackRate | null>(
     null
   );
+  const activeRateRef = React.useRef<TtsPlaybackRate | null>(null);
 
   React.useEffect(() => {
+    activeRateRef.current = activeRate;
+  }, [activeRate]);
+
+  React.useEffect(() => {
+    setActiveRate(null);
     return () => {
-      // Stop if unmounted mid-utterance
+      if (activeRateRef.current !== null) {
+        stopItalianSpeech();
+      }
     };
-  }, []);
+  }, [text]);
 
   const handlePlay = (rate: TtsPlaybackRate) => {
     if (activeRate === rate) {

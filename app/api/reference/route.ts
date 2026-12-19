@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
-import { GEMINI_MODELS, generateStructured } from "@/lib/gemini";
+import {
+  GEMINI_MODELS,
+  generateStructured,
+  isGeminiConfigured,
+} from "@/lib/gemini";
 import {
   ReferenceEntrySchema,
   ReferenceRequestSchema,
@@ -7,19 +11,95 @@ import {
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/server";
 
-export const maxDuration = 60;
+export const maxDuration = 30;
 
-const REFERENCE_SYSTEM_INSTRUCTION = `You are a crisp, authoritative Italian reference dictionary & grammar guide for adult Croatian-speaking learners.
-Write ALL meanings, irregular notes, grammar titles, explanations, comparison table labels/notes, common traps, and sentence translations (the 'english' field) in natural, concise adult Croatian.
-Keep ALL Italian verbs, conjugations, example Italian sentences, and Italian comparison phrases strictly in Italian.
+const AI_TIMEOUT_MS = 18_000;
 
-Determine whether the user's query is:
-1. A specific Italian verb (or Croatian/English verb infinitive like "ići" / "to go" -> "andare", or an inflected form like "sarei" -> "essere"):
-   - Set entryType: "verb", populate 'verb' (and set 'grammar' to null).
-   - Provide infinitive, englishMeaning (in natural, concise adult Croatian), auxiliary ("essere", "avere", or "essere / avere"), concise irregularNote in Croatian (or null if regular), ALL 6 conjugation tables ("Presente", "Passato Prossimo", "Imperfetto", "Futuro Semplice", "Condizionale Presente", "Congiuntivo Presente") with io/tu/luiLei/noi/voi/loro forms, and 2 authentic Italian example sentences translated into Croatian.
-2. A grammar topic, preposition, pronoun, or construction (e.g. "ci vs ne", "congiuntivo", "da vs per", "passato prossimo vs imperfetto"):
-   - Set entryType: "grammar", populate 'grammar' (and set 'verb' to null).
-   - Provide title, concise explanation (max 120 words) in Croatian, a compact comparisonTable (2–5 rows), commonTrap in Croatian, and 3 authentic Italian example sentences translated into Croatian.`;
+const REFERENCE_SYSTEM_INSTRUCTION = `Ti si precizan, sažet talijansko-hrvatski i hrvatsko-talijanski rječnik i gramatički priručnik za odrasle govornike hrvatskog jezika.
+Sva značenja, gramatičke kategorije, savjete, bilješke, naslove i prijevode primjera piši isključivo na prirodnom hrvatskom jeziku.
+Sve talijanske riječi, oblike, konjugacije i talijanske primjere piši isključivo na talijanskom jeziku.
+Podržavaš oba smjera pretrage: hrvatski -> talijanski (npr. "žlica" -> "il cucchiaio") i talijanski -> hrvatski (npr. "cucchiaio" -> "žlica").
+
+Odredi vrstu unosa za korisnikov upit:
+1. Opća riječ, imenica, pridjev, prilog, prijedlog ili svakodnevni izraz (hrvatski ili talijanski, npr. "žlica", "cucchiaio", "più o meno", "stanco"):
+   - Postavi entryType: "dictionary", popuni 'dictionary' (a 'verb' i 'grammar' postavi na null).
+   - Popuni:
+     - italian: talijanska riječ ili izraz (za imenice uključi određeni član, npr. "il cucchiaio")
+     - lemma: osnovni oblik bez člana za SRS karticu (npr. "cucchiaio")
+     - partOfSpeechTag: vrsta riječi i izgovor/rod na hrvatskom (npr. "imenica (m.) · [kukˈkjajo]", "pridjev", "izraz")
+     - croatianMeaning: jasno hrvatsko značenje (ili 2-3 glavna značenja odvojena zarezom)
+     - grammarTip: kratki gramatički savjet na hrvatskom (rod, množina, prijedlog, ili nepravilnost)
+     - conjugationHint: kratka napomena o promjeni/konjugaciji na hrvatskom ako je relevantno, inače null
+     - examples: 1–2 kratke, životne talijanske rečenice s hrvatskim prijevodom.
+2. Talijanski ili hrvatski glagol (ili konjugirani oblik glagola, npr. "andare", "ići", "vado", "sarei"):
+   - Postavi entryType: "verb", popuni 'verb' (a 'dictionary' i 'grammar' postavi na null).
+   - Popuni infinitive, englishMeaning (na prirodnom hrvatskom jeziku!), auxiliary ("essere", "avere" ili "essere / avere"), sažet irregularNote na hrvatskom (ili null ako je pravilan), svih 6 tablica konjugacije ("Presente", "Passato Prossimo", "Imperfetto", "Futuro Semplice", "Condizionale Presente", "Congiuntivo Presente") s io/tu/luiLei/noi/voi/loro oblicima, i 2 autentična talijanska primjera s hrvatskim prijevodom u polju 'english'.
+3. Gramatička tema, usporedba ili konstrukcija (npr. "ci vs ne", "congiuntivo", "da vs per", "passato prossimo vs imperfetto"):
+   - Postavi entryType: "grammar", popuni 'grammar' (a 'dictionary' i 'verb' postavi na null).
+   - Popuni title, sažeto objašnjenje na hrvatskom (do 120 riječi), comparisonTable (2–5 redaka), commonTrap na hrvatskom, i 3 autentična talijanska primjera s hrvatskim prijevodom u polju 'english'.`;
+
+class TimeoutError extends Error {
+  constructor() {
+    super("AI_TIMEOUT");
+    this.name = "TimeoutError";
+  }
+}
+
+function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const timer = setTimeout(() => reject(new TimeoutError()), ms);
+    promise.then(
+      (val) => {
+        clearTimeout(timer);
+        resolve(val);
+      },
+      (err) => {
+        clearTimeout(timer);
+        reject(err);
+      }
+    );
+  });
+}
+
+function classifyGeminiError(err: unknown): { status: number; message: string } {
+  if (err instanceof TimeoutError) {
+    return {
+      status: 504,
+      message: "AI rječnik nije odgovorio na vrijeme (isteklo je 18 s). Pokušaj ponovno.",
+    };
+  }
+
+  const raw = err instanceof Error ? err.message : String(err);
+
+  if (/\b429\b|RESOURCE_EXHAUSTED|quota|rate.?limit/i.test(raw)) {
+    return {
+      status: 429,
+      message:
+        "Dosegnuto je dnevno ili minutno ograničenje AI upita (429). Pričekaj minutu i pokušaj ponovno.",
+    };
+  }
+
+  if (/\b503\b|\b502\b|UNAVAILABLE|high demand|overloaded/i.test(raw)) {
+    return {
+      status: 503,
+      message:
+        "AI model je trenutno privremeno zauzet (503). Pokušaj ponovno za nekoliko trenutaka.",
+    };
+  }
+
+  if (/fetch failed|ENOTFOUND|ECONNREFUSED|ECONNRESET|network/i.test(raw)) {
+    return {
+      status: 502,
+      message:
+        "Mrežna greška pri povezivanju s AI rječnikom. Provjeri internetsku vezu.",
+    };
+  }
+
+  return {
+    status: 500,
+    message: "Pretraga AI rječnika trenutno nije uspjela. Pokušaj ponovno.",
+  };
+}
 
 export async function POST(request: Request) {
   try {
@@ -31,7 +111,7 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "Niste prijavljeni." }, { status: 401 });
     }
 
-    const rawBody: unknown = await request.json();
+    const rawBody: unknown = await request.json().catch(() => null);
     const parsed = ReferenceRequestSchema.safeParse(rawBody);
     if (!parsed.success) {
       return NextResponse.json(
@@ -40,44 +120,67 @@ export async function POST(request: Request) {
       );
     }
 
-    const queryKey = parsed.data.query.trim().toLowerCase();
+    const queryKey = `v2:${parsed.data.query.trim().toLowerCase()}`;
+    const legacyKey = parsed.data.query.trim().toLowerCase();
 
     if (isSupabaseConfigured()) {
-      const { data: cached } = await supabase
-        .from("reference_cache")
-        .select("entry_type, payload")
-        .eq("query_key", queryKey)
-        .maybeSingle();
+      try {
+        const { data: cached } = await supabase
+          .from("reference_cache")
+          .select("entry_type, payload")
+          .in("query_key", [queryKey, legacyKey])
+          .limit(1)
+          .maybeSingle();
 
-      if (cached?.payload) {
-        const validated = ReferenceEntrySchema.safeParse(cached.payload);
-        if (validated.success) {
-          return NextResponse.json({
-            ...validated.data,
-            cached: true,
-          });
+        if (cached?.payload) {
+          const validated = ReferenceEntrySchema.safeParse(cached.payload);
+          if (validated.success) {
+            return NextResponse.json({
+              ...validated.data,
+              cached: true,
+            });
+          }
         }
+      } catch {
+        // Cache read failure is non-fatal
       }
     }
 
-    const { data } = await generateStructured({
-      model: GEMINI_MODELS.DEFAULT,
-      thinkingLevel: "low",
-      store: false,
-      systemInstruction: REFERENCE_SYSTEM_INSTRUCTION,
-      prompt: `Look up this Italian verb or grammar query (respond in Croatian): "${parsed.data.query}"`,
-      schema: ReferenceEntrySchema,
-    });
+    if (!isGeminiConfigured()) {
+      return NextResponse.json(
+        {
+          error:
+            "AI rječnik nije konfiguriran na poslužitelju (nedostaje GEMINI_API_KEY).",
+        },
+        { status: 503 }
+      );
+    }
+
+    const { data } = await withTimeout(
+      generateStructured({
+        model: GEMINI_MODELS.FAST,
+        thinkingLevel: "low",
+        store: false,
+        systemInstruction: REFERENCE_SYSTEM_INSTRUCTION,
+        prompt: `Pretraži u hrvatsko-talijanskom rječniku i priručniku (odgovori na hrvatskom): "${parsed.data.query}"`,
+        schema: ReferenceEntrySchema,
+      }),
+      AI_TIMEOUT_MS
+    );
 
     if (isSupabaseConfigured()) {
-      await supabase.from("reference_cache").upsert(
-        {
-          query_key: queryKey,
-          entry_type: data.entryType,
-          payload: data as unknown as Record<string, unknown>,
-        },
-        { onConflict: "query_key" }
-      );
+      try {
+        await supabase.from("reference_cache").upsert(
+          {
+            query_key: queryKey,
+            entry_type: data.entryType === "dictionary" ? "grammar" : data.entryType,
+            payload: data as unknown as Record<string, unknown>,
+          },
+          { onConflict: "query_key" }
+        );
+      } catch {
+        // Non-fatal if cache table has a legacy check constraint on entry_type
+      }
     }
 
     return NextResponse.json({
@@ -85,8 +188,10 @@ export async function POST(request: Request) {
       cached: false,
     });
   } catch (err) {
-    const message =
-      err instanceof Error ? err.message : "Pretraga priručnika nije uspjela.";
-    return NextResponse.json({ error: message }, { status: 500 });
+    const classified = classifyGeminiError(err);
+    return NextResponse.json(
+      { error: classified.message },
+      { status: classified.status }
+    );
   }
 }

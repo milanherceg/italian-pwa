@@ -1,4 +1,9 @@
 import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
+import {
+  cleanTargetForDisplay,
+  expandTargetVariants,
+  gradeItalianAnswer,
+} from "@/lib/italian/answer-grader";
 import type { Lesson } from "@/lib/schemas/lesson";
 
 export type ExerciseType =
@@ -192,47 +197,22 @@ export function evaluateSpokenItalian(
   targetItalian: string,
   acceptableVariants: readonly string[] = []
 ): SpeechEvalResult {
-  const normTranscript = normalizeItalianForCompare(transcript);
-  const spokenWords = new Set(normTranscript.split(" ").filter(Boolean));
-  const candidates = [targetItalian, ...acceptableVariants].filter(Boolean);
-
-  let bestScore = 0;
-  let bestTarget = targetItalian;
-
-  for (const candidate of candidates) {
-    const normCand = normalizeItalianForCompare(candidate);
-    if (!normCand) continue;
-    if (normTranscript === normCand) {
-      bestScore = 1;
-      bestTarget = candidate;
-      break;
-    }
-
-    const candWords = normCand.split(" ").filter(Boolean);
-    const matchedCount = candWords.filter((w) => spokenWords.has(w)).length;
-    const wordOverlap = candWords.length > 0 ? matchedCount / candWords.length : 0;
-
-    const maxLen = Math.max(normTranscript.length, normCand.length);
-    const levSim =
-      maxLen > 0 ? 1 - levenshtein(normTranscript, normCand) / maxLen : 0;
-
-    const combined = Math.max(wordOverlap, levSim);
-    if (combined > bestScore) {
-      bestScore = combined;
-      bestTarget = candidate;
-    }
-  }
-
-  const targetWords = targetItalian.trim().split(/\s+/).filter(Boolean);
-  const bestNormWords = normalizeItalianForCompare(bestTarget).split(" ");
-  const matchedWords = targetWords.map((word, idx) => {
-    const norm = normalizeItalianForCompare(word);
-    return spokenWords.has(norm) || (bestNormWords[idx] ? spokenWords.has(bestNormWords[idx]) : false);
+  const graded = gradeItalianAnswer(transcript, targetItalian, {
+    mode: "speech",
+    acceptableVariants,
   });
 
+  const cleanTarget = cleanTargetForDisplay(graded.matchedVariant || targetItalian);
+  const targetWords = cleanTarget.trim().split(/\s+/).filter(Boolean);
+  const normTranscript = normalizeItalianForCompare(transcript);
+  const spokenWords = new Set(normTranscript.split(" ").filter(Boolean));
+  const matchedWords = targetWords.map((word) =>
+    graded.isCorrect ? true : spokenWords.has(normalizeItalianForCompare(word))
+  );
+
   return {
-    passed: bestScore >= 0.78,
-    similarity: Math.round(bestScore * 100),
+    passed: graded.isCorrect,
+    similarity: graded.score,
     matchedWords,
     targetWords,
   };
@@ -381,7 +361,9 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
   // 3. WORD BANK (from activeRecallDrills + vocabulary examples)
   const recallItems = lesson.activeRecallDrills ?? [];
   for (const rc of recallItems.slice(0, 2)) {
-    const tokens = tokenizeItalianSentence(rc.targetItalian);
+    const expanded = expandTargetVariants(rc.targetItalian);
+    const primaryTarget = expanded[0] ?? cleanTargetForDisplay(rc.targetItalian);
+    const tokens = tokenizeItalianSentence(primaryTarget);
     if (tokens.length < 2) continue;
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
@@ -393,8 +375,10 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       type: "word_bank",
       prompt: "Složi rečenicu na talijanskom",
       cueCroatian: rc.englishCue,
-      targetItalian: rc.targetItalian,
-      acceptableVariants: rc.acceptableVariants ?? [],
+      targetItalian: primaryTarget,
+      acceptableVariants: Array.from(
+        new Set([...expanded, ...(rc.acceptableVariants ?? [])])
+      ),
       targetTokens: tokens,
       bankTokens: deterministicShuffle([...tokens, ...distractors], rng),
       whyExplanation: rc.keyGrammarPoint || fallbackWhy,
@@ -403,10 +387,13 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
 
   // Add one extra word_bank from vocabulary example if needed
   const vocabEx = lesson.vocabulary.find(
-    (v) => tokenizeItalianSentence(v.exampleItalian).length >= 3
+    (v) => tokenizeItalianSentence(cleanTargetForDisplay(v.exampleItalian)).length >= 3
   );
   if (vocabEx) {
-    const tokens = tokenizeItalianSentence(vocabEx.exampleItalian);
+    const cleanVocabTarget =
+      expandTargetVariants(vocabEx.exampleItalian)[0] ??
+      cleanTargetForDisplay(vocabEx.exampleItalian);
+    const tokens = tokenizeItalianSentence(cleanVocabTarget);
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
       vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
@@ -498,7 +485,9 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
         }));
 
   for (const spk of speakSource) {
-    const tokens = tokenizeItalianSentence(spk.target);
+    const expandedSpk = expandTargetVariants(spk.target);
+    const cleanSpkTarget = expandedSpk[0] ?? cleanTargetForDisplay(spk.target);
+    const tokens = tokenizeItalianSentence(cleanSpkTarget);
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
       vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
@@ -510,8 +499,10 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       type: "speak_mic",
       prompt: "Izgovori na talijanskom",
       cueCroatian: spk.cue,
-      targetItalian: spk.target,
-      acceptableVariants: spk.variants,
+      targetItalian: cleanSpkTarget,
+      acceptableVariants: Array.from(
+        new Set([...expandedSpk, ...spk.variants])
+      ),
       fallbackTokens: tokens,
       fallbackBankTokens: deterministicShuffle([...tokens, ...distractors], rng),
       whyExplanation: spk.why,

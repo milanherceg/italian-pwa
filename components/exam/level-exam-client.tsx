@@ -19,6 +19,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import { gradeItalianAnswer } from "@/lib/italian/answer-grader";
 import { getNextCefrLevel } from "@/lib/progression";
 import {
   EXAM_PASS_PERCENT,
@@ -26,18 +27,6 @@ import {
 } from "@/lib/schemas/exam";
 import type { CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
-
-function normalizeExamAnswer(text: string, tolerant: boolean): string {
-  const base = text
-    .trim()
-    .toLowerCase()
-    .replace(/[’`]/g, "'")
-    .replace(/\s+/g, " ");
-  if (!tolerant) return base;
-  const critical = new Set(["è", "dà", "lì", "là", "sì"]);
-  if (base.split(" ").some((w) => critical.has(w))) return base;
-  return base.normalize("NFD").replace(/\p{Diacritic}/gu, "");
-}
 
 function isQuestionCorrect(
   question: ExamQuestion,
@@ -49,13 +38,11 @@ function isQuestionCorrect(
   if (question.type === "multiple_choice") {
     return trimmed === question.correctAnswer.trim();
   }
-  const normalizedUser = normalizeExamAnswer(trimmed, tolerant);
-  const candidates = [question.correctAnswer, ...question.acceptableAnswers];
-  return candidates.some(
-    (candidate) =>
-      candidate.trim().length > 0 &&
-      normalizeExamAnswer(candidate, tolerant) === normalizedUser
-  );
+  return gradeItalianAnswer(trimmed, question.correctAnswer, {
+    mode: "typing",
+    acceptableVariants: question.acceptableAnswers,
+    tolerantAccents: tolerant,
+  }).isCorrect;
 }
 
 function renderSentenceWithBlank(sentence: string) {

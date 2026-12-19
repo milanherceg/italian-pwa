@@ -33,7 +33,7 @@ export function useKeyboardShortcuts(
 
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey) return;
-      if (document.querySelector("dialog[open]")) return;
+      if (document.querySelector('dialog[open], [role="dialog"][aria-modal="true"]')) return;
 
       const editable = isEditableTarget(event.target);
       if (editable) {

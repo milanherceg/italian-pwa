@@ -26,11 +26,12 @@ import {
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { gradeItalianAnswer } from "@/lib/italian/answer-grader";
 import {
   recordReviewActivity,
   saveVocabularyCardToSrs,
 } from "@/lib/study-db";
-import { speakItalian, stopItalianSpeech } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { CEFR_LEVELS, type CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import {
@@ -41,33 +42,20 @@ import {
   type VerbTenseKey,
 } from "@/lib/verbs/italian-verbs";
 
-const CRITICAL_ACCENT_WORDS = new Set(["è", "dà", "lì", "là", "sì"]);
-
-function stripAccents(value: string): string {
-  return value.normalize("NFD").replace(/\p{Diacritic}/gu, "");
-}
-
 function gradeVerbAnswer(
   userInput: string,
-  expected: string
-): { isCorrect: boolean; accentWarning: boolean } {
-  const cleanUser = userInput.trim().toLowerCase().replace(/\s+/g, " ");
-  const cleanExpected = expected.trim().toLowerCase().replace(/\s+/g, " ");
-
-  if (cleanUser === cleanExpected) {
-    return { isCorrect: true, accentWarning: false };
-  }
-
-  const expectedWords = cleanExpected.split(" ");
-  if (expectedWords.some((w) => CRITICAL_ACCENT_WORDS.has(w))) {
-    return { isCorrect: false, accentWarning: false };
-  }
-
-  if (stripAccents(cleanUser) === stripAccents(cleanExpected)) {
-    return { isCorrect: true, accentWarning: true };
-  }
-
-  return { isCorrect: false, accentWarning: false };
+  expected: string,
+  tolerantAccents: boolean
+): { isCorrect: boolean; accentWarning: boolean; note?: string } {
+  const result = gradeItalianAnswer(userInput, expected, {
+    mode: "typing",
+    tolerantAccents,
+  });
+  return {
+    isCorrect: result.isCorrect,
+    accentWarning: Boolean(result.note),
+    note: result.note,
+  };
 }
 
 type TenseFilter = VerbTenseKey | "mixed";
@@ -160,7 +148,11 @@ export function VerbTrainerClient() {
 
   const evaluateAnswer = (rawAnswer: string) => {
     if (!currentQuestion || checkedResult) return;
-    const result = gradeVerbAnswer(rawAnswer, currentQuestion.expectedAnswer);
+    const result = gradeVerbAnswer(
+      rawAnswer,
+      currentQuestion.expectedAnswer,
+      settings.accentGrading !== "strict"
+    );
     setCheckedResult(result);
 
     setPracticedMap((prev) => {
@@ -198,6 +190,12 @@ export function VerbTrainerClient() {
       speakItalian(currentQuestion.completedSentence, { rate: 0.85 });
     }
   };
+
+  React.useEffect(() => {
+    return () => {
+      stopItalianSpeech();
+    };
+  }, []);
 
   const handleNext = () => {
     stopItalianSpeech();

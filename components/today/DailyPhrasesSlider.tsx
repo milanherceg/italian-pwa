@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { getDailyPhrasesForLevel } from "@/lib/curriculum/daily-phrases";
 import { saveReaderTokenToSrs } from "@/lib/study-db";
-import { speakItalian } from "@/lib/tts";
+import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import type { CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -41,14 +41,25 @@ export function DailyPhrasesSlider({ activeLevel }: DailyPhrasesSliderProps) {
     });
   };
 
+  React.useEffect(() => {
+    return () => {
+      stopItalianSpeech();
+    };
+  }, []);
+
   const handleSpeak = (
     e: React.MouseEvent,
     id: string,
     italianText: string
   ) => {
     e.stopPropagation();
+    if (speakingId === id) {
+      stopItalianSpeech();
+      setSpeakingId(null);
+      return;
+    }
     setSpeakingId(id);
-    speakItalian(italianText, {
+    void speakItalian(italianText, {
       rate: 0.85,
       onEnd: () => setSpeakingId((curr) => (curr === id ? null : curr)),
       onError: () => setSpeakingId((curr) => (curr === id ? null : curr)),

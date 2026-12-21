@@ -15,6 +15,7 @@ import {
   SkipForward,
   Volume2,
 } from "lucide-react";
+import { useActiveCefrLevel } from "@/components/shell/nav-items";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -48,6 +49,7 @@ const SPEED_OPTIONS: readonly TtsPlaybackRate[] = [0.75, 0.85, 1.0];
 
 export function HandsFreeClient() {
   const { settings } = useSettings();
+  const activeLevel = useActiveCefrLevel();
 
   const [source, setSource] = React.useState<HandsFreeSource>("daily");
   const [customPack, setCustomPack] = React.useState<CustomPack | null>(null);
@@ -121,10 +123,10 @@ export function HandsFreeClient() {
     }
     return buildHandsFreeDeck({
       source,
-      activeLevel: settings.activeCefrLevel,
+      activeLevel,
       srsCards,
     });
-  }, [customPack, source, settings.activeCefrLevel, srsCards]);
+  }, [customPack, source, activeLevel, srsCards]);
 
   const clearTimers = React.useCallback(() => {
     if (timerRef.current !== null) {

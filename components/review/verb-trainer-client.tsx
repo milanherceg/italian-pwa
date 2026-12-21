@@ -23,6 +23,7 @@ import {
   AnimatedProgressBar,
   TactilePress,
 } from "@/components/motion/MotionPrimitives";
+import { useActiveCefrLevel } from "@/components/shell/nav-items";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -67,9 +68,10 @@ type TenseFilter = VerbTenseKey | "mixed";
 type LevelFilter = CefrLevel | "all";
 type SessionLength = 8 | 12 | 16;
 
-export function VerbTrainerClient() {
+export function VerbTrainerClient({ embedded = false }: { embedded?: boolean }) {
   const router = useRouter();
   const { settings } = useSettings();
+  const activeLevel = useActiveCefrLevel();
   const shouldReduceMotion = useReducedMotion();
   const inputRef = React.useRef<HTMLInputElement | null>(null);
   const startTimeRef = React.useRef<number>(0);
@@ -77,9 +79,7 @@ export function VerbTrainerClient() {
   // Setup state
   const [selectedTense, setSelectedTense] =
     React.useState<TenseFilter>("presente");
-  const [levelFilter, setLevelFilter] = React.useState<LevelFilter>(
-    settings.activeCefrLevel ?? "A1"
-  );
+  const [levelFilter, setLevelFilter] = React.useState<LevelFilter>(activeLevel);
   const [sessionLength, setSessionLength] = React.useState<SessionLength>(8);
 
   // Active drill state
@@ -304,19 +304,27 @@ export function VerbTrainerClient() {
   // ---------------------------------------------------------------------------
   if (queue.length === 0) {
     return (
-      <div className="mx-auto flex w-full max-w-2xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8">
-        <div className="flex items-center justify-between gap-2">
-          <button
-            type="button"
-            onClick={() => router.push("/review")}
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/80 px-3.5 text-xs font-semibold text-foreground transition-colors hover:border-primary/35 dark:border-white/[0.1] dark:bg-[#121D19]/80"
-          >
-            <ArrowLeft aria-hidden="true" className="size-4" />
-            <span>Ponavljanje</span>
-          </button>
+      <div
+        className={
+          embedded
+            ? "flex flex-col gap-5"
+            : "mx-auto flex w-full max-w-2xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8"
+        }
+      >
+        {!embedded && (
+          <div className="flex items-center justify-between gap-2">
+            <button
+              type="button"
+              onClick={() => router.push("/review")}
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/80 px-3.5 text-xs font-semibold text-foreground transition-colors hover:border-primary/35 dark:border-white/[0.1] dark:bg-[#121D19]/80"
+            >
+              <ArrowLeft aria-hidden="true" className="size-4" />
+              <span>Ponavljanje</span>
+            </button>
 
-          <Badge variant="accent">36 talijanskih glagola</Badge>
-        </div>
+            <Badge variant="accent">36 talijanskih glagola</Badge>
+          </div>
+        )}
 
         <section className="rounded-3xl border border-black/[0.06] bg-white/80 p-6 shadow-sm backdrop-blur-md sm:p-7 dark:border-white/[0.08] dark:bg-[#121D19]/80">
           <div className="flex items-start gap-3.5">

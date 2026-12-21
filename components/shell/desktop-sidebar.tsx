@@ -10,6 +10,7 @@ import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import {
   APP_TABS,
+  useActiveCefrLevel,
   useDueReviewsCount,
 } from "@/components/shell/nav-items";
 import { ThemeToggleButton } from "@/components/shell/theme-toggle";
@@ -24,6 +25,7 @@ export function DesktopSidebar() {
   const dueCount = useDueReviewsCount();
   const { t } = useTranslation();
   const { settings, hydrated } = useSettings();
+  const activeLevel = useActiveCefrLevel();
   const shouldReduceMotion = useReducedMotion();
   const showWinter = hydrated && settings.winterAtmosphere;
   const [signingOut, setSigningOut] = React.useState(false);
@@ -82,7 +84,7 @@ export function DesktopSidebar() {
               )}
             </div>
             <span className="text-[11px] font-medium text-muted-foreground">
-              CEFR A1–B2
+              CEFR {activeLevel}
             </span>
           </div>
         </Link>
@@ -185,7 +187,7 @@ export function DesktopSidebar() {
               {t.nav.adultImmersion}
             </p>
           </div>
-          <Badge variant="accent">A1–B2</Badge>
+          <Badge variant="accent">{activeLevel}</Badge>
         </div>
 
         <div className="flex flex-col items-center gap-2 lg:grid lg:grid-cols-2">

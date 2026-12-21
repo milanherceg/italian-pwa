@@ -49,7 +49,7 @@ export function BottomNav() {
     >
       <nav
         aria-label={t.nav.primaryNav}
-        className="mx-auto grid h-16 w-full max-w-lg grid-cols-5 items-stretch px-1.5"
+        className="mx-auto grid h-16 w-full max-w-lg grid-cols-4 items-stretch px-1.5"
       >
         {APP_TABS.map(({ href, labelKey, icon: Icon }) => {
           const label = t.nav[labelKey];

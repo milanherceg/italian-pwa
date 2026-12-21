@@ -458,18 +458,6 @@ export function ReaderLibraryClient() {
             Situacijski dijalozi
           </button>
         </div>
-
-        <Link
-          href="/culture"
-          prefetch={false}
-          className="inline-flex min-h-10 items-center justify-between gap-2 rounded-2xl border border-amber-500/25 bg-amber-500/[0.08] px-3.5 text-xs font-semibold text-amber-900 transition-colors hover:bg-amber-500/15 dark:text-amber-200 sm:justify-center"
-        >
-          <span className="inline-flex items-center gap-1.5">
-            <Hand aria-hidden="true" className="size-3.5 text-amber-600 dark:text-amber-400" />
-            <span>Geste i nepisana pravila</span>
-          </span>
-          <ArrowRight aria-hidden="true" className="size-3.5" />
-        </Link>
       </div>
 
       {readerTab === "dialogues" ? (

@@ -28,7 +28,7 @@ export default function ReaderPage() {
         eyebrow="Čitanje s razumijevanjem"
         title="Čitač"
         description="Čitaj autentične talijanske priče uz audio izgovor rečenicu po rečenicu, trenutni prijevod i spremanje riječi u kartice."
-        cefrBadge="A1–B2"
+        cefrBadge="auto"
       />
 
       <Suspense

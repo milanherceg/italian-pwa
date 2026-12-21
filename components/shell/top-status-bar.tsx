@@ -9,6 +9,7 @@ import { openQuickLookupModal } from "@/lib/quick-lookup-trigger";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import {
   getTabTitleForPath,
+  useActiveCefrLevel,
   useUserStatusMetrics,
 } from "@/components/shell/nav-items";
 import { useTranslation } from "@/lib/i18n/useTranslation";
@@ -21,7 +22,7 @@ export function TopStatusBar() {
   const { streakDays, totalXp, username } = useUserStatusMetrics();
 
   const showWinter = hydrated && settings.winterAtmosphere;
-  const activeLevel = hydrated ? settings.activeCefrLevel : "A2";
+  const activeLevel = useActiveCefrLevel();
   const tabTitle = getTabTitleForPath(pathname);
   const isSettings = pathname === "/settings";
   const userInitial = username ? username.charAt(0).toUpperCase() : null;

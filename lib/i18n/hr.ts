@@ -3,9 +3,9 @@ import type { Translations } from "@/lib/i18n/types";
 export const hr: Translations = {
   nav: {
     today: "Danas",
-    path: "Staza",
+    path: "Putovanje",
     reader: "Čitač",
-    review: "Ponovi",
+    review: "Vježba",
     progress: "Napredak",
     settings: "Postavke",
     quickLookup: "Brza pretraga",

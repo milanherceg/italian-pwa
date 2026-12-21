@@ -6,14 +6,17 @@ import {
   ArrowLeft,
   ArrowRight,
   Award,
+  BarChart3,
   CheckCircle2,
   Compass,
   Lock,
+  MapPin,
   Sparkles,
   Stamp,
   Volume2,
   X,
 } from "lucide-react";
+import { CultureClient } from "@/components/culture/culture-client";
 import { ItalyJourneyMap } from "@/components/passport/ItalyJourneyMap";
 import {
   PassportStamp,
@@ -30,6 +33,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
+import { getActiveCefrLevel } from "@/lib/curriculum/cefr-level";
 import {
   computeEarnedBadges,
   type UnitBadgeInput,
@@ -178,6 +182,16 @@ export function PassportClient() {
   const [snapshot, setSnapshot] =
     React.useState<PassportSnapshot>(EMPTY_SNAPSHOT);
   const [loading, setLoading] = React.useState(supabaseReady);
+  const [activeTab, setActiveTab] = React.useState<"map" | "culture">("map");
+  const activeLevel = React.useMemo(
+    () =>
+      getActiveCefrLevel({
+        passedLevels: settings.passedLevels,
+        countsByLevel: snapshot.lessonCountsByLevel,
+        preferredLevel: settings.activeCefrLevel,
+      }),
+    [settings.passedLevels, settings.activeCefrLevel, snapshot.lessonCountsByLevel]
+  );
   const [selectedLevel, setSelectedLevel] = React.useState<CefrLevel>("A1");
   const [activeStamp, setActiveStamp] =
     React.useState<PassportStampData | null>(null);
@@ -446,15 +460,15 @@ export function PassportClient() {
           className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/75 px-3.5 text-xs font-medium text-foreground backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/75"
         >
           <ArrowLeft aria-hidden="true" className="size-3.5" />
-          <span>Natrag na Stazu</span>
+          <span>Natrag na Putovanje</span>
         </Link>
 
         <Link
-          href="/culture"
-          className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3.5 text-xs font-semibold text-amber-800 transition-colors hover:bg-amber-500/15 dark:text-amber-300"
+          href="/progress"
+          className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-emerald-600/25 bg-emerald-600/10 px-3.5 text-xs font-semibold text-emerald-800 transition-colors hover:bg-emerald-600/15 dark:text-emerald-300"
         >
-          <Sparkles aria-hidden="true" className="size-3.5" />
-          <span>Geste &amp; kultura</span>
+          <BarChart3 aria-hidden="true" className="size-3.5" />
+          <span>Napredak</span>
           <ArrowRight aria-hidden="true" className="size-3.5" />
         </Link>
       </div>
@@ -472,7 +486,7 @@ export function PassportClient() {
             </Badge>
           </div>
           <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">
-            REPUBBLICA ITALIANA · A1–B2
+            REPUBBLICA ITALIANA · CEFR {activeLevel}
           </span>
         </div>
         <h1 className="font-serif text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
@@ -484,6 +498,48 @@ export function PassportClient() {
         </p>
       </header>
 
+      {/* 2-Tab Segmented Switcher */}
+      <div
+        role="tablist"
+        aria-label="Sekcije putovnice"
+        className="grid grid-cols-2 gap-1.5 rounded-2xl border border-border/80 bg-secondary/70 p-1.5"
+      >
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === "map"}
+          onClick={() => setActiveTab("map")}
+          className={cn(
+            "flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 text-xs font-semibold transition-all",
+            activeTab === "map"
+              ? "bg-card text-primary shadow-xs"
+              : "text-muted-foreground hover:text-foreground"
+          )}
+        >
+          <MapPin aria-hidden="true" className="size-4" />
+          <span>Karta i Pečati</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === "culture"}
+          onClick={() => setActiveTab("culture")}
+          className={cn(
+            "flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 text-xs font-semibold transition-all",
+            activeTab === "culture"
+              ? "bg-card text-primary shadow-xs"
+              : "text-muted-foreground hover:text-foreground"
+          )}
+        >
+          <Sparkles aria-hidden="true" className="size-4" />
+          <span>Razglednice i Geste</span>
+        </button>
+      </div>
+
+      {activeTab === "culture" ? (
+        <CultureClient embedded />
+      ) : (
+        <>
       {/* Interactive SVG Map of Italy */}
       <section aria-label="Karta Italije">
         <ItalyJourneyMap
@@ -580,6 +636,8 @@ export function PassportClient() {
           </CardContent>
         </Card>
       </div>
+        </>
+      )}
 
       {/* Stamp Detail Modal */}
       {activeStamp && (

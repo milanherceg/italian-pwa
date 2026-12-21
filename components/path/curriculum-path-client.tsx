@@ -14,8 +14,8 @@ import {
   Lock,
   MapPin,
   MessageCircle,
+  Mic,
   Play,
-  Stamp,
   Trophy,
   X,
   Zap,
@@ -46,6 +46,10 @@ import {
   computeEarnedBadges,
   getModuleStoryEpisode,
 } from "@/lib/curriculum/story-journey";
+import {
+  VOICE_MISSIONS,
+  type VoiceMission,
+} from "@/lib/curriculum/voice-missions";
 import type { ModuleGrammarGuide } from "@/lib/grammar/types";
 import { useTranslation } from "@/lib/i18n/useTranslation";
 import {
@@ -211,6 +215,26 @@ function getLessonTypeInfo(lesson: PathLessonItem): {
 // S-curve horizontal offsets (% of container width from center) for L1..L4
 const S_CURVE_OFFSETS_PX = [0, 56, 0, -56] as const;
 
+const PATH_VOICE_MISSION_SLOTS: Record<string, string> = {
+  "A1:2": "a1-espresso-roma",
+  "A1:6": "a1-stazione-firenze",
+  "A2:3": "a2-trattoria",
+  "A2:7": "a2-checkin-appartamento",
+  "B1:4": "b1-farmacia",
+  "B1:8": "b1-milano-amico",
+  "B2:4": "b2-volo-ritardo",
+  "B2:8": "b2-aperitivo-lavoro",
+};
+
+function getMissionForUnit(
+  level: CefrLevel,
+  unitNumber: number
+): VoiceMission | null {
+  const missionId = PATH_VOICE_MISSION_SLOTS[`${level}:${unitNumber}`];
+  if (!missionId) return null;
+  return VOICE_MISSIONS.find((m) => m.id === missionId) ?? null;
+}
+
 export function CurriculumPathClient({
   modules: initialModules,
   initialLevel: initialLevelProp,
@@ -353,18 +377,21 @@ export function CurriculumPathClient({
 
   const [badgesExpanded, setBadgesExpanded] = React.useState(false);
 
-  // Selected lesson bottom sheet / modal state
+  // Selected lesson & voice mission bottom sheet / modal state
   const [selectedLesson, setSelectedLesson] =
     React.useState<PathLessonItem | null>(null);
+  const [selectedMission, setSelectedMission] =
+    React.useState<VoiceMission | null>(null);
   const [mounted, setMounted] = React.useState(false);
   const startSheetTitleId = React.useId();
+  const missionSheetTitleId = React.useId();
 
   React.useEffect(() => {
     setMounted(true);
   }, []);
 
   React.useEffect(() => {
-    if (!selectedLesson) return;
+    if (!selectedLesson && !selectedMission) return;
 
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -372,6 +399,7 @@ export function CurriculumPathClient({
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setSelectedLesson(null);
+        setSelectedMission(null);
       }
     };
     window.addEventListener("keydown", handleKeyDown);
@@ -380,7 +408,7 @@ export function CurriculumPathClient({
       document.body.style.overflow = prevOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [selectedLesson]);
+  }, [selectedLesson, selectedMission]);
 
   const activeNodeRef = React.useRef<HTMLButtonElement | null>(null);
 
@@ -619,31 +647,6 @@ export function CurriculumPathClient({
         </div>
       </div>
 
-      {/* Compact Passport Banner */}
-      <Link
-        href="/passport"
-        prefetch={false}
-        className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/25 bg-gradient-to-r from-amber-500/[0.06] via-card to-emerald-500/[0.06] px-4 py-3 transition-colors hover:border-primary/40"
-      >
-        <div className="flex min-w-0 items-center gap-3">
-          <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-700 dark:text-amber-300">
-            <Stamp aria-hidden="true" className="size-4" />
-          </span>
-          <div className="min-w-0">
-            <p className="truncate text-sm font-semibold text-foreground">
-              Parla Putovnica &amp; Karta Italije
-            </p>
-            <p className="truncate text-xs text-muted-foreground">
-              Istraži svoj put od Rima do Venecije i skupi pečate poglavlja
-            </p>
-          </div>
-        </div>
-        <ArrowRight
-          aria-hidden="true"
-          className="size-4 shrink-0 text-muted-foreground"
-        />
-      </Link>
-
       {/* Locked Level Card OR Story-Driven Winding Path */}
       {!isSelectedUnlocked && prevLevel && prevCompletion ? (
         <Card className="border-border/80 bg-card/95 p-6 shadow-xs">
@@ -872,6 +875,10 @@ export function CurriculumPathClient({
               ).length;
               const isUnitCompleted =
                 mod.lessons.length > 0 && completedInUnit >= mod.lessons.length;
+              const unitMission = getMissionForUnit(
+                selectedLevel,
+                episode.unitNumber
+              );
 
               return (
                 <section key={mod.id} className="flex flex-col gap-6">
@@ -1048,6 +1055,22 @@ export function CurriculumPathClient({
                           </div>
                         );
                       })}
+
+                      {unitMission && (
+                        <div className="relative flex w-full flex-col items-center pt-1">
+                          <button
+                            type="button"
+                            onClick={() => setSelectedMission(unitMission)}
+                            aria-label={`Glasovna misija: ${unitMission.title}`}
+                            className="group relative flex h-[72px] w-[72px] items-center justify-center rounded-full border-b-4 border-amber-800/45 bg-gradient-to-br from-amber-500 to-orange-600 text-white shadow-md transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                          >
+                            <Mic aria-hidden="true" className="size-7" />
+                          </button>
+                          <span className="mt-1.5 max-w-[160px] text-center text-xs font-semibold leading-tight text-amber-800 dark:text-amber-300">
+                            {unitMission.title}
+                          </span>
+                        </div>
+                      )}
                     </div>
                   )}
                 </section>
@@ -1183,6 +1206,86 @@ export function CurriculumPathClient({
                 >
                   <BookOpen aria-hidden="true" className="size-4" />
                   <span>Gramatički vodič</span>
+                </button>
+              </div>
+            </div>
+          </div>,
+          document.body
+        )}
+
+      {/* Voice Mission Bottom Sheet (mobile) / Centered Modal (desktop) via Portal */}
+      {mounted &&
+        selectedMission &&
+        createPortal(
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby={missionSheetTitleId}
+            className="fixed inset-0 z-[80] flex items-end justify-center md:items-center md:p-4"
+          >
+            <div
+              aria-hidden="true"
+              onClick={() => setSelectedMission(null)}
+              className="fixed inset-0 bg-black/50 backdrop-blur-[2px]"
+            />
+
+            <div className="relative z-10 w-full max-w-lg rounded-t-3xl border border-border bg-card px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] text-card-foreground shadow-2xl md:rounded-3xl md:p-6">
+              <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-border md:hidden" />
+
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <Badge variant="accent">
+                      Glasovna misija · {selectedMission.goals.length} cilja
+                    </Badge>
+                    <span className="text-xs font-medium text-muted-foreground">
+                      {selectedMission.location}
+                    </span>
+                  </div>
+                  <h4
+                    id={missionSheetTitleId}
+                    className="mt-2 break-words font-serif text-xl font-semibold tracking-tight text-foreground"
+                  >
+                    {selectedMission.title}
+                  </h4>
+                  <p className="mt-1 text-xs font-medium text-muted-foreground">
+                    Sugovornik: {selectedMission.characterName} ({selectedMission.characterRole})
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setSelectedMission(null)}
+                  aria-label="Zatvori glasovnu misiju"
+                  className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <X aria-hidden="true" className="size-5" />
+                </button>
+              </div>
+
+              <ul className="mt-4 flex flex-col gap-2 rounded-2xl border border-border/75 bg-secondary/45 p-3.5 text-xs text-foreground">
+                {selectedMission.goals.map((goal, idx) => (
+                  <li key={goal.id} className="flex items-start gap-2">
+                    <span className="mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full bg-amber-500/20 font-mono text-[10px] font-bold text-amber-800 dark:text-amber-300">
+                      {idx + 1}
+                    </span>
+                    <span>{goal.label}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    const targetId = selectedMission.id;
+                    setSelectedMission(null);
+                    router.push(`/review/missions/${encodeURIComponent(targetId)}`);
+                  }}
+                  className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-amber-800/45 bg-gradient-to-r from-amber-500 to-orange-600 px-5 text-base font-bold text-white shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <Mic aria-hidden="true" className="size-4" />
+                  <span>Započni razgovor</span>
                 </button>
               </div>
             </div>

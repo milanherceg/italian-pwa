@@ -75,7 +75,7 @@ export function HeroLessonCard({
 
   return (
     <section
-      aria-label="Nastavi svoju priču"
+      aria-label="Nastavi putovanje"
       className="relative overflow-hidden rounded-3xl border border-emerald-950/20 bg-gradient-to-br from-[#123326] via-[#1B4332] to-[#0D5C46] p-6 text-white shadow-[0_18px_45px_rgba(17,48,36,0.22)] sm:p-7 dark:border-emerald-400/20 dark:from-[#0E281E] dark:via-[#143D2D] dark:to-[#0E4F3D]"
     >
       {/* Subtle decorative Italian architectural silhouette per active chapter */}
@@ -112,7 +112,7 @@ export function HeroLessonCard({
         {/* Main title & objective */}
         <div className="max-w-2xl space-y-2">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-emerald-200/90">
-            Nastavi svoju priču
+            {episode ? `Nastavi putovanje · ${episode.location}` : "Nastavi putovanje"}
           </p>
           <h2 className="font-serif text-2xl font-semibold leading-tight tracking-tight text-white sm:text-[1.9rem]">
             {lesson ? lesson.title : "Sve dostupne lekcije su završene!"}
@@ -149,7 +149,7 @@ export function HeroLessonCard({
               className="inline-flex min-h-[52px] w-full items-center justify-between gap-3 rounded-2xl bg-white px-5 py-3 text-sm font-bold text-[#143D2D] shadow-md transition-colors hover:bg-emerald-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:w-auto sm:justify-center"
             >
               <span className="inline-flex items-center gap-2">
-                {lesson ? "Nastavi lekciju" : "Otvori stazu"}
+                {lesson ? "Nastavi lekciju" : "Otvori putovanje"}
                 <ArrowRight aria-hidden="true" className="size-4" />
               </span>
               {lesson && (

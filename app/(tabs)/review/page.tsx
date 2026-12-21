@@ -14,7 +14,7 @@ export default function ReviewPage() {
         eyebrow="Ponavljanje s razmakom"
         title="FSRS ponavljanje"
         description="Prilagodljivi raspored pamćenja temeljen na ts-fsrs algoritmu za dugoročno zadržavanje znanja."
-        cefrBadge="A1–B2"
+        cefrBadge="auto"
       />
 
       <ReviewHubClient />

@@ -4,10 +4,14 @@ import * as React from "react";
 import { createPortal } from "react-dom";
 import {
   AlertTriangle,
+  BookmarkCheck,
+  BookmarkPlus,
   BookOpen,
   Check,
   Languages,
   Lightbulb,
+  Loader2,
+  MessageCircle,
   Sparkles,
   Table2,
   Volume2,
@@ -15,9 +19,19 @@ import {
 } from "lucide-react";
 import type { ModuleGrammarGuide } from "@/lib/grammar/module-guides";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
+import { FALSE_FRIENDS } from "@/lib/curriculum/false-friends";
+import { REAL_ITALIAN_ITEMS } from "@/lib/curriculum/real-italian";
+import { saveReaderTokenToSrs } from "@/lib/study-db";
+import type { CefrLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
-type GuideTab = "ukratko" | "tablica" | "kontrast" | "primjeri" | "zamke";
+type GuideTab =
+  | "ukratko"
+  | "tablica"
+  | "kontrast"
+  | "primjeri"
+  | "zamke"
+  | "stvarni";
 
 const TABS: Array<{ id: GuideTab; label: string; icon: typeof BookOpen }> = [
   { id: "ukratko", label: "Ukratko", icon: Sparkles },
@@ -25,6 +39,7 @@ const TABS: Array<{ id: GuideTab; label: string; icon: typeof BookOpen }> = [
   { id: "kontrast", label: "HR vs. IT", icon: Languages },
   { id: "primjeri", label: "Primjeri", icon: BookOpen },
   { id: "zamke", label: "Zamke", icon: AlertTriangle },
+  { id: "stvarni", label: "Stvarni jezik", icon: MessageCircle },
 ];
 
 interface GrammarGuideSheetProps {
@@ -103,7 +118,61 @@ export function GrammarGuideSheet({
   const [activeTab, setActiveTab] = React.useState<GuideTab>(initialTab);
   const [playingText, setPlayingText] = React.useState<string | null>(null);
   const [mounted, setMounted] = React.useState(false);
+  const [savedSrsIds, setSavedSrsIds] = React.useState<Record<string, boolean>>({});
+  const [savingSrsId, setSavingSrsId] = React.useState<string | null>(null);
   const titleId = React.useId();
+
+  const unitLevel = (guide.moduleId.slice(0, 2) as CefrLevel) || "A1";
+  const unitNum = Number.parseInt(guide.moduleId.split(".")[1] ?? "1", 10) || 1;
+
+  const curatedRealItems = React.useMemo(() => {
+    const levelItems = REAL_ITALIAN_ITEMS.filter((i) => i.cefrLevel === unitLevel);
+    const pool = levelItems.length >= 3 ? levelItems : REAL_ITALIAN_ITEMS;
+    const offset = ((unitNum - 1) * 3) % pool.length;
+    return [0, 1, 2]
+      .map((i) => pool[(offset + i) % pool.length])
+      .filter((item, idx, arr) => arr.findIndex((x) => x.id === item.id) === idx);
+  }, [unitLevel, unitNum]);
+
+  const curatedFalseFriends = React.useMemo(() => {
+    const levelItems = FALSE_FRIENDS.filter((f) => f.cefrLevel === unitLevel);
+    const pool = levelItems.length >= 2 ? levelItems : FALSE_FRIENDS;
+    const offset = ((unitNum - 1) * 2) % pool.length;
+    return [0, 1]
+      .map((i) => pool[(offset + i) % pool.length])
+      .filter((item, idx, arr) => arr.findIndex((x) => x.id === item.id) === idx);
+  }, [unitLevel, unitNum]);
+
+  const handleSaveToSrs = React.useCallback(
+    async (payload: {
+      id: string;
+      lemma: string;
+      surface: string;
+      meaning: string;
+      context: string;
+      tag: string;
+    }) => {
+      if (savedSrsIds[payload.id] || savingSrsId === payload.id) return;
+      setSavingSrsId(payload.id);
+      try {
+        await saveReaderTokenToSrs({
+          lemma: payload.lemma.toLowerCase(),
+          surface: payload.surface,
+          contextualMeaning: payload.meaning,
+          contextSentence: payload.context,
+          grammarNote: payload.tag,
+          exampleIt: payload.context,
+          sourceLabel: `${guide.moduleId} · Stvarni jezik`,
+        });
+        setSavedSrsIds((prev) => ({ ...prev, [payload.id]: true }));
+      } catch {
+        // Ignore non-fatal SRS errors inside quick sheet
+      } finally {
+        setSavingSrsId(null);
+      }
+    },
+    [guide.moduleId, savedSrsIds, savingSrsId]
+  );
 
   React.useEffect(() => {
     setMounted(true);
@@ -490,6 +559,157 @@ export function GrammarGuideSheet({
                   </div>
                 ))}
               </>
+            )}
+
+            {activeTab === "stvarni" && (
+              <div className="space-y-4">
+                <div className="space-y-2.5">
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                    Kako se stvarno govori ({unitLevel})
+                  </p>
+                  {curatedRealItems.map((item) => {
+                    const spoken =
+                      item.casualItalian ??
+                      item.exampleItalian ??
+                      item.expression ??
+                      item.srsFront;
+                    const saved = Boolean(savedSrsIds[item.id]);
+                    const saving = savingSrsId === item.id;
+
+                    return (
+                      <div
+                        key={item.id}
+                        className="rounded-2xl border border-border bg-background/70 p-4"
+                      >
+                        <div className="flex items-start justify-between gap-3">
+                          <div className="min-w-0 flex-1">
+                            <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                              {item.titleHr}
+                            </span>
+                            <p className="mt-1 text-base font-semibold text-foreground" lang="it">
+                              {item.srsFront}
+                            </p>
+                            <p className="mt-0.5 text-sm text-muted-foreground">
+                              {item.srsBack}
+                            </p>
+                            {item.srsContext && (
+                              <p className="mt-2 rounded-lg bg-secondary px-2.5 py-1.5 text-xs text-foreground/85" lang="it">
+                                „{item.srsContext}”
+                              </p>
+                            )}
+                          </div>
+                          <div className="flex shrink-0 flex-col items-end gap-1.5">
+                            <MiniTtsButton
+                              text={spoken}
+                              activeKey={playingText}
+                              onSpeak={handleSpeak}
+                            />
+                            <button
+                              type="button"
+                              disabled={saved || saving}
+                              onClick={() =>
+                                void handleSaveToSrs({
+                                  id: item.id,
+                                  lemma: item.srsFront,
+                                  surface: item.srsFront,
+                                  meaning: item.srsBack,
+                                  context: item.srsContext,
+                                  tag: item.srsGrammarTag,
+                                })
+                              }
+                              className={cn(
+                                "inline-flex min-h-8 items-center gap-1 rounded-lg border px-2 text-[11px] font-semibold transition-colors",
+                                saved
+                                  ? "border-emerald-500/30 bg-emerald-500/12 text-emerald-700 dark:text-emerald-300"
+                                  : "border-border bg-card text-foreground hover:border-primary/40 hover:text-primary"
+                              )}
+                            >
+                              {saving ? (
+                                <Loader2 aria-hidden="true" className="size-3 animate-spin" />
+                              ) : saved ? (
+                                <BookmarkCheck aria-hidden="true" className="size-3" />
+                              ) : (
+                                <BookmarkPlus aria-hidden="true" className="size-3" />
+                              )}
+                              <span>{saved ? "Spremljeno" : "+ SRS"}</span>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div className="space-y-2.5">
+                  <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                    Lažni prijatelji (HR vs. IT)
+                  </p>
+                  {curatedFalseFriends.map((ff) => {
+                    const saved = Boolean(savedSrsIds[ff.id]);
+                    const saving = savingSrsId === ff.id;
+                    return (
+                      <div
+                        key={ff.id}
+                        className="rounded-2xl border border-amber-500/25 bg-amber-500/[0.05] p-4"
+                      >
+                        <div className="flex items-start justify-between gap-3">
+                          <div className="min-w-0 flex-1">
+                            <p className="text-base font-semibold text-foreground" lang="it">
+                              {ff.italianWord}
+                            </p>
+                            <p className="mt-1 text-xs text-rose-700 dark:text-rose-300">
+                              Ne znači: <span className="line-through">{ff.trapCroatian}</span>{" "}
+                              ({ff.trueItalianForTrap})
+                            </p>
+                            <p className="mt-0.5 text-sm font-medium text-emerald-800 dark:text-emerald-300">
+                              Znači: {ff.trueCroatian}
+                            </p>
+                            <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
+                              {ff.explanationHr}
+                            </p>
+                          </div>
+                          <div className="flex shrink-0 flex-col items-end gap-1.5">
+                            <MiniTtsButton
+                              text={ff.exampleItalian}
+                              activeKey={playingText}
+                              onSpeak={handleSpeak}
+                            />
+                            <button
+                              type="button"
+                              disabled={saved || saving}
+                              onClick={() =>
+                                void handleSaveToSrs({
+                                  id: ff.id,
+                                  lemma: ff.lemma,
+                                  surface: ff.italianWord,
+                                  meaning: ff.trueCroatian,
+                                  context: ff.exampleItalian,
+                                  tag: "Lažni prijatelj",
+                                })
+                              }
+                              className={cn(
+                                "inline-flex min-h-8 items-center gap-1 rounded-lg border px-2 text-[11px] font-semibold transition-colors",
+                                saved
+                                  ? "border-emerald-500/30 bg-emerald-500/12 text-emerald-700 dark:text-emerald-300"
+                                  : "border-border bg-card text-foreground hover:border-primary/40 hover:text-primary"
+                              )}
+                            >
+                              {saving ? (
+                                <Loader2 aria-hidden="true" className="size-3 animate-spin" />
+                              ) : saved ? (
+                                <BookmarkCheck aria-hidden="true" className="size-3" />
+                              ) : (
+                                <BookmarkPlus aria-hidden="true" className="size-3" />
+                              )}
+                              <span>{saved ? "Spremljeno" : "+ SRS"}</span>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
             )}
           </div>
         </div>

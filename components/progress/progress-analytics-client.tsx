@@ -12,12 +12,14 @@ import {
   Stamp,
 } from "lucide-react";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { useActiveCefrLevel } from "@/components/shell/nav-items";
 import { ActivityHeatmap } from "@/components/progress/ActivityHeatmap";
 import { CefrChaptersAndBadgesCard } from "@/components/progress/CefrChaptersAndBadgesCard";
 import { GrammarMatrixCard } from "@/components/progress/grammar-matrix-card";
 import { SkillBreakdownCard } from "@/components/progress/SkillBreakdownCard";
 import { SrsHealthCard } from "@/components/progress/srs-health-card";
 import { VocabularyGrowthChart } from "@/components/progress/VocabularyGrowthChart";
+import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import {
   computeLearningAnalytics,
@@ -116,6 +118,7 @@ async function fetchAnalyticsRows(): Promise<AnalyticsRows> {
 export function ProgressAnalyticsClient() {
   const { t, locale } = useTranslation();
   const { settings } = useSettings();
+  const activeLevel = useActiveCefrLevel();
   const supabaseReady = isSupabaseConfigured();
   const [state, setState] = React.useState<FetchState>(() => {
     const cached = getTabCache<{ rows: AnalyticsRows; fetchedAt: number }>(
@@ -291,9 +294,12 @@ export function ProgressAnalyticsClient() {
     <div className="flex flex-col gap-5">
       <header className="flex flex-col gap-3 border-b border-border/60 pb-5 sm:flex-row sm:items-end sm:justify-between">
         <div className="flex flex-col gap-1">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-            {t.progress.eyebrow}
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+              {t.progress.eyebrow}
+            </span>
+            <Badge variant="accent">CEFR {activeLevel}</Badge>
+          </div>
           <h1 className="font-serif text-3xl font-semibold tracking-tight text-foreground sm:text-[2.125rem] sm:leading-[1.15]">
             {t.progress.title}
           </h1>

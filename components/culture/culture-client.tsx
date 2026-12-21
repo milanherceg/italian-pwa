@@ -64,7 +64,7 @@ function readStoredReadMap(): Record<string, boolean> {
   }
 }
 
-export function CultureClient() {
+export function CultureClient({ embedded = false }: { embedded?: boolean }) {
   const { settings } = useSettings();
   const [noAudioMode, setNoAudioMode] = useSessionNoAudioMode();
 
@@ -156,43 +156,51 @@ export function CultureClient() {
   }, [ruleCategory]);
 
   return (
-    <div className="mx-auto flex w-full max-w-5xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8">
-      {/* Top Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <div className="flex flex-wrap items-center gap-2">
-          <Link
-            href="/reader"
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/75 px-3.5 text-xs font-medium text-foreground backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/75"
-          >
-            <ArrowLeft aria-hidden="true" className="size-3.5" />
-            <span>Čitač</span>
-          </Link>
-          <Link
-            href="/passport"
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3.5 text-xs font-semibold text-amber-800 transition-colors hover:bg-amber-500/15 dark:text-amber-300"
-          >
-            <Stamp aria-hidden="true" className="size-3.5" />
-            <span>Putovnica</span>
-          </Link>
-        </div>
+    <div
+      className={
+        embedded
+          ? "flex flex-col gap-5"
+          : "mx-auto flex w-full max-w-5xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8"
+      }
+    >
+      {/* Top Bar (standalone mode only) */}
+      {!embedded && (
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href="/reader"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/75 px-3.5 text-xs font-medium text-foreground backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/75"
+            >
+              <ArrowLeft aria-hidden="true" className="size-3.5" />
+              <span>Čitač</span>
+            </Link>
+            <Link
+              href="/passport"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3.5 text-xs font-semibold text-amber-800 transition-colors hover:bg-amber-500/15 dark:text-amber-300"
+            >
+              <Stamp aria-hidden="true" className="size-3.5" />
+              <span>Putovnica</span>
+            </Link>
+          </div>
 
-        <Button
-          type="button"
-          variant={noAudioMode ? "secondary" : "outline"}
-          size="sm"
-          onClick={() => setNoAudioMode(!noAudioMode)}
-          className="min-h-9 rounded-full text-xs"
-        >
-          {noAudioMode ? (
-            <VolumeX aria-hidden="true" className="size-3.5" />
-          ) : (
-            <Volume2 aria-hidden="true" className="size-3.5" />
-          )}
-          <span className="hidden sm:inline">
-            {noAudioMode ? "Bez zvuka" : "Zvuk uključen"}
-          </span>
-        </Button>
-      </div>
+          <Button
+            type="button"
+            variant={noAudioMode ? "secondary" : "outline"}
+            size="sm"
+            onClick={() => setNoAudioMode(!noAudioMode)}
+            className="min-h-9 rounded-full text-xs"
+          >
+            {noAudioMode ? (
+              <VolumeX aria-hidden="true" className="size-3.5" />
+            ) : (
+              <Volume2 aria-hidden="true" className="size-3.5" />
+            )}
+            <span className="hidden sm:inline">
+              {noAudioMode ? "Bez zvuka" : "Zvuk uključen"}
+            </span>
+          </Button>
+        </div>
+      )}
 
       {/* Header + Local Read Progress */}
       <header className="flex flex-col gap-3 rounded-2xl border border-border/80 bg-gradient-to-br from-card via-card to-amber-500/[0.06] p-5 sm:p-6">

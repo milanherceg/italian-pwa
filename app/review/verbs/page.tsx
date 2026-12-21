@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { VerbTrainerClient } from "@/components/review/verb-trainer-client";
+import { VerbsHubClient } from "@/components/review/verbs-hub-client";
 
 export const metadata: Metadata = {
-  title: "Vježbač glagola",
+  title: "Glagoli i oblici",
 };
 
 export default function VerbTrainerPage() {
-  return <VerbTrainerClient />;
+  return <VerbsHubClient />;
 }

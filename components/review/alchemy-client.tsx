@@ -67,7 +67,7 @@ function pickRoundItems(
   return arr.slice(0, Math.min(ROUND_SIZE, arr.length));
 }
 
-export function AlchemyClient() {
+export function AlchemyClient({ embedded = false }: { embedded?: boolean }) {
   const { settings } = useSettings();
   const [noAudioMode, setNoAudioMode] = useSessionNoAudioMode();
 
@@ -298,16 +298,26 @@ export function AlchemyClient() {
     : Math.round(((currentIndex + (hasAnswered ? 1 : 0)) / items.length) * 100);
 
   return (
-    <div className="mx-auto flex w-full max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8">
+    <div
+      className={
+        embedded
+          ? "flex flex-col gap-5"
+          : "mx-auto flex w-full max-w-4xl flex-col gap-5 px-4 py-6 sm:px-6 sm:py-8"
+      }
+    >
       {/* Top Bar */}
       <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <Link
-          href="/review"
-          className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/75 px-3.5 text-xs font-medium text-foreground backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/75"
-        >
-          <ArrowLeft aria-hidden="true" className="size-3.5" />
-          <span>Natrag na Ponovi</span>
-        </Link>
+        {!embedded ? (
+          <Link
+            href="/review"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-black/[0.08] bg-white/75 px-3.5 text-xs font-medium text-foreground backdrop-blur-md transition-colors hover:border-primary/40 hover:bg-accent dark:border-white/[0.1] dark:bg-[#121D19]/75"
+          >
+            <ArrowLeft aria-hidden="true" className="size-3.5" />
+            <span>Natrag na Ponovi</span>
+          </Link>
+        ) : (
+          <span />
+        )}
 
         <div className="flex flex-wrap items-center gap-2">
           <Button

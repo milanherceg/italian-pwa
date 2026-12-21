@@ -1,5 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import Link from "next/link";
+import { Stamp } from "lucide-react";
 import { CurriculumPathClient } from "@/components/path/curriculum-path-client";
 import { PageHeader } from "@/components/shell/page-header";
 import { Card } from "@/components/ui/card";
@@ -26,7 +28,17 @@ export default function PathPage() {
         eyebrow="Kurikulum"
         title="Strukturirani tečaj"
         description="Proširi modul za pregled gramatičkog fokusa i pokreni bilo koju lekciju u 5 koraka."
-        cefrBadge="A1–B2"
+        cefrBadge="auto"
+        action={
+          <Link
+            href="/passport"
+            prefetch={false}
+            className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs font-semibold text-amber-800 transition-colors hover:bg-amber-500/15 dark:text-amber-300"
+          >
+            <Stamp aria-hidden="true" className="size-3.5" />
+            <span>Putovnica i Karta</span>
+          </Link>
+        }
       />
 
       <Suspense fallback={<PathLoadingSkeleton />}>

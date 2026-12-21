@@ -10,7 +10,7 @@ export const PLAYBACK_SPEED_OPTIONS = [0.75, 0.85, 1.0, 1.15] as const;
 
 export const AppSettingsSchema = z.object({
   // Learning
-  activeCefrLevel: z.enum(CEFR_LEVELS).default("A2"),
+  activeCefrLevel: z.enum(CEFR_LEVELS).default("A1"),
   passedLevels: z.array(z.enum(CEFR_LEVELS)).default([]),
   dailyGoalMinutes: z.number().int().min(5).max(180).default(20),
   weeklyPaceTarget: z.union([z.literal(4), z.literal(5), z.literal(7)]).default(5),

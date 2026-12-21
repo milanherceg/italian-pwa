@@ -2,30 +2,36 @@
 
 import * as React from "react";
 import {
-  BarChart3,
   BookOpen,
   Compass,
   Layers,
   Sun,
   type LucideIcon,
 } from "lucide-react";
+import { useSettings } from "@/components/providers/SettingsProvider";
 import { extractPinUsername } from "@/lib/auth/pin-auth";
 import {
   getTabCache,
   setTabCache,
   subscribeTabCache,
 } from "@/lib/cache/tab-cache";
+import {
+  getActiveCefrLevel,
+  migrateStaleLocalCefrLevel,
+} from "@/lib/curriculum/cefr-level";
+import type { LevelCountsMap } from "@/lib/progression";
 import { computeWeeklyPaceAndRestDays } from "@/lib/progress/pace";
 import { readLocalSettings } from "@/lib/settings";
 import type { Translations } from "@/lib/i18n/types";
 import { isSupabaseConfigured } from "@/lib/supabase";
 import { createClient } from "@/lib/supabase/client";
+import type { CefrLevel } from "@/lib/types";
 
 export interface NavTab {
-  href: "/today" | "/path" | "/reader" | "/review" | "/progress";
+  href: "/today" | "/path" | "/reader" | "/review";
   labelKey: keyof Pick<
     Translations["nav"],
-    "today" | "path" | "reader" | "review" | "progress"
+    "today" | "path" | "reader" | "review"
   >;
   label: string;
   icon: LucideIcon;
@@ -33,15 +39,20 @@ export interface NavTab {
 
 export const APP_TABS: readonly NavTab[] = [
   { href: "/today", labelKey: "today", label: "Danas", icon: Sun },
-  { href: "/path", labelKey: "path", label: "Staza", icon: Compass },
+  { href: "/path", labelKey: "path", label: "Putovanje", icon: Compass },
   { href: "/reader", labelKey: "reader", label: "Čitač", icon: BookOpen },
-  { href: "/review", labelKey: "review", label: "Ponovi", icon: Layers },
-  { href: "/progress", labelKey: "progress", label: "Napredak", icon: BarChart3 },
+  { href: "/review", labelKey: "review", label: "Vježba", icon: Layers },
 ] as const;
 
 export function getTabTitleForPath(pathname: string): string {
   if (pathname === "/settings" || pathname.startsWith("/settings/")) {
     return "Postavke";
+  }
+  if (pathname === "/progress" || pathname.startsWith("/progress/")) {
+    return "Napredak";
+  }
+  if (pathname === "/passport" || pathname.startsWith("/passport/")) {
+    return "Putovnica";
   }
   const match = APP_TABS.find(
     (tab) => pathname === tab.href || pathname.startsWith(`${tab.href}/`)
@@ -54,6 +65,7 @@ export interface UserStatusMetrics {
   streakDays: number;
   totalXp: number;
   username: string | null;
+  countsByLevel: LevelCountsMap;
 }
 
 const DEFAULT_METRICS: UserStatusMetrics = {
@@ -61,6 +73,7 @@ const DEFAULT_METRICS: UserStatusMetrics = {
   streakDays: 0,
   totalXp: 0,
   username: null,
+  countsByLevel: {},
 };
 
 // Shared module-level store so TopStatusBar, DesktopSidebar, and BottomNav
@@ -98,20 +111,23 @@ async function fetchSharedMetrics(force = false): Promise<void> {
       const now = new Date();
       const nowIso = now.toISOString();
 
-      const [dueRes, activityRes, sessionRes] = await Promise.all([
-        supabase
-          .from("srs_cards")
-          .select("id", { count: "exact", head: true })
-          .lte("due", nowIso),
-        supabase
-          .from("daily_activity")
-          .select(
-            "activity_date, minutes_studied, lessons_completed, reviews_completed, words_read"
-          )
-          .order("activity_date", { ascending: false })
-          .limit(90),
-        supabase.auth.getSession(),
-      ]);
+      const [dueRes, activityRes, sessionRes, lessonsRes, lessonProgressRes] =
+        await Promise.all([
+          supabase
+            .from("srs_cards")
+            .select("id", { count: "exact", head: true })
+            .lte("due", nowIso),
+          supabase
+            .from("daily_activity")
+            .select(
+              "activity_date, minutes_studied, lessons_completed, reviews_completed, words_read"
+            )
+            .order("activity_date", { ascending: false })
+            .limit(90),
+          supabase.auth.getSession(),
+          supabase.from("lessons").select("id, cefr_level"),
+          supabase.from("lesson_progress").select("lesson_id, status"),
+        ]);
 
       const activeDates = new Set<string>();
       let totalXp = 0;
@@ -132,7 +148,26 @@ async function fetchSharedMetrics(force = false): Promise<void> {
           row.minutes_studied * 2;
       }
 
-      const localPaceTarget = readLocalSettings().weeklyPaceTarget;
+      const completedLessonIds = new Set(
+        (lessonProgressRes.data ?? [])
+          .filter((row) => row.status === "completed")
+          .map((row) => row.lesson_id)
+      );
+      const countsByLevel: LevelCountsMap = {};
+      for (const lesson of lessonsRes.data ?? []) {
+        const lvl = lesson.cefr_level as CefrLevel;
+        const curr = countsByLevel[lvl] ?? { total: 0, completed: 0 };
+        curr.total += 1;
+        if (completedLessonIds.has(lesson.id)) {
+          curr.completed += 1;
+        }
+        countsByLevel[lvl] = curr;
+      }
+
+      const userId = sessionRes.data.session?.user?.id ?? null;
+      migrateStaleLocalCefrLevel(countsByLevel, userId);
+
+      const localPaceTarget = readLocalSettings(userId).weeklyPaceTarget;
       const streakDays = computeWeeklyPaceAndRestDays({
         activeDates,
         weeklyTarget: localPaceTarget,
@@ -147,6 +182,7 @@ async function fetchSharedMetrics(force = false): Promise<void> {
         streakDays,
         totalXp,
         username,
+        countsByLevel,
       };
       sharedMetrics = next;
       setTabCache("shell-metrics", next);
@@ -208,4 +244,21 @@ export function useUserStatusMetrics(): UserStatusMetrics {
 
 export function useDueReviewsCount(): number {
   return useUserStatusMetrics().dueCount;
+}
+
+/**
+ * Canonical hook for the user's active CEFR level across shell & pages.
+ */
+export function useActiveCefrLevel(): CefrLevel {
+  const { countsByLevel } = useUserStatusMetrics();
+  const { settings } = useSettings();
+  return React.useMemo(
+    () =>
+      getActiveCefrLevel({
+        passedLevels: settings.passedLevels,
+        countsByLevel,
+        preferredLevel: settings.activeCefrLevel,
+      }),
+    [settings.passedLevels, settings.activeCefrLevel, countsByLevel]
+  );
 }

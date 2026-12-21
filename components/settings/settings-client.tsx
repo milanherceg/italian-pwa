@@ -1,11 +1,14 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
   AlertCircle,
+  ArrowRight,
   BookOpen,
   Check,
+  Compass,
   Database,
   Download,
   GraduationCap,
@@ -45,6 +48,7 @@ import {
 import { getLocalDateString } from "@/lib/date";
 import { usePwaInstall } from "@/lib/hooks/usePwaInstall";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import { getActiveCefrLevel } from "@/lib/curriculum/cefr-level";
 import { isLevelUnlocked, type LevelCountsMap } from "@/lib/progression";
 import {
   WEEKLY_PACE_META,
@@ -206,6 +210,16 @@ export function SettingsClient({
     null
   );
   const [pinChangedSuccess, setPinChangedSuccess] = React.useState(false);
+
+  const effectiveActiveLevel = React.useMemo(
+    () =>
+      getActiveCefrLevel({
+        passedLevels: settings.passedLevels,
+        countsByLevel,
+        preferredLevel: settings.activeCefrLevel,
+      }),
+    [settings.passedLevels, settings.activeCefrLevel, countsByLevel]
+  );
 
   const sectionItems = [
     { id: "learning", label: t.settings.sectionLearning, icon: GraduationCap },
@@ -477,7 +491,7 @@ export function SettingsClient({
                 <SegmentedRow
                   label={t.settings.activeLevelLabel}
                   description={t.settings.activeLevelDescription}
-                  value={settings.activeCefrLevel}
+                  value={effectiveActiveLevel}
                   options={CEFR_LEVELS.map((l) => {
                     const unlocked = isLevelUnlocked(l, settings, countsByLevel);
                     return {
@@ -747,7 +761,34 @@ export function SettingsClient({
           </section>
 
           {/* 5. Offline Manager */}
-          <OfflineManagerCard activeLevel={settings.activeCefrLevel} />
+          <OfflineManagerCard activeLevel={effectiveActiveLevel} />
+
+          {/* Discreet Travel Mode Row */}
+          <section aria-label="Putni način" className="scroll-mt-8">
+            <Link
+              href="/travel"
+              prefetch={false}
+              className="group flex items-center justify-between gap-3 rounded-2xl border border-border/80 bg-card px-5 py-4 shadow-xs transition-colors hover:border-primary/35"
+            >
+              <div className="flex min-w-0 items-center gap-3">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/12 text-amber-700 dark:text-amber-300">
+                  <Compass aria-hidden="true" className="size-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-sm font-semibold text-foreground">
+                    Putni način (Fraze i skener jelovnika)
+                  </p>
+                  <p className="truncate text-xs text-muted-foreground">
+                    Brze fraze za putovanje u Italiju i AI skener jelovnika
+                  </p>
+                </div>
+              </div>
+              <ArrowRight
+                aria-hidden="true"
+                className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5"
+              />
+            </Link>
+          </section>
 
           {/* 6. Data & Storage */}
           <section id="data" className="scroll-mt-8">

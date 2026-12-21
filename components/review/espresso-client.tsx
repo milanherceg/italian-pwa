@@ -17,6 +17,7 @@ import {
   VolumeX,
   X,
 } from "lucide-react";
+import { useActiveCefrLevel } from "@/components/shell/nav-items";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -49,6 +50,7 @@ function formatSeconds(sec: number): string {
 
 export function EspressoClient() {
   const { settings } = useSettings();
+  const activeLevel = useActiveCefrLevel();
   const [noAudioMode, setNoAudioMode] = useSessionNoAudioMode();
 
   const [items, setItems] = React.useState<EspressoSprintItem[]>(() => {
@@ -67,7 +69,7 @@ export function EspressoClient() {
         back_english: c.back_english,
       }));
     return buildEspressoSprint({
-      activeLevel: settings.activeCefrLevel,
+      activeLevel,
       srsSeeds,
       noAudioMode: false,
     });
@@ -111,7 +113,7 @@ export function EspressoClient() {
       }));
 
     const sprint = buildEspressoSprint({
-      activeLevel: settings.activeCefrLevel,
+      activeLevel,
       srsSeeds,
       noAudioMode,
     });
@@ -126,7 +128,7 @@ export function EspressoClient() {
     setTimerPaused(false);
     setCompleted(false);
     activitySavedRef.current = false;
-  }, [settings.activeCefrLevel, noAudioMode]);
+  }, [activeLevel, noAudioMode]);
 
   React.useEffect(() => {
     return () => {

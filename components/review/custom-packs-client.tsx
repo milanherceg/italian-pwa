@@ -198,11 +198,11 @@ export function CustomPacksClient() {
         sourceLabel: `Paket: ${packTitle}`,
       });
       setSavedSrsKeys((prev) => new Set(prev).add(key));
-      setSrsToast(`Spremljeno u SRS: "${phrase.italian}"`);
+      setSrsToast(`Spremljeno: "${phrase.italian}"`);
       triggerHaptic("tap");
     } catch (err) {
       setSrsToast(
-        err instanceof Error ? err.message : "Nije moguće spremiti u SRS."
+        err instanceof Error ? err.message : "Nije moguće spremiti riječ."
       );
     }
   };
@@ -230,15 +230,15 @@ export function CustomPacksClient() {
       }
       setSrsToast(
         added > 0
-          ? `Dodano ${added} novih fraza u SRS špil!`
-          : "Sve fraze iz ovog paketa već su u SRS-u."
+          ? `Dodano ${added} novih fraza u Moje riječi!`
+          : "Sve fraze iz ovog paketa već su spremljene."
       );
       triggerHaptic("correct");
     } catch (err) {
       setSrsToast(
         err instanceof Error
           ? err.message
-          : "Nije moguće spremiti sve fraze u SRS."
+          : "Nije moguće spremiti sve fraze."
       );
     } finally {
       setSavingAll(false);
@@ -763,7 +763,7 @@ export function CustomPacksClient() {
                     ) : (
                       <Plus aria-hidden="true" className="size-4" />
                     )}
-                    <span>Dodaj sve u SRS</span>
+                    <span>Dodaj sve riječi</span>
                   </Button>
                 </div>
 
@@ -844,7 +844,7 @@ export function CustomPacksClient() {
                                 aria-hidden="true"
                                 className="size-3.5 text-emerald-600 dark:text-emerald-400"
                               />
-                              <span>U SRS-u</span>
+                              <span>Spremljeno ✓</span>
                             </>
                           ) : (
                             <>
@@ -852,7 +852,7 @@ export function CustomPacksClient() {
                                 aria-hidden="true"
                                 className="size-3.5"
                               />
-                              <span>+ SRS</span>
+                              <span>Spremi riječ</span>
                             </>
                           )}
                         </Button>

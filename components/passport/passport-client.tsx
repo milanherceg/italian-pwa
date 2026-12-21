@@ -363,14 +363,14 @@ export function PassportClient() {
         id: "milestone-poliglotta",
         kind: "milestone",
         stampTitle: "Poliglotta",
-        subtitle: "50 SRS kartica",
-        code: "SRS · 50",
+        subtitle: "50 kartica",
+        code: "RIJEČI · 50",
         tiltDeg: 3,
         shape: "oval",
         inkColor: "emerald",
         unlocked: snapshot.totalSrsCards >= 50,
         progressLabel: `${Math.min(snapshot.totalSrsCards, 50)}/50`,
-        unlockRequirementHr: "Spremi barem 50 kartica u svoj FSRS špil za ponavljanje.",
+        unlockRequirementHr: "Spremi barem 50 riječi za ponavljanje.",
         culturalNoteHr:
           "Ponavljanje u pravom trenutku pretvara pasivno prepoznavanje u aktivni refleks u razgovoru.",
         phrases: [
@@ -587,7 +587,7 @@ export function PassportClient() {
               <span>Putni miljokazi</span>
             </CardTitle>
             <CardDescription className="text-xs">
-              Posebni pečati za prve korake, SRS vokabular i čitanje priča.
+              Posebni pečati za prve korake, vokabular i čitanje priča.
             </CardDescription>
           </CardHeader>
           <CardContent>

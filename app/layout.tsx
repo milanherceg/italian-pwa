@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s · Parla",
   },
   description:
-    "Pričaj talijanski od prvog dana. Interaktivni tečaj talijanskog jezika za govornike hrvatskog (CEFR A1–B2) uz priče, FSRS ponavljanje i pametne vježbe.",
+    "Pričaj talijanski od prvog dana. Interaktivni tečaj talijanskog jezika za govornike hrvatskog (CEFR A1–B2) uz priče, pametno ponavljanje i vježbe.",
   applicationName: "Parla",
   appleWebApp: {
     capable: true,

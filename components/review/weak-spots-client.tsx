@@ -466,7 +466,7 @@ export function WeakSpotsClient() {
                     : "Nema aktivnih slabih točaka"}
                 </h2>
                 <p className="mx-auto max-w-sm text-sm leading-relaxed text-muted-foreground">
-                  Sve pogreške iz lekcija, glagola, zamki i SRS ponavljanja
+                  Sve pogreške iz lekcija, glagola, zamki i ponavljanja riječi
                   automatski se skupljaju ovdje dok ih ne riješiš 2 puta zaredom
                   bez greške.
                 </p>

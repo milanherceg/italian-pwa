@@ -174,7 +174,7 @@ export function DailyActionsSlider({
 
             <div className="space-y-1">
               <h3 className="text-base font-semibold text-foreground">
-                SRS Ponavljanje
+                Ponavljanje riječi
               </h3>
               <p className="text-xs leading-relaxed text-muted-foreground">
                 {dueReviewsCount > 0

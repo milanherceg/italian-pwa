@@ -12,8 +12,8 @@ export default function ReviewPage() {
       <PageHeader
         i18nKey="review"
         eyebrow="Ponavljanje s razmakom"
-        title="FSRS ponavljanje"
-        description="Prilagodljivi raspored pamćenja temeljen na ts-fsrs algoritmu za dugoročno zadržavanje znanja."
+        title="Ponavljanje riječi"
+        description="Parla vraća riječi taman prije nego ih zaboraviš."
         cefrBadge="auto"
       />
 

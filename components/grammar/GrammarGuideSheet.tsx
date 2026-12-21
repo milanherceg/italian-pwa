@@ -631,7 +631,7 @@ export function GrammarGuideSheet({
                               ) : (
                                 <BookmarkPlus aria-hidden="true" className="size-3" />
                               )}
-                              <span>{saved ? "Spremljeno" : "+ SRS"}</span>
+                              <span>{saved ? "Spremljeno ✓" : "Spremi riječ"}</span>
                             </button>
                           </div>
                         </div>
@@ -701,7 +701,7 @@ export function GrammarGuideSheet({
                               ) : (
                                 <BookmarkPlus aria-hidden="true" className="size-3" />
                               )}
-                              <span>{saved ? "Spremljeno" : "+ SRS"}</span>
+                              <span>{saved ? "Spremljeno ✓" : "Spremi riječ"}</span>
                             </button>
                           </div>
                         </div>

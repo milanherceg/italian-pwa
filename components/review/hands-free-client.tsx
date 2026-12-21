@@ -444,7 +444,7 @@ export function HandsFreeClient() {
 
       {usedFallback && source === "srs" && (
         <p className="rounded-2xl border border-border/70 bg-secondary/50 px-3.5 py-2 text-center text-xs text-muted-foreground">
-          Tvoj SRS špil je trenutno prazan — puštam dnevne fraze za razinu{" "}
+          Tvoje spremljene riječi su trenutno prazne — puštam dnevne fraze za razinu{" "}
           {settings.activeCefrLevel}.
         </p>
       )}

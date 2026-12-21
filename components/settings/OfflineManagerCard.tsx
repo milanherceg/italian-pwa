@@ -194,7 +194,7 @@ export function OfflineManagerCard({
       }
 
       setProgressPct(85);
-      setProgressLabel("Spremanje SRS kartica...");
+      setProgressLabel("Spremanje kartica...");
 
       // 4. Current SRS deck & known words
       const [srsRes, knownRes] = await Promise.all([
@@ -223,7 +223,7 @@ export function OfflineManagerCard({
       setProgressPct(100);
       await reloadStats();
       setStatusMessage(
-        `Spremljeno za offline: ${lessonsList.length} lekcija (${activeLevel}), ${validStories.length} priča i ${srsRes.data?.length ?? 0} SRS kartica.`
+        `Spremljeno za offline: ${lessonsList.length} lekcija (${activeLevel}), ${validStories.length} priča i ${srsRes.data?.length ?? 0} kartica.`
       );
     } catch (err) {
       setErrorMessage(
@@ -281,7 +281,7 @@ export function OfflineManagerCard({
             <div>
               <CardTitle>Offline način</CardTitle>
               <CardDescription>
-                Spremi lekcije, priče i SRS kartice za učenje bez interneta.
+                Spremi lekcije, priče i kartice za učenje bez interneta.
               </CardDescription>
             </div>
             <Badge
@@ -323,7 +323,7 @@ export function OfflineManagerCard({
             </div>
             <div className="rounded-xl border border-border/70 bg-secondary/50 p-3">
               <p className="text-[11px] font-medium text-muted-foreground">
-                SRS kartice
+                Moje riječi
               </p>
               <p className="mt-0.5 text-lg font-semibold text-foreground">
                 {stats.srsCardsCount}

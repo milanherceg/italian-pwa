@@ -656,7 +656,7 @@ export function ReaderLibraryClient() {
                         {story.quizScore !== null
                           ? `Kviz ${story.quizScore}%`
                           : story.learningCount > 0
-                            ? `${story.learningCount} u SRS-u`
+                            ? `${story.learningCount} u učenju`
                             : `${story.percentKnown}% poznato`}
                       </span>
                     </CardDescription>

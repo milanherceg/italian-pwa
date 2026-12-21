@@ -120,7 +120,7 @@ export function HeroLessonCard({
           <p className="text-sm leading-relaxed text-emerald-50/85">
             {lesson
               ? lesson.objective
-              : "Sjajan tempo! Ponovi kartice u FSRS-u ili istraži novu priču u Čitaču."}
+              : "Sjajan tempo! Ponovi riječi u Vježbi ili istraži novu priču u Čitaču."}
           </p>
         </div>
 

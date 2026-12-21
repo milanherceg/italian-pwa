@@ -698,7 +698,7 @@ export function VoiceMissionPlayer({ mission }: VoiceMissionPlayerProps) {
 
           {/* Key phrases + 1-tap SRS */}
           <section
-            aria-label="Korisne fraze za SRS"
+            aria-label="Korisne fraze za spremanje"
             className="rounded-2xl border border-black/[0.07] bg-card p-4 shadow-sm dark:border-white/[0.08]"
           >
             <div className="mb-3 flex items-center justify-between gap-2">
@@ -754,12 +754,12 @@ export function VoiceMissionPlayer({ mission }: VoiceMissionPlayerProps) {
                         {isSaved ? (
                           <>
                             <Check aria-hidden="true" className="size-3.5 text-emerald-600" />
-                            U SRS-u
+                            Spremljeno ✓
                           </>
                         ) : (
                           <>
                             <Plus aria-hidden="true" className="size-3.5" />
-                            SRS
+                            Spremi riječ
                           </>
                         )}
                       </Button>

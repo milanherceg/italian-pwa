@@ -135,7 +135,7 @@ export function CultureClient({ embedded = false }: { embedded?: boolean }) {
         setSrsError(
           err instanceof Error
             ? err.message
-            : "Nije moguće spremiti karticu u SRS."
+            : "Nije moguće spremiti riječ."
         );
       } finally {
         setSavingSrsKey(null);
@@ -384,7 +384,7 @@ export function CultureClient({ embedded = false }: { embedded?: boolean }) {
                       ) : (
                         <BookmarkPlus aria-hidden="true" className="size-3.5" />
                       )}
-                      <span>{isSaved ? "Spremljeno" : "+ SRS"}</span>
+                      <span>{isSaved ? "Spremljeno ✓" : "Spremi riječ"}</span>
                     </Button>
 
                     <Button
@@ -528,7 +528,7 @@ export function CultureClient({ embedded = false }: { embedded?: boolean }) {
                                     className="size-3 text-primary"
                                   />
                                 ) : (
-                                  "+ SRS"
+                                  "Spremi riječ"
                                 )}
                               </Button>
                             </div>

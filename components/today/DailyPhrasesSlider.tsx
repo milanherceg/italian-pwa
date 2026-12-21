@@ -213,7 +213,7 @@ export function DailyPhrasesSlider({ activeLevel }: DailyPhrasesSliderProps) {
                     onClick={(e) => void handleSaveToSrs(e, phrase)}
                     disabled={isSaved || isSaving}
                     aria-label={
-                      isSaved ? "Spremljeno u SRS" : "Spremi izraz u SRS"
+                      isSaved ? "Spremljeno ✓" : "Spremi riječ"
                     }
                     className={cn(
                       "inline-flex h-8 items-center gap-1 rounded-full border px-2.5 text-[11px] font-semibold transition-colors",
@@ -230,7 +230,7 @@ export function DailyPhrasesSlider({ activeLevel }: DailyPhrasesSliderProps) {
                     ) : (
                       <>
                         <BookmarkPlus aria-hidden="true" className="size-3" />
-                        <span>{isSaving ? "..." : "+ SRS"}</span>
+                        <span>{isSaving ? "..." : "Spremi riječ"}</span>
                       </>
                     )}
                   </button>

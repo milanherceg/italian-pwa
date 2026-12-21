@@ -319,11 +319,11 @@ export function MenuScanner() {
         sourceLabel: "Putni skener",
       });
       setSavedSrsKeys((prev) => new Set(prev).add(params.key));
-      setSrsFeedback(`Spremljeno u SRS: "${params.italian}"`);
+      setSrsFeedback(`Spremljeno: "${params.italian}"`);
       triggerHaptic("tap");
     } catch (err) {
       setSrsFeedback(
-        err instanceof Error ? err.message : "Nije moguće spremiti u SRS."
+        err instanceof Error ? err.message : "Nije moguće spremiti riječ."
       );
     } finally {
       setSavingSrsKey(null);
@@ -640,12 +640,12 @@ export function MenuScanner() {
                       {isSaved ? (
                         <>
                           <BookmarkCheck aria-hidden="true" className="size-3.5 text-emerald-600 dark:text-emerald-400" />
-                          <span>U SRS-u</span>
+                          <span>Spremljeno ✓</span>
                         </>
                       ) : (
                         <>
                           <BookmarkPlus aria-hidden="true" className="size-3.5" />
-                          <span>+ SRS</span>
+                          <span>Spremi riječ</span>
                         </>
                       )}
                     </Button>
@@ -744,12 +744,12 @@ export function MenuScanner() {
                       {isSaved ? (
                         <>
                           <BookmarkCheck aria-hidden="true" className="size-3.5 text-emerald-600 dark:text-emerald-400" />
-                          <span>U SRS-u</span>
+                          <span>Spremljeno ✓</span>
                         </>
                       ) : (
                         <>
                           <BookmarkPlus aria-hidden="true" className="size-3.5" />
-                          <span>+ SRS</span>
+                          <span>Spremi riječ</span>
                         </>
                       )}
                     </Button>

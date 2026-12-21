@@ -483,7 +483,7 @@ export function InteractiveReaderClient({
       setInspectorError(
         err instanceof Error
           ? err.message
-          : "Nije moguće spremiti riječ u SRS kartice."
+          : "Nije moguće spremiti riječ."
       );
     } finally {
       setSavingSrs(false);
@@ -634,7 +634,7 @@ export function InteractiveReaderClient({
         ) : (
           <>
             <BookmarkPlus aria-hidden="true" className="size-4" />
-            <span>Spremi u kartice (SRS)</span>
+            <span>Spremi riječ</span>
           </>
         )}
       </Button>
@@ -879,7 +879,7 @@ export function InteractiveReaderClient({
                   </p>
                 )}
                 <p className="mt-2 text-xs text-muted-foreground">
-                  Dodirni bilo koju riječ za izgovor, značenje i spremanje u SRS kartice.
+                  Dodirni bilo koju riječ za izgovor, značenje i spremanje u Moje riječi.
                 </p>
               </header>
 
@@ -1163,7 +1163,7 @@ export function InteractiveReaderClient({
                 </div>
               ) : (
                 <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-                  Klikni bilo koju riječ u talijanskom tekstu za izgovor, osnovni oblik, gramatičku bilješku i spremanje u SRS kartice.
+                  Klikni bilo koju riječ u talijanskom tekstu za izgovor, osnovni oblik, gramatičku bilješku i spremanje u Moje riječi.
                 </p>
               )}
             </div>

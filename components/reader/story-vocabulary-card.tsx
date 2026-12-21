@@ -79,7 +79,7 @@ export function StoryVocabularyCard({
       setErrorMessage(
         err instanceof Error
           ? err.message
-          : "Nije moguće spremiti riječ u SRS."
+          : "Nije moguće spremiti riječ."
       );
     } finally {
       setSavingLemma(null);
@@ -110,7 +110,7 @@ export function StoryVocabularyCard({
               </Badge>
               {savedCount > 0 && (
                 <Badge variant="accent">
-                  {savedCount} u SRS-u
+                  {savedCount} spremljeno
                 </Badge>
               )}
             </div>
@@ -205,7 +205,7 @@ export function StoryVocabularyCard({
                     ) : (
                       <>
                         <BookmarkPlus aria-hidden="true" className="size-4" />
-                        <span>{isSaving ? "Spremanje…" : "Dodaj u SRS"}</span>
+                        <span>{isSaving ? "Spremanje…" : "Spremi riječ"}</span>
                       </>
                     )}
                   </Button>

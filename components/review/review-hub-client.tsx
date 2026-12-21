@@ -13,10 +13,12 @@ import {
   Plus,
   ShieldAlert,
 } from "lucide-react";
+import { getMemoryStrength } from "@/components/review/memory-strength-dots";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
+  CardContent,
   CardDescription,
   CardFooter,
   CardHeader,
@@ -39,7 +41,7 @@ import { createClient } from "@/lib/supabase/client";
 
 type ReviewCardSummary = Pick<
   SrsCardRow,
-  "id" | "card_type" | "front_italian" | "back_english" | "due" | "state"
+  "id" | "card_type" | "front_italian" | "back_english" | "due" | "state" | "stability"
 >;
 
 interface DeckState {
@@ -93,7 +95,7 @@ export function ReviewHubClient() {
 
       const allCardsRes = await supabase
         .from("srs_cards")
-        .select("id, card_type, front_italian, back_english, due, state")
+        .select("id, card_type, front_italian, back_english, due, state, stability")
         .order("due", { ascending: true });
 
       if (allCardsRes.error) throw new Error(allCardsRes.error.message);
@@ -134,7 +136,7 @@ export function ReviewHubClient() {
         error:
           err instanceof Error
             ? err.message
-            : "Nije moguće učitati FSRS špil za ponavljanje.",
+            : "Nije moguće učitati riječi za ponavljanje.",
       }));
     }
   }, [supabaseReady]);
@@ -201,9 +203,13 @@ export function ReviewHubClient() {
         ? "/review/weak-spots"
         : "/review/session";
 
-  const srsLabel = `${dueCount} ${
-    dueCount === 1 ? "SRS kartica" : "SRS kartica"
-  }`;
+  const dueWordLabel =
+    dueCount === 1
+      ? "1 riječ za danas"
+      : dueCount >= 2 && dueCount <= 4
+        ? `${dueCount} riječi za danas`
+        : `${dueCount} riječi za danas`;
+
   const weakLabel = `${weakSpotCount} ${
     weakSpotCount === 1
       ? "slaba točka"
@@ -211,6 +217,27 @@ export function ReviewHubClient() {
         ? "slabe točke"
         : "slabih točaka"
   }`;
+
+  const healthCounts = React.useMemo(() => {
+    let mastered = 0;
+    let learning = 0;
+    let fresh = 0;
+    for (const c of cards) {
+      const tier = getMemoryStrength(c.state ?? 0, c.stability ?? 0).tier;
+      if (tier === "mastered") mastered += 1;
+      else if (tier === "learning") learning += 1;
+      else fresh += 1;
+    }
+    const total = cards.length || 1;
+    return {
+      mastered,
+      learning,
+      fresh,
+      masteredPct: (mastered / total) * 100,
+      learningPct: (learning / total) * 100,
+      freshPct: (fresh / total) * 100,
+    };
+  }, [cards]);
 
   return (
     <div className="flex flex-col gap-4">
@@ -226,7 +253,7 @@ export function ReviewHubClient() {
         </Card>
       )}
 
-      {/* 1. Pametno ponavljanje (Primary Card) */}
+      {/* 1. Ponavljanje riječi (Primary Card) */}
       <Card className="border-primary/25 bg-gradient-to-br from-emerald-500/[0.06] via-card to-card shadow-sm">
         <CardHeader>
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -239,9 +266,19 @@ export function ReviewHubClient() {
                 )}
               </span>
               <div>
-                <CardTitle className="text-lg">Pametno ponavljanje</CardTitle>
+                <CardTitle className="text-lg">Ponavljanje riječi</CardTitle>
                 <p className="mt-0.5 text-xs font-semibold text-primary tabular-nums">
-                  {loading ? "Provjera špila…" : `${srsLabel} · ${weakLabel}`}
+                  {loading
+                    ? "Provjera riječi…"
+                    : dueCount > 0
+                      ? weakSpotCount > 0
+                        ? `${dueWordLabel} · ${weakLabel}`
+                        : dueWordLabel
+                      : weakSpotCount > 0
+                        ? `Sve za danas riješeno · ${weakLabel}`
+                        : cards.length > 0
+                          ? "Sve riječi za danas su na sigurnom ✓"
+                          : "Tvoja zbirka riječi je spremna"}
                 </p>
               </div>
             </div>
@@ -251,16 +288,68 @@ export function ReviewHubClient() {
           </div>
           <CardDescription className="pt-1">
             {dueCount > 0
-              ? "Prilagodljivi FSRS raspored i tvoje nedavne pogreške na jednom mjestu."
+              ? "Parla vraća riječi taman prije nego ih zaboraviš."
               : weakSpotCount > 0
-                ? "Nema zakazanih SRS kartica, ali imaš aktivne slabe točke za brzo čišćenje."
+                ? "Nema zakazanih riječi za danas, ali imaš aktivne slabe točke za brzo čišćenje."
                 : cards.length > 0
                   ? nextDueInLabel
-                    ? `Sve čisto ✓ Sljedeća zakazana kartica stiže za ~${nextDueInLabel}.`
-                    : "Sve čisto ✓ Sve kartice su zakazane za kasnije."
+                    ? `Sljedeće ponavljanje: ${nextDueInLabel}`
+                    : "Spremi nove riječi u čitaču ili lekcijama."
                   : "Dodirni riječi u Čitaču ili učitaj 5 početnih kartica za početak."}
           </CardDescription>
         </CardHeader>
+
+        {cards.length > 0 && (
+          <CardContent className="pt-0 pb-1">
+            <div className="space-y-2 rounded-2xl border border-black/[0.05] bg-black/[0.02] p-3 dark:border-white/[0.06] dark:bg-white/[0.03]">
+              <div
+                className="flex h-2 w-full overflow-hidden rounded-full bg-black/[0.06] dark:bg-white/[0.08]"
+                role="img"
+                aria-label={`Zdravlje vokabulara: ${healthCounts.mastered} savladano, ${healthCounts.learning} učim, ${healthCounts.fresh} novih`}
+              >
+                {healthCounts.mastered > 0 && (
+                  <div
+                    className="h-full bg-[#1B4332] transition-all duration-300 dark:bg-emerald-400"
+                    style={{ width: `${healthCounts.masteredPct}%` }}
+                  />
+                )}
+                {healthCounts.learning > 0 && (
+                  <div
+                    className="h-full bg-emerald-500/75 transition-all duration-300 dark:bg-emerald-500/65"
+                    style={{ width: `${healthCounts.learningPct}%` }}
+                  />
+                )}
+                {healthCounts.fresh > 0 && (
+                  <div
+                    className="h-full bg-amber-500/80 transition-all duration-300 dark:bg-amber-400/80"
+                    style={{ width: `${healthCounts.freshPct}%` }}
+                  />
+                )}
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-muted-foreground tabular-nums">
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="size-2 rounded-full bg-[#1B4332] dark:bg-emerald-400" />
+                  <span>
+                    Savladano <strong className="font-semibold text-foreground">{healthCounts.mastered}</strong>
+                  </span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="size-2 rounded-full bg-emerald-500/75 dark:bg-emerald-500/65" />
+                  <span>
+                    Učim <strong className="font-semibold text-foreground">{healthCounts.learning}</strong>
+                  </span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="size-2 rounded-full bg-amber-500/80 dark:bg-amber-400/80" />
+                  <span>
+                    Nove <strong className="font-semibold text-foreground">{healthCounts.fresh}</strong>
+                  </span>
+                </span>
+              </div>
+            </div>
+          </CardContent>
+        )}
 
         <CardFooter className="flex flex-col gap-2.5">
           {dueCount > 0 || weakSpotCount > 0 ? (
@@ -301,14 +390,27 @@ export function ReviewHubClient() {
             </Link>
           )}
 
-          {weakSpotCount > 0 && (
-            <Link href="/review/weak-spots" prefetch={false} className="self-start">
-              <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-rose-500/30 bg-rose-500/10 px-3 py-1 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-500/15 dark:text-rose-300">
-                <ShieldAlert aria-hidden="true" className="size-3.5" />
-                <span>Samo slabe točke ({weakSpotCount})</span>
-              </span>
+          <div className="flex w-full flex-wrap items-center justify-between gap-2 pt-0.5">
+            {weakSpotCount > 0 ? (
+              <Link href="/review/weak-spots" prefetch={false}>
+                <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-rose-500/30 bg-rose-500/10 px-3 py-1 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-500/15 dark:text-rose-300">
+                  <ShieldAlert aria-hidden="true" className="size-3.5" />
+                  <span>Samo slabe točke ({weakSpotCount})</span>
+                </span>
+              </Link>
+            ) : (
+              <span />
+            )}
+
+            <Link
+              href="/review/words"
+              prefetch={true}
+              className="inline-flex min-h-8 items-center gap-1 text-xs font-semibold text-primary transition-opacity hover:opacity-80"
+            >
+              <span>Sve moje riječi ({cards.length})</span>
+              <ArrowRight aria-hidden="true" className="size-3.5" />
             </Link>
-          )}
+          </div>
         </CardFooter>
       </Card>
 

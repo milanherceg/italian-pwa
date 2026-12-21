@@ -101,7 +101,7 @@ export function RealItalianClient() {
         setSrsError(
           err instanceof Error
             ? err.message
-            : "Nije moguće spremiti karticu u SRS."
+            : "Nije moguće spremiti riječ."
         );
       } finally {
         setSavingId(null);
@@ -544,12 +544,12 @@ export function RealItalianClient() {
                     ) : isSaved ? (
                       <>
                         <BookmarkCheck aria-hidden="true" className="size-3.5" />
-                        <span>U SRS-u ✓</span>
+                        <span>Spremljeno ✓</span>
                       </>
                     ) : (
                       <>
                         <BookmarkPlus aria-hidden="true" className="size-3.5" />
-                        <span>+ SRS</span>
+                        <span>Spremi riječ</span>
                       </>
                     )}
                   </Button>

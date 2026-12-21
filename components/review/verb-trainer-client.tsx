@@ -559,7 +559,7 @@ export function VerbTrainerClient({ embedded = false }: { embedded?: boolean }) 
                       ) : (
                         <>
                           <BookmarkPlus aria-hidden="true" className="size-3.5" />
-                          <span>+ SRS</span>
+                          <span>Spremi riječ</span>
                         </>
                       )}
                     </button>

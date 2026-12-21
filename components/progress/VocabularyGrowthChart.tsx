@@ -97,7 +97,7 @@ export function VocabularyGrowthChart({
               <span>Rast vokabulara</span>
             </CardTitle>
             <CardDescription>
-              Kumulativni broj spremljenih SRS kartica i savladanih riječi.
+              Kumulativni broj spremljenih riječi i savladanih kartica.
             </CardDescription>
           </div>
 
@@ -144,7 +144,7 @@ export function VocabularyGrowthChart({
               Krivulja se puni kako dodaješ nove kartice
             </p>
             <p className="max-w-sm text-xs leading-relaxed text-muted-foreground">
-              Trenutno imaš {growth.totalSaved} spremljenih SRS kartica i{" "}
+              Trenutno imaš {growth.totalSaved} spremljenih riječi i{" "}
               {growth.totalMastered} savladanih riječi. Nakon nekoliko dana
               učenja ovdje će se prikazati tvoj dugoročni trend.
             </p>

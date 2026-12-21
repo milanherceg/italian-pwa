@@ -102,7 +102,7 @@ export function SkillBreakdownCard({
 
         <p className="text-[11px] leading-relaxed text-muted-foreground">
           {breakdown.hasHistoricalEstimate
-            ? "Povijesni podaci za lekcije, čitanje i SRS izvedeni su iz baze; nove sesije (uključujući glagole i govor) bilježe se izravno po vještini."
+            ? "Povijesni podaci za lekcije, čitanje i kartice izvedeni su iz baze; nove sesije (uključujući glagole i govor) bilježe se izravno po vještini."
             : "Svaka dovršena lekcija, priča, ponavljanje kartica, vježba glagola ili govora automatski se bilježi ovdje."}
         </p>
       </CardContent>

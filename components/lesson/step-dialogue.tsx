@@ -154,7 +154,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
       setSavedKeys((prev) => ({ ...prev, [tokenStorageKey]: true }));
     } catch (err) {
       setSaveError(
-        err instanceof Error ? err.message : "Nije moguće spremiti karticu u SRS."
+        err instanceof Error ? err.message : "Nije moguće spremiti riječ."
       );
     } finally {
       setSaving(false);
@@ -183,7 +183,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-border/70 pt-2.5">
           <span className="text-[11px] text-muted-foreground">
-            Dodirni <span className="underline decoration-primary decoration-dotted font-medium text-primary">istaknute riječi</span> za gramatiku i SRS
+            Dodirni <span className="underline decoration-primary decoration-dotted font-medium text-primary">istaknute riječi</span> za gramatiku i spremanje
           </span>
           <button
             type="button"
@@ -338,12 +338,12 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
               {isCurrentTokenSaved ? (
                 <>
                   <BookmarkCheck aria-hidden="true" />
-                  <span>Spremljeno u SRS</span>
+                  <span>Spremljeno ✓</span>
                 </>
               ) : (
                 <>
                   <BookmarkPlus aria-hidden="true" />
-                  <span>{saving ? "Spremanje…" : "Spremi u SRS"}</span>
+                  <span>{saving ? "Spremanje…" : "Spremi riječ"}</span>
                 </>
               )}
             </Button>

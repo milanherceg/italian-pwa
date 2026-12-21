@@ -209,7 +209,7 @@ function InlineVerbCard({
             ) : (
               <>
                 <BookmarkPlus aria-hidden="true" className="size-3.5" />
-                <span>+ SRS</span>
+                <span>Spremi riječ</span>
               </>
             )}
           </Button>
@@ -476,7 +476,7 @@ export function QuickLookupModal({
       setSaveError(
         err instanceof Error
           ? err.message
-          : "Nije moguće spremiti karticu u SRS."
+          : "Nije moguće spremiti riječ."
       );
     } finally {
       setSavingKey(null);
@@ -512,7 +512,7 @@ export function QuickLookupModal({
       setSaveError(
         err instanceof Error
           ? err.message
-          : "Nije moguće spremiti izraz u SRS."
+          : "Nije moguće spremiti izraz."
       );
     } finally {
       setSavingKey(null);
@@ -730,7 +730,7 @@ export function QuickLookupModal({
                               : `Pitaj AI rječnik za „${trimmedQuery}”`}
                           </span>
                           <span className="block text-[11px] text-muted-foreground">
-                            Hrvatski ↔ Talijanski · primjeri, rod i SRS spremanje
+                            Hrvatski ↔ Talijanski · primjeri, rod i spremanje riječi
                           </span>
                         </span>
                       </span>
@@ -824,7 +824,7 @@ export function QuickLookupModal({
                               ) : (
                                 <>
                                   <BookmarkPlus aria-hidden="true" className="size-4" />
-                                  <span>+ Spremi u SRS</span>
+                                  <span>Spremi riječ</span>
                                 </>
                               )}
                             </Button>
@@ -931,7 +931,7 @@ export function QuickLookupModal({
                               ) : (
                                 <>
                                   <BookmarkPlus aria-hidden="true" className="size-4" />
-                                  <span>+ Spremi u SRS</span>
+                                  <span>Spremi riječ</span>
                                 </>
                               )}
                             </Button>
@@ -1201,7 +1201,7 @@ export function QuickLookupModal({
                                     onClick={() => void handleSavePhraseSrs(srsKey, phrase)}
                                     className="min-h-10 px-2.5 text-xs"
                                   >
-                                    {isSaved ? "Spremljeno ✓" : "+ SRS"}
+                                    {isSaved ? "Spremljeno ✓" : "Spremi riječ"}
                                   </Button>
                                 </div>
                               </div>
@@ -1215,7 +1215,7 @@ export function QuickLookupModal({
                       localResults.modules.length > 0 ||
                       localResults.stories.length > 0 ||
                       localResults.srsCards.length > 0) && (
-                      <section aria-label="Lekcije, priče i SRS" className="flex flex-col gap-2">
+                      <section aria-label="Lekcije, priče i Moje riječi" className="flex flex-col gap-2">
                         <h3 className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
                           Lekcije, priče i moje kartice
                         </h3>
@@ -1306,7 +1306,7 @@ export function QuickLookupModal({
                                     {item.front_italian}
                                   </span>
                                   <span className="block truncate text-xs text-muted-foreground">
-                                    SRS kartica · {item.back_english}
+                                    Moje riječi · {item.back_english}
                                   </span>
                                 </span>
                               </span>

@@ -1032,7 +1032,7 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                     Spremi ključne riječi u kartice
                   </span>
                   <span className="text-[11px] text-muted-foreground">
-                    Dodirni za FSRS
+                    Dodirni za spremanje
                   </span>
                 </div>
                 <div className="mt-3 flex flex-wrap gap-2">

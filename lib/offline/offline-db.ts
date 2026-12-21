@@ -319,6 +319,13 @@ export async function updateSrsCardInSnapshot(
   await saveSrsDeckSnapshot(next);
 }
 
+export async function removeSrsCardFromSnapshot(cardId: string): Promise<void> {
+  const existing = await getSrsDeckSnapshot();
+  if (!existing) return;
+  const next = existing.filter((c) => c.id !== cardId);
+  await saveSrsDeckSnapshot(next);
+}
+
 export async function saveKnownWordsSnapshot(lemmas: string[]): Promise<void> {
   await putRecord("srs", {
     id: "known_words",

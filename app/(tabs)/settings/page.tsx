@@ -23,7 +23,7 @@ export default function SettingsPage() {
         i18nKey="settings"
         eyebrow="Postavke"
         title="Postavke"
-        description="Prilagodi dnevne ciljeve, ciljano pamćenje FSRS-a, talijanske glasove i izgled čitača."
+        description="Prilagodi dnevne ciljeve, ritam ponavljanja, talijanske glasove i izgled čitača."
       />
 
       <Suspense

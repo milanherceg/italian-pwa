@@ -1,23 +1,328 @@
 {
   "meta": {
+    "title": "Rječnik: Dani u tjednu, mjeseci i dogovori",
     "lessonId": "A1.03.L2",
     "moduleId": "A1.03",
+    "register": "neutral",
     "cefrLevel": "A1",
-    "orderIndex": 2,
-    "title": "Rječnik: Dani u tjednu, mjeseci i dogovori",
     "objective": "Usvojiti ključan rječnik za dane, mjesece i izraze za dogovaranje vremena te izbjeći uobičajene zamke u talijanskom jeziku.",
-    "estimatedMinutes": 14,
+    "orderIndex": 2,
     "grammarTags": [
       "numbers",
       "telling_time",
       "prepositions_a_in_di"
     ],
+    "estimatedMinutes": 14
+  },
+  "dialogue": {
+    "lines": [
+      {
+        "note": "Uobičajen poslovni pozdrav i uvod u dogovor.",
+        "english": "Dobar dan Sara, kada imamo sastanak ovaj tjedan?",
+        "italian": "Buongiorno Sara, quando abbiamo un appuntamento questa settimana?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "appuntamento",
+            "surface": "appuntamento",
+            "grammarNote": "Muški rod, množina je gli appuntamenti.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "sastanak"
+          },
+          {
+            "lemma": "settimana",
+            "surface": "settimana",
+            "grammarNote": "Ženski rod, dolazi s pokaznim pridjevom 'questa'.",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "tjedan"
+          }
+        ]
+      },
+      {
+        "note": "Izraz 'che ne dici di' odličan je za prijedloge.",
+        "english": "Dobar dan Marco. Da vidimo... što kažeš na srijedu?",
+        "italian": "Buongiorno Marco. Vediamo... che ne dici di mercoledì?",
+        "speaker": "Sara",
+        "keyTokens": [
+          {
+            "lemma": "mercoledì",
+            "surface": "mercoledì",
+            "grammarNote": "Nepromjenjiva imenica muškog roda.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "srijeda"
+          }
+        ]
+      },
+      {
+        "note": "Fraza 'ti va bene' koristi se za provjeru tuđeg vremena.",
+        "english": "Srijeda nažalost ne mogu. Odgovara li ti četvrtak ujutro?",
+        "italian": "Mercoledì purtroppo non posso. Ti va bene giovedì mattina?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "giovedì",
+            "surface": "giovedì",
+            "grammarNote": "Naziv dana s naglaskom na zadnjem slogu.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "četvrtak"
+          }
+        ]
+      },
+      {
+        "note": "Upotreba prijedloga 'alle' za točno vrijeme.",
+        "english": "U četvrtak ujutro imam drugu obavezu u devet.",
+        "italian": "Giovedì mattina ho un altro impegno alle nove.",
+        "speaker": "Sara",
+        "keyTokens": [
+          {
+            "lemma": "impegno",
+            "surface": "impegno",
+            "grammarNote": "Označava zauzetost ili dogovor.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "obaveza"
+          }
+        ]
+      },
+      {
+        "note": "Prijedlog 'per te' naglašava osobitost sugovornika.",
+        "english": "A onda petak u jedanaest? Je li to dobro vrijeme za tebe?",
+        "italian": "E allora venerdì alle undici? È un buon orario per te?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "orario",
+            "surface": "orario",
+            "grammarNote": "Dolazi s određenim članom un.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "vrijeme / satnica"
+          }
+        ]
+      },
+      {
+        "note": "Pozdravni završetak dogovora.",
+        "english": "Savršeno! Petak u jedanaest mi savršeno odgovara. Vidimo se uskoro!",
+        "italian": "Perfetto! Venerdì alle undici mi va benissimo. A presto!",
+        "speaker": "Sara",
+        "keyTokens": [
+          {
+            "lemma": "perfetto",
+            "surface": "Perfetto",
+            "grammarNote": "Koristi se kao samostalni uzvik odobravanja.",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "savršeno"
+          }
+        ]
+      }
+    ],
+    "setting": "Marco i Sara dogovaraju se oko poslovnog sastanka preko telefona.",
     "register": "neutral"
   },
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "tense": "presente indicativo",
+      "person": "io",
+      "infinitive": "avere",
+      "distractors": [
+        "hai",
+        "ha",
+        "avete"
+      ],
+      "conjugatedAnswer": "ho",
+      "englishTranslation": "Imam sastanak u četvrtak.",
+      "explanationEnglish": "Nepravilan glagol avere u prvom licu jednine glasi 'ho'.",
+      "contextSentenceWithBlank": "Io ___ un appuntamento giovedì."
+    },
+    {
+      "id": "verb-2",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "infinitive": "essere",
+      "distractors": [
+        "sono",
+        "sei",
+        "siete"
+      ],
+      "conjugatedAnswer": "è",
+      "englishTranslation": "Danas je utorak.",
+      "explanationEnglish": "Za treće lice jednine glagola essere koristimo oblik 'è'.",
+      "contextSentenceWithBlank": "Oggi ___ martedì."
+    },
+    {
+      "id": "verb-3",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "infinitive": "fare",
+      "distractors": [
+        "fate",
+        "fanno",
+        "faccio"
+      ],
+      "conjugatedAnswer": "facciamo",
+      "englishTranslation": "Mi pravimo pauzu u jedanaest.",
+      "explanationEnglish": "Glagol fare u prvom licu množine glasi 'facciamo'.",
+      "contextSentenceWithBlank": "Noi ___ una pausa alle undici."
+    },
+    {
+      "id": "verb-4",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "infinitive": "potere",
+      "distractors": [
+        "può",
+        "posso",
+        "potete"
+      ],
+      "conjugatedAnswer": "puoi",
+      "englishTranslation": "Možeš li doći u srijedu?",
+      "explanationEnglish": "Modalni glagol potere u drugom licu jednine glasi 'puoi'.",
+      "contextSentenceWithBlank": "Tu ___ venire mercoledì?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "lemma": "lunedì",
+      "english": "ponedjeljak",
+      "italian": "il lunedì",
+      "usageNote": "Imena dana muškog su roda, a s članom 'il' u jednini označavaju i ponavljanje (svaki ponedjeljak).",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Ponedjeljkom uvijek imam puno sastanaka.",
+      "exampleItalian": "Il lunedì ho sempre molte riunioni."
+    },
+    {
+      "lemma": "gennaio",
+      "english": "siječanj",
+      "italian": "il gennaio",
+      "usageNote": "Mjeseci se u talijanskom pišu malim slovom i obično dolaze s prijedlogom 'in'.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Siječanj je prvi mjesec u godini.",
+      "exampleItalian": "Gennaio è il primo mese dell'anno."
+    },
+    {
+      "lemma": "appuntamento",
+      "english": "sastanak / dogovor",
+      "italian": "l'appuntamento",
+      "usageNote": "Koristi se za poslovne sastanke, liječničke preglede ili privatne susrete.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Imam važan sastanak u deset sati.",
+      "exampleItalian": "Ho un appuntamento importante alle dieci."
+    },
+    {
+      "lemma": "orario",
+      "english": "raspored / vozni red",
+      "italian": "l'orario",
+      "usageNote": "Često se koristi u kontekstu voznog reda ili radnog vremena.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Koje je radno vrijeme muzeja?",
+      "exampleItalian": "Qual è l'orario di apertura del museo?"
+    },
+    {
+      "lemma": "domani",
+      "english": "sutra",
+      "italian": "domani",
+      "usageNote": "Nepromjenjiv prilog za vrijeme; može se kombinirati s imenicama poput 'domani sera'.",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Sutra ne idem na posao.",
+      "exampleItalian": "Domani non vado a lavora."
+    },
+    {
+      "lemma": "settimana",
+      "english": "tjedan",
+      "italian": "la settimana",
+      "usageNote": "Izraz 'la settimana scorsa' znači prošli tjedan.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Ovaj tjedan sam jako zauzet.",
+      "exampleItalian": "Questa settimana sono molto occupato."
+    },
+    {
+      "lemma": "mese",
+      "english": "mjesec",
+      "italian": "il mese",
+      "usageNote": "Množina je 'i mesi'.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Tečaj traje tri mjeseca.",
+      "exampleItalian": "Il corso dura tre mesi."
+    }
+  ],
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "answer": "il",
+      "grammarTag": "numbers",
+      "distractors": [
+        "lo",
+        "la",
+        "i"
+      ],
+      "sentenceWithBlank": "Ci vediamo ___ lunedì alle dieci.",
+      "englishTranslation": "Vidimo se u ponedjeljak u deset.",
+      "explanationEnglish": "Uz dane u tjednu za jednokratne ili općenite radnje koristimo određeni član 'il'."
+    },
+    {
+      "id": "cloze-2",
+      "answer": "in",
+      "grammarTag": "prepositions_a_in_di",
+      "distractors": [
+        "a",
+        "su",
+        "da"
+      ],
+      "sentenceWithBlank": "Il mio compleanno è ___ gennaio.",
+      "englishTranslation": "Moj rođendan je u siječnju.",
+      "explanationEnglish": "Ispred mjeseca u godini uvijek koristimo prijedlog 'in'."
+    },
+    {
+      "id": "cloze-3",
+      "answer": "alle",
+      "grammarTag": "telling_time",
+      "distractors": [
+        "a",
+        "in",
+        "nel"
+      ],
+      "sentenceWithBlank": "L'incontro è fissato ___ tre del pomeriggio.",
+      "englishTranslation": "Susret je zakazan u tri popodne.",
+      "explanationEnglish": "Za satove u množini (tri, četiri...) koristimo spoj prijedloga 'a' i člana 'le', dakle 'alle'."
+    },
+    {
+      "id": "cloze-4",
+      "answer": "ho",
+      "grammarTag": "numbers",
+      "distractors": [
+        "hai",
+        "ha",
+        "abbiamo"
+      ],
+      "sentenceWithBlank": "Domani ___ una riunione molto importante.",
+      "englishTranslation": "Sutra imam jako važan sastanak.",
+      "explanationEnglish": "Uz izraz 'avere un impegno / una riunione' u prvom licu jednine koristimo oblik 'ho'."
+    }
+  ],
   "grammarNote": {
+    "examples": [
+      {
+        "english": "Vidimo se u ponedjeljak u devet.",
+        "italian": "Ci vediamo lunedì alle nove.",
+        "highlight": "lunedì alle nove"
+      },
+      {
+        "english": "Moj rođendan je u ožujku.",
+        "italian": "Il mio compleanno è in marzo.",
+        "highlight": "in marzo"
+      },
+      {
+        "english": "Sastanak je za sutra ujutro.",
+        "italian": "L'appuntamento è per domani mattina.",
+        "highlight": "domani mattina"
+      }
+    ],
     "headline": "Izrazi za vrijeme, dane i česte kolokacije",
+    "commonTraps": [
+      "Za razliku od hrvatskoga, talijanski mjeseci (gennaio, febbraio) pišu se malim početnim slovom.",
+      "Nemojte zaboraviti član ispred dana u tjednu kada govorite o redovitim radnjama (il lunedì = ponedjeljkom).",
+      "Prijedlog 'a' spaja se s određenim članom kod sati (a + le = alle), nikada ne govorite 'a le'."
+    ],
     "conciseRule": "U talijanskom jeziku imena dana u tjednu obično dolaze s određenim članom (il lunedì, il martedì), koji često označava ponavljanje radnje (svaki ponedjeljak). Za mjesece i godišnja doba koristimo prijedloge in ili a, a mjeseci se pišu malim slovom, za razliku od hrvatskog jezika. Pripazite na pravilne kolokacije s glagolima i prijedlozima.",
-    "patternFormula": "Prijedlog (in/a/di) + Član + Vremenski izraz",
     "patternTable": [
       {
         "cue": "Dani u tjednu (jednina/radnja)",
@@ -40,355 +345,50 @@
         "example": "Ci vediamo alle otto."
       }
     ],
-    "commonTraps": [
-      "Za razliku od hrvatskoga, talijanski mjeseci (gennaio, febbraio) pišu se malim početnim slovom.",
-      "Nemojte zaboraviti član ispred dana u tjednu kada govorite o redovitim radnjama (il lunedì = ponedjeljkom).",
-      "Prijedlog 'a' spaja se s određenim članom kod sati (a + le = alle), nikada ne govorite 'a le'."
-    ],
-    "examples": [
-      {
-        "italian": "Ci vediamo lunedì alle nove.",
-        "english": "Vidimo se u ponedjeljak u devet.",
-        "highlight": "lunedì alle nove"
-      },
-      {
-        "italian": "Il mio compleanno è in marzo.",
-        "english": "Moj rođendan je u ožujku.",
-        "highlight": "in marzo"
-      },
-      {
-        "italian": "L'appuntamento è per domani mattina.",
-        "english": "Sastanak je za sutra ujutro.",
-        "highlight": "domani mattina"
-      }
-    ]
+    "patternFormula": "Prijedlog (in/a/di) + Član + Vremenski izraz"
   },
-  "vocabulary": [
-    {
-      "lemma": "lunedì",
-      "italian": "il lunedì",
-      "english": "monday",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Imena dana muškog su roda, a s članom 'il' u jednini označavaju i ponavljanje (svaki ponedjeljak).",
-      "exampleItalian": "Il lunedì ho sempre molte riunioni.",
-      "exampleEnglish": "Ponedjeljkom uvijek imam puno sastanaka."
-    },
-    {
-      "lemma": "gennaio",
-      "italian": "il gennaio",
-      "english": "january",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Mjeseci se u talijanskom pišu malim slovom i obično dolaze s prijedlogom 'in'.",
-      "exampleItalian": "Gennaio è il primo mese dell'anno.",
-      "exampleEnglish": "Siječanj je prvi mjesec u godini."
-    },
-    {
-      "lemma": "appuntamento",
-      "italian": "l'appuntamento",
-      "english": "appointment / date",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Koristi se za poslovne sastanke, liječničke preglede ili privatne susrete.",
-      "exampleItalian": "Ho un appuntamento importante alle dieci.",
-      "exampleEnglish": "Imam važan sastanak u deset sati."
-    },
-    {
-      "lemma": "orario",
-      "italian": "l'orario",
-      "english": "schedule / timetable",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Često se koristi u kontekstu voznog reda ili radnog vremena.",
-      "exampleItalian": "Qual è l'orario di apertura del museo?",
-      "exampleEnglish": "Koje je radno vrijeme muzeja?"
-    },
-    {
-      "lemma": "domani",
-      "italian": "domani",
-      "english": "tomorrow",
-      "partOfSpeech": "adverb",
-      "usageNote": "Nepromjenjiv prilog za vrijeme; može se kombinirati s imenicama poput 'domani sera'.",
-      "exampleItalian": "Domani non vado a lavora.",
-      "exampleEnglish": "Sutra ne idem na posao."
-    },
-    {
-      "lemma": "settimana",
-      "italian": "la settimana",
-      "english": "week",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Izraz 'la settimana scorsa' znači prošli tjedan.",
-      "exampleItalian": "Questa settimana sono molto occupato.",
-      "exampleEnglish": "Ovaj tjedan sam jako zauzet."
-    },
-    {
-      "lemma": "mese",
-      "italian": "il mese",
-      "english": "month",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Množina je 'i mesi'.",
-      "exampleItalian": "Il corso dura tre mesi.",
-      "exampleEnglish": "Tečaj traje tri mjeseca."
-    }
-  ],
-  "dialogue": {
-    "setting": "Marco i Sara dogovaraju se oko poslovnog sastanka preko telefona.",
-    "register": "neutral",
-    "lines": [
-      {
-        "speaker": "Marco",
-        "italian": "Buongiorno Sara, quando abbiamo un appuntamento questa settimana?",
-        "english": "Dobar dan Sara, kada imamo sastanak ovaj tjedan?",
-        "note": "Uobičajen poslovni pozdrav i uvod u dogovor.",
-        "keyTokens": [
-          {
-            "surface": "appuntamento",
-            "lemma": "appuntamento",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "sastanak",
-            "grammarNote": "Muški rod, množina je gli appuntamenti."
-          },
-          {
-            "surface": "settimana",
-            "lemma": "settimana",
-            "partOfSpeech": "feminine noun",
-            "contextualMeaning": "tjedan",
-            "grammarNote": "Ženski rod, dolazi s pokaznim pridjevom 'questa'."
-          }
-        ]
-      },
-      {
-        "speaker": "Sara",
-        "italian": "Buongiorno Marco. Vediamo... che ne dici di mercoledì?",
-        "english": "Dobar dan Marco. Da vidimo... što kažeš na srijedu?",
-        "note": "Izraz 'che ne dici di' odličan je za prijedloge.",
-        "keyTokens": [
-          {
-            "surface": "mercoledì",
-            "lemma": "mercoledì",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "srijeda",
-            "grammarNote": "Nepromjenjiva imenica muškog roda."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Mercoledì purtroppo non posso. Ti va bene giovedì mattina?",
-        "english": "Srijeda nažalost ne mogu. Odgovara li ti četvrtak ujutro?",
-        "note": "Fraza 'ti va bene' koristi se za provjeru tuđeg vremena.",
-        "keyTokens": [
-          {
-            "surface": "giovedì",
-            "lemma": "giovedì",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "četvrtak",
-            "grammarNote": "Naziv dana s naglaskom na zadnjem slogu."
-          }
-        ]
-      },
-      {
-        "speaker": "Sara",
-        "italian": "Giovedì mattina ho un altro impegno alle nove.",
-        "english": "U četvrtak ujutro imam drugu obavezu u devet.",
-        "note": "Upotreba prijedloga 'alle' za točno vrijeme.",
-        "keyTokens": [
-          {
-            "surface": "impegno",
-            "lemma": "impegno",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "obaveza",
-            "grammarNote": "Označava zauzetost ili dogovor."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "E allora venerdì alle undici? È un buon orario per te?",
-        "english": "A onda petak u jedanaest? Je li to dobro vrijeme za tebe?",
-        "note": "Prijedlog 'per te' naglašava osobitost sugovornika.",
-        "keyTokens": [
-          {
-            "surface": "orario",
-            "lemma": "orario",
-            "partOfSpeech": "masculine noun",
-            "contextualMeaning": "vrijeme / satnica",
-            "grammarNote": "Dolazi s određenim članom un."
-          }
-        ]
-      },
-      {
-        "speaker": "Sara",
-        "italian": "Perfetto! Venerdì alle undici mi va benissimo. A presto!",
-        "english": "Savršeno! Petak u jedanaest mi savršeno odgovara. Vidimo se uskoro!",
-        "note": "Pozdravni završetak dogovora.",
-        "keyTokens": [
-          {
-            "surface": "Perfetto",
-            "lemma": "perfetto",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "savršeno",
-            "grammarNote": "Koristi se kao samostalni uzvik odobravanja."
-          }
-        ]
-      }
-    ]
-  },
-  "clozeDrills": [
-    {
-      "id": "cloze-1",
-      "sentenceWithBlank": "Ci vediamo ___ lunedì alle dieci.",
-      "answer": "il",
-      "distractors": [
-        "lo",
-        "la",
-        "i"
-      ],
-      "englishTranslation": "Vidimo se u ponedjeljak u deset.",
-      "grammarTag": "numbers",
-      "explanationEnglish": "Uz dane u tjednu za jednokratne ili općenite radnje koristimo određeni član 'il'."
-    },
-    {
-      "id": "cloze-2",
-      "sentenceWithBlank": "Il mio compleanno è ___ gennaio.",
-      "answer": "in",
-      "distractors": [
-        "a",
-        "su",
-        "da"
-      ],
-      "englishTranslation": "Moj rođendan je u siječnju.",
-      "grammarTag": "prepositions_a_in_di",
-      "explanationEnglish": "Ispred mjeseca u godini uvijek koristimo prijedlog 'in'."
-    },
-    {
-      "id": "cloze-3",
-      "sentenceWithBlank": "L'incontro è fissato ___ tre del pomeriggio.",
-      "answer": "alle",
-      "distractors": [
-        "a",
-        "in",
-        "nel"
-      ],
-      "englishTranslation": "Susret je zakazan u tri popodne.",
-      "grammarTag": "telling_time",
-      "explanationEnglish": "Za satove u množini (tri, četiri...) koristimo spoj prijedloga 'a' i člana 'le', dakle 'alle'."
-    },
-    {
-      "id": "cloze-4",
-      "sentenceWithBlank": "Domani ___ una riunione molto importante.",
-      "answer": "ho",
-      "distractors": [
-        "hai",
-        "ha",
-        "abbiamo"
-      ],
-      "englishTranslation": "Sutra imam jako važan sastanak.",
-      "grammarTag": "numbers",
-      "explanationEnglish": "Uz izraz 'avere un impegno / una riunione' u prvom licu jednine koristimo oblik 'ho'."
-    }
-  ],
-  "verbDrills": [
-    {
-      "id": "verb-1",
-      "infinitive": "avere",
-      "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ un appuntamento giovedì.",
-      "conjugatedAnswer": "ho",
-      "distractors": [
-        "hai",
-        "ha",
-        "avete"
-      ],
-      "englishTranslation": "Imam sastanak u četvrtak.",
-      "explanationEnglish": "Nepravilan glagol avere u prvom licu jednine glasi 'ho'."
-    },
-    {
-      "id": "verb-2",
-      "infinitive": "essere",
-      "tense": "presente indicativo",
-      "person": "lui/lei",
-      "contextSentenceWithBlank": "Oggi ___ martedì.",
-      "conjugatedAnswer": "è",
-      "distractors": [
-        "sono",
-        "sei",
-        "siete"
-      ],
-      "englishTranslation": "Danas je utorak.",
-      "explanationEnglish": "Za treće lice jednine glagola essere koristimo oblik 'è'."
-    },
-    {
-      "id": "verb-3",
-      "infinitive": "fare",
-      "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ una pausa alle undici.",
-      "conjugatedAnswer": "facciamo",
-      "distractors": [
-        "fate",
-        "fanno",
-        "faccio"
-      ],
-      "englishTranslation": "Mi pravimo pauzu u jedanaest.",
-      "explanationEnglish": "Glagol fare u prvom licu množine glasi 'facciamo'."
-    },
-    {
-      "id": "verb-4",
-      "infinitive": "potere",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ venire mercoledì?",
-      "conjugatedAnswer": "puoi",
-      "distractors": [
-        "può",
-        "posso",
-        "potete"
-      ],
-      "englishTranslation": "Možeš li doći u srijedu?",
-      "explanationEnglish": "Modalni glagol potere u drugom licu jednine glasi 'puoi'."
-    }
-  ],
-  "activeRecallDrills": [
-    {
-      "id": "recall-1",
-      "englishCue": "Vidimo se u utorak u devet sati.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Ci vediamo martedì alle nove.",
-      "acceptableVariants": [
-        "Ci vediamo martedì alle nove in punto."
-      ],
-      "keyGrammarPoint": "Upotreba dana bez člana za jednokratni dogovor i prijedloga 'alle' za sat."
-    },
-    {
-      "id": "recall-2",
-      "englishCue": "Imam važan sastanak sljedeći tjedan.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Ho un appuntamento importante la settimana prossima.",
-      "acceptableVariants": [
-        "Ho un incontro importante la settimana prossima."
-      ],
-      "keyGrammarPoint": "Glagol avere za posjedovanje obaveze i smještaj pridjeva iza imenice."
-    },
-    {
-      "id": "recall-3",
-      "englishCue": "Koje je radno vrijeme u petak?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Qual è l'orario di lavoro di venerdì?",
-      "acceptableVariants": [
-        "Qual è l'orario venerdì?"
-      ],
-      "keyGrammarPoint": "Upotreba upitne zamjenice 'qual è' i imenice 'orario'."
-    }
-  ],
   "productionTask": {
     "prompt": "Napišite kratku poruku kolegi u kojoj ćete dogovoriti sastanak. Navedite koji dan u tjednu vam odgovara, u koje vrijeme se želite naći i spomenite da imate slobodan termin.",
-    "targetSentencesCount": 4,
     "targetStructures": [
       "Dani u tjednu s prijedlogom ili članom",
       "Izrazi za točno vrijeme (alle + sat)",
       "Glagol avere ili potere u prezentu",
       "Leksički izrazi za dogovor (appuntamento, orario)"
     ],
+    "modelResponseEnglish": "Dobar dan Marco. Imam slobodan sastanak ovaj četvrtak. Odgovara li ti da se vidimo u deset ujutro? Za mene je to odlično vrijeme. Javi mi možeš li.",
     "modelResponseItalian": "Buongiorno Marco. Ho un appuntamento libero questo giovedì. Ti va bene vederci alle dieci di mattina? Per me è un ottimo orario. Fammi sapere se puoi.",
-    "modelResponseEnglish": "Dobar dan Marco. Imam slobodan sastanak ovaj četvrtak. Odgovara li ti da se vidimo u deset ujutro? Za mene je to odlično vrijeme. Javi mi možeš li."
-  }
+    "targetSentencesCount": 4
+  },
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Vidimo se u utorak u devet sati.",
+      "targetItalian": "Ci vediamo martedì alle nove.",
+      "keyGrammarPoint": "Upotreba dana bez člana za jednokratni dogovor i prijedloga 'alle' za sat.",
+      "acceptableVariants": [
+        "Ci vediamo martedì alle nove in punto."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Imam važan sastanak sljedeći tjedan.",
+      "targetItalian": "Ho un appuntamento importante la settimana prossima.",
+      "keyGrammarPoint": "Glagol avere za posjedovanje obaveze i smještaj pridjeva iza imenice.",
+      "acceptableVariants": [
+        "Ho un incontro importante la settimana prossima."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Koje je radno vrijeme u petak?",
+      "targetItalian": "Qual è l'orario di lavoro di venerdì?",
+      "keyGrammarPoint": "Upotreba upitne zamjenice 'qual è' i imenice 'orario'.",
+      "acceptableVariants": [
+        "Qual è l'orario venerdì?"
+      ],
+      "spokenPauseSeconds": 5
+    }
+  ]
 }

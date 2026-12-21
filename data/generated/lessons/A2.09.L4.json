@@ -1,0 +1,489 @@
+{
+  "meta": {
+    "lessonId": "A2.09.L4",
+    "moduleId": "A2.09",
+    "cefrLevel": "A2",
+    "orderIndex": 4,
+    "title": "Razgovor: Planiranje poslovnog puta i karijerne odluke",
+    "objective": "Savladati upotrebu futuro semplice glagola i izraza u svakodnevnom poslovnom razgovoru te planiranju budućnosti.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "futuro_semplice",
+      "irregular_future_stems",
+      "future_probability"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Futuro semplice u praksi: Planovi i predviđanja",
+    "conciseRule": "Futuro semplice koristimo za izražavanje radnji koje će se dogoditi u budućnosti, obećanja, te za izražavanje pretpostavki ili vjerojatnosti u sadašnjosti. Pravilni glagoli mijenjaju nastavke (-ero/-irai/-erà...), dok nepravilni glagoli poput andare, avere i essere skraćuju osnove.",
+    "quickHook": "U čemu je fora? Kad Hrvati žele reći 'valjda je kod kuće', često griješe, a Talijani za sadašnju pretpostavku koriste upravo futuro!",
+    "patternFormula": "Osnova futura + nastavci (-ò, -ai, -à, -emo, -ete, -anno)",
+    "patternTable": [
+      {
+        "cue": "io (andare)",
+        "form": "andrò",
+        "example": "Domani andrò a Roma."
+      },
+      {
+        "cue": "tu (avere)",
+        "form": "avrai",
+        "example": "Avrai tempo domani?"
+      },
+      {
+        "cue": "lui/lei (essere)",
+        "form": "sarà",
+        "example": "Il capo sarà in ufficio."
+      },
+      {
+        "cue": "noi (fare)",
+        "form": "faremo",
+        "example": "Faremo una riunione."
+      },
+      {
+        "cue": "loro (potere)",
+        "form": "potranno",
+        "example": "Potranno venire?"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje budućnosti",
+        "croatianLogic": "Hrvatski koristi svršen prezent ili futur prvi (ću + infinitiv).",
+        "italianLogic": "Talijanski koristi isključivo jednoobrazni futuro semplice za jednostavne buduće radnje.",
+        "takeaway": "Umjesto pomoćnog glagola, talijanski koristi nastavke na samom glagolu."
+      },
+      {
+        "aspect": "Vjerojatnost u sadašnjosti",
+        "croatianLogic": "Hrvatski koristi priloge poput 'valjda', 'možda' uz prezent.",
+        "italianLogic": "Talijanski koristi futuro semplice za pogađanje o nečemu što se događa sada.",
+        "takeaway": "Ako Talijan pita 'Che ore saranno?', pita 'Koliko li je sati sada?'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje infinitiva umjesto skraćene osnove kod nepravilnih glagola poput andare (pogrešno: andarò, točno: andrò).",
+      "Zaboravljanje naglaska na posljednjem slogu u prvom i trećem licu jednine (-ò, -à)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Io io volere un caffe.",
+        "right": "Io vorrò un caffè.",
+        "explanation": "Nepravilan glagol volere u futuru ima osnovu vorr-, a ne vol-"
+      },
+      {
+        "wrong": "Domani io fare questo.",
+        "right": "Domani farò questo.",
+        "explanation": "Glagol fare gubi samoglasnik 'a' i glasi farò u futuru."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "La settimana prossima andrò a Milano per lavoro.",
+        "english": "Idući tjedan ići ću u Milano poslom.",
+        "highlight": "andrò"
+      },
+      {
+        "italian": "Che ora sarà? Saranno le dieci.",
+        "english": "Koliko li je sati? Valjda je deset.",
+        "highlight": "sarà"
+      },
+      {
+        "italian": "Domani ti telefonaré presto, te lo prometto.",
+        "english": "Sutra ću te nazvati rano, obećavam ti.",
+        "highlight": "telefonerò"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il futuro",
+      "italian": "il futuro",
+      "english": "budućnost",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u kontekstu planiranja vremena.",
+      "exampleItalian": "Pensa al tuo futuro professionale.",
+      "exampleEnglish": "Misli na svoju profesionalnu budućnost."
+    },
+    {
+      "lemma": "prossimo",
+      "italian": "prossimo",
+      "english": "idući, sljedeći",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Dolazi iza imenice u vremenskim izrazima.",
+      "exampleItalian": "Ci vediamo lunedì prossimo.",
+      "exampleEnglish": "Vidimo se idući ponedjeljak."
+    },
+    {
+      "lemma": "tra",
+      "italian": "tra",
+      "english": "za (vremenski razmak)",
+      "partOfSpeech": "prijedlog",
+      "usageNote": "Sinonim je prijedlogu 'fra'.",
+      "exampleItalian": "Partirò tra due giorni.",
+      "exampleEnglish": "Otputovat ću za dva dana."
+    },
+    {
+      "lemma": "la riunione",
+      "italian": "la riunione",
+      "english": "sastanak",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključna riječ u poslovnom okruženju.",
+      "exampleItalian": "La riunione inizierà alle nove.",
+      "exampleEnglish": "Sastanak će početi u devet."
+    },
+    {
+      "lemma": "promettere",
+      "italian": "promettere",
+      "english": "obećati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi s futurom za garancije.",
+      "exampleItalian": "Ti prometto che lo farò.",
+      "exampleEnglish": "Obećavam ti da ću to učiniti."
+    },
+    {
+      "lemma": "forse",
+      "italian": "forse",
+      "english": "možda",
+      "partOfSpeech": "prilog",
+      "usageNote": "Izražava nesigurnost.",
+      "exampleItalian": "Forse verremo anche noi.",
+      "exampleEnglish": "Možda ćemo doći i mi."
+    },
+    {
+      "lemma": "forse",
+      "italian": "il tempo",
+      "english": "vrijeme",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava vremenske prilike ili slobodno vrijeme.",
+      "exampleItalian": "Non ho tempo oggi.",
+      "exampleEnglish": "Nemam vremena danas."
+    },
+    {
+      "lemma": "decidere",
+      "italian": "decidere",
+      "english": "odlučiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip passato: deciso.",
+      "exampleItalian": "Dobbiamo decidere adesso.",
+      "exampleEnglish": "Moramo odlučiti sada."
+    },
+    {
+      "lemma": "riuscire",
+      "italian": "riuscire",
+      "english": "uspjeti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Traži prijedlog 'a' ispred infinitiva.",
+      "exampleItalian": "Riuscirai a finire in tempo?",
+      "exampleEnglish": "Hoćeš li uspjeti završiti na vrijeme?"
+    },
+    {
+      "lemma": "fornire",
+      "italian": "sapere",
+      "english": "znati",
+      "partOfSpeech": "glagol",
+      "usageNote": "U futuru ima skraćenu osnovu sapr-.",
+      "exampleItalian": "Lo sapremo presto.",
+      "exampleEnglish": "Saznat ćemo uskoro."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i Ana razgovaraju u uredu o nadolazećem poslovnom putu u Rim i tjednim zadacima.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ana, la settimana prossima andrò a Roma per il nuovo progetto.",
+        "english": "Ano, idući tjedan ići ću u Rim zbog novog projekta.",
+        "note": "Upotreba futura (andrò) za najavu planiranog puta.",
+        "keyTokens": [
+          {
+            "surface": "andrò",
+            "lemma": "andare",
+            "partOfSpeech": "glagol (1. l. jd. futura)",
+            "contextualMeaning": "ići ću",
+            "grammarNote": "Nepravilna osnova futura od glagola andare."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Che bello! Quando partirai esattamente?",
+        "english": "Baš lijepo! Kada ćeš točno otputovati?",
+        "note": "Pitanje o budućnosti s drugom osobom.",
+        "keyTokens": [
+          {
+            "surface": "partirai",
+            "lemma": "partire",
+            "partOfSpeech": "glagol (2. l. jd. futura)",
+            "contextualMeaning": "otputovat ćeš",
+            "grammarNote": "Pravilan nastavak -irai za 3. konjugaciju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Partirò lunedì mattina presto. Avrò una riunione importante martedì.",
+        "english": "Otputovat ću u ponedjeljak rano ujutro. Imat ću važan sastanak u utorak.",
+        "note": "Upotreba glagola avere u futuru (avrò).",
+        "keyTokens": [
+          {
+            "surface": "Avrò",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (1. l. jd. futura)",
+            "contextualMeaning": "imat ću",
+            "grammarNote": "Skraćena osnova avr- umjesto aver-."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Capisco. Chi farà il tuo lavoro qui in ufficio mentre non ci sei?",
+        "english": "Razumijem. Tko će obavljati tvoj posao ovdje u uredu dok te nema?",
+        "note": "Glagol fare u funkciji obavljanja posla.",
+        "keyTokens": [
+          {
+            "surface": "farà",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (3. l. jd. futura)",
+            "contextualMeaning": "činit će / radit će",
+            "grammarNote": "Skraćena osnova far- s naglaskom na kraju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Luca mi aiuterà con i clienti. Riuscirà a gestire tutto.",
+        "english": "Luka će mi pomoći s klijentima. Uspjet će sve upravljati.",
+        "note": "Izražavanje pouzdanja u kolegu.",
+        "keyTokens": [
+          {
+            "surface": "aiuterà",
+            "lemma": "aiutare",
+            "partOfSpeech": "glagol (3. l. jd. futura)",
+            "contextualMeaning": "pomoći će",
+            "grammarNote": "Pravilna tvorba za glagole na -are."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Perfetto. Ti auguro buon viaggio e ci vedremo al tuo ritorno.",
+        "english": "Savršeno. Želim ti sretan put i vidimo se po tvom povratku.",
+        "note": "Standardna kurtoazna formula na odlasku.",
+        "keyTokens": [
+          {
+            "surface": "vedremo",
+            "lemma": "vedere",
+            "partOfSpeech": "glagol (1. l. mn. futura)",
+            "contextualMeaning": "vidjet ćemo se",
+            "grammarNote": "Povratni oblik s promjenom osnove vedr-."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "La settimana prossima ___ a Roma per lavoro.",
+      "answer": "andrò",
+      "distractors": [
+        "andarò",
+        "vado",
+        "andrei"
+      ],
+      "englishTranslation": "Idući tjedan ići ću u Rim poslovno.",
+      "grammarTag": "futuro_semplice",
+      "explanationEnglish": "Glagol andare ima nepravilnu osnovu andr- u futuru.",
+      "whyExplanation": "Pravilan oblik za prvo lice jednine glagola andare jest andrò bez suvišnog sloga -da-."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Domani tu ___ molto tempo per studiare.",
+      "answer": "avrai",
+      "distractors": [
+        "hai",
+        "avrei",
+        "averai"
+      ],
+      "englishTranslation": "Sutra ćeš imati puno vremena za učenje.",
+      "grammarTag": "irregular_future_stems",
+      "explanationEnglish": "Glagol avere u drugom licu jednine glasi avrai.",
+      "whyExplanation": "Osnnova avr- spaja se s nastavkom -ai za drugo lice jednine."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Non ti preoccupare, lo ___ io domani.",
+      "answer": "farò",
+      "distractors": [
+        "faccio",
+        "faremo",
+        "facevo"
+      ],
+      "englishTranslation": "Ne brini, učinit ću to ja sutra.",
+      "grammarTag": "futuro_semplice",
+      "explanationEnglish": "Glagol fare u futuru za prvo lice glasi farò.",
+      "whyExplanation": "Skraćena osnova far- s naglaskom označava buduću namjeru."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Che ora sarà? Saranno ___ le otto.",
+      "answer": "forse",
+      "distractors": [
+        "ieri",
+        "sempre",
+        "mai"
+      ],
+      "englishTranslation": "Koliko je sati? Možda je osam.",
+      "grammarTag": "future_probability",
+      "explanationEnglish": "Prilog forse pojačava značenje pretpostavke.",
+      "whyExplanation": "Uz izraze vjerojatnosti u futuru često koristimo priloge poput forse."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "andare",
+      "tense": "futuro semplice",
+      "person": "io",
+      "contextSentenceWithBlank": "Domani io ___ in ufficio presto.",
+      "conjugatedAnswer": "andrò",
+      "distractors": [
+        "vado",
+        "andavo",
+        "andrei"
+      ],
+      "englishTranslation": "Sutra ću rano otići u ured.",
+      "explanationEnglish": "Prvo lice jednine glagola andare u futuru jest andrò.",
+      "whyExplanation": "Nepravilna osnova andr- dobiva nastavak -ò."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "futuro semplice",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ tempo la settimana prossima?",
+      "conjugatedAnswer": "avrai",
+      "distractors": [
+        "hai",
+        "avevi",
+        "avresti"
+      ],
+      "englishTranslation": "Hoćeš li imati vremena idući tjedan?",
+      "explanationEnglish": "Za drugo lice jednine glagola avere koristimo avrai.",
+      "whyExplanation": "Osnova avr- uz nastavak -ai daje oblik avrai."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "futuro semplice",
+      "person": "noi",
+      "contextSentenceWithBlank": "La riunione? La ___ domani mattina.",
+      "conjugatedAnswer": "faremo",
+      "distractors": [
+        "facciamo",
+        "facevamo",
+        "farebbero"
+      ],
+      "englishTranslation": "Sastanak? Održat ćemo ga sutra ujutro.",
+      "explanationEnglish": "Prvo lice množine glagola fare u futuru glasi faremo.",
+      "whyExplanation": "Osnova far- sa standardnim nastavkom -emo za prvo lice množine."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "essere",
+      "tense": "futuro semplice",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Il direttore ___ occupato oggi pomeriggio.",
+      "conjugatedAnswer": "sarà",
+      "distractors": [
+        "è",
+        "era",
+        "sia"
+      ],
+      "englishTranslation": "Direktor će danas popodne biti zauzet.",
+      "explanationEnglish": "Treće lice jednine glagola essere u futuru glasi sarà.",
+      "whyExplanation": "Osnova sar- s naglaskom na krajnjem slogu označava sadašnju pretpostavku ili buduće stanje."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Idući tjedan ići ću u Rim.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La settimana prossima andrò a Roma.",
+      "acceptableVariants": [
+        "Andrò a Roma la settimana prossima."
+      ],
+      "keyGrammarPoint": "Futuro semplice glagola andare (andrò)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Hoćeš li imati vremena sutra?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avrai tempo domani?",
+      "acceptableVariants": [
+        "Domani avrai tempo?"
+      ],
+      "keyGrammarPoint": "Futuro semplice glagola avere (avrai)."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Koliko li je sati? Valjda je deset.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Che ora sarà? Saranno le dieci.",
+      "acceptableVariants": [
+        "Che ore saranno? Saranno le dieci."
+      ],
+      "keyGrammarPoint": "Futuro di probabilità (izražavanje vjerojatnosti u sadašnjosti)."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "andrò",
+      "croatian": "ići ću"
+    },
+    {
+      "italian": "avrai",
+      "croatian": "imat ćeš"
+    },
+    {
+      "italian": "farà",
+      "croatian": "učinit će / radit će"
+    },
+    {
+      "italian": "sarà",
+      "croatian": "bit će / valjda jest"
+    },
+    {
+      "italian": "la riunione",
+      "croatian": "sastanak"
+    },
+    {
+      "italian": "la settimana prossima",
+      "croatian": "idući tjedan"
+    },
+    {
+      "italian": "tra due giorni",
+      "croatian": "za dva dana"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite kolegi da ćete idući tjedan otputovati u Milano poslovno.",
+      "targetItalian": "La settimana prossima andrò a Milano per lavoro.",
+      "acceptableVariants": [
+        "Andrò a Milano per lavoro la settimana prossima."
+      ],
+      "whyExplanation": "Koristite skraćeni oblik futura 'andrò' i vremenski izraz 'la settimana prossima'."
+    },
+    {
+      "cueCroatian": "Upitajte kolegu hoće li imati slobodnog vremena sutra ujutro.",
+      "targetItalian": "Avrai tempo libero domani mattina?",
+      "acceptableVariants": [
+        "Domani mattina avrai tempo?"
+      ],
+      "whyExplanation": "Oblik 'avrai' ispravno izražava buduće stanje za drugo lice jednine."
+    }
+  ]
+}

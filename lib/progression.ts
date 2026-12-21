@@ -55,7 +55,7 @@ export function isLevelPassed(
 
 /**
  * A1 is always unlocked.
- * A2 unlocks when A1 is passed; B1 when A2 is passed; B2 when B1 is passed.
+ * A2 unlocks when A1 is passed; B1 when A2 is passed; B2 when B1 is passed; C1 when B2 is passed.
  */
 export function isLevelUnlocked(
   level: CefrLevel,

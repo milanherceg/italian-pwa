@@ -1,0 +1,528 @@
+{
+  "meta": {
+    "lessonId": "A2.06.L1",
+    "moduleId": "A2.06",
+    "cefrLevel": "A2",
+    "orderIndex": 1,
+    "title": "Gramatika: Izravne objektne zamjenice i partitivni članovi u kuhanju",
+    "objective": "Naučiti koristiti izravne objektne zamjenice (lo, la, li, le) uz passato prossimo te izražavati količine partitivnim članovima.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "direct_object_pronouns",
+      "partitive_articles",
+      "pronoun_agreement"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Zamjenice ispred prošlog vremena i partitivni članovi",
+    "conciseRule": "Izravne objektne zamjenice (lo, la, li, le) zamjenjuju već spomenutu imenicu i dolaze ispred glagola. Kada se koriste s passato prossimo, zamjenice lo, la, li, le uzrokuju slaganje participa prošlog s rodom i brojem objekta. Partitivni članovi (del, dello, della, dei, degli, delle) označavaju neodređenu količinu nebrojivih imenica.",
+    "quickHook": "U čemu je fora? Kada pitaš 'Jesi li kupio kruh?', ne ponavljaš kruh nego kažeš 'Da, kupio sam ga'. U talijanskom se tada particip mora složiti sa zamjenom!",
+    "patternFormula": "[Zamjenica (lo/la/li/le)] + [auxiliary avere] + [particip slaže se u rodu i broju]",
+    "patternTable": [
+      {
+        "cue": "Muppet / Muška jednina (il pane)",
+        "form": "lo + ho + comprato",
+        "example": "Il pane? L'ho comprato."
+      },
+      {
+        "cue": "Ženska jednina (la mela)",
+        "form": "la + ho + comprata",
+        "example": "La mela? L'ho comprata."
+      },
+      {
+        "cue": "Muška množina (i pomodori)",
+        "form": "li + ho + comprati",
+        "example": "I pomodori? Li ho comprati."
+      },
+      {
+        "cue": "Ženska množina (le fragole)",
+        "form": "le + ho + comprate",
+        "example": "Le fragole? Le ho comprate."
+      },
+      {
+        "cue": "Partitivni član (muški rod)",
+        "form": "del / dello",
+        "example": "Compro del pane e dello zucchero."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izravne objektne zamjenice",
+        "croatianLogic": "Hrvatski koristi naglašene i nenaglašene oblike (ga, ju, ih) koji se obično stavljaju iza glagola ili prema pravilima klitika.",
+        "italianLogic": "Talijanske zamjenice (lo, la, li, le) uvijek dolaze strogo ISPRED ličnog glagola (ili se spajaju s infinitivom).",
+        "takeaway": "Zapamti: zamjenica u talijanskom ide ispred glagola, a ne iza."
+      },
+      {
+        "aspect": "Slaganje participa",
+        "croatianLogic": "Hrvatski perfekt se slaže s objektom samo u nekim složenijim pasivnim strukturama, ali ne uz akuzativne zamjenice.",
+        "italianLogic": "U passato prossimo, particip se MORA složiti u rodu i broju s prethodnom izravnom objektnom zamjenicom (lo, la, li, le).",
+        "takeaway": "Ako zamjenjuješ žensku imenicu (la pizza), particip završava na -a (l'ho mangiata)."
+      }
+    ],
+    "commonTraps": [
+      "Zaboravljanje promjene završetka participa (-o, -a, -i, -e) kada je zamjenica ispred pomoćnog glagola.",
+      "Korištenje partitivnog članka tamo gdje je u hrvatskom dostupan samo običan nominativ ili genitiv bez dijeljenja."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho comprato la mela e l'ho comprato.",
+        "right": "Ho comprato la mela e l'ho comprata.",
+        "explanation": "Zato što se zamjenica 'la' odnosi na žensku imenicu (mela), pa particip mora završavati na -a."
+      },
+      {
+        "wrong": "Mangio il pane.",
+        "right": "Mangio del pane.",
+        "explanation": "Kada želiš reći da jedeš dio nečega (nešto kruha), koristi se partitivni član 'del'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Hai comprato le uova? Sì, le ho comprate al mercato.",
+        "english": "Jesi li kupio jaja? Da, kupio sam ih na tržnici.",
+        "highlight": "le ho comprate"
+      },
+      {
+        "italian": "Vuoi del formaggio fresco per la ricetta?",
+        "english": "Želiš li svježeg sira za recept?",
+        "highlight": "del formaggio"
+      },
+      {
+        "italian": "La torta? Maria l'ha preparata ieri sera.",
+        "english": "Tortu? Marija ju je pripremila jučer navečer.",
+        "highlight": "l'ha preparata"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il pomodoro",
+      "italian": "il pomodoro",
+      "english": "rajčica",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "U množini glasi 'i pomodori'.",
+      "exampleItalian": "Prendo un chilo di pomodori maturi.",
+      "exampleEnglish": "Uzimam kilo zrelih rajčica."
+    },
+    {
+      "lemma": "la farina",
+      "italian": "la farina",
+      "english": "brašno",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Osnovni sastojak za tjesteninu i kruh.",
+      "exampleItalian": "Serve della farina per fare la pasta.",
+      "exampleEnglish": "Potrebno je brašna za napraviti tjesteninu."
+    },
+    {
+      "lemma": "il formaggio",
+      "italian": "il formaggio",
+      "english": "sir",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi s partitivnim članom del.",
+      "exampleItalian": "Aggiungi del formaggio grattugiato.",
+      "exampleEnglish": "Dodaj naribanog sira."
+    },
+    {
+      "lemma": "la carne",
+      "italian": "la carne",
+      "english": "meso",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Dolazi u raznim vrstama (govedina, piletina).",
+      "exampleItalian": "Compro della carne fresca dal macellaio.",
+      "exampleEnglish": "Kupujem svježe meso kod mesara."
+    },
+    {
+      "lemma": "il pesce",
+      "italian": "il pesce",
+      "english": "riba",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Čest artikl na tržnici s petkom.",
+      "exampleItalian": "Il pesce è molto fresco oggi.",
+      "exampleEnglish": "Riba je danas jako svježa."
+    },
+    {
+      "lemma": "comprare",
+      "italian": "comprare",
+      "english": "kupovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan glagol prve konjugacije (-are).",
+      "exampleItalian": "Vado a comprare la frutta.",
+      "exampleEnglish": "Idem kupiti voće."
+    },
+    {
+      "lemma": "preparare",
+      "italian": "preparare",
+      "english": "pripremati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se u kuhinji za jela.",
+      "exampleItalian": "Maria ha preparato una cena ottima.",
+      "exampleEnglish": "Marija je pripremila odličnu večeru."
+    },
+    {
+      "lemma": "assaggiare",
+      "italian": "assaggiare",
+      "english": "kušati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Značajan glagol prilikom kuhanja i probanja hrane.",
+      "exampleItalian": "Voglio assaggiare questa zuppa.",
+      "exampleEnglish": "Želim kušati ovu juhu."
+    },
+    {
+      "lemma": "fresco",
+      "italian": "fresco",
+      "english": "svjež",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Mjenja oblik u ženski rod (fresca) i množine (freschi/fresche).",
+      "exampleItalian": "Compro sempre pane fresco.",
+      "exampleEnglish": "Uvijek kupujem svježi kruh."
+    },
+    {
+      "lemma": "la ricetta",
+      "italian": "la ricetta",
+      "english": "recept",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Upotrebljava se uz kuhanje i pripremu jela.",
+      "exampleItalian": "Questa ricetta della nonna è speciale.",
+      "exampleEnglish": "Ovaj bakin recept je poseban."
+    },
+    {
+      "lemma": "il mercato",
+      "italian": "il mercato",
+      "english": "tržnica",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Mjesto gdje se kupuje svježa hrana.",
+      "exampleItalian": "Andiamo al mercato stamattina.",
+      "exampleEnglish": "Idemo na tržnicu jutros."
+    }
+  ],
+  "dialogue": {
+    "setting": "Ana i Marko razgovaraju u kuhinji dok pripremaju večeru i provjeravaju namirnice koje su kupili.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "italian": "Marco, hai comprato tutti gli ingredienti necessari per la ricetta di stasera?",
+        "english": "Marko, jesi li kupio sve potrebne sastojke za večerašnji recept?",
+        "note": "Pitanje u passato prossimo s glagolom avere.",
+        "keyTokens": [
+          {
+            "surface": "hai comprato",
+            "lemma": "comprare",
+            "partOfSpeech": "glagol (2. l. jd. passato prossimo)",
+            "contextualMeaning": "jesi li kupio",
+            "grammarNote": "Pomoćni glagol avere i particip prošli."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Sì, certo! I pomodori freschi? Li ho comprati al mercato stamattina presto.",
+        "english": "Da, naravno! Svježe rajčice? Kupio sam ih na tržnici rano jutros.",
+        "note": "Upotreba izravne objektne zamjenice 'li' i slaganje participa 'comprati'.",
+        "keyTokens": [
+          {
+            "surface": "Li ho comprati",
+            "lemma": "comprare",
+            "partOfSpeech": "glagolski sklop s zamjenicom",
+            "contextualMeaning": "Kupio sam ih",
+            "grammarNote": "Zamjenica 'li' zamjenjuje 'i pomodori', a particip završava na -i."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Ottimo. E la farina e lo zucchero? Li hai presi al supermercato?",
+        "english": "Odlično. A brašno i šećer? Jesi li ih uzeo u supermarketu?",
+        "note": "Kombinacija namirnica i pitanja o kupovini.",
+        "keyTokens": [
+          {
+            "surface": "la farina",
+            "lemma": "la farina",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "brašno",
+            "grammarNote": "Ženski rod s određenim članom la."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "La farina? L'ho presa al negozio biologico all'angolo della strada.",
+        "english": "Brašno? Uzeo sam ga u biološkoj trgovini na uglu ulice.",
+        "note": "Elizija zamjenice la ispred glagola koji počinje vokalom (l'ho presa).",
+        "keyTokens": [
+          {
+            "surface": "L'ho presa",
+            "lemma": "prendere",
+            "partOfSpeech": "glagolski sklop s zamjenicom",
+            "contextualMeaning": "Uzeo sam ju (brašno je ženskog roda u talijanskom)",
+            "grammarNote": "Zamjenica la se skraćuje u l' ispred vokala h."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Perfetto. Serve anche del formaggio fresco per condire la pasta.",
+        "english": "Savršeno. Treba nam i malo svježeg sira za začiniti tjesteninu.",
+        "note": "Partitivni član del ispred nebrojive muške imenice.",
+        "keyTokens": [
+          {
+            "surface": "del formaggio",
+            "lemma": "il formaggio",
+            "partOfSpeech": "partitivni izraz",
+            "contextualMeaning": "malo sira / nekog sira",
+            "grammarNote": "Partitivni član izražava neodređenu količinu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Sì, l'ho comprato pure quello, è nel frigorifero adesso.",
+        "english": "Da, kupio sam i njega, sada je u hladnjaku.",
+        "note": "Zamjenica lo skraćena u l' ispred ho.",
+        "keyTokens": [
+          {
+            "surface": "l'ho comprato",
+            "lemma": "comprare",
+            "partOfSpeech": "glagolski sklop",
+            "contextualMeaning": "kupio sam ga",
+            "grammarNote": "Zamjenica lo zamjenjuje il formaggio."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Allora possiamo cominciare a cucinare subito!",
+        "english": "Onda možemo odmah početi kuhati!",
+        "note": "Izraz s modalnim glagolom.",
+        "keyTokens": [
+          {
+            "surface": "cominciare",
+            "lemma": "cominciare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "početi",
+            "grammarNote": "Infinitiv nakon modalnog glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Certamente, vado a prendere gli ultimi utensili.",
+        "english": "Svakako, idem uzeti posljednji pribor.",
+        "note": "Kraj razgovora i početak aktivnosti.",
+        "keyTokens": [
+          {
+            "surface": "utensili",
+            "lemma": "l'utensile",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "pribor / alati",
+            "grammarNote": "Množina imenice na -e."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Hai comprato le mele? Sì, ___ ho comprate ieri.",
+      "answer": "le",
+      "distractors": [
+        "li",
+        "lo",
+        "la"
+      ],
+      "englishTranslation": "Jesi li kupio jabuke? Da, kupio sam ih jučer.",
+      "grammarTag": "direct_object_pronouns",
+      "explanationEnglish": "Zamjenica 'le' se koristi za žensku množinu (le mele) i dolazi ispred glagola.",
+      "whyExplanation": "Budući da su jabuke ženski rod množine (le mele), odgovarajuća izravna objektna zamjenica je 'le'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Vuoi del pane? No, non ___ voglio comprare oggi.",
+      "answer": "lo",
+      "distractors": [
+        "la",
+        "li",
+        "le"
+      ],
+      "englishTranslation": "Želiš li kruha? Ne, ne želim ga kupiti danas.",
+      "grammarTag": "direct_object_pronouns",
+      "explanationEnglish": "Zamjenica 'lo' mijenja mušku jedninu (il pane).",
+      "whyExplanation": "Riječ 'pane' je muškog roda u jednini, stoga joj odgovara objektna zamjenica 'lo'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Compro ___ zucchero per fare la torta della domenica.",
+      "answer": "dello",
+      "distractors": [
+        "del",
+        "della",
+        "degli"
+      ],
+      "englishTranslation": "Kupujem šećera za napraviti nedjeljnu tortu.",
+      "grammarTag": "partitive_articles",
+      "explanationEnglish": "Ispred imenica muškog roda koje počinju sa s + suglasnik koristi se partitivni član 'dello'.",
+      "whyExplanation": "Riječ 'zucchero' počinje slovom z (što traži isto pravilo kao s + suglasnik), pa zahtijeva partitivni član 'dello'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "La carne? Maria ___ ha cucinata benissimo.",
+      "answer": "l'",
+      "distractors": [
+        "lo",
+        "li",
+        "le"
+      ],
+      "englishTranslation": "Meso? Marija ga je skuhala jako dobro.",
+      "grammarTag": "direct_object_pronouns",
+      "explanationEnglish": "Ženska objektna zamjenica 'la' ispred pomoćnog glagola koji počinje vokalom dobiva eliziju (l').",
+      "whyExplanation": "Ispred oblika 'ha' koji počinje s 'h', zamjenica 'la' se skraćuje u 'l'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "comprare",
+      "tense": "passato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ comprato la verdura fresca al mercato.",
+      "conjugatedAnswer": "ho",
+      "distractors": [
+        "hai",
+        "ha",
+        "abbiamo"
+      ],
+      "englishTranslation": "Ja sam kupio svježe povrće na tržnici.",
+      "explanationEnglish": "Uz lice 'io' glagol avere u passato prossimo glasi 'ho'.",
+      "whyExplanation": "Glagol 'comprare' u passato prossimo kao pomoćni glagol koristi 'avere', a za prvo lice jednine (io) oblik je 'ho'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "preparare",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ preparato una cena squisita.",
+      "conjugatedAnswer": "hai",
+      "distractors": [
+        "ho",
+        "ha",
+        "avete"
+      ],
+      "englishTranslation": "Ti si pripremio/la izvrsnu večeru.",
+      "explanationEnglish": "Za drugo lice jednine (tu) pomoćni glagol je 'hai'.",
+      "whyExplanation": "Oblik pomoćnog glagola avere za lice 'tu' jest 'hai'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "assaggiare",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ assaggiato tutti i piatti tipici.",
+      "conjugatedAnswer": "abbiamo",
+      "distractors": [
+        "hanno",
+        "avete",
+        "ho"
+      ],
+      "englishTranslation": "Mi smo kušali sva tipična jela.",
+      "explanationEnglish": "Za prvo lice množine (noi) pomoćni glagol avere glasi 'abbiamo'.",
+      "whyExplanation": "Prvo lice množine zahtijeva oblik 'abbiamo' praćen participom 'assaggiato'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "prendere",
+      "tense": "passato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ preso il caffè dopo pranzo.",
+      "conjugatedAnswer": "hanno",
+      "distractors": [
+        "abbiamo",
+        "avete",
+        "hai"
+      ],
+      "englishTranslation": "Oni su popili (uzeli) kavu nakon ručka.",
+      "explanationEnglish": "Za treće lice množine (loro) pomoćni glagol avere glasi 'hanno'.",
+      "whyExplanation": "Množina trećeg lica u passato prossimo koristi oblik 'hanno'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Jabuke? Kupio sam ih na tržnici.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Le mele? Le ho comprate al mercato.",
+      "acceptableVariants": [
+        "Le mele le ho comprate al mercato."
+      ],
+      "keyGrammarPoint": "Izravna objektna zamjenica za žensku množinu (le) i slaganje participa (comprate)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Torta? Ana ju je napravila jučer.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La torta? L'ha preparata ieri.",
+      "acceptableVariants": [
+        "La torta l'ha preparata ieri."
+      ],
+      "keyGrammarPoint": "Elizija zamjenice la (l'ha) i ženski rod participa (preparata)."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Želiš li malo kruha i sira?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Vuoi del pane e del formaggio?",
+      "acceptableVariants": [
+        "Vuoi un po' di pane e formaggio?"
+      ],
+      "keyGrammarPoint": "Korištenje partitivnog članka (del) za izražavanje neodređene količine hrane."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il pomodoro",
+      "croatian": "rajčica"
+    },
+    {
+      "italian": "la farina",
+      "croatian": "brašno"
+    },
+    {
+      "italian": "del formaggio",
+      "croatian": "malo sira"
+    },
+    {
+      "italian": "la ricetta",
+      "croatian": "recept"
+    },
+    {
+      "italian": "il mercato",
+      "croatian": "tržnica"
+    },
+    {
+      "italian": "assaggiare",
+      "croatian": "kušati"
+    },
+    {
+      "italian": "fresco",
+      "croatian": "svjež"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci da si kupio svježe voće na tržnici.",
+      "targetItalian": "Ho comprato la frutta fresca al mercato.",
+      "acceptableVariants": [
+        "Ho comprato della frutta fresca al mercato."
+      ],
+      "whyExplanation": "Vježbanje izraza s prošlim vremenom i imenicama s tržnice."
+    },
+    {
+      "cueCroatian": "Upitaj prijatelja je li probao kolač koji si napravio.",
+      "targetItalian": "Hai assaggiato la torta che ho preparato?",
+      "acceptableVariants": [
+        "Hai provato la torta?"
+      ],
+      "whyExplanation": "Prirodno pitanje u svakodnevnoj komunikaciji u vezi s hranom."
+    }
+  ]
+}

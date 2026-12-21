@@ -1,0 +1,503 @@
+{
+  "meta": {
+    "lessonId": "A2.10.L3",
+    "moduleId": "A2.10",
+    "cefrLevel": "A2",
+    "orderIndex": 3,
+    "title": "Vježba: Imperativi i neodređene zamjenice u praksi",
+    "objective": "Integrirati korištenje neformalnog imperativa, niječnog imperativa te čestih neodređenih zamjenica u svakodnevnim situacijama kroz ciljane vježbe i kontrastivnu praksu.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "imperative_informal",
+      "negative_imperative",
+      "indefinite_pronouns"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Sažetak: Imperativ i neodređene zamjenice",
+    "conciseRule": "Neformalni imperativ za 'tu' (ti) kod pravilnih glagola ima nastavak -a (za -are) odnosno -i (za -ere/-ire). Za niječni imperativ (zabrane) koristimo 'non' + infinitiv glagola isključivo u obliku za drugo lice jednine ('tu'). Neodređene zamjenice 'qualcuno' (netko) i 'qualcosa' (nešto) koriste se u potvrdnim rečenicama, dok 'nessuno' (nitko) i 'niente' / 'nulla' (ništa) traže dodatnu niječnu česticu 'non' ako dolaze iza glagola.",
+    "quickHook": "U čemu je fora? Kod zabrana za 'ti' zaboravi na konjugaciju — samo stavi 'non' i čisti infinitiv glagola!",
+    "patternFormula": "Non + infinitiv (za zabranu ti) ili potvrdni oblik (fa', di', va') + neodređena zamjenica",
+    "patternTable": [
+      {
+        "cue": "tu (-are)",
+        "form": "-a",
+        "example": "Parla!"
+      },
+      {
+        "cue": "tu (-ere/-ire)",
+        "form": "-i",
+        "example": "Scrivi!"
+      },
+      {
+        "cue": "zabrana (tu)",
+        "form": "non + infinitiv",
+        "example": "Non toccare!"
+      },
+      {
+        "cue": "nepravilni (fare)",
+        "form": "fa'",
+        "example": "Fa' attenzione!"
+      },
+      {
+        "cue": "neodređeno",
+        "form": "qualcuno / qualcosa",
+        "example": "Vedi qualcuno?"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Niječni imperativ (zabrana za ti)",
+        "croatianLogic": "Hrvatski koristi niječnu riječ i prezentski oblik glagola (npr. 'Ne diraj!').",
+        "italianLogic": "Talijanski za drugo lice jednine koristi izravno 'non' praćen infinitivom glagola (npr. 'Non toccare!').",
+        "takeaway": "Zapamti: 'Non' + infinitiv za zabranu upućenu jednoj osobi."
+      },
+      {
+        "aspect": "Dvostruka negacija",
+        "croatianLogic": "Hrvatski obavezno traži slaganje niječnih riječi (npr. 'Nitko ne zna ništa').",
+        "italianLogic": "Talijanski postavlja 'non' ispred glagola, a 'nessuno' ili 'niente' iza glagola.",
+        "takeaway": "Talijanski koristi 'Non + glagol + nessuno' da izrazi hrvatsko 'Nitko ne...'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje konjugiranog glagola umjesto infinitiva u niječnom imperativu za 'tu' (pogrešno: *Non tocchi*, ispravno: *Non toccare*).",
+      "Izostavljanje čestice 'non' kada 'nessuno' stoji iza glagola."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Non parli così forte!",
+        "right": "Non parlare così forte!",
+        "explanation": "Za zabranu upućenu osobi na 'ti' uvijek se koristi infinitiv glagola iza riječi 'non'."
+      },
+      {
+        "wrong": "Nessuno sa niente.",
+        "right": "Non sa niente nessuno / Nessuno sa niente",
+        "explanation": "Ako 'nessuno' dolazi iza glagola, obavezno mora stajati početna negacija 'non'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Non aprire la finestra, fa freddo!",
+        "english": "Ne otvaraj prozor, hladno je!",
+        "highlight": "Non aprire"
+      },
+      {
+        "italian": "Hai visto qualcuno nel corridoio?",
+        "english": "Jesi li vidio nekoga u hodniku?",
+        "highlight": "qualcuno"
+      },
+      {
+        "italian": "Fa' attenzione quando guidi la sera.",
+        "english": "Pazi kada voziš navečer.",
+        "highlight": "Fa' attenzione"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "attenzione",
+      "italian": "l'attenzione",
+      "english": "pažnja",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u fiksnom izrazu 'fare attenzione' (paziti).",
+      "exampleItalian": "Fa' molta attenzione ai dettagli.",
+      "exampleEnglish": "Obrati veliku pažnju na detalje."
+    },
+    {
+      "lemma": "consiglio",
+      "italian": "il consiglio",
+      "english": "savjet",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se kada nekome dajemo preporuku ili smjernicu.",
+      "exampleItalian": "Ascolta il mio consiglio.",
+      "exampleEnglish": "Poslušaj moj savjet."
+    },
+    {
+      "lemma": "problema",
+      "italian": "il problema",
+      "english": "problem",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Iako završava na -a, muškog je roda (mn. i problemi).",
+      "exampleItalian": "Non c'è nessun problema.",
+      "exampleEnglish": "Nema nikakvog problema."
+    },
+    {
+      "lemma": "qualcosa",
+      "italian": "qualcosa",
+      "english": "nešto",
+      "partOfSpeech": "neodređena zamjenica",
+      "usageNote": "Uvijek zahtijeva pridjev u muškom rodu jednine (npr. qualcosa di buono).",
+      "exampleItalian": "Hai bisogno di qualcosa?",
+      "exampleEnglish": "Trebaš li nešto?"
+    },
+    {
+      "lemma": "qualcuno",
+      "italian": "qualcuno",
+      "english": "netko / itko",
+      "partOfSpeech": "neodređena zamjenica",
+      "usageNote": "Odnosi se isključivo na osobe.",
+      "exampleItalian": "C'è qualcuno alla porta?",
+      "exampleEnglish": "Ima li koga na vratima?"
+    },
+    {
+      "lemma": "nessuno",
+      "italian": "nessuno",
+      "english": "nitko / nijedan",
+      "partOfSpeech": "neodređena zamjenica",
+      "usageNote": "Skraćuje se ispred imenica (nesun ragazzo).",
+      "exampleItalian": "Non ho visto nessuno.",
+      "exampleEnglish": "Nisam vidio nikoga."
+    },
+    {
+      "lemma": "niente",
+      "italian": "niente",
+      "english": "ništa",
+      "partOfSpeech": "neodređena zamjenica",
+      "usageNote": "Sinonim za 'nulla', koristi se uz 'non'.",
+      "exampleItalian": "Non capisco niente.",
+      "exampleEnglish": "Ne razumijem ništa."
+    },
+    {
+      "lemma": "errore",
+      "italian": "l'errore",
+      "english": "greška",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Muškog je roda u talijanskom jeziku.",
+      "exampleItalian": "Non fare lo stesso errore.",
+      "exampleEnglish": "Nemoj napraviti istu grešku."
+    },
+    {
+      "lemma": "rimedio",
+      "italian": "il rimedio",
+      "english": "lijek / rješenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za rješavanje kućnih ili tehničkih poteškoća.",
+      "exampleItalian": "Troviamo subito un rimedio.",
+      "exampleEnglish": "Pronađimo odmah rješenje."
+    },
+    {
+      "lemma": "subito",
+      "italian": "subito",
+      "english": "odmah",
+      "partOfSpeech": "prilog",
+      "usageNote": "Vrlo čest prilog za označavanje hitnosti.",
+      "exampleItalian": "Vieni qui subito!",
+      "exampleEnglish": "Dođi ovdje odmah!"
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana rješavaju neočekivani kvar u kući i dogovaraju se što trebaju poduzeti.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "italian": "Marco, guarda subito questo rubinetto in cucina, perde acqua dappertutto!",
+        "english": "Marko, pogledaj odmah ovu slavinu u kuhinji, curi voda svugdje!",
+        "note": "Primjena pravilnog neformalnog imperativa 'guarda' za drugo lice jednine.",
+        "keyTokens": [
+          {
+            "surface": "guarda",
+            "lemma": "guardare",
+            "partOfSpeech": "glagol (imperativ)",
+            "contextualMeaning": "pogledaj",
+            "grammarNote": "Oblik imperativa za 'tu' od glagola 'guardare'."
+          },
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava hitnost radnje."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Aspetta, non toccare niente prima di chiudere la valvola principale!",
+        "english": "Pričekaj, ne diraj ništa prije nego što zatvoriš glavni ventil!",
+        "note": "Klasičan primjer niječnog imperativa (non + infinitiv) i neodređene zamjenice 'niente'.",
+        "keyTokens": [
+          {
+            "surface": "non toccare",
+            "lemma": "toccare",
+            "partOfSpeech": "glagol (niječni imperativ)",
+            "contextualMeaning": "ne diraj",
+            "grammarNote": "Niječni imperativ za 'tu' gradi se s 'non' i infinitivom."
+          },
+          {
+            "surface": "niente",
+            "lemma": "niente",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "ništa",
+            "grammarNote": "Dolazi u rečenici s niječnom česticom."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Hai trovato qualcuno che può aiutarci oggi?",
+        "english": "Jesi li pronašao nekoga tko nam može pomoći danas?",
+        "note": "Upotreba neodređene zamjenice 'qualcuno' u upitnoj rečenici.",
+        "keyTokens": [
+          {
+            "surface": "qualcuno",
+            "lemma": "qualcuno",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "nekoga",
+            "grammarNote": "Odnosi se na nepoznatu osobu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ho chiamato tre idraulici, ma nessuno risponde al telefono.",
+        "english": "Zvao sam trojicu vodoinstalatera, ali nitko se ne javlja na telefon.",
+        "note": "Upotreba zamjenice 'nessuno' iza glagola uz prethodni 'non'.",
+        "keyTokens": [
+          {
+            "surface": "nessuno",
+            "lemma": "nessuno",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "nitko",
+            "grammarNote": "Zahtijeva niječni oblik glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Che disastro! C'è qualcosa da mangiare in frigo almeno?",
+        "english": "Kakva katastrofa! Ima li barem nešto za jesti u frižideru?",
+        "note": "Upotreba izraza 'qualcosa da mangiare'.",
+        "keyTokens": [
+          {
+            "surface": "qualcosa",
+            "lemma": "qualcosa",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "nešto",
+            "grammarNote": "Uvijek traži prijedlog 'di' prije pridjeva."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Fa' un po' di calma, adesso scendo in cantina a cercare un rimedio.",
+        "english": "Smiri se malo, sad ću sići u podrum potražiti rješenje.",
+        "note": "Nepravilni oblik imperativa 'fa'' od glagola 'fare'.",
+        "keyTokens": [
+          {
+            "surface": "Fa'",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (imperativ)",
+            "contextualMeaning": "učini / budi",
+            "grammarNote": "Skraćeni nepravilni oblik imperativa za 'tu'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Non ___ la porta senza guardare chi c'è fuori!",
+      "answer": "aprire",
+      "distractors": [
+        "apri",
+        "apra",
+        "aprendo"
+      ],
+      "englishTranslation": "Ne otvaraj vrata bez da pogledaš tko je vani!",
+      "grammarTag": "negative_imperative",
+      "explanationEnglish": "Za zabranu u drugom licu jednine koristimo 'non' i infinitiv glagola.",
+      "whyExplanation": "Niječni imperativ za 'tu' uvijek zahtijeva infinitiv (aprire), a ne konjugirani oblik."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Hai visto ___ in giardino?",
+      "answer": "qualcuno",
+      "distractors": [
+        "nessuno",
+        "niente",
+        "qualcosa"
+      ],
+      "englishTranslation": "Jesi li vidio nekoga u vrtu?",
+      "grammarTag": "indefinite_pronouns",
+      "explanationEnglish": "Za osobe u upitnim rečenicama koristimo zamjenicu 'qualcuno'.",
+      "whyExplanation": "Zamjenica 'qualcuno' znači 'netko' ili 'nekoga' te se odnosi isključivo na osobe."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Non ho comprato ___ per la cena.",
+      "answer": "niente",
+      "distractors": [
+        "qualcosa",
+        "qualcuno",
+        "nessuno"
+      ],
+      "englishTranslation": "Nisam kupio ništa za večeru.",
+      "grammarTag": "indefinite_pronouns",
+      "explanationEnglish": "U niječnim rečenicama koristimo 'niente' umjesto 'qualcosa'.",
+      "whyExplanation": "Uz niječni glagol 'non ho comprato' dolazi zamjenica za nežive stvari 'niente'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "___ attenzione quando attraversi la strada!",
+      "answer": "Fa'",
+      "distractors": [
+        "Fai",
+        "Fa",
+        "Faccia"
+      ],
+      "englishTranslation": "Pazi kad prelaziš ulicu!",
+      "grammarTag": "imperative_informal",
+      "explanationEnglish": "Nepravilni imperativ glagola 'fare' za drugo lice jednine glasi 'fa''.",
+      "whyExplanation": "Glagol 'fare' ima apokopirani oblik imperativa 'fa'' s apostrofom."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "parlare",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ più lentamente per favore!",
+      "conjugatedAnswer": "Parla",
+      "distractors": [
+        "Parli",
+        "Parlare",
+        "Parlava"
+      ],
+      "englishTranslation": "Govori malo sporije, molim te!",
+      "explanationEnglish": "Pravilni glagol na -are u imperativu za 'tu' ima nastavak -a.",
+      "whyExplanation": "Osnove na -are primaju nastavak -a za potvrdni imperativ drugog lica jednine."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "essere",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ prudente sulla strada bagnata!",
+      "conjugatedAnswer": "Sii",
+      "distractors": [
+        "Sei",
+        "Sia",
+        "Essere"
+      ],
+      "englishTranslation": "Budi oprezan na mokroj cesti!",
+      "explanationEnglish": "Nepravilni glagol 'essere' u imperativu za 'tu' glasi 'sii'.",
+      "whyExplanation": "Glagol 'essere' ima specifičan oblik imperativa 'sii' koji treba zapamtiti."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "venire",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ qui immediatamente!",
+      "conjugatedAnswer": "Vieni",
+      "distractors": [
+        "Viene",
+        "Venga",
+        "Venire"
+      ],
+      "englishTranslation": "Dođi ovdje odmah!",
+      "explanationEnglish": "Glagol 'venire' u imperativu za 'tu' zadržava oblik 'vieni'.",
+      "whyExplanation": "Treća skupina glagola često zadržava -i u imperativu za drugo lice jednine."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "dire",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ la verità, cosa è successo?",
+      "conjugatedAnswer": "Di'",
+      "distractors": [
+        "Dici",
+        "Dica",
+        "Dire"
+      ],
+      "englishTranslation": "Reci istinu, što se dogodilo?",
+      "explanationEnglish": "Glagol 'dire' ima skraćeni nepravilni imperativ 'di''.",
+      "whyExplanation": "Imperativ glagola 'dire' za 'tu' glasi 'di'' s apostrofom."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Ne govori glupo!",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non dire sciocchezze!",
+      "acceptableVariants": [
+        "Non dire stupidate!"
+      ],
+      "keyGrammarPoint": "Niječni imperativ (non + infinitiv) s nepravilnim glagolom dire."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Ima li ovdje netko tko govori talijanski?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "C'è qualcuno qui che parla italiano?",
+      "acceptableVariants": [
+        "C'è qualcuno che parla italiano qui?"
+      ],
+      "keyGrammarPoint": "Korištenje neodređene zamjenice qualcuno za osobe."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Učini to odmah!",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Fa' questo subito!",
+      "acceptableVariants": [
+        "Fallo subito!"
+      ],
+      "keyGrammarPoint": "Nepravilni imperativ glagola fare (fa') s prilogom subito."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "Non toccare",
+      "croatian": "Ne diraj"
+    },
+    {
+      "italian": "Qualcuno",
+      "croatian": "Netko"
+    },
+    {
+      "italian": "Nessuno",
+      "croatian": "Nitko"
+    },
+    {
+      "italian": "Qualcosa",
+      "croatian": "Nešto"
+    },
+    {
+      "italian": "Niente",
+      "croatian": "Ništa"
+    },
+    {
+      "italian": "Fa' attenzione",
+      "croatian": "Pazi"
+    },
+    {
+      "italian": "Subito",
+      "croatian": "Odmah"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci prijatelju da ne dira prekidač jer je opasno.",
+      "targetItalian": "Non toccare l'interruttore, è pericoloso!",
+      "acceptableVariants": [
+        "Non toccare questo interruttore, è pericoloso!"
+      ],
+      "whyExplanation": "Niječni imperativ za 'tu' gradi se s 'non' i infinitivom."
+    },
+    {
+      "cueCroatian": "Pitaj ima li tko slobodan stol u restoranu.",
+      "targetItalian": "C'è qualcuno libero?",
+      "acceptableVariants": [
+        "C'è qualcuno?"
+      ],
+      "whyExplanation": "Zamjenica 'qualcuno' koristi se za postavljanje pitanja o prisutnosti osoba."
+    }
+  ]
+}

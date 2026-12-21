@@ -61,6 +61,7 @@ const LEVEL_RANK: Record<CefrLevel, number> = {
   A2: 2,
   B1: 3,
   B2: 4,
+  C1: 5,
 };
 
 interface CachedDashboardPayload {
@@ -349,7 +350,7 @@ export function TodayDashboardClient({
         : "/review/session";
 
   return (
-    <StaggerContainer className="flex flex-col gap-5">
+    <StaggerContainer className="flex flex-col gap-3.5 sm:gap-4">
       {state.error && (
         <Card
           role="alert"

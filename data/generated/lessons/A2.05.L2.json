@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "lessonId": "A2.05.L2",
+    "moduleId": "A2.05",
+    "cefrLevel": "A2",
+    "orderIndex": 2,
+    "title": "Rječnik: Simptomi, lijekovi i odlazak ljekarniku",
+    "objective": "Usvojiti ključan leksik za opisivanje zdravstvenih tegoba, kupnju lijekova u ljekarni te izražavanje trenutnog stanja pomoću glagola stare i gerunda.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "reflexive_passato_prossimo",
+      "stare_gerundio",
+      "health_vocabulary"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kako opisati bol i zatražiti pomoć u ljekarni",
+    "conciseRule": "Talijanski jezik koristi specifične kolokacije za opisivanje zdravstvenih tegoba. Umjesto općih glagola, često se koriste povratni glagoli (npr. mi sento male) ili konstrukcija s glagolom avere za bolove (ho mal di...).",
+    "quickHook": "U čemu je fora? Talijani ne kažu da ih boli glava nego da imaju 'zlo glave' (ho mal di testa).",
+    "patternFormula": "Subjekt + avere + mal di + dio tijela / mi sento + prilog",
+    "patternTable": [
+      {
+        "cue": "Opći osjećaj",
+        "form": "Mi sento stanco / male",
+        "example": "Oggi mi sento molto debole."
+      },
+      {
+        "cue": "Lokalizirana bol",
+        "form": "Ho mal di + [dio tijela]",
+        "example": "Ho mal di gola e la febbre."
+      },
+      {
+        "cue": "Radnja u tijeku",
+        "form": "Sto + gerundio (-ando/-endo)",
+        "example": "Sto prendendo uno sciroppo."
+      },
+      {
+        "cue": "Ljekarnički zahtjev",
+        "form": "Mi serve / Vorrei...",
+        "example": "Mi serve un antidolorifico forte."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje boli",
+        "croatianLogic": "Hrvatski koristi glagol u povratnom obliku ili dativ: 'Boli me glava' ili 'Glava me boli'.",
+        "italianLogic": "Talijanski koristi imeničku frazu s posjedovanjem: 'Imam bol glave' (Ho mal di testa).",
+        "takeaway": "Pamti frazu 'avere mal di' plus dio tijela bez prijedloga."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola 'essere' umjesto 'avere' kod izražavanja bolova (npr. *sono mal di testa* je netočno).",
+      "Miješanje izraza 'mal di schiena' (leđa) i 'mal di pancia' (trbuh)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Sono mal di testa.",
+        "right": "Ho mal di testa.",
+        "explanation": "Bol se u talijanskom posjeduje (avere), a ne biva (essere)."
+      },
+      {
+        "wrong": "Prendere una medicina pesante.",
+        "right": "Prendere un farmaco forte.",
+        "explanation": "Za lijekove se u ljekarničkom kontekstu koristi pridjev forte, a ne pesante."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Ho un forte mal di testa e devo riposare.",
+        "english": "Imam jaku glavobolju i moram se odmoriti.",
+        "highlight": "mal di testa"
+      },
+      {
+        "italian": "Mi sento debole da tre giorni.",
+        "english": "Osjećam se slabo već tri dana.",
+        "highlight": "Mi sento debole"
+      },
+      {
+        "italian": "Che cosa sta prendendo per la tosse?",
+        "english": "Što uzimate protiv kašlja?",
+        "highlight": "sta prendendo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il mal di testa",
+      "italian": "il mal di testa",
+      "english": "glavobolja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se uz glagol avere (ho mal di testa).",
+      "exampleItalian": "Ho un brutto mal di testa oggi.",
+      "exampleEnglish": "Danas imam ružnu glavobolju."
+    },
+    {
+      "lemma": "la febbre",
+      "italian": "la febbre",
+      "english": "temperatura, groznica",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često dolazi s glagolom avere ili misurarsi (izmjeriti).",
+      "exampleItalian": "Misuro la febbre con il termometro.",
+      "exampleEnglish": "Mjerim temperaturu toplomjerom."
+    },
+    {
+      "lemma": "la farmacia",
+      "italian": "la farmacia",
+      "english": "ljekarna",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Mjesto gdje se kupuju lijekovi i traži savjet ljekarnika.",
+      "exampleItalian": "Vado in farmacia a comprare le pillole.",
+      "exampleEnglish": "Idem u ljekarnu kupiti pilule."
+    },
+    {
+      "lemma": "il farmaco",
+      "italian": "il farmaco",
+      "english": "lijek, farmaceutski proizvod",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Formalniji naziv, češći sinonim je la medicina.",
+      "exampleItalian": "Questo farmaco è molto efficace.",
+      "exampleEnglish": "Ovaj lijek je vrlo učinkovit."
+    },
+    {
+      "lemma": "lo sciroppo",
+      "italian": "lo sciroppo",
+      "english": "sirup",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Obično se koristi protiv kašlja (sciroppo per la tosse).",
+      "exampleItalian": "Prendo un cucchiaio di sciroppo la sera.",
+      "exampleEnglish": "Uvečer uzimam žlicu sirupa."
+    },
+    {
+      "lemma": "la ricetta",
+      "italian": "la ricetta",
+      "english": "liječnički recept",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ista riječ označava i kulinarski recept.",
+      "exampleItalian": "Serve la ricetta medica per questo antibiotico?",
+      "exampleEnglish": "Treba li liječnički recept za ovaj antibiotik?"
+    },
+    {
+      "lemma": "sentirsi",
+      "italian": "sentirsi (male / bene)",
+      "english": "osjećati se (loše / dobro)",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Nepravilan povratni glagol u passato prossimo koristi essere.",
+      "exampleItalian": "Oggi mi sento molto meglio.",
+      "exampleEnglish": "Danas se osjećam puno bolje."
+    },
+    {
+      "lemma": "la tosse",
+      "italian": "la tosse",
+      "english": "kašalj",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Simptom prehlade ili gripe.",
+      "exampleItalian": "Ho una tosse secca che non passa.",
+      "exampleEnglish": "Imam suhi kašalj koji ne prolazi."
+    },
+    {
+      "lemma": "il raffreddore",
+      "italian": "il raffreddore",
+      "english": "prehlada",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Klasična sezonska tegoba.",
+      "exampleItalian": "Ho il naso chiuso per il raffreddore.",
+      "exampleEnglish": "Nos mi je začepljen zbog prehlade."
+    },
+    {
+      "lemma": "la pasticca",
+      "italian": "la pasticca",
+      "english": "tableta, pilula",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Sinonim za la pillola ili la compresa.",
+      "exampleItalian": "Prendo una pasticca dopo i pasti.",
+      "exampleEnglish": "Uzimam tabletu nakon obroka."
+    },
+    {
+      "lemma": "il dolore",
+      "italian": "il dolore",
+      "english": "bol",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Opći naziv za bilo koju tjelesnu bol.",
+      "exampleItalian": "Sento un dolore acuto alla schiena.",
+      "exampleEnglish": "Osjećam oštru bol u leđima."
+    },
+    {
+      "lemma": "la vitamina",
+      "italian": "la vitamina",
+      "english": "vitamin",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se uzima za jačanje imuniteta.",
+      "exampleItalian": "Prendo la vitamina C per prevenire l'influenza.",
+      "exampleEnglish": "Uzimam vitamin C kako bih spriječio gripu."
+    }
+  ],
+  "dialogue": {
+    "setting": "U ljekarni, pacijent razgovara s ljekarnikom o simptomima prehlade i traži odgovarajući lijek.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno, dottore, oggi mi sento veramente male.",
+        "english": "Dobar dan, gospodine, danas se osjećam doista loše.",
+        "note": "Izraz 'mi sento male' ključan je za opis opće slabosti.",
+        "keyTokens": [
+          {
+            "surface": "mi sento",
+            "lemma": "sentirsi",
+            "partOfSpeech": "povratni glagol (1. l. jd.)",
+            "contextualMeaning": "osjećam se",
+            "grammarNote": "Povratni glagol u prezentu."
+          },
+          {
+            "surface": "male",
+            "lemma": "male",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "loše",
+            "grammarNote": "Prilog koji opisuje stanje."
+          }
+        ]
+      },
+      {
+        "speaker": "Farmacista",
+        "italian": "Buongiorno. Che sintomi ha di preciso?",
+        "english": "Dobar dan. Koje simptome točno imate?",
+        "note": "Formalno obraćanje s 'Lei'.",
+        "keyTokens": [
+          {
+            "surface": "sintomi",
+            "lemma": "sintomo",
+            "partOfSpeech": "imenica m. r. mn.",
+            "contextualMeaning": "simptomi",
+            "grammarNote": "Množina imenice na -o."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ho la febbre alta e un forte mal di testa.",
+        "english": "Imam visoku temperaturu i jaku glavobolju.",
+        "note": "Kombinacija glagola avere i zdravstvenih izraza.",
+        "keyTokens": [
+          {
+            "surface": "febbre alta",
+            "lemma": "febbre alta",
+            "partOfSpeech": "imenica + pridjev",
+            "contextualMeaning": "visoka temperatura",
+            "grammarNote": "Pridjev dolazi iza imenice."
+          },
+          {
+            "surface": "mal di testa",
+            "lemma": "mal di testa",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "glavobolja",
+            "grammarNote": "Standardna kolokacija za bol u glavi."
+          }
+        ]
+      },
+      {
+        "speaker": "Farmacista",
+        "italian": "Capisco. Ha anche la tosse o il raffreddore?",
+        "english": "Razumijem. Imate li i kašalj ili prehladu?",
+        "note": "Tipično ljekarničko pitanje za procjenu stanja.",
+        "keyTokens": [
+          {
+            "surface": "tosse",
+            "lemma": "tosse",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "kašalj",
+            "grammarNote": "Jednina ženskog roda."
+          },
+          {
+            "surface": "raffreddore",
+            "lemma": "raffreddore",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "prehlada",
+            "grammarNote": "Standardni naziv za prehladu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, sto tossendo molto e mi fa male la gola.",
+        "english": "Da, jako kašljem i boli me grlo.",
+        "note": "Uporaba konstrukcije stare + gerund za radnju u tijeku.",
+        "keyTokens": [
+          {
+            "surface": "sto tossendo",
+            "lemma": "tossire",
+            "partOfSpeech": "glagol (prezent + gerund)",
+            "contextualMeaning": "kašljem (trenutno)",
+            "grammarNote": "Izražava radnju koja se odvija u ovom trenutku."
+          },
+          {
+            "surface": "male la gola",
+            "lemma": "fare male",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "boli me grlo",
+            "grammarNote": "Subjekt boli je gola."
+          }
+        ]
+      },
+      {
+        "speaker": "Farmacista",
+        "italian": "Le consiglio questo sciroppo naturale e un buon analgesico.",
+        "english": "Preporučujem vam ovaj prirodni sirup i dobar analgetik.",
+        "note": "Ljubazan prijedlog ljekarnika.",
+        "keyTokens": [
+          {
+            "surface": "sciroppo",
+            "lemma": "sciroppo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "sirup",
+            "grammarNote": "Muški rod, množina sciroppi."
+          },
+          {
+            "surface": "analgesico",
+            "lemma": "analgesico",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "analgetik",
+            "grammarNote": "Lijek protiv bolova."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto. Quanto devo prendere ogni giorno?",
+        "english": "Savršeno. Koliko moram uzimati svaki dan?",
+        "note": "Upit o doziranju lijeka.",
+        "keyTokens": [
+          {
+            "surface": "prendere",
+            "lemma": "prendere",
+            "partOfSpeech": "glagol (infinitiv)",
+            "contextualMeaning": "uzimati",
+            "grammarNote": "Treća konjugacija (-ere)."
+          }
+        ]
+      },
+      {
+        "speaker": "Farmacista",
+        "italian": "Prenda una pasticca ogni otto ore dopo i pasti. Ecco a Lei.",
+        "english": "Uzmite jednu tabletu svakih osam sati nakon obroka. Izvolite.",
+        "note": "Imperativ u formalnom obliku (Prenda).",
+        "keyTokens": [
+          {
+            "surface": "pasticca",
+            "lemma": "pasticca",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "tableta",
+            "grammarNote": "Sinonim za pilulu."
+          },
+          {
+            "surface": "pasti",
+            "lemma": "pasto",
+            "partOfSpeech": "imenica m. r. mn.",
+            "contextualMeaning": "obroci",
+            "grammarNote": "Množina od il pasto."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Ho un forte mal di ___ dopo una lunga giornata di lavoro.",
+      "answer": "testa",
+      "distractors": [
+        "gola",
+        "schiena",
+        "pancia"
+      ],
+      "englishTranslation": "Imam jaku glavobolju nakon dugog radnog dana.",
+      "grammarTag": "health_vocabulary",
+      "explanationEnglish": "Za glavobolju koristimo stalnu kolokaciju mal di testa.",
+      "whyExplanation": "Riječ testa kompletira fiksnu frazu za glavobolju."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Oggi non sto bene, mi ___ molto debole.",
+      "answer": "sento",
+      "distractors": [
+        "faccio",
+        "ho"
+      ],
+      "englishTranslation": "Danas nisam dobro, osjećam se jako slabo.",
+      "grammarTag": "reflexive_passato_prossimo",
+      "explanationEnglish": "Povratni glagol za osjećanje stanja je sentirsi.",
+      "whyExplanation": "Prvo lice jednine glagola sentirsi glasi mi sento."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il medico mi ha prescritto uno ___ per la tosse.",
+      "answer": "sciroppo",
+      "distractors": [
+        "farmaco",
+        "febbre",
+        "ricetta"
+      ],
+      "englishTranslation": "Liječnik mi je propisao sirup protiv kašlja.",
+      "grammarTag": "health_vocabulary",
+      "explanationEnglish": "Sirup se na talijanskom kaže sciroppo.",
+      "whyExplanation": "Za kašalj se tradicionalno prepisuje tekući sirup."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Devo andare in ___ a comprare le medicine.",
+      "answer": "farmacia",
+      "distractors": [
+        "ospedale",
+        "farmaco",
+        "medico"
+      ],
+      "englishTranslation": "Moram otići u ljekarnu kupiti lijekove.",
+      "grammarTag": "health_vocabulary",
+      "explanationEnglish": "Mjesto za kupnju lijekova je farmacia.",
+      "whyExplanation": "Prijedlog in uz imenicu farmacia označava kretanje u ljekarnu."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "sentirsi",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Oggi ___ molto stanco a causa della febbre.",
+      "conjugatedAnswer": "mi sento",
+      "distractors": [
+        "ho sentito",
+        "sono sentito",
+        "mi sente"
+      ],
+      "englishTranslation": "Danas se osjećam vrlo umorno zbog temperature.",
+      "explanationEnglish": "Prvo lice jednine povratnog glagola sentirsi u prezentu.",
+      "whyExplanation": "Povratna zamjenica mi ide uz oblik glagola sento."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "prendere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Che cosa ___ per il mal di testa?",
+      "conjugatedAnswer": "prendi",
+      "distractors": [
+        "prendo",
+        "prende",
+        "prendiamo"
+      ],
+      "englishTranslation": "Što uzimaš za glavobolju?",
+      "explanationEnglish": "Drugo lice jednine glagola prendere.",
+      "whyExplanation": "Nastavak za drugo lice jednine redovnih -ere glagola je -i."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Marco ___ la febbre alta e non può uscire.",
+      "conjugatedAnswer": "ha",
+      "distractors": [
+        "ho",
+        "hai",
+        "hanno"
+      ],
+      "englishTranslation": "Marco ima visoku temperaturu i ne može izaći.",
+      "explanationEnglish": "Treće lice jednine pomoćnog glagola avere.",
+      "whyExplanation": "Za treće lice jednine muškog roda koristi se oblik ha."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "stare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ cercando un buon medico in zona.",
+      "conjugatedAnswer": "stiamo",
+      "distractors": [
+        "state",
+        "stanno"
+      ],
+      "englishTranslation": "Mi tražimo dobrog liječnika u okolici.",
+      "explanationEnglish": "Prvo lice množine glagola stare u trajnoj konstrukciji.",
+      "whyExplanation": "Oblik stiamo se koristi s gerundijem za radnju u tijeku."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Danas imam jaku glavobolju.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Oggi ho un forte mal di testa.",
+      "acceptableVariants": [
+        "Ho un brutto mal di testa oggi."
+      ],
+      "keyGrammarPoint": "Uporaba izraza avere mal di testa."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Osjećam se jako slabo i trebam lijek.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi sento molto debole e ho bisogno di una medicina.",
+      "acceptableVariants": [
+        "Mi sento molto debole e mi serve un farmaco."
+      ],
+      "keyGrammarPoint": "Povratni glagol sentirsi i izraz avere bisogno di."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Što uzimaš protiv kašlja?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Che cosa prendi per la tosse?",
+      "acceptableVariants": [
+        "Cosa stai prendendo per la tosse?"
+      ],
+      "keyGrammarPoint": "Pitanje s glagolom prendere i prijedlogom per."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il mal di testa",
+      "croatian": "glavobolja"
+    },
+    {
+      "italian": "la febbre",
+      "croatian": "temperatura"
+    },
+    {
+      "italian": "la farmacia",
+      "croatian": "ljekarna"
+    },
+    {
+      "italian": "lo sciroppo",
+      "croatian": "sirup"
+    },
+    {
+      "italian": "la tosse",
+      "croatian": "kašalj"
+    },
+    {
+      "italian": "il farmaco",
+      "croatian": "lijek"
+    },
+    {
+      "italian": "la pasticca",
+      "croatian": "tableta"
+    },
+    {
+      "italian": "sentirsi male",
+      "croatian": "osjećati se loše"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite ljekarniku da imate temperaturu i kašljete.",
+      "targetItalian": "Ho la febbre e sto tossendo molto.",
+      "acceptableVariants": [
+        "Ho la febbre alta e la tosse."
+      ],
+      "whyExplanation": "Kombinacija opisa simptoma i trajne radnje."
+    },
+    {
+      "cueCroatian": "Upitajte ljekarnika koliko često morate uzimati tabletu.",
+      "targetItalian": "Quanto spesso devo prendere questa pasticca?",
+      "acceptableVariants": [
+        "Ogni quanto tempo devo prendere la medicina?"
+      ],
+      "whyExplanation": "Upitna fraza quanto spesso za doziranje."
+    }
+  ]
+}

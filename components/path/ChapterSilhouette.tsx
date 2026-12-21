@@ -13,6 +13,7 @@ const SILHOUETTE_COLORS: Record<CefrLevel, string> = {
   A2: "text-[#657444]/20 dark:text-[#AFC084]/18",
   B1: "text-[#335C6A]/20 dark:text-[#78B0C2]/18",
   B2: "text-[#1B4D5C]/20 dark:text-[#C9A45A]/20",
+  C1: "text-[#7A2E3A]/22 dark:text-[#C86D7B]/20",
 };
 
 /**
@@ -230,7 +231,63 @@ export function ChapterSilhouette({
     );
   }
 
-  // B2: Venezia & Napoli — coastal arches / Venetian lagoon bridge
+  if (level === "B2") {
+    // Venezia & Napoli — coastal arches / Venetian lagoon bridge
+    return (
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 360 160"
+        fill="none"
+        className={cn(
+          "pointer-events-none select-none",
+          colorClass,
+          className
+        )}
+      >
+        {/* Lagoon water lines */}
+        <path
+          d="M20 140C68 134 114 146 164 140C214 134 264 146 340 138"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+        />
+        <path
+          d="M48 152C98 148 150 155 204 150C254 146 296 154 328 150"
+          stroke="currentColor"
+          strokeWidth="1.25"
+          strokeLinecap="round"
+        />
+        {/* Venetian bridge arch & balustrade */}
+        <path
+          d="M42 136C96 86 244 86 298 136"
+          stroke="currentColor"
+          strokeWidth="1.85"
+          strokeLinecap="round"
+        />
+        <path
+          d="M78 136C124 108 216 108 262 136"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+        />
+        {/* Campanile silhouette in distance */}
+        <path
+          d="M300 136V56L314 32L328 56V136"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M306 72H322"
+          stroke="currentColor"
+          strokeWidth="1.35"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+
+  // C1: Bologna portico arches + southern coastal Vesuvius/bay horizon
   return (
     <svg
       aria-hidden="true"
@@ -242,43 +299,45 @@ export function ChapterSilhouette({
         className
       )}
     >
-      {/* Lagoon water lines */}
+      {/* Bologna portico arches */}
       <path
-        d="M20 140C68 134 114 146 164 140C214 134 264 146 340 138"
+        d="M20 144V88C20 72 34 60 50 60C66 60 80 72 80 88V144"
+        stroke="currentColor"
+        strokeWidth="1.75"
+      />
+      <path
+        d="M80 144V88C80 72 94 60 110 60C126 60 140 72 140 88V144"
+        stroke="currentColor"
+        strokeWidth="1.75"
+      />
+      <path
+        d="M140 144V88C140 72 154 60 170 60C186 60 200 72 200 88V144"
+        stroke="currentColor"
+        strokeWidth="1.75"
+      />
+      <path
+        d="M14 60H206"
         stroke="currentColor"
         strokeWidth="1.5"
         strokeLinecap="round"
       />
+      {/* Vesuvius & Naples bay horizon */}
       <path
-        d="M48 152C98 148 150 155 204 150C254 146 296 154 328 150"
+        d="M196 144C218 134 236 108 256 78L272 84L286 74C306 104 326 132 348 144"
         stroke="currentColor"
-        strokeWidth="1.25"
-        strokeLinecap="round"
-      />
-      {/* Venetian bridge arch & balustrade */}
-      <path
-        d="M42 136C96 86 244 86 298 136"
-        stroke="currentColor"
-        strokeWidth="1.85"
-        strokeLinecap="round"
-      />
-      <path
-        d="M78 136C124 108 216 108 262 136"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-      {/* Campanile silhouette in distance */}
-      <path
-        d="M300 136V56L314 32L328 56V136"
-        stroke="currentColor"
-        strokeWidth="1.6"
+        strokeWidth="1.65"
         strokeLinejoin="round"
       />
       <path
-        d="M306 72H322"
+        d="M16 144H344"
         stroke="currentColor"
-        strokeWidth="1.35"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M214 153C254 149 294 155 336 151"
+        stroke="currentColor"
+        strokeWidth="1.25"
         strokeLinecap="round"
       />
     </svg>

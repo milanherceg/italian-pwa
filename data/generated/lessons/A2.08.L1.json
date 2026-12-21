@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "lessonId": "A2.08.L1",
+    "moduleId": "A2.08",
+    "cefrLevel": "A2",
+    "orderIndex": 1,
+    "title": "Gramatika: Usporedba stanova i najma",
+    "objective": "Naučiti tvoriti komparativ i superlativ pridjeva za usporedbu stanova, cijena i kvartova.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "comparatives",
+      "superlatives",
+      "irregular_comparatives"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Komparacija pridjeva: Više, manje i najbolje",
+    "conciseRule": "Talijanski jezik koristi riječi più (više) i meno (manje) za usporedbu nadmoćnosti i podređenosti. Za usporedbu jednakosti koristimo tanto... quanto ili così... come. Superlativ se tvori određenim članom i più ili nastavkom -issimo.",
+    "quickHook": "U čemu je fora? Dok hrvatski često mijenja korijen ili koristi prefikse (noviji, najnoviji), talijanski većinu komparativa gradi dodavanjem jednostavnih priloga più i meno ispred pridjeva.",
+    "patternFormula": "più / meno + pridjev + di / che",
+    "patternTable": [
+      {
+        "cue": "Komparativ nadmoćnosti (viši)",
+        "form": "più grande di",
+        "example": "Questo appartamento è più grande del mio."
+      },
+      {
+        "cue": "Komparativ podređenosti (manji)",
+        "form": "meno caro di",
+        "example": "L'affitto è meno caro di ieri."
+      },
+      {
+        "cue": "Komparativ jednakosti",
+        "form": "tanto ... quanto",
+        "example": "La cucina è tanto luminosa quanto il soggiorno."
+      },
+      {
+        "cue": "Relativni superlativ (naj)",
+        "form": "il più + pridjev",
+        "example": "Questo è il quartiere più tranquillo."
+      },
+      {
+        "cue": "Apsolutni superlativ (vrlo/pre)",
+        "form": "pridjev + -issimo",
+        "example": "Il canone è altissimo."
+      },
+      {
+        "cue": "Nepravilni oblik (bolji)",
+        "form": "buono -> migliore",
+        "example": "Questa casa è migliore."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Uporaba prijedloga di i che",
+        "croatianLogic": "Hrvatski koristi genitiv (veći od stana) ili prijedlog od.",
+        "italianLogic": "Talijanski koristi di kada uspoređujemo dva pojma s istim subjektom, a che kada uspoređujemo dva svojstva istog objekta.",
+        "takeaway": "Pazite na razliku: più grande di (od) vs. più luminoso che (nego) moderno."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje prijedloga di ispred brojeva umjesto che.",
+      "Nepravilno stupnjevanje pridjeva buono i cattivo."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Il monolocale è più piccolo che il bilocale.",
+        "right": "Il monolocale è più piccolo del bilocale.",
+        "explanation": "Kada uspoređujemo dva različita imenska pojma, obavezno koristimo di (u spoju s članom del)."
+      },
+      {
+        "wrong": "Questo appartamento è più buono.",
+        "right": "Questo appartamento è migliore.",
+        "explanation": "Pridjev buono ima nepravilan komparativ migliore, a ne più buono."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Il mio nuovo appartamento è più luminoso del vecchio.",
+        "english": "Moj novi stan je svjetliji od starog.",
+        "highlight": "più luminoso del"
+      },
+      {
+        "italian": "Questo affitto è meno costoso di quello in centro.",
+        "english": "Ovaj najam je jeftiniji od onoga u centru.",
+        "highlight": "meno costoso di"
+      },
+      {
+        "italian": "La camera da letto è la più silenziosa della casa.",
+        "english": "Spavaća soba je najtiša u kući.",
+        "highlight": "la più silenziosa"
+      },
+      {
+        "italian": "Il riscaldamento centralizzato è pessimo quest'inverno.",
+        "english": "Centralno grijanje je užasno ove zime.",
+        "highlight": "pessimo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "appartamento",
+      "italian": "l'appartamento",
+      "english": "stan",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Osnovna riječ za stan u stambenoj zgradi.",
+      "exampleItalian": "Cerco un appartamento in affitto.",
+      "exampleEnglish": "Tražim stan u najmu."
+    },
+    {
+      "lemma": "affitto",
+      "italian": "l'affitto",
+      "english": "najamnina / najam",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava i cijenu najma i sam čin iznajmljivanja.",
+      "exampleItalian": "L'affitto è troppo alto.",
+      "exampleEnglish": "Najamnina je previsoka."
+    },
+    {
+      "lemma": "quartiere",
+      "italian": "il quartiere",
+      "english": "gradska četvrt / kvart",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za opisivanje okruženja u gradu.",
+      "exampleItalian": "Il quartiere è molto tranquillo.",
+      "exampleEnglish": "Kvart je vrlo miran."
+    },
+    {
+      "lemma": "bolletta",
+      "italian": "la bolletta",
+      "english": "režijski račun",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Računi za struju, plin, vodu.",
+      "exampleItalian": "Le bollette sono incluse nel prezzo.",
+      "exampleEnglish": "Režije su uključene u cijenu."
+    },
+    {
+      "lemma": "luminoso",
+      "italian": "luminoso",
+      "english": "svetao / osunčan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Često korišten opis za kvalitetne nekretnine.",
+      "exampleItalian": "Il soggiorno è molto luminoso.",
+      "exampleEnglish": "Dnevni boravak je vrlo svijetao."
+    },
+    {
+      "lemma": "spazioso",
+      "italian": "spazioso",
+      "english": "prostran",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje velik i ugodan prostor.",
+      "exampleItalian": "La cucina è spaziosa.",
+      "exampleEnglish": "Kuhinja je prostrana."
+    },
+    {
+      "lemma": "rumoroso",
+      "italian": "rumoroso",
+      "english": "bučan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Suprotno od miran (tranquillo).",
+      "exampleItalian": "La strada è troppo rumorosa.",
+      "exampleEnglish": "Ulica je prebučna."
+    },
+    {
+      "lemma": "migliore",
+      "italian": "migliore",
+      "english": "bolji",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Nepravilni komparativ pridjeva buono.",
+      "exampleItalian": "Questa zona è migliore.",
+      "exampleEnglish": "Ovaj kvart je bolji."
+    },
+    {
+      "lemma": "peggiore",
+      "italian": "peggiore",
+      "english": "gori",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Nepravilni komparativ pridjeva cattivo.",
+      "exampleItalian": "Questo è il problema peggiore.",
+      "exampleEnglish": "Ovo je gori problem."
+    },
+    {
+      "lemma": "spese",
+      "italian": "le spese",
+      "english": "troškovi",
+      "partOfSpeech": "imenica ž. r. mn.",
+      "usageNote": "Često se odnosi na zajedničke troškove zgrade.",
+      "exampleItalian": "Le spese condominiali sono alte.",
+      "exampleEnglish": "Pričuva i troškovi zgrade su visoki."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana razgovaraju o traženju novog stana u Rimu i uspoređuju cijene i kvartove.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "italian": "Ho visto due appartamenti oggi. Il primo è più grande del secondo.",
+        "english": "Vidjela sam dva stana danas. Prvi je veći od drugog.",
+        "note": "Usporedba dvaju objekata s prijedlogom del.",
+        "keyTokens": [
+          {
+            "surface": "più grande",
+            "lemma": "grande",
+            "partOfSpeech": "komparativ pridjeva",
+            "contextualMeaning": "veći",
+            "grammarNote": "Pravilni komparativ nadmoćnosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Ma qual è il quartiere più tranquillo?",
+        "english": "Ali koji je kvart najmirniji?",
+        "note": "Primjer relativnog superaiva.",
+        "keyTokens": [
+          {
+            "surface": "più tranquillo",
+            "lemma": "tranquillo",
+            "partOfSpeech": "relativni superlativ",
+            "contextualMeaning": "najmirniji",
+            "grammarNote": "Tvori se s određenim članom i più."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Il primo è in una zona molto silenziosa, ma costa di più.",
+        "english": "Prvi je u vrlo tihoj zoni, ali košta više.",
+        "note": "Korištenje izraza di più za veći trošak.",
+        "keyTokens": [
+          {
+            "surface": "molto silenziosa",
+            "lemma": "silenzioso",
+            "partOfSpeech": "pridjev + prilog",
+            "contextualMeaning": "vrlo tiha",
+            "grammarNote": "Apsolutni opis bez usporedbe."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Capisco. Secondo me, la posizione è migliore nel secondo.",
+        "english": "Razumijem. Po meni, lokacija je bolja u drugom.",
+        "note": "Korištenje nepravilnog oblika migliore.",
+        "keyTokens": [
+          {
+            "surface": "migliore",
+            "lemma": "migliore",
+            "partOfSpeech": "pridjev (komparativ)",
+            "contextualMeaning": "bolja",
+            "grammarNote": "Nepravilni komparativ od buono."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Sì, però le bollette lì sono altissime d'inverno.",
+        "english": "Da, ali računi tamo su previsoki zimi.",
+        "note": "Apsolutni superlativ s nastavkom -issimo.",
+        "keyTokens": [
+          {
+            "surface": "altissime",
+            "lemma": "alto",
+            "partOfSpeech": "apsolutni superlativ",
+            "contextualMeaning": "previsoki",
+            "grammarNote": "Nastavak -issimo označava visok stupanj svojstva."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Allora dobbiamo trovare un compromesso tra prezzo e spazio.",
+        "english": "Onda moramo pronaći kompromis između cijene i prostora.",
+        "note": "Zaključak razgovora.",
+        "keyTokens": [
+          {
+            "surface": "compromesso",
+            "lemma": "compromesso",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "kompromis",
+            "grammarNote": "Uobičajena imenica u pregovorima."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Questo appartamento è ___ piccolo del mio.",
+      "answer": "più",
+      "distractors": [
+        "meno",
+        "tanto",
+        "molto"
+      ],
+      "englishTranslation": "Ovaj stan je manji od mojega.",
+      "grammarTag": "comparatives",
+      "explanationEnglish": "Koristimo più za iskazivanje komparativa nadmoćnosti.",
+      "whyExplanation": "Uspoređujemo veličinu dvaju stanova i gradimo komparativ nadmoćnosti s più."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "La cucina è la ___ spaziosa di tutta la casa.",
+      "answer": "più",
+      "distractors": [
+        "molto",
+        "meno",
+        "tanto"
+      ],
+      "englishTranslation": "Kuhinja je najprostranija u cijeloj kući.",
+      "grammarTag": "superlatives",
+      "explanationEnglish": "Relativni superlativ se tvori određenim članom i prilogom più.",
+      "whyExplanation": "Ispred pridjeva u superlativu obavezno dolazi određeni član (la)."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Questo affitto è ___ caro di quello vecchio.",
+      "answer": "meno",
+      "distractors": [
+        "più",
+        "molto",
+        "troppo"
+      ],
+      "englishTranslation": "Ovaj najam je jeftiniji od starog.",
+      "grammarTag": "comparatives",
+      "explanationEnglish": "Meno se koristi za komparativ podređenosti (manje... nego).",
+      "whyExplanation": "Suprotno od più je meno za iskazivanje manje vrijednosti."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "La posizione di questa casa è ___.",
+      "answer": "migliore",
+      "distractors": [
+        "più buono",
+        "più migliore",
+        "buonissimo"
+      ],
+      "englishTranslation": "Položaj ove kuće je bolji.",
+      "grammarTag": "irregular_comparatives",
+      "explanationEnglish": "Migliore je nepravilni komparativ pridjeva buono.",
+      "whyExplanation": "Nikada ne koristimo *più buono*, već isključivo nepravilni oblik migliore."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Questo quartiere ___ molto tranquillo.",
+      "conjugatedAnswer": "è",
+      "distractors": [
+        "sono",
+        "sei",
+        "siamo"
+      ],
+      "englishTranslation": "Ovaj kvart je vrlo miran.",
+      "explanationEnglish": "Treće lice jednine glagola essere.",
+      "whyExplanation": "Subjekt je u jednini (questo quartiere), pa koristimo oblik è."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "costare",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Gli appartamenti in centro ___ troppo.",
+      "conjugatedAnswer": "costano",
+      "distractors": [
+        "costa",
+        "costiamo",
+        "costate"
+      ],
+      "englishTranslation": "Stanovi u centru koštaju previše.",
+      "explanationEnglish": "Treće lice množine za redovite glagole na -are.",
+      "whyExplanation": "Subjekt je u množini (gli appartamenti), stoga glagol završava na -no."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "trovare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ un appartamento luminoso.",
+      "conjugatedAnswer": "troviamo",
+      "distractors": [
+        "trovano",
+        "trovate",
+        "trovo"
+      ],
+      "englishTranslation": "Mi nalazimo svijetao stan.",
+      "explanationEnglish": "Prvo lice množine glagola na -are završava na -iamo.",
+      "whyExplanation": "Uz zamjenicu noi nastavak glagola prve konjugacije je -iamo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "avere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ un affitto conveniente?",
+      "conjugatedAnswer": "hai",
+      "distractors": [
+        "ha",
+        "avete",
+        "ho"
+      ],
+      "englishTranslation": "Ti imaš povoljan najam?",
+      "explanationEnglish": "Drugo lice jednine pomoćnog glagola avere.",
+      "whyExplanation": "Uz zamjenicu tu oblik glagola avere je hai."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Moj stan je veći od tvoga.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Il mio appartamento è più grande del tuo.",
+      "acceptableVariants": [
+        "La mia casa è più grande della tua."
+      ],
+      "keyGrammarPoint": "Komparativ nadmoćnosti s più i prijedlogom del."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Ovo je najtiši kvart u gradu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Questo è il quartiere più tranquillo della città.",
+      "acceptableVariants": [
+        "Questo è il quartiere più silenzioso della città."
+      ],
+      "keyGrammarPoint": "Relativni superlativ s određenim članom i più."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Računi su užasno visoki zimi.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Le bollette sono altissime d'inverno.",
+      "acceptableVariants": [
+        "Le spese sono altissime d'inverno."
+      ],
+      "keyGrammarPoint": "Apsolutni superlativ s nastavkom -issimo."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "più grande",
+      "croatian": "veći"
+    },
+    {
+      "italian": "meno caro",
+      "croatian": "jeftiniji"
+    },
+    {
+      "italian": "il più silenzioso",
+      "croatian": "najtiši"
+    },
+    {
+      "italian": "migliore",
+      "croatian": "bolji"
+    },
+    {
+      "italian": "peggiore",
+      "croatian": "gori"
+    },
+    {
+      "italian": "altissimo",
+      "croatian": "previsok"
+    },
+    {
+      "italian": "la bolletta",
+      "croatian": "režijski račun"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opišite svoj stan: recite da je vrlo svijetao i prostran.",
+      "targetItalian": "Il mio appartamento è molto luminoso e spazioso.",
+      "acceptableVariants": [
+        "La mia casa è molto luminosa e spaziosa."
+      ],
+      "whyExplanation": "Korištenje osnovnih pridjeva i pojačivača molto."
+    },
+    {
+      "cueCroatian": "Usporedite dva stana i recite da je prvi skuplji od drugog.",
+      "targetItalian": "Il primo appartamento è più caro del secondo.",
+      "acceptableVariants": [
+        "La prima casa è più costosa della seconda."
+      ],
+      "whyExplanation": "Primjena pravila komparativa nadmoćnosti s prijedlogom del."
+    }
+  ]
+}

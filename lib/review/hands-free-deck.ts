@@ -26,6 +26,7 @@ const LEVEL_RANK: Record<CefrLevel, number> = {
   A2: 2,
   B1: 3,
   B2: 4,
+  C1: 5,
 };
 
 export const HANDS_FREE_SOURCES: readonly {

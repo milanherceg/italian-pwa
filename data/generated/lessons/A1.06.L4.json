@@ -1,23 +1,364 @@
 {
   "meta": {
+    "title": "Razgovor: Traženje smjera i snalaženje u gradu",
     "lessonId": "A1.06.L4",
     "moduleId": "A1.06",
+    "register": "neutral",
     "cefrLevel": "A1",
-    "orderIndex": 4,
-    "title": "Razgovor: Traženje smjera i snalaženje u gradu",
     "objective": "Savladati autentične dijaloge i fraze za traženje i davanje uputa u gradu te primijeniti glagole andare, venire i fare u svakodnevnoj komunikaciji.",
-    "estimatedMinutes": 18,
+    "orderIndex": 4,
     "grammarTags": [
       "andare_venire_fare",
       "ce_ci_sono",
       "place_prepositions"
     ],
+    "estimatedMinutes": 18
+  },
+  "dialogue": {
+    "lines": [
+      {
+        "note": "Standardno i uljudno otvaranje razgovora s neznancem.",
+        "english": "Oprostite, gospodine, znate li gdje je Piazza Navona?",
+        "italian": "Scusi, signore, sa dov'è Piazza Navona?",
+        "speaker": "Turista",
+        "keyTokens": [
+          {
+            "lemma": "scusare",
+            "surface": "Scusi",
+            "grammarNote": "Imperativ glagola scusare u formalnom obliku (Lei).",
+            "partOfSpeech": "glagol (imperativ formalni)",
+            "contextualMeaning": "oprostite"
+          },
+          {
+            "lemma": "dove essere",
+            "surface": "dov'è",
+            "grammarNote": "Skraćeni oblik upitne zamjenice dove i prezenta glagola essere.",
+            "partOfSpeech": "upitna riječ + glagol",
+            "contextualMeaning": "gdje je (tal. dov'è)"
+          }
+        ]
+      },
+      {
+        "note": "Korištenje modalnog glagola dovere (deve) za izražavanje obveze/upute.",
+        "english": "Naravno! Prilično je blizu. Morate ići stalno ravno sve do semafora.",
+        "italian": "Certamente! È abbastanza vicina. Deve andare sempre diritto fino al semaforo.",
+        "speaker": "Passante",
+        "keyTokens": [
+          {
+            "lemma": "vicino",
+            "surface": "vicina",
+            "grammarNote": "Ženski rod pridjeva jer se odnosi na žensku imenicu piazza (podrazumijeva se).",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "blizu"
+          },
+          {
+            "lemma": "diritto",
+            "surface": "diritto",
+            "grammarNote": "Priložna oznaka smjera.",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "ravno naprijed"
+          }
+        ]
+      },
+      {
+        "note": "Ključne fraze za izbor smjera.",
+        "english": "I onda? Moram li skrenuti desno ili lijevo?",
+        "italian": "E poi? Devo girare a destra o a sinistra?",
+        "speaker": "Turista",
+        "keyTokens": [
+          {
+            "lemma": "girare",
+            "surface": "girare",
+            "grammarNote": "Glagol prve konjugacije na -are.",
+            "partOfSpeech": "glagol (infinitiv)",
+            "contextualMeaning": "skrenuti"
+          }
+        ]
+      },
+      {
+        "note": "Prijelaz s formalnog 'deve' na 'gira / prende' (ovdje prolaznik koristi bliski neutralni oblik ili blagu imperativnu formu).",
+        "english": "Na semaforu skrenite lijevo, a zatim uzmite prvu uličicu desno.",
+        "italian": "Al semaforo gira a sinistra, poi prende la prima traversa a destra.",
+        "speaker": "Passante",
+        "keyTokens": [
+          {
+            "lemma": "sinistra",
+            "surface": "sinistra",
+            "grammarNote": "Dio izraza a sinistra.",
+            "partOfSpeech": "ženski imenica / izraz",
+            "contextualMeaning": "lijevo"
+          }
+        ]
+      },
+      {
+        "note": "Korištenje izraza 'c'è' za postojanje u jednini.",
+        "english": "Ima li u blizini i stanica podzemne željeznice?",
+        "italian": "C'è anche una stazione della metropolitana nei paraggi?",
+        "speaker": "Turista",
+        "keyTokens": [
+          {
+            "lemma": "ci essere",
+            "surface": "C'è",
+            "grammarNote": "Egzistencijalni oblik glagola essere za jedninu.",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "ima / postoji (tal. C'è)"
+          }
+        ]
+      },
+      {
+        "note": "Potvrda i preciziranje lokacije.",
+        "english": "Da, upravo blizu trga je stanica metroa B.",
+        "italian": "Sì, proprio vicino alla piazza c'è la fermata della metro B.",
+        "speaker": "Passante",
+        "keyTokens": [
+          {
+            "lemma": "vicino a",
+            "surface": "vicino alla",
+            "grammarNote": "Prijedlog vicino zahtijeva a, koji se spaja s određenim članom la (alla).",
+            "partOfSpeech": "prijedložni izraz",
+            "contextualMeaning": "blizu"
+          }
+        ]
+      },
+      {
+        "note": "Izraz iskrene zahvalnosti.",
+        "english": "Puno vam hvala na pomoći!",
+        "italian": "La ringrazio molto per l'aiuto!",
+        "speaker": "Turista",
+        "keyTokens": [
+          {
+            "lemma": "ringraziare",
+            "surface": "ringrazio",
+            "grammarNote": "Prezent glagola ringraziare (ja zahvaljujem).",
+            "partOfSpeech": "glagol (1. lice jednine prezent)",
+            "contextualMeaning": "zahvaljujem"
+          }
+        ]
+      },
+      {
+        "note": "Uobičajeni prijateljski odgovor na zahvalu.",
+        "english": "Nema na čemu, ugodan dan!",
+        "italian": "Di niente, buona giornata!",
+        "speaker": "Passante",
+        "keyTokens": [
+          {
+            "lemma": "di niente",
+            "surface": "Di niente",
+            "grammarNote": "Doslovno 'ni od čega'.",
+            "partOfSpeech": "frazem",
+            "contextualMeaning": "nema na čemu (tal. Di niente)"
+          }
+        ]
+      }
+    ],
+    "setting": "Turist na ulici u Rimu pita prolaznika za upute do poznatog trga i stanice.",
     "register": "neutral"
   },
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "infinitive": "andare",
+      "distractors": [
+        "vado",
+        "va",
+        "andiamo"
+      ],
+      "conjugatedAnswer": "vai",
+      "englishTranslation": "Kako ideš na Narodni trg?",
+      "explanationEnglish": "Nepravilni glagol andare u 2. licu jednine (tu) glasi 'vai'.",
+      "contextSentenceWithBlank": "Come ___ a Piazza del Popolo?"
+    },
+    {
+      "id": "verb-2",
+      "tense": "presente indicativo",
+      "person": "voi",
+      "infinitive": "fare",
+      "distractors": [
+        "fanno",
+        "fai",
+        "facciamo"
+      ],
+      "conjugatedAnswer": "fate",
+      "englishTranslation": "Što radite večeras u centru?",
+      "explanationEnglish": "Nepravilni glagol fare u 2. licu množine (voi) glasi 'fate'.",
+      "contextSentenceWithBlank": "Che cosa ___ stasera in centro?"
+    },
+    {
+      "id": "verb-3",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "infinitive": "venire",
+      "distractors": [
+        "venite",
+        "vengono",
+        "vengo"
+      ],
+      "conjugatedAnswer": "veniamo",
+      "englishTranslation": "Kada dolazite u posjet u Firencu?",
+      "explanationEnglish": "Glagol venire u 1. licu množine (noi) glasi 'veniamo'.",
+      "contextSentenceWithBlank": "Quando ___ a trovarci a Firenze?"
+    },
+    {
+      "id": "verb-4",
+      "tense": "presente indicativo",
+      "person": "Lei (formale)",
+      "infinitive": "dovere",
+      "distractors": [
+        "devono",
+        "devo",
+        "dovete"
+      ],
+      "conjugatedAnswer": "deve",
+      "englishTranslation": "Oprostite, gdje moram sići za muzej?",
+      "explanationEnglish": "Modalni glagol dovere u formalnom obliku (Lei) glasi 'deve'.",
+      "contextSentenceWithBlank": "Scusi, dove ___ scendere per il museo?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "lemma": "scusi",
+      "english": "ispričajte me (formalno)",
+      "italian": "scusi",
+      "usageNote": "Koristi se pri obraćanju nepoznatim osobama u formalnom ili neutralnom tonu (od glagola scusare).",
+      "partOfSpeech": "uzvik / glagol",
+      "exampleEnglish": "Oprostite, kako mogu doći u centar?",
+      "exampleItalian": "Scusi, come posso arrivare in centro?"
+    },
+    {
+      "lemma": "diritto",
+      "english": "ravno naprijed",
+      "italian": "diritto",
+      "usageNote": "Često se koristi u kombinaciji s glagolom andare (andare diritto).",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Idite uvijek ravno ovom ulicom.",
+      "exampleItalian": "Andate sempre diritto per questa via."
+    },
+    {
+      "lemma": "destra",
+      "english": "desno (tal. a destra)",
+      "italian": "a destra",
+      "usageNote": "Označava smjer udesno; suprotno od 'a sinistra'.",
+      "partOfSpeech": "prijedložni izraz",
+      "exampleEnglish": "Na drugom raskrižju skrenite desno.",
+      "exampleItalian": "Al secondo incrocio, girate a destra."
+    },
+    {
+      "lemma": "sinistra",
+      "english": "lijevo (tal. a sinistra)",
+      "italian": "a sinistra",
+      "usageNote": "Označava smjer ulijevo.",
+      "partOfSpeech": "prijedložni izraz",
+      "exampleEnglish": "Ljekarna je s lijeve strane.",
+      "exampleItalian": "La farmacia è sulla sinistra."
+    },
+    {
+      "lemma": "incrocio",
+      "english": "raskrižje / križanje",
+      "italian": "l'incrocio",
+      "usageNote": "Dolazi s određenim članom: all'incrocio.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Skrenite lijevo nakon raskrižja.",
+      "exampleItalian": "Girati a sinistra dopo l'incrocio."
+    },
+    {
+      "lemma": "fermata",
+      "english": "autobusno / tramvajsko stajalište",
+      "italian": "la fermata",
+      "usageNote": "Koristi se za autobusna i tramvajska stajališta.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Gdje je tramvajska stanica?",
+      "exampleItalian": "Dov'è la fermata del tram?"
+    },
+    {
+      "lemma": "lontano",
+      "english": "daleko",
+      "italian": "lontano",
+      "usageNote": "Često dolazi s prijedlogom da (lontano da qui).",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Muzej nije daleko od ovdje.",
+      "exampleItalian": "Il museo non è lontano da qui."
+    }
+  ],
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "answer": "sa",
+      "grammarTag": "sapere_present",
+      "distractors": [
+        "fa",
+        "va",
+        "è"
+      ],
+      "sentenceWithBlank": "Scusi, ___ dov'è la farmacia più vicina?",
+      "englishTranslation": "Oprostite, znate li gdje je najbliža ljekarna?",
+      "explanationEnglish": "Koristimo oblik 'sa' (od glagola sapere) u pitanju 'Znate li...' kada nekoga pitamo za informaciju."
+    },
+    {
+      "id": "cloze-2",
+      "answer": "a destra",
+      "grammarTag": "place_prepositions",
+      "distractors": [
+        "diritto",
+        "un taxi",
+        "la metro"
+      ],
+      "sentenceWithBlank": "Al secondo semaforo, deve girare ___.",
+      "englishTranslation": "Na drugom semaforu morate skrenuti desno.",
+      "explanationEnglish": "Za smjer kretanja udesno koristimo fiksnu frazu 'a destra'."
+    },
+    {
+      "id": "cloze-3",
+      "answer": "C'è",
+      "grammarTag": "ce_ci_sono",
+      "distractors": [
+        "Ci sono",
+        "Ecco",
+        "Dove"
+      ],
+      "sentenceWithBlank": "___ un ottimo ristorante italiano in questa strada?",
+      "englishTranslation": "Postoji li odličan talijanski restoran u ovoj ulici?",
+      "explanationEnglish": "Ispred jednine (un ottimo ristorante) koristimo 'C'è'."
+    },
+    {
+      "id": "cloze-4",
+      "answer": "e",
+      "grammarTag": "place_prepositions",
+      "distractors": [
+        "o",
+        "ma",
+        "con"
+      ],
+      "sentenceWithBlank": "La banca si trova tra la posta ___ il bar.",
+      "englishTranslation": "Banka se nalazi između pošte i bara.",
+      "explanationEnglish": "Kada nabrajamo dvije točke s prijedlogom tra (između), koristimo veznik 'e' (između A i B)."
+    }
+  ],
   "grammarNote": {
+    "examples": [
+      {
+        "english": "Oprostite, znate li gdje je autobusna stanica?",
+        "italian": "Scusi, sa dov'è la fermata dell'autobus?",
+        "highlight": "dov'è la fermata"
+      },
+      {
+        "english": "Morate ići samo ravno do semafora.",
+        "italian": "Deve andare sempre diritto fino al semaforo.",
+        "highlight": "andare sempre diritto"
+      },
+      {
+        "english": "Banka je točno nasuprot ljekarne.",
+        "italian": "La banca è proprio di fronte alla farmacia.",
+        "highlight": "di fronte alla"
+      }
+    ],
     "headline": "Pragmatika u gradu: Kako prirodno pitati za smjer",
+    "commonTraps": [
+      "Doslovno prevođenje hrvatskog 'Oprostite' s 'Mi scusi' uvijek kada govorimo neznancu; u neutralnom registru često je dovoljno samo 'Scusi'.",
+      "Zaboravljanje stapanja prijedloga (npr. korištenje 'in il' umjesto točnog 'nel')."
+    ],
     "conciseRule": "U svakodnevnom talijanskom razgovoru iznimno je važno koristiti pristojne uvodne fraze poput 'Scusi' umjesto ravnog pitanja. Prijedlozi mjesta često se stapaju s određenim članovima (npr. a + il = al, in + il = nel), što je ključno za točno navođenje smjera.",
-    "patternFormula": "Uvodna fraza (Scusi) + pitanje (Dov'è / Come posso arrivare) + prijedlog mjesta + odredište",
     "patternTable": [
       {
         "cue": "Skretanje pažnje",
@@ -45,393 +386,52 @@
         "example": "La ringrazio molto per l'aiuto! - Prego, si figuri."
       }
     ],
-    "commonTraps": [
-      "Doslovno prevođenje hrvatskog 'Oprostite' s 'Mi scusi' uvijek kada govorimo neznancu; u neutralnom registru često je dovoljno samo 'Scusi'.",
-      "Zaboravljanje stapanja prijedloga (npr. korištenje 'in il' umjesto točnog 'nel')."
-    ],
-    "examples": [
-      {
-        "italian": "Scusi, sa dov'è la fermata dell'autobus?",
-        "english": "Oprostite, znate li gdje je autobusna stanica?",
-        "highlight": "dov'è la fermata"
-      },
-      {
-        "italian": "Deve andare sempre diritto fino al semaforo.",
-        "english": "Morate ići samo ravno do semafora.",
-        "highlight": "andare sempre diritto"
-      },
-      {
-        "italian": "La banca è proprio di fronte alla farmacia.",
-        "english": "Banka je točno nasuprot ljekarne.",
-        "highlight": "di fronte alla"
-      }
-    ]
+    "patternFormula": "Uvodna fraza (Scusi) + pitanje (Dov'è / Come posso arrivare) + prijedlog mjesta + odredište"
   },
-  "vocabulary": [
-    {
-      "lemma": "scusi",
-      "italian": "scusi",
-      "english": "excuse me (formal)",
-      "partOfSpeech": "interjection / verb",
-      "usageNote": "Koristi se pri obraćanju nepoznatim osobama u formalnom ili neutralnom tonu (od glagola scusare).",
-      "exampleItalian": "Scusi, come posso arrivare in centro?",
-      "exampleEnglish": "Oprostite, kako mogu doći u centar?"
-    },
-    {
-      "lemma": "diritto",
-      "italian": "diritto",
-      "english": "straight ahead",
-      "partOfSpeech": "adverb",
-      "usageNote": "Često se koristi u kombinaciji s glagolom andare (andare diritto).",
-      "exampleItalian": "Andate sempre diritto per questa via.",
-      "exampleEnglish": "Idite uvijek ravno ovom ulicom."
-    },
-    {
-      "lemma": "destra",
-      "italian": "a destra",
-      "english": "to the right",
-      "partOfSpeech": "prepositional phrase",
-      "usageNote": "Označava smjer udesno; suprotno od 'a sinistra'.",
-      "exampleItalian": "Al secondo incrocio, girate a destra.",
-      "exampleEnglish": "Na drugom raskrižju skrenite desno."
-    },
-    {
-      "lemma": "sinistra",
-      "italian": "a sinistra",
-      "english": "to the left",
-      "partOfSpeech": "prepositional phrase",
-      "usageNote": "Označava smjer ulijevo.",
-      "exampleItalian": "La farmacia è sulla sinistra.",
-      "exampleEnglish": "Ljekarna je s lijeve strane."
-    },
-    {
-      "lemma": "incrocio",
-      "italian": "l'incrocio",
-      "english": "intersection / crossing",
-      "partOfSpeech": "masculine noun",
-      "usageNote": "Dolazi s određenim članom: all'incrocio.",
-      "exampleItalian": "Girati a sinistra dopo l'incrocio.",
-      "exampleEnglish": "Skrenite lijevo nakon raskrižja."
-    },
-    {
-      "lemma": "fermata",
-      "italian": "la fermata",
-      "english": "bus/tram stop",
-      "partOfSpeech": "feminine noun",
-      "usageNote": "Koristi se za autobusna i tramvajska stajališta.",
-      "exampleItalian": "Dov'è la fermata del tram?",
-      "exampleEnglish": "Gdje je tramvajska stanica?"
-    },
-    {
-      "lemma": "lontano",
-      "italian": "lontano",
-      "english": "far (away)",
-      "partOfSpeech": "adverb",
-      "usageNote": "Često dolazi s prijedlogom da (lontano da qui).",
-      "exampleItalian": "Il museo non è lontano da qui.",
-      "exampleEnglish": "Muzej nije daleko od ovdje."
-    }
-  ],
-  "dialogue": {
-    "setting": "Turist na ulici u Rimu pita prolaznika za upute do poznatog trga i stanice.",
-    "register": "neutral",
-    "lines": [
-      {
-        "speaker": "Turista",
-        "italian": "Scusi, signore, sa dov'è Piazza Navona?",
-        "english": "Oprostite, gospodine, znate li gdje je Piazza Navona?",
-        "note": "Standardno i uljudno otvaranje razgovora s neznancem.",
-        "keyTokens": [
-          {
-            "surface": "Scusi",
-            "lemma": "scusare",
-            "partOfSpeech": "verb (imperative formal)",
-            "contextualMeaning": "excuse me",
-            "grammarNote": "Imperativ glagola scusare u formalnom obliku (Lei)."
-          },
-          {
-            "surface": "dov'è",
-            "lemma": "dove essere",
-            "partOfSpeech": "interrogative + verb",
-            "contextualMeaning": "where is",
-            "grammarNote": "Skraćeni oblik upitne zamjenice dove i prezenta glagola essere."
-          }
-        ]
-      },
-      {
-        "speaker": "Passante",
-        "italian": "Certamente! È abbastanza vicina. Deve andare sempre diritto fino al semaforo.",
-        "english": "Naravno! Prilično je blizu. Morate ići stalno ravno sve do semafora.",
-        "note": "Korištenje modalnog glagola dovere (deve) za izražavanje obveze/upute.",
-        "keyTokens": [
-          {
-            "surface": "vicina",
-            "lemma": "vicino",
-            "partOfSpeech": "adjective",
-            "contextualMeaning": "close / near",
-            "grammarNote": "Ženski rod pridjeva jer se odnosi na žensku imenicu piazza (podrazumijeva se)."
-          },
-          {
-            "surface": "diritto",
-            "lemma": "diritto",
-            "partOfSpeech": "adverb",
-            "contextualMeaning": "straight ahead",
-            "grammarNote": "Priložna oznaka smjera."
-          }
-        ]
-      },
-      {
-        "speaker": "Turista",
-        "italian": "E poi? Devo girare a destra o a sinistra?",
-        "english": "I onda? Moram li skrenuti desno ili lijevo?",
-        "note": "Ključne fraze za izbor smjera.",
-        "keyTokens": [
-          {
-            "surface": "girare",
-            "lemma": "girare",
-            "partOfSpeech": "verb (infinitive)",
-            "contextualMeaning": "to turn",
-            "grammarNote": "Glagol prve konjugacije na -are."
-          }
-        ]
-      },
-      {
-        "speaker": "Passante",
-        "italian": "Al semaforo gira a sinistra, poi prende la prima traversa a destra.",
-        "english": "Na semaforu skrenite lijevo, a zatim uzmite prvu uličicu desno.",
-        "note": "Prijelaz s formalnog 'deve' na 'gira / prende' (ovdje prolaznik koristi bliski neutralni oblik ili blagu imperativnu formu).",
-        "keyTokens": [
-          {
-            "surface": "sinistra",
-            "lemma": "sinistra",
-            "partOfSpeech": "feminine noun / phrase",
-            "contextualMeaning": "left",
-            "grammarNote": "Dio izraza a sinistra."
-          }
-        ]
-      },
-      {
-        "speaker": "Turista",
-        "italian": "C'è anche una stazione della metropolitana nei paraggi?",
-        "english": "Ima li u blizini i stanica podzemne željeznice?",
-        "note": "Korištenje izraza 'c'è' za postojanje u jednini.",
-        "keyTokens": [
-          {
-            "surface": "C'è",
-            "lemma": "ci essere",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "there is",
-            "grammarNote": "Egzistencijalni oblik glagola essere za jedninu."
-          }
-        ]
-      },
-      {
-        "speaker": "Passante",
-        "italian": "Sì, proprio vicino alla piazza c'è la fermata della metro B.",
-        "english": "Da, upravo blizu trga je stanica metroa B.",
-        "note": "Potvrda i preciziranje lokacije.",
-        "keyTokens": [
-          {
-            "surface": "vicino alla",
-            "lemma": "vicino a",
-            "partOfSpeech": "prepositional phrase",
-            "contextualMeaning": "close to",
-            "grammarNote": "Prijedlog vicino zahtijeva a, koji se spaja s određenim članom la (alla)."
-          }
-        ]
-      },
-      {
-        "speaker": "Turista",
-        "italian": "La ringrazio molto per l'aiuto!",
-        "english": "Puno vam hvala na pomoći!",
-        "note": "Izraz iskrene zahvalnosti.",
-        "keyTokens": [
-          {
-            "surface": "ringrazio",
-            "lemma": "ringraziare",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I thank",
-            "grammarNote": "Prezent glagola ringraziare (ja zahvaljujem)."
-          }
-        ]
-      },
-      {
-        "speaker": "Passante",
-        "italian": "Di niente, buona giornata!",
-        "english": "Nema na čemu, ugodan dan!",
-        "note": "Uobičajeni prijateljski odgovor na zahvalu.",
-        "keyTokens": [
-          {
-            "surface": "Di niente",
-            "lemma": "di niente",
-            "partOfSpeech": "idiomatic expression",
-            "contextualMeaning": "you're welcome",
-            "grammarNote": "Doslovno 'ni od čega'."
-          }
-        ]
-      }
-    ]
-  },
-  "clozeDrills": [
-    {
-      "id": "cloze-1",
-      "sentenceWithBlank": "Scusi, ___ dov'è la farmacia più vicina?",
-      "answer": "sa",
-      "distractors": [
-        "fa",
-        "va",
-        "è"
-      ],
-      "englishTranslation": "Oprostite, znate li gdje je najbliža ljekarna?",
-      "grammarTag": "sapere_present",
-      "explanationEnglish": "Koristimo oblik 'sa' (od glagola sapere) u pitanju 'Znate li...' kada nekoga pitamo za informaciju."
-    },
-    {
-      "id": "cloze-2",
-      "sentenceWithBlank": "Al secondo semaforo, deve girare ___.",
-      "answer": "a destra",
-      "distractors": [
-        "diritto",
-        "un taxi",
-        "la metro"
-      ],
-      "englishTranslation": "Na drugom semaforu morate skrenuti desno.",
-      "grammarTag": "place_prepositions",
-      "explanationEnglish": "Za smjer kretanja udesno koristimo fiksnu frazu 'a destra'."
-    },
-    {
-      "id": "cloze-3",
-      "sentenceWithBlank": "___ un ottimo ristorante italiano in questa strada?",
-      "answer": "C'è",
-      "distractors": [
-        "Ci sono",
-        "Ecco",
-        "Dove"
-      ],
-      "englishTranslation": "Postoji li odličan talijanski restoran u ovoj ulici?",
-      "grammarTag": "ce_ci_sono",
-      "explanationEnglish": "Ispred jednine (un ottimo ristorante) koristimo 'C'è'."
-    },
-    {
-      "id": "cloze-4",
-      "sentenceWithBlank": "La banca si trova tra la posta ___ il bar.",
-      "answer": "e",
-      "distractors": [
-        "o",
-        "ma",
-        "con"
-      ],
-      "englishTranslation": "Banka se nalazi između pošte i bara.",
-      "grammarTag": "place_prepositions",
-      "explanationEnglish": "Kada nabrajamo dvije točke s prijedlogom tra (između), koristimo veznik 'e' (između A i B)."
-    }
-  ],
-  "verbDrills": [
-    {
-      "id": "verb-1",
-      "infinitive": "andare",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Come ___ a Piazza del Popolo?",
-      "conjugatedAnswer": "vai",
-      "distractors": [
-        "vado",
-        "va",
-        "andiamo"
-      ],
-      "englishTranslation": "Kako ideš na Narodni trg?",
-      "explanationEnglish": "Nepravilni glagol andare u 2. licu jednine (tu) glasi 'vai'."
-    },
-    {
-      "id": "verb-2",
-      "infinitive": "fare",
-      "tense": "presente indicativo",
-      "person": "voi",
-      "contextSentenceWithBlank": "Che cosa ___ stasera in centro?",
-      "conjugatedAnswer": "fate",
-      "distractors": [
-        "fanno",
-        "fai",
-        "facciamo"
-      ],
-      "englishTranslation": "Što radite večeras u centru?",
-      "explanationEnglish": "Nepravilni glagol fare u 2. licu množine (voi) glasi 'fate'."
-    },
-    {
-      "id": "verb-3",
-      "infinitive": "venire",
-      "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Quando ___ a trovarci a Firenze?",
-      "conjugatedAnswer": "veniamo",
-      "distractors": [
-        "venite",
-        "vengono",
-        "vengo"
-      ],
-      "englishTranslation": "Kada dolazite u posjet u Firencu?",
-      "explanationEnglish": "Glagol venire u 1. licu množine (noi) glasi 'veniamo'."
-    },
-    {
-      "id": "verb-4",
-      "infinitive": "dovere",
-      "tense": "presente indicativo",
-      "person": "Lei (formale)",
-      "contextSentenceWithBlank": "Scusi, dove ___ scendere per il museo?",
-      "conjugatedAnswer": "deve",
-      "distractors": [
-        "devono",
-        "devo",
-        "dovete"
-      ],
-      "englishTranslation": "Oprostite, gdje moram sići za muzej?",
-      "explanationEnglish": "Modalni glagol dovere u formalnom obliku (Lei) glasi 'deve'."
-    }
-  ],
-  "activeRecallDrills": [
-    {
-      "id": "recall-1",
-      "englishCue": "Oprostite, znate li gdje je kolodvor?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Scusi, sa dov'è la stazione?",
-      "acceptableVariants": [
-        "Mi scusi, sa dov'è la stazione?",
-        "Scusi, sa dove si trova la stazione?"
-      ],
-      "keyGrammarPoint": "Učtivo obraćanje (Scusi) + glagol sapere (sa) + upitna fraza."
-    },
-    {
-      "id": "recall-2",
-      "englishCue": "Idite ravno i zatim skrenite desno.",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Andate sempre diritto e poi girate a destra.",
-      "acceptableVariants": [
-        "Vada sempre diritto e poi giri a destra.",
-        "Va' sempre diritto e poi gira a destra."
-      ],
-      "keyGrammarPoint": "Imperativ / upute za kretanje (andare diritto, girare a destra)."
-    },
-    {
-      "id": "recall-3",
-      "englishCue": "Ima li ovdje blizu bankomat?",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "C'è un bancomat qui vicino?",
-      "acceptableVariants": [
-        "C'è un bancomat vicino a qui?",
-        "Scusi, c'è un bancomat qui vicino?"
-      ],
-      "keyGrammarPoint": "Egzistencijalni oblik C'è za jedninu + upitna rečenica."
-    }
-  ],
   "productionTask": {
     "prompt": "Nalazite se na nepoznatoj lokaciji u talijanskom gradu i tražite najbližu postaju podzemne željeznice. Napišite kratak razgovor (3-4 rečenice): obratite se prolazniku s 'Scusi', pitajte za smjer i zahvalite mu na pomoći.",
-    "targetSentencesCount": 3,
     "targetStructures": [
       "Scusi",
       "Dov'è / C'è",
       "Andare diritto / girare"
     ],
+    "modelResponseEnglish": "Oprostite, gospodine, znate li gdje je stanica metroa? - Da, morate ići stalno ravno i onda skrenuti lijevo na semaforu. - Puno vam hvala na pomoći! - Nema na čemu, ugodan dan!",
     "modelResponseItalian": "Scusi, signore, sa dov'è la stazione della metro? - Sì, deve andare sempre diritto e poi girare a sinistra al semaforo. - La ringrazio molto per l'aiuto! - Di niente, buona giornata!",
-    "modelResponseEnglish": "Oprostite, gospodine, znate li gdje je stanica metroa? - Da, morate ići stalno ravno i onda skrenuti lijevo na semaforu. - Puno vam hvala na pomoći! - Nema na čemu, ugodan dan!"
-  }
+    "targetSentencesCount": 3
+  },
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Oprostite, znate li gdje je kolodvor?",
+      "targetItalian": "Scusi, sa dov'è la stazione?",
+      "keyGrammarPoint": "Učtivo obraćanje (Scusi) + glagol sapere (sa) + upitna fraza.",
+      "acceptableVariants": [
+        "Mi scusi, sa dov'è la stazione?",
+        "Scusi, sa dove si trova la stazione?"
+      ],
+      "spokenPauseSeconds": 5
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Idite ravno i zatim skrenite desno.",
+      "targetItalian": "Andate sempre diritto e poi girate a destra.",
+      "keyGrammarPoint": "Imperativ / upute za kretanje (andare diritto, girare a destra).",
+      "acceptableVariants": [
+        "Vada sempre diritto e poi giri a destra.",
+        "Va' sempre diritto e poi gira a destra."
+      ],
+      "spokenPauseSeconds": 5
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Ima li ovdje blizu bankomat?",
+      "targetItalian": "C'è un bancomat qui vicino?",
+      "keyGrammarPoint": "Egzistencijalni oblik C'è za jedninu + upitna rečenica.",
+      "acceptableVariants": [
+        "C'è un bancomat vicino a qui?",
+        "Scusi, c'è un bancomat qui vicino?"
+      ],
+      "spokenPauseSeconds": 6
+    }
+  ]
 }

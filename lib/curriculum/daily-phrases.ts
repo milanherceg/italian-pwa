@@ -289,6 +289,68 @@ const DAILY_PHRASES_BY_LEVEL: Record<CefrLevel, readonly DailyPhraseItem[]> = {
       example: "Grazie per esserci venuti incontro!",
     },
   ],
+  C1: [
+    {
+      id: "c1-p1",
+      cefrLevel: "C1",
+      lemma: "ciononostante",
+      italian: "Le premesse erano incerte; ciononostante, abbiamo concluso l'accordo.",
+      croatian: "Početne pretpostavke bile su neizvjesne; unatoč tome, sklopili smo dogovor.",
+      usageTip:
+        "Knjigovni i poslovni veznik visokog registra za suprotstavljanje bez grubog prekida.",
+      example: "Il margine era stretto; ciononostante, il progetto ha retto.",
+    },
+    {
+      id: "c1-p2",
+      cefrLevel: "C1",
+      lemma: "tutt'al più",
+      italian: "Non è obbligatorio; tutt'al più possiamo rivederlo domani.",
+      croatian: "Nije obavezno; u krajnjem slučaju možemo to pregledati sutra.",
+      usageTip:
+        "Suptilno ublažava zahtjev u raspravi ili pregovorima.",
+      example: "Non preoccuparti, tutt'al più rimandiamo di un giorno.",
+    },
+    {
+      id: "c1-p3",
+      cefrLevel: "C1",
+      lemma: "venire a capo",
+      italian: "Dopo ore di analisi, siamo riusciti a venire a capo del problema.",
+      croatian: "Nakon sati analize uspjeli smo stati na kraj problemu / dokučiti rješenje.",
+      usageTip:
+        "Idiomatski izraz za rješavanje složene, zamršene situacije.",
+      example: "Non riesco proprio a venire a capo di questa clausola.",
+    },
+    {
+      id: "c1-p4",
+      cefrLevel: "C1",
+      lemma: "stare a cuore",
+      italian: "Questa questione ci sta particolarmente a cuore.",
+      croatian: "Ovo nam je pitanje osobito priraslo srcu / iznimno važno.",
+      usageTip:
+        "Elegantan način za izražavanje osobnog ili profesionalnog prioriteta.",
+      example: "Mi sta a cuore che il testo conservi la sua sfumatura.",
+    },
+    {
+      id: "c1-p5",
+      cefrLevel: "C1",
+      lemma: "prendersela",
+      italian: "Non prendertela, era solo una battuta innocua.",
+      croatian: "Nemoj se ljutiti / uzeti to k srcu, bila je to samo bezazlena šala.",
+      usageTip:
+        "Klasični pronominalni glagol (verbo pronominale) u svakodnevnom živom govoru.",
+      example: "Se l'è presa per un commento del tutto marginale.",
+    },
+    {
+      id: "c1-p6",
+      cefrLevel: "C1",
+      lemma: "a ragion veduta",
+      italian: "Affermo questo a ragion veduta, dopo aver esaminato tutti i dati.",
+      croatian: "Tvrdim to s punim pokrićem / promišljeno, nakon što sam pregledao sve podatke.",
+      usageTip:
+        "C1 kolokacija koja daje težinu i autoritet argumentu.",
+      example: "Ha preso questa decisione a ragion veduta.",
+    },
+  ],
 };
 
 /**

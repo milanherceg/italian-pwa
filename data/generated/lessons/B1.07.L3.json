@@ -1,0 +1,602 @@
+{
+  "meta": {
+    "lessonId": "B1.07.L3",
+    "moduleId": "B1.07",
+    "cefrLevel": "B1",
+    "orderIndex": 3,
+    "title": "Vježba: Integrirana primjena kongiuntiva i izraza sumnje",
+    "objective": "Ovladati pravilnom uporabom congiuntivo passato i prezentnog kongiuntiva nakon izraza sumnje i emocija te primijeniti pravilo istog subjekta s infinitivom.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "congiuntivo_passato",
+      "subjunctive_triggers",
+      "same_subject_infinitive"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Sveobuhvatna upotreba kongiuntiva i pravilo istog subjekta",
+    "conciseRule": "Kada glavni glagol izražava sumnju, strah ili emociju, a u zavisnoj rečenici imamo drugog subjekta, obavezno koristimo congiuntivo presente ili passato. Ako je subjekt u glavnoj i zavisnoj rečenici isti, umjesto kongiuntiva koristimo prijedlog 'di' i infinitiv. Congiuntivo passato tvori se s pomoćnim glagolom u congiuntivom (abbia/sia) i participom prošlim.",
+    "quickHook": "U čemu je fora? Talijanski voli slagati glagolsku napetost: ako sumnjate u prošlost, trebate prošli kongiuntiv (abbia fatto), a ako se radnja događa sada, ide prezentni kongiuntiv (faccia).",
+    "patternFormula": "Glavni glagol (sumnja/emocija) + che + subjekt 2 + Congiuntivo (Presente ili Passato) ILI Glagol (isti subjekt) + di + Infinitiv",
+    "patternTable": [
+      {
+        "cue": "Sumnjam da je on jučer došao (drugi subjekt)",
+        "form": "Dubito che lui sia arrivato ieri",
+        "example": "Dubito che sia venuto."
+      },
+      {
+        "cue": "Nadam se da ću sutra doći (isti subjekt)",
+        "form": "Spero di arrivare domani",
+        "example": "Spero di partire."
+      },
+      {
+        "cue": "Bojim se da su zaboravili (prošlost)",
+        "form": "Ho paura che abbiano dimenticato",
+        "example": "Temo che abbiano perso tutto."
+      },
+      {
+        "cue": "Drago mi je da si uspio (prošlost)",
+        "form": "Sono felice che tu sia riuscito",
+        "example": "Mi dispiace che tu sia arrivato tardi."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje želje i sumnje s različitim subjektima",
+        "croatianLogic": "Hrvatski koristi veznik 'da' i prezent ili perfekt (npr. Sumnjam da su došli).",
+        "italianLogic": "Talijanski zahtijeva strogo slaganje vremena i kongiuntiv (Dubito che siano venuti).",
+        "takeaway": "Nakon glagola sumnje i emocija u talijanskom automatski prebacite na kongiuntiv ako nisu isti subjekti."
+      },
+      {
+        "aspect": "Isti subjekt u rečenici",
+        "croatianLogic": "Hrvatski često dopušta 'da' + prezent (Nadam se da ću doći) ili infinitiv.",
+        "italianLogic": "Talijanski isključuje kongiuntiv i 'che' ako je subjekt isti; obavezno ide 'di' + infinitiv.",
+        "takeaway": "Nema 'che' ako je ista osoba u glavnoj i zavisnoj rečenici – koristite 'di' + infinitiv."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje indikativa (presente/passato prossimo) iza glagola sumnje i emocija umjesto kongiuntiva.",
+      "Ubacivanje veznika 'che' i kongiuntiva čak i kada je subjekt u rečenici potpuno isti.",
+      "Pogrešan odabir pomoćnog glagola (avere vs. essere) u tvorbi congiuntivo passato."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Spero che vengo domani.",
+        "right": "Spero di venire domani.",
+        "explanation": "Kada je subjekt isti u oba dijela rečenice, zabranjeno je koristiti 'che' i kongiuntiv; koristi se 'di' + infinitiv."
+      },
+      {
+        "wrong": "Penso che lui è arrivato ieri.",
+        "right": "Penso che lui sia arrivato ieri.",
+        "explanation": "Nakon glagola mišljenja i sumnjičenja u potvrdnom obliku obavezan je kongiuntiv za prošle radnje (sia arrivato)."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Dubito che Marco abbia capito la situazione.",
+        "english": "Sumnjam da je Marko shvatio situaciju.",
+        "highlight": "abbia capito"
+      },
+      {
+        "italian": "Siamo felici di aver risolto il problema.",
+        "english": "Sretni smo što smo riješili problem.",
+        "highlight": "di aver risolto"
+      },
+      {
+        "italian": "Temo che voi abbiate fatto un errore grave.",
+        "english": "Bojim se da ste napravili ozbiljnu pogrešku.",
+        "highlight": "abbiate fatto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "dubitare",
+      "italian": "dubitare",
+      "english": "sumnjati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Zahtijeva kongiuntiv u zavisnoj rečenici i prijedlog 'di' ispred dopune.",
+      "exampleItalian": "Dubito che tu dica la verità.",
+      "exampleEnglish": "Sumnjam da govoriš istinu."
+    },
+    {
+      "lemma": "temere",
+      "italian": "temere",
+      "english": "bojati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražava strah, sinonim za 'aver paura'.",
+      "exampleItalian": "Temo che il treno sia in ritardo.",
+      "exampleEnglish": "Bojim se da vlak kasni."
+    },
+    {
+      "lemma": "sperare",
+      "italian": "sperare",
+      "english": "nadati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "S istim subjektom ide uz 'di' + infinitiv, s različitim uz 'che' + kongiuntiv.",
+      "exampleItalian": "Spero di finire entro stasera.",
+      "exampleEnglish": "Nadam se da ću završiti do večeras."
+    },
+    {
+      "lemma": "dispiacere",
+      "italian": "dispiacere",
+      "english": "biti žao",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u bezličnom obliku 'mi dispiace che'.",
+      "exampleItalian": "Mi dispiace che tu non sia venuto.",
+      "exampleEnglish": "Žao mi je što nisi došao."
+    },
+    {
+      "lemma": "immaginare",
+      "italian": "immaginare",
+      "english": "zamišljati, misliti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Potiče nesigurnost i pretpostavke.",
+      "exampleItalian": "Immagino che tu sia stanco.",
+      "exampleEnglish": "Zamišljam da si umoran."
+    },
+    {
+      "lemma": "supporre",
+      "italian": "supporre",
+      "english": "pretpostavljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol, prati ga kongiuntiv.",
+      "exampleItalian": " Suppongo che abbiano già firmato il contratto.",
+      "exampleEnglish": "Pretpostavljam da su već potpisali ugovor."
+    },
+    {
+      "lemma": "negare",
+      "italian": "negare",
+      "english": "poricati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražavanje negacije koja otvara prostor za kongiuntiv.",
+      "exampleItalian": "Lui nega che io abbia preso quel documento.",
+      "exampleEnglish": "On poriče da sam ja uzeo taj dokument."
+    },
+    {
+      "lemma": "credere",
+      "italian": "credere",
+      "english": "vjerovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Označava osobno mišljenje i sumnju.",
+      "exampleItalian": "Credo che Anna abbia ragione.",
+      "exampleEnglish": "Vjerujem da je Anna u pravu."
+    },
+    {
+      "lemma": "delusione",
+      "italian": "la delusione",
+      "english": "razočaranje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Česta emocionalna reakcija u kontekstu očekivanja.",
+      "exampleItalian": "La sua reazione è stata una grande delusione.",
+      "exampleEnglish": "Njegova reakcija bila je veliko razočaranje."
+    },
+    {
+      "lemma": "sollievo",
+      "italian": "il sollievo",
+      "english": "olakšanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Opisuje osjećaj nakon prestanka napetosti.",
+      "exampleItalian": "Che sollievo sapere che state bene!",
+      "exampleEnglish": "Kakvo olakšanje znati da ste dobro!"
+    },
+    {
+      "lemma": "incertezza",
+      "italian": "l'incertezza",
+      "english": "nesigurnost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Stanje duha koje aktivira sumnju.",
+      "exampleItalian": "Viviamo in un periodo di grande incertezza.",
+      "exampleEnglish": "Živimo u razdoblju velike nesigurnosti."
+    },
+    {
+      "lemma": "stupore",
+      "italian": "lo stupore",
+      "english": "zaprepaštenje, čuđenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Emocija iznenađenja i nevjerice.",
+      "exampleItalian": "La notizia ha causato molto stupore tra i colleghi.",
+      "exampleEnglish": "Vijest je izazvala veliko čuđenje među kolegama."
+    },
+    {
+      "lemma": "probabilmente",
+      "italian": "probabilmente",
+      "english": "vjerojatno",
+      "partOfSpeech": "prilog",
+      "usageNote": "Ublažava tvrdnju i nagovještava mogućnost.",
+      "exampleItalian": "Probabilmente faremo tardi stasera.",
+      "exampleEnglish": "Vjerojatno ćemo zakasniti večeras."
+    },
+    {
+      "lemma": "forse",
+      "italian": "forse",
+      "english": "možda",
+      "partOfSpeech": "prilog",
+      "usageNote": "Izražava sumnju i mogućnost.",
+      "exampleItalian": "Forse non hanno capito la gravità della situazione.",
+      "exampleEnglish": "Možda nisu shvatili ozbiljnost situacije."
+    },
+    {
+      "lemma": "figurati",
+      "italian": "figurati",
+      "english": "ma nemoj; nema na čemu",
+      "partOfSpeech": "izraz",
+      "usageNote": "Neformalni uzvik za razrješavanje sumnje ili zahvale.",
+      "exampleItalian": "Figurati, non c'è nessun problema tra di noi.",
+      "exampleEnglish": "Ma nemoj, nema nikakvog problema među nama."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Sara razgovaraju u uredu nakon napetog sastanka i raspravljaju o neočekivanim odlukama uprave.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Sara",
+        "italian": "Marco, hai saputo le ultime novità sulla ristrutturazione dell'azienda?",
+        "english": "Marko, jesi li čuo najnovije vijesti o restrukturiranju tvrtke?",
+        "note": "Uvodno pitanje s glagolom u passato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "novità",
+            "lemma": "novità",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "novosti",
+            "grammarNote": "Nepromjenjiva imenica ženskog roda u množini."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Sì, ho letto l'email, ma dubito che la situazione sia così grave come dicono.",
+        "english": "Da, pročitao sam e-mail, ali sumnjam da je situacija tako ozbiljna kao što pričaju.",
+        "note": "Uporaba glagola dubitare s kongiuntivom.",
+        "keyTokens": [
+          {
+            "surface": "dubito",
+            "lemma": "dubitare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "sumnjam",
+            "grammarNote": "1. lice jednine prezenta, traži congiuntivo."
+          },
+          {
+            "surface": "sia",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (congiuntivo presente)",
+            "contextualMeaning": "bude",
+            "grammarNote": "Konjunktiv prezenta pomoćnog glagola essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Io invece temo che abbiano già preso una decisione definitiva senza interpellarci.",
+        "english": "Ja se naprotiv bojim da su već donijeli konačnu odluku a da nas nisu konzultirali.",
+        "note": "Izražavanje straha kroz congiuntivo passato.",
+        "keyTokens": [
+          {
+            "surface": "temo",
+            "lemma": "temere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "bojim se",
+            "grammarNote": "Glagol straha koji otvara zavisnu rečenicu s kongiuntivom."
+          },
+          {
+            "surface": "abbiano",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (congiuntivo)",
+            "contextualMeaning": "su",
+            "grammarNote": "Pomoćni glagol u congiuntivo passato za množinu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Mi sembra impossibile che i direttori facciano una mossa così rischiosa.",
+        "english": "Čini mi se nemogućim da direktori naprave ovako rizičan potez.",
+        "note": "Bezlična konstrukcija s kongiuntivom.",
+        "keyTokens": [
+          {
+            "surface": "facciano",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (congiuntivo)",
+            "contextualMeaning": "naprave",
+            "grammarNote": "Nepravilan oblik konjunktiva prezenta za 3. lice množine."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Spero di sbagliarmi, ma troppe persone parlano di questa incertezza economica.",
+        "english": "Nadam se da se varam, ali previše ljudi govori o ovoj ekonomskoj nesigurnosti.",
+        "note": "Primjena pravila istog subjekta s di + infinitiv.",
+        "keyTokens": [
+          {
+            "surface": "di sbagliarmi",
+            "lemma": "sbagliarsi",
+            "partOfSpeech": "povratni glagol (infinitiv)",
+            "contextualMeaning": "da se varam",
+            "grammarNote": "Isti subjekt u rečenici zahtijeva prijedlog 'di' i infinitiv."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Se è vero, provo un grande stupore perché nessuno ci aveva avvisati prima.",
+        "english": "Ako je istina, osjećam veliko zaprepaštenje jer nas nitko nije prije upozorio.",
+        "note": "Kombinacija indikativa i izraza emocije.",
+        "keyTokens": [
+          {
+            "surface": "stupore",
+            "lemma": "lo stupore",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "zaprepaštenje",
+            "grammarNote": "Imenica koja opisuje snažan emocionalni šok."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Sono felice che almeno tu mantenga la calma in un momento simile.",
+        "english": "Sretna sam što barem ti zadržavaš smirenost u ovakvom trenutku.",
+        "note": "Izražavanje sreće i zadovoljstva uz kongiuntiv.",
+        "keyTokens": [
+          {
+            "surface": "mantenga",
+            "lemma": "mantenere",
+            "partOfSpeech": "glagol (congiuntivo)",
+            "contextualMeaning": "zadržavaš",
+            "grammarNote": "Prezentni konjunktiv glagola mantenere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Figurati, non serve a nulla preoccuparsi prima di avere prove concrete.",
+        "english": "Ma nemoj, ničemu ne služi brinuti se prije nego što imamo čvrste dokaze.",
+        "note": "Upotreba izraza figurati i povratnog glagola.",
+        "keyTokens": [
+          {
+            "surface": "Figurati",
+            "lemma": "figurati",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "ma nemoj",
+            "grammarNote": "Neformalna fraza za umirivanje sugovornika."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Dubito che tu ___ capito la vera gravità del problema.",
+      "answer": "abbia",
+      "distractors": [
+        "hai",
+        "sia",
+        "abbiate"
+      ],
+      "englishTranslation": "Sumnjam da si shvatio pravu ozbiljnost problema.",
+      "grammarTag": "congiuntivo_passato",
+      "explanationEnglish": "Nakon glagola dubitare za prošlu radnju koristimo congiuntivo passato (abbia capito).",
+      "whyExplanation": "Subjekt je 'tu', pa pomoćni glagol 'avere' u 1. i 2. licu jednine glasi 'abbia'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Spero ___ arrivare puntuale alla riunione di stamattina.",
+      "answer": "di",
+      "distractors": [
+        "che",
+        "a",
+        "per"
+      ],
+      "englishTranslation": "Nadam se da ću stići točno na današnji jutarnji sastanak.",
+      "grammarTag": "same_subject_infinitive",
+      "explanationEnglish": "Kada je subjekt u glavnoj i zavisnoj rečenici isti, koristimo prijedlog 'di' i infinitiv.",
+      "whyExplanation": "Nema promjene subjekta (ja se nadam, ja dolazim), stoga se ne koristi 'che' ni kongiuntiv."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Temo che i nostri concorrenti ___ già firmato l'accordo.",
+      "answer": "abbiano",
+      "distractors": [
+        "hanno",
+        "abbiamo",
+        "siano"
+      ],
+      "englishTranslation": "Bojim se da su naši konkurenti već potpisali ugovor.",
+      "grammarTag": "congiuntivo_passato",
+      "explanationEnglish": "Glagol temere otvara kongiuntiv za izražavanje straha, a za prošlost ide congiuntivo passato.",
+      "whyExplanation": "Subjekt u zavisnoj rečenici je 'i concorrenti' (množina), stoga glagol avere glasi 'abbiano'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Sono molto felice che voi ___ risolto questo malinteso.",
+      "answer": "abbiate",
+      "distractors": [
+        "avete",
+        "abbiano",
+        "siate"
+      ],
+      "englishTranslation": "Jako sam sretan što ste vi riješili ovaj nesporazum.",
+      "grammarTag": "congiuntivo_passato",
+      "explanationEnglish": "Emocije poput sreće (sono felice) traže kongiuntiv s drugim subjektom.",
+      "whyExplanation": "Za zamjenicu 'voi' u congiuntivo passato pomoćni glagol glasi 'abbiate'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Immagino che Luca non ___ ancora arrivato in ufficio.",
+      "answer": "sia",
+      "distractors": [
+        "è",
+        "abbia",
+        "rimanga"
+      ],
+      "englishTranslation": "Zamišljam da Luka još nije stigao u ured.",
+      "grammarTag": "congiuntivo_passato",
+      "explanationEnglish": "Glagol 'arrivare' kao glagol kretanja koristi pomoćni glagol 'essere' u congiuntivo passato.",
+      "whyExplanation": "Za treće lice jednine (Luca) pomoćni glagol essere u konjunktivu glasi 'sia'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "fare",
+      "tense": "congiuntivo presente",
+      "person": "loro",
+      "contextSentenceWithBlank": "Dubito che loro ___ tutto il lavoro in così poco tempo.",
+      "conjugatedAnswer": "facciano",
+      "distractors": [
+        "fanno",
+        "facevano",
+        "fecero"
+      ],
+      "englishTranslation": "Sumnjam da će oni napraviti sav posao u tako malo vremena.",
+      "explanationEnglish": "Nepravilan glagol fare u prez. konjunktiva za 3. lice množine glasi facciano.",
+      "whyExplanation": "Oblik se izvodi iz osnove prezenta 'fac-', na koju se dodaje nastavak '-ciano'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "venire",
+      "tense": "congiuntivo passato",
+      "person": "tu",
+      "contextSentenceWithBlank": "Mi dispiace molto che tu non ___ alla festa ieri sera.",
+      "conjugatedAnswer": "sia venuto",
+      "distractors": [
+        "hai venuto",
+        "sia venuta",
+        "sei venuto"
+      ],
+      "englishTranslation": "Jako mi je žao što jučer navečer nisi došao na zabavu.",
+      "explanationEnglish": "Glagol venire zahtijeva pomoćni glagol essere i slaganje roda u congiuntivo passato.",
+      "whyExplanation": "Za muški rod u jediničnom obliku koristi se 'sia venuto'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "sapere",
+      "tense": "congiuntivo presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Temo che noi non ___ la verità su questa faccenda.",
+      "conjugatedAnswer": "sappiamo",
+      "distractors": [
+        "sappiate",
+        "sapete",
+        "sappiano"
+      ],
+      "englishTranslation": "Bojim se da mi ne znamo istinu o ovoj stvari.",
+      "explanationEnglish": "Glagol sapere u 1. licu množine prez. konjunktiva glasi sappiamo.",
+      "whyExplanation": "Nepravilna osnova 'sapp-' zadržava se kroz cijeli prezent konjunktiva."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "essere",
+      "tense": "congiuntivo passato",
+      "person": "io",
+      "contextSentenceWithBlank": "Spero che io ___ abbastanza chiaro durante la riunione.",
+      "conjugatedAnswer": "sia stato",
+      "distractors": [
+        "sono stato",
+        "abbia stato",
+        "fossi stato"
+      ],
+      "englishTranslation": "Nadam se da sam bio dovoljno jasan tijekom sastanka.",
+      "explanationEnglish": "Pomoćni glagol essere u congiuntivo passato za 1. lice jednine glasi 'sia stato'.",
+      "whyExplanation": "Konstrukcija se sastoji od prez. konjunktiva glagola essere (sia) i participa (stato)."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Sumnjam da su oni zaboravili naš dogovor.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dubito che loro abbiano dimenticato il nostro accordo.",
+      "acceptableVariants": [
+        "Dubito che abbiano dimenticato il nostro accordo."
+      ],
+      "keyGrammarPoint": "Dubitare + che + congiuntivo passato (abbiano dimenticato)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Nadam se da ću stići na vrijeme.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Spero di arrivare in orario.",
+      "acceptableVariants": [
+        "Spero di arrivare puntuale."
+      ],
+      "keyGrammarPoint": "Isti subjekt u rečenici: spero + di + infinitiv."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Bojim se da je zakasnio.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Temo che sia arrivato in ritardo.",
+      "acceptableVariants": [
+        "Ho paura che sia arrivato in ritardo."
+      ],
+      "keyGrammarPoint": "Temere + che + congiuntivo passato s pomoćnim glagolom essere."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Žao mi je što ste morali čekati.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi dispiace che voi abbiate dovuto aspettare.",
+      "acceptableVariants": [
+        "Mi dispiace che abbiate dovuto aspettare."
+      ],
+      "keyGrammarPoint": "Mi dispiace che + congiuntivo passato (abbiate dovuto)."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "Dubito che",
+      "croatian": "Sumnjam da"
+    },
+    {
+      "italian": "Temo che",
+      "croatian": "Bojim se da"
+    },
+    {
+      "italian": "Spero di",
+      "croatian": "Nadam se (da ću)"
+    },
+    {
+      "italian": "Mi dispiace che",
+      "croatian": "Žao mi je što"
+    },
+    {
+      "italian": "Il sollievo",
+      "croatian": "Olakšanje"
+    },
+    {
+      "italian": "La delusione",
+      "croatian": "Razočaranje"
+    },
+    {
+      "italian": "Lo stupore",
+      "croatian": "Zaprepaštenje"
+    },
+    {
+      "italian": "Figurati",
+      "croatian": "Ma nemoj / Nema na čemu"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazi sumnju da je kolega jučer završio izvještaj.",
+      "targetItalian": "Dubito che il collega abbia finito il rapporto ieri.",
+      "acceptableVariants": [
+        "Penso che il collega non abbia finito il rapporto ieri."
+      ],
+      "whyExplanation": "Iskoristite glagol dubitare i congiuntivo passato za radnju u prošlosti."
+    },
+    {
+      "cueCroatian": "Reci da se nadaš brzom rješenju problema.",
+      "targetItalian": "Spero di trovare una soluzione rapida al problema.",
+      "acceptableVariants": [
+        "Spero di risolvere presto questo problema."
+      ],
+      "whyExplanation": "Budući da je subjekt isti, koristite strukturu 'spero di' + infinitiv."
+    }
+  ]
+}

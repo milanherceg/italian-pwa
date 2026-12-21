@@ -1,0 +1,592 @@
+{
+  "meta": {
+    "lessonId": "B1.05.L1",
+    "moduleId": "B1.05",
+    "cefrLevel": "B1",
+    "orderIndex": 1,
+    "title": "Gramatika: Moćne čestice ci i ne te razlika između volerci i metterci",
+    "objective": "Savladati upotrebu zamjenica ci i ne u svakodnevnim B1 situacijama, izraziti trajanje i količinu te razlikovati izraze volerci i metterci.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "pronoun_ci",
+      "pronoun_ne",
+      "volerci_vs_metterci",
+      "andarsene"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Sve tajne talijanskih zamjenica CI i NE",
+    "conciseRule": "Čestica ci obično zamjenjuje prijedložne izraze s a, in, su te odgovara na pitanje gdje?, dok ne zamjenjuje izraze s di te označava količinu ili dio nečega. One su neizostavan dio tečnog talijanskog izraza na razini B1.",
+    "quickHook": "U čemu je fora? Dok hrvatski često ponavlja cijelu imenicu ili koristi genitiv, Talijani obožavaju kratke čestice ci i ne koje se umeću ispred glagola da skrate rečenicu!",
+    "patternFormula": "[Pronominalna čestica CI / NE] + [Gl. oblik / Pomoćni glagol + Particip]",
+    "patternTable": [
+      {
+        "cue": "Mjesto (ci = tamo / na to)",
+        "form": "ci + andare / vado",
+        "example": "Ci vado domani. (Idem tamo sutra.)"
+      },
+      {
+        "cue": "Razmišljanje (pensarci)",
+        "form": "ce + lo / la / ne + pensare",
+        "example": "Ci penso io. (Ja ću o tome razmisliti.)"
+      },
+      {
+        "cue": "Količina (ne = od toga / komada)",
+        "form": "ne + avere / volere",
+        "example": "Ne ho due. (Imam ih dvoje.)"
+      },
+      {
+        "cue": "Trajanje (volerci)",
+        "form": "ci vuole / ci vogliono",
+        "example": "Ci vuole un'ora. (Potreban je jedan sat.)"
+      },
+      {
+        "cue": "Ulaganje truda (metterci)",
+        "form": "ci metto / ci metti",
+        "example": "Ci metto dieci minuti. (Treba mi deset minuta truda.)"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje mjesta i kretanja",
+        "croatianLogic": "Hrvatski koristi priloge (tamo, ondje) ili ponavlja prijedlog i imenicu.",
+        "italianLogic": "Talijanski koristi nenaglašenu česticu ci ispred glagola kretanja.",
+        "takeaway": "Umjesto ponavljanja mjesta, ubacite ci ispred glagola."
+      },
+      {
+        "aspect": "Partitivno značenje i količina",
+        "croatianLogic": "Hrvatski često ispušta zamjenicu ili koristi genitiv bez posebnog sufiksa.",
+        "italianLogic": "Talijanski obavezno koristi česticu ne kada govorimo o količini dijela cjeline.",
+        "takeaway": "Kada pitate 'koliko?', odgovor s količinom mora sadržavati ne."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje čestica ci i ne u svakodnevnom govoru.",
+      "Zaboravljanje modifikacije u ce kada slijedi direktna zamjenica (lo, la, li, le)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Vado a Roma e ci vado domani.",
+        "right": "Vado a Roma e ci vado domani.",
+        "explanation": "Iako je gramatički točno, prirodnije je reći samo 'Ci vado domani' bez ponovnog spominjanja grada."
+      },
+      {
+        "wrong": "Ho tre libri, ne ho.",
+        "right": "Ne ho tre.",
+        "explanation": "Čestica ne mora stajati neposredno ispred glagola, a brojka ide na kraj."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Ci vado spesso nel fine settimana.",
+        "english": "Idem tamo često preko vikenda.",
+        "highlight": "Ci vado"
+      },
+      {
+        "italian": "Quante mele vuoi? Ne voglio quattro.",
+        "english": "Koliko jabuka želiš? Želim četiri (komada).",
+        "highlight": "Ne voglio"
+      },
+      {
+        "italian": "Per finire questo lavoro ci vuole pazienza.",
+        "english": "Za završetak ovog posla potrebno je strpljenje.",
+        "highlight": "ci vuole"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "volerci",
+      "italian": "ci volere",
+      "english": "biti potrebno (vremena ili resursa)",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Koristi se bezlično u 3. licu jednine ili množine.",
+      "exampleItalian": "Ci vuole un'ora per arrivare.",
+      "exampleEnglish": "Potreban je jedan sat da se stigne."
+    },
+    {
+      "lemma": "metterci",
+      "italian": "ci meterci",
+      "english": "potrošiti vremena / uložiti trud",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Naglašava subjekt koji ulaže napor ili vrijeme.",
+      "exampleItalian": "Ci metto sempre dieci minuti.",
+      "exampleEnglish": "Uvijek mi treba deset minuta."
+    },
+    {
+      "lemma": "andarsene",
+      "italian": "andarsene",
+      "english": "otići, pobjeći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Kombinira se s refleksivnim zamjenicama i česticom ne.",
+      "exampleItalian": "È tardi, devo andarsene.",
+      "exampleEnglish": "Kasno je, moram otići."
+    },
+    {
+      "lemma": "pensarci",
+      "italian": "pensarci",
+      "english": "misliti o tome, pobrinuti se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražava preuzimanje inicijative.",
+      "exampleItalian": "Non preoccuparti, ci penso io.",
+      "exampleEnglish": "Ne brini, ja ću se pobrinuti za to."
+    },
+    {
+      "lemma": "crederci",
+      "italian": "crederci",
+      "english": "vjerovati u to",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u frazi 'non ci posso credere'.",
+      "exampleItalian": "È incredibile, non ci credo!",
+      "exampleEnglish": "Nevjerojatno je, ne mogu vjerovati u to!"
+    },
+    {
+      "lemma": "bastare",
+      "italian": "aversene abbastanza",
+      "english": "biti nečega preko glave, imati dosta",
+      "partOfSpeech": "izraz",
+      "usageNote": "Izražava zasićenost nečim.",
+      "exampleItalian": "Ne ho abbastanza di questo rumore!",
+      "exampleEnglish": "Dosta mi je ove buke!"
+    },
+    {
+      "lemma": "quantità",
+      "italian": "la quantità",
+      "english": "količina",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često praćeno česticom ne u rečenici.",
+      "exampleItalian": "La quantità di zucchero è eccessiva.",
+      "exampleEnglish": "Količina šećera je prevelika."
+    },
+    {
+      "lemma": "biglietto",
+      "italian": "il biglietto",
+      "english": "karta, ulaznica",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Osnovna putna riječ.",
+      "exampleItalian": "Ne compro due biglietti.",
+      "exampleEnglish": "Kupujem dvije karte od toga."
+    },
+    {
+      "lemma": "durata",
+      "italian": "la durata",
+      "english": "trajanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Vezano uz glagol volerci.",
+      "exampleItalian": "La durata del viaggio è lunga.",
+      "exampleEnglish": "Trajanje putovanja je dugo."
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "kašnjenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u kombinaciji s esserci.",
+      "exampleItalian": "C'è un grave ritardo sul binario.",
+      "exampleEnglish": "Postoji veliko kašnjenje na peronu."
+    },
+    {
+      "lemma": "strada",
+      "italian": "la strada",
+      "english": "put, cesta",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se kod opisivanja dolaska negdje.",
+      "exampleItalian": "Ci vuole molto tempo per questa strada.",
+      "exampleEnglish": "Potrebno je puno vremena ovim putem."
+    },
+    {
+      "lemma": "dubbio",
+      "italian": "il dubbio",
+      "english": "sumnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Vezano uz glagol crederci.",
+      "exampleItalian": "Non ho nessun dubbio su di lui.",
+      "exampleEnglish": "Nemam nikakve sumnje u njega."
+    },
+    {
+      "lemma": "problema",
+      "italian": "il problema",
+      "english": "problem",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Muški rod bez obzira na završetak na -a.",
+      "exampleItalian": "Ci penso io al problema.",
+      "exampleEnglish": "Ja ću se pobrinuti za problem."
+    },
+    {
+      "lemma": "soluzione",
+      "italian": "la soluzione",
+      "english": "rješenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Krajnji ishod razmišljanja.",
+      "exampleItalian": "Non troviamo una soluzione rapida.",
+      "exampleEnglish": "Ne nalazimo brzo rješenje."
+    },
+    {
+      "lemma": "tempo",
+      "italian": "il tempo",
+      "english": "vrijeme",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Ključno za volerci i metterci.",
+      "exampleItalian": "Ci metto troppo tempo.",
+      "exampleEnglish": "Treba mi previše vremena."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Laura razgovaraju na željezničkom kolodvoru u Milanu o kašnjenju vlakova i planiranju puta za Rim.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Laura",
+        "italian": "Ciao Marko! Sai quanto ci vuole per arrivare a Roma con questo treno regionale?",
+        "english": "Bok Marko! Znaš li koliko je vremena potrebno da se stigne do Rima s ovim regionalnim vlakom?",
+        "note": "Upotreba bezličnog glagola ci volere za trajanje.",
+        "keyTokens": [
+          {
+            "surface": "ci vuole",
+            "lemma": "volerci",
+            "partOfSpeech": "glagol (3. l. jd.)",
+            "contextualMeaning": "potrebno je",
+            "grammarNote": "Bezlični oblik za iskazivanje potrebnog vremena."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Eh, cara mia, ce ne vogliono almeno quattro ore se tutto va bene.",
+        "english": "E moja draga, potrebna su puna četiri sata ako sve prođe dobro.",
+        "note": "Kombinacija čestica ce i ne naglašava veliku količinu ili broj.",
+        "keyTokens": [
+          {
+            "surface": "ce ne vogliono",
+            "lemma": "volerci",
+            "partOfSpeech": "glagol (3. l. mn.)",
+            "contextualMeaning": "potrebno ih je",
+            "grammarNote": "Kombinacija ci + ne pretvara se u ce ne."
+          }
+        ]
+      },
+      {
+        "speaker": "Laura",
+        "italian": "Quattro ore? Non ci posso credere! Io ci metto sempre molto meno quando guido la macchina.",
+        "english": "Četiri sata? Ne mogu vjerovati u to! Ja uvijek potrošim puno manje vremena kada vozim auto.",
+        "note": "Izraz crederci s česticom ci i metterci za osobni napor.",
+        "keyTokens": [
+          {
+            "surface": "ci posso credere",
+            "lemma": "crederci",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "vjerovati u to",
+            "grammarNote": "Ci zamjenjuje iskazanu tvrdnju."
+          },
+          {
+            "surface": "ci metto",
+            "lemma": "metterci",
+            "partOfSpeech": "glagol (1. l. jd.)",
+            "contextualMeaning": "potrošim vremena",
+            "grammarNote": "Naglašava subjektivno utrošeno vrijeme."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Sì, ma sulla strada statale adesso c'è traffico. Ne abbiamo abbastanza di code e ritardi, no?",
+        "english": "Da, ali na državnoj cesti je sada gužva. Imamo preko glave kolona i kašnjenja, zar ne?",
+        "note": "Upotreba izraza aversene abbastanza za zasićenost.",
+        "keyTokens": [
+          {
+            "surface": "Ne abbiamo abbastanza",
+            "lemma": "aversene abbastanza",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "imamo dosta / preko glave",
+            "grammarNote": "Čestica ne označava dio ili količinu zasićenosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Laura",
+        "italian": "Hai ragione. Vabbè, compriamo questi biglietti e andarsene prima possibile.",
+        "english": "U pravu si. Dobro, hajdemo kupiti ove karte i otići što je prije moguće.",
+        "note": "Korištenje glagola andarsene.",
+        "keyTokens": [
+          {
+            "surface": "andarsene",
+            "lemma": "andarsene",
+            "partOfSpeech": "povratni glagol",
+            "contextualMeaning": "otići",
+            "grammarNote": "Sadrži refleksivnu zamjenicu i česticu ne."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Aspetta, quanti biglietti compri? Te ne servono due o tre?",
+        "english": "Čekaj, koliko karata kupuješ? Trebaju ti dvije ili tri?",
+        "note": "Upotreba čestice ne uz broj.",
+        "keyTokens": [
+          {
+            "surface": "Te ne servono",
+            "lemma": "servire",
+            "partOfSpeech": "glagol + čestica",
+            "contextualMeaning": "potrebne su ti od toga",
+            "grammarNote": "Te se spaja s ne u te ne."
+          }
+        ]
+      },
+      {
+        "speaker": "Laura",
+        "italian": "Ne compro due, uno per me e uno per mia sorella che ci viene spesso a trovare.",
+        "english": "Kupujem dvije, jednu za mene i jednu za moju sestru koja nam često dolazi u posjet.",
+        "note": "Čestica ne ispred glagola comprare za količinu.",
+        "keyTokens": [
+          {
+            "surface": "Ne compro",
+            "lemma": "comperare",
+            "partOfSpeech": "glagol (1. l. jd.)",
+            "contextualMeaning": "kupujem ih",
+            "grammarNote": "Ne zamjenjuje imenicu u množini."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Perfetto, allora ci penso io a fare i biglietti mentre tu controlli il binario.",
+        "english": "Savršeno, onda ću se ja pobrinuti za karte dok ti provjeravaš peron.",
+        "note": "Izraz pensarci za preuzimanje obaveze.",
+        "keyTokens": [
+          {
+            "surface": "ci penso io",
+            "lemma": "pensarci",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "ja ću to riješiti",
+            "grammarNote": "Ci naglašava mentalnu ili operativnu brigu o zadatku."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Quante mele vuoi? ___ voglio quattro.",
+      "answer": "Ne",
+      "distractors": [
+        "Ci",
+        "Lo",
+        "Gli"
+      ],
+      "englishTranslation": "Koliko jabuka želiš? Želim četiri komada.",
+      "grammarTag": "pronoun_ne",
+      "explanationEnglish": "Kada odgovaramo na pitanje s količinom, obavezno koristimo partitivnu česticu ne.",
+      "whyExplanation": "Čestica ne zamjenjuje spomenutu imenicu u množini i količinu."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Vai a Firenze domani? Sì, ___ vado con il treno.",
+      "answer": "ci",
+      "distractors": [
+        "ne",
+        "li",
+        "le"
+      ],
+      "englishTranslation": "Ideš li u Firencu sutra? Da, idem tamo vlakom.",
+      "grammarTag": "pronoun_ci",
+      "explanationEnglish": "Čestica ci zamjenjuje već spomenutu lokaciju ili prijedložni izraz.",
+      "whyExplanation": "Glagol andare zahtijeva prijedlog a, koji se u rečenici zamjenjuje sa ci."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Per fare questa torta ___ molto tempo e pazienza.",
+      "answer": "ci vuole",
+      "distractors": [
+        "ci metto",
+        "ne vuole",
+        "vi vuole"
+      ],
+      "englishTranslation": "Za izradu ove torte potrebno je puno vremena i strpljenja.",
+      "grammarTag": "volerci_vs_metterci",
+      "explanationEnglish": "Kada govorimo o općoj potrebi resursa za neki zadatak, koristimo bezlični oblik glagola volerci.",
+      "whyExplanation": "Subjekt je sama radnja ili rezultat, stoga glagol ide u bezlični oblik."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ho troppi problemi al lavoro, non ___ ho più abbastanza.",
+      "answer": "ne",
+      "distractors": [
+        "ci",
+        "lo",
+        "gli"
+      ],
+      "englishTranslation": "Imam previše problema na poslu, nemam ih više preko glave.",
+      "grammarTag": "pronoun_ne",
+      "explanationEnglish": "Izraz aversene abbastanza zahtijeva česticu ne koja označava zasićenost.",
+      "whyExplanation": "Ne označava količinu stanja kojeg je previše."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "È tardi, ragazzi, è ora di ___.",
+      "answer": "andarsene",
+      "distractors": [
+        "andare",
+        "andarselo",
+        "venirne"
+      ],
+      "englishTranslation": "Kasno je, dečki, vrijeme je da se krene / ode.",
+      "grammarTag": "andarsene",
+      "explanationEnglish": "Refleksivni glagol kretanja s česticom ne znači otići s nekog mjesta.",
+      "whyExplanation": "Infinitiv glagola andarsene spaja se s refleksivnim i partitivnim elementom."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volerci",
+      "tense": "presente indicativo",
+      "person": "3. l. mn.",
+      "contextSentenceWithBlank": "Per finire il progetto ___ tre giorni interi.",
+      "conjugatedAnswer": "ci vogliono",
+      "distractors": [
+        "ci vuole",
+        "ne vogliono",
+        "ci mettono"
+      ],
+      "englishTranslation": "Za dovršetak projekta potrebna su tri cijela dana.",
+      "explanationEnglish": "Budući da je imenica u množini (tre giorni), glagol volerci ide u množinu.",
+      "whyExplanation": "Slaže se s objektom u rečenici koji je u množini."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "metterci",
+      "tense": "presente indicativo",
+      "person": "1. l. jd.",
+      "contextSentenceWithBlank": "Io ___ sempre venti minuti per arrivare in ufficio.",
+      "conjugatedAnswer": "ci metto",
+      "distractors": [
+        "ci vuole",
+        "ci metti",
+        "ne metto"
+      ],
+      "englishTranslation": "Meni uvijek treba dvadeset minuta da stignem u ured.",
+      "explanationEnglish": "Glagol metterci se konjugira prema subjektu (io -> ci metto).",
+      "whyExplanation": "Govornik osobno ulaže svoje vrijeme, pa se koristi osobni oblik."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "andarsene",
+      "tense": "presente indicativo",
+      "person": "1. l. mn.",
+      "contextSentenceWithBlank": "La festa è noiosa, ___ adesso.",
+      "conjugatedAnswer": "andarsene",
+      "distractors": [
+        "ne andiamo",
+        "ce ne andiamo",
+        "ci andiamo"
+      ],
+      "englishTranslation": "Zabava je dosadna, idemo ća sada.",
+      "explanationEnglish": "Pravilna konjugacija glagola andarsene u 1. licu množine glasi ce ne andiamo.",
+      "whyExplanation": "Refleksivni dio ci prelazi u ce ispred ne."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "pensarci",
+      "tense": "presente indicativo",
+      "person": "1. l. jd.",
+      "contextSentenceWithBlank": "Non ti preoccupare della cena, ___ io.",
+      "conjugatedAnswer": "ci penso",
+      "distractors": [
+        "ne penso",
+        "ci metto",
+        "ci vuole"
+      ],
+      "englishTranslation": "Ne brini se oko večere, ja ću se pobrinuti za to.",
+      "explanationEnglish": "Izraz ci pensare u 1. licu jednine glasi ci penso.",
+      "whyExplanation": "Subjekt io preuzima obavezu."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Ideš li u Rim? Idem tamo sutra.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ci vai a Roma? Ci vado domani.",
+      "acceptableVariants": [
+        "Vai a Roma? Ci vado domani."
+      ],
+      "keyGrammarPoint": "Upotreba čestice ci za zamjenu mjesta."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Koliko ti jabuka treba? Trebaju mi četiri.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quante mele ti servono? Te ne servono quattro.",
+      "acceptableVariants": [
+        "Quante mele vuoi? Ne voglio quattro."
+      ],
+      "keyGrammarPoint": "Kombinacija zamjenice i čestice ne za količinu."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Koliko je vremena potrebno za taj put?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quanto ci vuole per quel viaggio?",
+      "acceptableVariants": [
+        "Quanto tempo ci vuole per quel viaggio?"
+      ],
+      "keyGrammarPoint": "Bezlični oblik ci volere za iskazivanje trajanja."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Dosta mi je ove buke, moram otići.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ne ho abbastanza di questo rumore, devo andarsene.",
+      "acceptableVariants": [
+        "Ne ho abbastanza di questo rumore, devo andarsene."
+      ],
+      "keyGrammarPoint": "Konstrukcija aversene abbastanza i glagol andarsene."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "ci volere",
+      "croatian": "biti potrebno (vremena)"
+    },
+    {
+      "italian": "metterci",
+      "croatian": "potrošiti / uložiti vrijeme"
+    },
+    {
+      "italian": "andarsene",
+      "croatian": "otići / pobjeći"
+    },
+    {
+      "italian": "pensarci",
+      "croatian": "pobrinuti se / misliti o tome"
+    },
+    {
+      "italian": "ne avere abbastanza",
+      "croatian": "imati preko glave"
+    },
+    {
+      "italian": "crederci",
+      "croatian": "vjerovati u to"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite da vam treba dva sata da stignete na posao.",
+      "targetItalian": "Ci metto due ore per arrivare al lavoro.",
+      "acceptableVariants": [
+        "Per arrivare al lavoro ci metto due ore."
+      ],
+      "whyExplanation": "Koristite metterci jer naglašavate osobni utrošak vremena."
+    },
+    {
+      "cueCroatian": "Pitajte prijatelja koliko je karata kupio i odgovorite da ste kupili tri.",
+      "targetItalian": "Quanti biglietti hai comprato? Ne ho comprati tre.",
+      "acceptableVariants": [
+        "Quanti ne hai comprati? Ne ho comprati tre."
+      ],
+      "whyExplanation": "Upotrijebite česticu ne za količinu kupljenih karata."
+    }
+  ]
+}

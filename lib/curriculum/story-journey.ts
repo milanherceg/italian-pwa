@@ -104,6 +104,17 @@ export const CHAPTER_STORIES: Record<CefrLevel, ChapterStoryMeta> = {
     accentBadgeClass:
       "bg-[#1B4D5C] text-white dark:bg-[#2F7286] dark:text-[#F4F7F8]",
   },
+  C1: {
+    level: "C1",
+    chapterTitle: "Poglavlje 5 · Italija iznutra",
+    destination: "Bologna & Napulj · Majstorstvo nijansi",
+    subtitle:
+      "Bologna, Napulj i majstorstvo nijansi — autentični talijanski na razini C1.",
+    gradientClass:
+      "from-[#7A2E3A]/15 via-[#F8F4F1]/85 to-[#1E4638]/14 border-[#7A2E3A]/25 dark:from-[#7A2E3A]/22 dark:via-[#1C1918]/90 dark:to-[#2B634F]/18 dark:border-[#A84A58]/35",
+    accentBadgeClass:
+      "bg-[#7A2E3A] text-white dark:bg-[#B25260] dark:text-[#181312]",
+  },
 };
 
 export const MODULE_STORY_EPISODES: Record<string, ModuleStoryEpisode> = {
@@ -154,6 +165,18 @@ export const MODULE_STORY_EPISODES: Record<string, ModuleStoryEpisode> = {
   "B2.08": { moduleId: "B2.08", unitNumber: 8, location: "Šetnica u Napulju", tagline: "Ubacuješ prave kolokvijalne idiome poput 'farcela' i 'cavarsela'.", icon: "smile" },
   "B2.09": { moduleId: "B2.09", unitNumber: 9, location: "Napuljski zaljev", tagline: "Braniš stavove o ekologiji i društvu naprednim veznicima konjunktiva.", icon: "leaf" },
   "B2.10": { moduleId: "B2.10", unitNumber: 10, location: "Veliko finale u Italiji", tagline: "Vladaš suptilnim humorom, česticama i neupravnim govorom u prošlosti.", icon: "award" },
+
+  // C1
+  "C1.01": { moduleId: "C1.01", unitNumber: 1, location: "Sveučilišna knjižnica, Bologna", tagline: "Pripovijedaš književne i povijesne događaje uz autentični passato remoto.", icon: "book" },
+  "C1.02": { moduleId: "C1.02", unitNumber: 2, location: "Portici di San Luca, Bologna", tagline: "Izražavaš suptilna žaljenja i mješovite hipoteze uz congiuntivo trapassato.", icon: "git-branch" },
+  "C1.03": { moduleId: "C1.03", unitNumber: 3, location: "Redakcija u Bologni", tagline: "Sažimaš složene rečenice kao izvorni govornik uz gerund, particip i infinitiv.", icon: "feather" },
+  "C1.04": { moduleId: "C1.04", unitNumber: 4, location: "Poslovna komora, Emilia-Romagna", tagline: "Vladaš nominalizacijom i visokim javnim, pravnim i poslovnim stilom.", icon: "briefcase" },
+  "C1.05": { moduleId: "C1.05", unitNumber: 5, location: "Piazza Maggiore, Bologna", tagline: "Naglašavaš fokus rečenice dislokacijama, rascjepima i preciznim konektorima.", icon: "layers" },
+  "C1.06": { moduleId: "C1.06", unitNumber: 6, location: "Quartieri Spagnoli, Napulj", tagline: "Prebacuješ se iz formalnog u duhoviti, živi kolokvijalni registar i idiome.", icon: "smile" },
+  "C1.07": { moduleId: "C1.07", unitNumber: 7, location: "Kulturni salon u Napulju", tagline: "Argumentiraš uz finu ironiju, ublažavanje i diplomatsko neslaganje.", icon: "handshake" },
+  "C1.08": { moduleId: "C1.08", unitNumber: 8, location: "Kino i galerija, Napulj", tagline: "Komentiraš talijanski tisak, recenzije i društvene teme bez zadrške.", icon: "newspaper" },
+  "C1.09": { moduleId: "C1.09", unitNumber: 9, location: "Sveučilišni seminar", tagline: "Izbjegavaš suptilne zamke, kolokacije i lažne prijatelje visokog registra.", icon: "lightbulb" },
+  "C1.10": { moduleId: "C1.10", unitNumber: 10, location: "Napuljski zaljev & Bologna", tagline: "Sintetiziraš sve registre u potpunoj slobodi izražavanja i C1 majstorstvu.", icon: "award" },
 };
 
 export function getModuleStoryEpisode(
@@ -214,6 +237,7 @@ export function computeEarnedBadges(
     A2: { earned: 0, total: 0 },
     B1: { earned: 0, total: 0 },
     B2: { earned: 0, total: 0 },
+    C1: { earned: 0, total: 0 },
   };
 
   const badges: EarnedUnitBadge[] = units.map((unit) => {

@@ -1,0 +1,505 @@
+{
+  "meta": {
+    "lessonId": "A2.07.L1",
+    "moduleId": "A2.07",
+    "cefrLevel": "A2",
+    "orderIndex": 1,
+    "title": "Gramatika: Neizravne zamjenice i formalni Le u uredu",
+    "objective": "Naučiti koristiti neizravne zamjenice (mi, ti, gli, le, ci, vi, loro) te formalno obraćanje s velikim 'Le' u poslovnoj komunikaciji.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "indirect_object_pronouns",
+      "formal_lei_pronouns",
+      "work_communication"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Neizravne objektne zamjenice i poslovno obraćanje",
+    "conciseRule": "Neizravne zamjenice odgovaraju na pitanje 'komu?' ili 'čemu?' (npr. meni, tebi, njemu). U talijanskom jeziku obično dolaze neposredno ispred konjugiranog glagola. Za formalno poslovno obraćanje jednoj osobi koristi se veliko 'Le' za 'njoj/vama' (ili 'Gli' u suvremenom razgovornom jeziku za muški i ženski rod).",
+    "quickHook": "U čemu je fora? Kad šefu šaljete e-mail, ne pišete mu 'kažem ti', nego 'kažem Vam' – dakle koristite zamjenicu 'Le' s velikim početnim slovom.",
+    "patternFormula": "[Neizravna zamjenica] + [Glagol (npr. dire, scrivere, mandare)]",
+    "patternTable": [
+      {
+        "cue": "meni (a me)",
+        "form": "mi",
+        "example": "Mi scriva un'email."
+      },
+      {
+        "cue": "tebi (a te)",
+        "form": "ti",
+        "example": "Ti mando il report."
+      },
+      {
+        "cue": "njemu (a lui)",
+        "form": "gli",
+        "example": "Gli telefono stasera."
+      },
+      {
+        "cue": "njoj (a lei) / Vama (formalno)",
+        "form": "le / Le",
+        "example": "Le rispondo subito."
+      },
+      {
+        "cue": "nama (a noi)",
+        "form": "ci",
+        "example": "Ci spieghi il progetto."
+      },
+      {
+        "cue": "vama (a voi)",
+        "form": "vi",
+        "example": "Vi invio i documenti."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Položaj zamjenice u rečenici",
+        "croatianLogic": "U hrvatskom jeziku naglašeni oblici mogu stajati na početku ili kraju rečenice (npr. 'Govorim ti').",
+        "italianLogic": "U talijanskom nenaglašene neizravne zamjenice strogo dolaze ISPRED glagola (npr. 'Ti parlo').",
+        "takeaway": "Zamjenicu uvijek stavljajte ispred glagola, nikada na kraj rečenice."
+      },
+      {
+        "aspect": "Formalno obraćanje",
+        "croatianLogic": "U hrvatskom koristimo zamjenicu 'Vi' s velikim slovom ili množinu za poštovanje.",
+        "italianLogic": "U talijanskom se koristi treće lice jedine ženskog roda 'Le' s velikim slovom.",
+        "takeaway": "Za šefa ili klijenta koristite 'Le' umjesto 'ti'."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje izravnih (lo, la) i neizravnih (gli, le) zamjenica kod glagola poput 'telefonare' ili 'rispondere' koji traže dativ (komu?).",
+      "Zaboravljanje velikog slova 'L' kod pisanja formalnih poslovnih e-mailova."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Scrivo a Lei.",
+        "right": "Le scrivo.",
+        "explanation": "Nepravilan redoslijed; nenaglašena zamjenica mora stajati ispred glagola."
+      },
+      {
+        "wrong": "Telefono la direttrice.",
+        "right": "Le telefono.",
+        "explanation": "Glagol 'telefonare' u talijanskom zahtijeva neizravni objekt (komu?), stoga se koristi 'le', a ne izravno 'la'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Le invio il contratto firmato.",
+        "english": "Šaljem Vam potpisani ugovor.",
+        "highlight": "Le"
+      },
+      {
+        "italian": "Gli telefono dopo la riunione.",
+        "english": "Nazvat ću ga nakon sastanka.",
+        "highlight": "Gli"
+      },
+      {
+        "italian": "Ci mandi i dati per favore.",
+        "english": "Pošaljite nam podatke molim Vas.",
+        "highlight": "Ci"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il collega",
+      "italian": "il collega",
+      "english": "kolega",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Množina glasi 'i colleghi'.",
+      "exampleItalian": "Il mio collega è in ufficio.",
+      "exampleEnglish": "Moj kolega je u uredu."
+    },
+    {
+      "lemma": "la riunione",
+      "italian": "la riunione",
+      "english": "sastanak",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u poslovnom okruženju za sve vrste sastanaka.",
+      "exampleItalian": "La riunione inizia alle dieci.",
+      "exampleEnglish": "Sastanak počinje u deset."
+    },
+    {
+      "lemma": "mandare",
+      "italian": "mandare",
+      "english": "slati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan glagol I. konjugacije (-are).",
+      "exampleItalian": "Le mando il documento.",
+      "exampleEnglish": "Šaljem Vam dokument."
+    },
+    {
+      "lemma": "rispondere",
+      "italian": "rispondere",
+      "english": "odgovoriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol s participom 'risposto'.",
+      "exampleItalian": "Rispondo subito all'email.",
+      "exampleEnglish": "Odmah odgovaram na e-mail."
+    },
+    {
+      "lemma": "chiedere",
+      "italian": "chiedere",
+      "english": "pitati / tražiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u kombinaciji s neizravnim zamjenicama.",
+      "exampleItalian": "Gli chiedo maggiori informazioni.",
+      "exampleEnglish": "Tražim od njega više informacija."
+    },
+    {
+      "lemma": "il cliente",
+      "italian": "il cliente",
+      "english": "klijent",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava osobu s kojom se posluje.",
+      "exampleItalian": "Il cliente ha chiamato stamattina.",
+      "exampleEnglish": "Klijent je zvao jutros."
+    },
+    {
+      "lemma": "il contratto",
+      "italian": "il contratto",
+      "english": "ugovor",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Ključni dokument u poslovnoj administraciji.",
+      "exampleItalian": "Firmiamo il contratto domani.",
+      "exampleEnglish": "Potpisujemo ugovor sutra."
+    },
+    {
+      "lemma": "la scadenza",
+      "italian": "la scadenza",
+      "english": "rok (dospijeća)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Važan pojam za rokove izvršenja zadataka.",
+      "exampleItalian": "La scadenza è venerdì.",
+      "exampleEnglish": "Rok je u petak."
+    },
+    {
+      "lemma": "spiegare",
+      "italian": "spiegare",
+      "english": "objasniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Glagol s proširenjem osnove u nekim oblicima (-chi-).",
+      "exampleItalian": "Ci spiega il nuovo programma.",
+      "exampleEnglish": "Objašnjava nam novi program."
+    },
+    {
+      "lemma": "telefonare",
+      "italian": "telefonare",
+      "english": "telefonirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Zahtijeva prijedlog 'a' ispred objekta ili neizravnu zamjenicu.",
+      "exampleItalian": "Le telefono nel pomeriggio.",
+      "exampleEnglish": "Nazvat ću Vas poslijepodne."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu, voditeljica ureda razgovara s kolegom o pripremi važnog poslovnog e-maila za klijenta.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "italian": "Buongiorno Marco, hai preparato il report per il cliente?",
+        "english": "Dobro jutro Marco, jesi li pripremio izvještaj za klijenta?",
+        "note": "Neformalno obraćanje kolegi s 'hai'.",
+        "keyTokens": [
+          {
+            "surface": "preparato",
+            "lemma": "preparare",
+            "partOfSpeech": "glagol (particip)",
+            "contextualMeaning": "pripremljen",
+            "grammarNote": "Tvorba perfekta s pomoćnim glagolom avere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì Anna, gliel'ho mandato stamattina presto.",
+        "english": "Da Anna, poslao sam mu ga rano jutros.",
+        "note": "Spajanje zamjenica 'gli' i 'lo' u 'gliel'ho'.",
+        "keyTokens": [
+          {
+            "surface": "mandato",
+            "lemma": "mandare",
+            "partOfSpeech": "glagol (particip)",
+            "contextualMeaning": "poslao",
+            "grammarNote": "Particip prošli glagola mandare."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Ottimo. Gli hai chiesto anche la conferma per la riunione?",
+        "english": "Odlično. Jesi li ga pitao i potvrdu za sastanak?",
+        "note": "Upotreba neizravne zamjenice 'gli' (njemu).",
+        "keyTokens": [
+          {
+            "surface": "chiesto",
+            "lemma": "chiedere",
+            "partOfSpeech": "glagol (particip)",
+            "contextualMeaning": "pitao",
+            "grammarNote": "Nepravilan particip glagola chiedere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, mi ha risposto che preferisce giovedì.",
+        "english": "Da, odgovorio mi je da mu više odgovara četvrtak.",
+        "note": "Upotreba neizravne zamjenice 'mi' (meni).",
+        "keyTokens": [
+          {
+            "surface": "risposto",
+            "lemma": "rispondere",
+            "partOfSpeech": "glagol (particip)",
+            "contextualMeaning": "odgovorio",
+            "grammarNote": "Nepravilan particip glagola rispondere."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Perfetto. Allora Le scrivo subito per confermare l'orario.",
+        "english": "Savršeno. Onda ću Vam odmah pisati da potvrdim vrijeme.",
+        "note": "Formalno 'Le' (Vama) s velikim slovom.",
+        "keyTokens": [
+          {
+            "surface": "scrivo",
+            "lemma": "scrivere",
+            "partOfSpeech": "glagol (prezent)",
+            "contextualMeaning": "pišem",
+            "grammarNote": "Prezent glagola scrivere u 1. licu jednine."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Va bene. Vuoi che ti aiuti con il contratto?",
+        "english": "U redu. Želiš li da ti pomognem s ugovorom?",
+        "note": "Konjunktiv prezenta u zavisnoj rečenici.",
+        "keyTokens": [
+          {
+            "surface": "aiuti",
+            "lemma": "aiutare",
+            "partOfSpeech": "glagol (konjunktiv)",
+            "contextualMeaning": "pomognem",
+            "grammarNote": "Konjunktiv prezenta glagola aiutare."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "No grazie, ci penso io prima della scadenza.",
+        "english": "Ne hvala, ja ću o tome brinuti prije roka.",
+        "note": "Upotreba čestice 'ci'.",
+        "keyTokens": [
+          {
+            "surface": "penso",
+            "lemma": "pensare",
+            "partOfSpeech": "glagol (prezent)",
+            "contextualMeaning": "mislim / brinem",
+            "grammarNote": "Izraz 'ci penso' znači 'ja ću se pobrinuti za to'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno Direttore, ___ invio il documento aggiornato.",
+      "answer": "Le",
+      "distractors": [
+        "ti",
+        "gli",
+        "lo"
+      ],
+      "englishTranslation": "Dobar dan direktore, šaljem Vam ažurirani dokument.",
+      "grammarTag": "formal_lei_pronouns",
+      "explanationEnglish": "U formalnom obraćanju direktoru koristi se veliko 'Le'.",
+      "whyExplanation": "Budući da se obraćamo osobi s poštovanjem u poslovnom kontekstu, koristimo formalnu zamjenicu 'Le' s velikim početnim slovom."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Il cliente ha un problema e ___ telefono subito.",
+      "answer": "gli",
+      "distractors": [
+        "le",
+        "vi",
+        "ci"
+      ],
+      "englishTranslation": "Klijent ima problem i odmah ću ga nazvati.",
+      "grammarTag": "indirect_object_pronouns",
+      "explanationEnglish": "Za muški rod jednine (klijentu / njemu) koristi se zamjenica 'gli'.",
+      "whyExplanation": "Glagol 'telefonare' traži neizravni objekt. Za mušku osobu (klijent) koristimo 'gli'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Marco, mi mandi il report? Sì, ___ mando adesso.",
+      "answer": "te lo",
+      "distractors": [
+        "ti lo",
+        "glielo",
+        "me lo"
+      ],
+      "englishTranslation": "Marco, hoćeš li mi poslati izvještaj? Da, šaljem ti ga sada.",
+      "grammarTag": "indirect_object_pronouns",
+      "explanationEnglish": "Kombinacija neizravne zamjenice 'ti' i izravne 'lo' daje oblik 'te lo'.",
+      "whyExplanation": "Kada spajamo neizravnu zamjenicu za drugo lice (ti) i izravnu (lo), 'ti' se mijenja u 'te' i dolazi ispred 'lo'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "La capa spiega il progetto a noi: ___ spiega ogni dettaglio.",
+      "answer": "ci",
+      "distractors": [
+        "vi",
+        "gli",
+        "le"
+      ],
+      "englishTranslation": "Šefica nam objašnjava projekt: objašnjava nam svaki detalj.",
+      "grammarTag": "indirect_object_pronouns",
+      "explanationEnglish": "Za prvo lice množine (nama) koristi se zamjenica 'ci'.",
+      "whyExplanation": "Izraz 'a noi' u rečenici zamjenjuje se nenaglašenom zamjenicom 'ci' koja stoji ispred glagola."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "mandare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Domani ___ il contratto firmato via email.",
+      "conjugatedAnswer": "mando",
+      "distractors": [
+        "mandi",
+        "mandiamo",
+        "mandano"
+      ],
+      "englishTranslation": "Sutra ću poslati potpisani ugovor putem e-maila.",
+      "explanationEnglish": "Prezent glagola mandare za 1. lice jednine (io) glasi 'mando'.",
+      "whyExplanation": "Pravilni glagoli na -are u prvom licu jednine odbacuju nastavak i dobivaju -o."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "rispondere",
+      "tense": "passato prossimo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "La direttrice ___ subito alla mia richiesta.",
+      "conjugatedAnswer": "ha risposto",
+      "distractors": [
+        "è risposto",
+        "ha risponto",
+        "ha risponderemo"
+      ],
+      "englishTranslation": "Direktorica je odmah odgovorila na moj zahtjev.",
+      "explanationEnglish": "Glagol rispondere tvori passato prossimo s pomoćnim glagolom avere i nepravilnim participom risposto.",
+      "whyExplanation": "Pomoćni glagol je avere, a particip od rispondere je risposto."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "chiedere",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ tu le informazioni al fornitore?",
+      "conjugatedAnswer": "chiedi",
+      "distractors": [
+        "chiede",
+        "chiediamo",
+        "chiedono"
+      ],
+      "englishTranslation": "Tražiš li ti informacije od dobavljača?",
+      "explanationEnglish": "Prezent glagola chiedere za 2. lice jednine (tu) glasi 'chiedi'.",
+      "whyExplanation": "Za zamjenicu 'tu' kod glagola na -ere nastavak je -i."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "telefonare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Oggi ___ il cliente per la riunione.",
+      "conjugatedAnswer": "telefoniamo",
+      "distractors": [
+        "telefonate",
+        "telefonano",
+        "telefono"
+      ],
+      "englishTranslation": "Danas telefoniramo klijentu radi sastanka.",
+      "explanationEnglish": "Prezent glagola telefonare za 1. lice množine (noi) glasi 'telefoniamo'.",
+      "whyExplanation": "Nastavak za prvo lice množine (noi) kod glagola na -are je -iamo."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Pošaljite mi izvještaj sutra ujutro.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi mandi il report domani mattina.",
+      "acceptableVariants": [
+        "Mi invii il report domani mattina."
+      ],
+      "keyGrammarPoint": "Upotreba neizravne zamjenice 'mi' ispred imperativa ili prezenta."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Pisat ću Vam kasnije poslijepodne.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Le scrivo più tardi nel pomeriggio.",
+      "acceptableVariants": [
+        "Le scriverò nel pomeriggio."
+      ],
+      "keyGrammarPoint": "Formalno 'Le' s velikim slovom za poslovnu korespondenciju."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Zvat ću ga nakon sastanka.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Gli telefono dopo la riunione.",
+      "acceptableVariants": [
+        "Lo chiamo dopo la riunione."
+      ],
+      "keyGrammarPoint": "Korištenje zamjenice 'gli' za muški rod (njemu)."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il collega",
+      "croatian": "kolega"
+    },
+    {
+      "italian": "la riunione",
+      "croatian": "sastanak"
+    },
+    {
+      "italian": "mandare",
+      "croatian": "slati"
+    },
+    {
+      "italian": "rispondere",
+      "croatian": "odgovoriti"
+    },
+    {
+      "italian": "la scadenza",
+      "croatian": "rok"
+    },
+    {
+      "italian": "il contratto",
+      "croatian": "ugovor"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite kolegi da ćete mu poslati e-mail.",
+      "targetItalian": "Ti mando un'email.",
+      "acceptableVariants": [
+        "Te la mando subito."
+      ],
+      "whyExplanation": "Koristi se neformalno 'ti' u komunikaciji s kolegama."
+    },
+    {
+      "cueCroatian": "Recite klijentu da ćete mu odgovoriti sutra.",
+      "targetItalian": "Le rispondo domani.",
+      "acceptableVariants": [
+        "Gli rispondo domani."
+      ],
+      "whyExplanation": "Poslovni kontekst zahtijeva ljubazno obraćanje s 'Le'."
+    }
+  ]
+}

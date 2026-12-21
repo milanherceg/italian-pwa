@@ -1,24 +1,325 @@
 {
   "meta": {
+    "title": "Vježba: Integrirana praksa svakodnevne rutine i glagola",
     "lessonId": "A1.04.L3",
     "moduleId": "A1.04",
+    "register": "neutral",
     "cefrLevel": "A1",
-    "orderIndex": 3,
-    "title": "Vježba: Integrirana praksa svakodnevne rutine i glagola",
     "objective": "Integrirati znanje pravilnih glagola na -are, -ere, -ire (uključujući nastavak -isc-) i negaciju kroz interaktivnu praksu.",
-    "estimatedMinutes": 16,
+    "orderIndex": 3,
     "grammarTags": [
       "present_regular_are",
       "present_regular_ere",
       "present_regular_ire",
       "negation"
     ],
-    "register": "neutral"
+    "estimatedMinutes": 16
   },
+  "dialogue": {
+    "lines": [
+      {
+        "note": "Upotreba priloga 'sempre' i 'presto'.",
+        "english": "Dobro jutro Ana, radiš li uvijek ovako rano?",
+        "italian": "Buongiorno Ana, tu lavori sempre così presto?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "lavorare",
+            "surface": "lavori",
+            "grammarNote": "Pravilni glagol na -are u drugom licu jednine.",
+            "partOfSpeech": "glagol (2. lice jednine prezent)",
+            "contextualMeaning": "ti radiš"
+          }
+        ]
+      },
+      {
+        "note": "Glagol comiciare u 1. licu jednine.",
+        "english": "Da, ja počinjem rano ujutro.",
+        "italian": "Sì, io comincio presto la mattina.",
+        "speaker": "Ana",
+        "keyTokens": [
+          {
+            "lemma": "cominciare",
+            "surface": "comincio",
+            "grammarNote": "Prezent glagola na -are za prvo lice.",
+            "partOfSpeech": "glagol (1. lice jednine prezent)",
+            "contextualMeaning": "ja počinjem"
+          }
+        ]
+      },
+      {
+        "note": "Negacija s 'non' i prilog 'mai'.",
+        "english": "Ja pak nikada ne stižem prije osam.",
+        "italian": "Io invece non arrivo mai prima delle otto.",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "arrivare",
+            "surface": "non arrivo",
+            "grammarNote": "Negativni oblik s 'non' ispred glagola.",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "ja ne stižem"
+          }
+        ]
+      },
+      {
+        "note": "Glagol s infiksom -isc-.",
+        "english": "Savršeno razumijem tvoju situaciju.",
+        "italian": "Capisco perfettamente la tua situazione.",
+        "speaker": "Ana",
+        "keyTokens": [
+          {
+            "lemma": "capire",
+            "surface": "Capisco",
+            "grammarNote": "Zahtijeva nastavak -isc- u jednini.",
+            "partOfSpeech": "glagol (1. lice jednine prezent)",
+            "contextualMeaning": "razumijem"
+          }
+        ]
+      },
+      {
+        "note": "Glagol finire s -isc-.",
+        "english": "Završavaš li posao prije mene?",
+        "italian": "Tu finisci il lavoro prima di me?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "finire",
+            "surface": "finisci",
+            "grammarNote": "Drugi oblik glagola finire s -isc-.",
+            "partOfSpeech": "glagol (2. lice jednine prezent)",
+            "contextualMeaning": "ti završavaš"
+          }
+        ]
+      },
+      {
+        "note": "Množina glagola finire nema -isc-.",
+        "english": "Da, mi uvijek završavamo u četiri.",
+        "italian": "Sì, noi finiamo sempre alle quattro.",
+        "speaker": "Ana",
+        "keyTokens": [
+          {
+            "lemma": "finire",
+            "surface": "finiamo",
+            "grammarNote": "U množini (noi, voi) glagoli na -ire nemaju -isc-.",
+            "partOfSpeech": "glagol (1. lice množine prezent)",
+            "contextualMeaning": "mi završavamo"
+          }
+        ]
+      }
+    ],
+    "setting": "Marko i Ana razgovaraju o svojim svakodnevnim radnim navikama ujutro.",
+    "register": "informal"
+  },
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "infinitive": "parlare",
+      "distractors": [
+        "parlo",
+        "parla",
+        "parliamo"
+      ],
+      "conjugatedAnswer": "parli",
+      "englishTranslation": "Vrlo dobro govoriš talijanski.",
+      "explanationEnglish": "Pravilni glagol na -are u drugom licu jednine dobiva nastavak -i.",
+      "contextSentenceWithBlank": "Tu ___ molto bene l'italiano."
+    },
+    {
+      "id": "verb-2",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "infinitive": "scrivere",
+      "distractors": [
+        "scrivono",
+        "scrivete",
+        "scrivo"
+      ],
+      "conjugatedAnswer": "scriviamo",
+      "englishTranslation": "Pišemo e-mail šefu.",
+      "explanationEnglish": "Pravilni glagol na -ere u prvom licu množine ima nastavak -iamo.",
+      "contextSentenceWithBlank": "Noi ___ una email al capo."
+    },
+    {
+      "id": "verb-3",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "infinitive": "finire",
+      "distractors": [
+        "finiamo",
+        "finite",
+        "finisce"
+      ],
+      "conjugatedAnswer": "finiscono",
+      "englishTranslation": "Oni završavaju posao u pet sati.",
+      "explanationEnglish": "Glagoli s nastavkom -isc- u trećem licu množine (loro) također zadržavaju umetak -isc- i dobivaju nastavak -ono.",
+      "contextSentenceWithBlank": "Loro ___ il lavoro alle cinque."
+    },
+    {
+      "id": "verb-4",
+      "tense": "presente indicativo",
+      "person": "io",
+      "infinitive": "prendere",
+      "distractors": [
+        "prendi",
+        "prende",
+        "prendiamo"
+      ],
+      "conjugatedAnswer": "prendo",
+      "englishTranslation": "Ja uzimam kavu svako jutro.",
+      "explanationEnglish": "Prvo lice jednine (io) za glagole na -ere ima nastavak -o.",
+      "contextSentenceWithBlank": "Io ___ un caffè ogni mattina."
+    }
+  ],
+  "vocabulary": [
+    {
+      "lemma": "sempre",
+      "english": "uvijek",
+      "italian": "sempre",
+      "usageNote": "Obično dolazi neposredno prije ili poslije glagola.",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Uvijek radim ujutro.",
+      "exampleItalian": "Io lavoro sempre la mattina."
+    },
+    {
+      "lemma": "mai",
+      "english": "nikada",
+      "italian": "mai",
+      "usageNote": "U rečenici s 'mai' obavezno mora stajati i 'non' ako je glagol iza.",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Ja nikada ne pijem kavu.",
+      "exampleItalian": "Io non bevo mai il caffè."
+    },
+    {
+      "lemma": "spesso",
+      "english": "često",
+      "italian": "spesso",
+      "usageNote": "Koristi se za opisivanje učestalosti radnji.",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Ti često učiš navečer.",
+      "exampleItalian": "Tu studi spesso la sera."
+    },
+    {
+      "lemma": "tardive",
+      "english": "kasno",
+      "italian": "tardi",
+      "usageNote": "Suprotno od 'presto' (rano).",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "On uvijek stiže kasno.",
+      "exampleItalian": "Lui arriva sempre tardi."
+    },
+    {
+      "lemma": "presto",
+      "english": "rano",
+      "italian": "presto",
+      "usageNote": "Označava rano jutarnje vrijeme ili brzinu.",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "Mi ustajemo rano.",
+      "exampleItalian": "Noi ci alziamo presto."
+    },
+    {
+      "lemma": "anche",
+      "english": "također",
+      "italian": "anche",
+      "usageNote": "Često se koristi za slaganje s nečijom izjavom.",
+      "partOfSpeech": "prilog",
+      "exampleEnglish": "I ja učim talijanski.",
+      "exampleItalian": "Anche io studio italiano."
+    }
+  ],
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "answer": "bevo",
+      "grammarTag": "present_regular_ere",
+      "distractors": [
+        "bevi",
+        "beve",
+        "beviamo"
+      ],
+      "sentenceWithBlank": "Io ___ sempre il caffè la mattina.",
+      "englishTranslation": "Uvijek pijem kavu ujutro.",
+      "explanationEnglish": "Za prvo lice jednine (io) glagola bere (piti) oblik je bevo."
+    },
+    {
+      "id": "cloze-2",
+      "answer": "capisci",
+      "grammarTag": "present_regular_ire",
+      "distractors": [
+        "capisce",
+        "capisco",
+        "capiate"
+      ],
+      "sentenceWithBlank": "Tu non ___ mai la lingua italiana.",
+      "englishTranslation": "Ti nikada ne razumiješ talijanski jezik.",
+      "explanationEnglish": "Za drugo lice jednine (tu) glagola capire koristi se umetak -isc- i nastavak -i."
+    },
+    {
+      "id": "cloze-3",
+      "answer": "lavoriamo",
+      "grammarTag": "present_regular_are",
+      "distractors": [
+        "lavorano",
+        " lavorate",
+        "lavora"
+      ],
+      "sentenceWithBlank": "Noi ___ in ufficio ogni giorno.",
+      "englishTranslation": "Mi radimo u uredu svaki dan.",
+      "explanationEnglish": "Za prvo lice množine (noi) glagola na -are nastavak je u pravilu -iamo."
+    },
+    {
+      "id": "cloze-4",
+      "answer": "dormono",
+      "grammarTag": "present_regular_ire",
+      "distractors": [
+        "dormiamo",
+        "dormite",
+        "dormi"
+      ],
+      "sentenceWithBlank": "Loro non ___ tardi la sera.",
+      "englishTranslation": "Oni ne spavaju kasno navečer.",
+      "explanationEnglish": "Za treće lice množine (loro) glagola dormire nastavak je -ono."
+    },
+    {
+      "id": "cloze-5",
+      "answer": "legge",
+      "grammarTag": "present_regular_ere",
+      "distractors": [
+        "leggo",
+        "leggi",
+        "leggono"
+      ],
+      "sentenceWithBlank": "Marco ___ un libro interessante.",
+      "englishTranslation": "Marco čita zanimljivu knjigu.",
+      "explanationEnglish": "Za treće lice jednine (lui/lei) glagola leggere nastavak je -e."
+    }
+  ],
   "grammarNote": {
+    "examples": [
+      {
+        "english": "Ne razumijem ovo pravilo.",
+        "italian": "Io non capisco questa regola.",
+        "highlight": "non capisco"
+      },
+      {
+        "english": "Previše kasno radiš.",
+        "italian": "Tu lavori troppo tardi.",
+        "highlight": "lavori"
+      },
+      {
+        "english": "Mi uvijek završavamo u pet.",
+        "italian": "Noi finiamo sempre alle cinque.",
+        "highlight": "finiamo"
+      }
+    ],
     "headline": "Pregled pravilnih glagola i negacije u prezentu",
+    "commonTraps": [
+      "Zaboravljanje umetka '-isc-' kod glagola poput capire u jednini i 3. množini (npr. pogrešno je 'capo', ispravno je 'capisco').",
+      "Stavljanje negacije 'non' iza glagola umjesto ispred njega."
+    ],
     "conciseRule": "Talijanski prezent koristi nastavke ovisno o konjugaciji (-are, -ere, -ire). Za razliku od hrvatskog jezika koji nema obavezne zamjenice (jer nastavak glagola otkriva lice), u talijanskom su osobne zamjenice (io, tu, lui/lei) češće potrebne zbog jasnijeg razlikovanja oblika, osobito kod konjugacije -ere i -ire. Negacija se tvori jednostavno stavljanjem riječi 'non' neposredno ispred glagola.",
-    "patternFormula": "Osobna zamjenica + non + osnova glagola + nastavak (-o/-i/-a/-iamo/-iate/-ano)",
     "patternTable": [
       {
         "cue": "io (-are)",
@@ -46,360 +347,59 @@
         "example": "loro dormono"
       }
     ],
-    "commonTraps": [
-      "Zaboravljanje umetka '-isc-' kod glagola poput capire u jednini i 3. množini (npr. pogrešno je 'capo', ispravno je 'capisco').",
-      "Stavljanje negacije 'non' iza glagola umjesto ispred njega."
-    ],
-    "examples": [
-      {
-        "italian": "Io non capisco questa regola.",
-        "english": "I don't understand this rule.",
-        "highlight": "non capisco"
-      },
-      {
-        "italian": "Tu lavori troppo tardi.",
-        "english": "You work too late.",
-        "highlight": "lavori"
-      },
-      {
-        "italian": "Noi finiamo sempre alle cinque.",
-        "english": "We always finish at five.",
-        "highlight": "finiamo"
-      }
-    ]
+    "patternFormula": "Osobna zamjenica + non + osnova glagola + nastavak (-o/-i/-a/-iamo/-iate/-ano)"
   },
-  "vocabulary": [
-    {
-      "lemma": "sempre",
-      "italian": "sempre",
-      "english": "always",
-      "partOfSpeech": "adverb",
-      "usageNote": "Obično dolazi neposredno prije ili poslije glagola.",
-      "exampleItalian": "Io lavoro sempre la mattina.",
-      "exampleEnglish": "I always work in the morning."
-    },
-    {
-      "lemma": "mai",
-      "italian": "mai",
-      "english": "never",
-      "partOfSpeech": "adverb",
-      "usageNote": "U rečenici s 'mai' obavezno mora stajati i 'non' ako je glagol iza.",
-      "exampleItalian": "Io non bevo mai il caffè.",
-      "exampleEnglish": "I never drink coffee."
-    },
-    {
-      "lemma": "spesso",
-      "italian": "spesso",
-      "english": "often",
-      "partOfSpeech": "adverb",
-      "usageNote": "Koristi se za opisivanje učestalosti radnji.",
-      "exampleItalian": "Tu studi spesso la sera.",
-      "exampleEnglish": "You often study in the evening."
-    },
-    {
-      "lemma": "tardive",
-      "italian": "tardi",
-      "english": "late",
-      "partOfSpeech": "adverb",
-      "usageNote": "Suprotno od 'presto' (rano).",
-      "exampleItalian": "Lui arriva sempre tardi.",
-      "exampleEnglish": "He always arrives late."
-    },
-    {
-      "lemma": "presto",
-      "italian": "presto",
-      "english": "early",
-      "partOfSpeech": "adverb",
-      "usageNote": "Označava rano jutarnje vrijeme ili brzinu.",
-      "exampleItalian": "Noi ci alziamo presto.",
-      "exampleEnglish": "We get up early."
-    },
-    {
-      "lemma": "anche",
-      "italian": "anche",
-      "english": "also / too",
-      "partOfSpeech": "adverb",
-      "usageNote": "Često se koristi za slaganje s nečijom izjavom.",
-      "exampleItalian": "Anche io studio italiano.",
-      "exampleEnglish": "I also study Italian."
-    }
-  ],
-  "dialogue": {
-    "setting": "Marko i Ana razgovaraju o svojim svakodnevnim radnim navikama ujutro.",
-    "register": "informal",
-    "lines": [
-      {
-        "speaker": "Marco",
-        "italian": "Buongiorno Ana, tu lavori sempre così presto?",
-        "english": "Good morning Ana, do you always work this early?",
-        "note": "Upotreba priloga 'sempre' i 'presto'.",
-        "keyTokens": [
-          {
-            "surface": "lavori",
-            "lemma": "lavorare",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you work",
-            "grammarNote": "Pravilni glagol na -are u drugom licu jednine."
-          }
-        ]
-      },
-      {
-        "speaker": "Ana",
-        "italian": "Sì, io comincio presto la mattina.",
-        "english": "Yes, I start early in the morning.",
-        "note": "Glagol comiciare u 1. licu jednine.",
-        "keyTokens": [
-          {
-            "surface": "comincio",
-            "lemma": "cominciare",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I start",
-            "grammarNote": "Prezent glagola na -are za prvo lice."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Io invece non arrivo mai prima delle otto.",
-        "english": "I, on the other hand, never arrive before eight.",
-        "note": "Negacija s 'non' i prilog 'mai'.",
-        "keyTokens": [
-          {
-            "surface": "non arrivo",
-            "lemma": "arrivare",
-            "partOfSpeech": "verb phrase",
-            "contextualMeaning": "I do not arrive",
-            "grammarNote": "Negativni oblik s 'non' ispred glagola."
-          }
-        ]
-      },
-      {
-        "speaker": "Ana",
-        "italian": "Capisco perfettamente la tua situazione.",
-        "english": "I understand your situation perfectly.",
-        "note": "Glagol s infiksom -isc-.",
-        "keyTokens": [
-          {
-            "surface": "Capisco",
-            "lemma": "capire",
-            "partOfSpeech": "verb (1st sg. present)",
-            "contextualMeaning": "I understand",
-            "grammarNote": "Zahtijeva nastavak -isc- u jednini."
-          }
-        ]
-      },
-      {
-        "speaker": "Marco",
-        "italian": "Tu finisci il lavoro prima di me?",
-        "english": "Do you finish work before me?",
-        "note": "Glagol finire s -isc-.",
-        "keyTokens": [
-          {
-            "surface": "finisci",
-            "lemma": "finire",
-            "partOfSpeech": "verb (2nd sg. present)",
-            "contextualMeaning": "you finish",
-            "grammarNote": "Drugorazredni oblik glagola finire s -isc-."
-          }
-        ]
-      },
-      {
-        "speaker": "Ana",
-        "italian": "Sì, noi finiamo sempre alle quattro.",
-        "english": "Yes, we always finish at four.",
-        "note": "Množina glagola finire nema -isc-.",
-        "keyTokens": [
-          {
-            "surface": "finiamo",
-            "lemma": "finire",
-            "partOfSpeech": "verb (1st pl. present)",
-            "contextualMeaning": "we finish",
-            "grammarNote": "U množini (noi, voi) glagoli na -ire nemaju -isc-."
-          }
-        ]
-      }
-    ]
-  },
-  "clozeDrills": [
-    {
-      "id": "cloze-1",
-      "sentenceWithBlank": "Io ___ sempre il caffè la mattina.",
-      "answer": "bevo",
-      "distractors": [
-        "bevi",
-        "beve",
-        "beviamo"
-      ],
-      "englishTranslation": "I always drink coffee in the morning.",
-      "grammarTag": "present_regular_ere",
-      "explanationEnglish": "Za prvo lice jednine (io) glagola bere (piti) oblik je bevo."
-    },
-    {
-      "id": "cloze-2",
-      "sentenceWithBlank": "Tu non ___ mai la lingua italiana.",
-      "answer": "capisci",
-      "distractors": [
-        "capisce",
-        "capisco",
-        "capiate"
-      ],
-      "englishTranslation": "You never understand the Italian language.",
-      "grammarTag": "present_regular_ire",
-      "explanationEnglish": "Za drugo lice jednine (tu) glagola capire koristi se umetak -isc- i nastavak -i."
-    },
-    {
-      "id": "cloze-3",
-      "sentenceWithBlank": "Noi ___ in ufficio ogni giorno.",
-      "answer": "lavoriamo",
-      "distractors": [
-        "lavorano",
-        " lavorate",
-        "lavora"
-      ],
-      "englishTranslation": "We work in the office every day.",
-      "grammarTag": "present_regular_are",
-      "explanationEnglish": "Za prvo lice množine (noi) glagola na -are nastavak je u pravilu -iamo."
-    },
-    {
-      "id": "cloze-4",
-      "sentenceWithBlank": "Loro non ___ tardi la sera.",
-      "answer": "dormono",
-      "distractors": [
-        "dormiamo",
-        "dormite",
-        "dormi"
-      ],
-      "englishTranslation": "They do not sleep late in the evening.",
-      "grammarTag": "present_regular_ire",
-      "explanationEnglish": "Za treće lice množine (loro) glagola dormire nastavak je -ono."
-    },
-    {
-      "id": "cloze-5",
-      "sentenceWithBlank": "Marco ___ un libro interessante.",
-      "answer": "legge",
-      "distractors": [
-        "leggo",
-        "leggi",
-        "leggono"
-      ],
-      "englishTranslation": "Marco reads an interesting book.",
-      "grammarTag": "present_regular_ere",
-      "explanationEnglish": "Za treće lice jednine (lui/lei) glagola leggere nastavak je -e."
-    }
-  ],
-  "verbDrills": [
-    {
-      "id": "verb-1",
-      "infinitive": "parlare",
-      "tense": "presente indicativo",
-      "person": "tu",
-      "contextSentenceWithBlank": "Tu ___ molto bene l'italiano.",
-      "conjugatedAnswer": "parli",
-      "distractors": [
-        "parlo",
-        "parla",
-        "parliamo"
-      ],
-      "englishTranslation": "You speak Italian very well.",
-      "explanationEnglish": "Pravilni glagol na -are u drugom licu jednine dobiva nastavak -i."
-    },
-    {
-      "id": "verb-2",
-      "infinitive": "scrivere",
-      "tense": "presente indicativo",
-      "person": "noi",
-      "contextSentenceWithBlank": "Noi ___ una email al capo.",
-      "conjugatedAnswer": "scriviamo",
-      "distractors": [
-        "scrivono",
-        "scrivete",
-        "scrivo"
-      ],
-      "englishTranslation": "We are writing an email to the boss.",
-      "explanationEnglish": "Pravilni glagol na -ere u prvom licu množine ima nastavak -iamo."
-    },
-    {
-      "id": "verb-3",
-      "infinitive": "finire",
-      "tense": "presente indicativo",
-      "person": "loro",
-      "contextSentenceWithBlank": "Loro ___ il lavoro alle cinque.",
-      "conjugatedAnswer": "finiscono",
-      "distractors": [
-        "finiamo",
-        "finite",
-        "finisce"
-      ],
-      "englishTranslation": "They finish work at five o'clock.",
-      "explanationEnglish": "Glagoli s nastavkom -isc- u trećem licu množine (loro) također zadržavaju umetak -isc- i dobivaju nastavak -ono."
-    },
-    {
-      "id": "verb-4",
-      "infinitive": "prendere",
-      "tense": "presente indicativo",
-      "person": "io",
-      "contextSentenceWithBlank": "Io ___ un caffè ogni mattina.",
-      "conjugatedAnswer": "prendo",
-      "distractors": [
-        "prendi",
-        "prende",
-        "prendiamo"
-      ],
-      "englishTranslation": "I take a coffee every morning.",
-      "explanationEnglish": "Prvo lice jednine (io) za glagole na -ere ima nastavak -o."
-    }
-  ],
-  "activeRecallDrills": [
-    {
-      "id": "recall-1",
-      "englishCue": "Ja nikad ne radim subotom.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Io non lavorano mai di sabato.",
-      "acceptableVariants": [
-        "Non lavoro mai di sabato."
-      ],
-      "keyGrammarPoint": "Negacija 'non' ispred glagola uz prilog 'mai'."
-    },
-    {
-      "id": "recall-2",
-      "englishCue": "Mi razumijemo ovo pitanje.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Noi capiamo questa domanda.",
-      "acceptableVariants": [
-        "Capiamo questa domanda."
-      ],
-      "keyGrammarPoint": "Glagol capire u 1. licu množine nema -isc-."
-    },
-    {
-      "id": "recall-3",
-      "englishCue": "Ti piješ čaj navečer?",
-      "spokenPauseSeconds": 5,
-      "targetItalian": "Tu bevi il tè la sera?",
-      "acceptableVariants": [
-        "Bevi il tè la sera?"
-      ],
-      "keyGrammarPoint": "Pravilni glagol na -ere u drugom licu jednine."
-    },
-    {
-      "id": "recall-4",
-      "englishCue": "Oni uvijek rano dolaze.",
-      "spokenPauseSeconds": 6,
-      "targetItalian": "Loro arrivano sempre presto.",
-      "acceptableVariants": [
-        "Arrivano sempre presto."
-      ],
-      "keyGrammarPoint": "Treće lice množine na -are i prilozi."
-    }
-  ],
   "productionTask": {
     "prompt": "Napišite kratak sastavak od 3 do 5 rečenica na talijanskom o svojoj svakodnevnoj rutini. Koristite barem jedan glagol na -are, jedan na -ere, jedan na -ire s nastavkom -isc- i negaciju (non).",
-    "targetSentencesCount": 4,
     "targetStructures": [
       "Prezent pravilnih glagola (-are, -ere, -ire)",
       "Uporaba negacije 'non'",
       "Prilozi učestalosti (sempre, mai)"
     ],
+    "modelResponseEnglish": "Ujutro rano ustajem i pijem kavu. Nikada ne radim nedjeljom. Učim talijanski jezik i razumijem sva pravila. Navečer završavam svoju domaću zadaću.",
     "modelResponseItalian": "La mattina io mi alzo presto e bevo un caffè. Io non lavoro mai la domenica. Studio la lingua italiana e capisco tutte le regole. La sera finisco i miei compiti.",
-    "modelResponseEnglish": "In the morning I get up early and drink a coffee. I never work on Sunday. I study the Italian language and I understand all the rules. In the evening I finish my homework."
-  }
+    "targetSentencesCount": 4
+  },
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Ja nikad ne radim subotom.",
+      "targetItalian": "Io non lavorano mai di sabato.",
+      "keyGrammarPoint": "Negacija 'non' ispred glagola uz prilog 'mai'.",
+      "acceptableVariants": [
+        "Non lavoro mai di sabato."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Mi razumijemo ovo pitanje.",
+      "targetItalian": "Noi capiamo questa domanda.",
+      "keyGrammarPoint": "Glagol capire u 1. licu množine nema -isc-.",
+      "acceptableVariants": [
+        "Capiamo questa domanda."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Ti piješ čaj navečer?",
+      "targetItalian": "Tu bevi il tè la sera?",
+      "keyGrammarPoint": "Pravilni glagol na -ere u drugom licu jednine.",
+      "acceptableVariants": [
+        "Bevi il tè la sera?"
+      ],
+      "spokenPauseSeconds": 5
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Oni uvijek rano dolaze.",
+      "targetItalian": "Loro arrivano sempre presto.",
+      "keyGrammarPoint": "Treće lice množine na -are i prilozi.",
+      "acceptableVariants": [
+        "Arrivano sempre presto."
+      ],
+      "spokenPauseSeconds": 6
+    }
+  ]
 }

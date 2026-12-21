@@ -1,0 +1,517 @@
+{
+  "meta": {
+    "lessonId": "A2.01.L3",
+    "moduleId": "A2.01",
+    "cefrLevel": "A2",
+    "orderIndex": 3,
+    "title": "Vježba: Prošli događaji i nepravilni participi",
+    "objective": "Usvojiti i integrirati tvorbu i upotrebu prošlog vremena s glagolom avere te svladati najčešće nepravilne participe kroz praktične vježbe.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "passato_prossimo_avere",
+      "irregular_participles",
+      "past_time_markers"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Sveobuhvatni vodič kroz passato prossimo i nepravilne participe",
+    "conciseRule": "Passato prossimo gradi se s pomoću prezenta glagola avere ili essere te participa prošlog glavnog glagola. Većina prijelaznih glagola uzima avere. Pravilni participi završavaju na -ato, -uto i -ito, dok nepravilne oblike poput fatto, visto i preso morate naučiti napamet.",
+    "quickHook": "U čemu je fora? Talijanski perfekt se sastoji od dva dijela (pomagač + particip), slično kao u hrvatskom prošlom vremenu (sam radio), ali s puno strožom podjelom pomoćnih glagola.",
+    "patternFormula": "Osoba + avere (presente) + particip prošli (-ato/-uto/-ito ili nepravilni)",
+    "patternTable": [
+      {
+        "cue": "io (ho lavorato)",
+        "form": "ho + -ato",
+        "example": "Ho lavorato tutto il giorno."
+      },
+      {
+        "cue": "tu (hai capito)",
+        "form": "hai + -ito",
+        "example": "Hai capito la lezione?"
+      },
+      {
+        "cue": "lui/lei (ha fatto)",
+        "form": "ha + nepravilno",
+        "example": "Ha fatto una torta buonissima."
+      },
+      {
+        "cue": "noi (abbiamo letto)",
+        "form": "abbiamo + nepravilno",
+        "example": "Abbiamo letto quel libro."
+      },
+      {
+        "cue": "loro (hanno preso)",
+        "form": "hanno + nepravilno",
+        "example": "Hanno preso il treno."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izbor pomoćnog glagola",
+        "croatianLogic": "Hrvatski koristi samo pomoćni glagol biti (sam, si, je...).",
+        "italianLogic": "Talijanski koristi i avere i essere ovisno o prirodi glagola.",
+        "takeaway": "Većina glagola koji imaju objekt traži avere."
+      },
+      {
+        "aspect": "Vremenske oznake",
+        "croatianLogic": "Koristi izraze poput 'jučer', 'prije dva dana', 'prošli tjedan'.",
+        "italianLogic": "Koristi ieri, l'altro ieri, la settimana scorsa, fa (postavljeno iza vremena).",
+        "takeaway": "Pripazite na red riječi kod izraza 'prije tri dana' -> tre giorni fa."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola essere umjesto avere uz prijelazne glagole.",
+      "Zaboravljanje nepravilnih participskih nastavaka i građenje po pravilu na -ato."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Sono fatto la spesa.",
+        "right": "Ho fatto la spesa.",
+        "explanation": "Glagol fare traži pomoćni glagol avere, a ne essere."
+      },
+      {
+        "wrong": "Hai veduo questo film?",
+        "right": "Hai visto questo film?",
+        "explanation": "Particip glagola vedere je nepravilan i glasi visto, a ne veduo."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Ieri ho scritto una mail importante.",
+        "english": "Jučer sam napisao važnu e-poruku.",
+        "highlight": "ho scritto"
+      },
+      {
+        "italian": "L'anno scorso abbiamo visitato Roma.",
+        "english": "Prošle godine smo posjetili Rim.",
+        "highlight": "abbiamo visitato"
+      },
+      {
+        "italian": "Che cosa hai detto?",
+        "english": "Što si rekao?",
+        "highlight": "hai detto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "ieri",
+      "italian": "ieri",
+      "english": "jučer",
+      "partOfSpeech": "prilog",
+      "usageNote": "Osnovna vremenska oznaka za prošlost.",
+      "exampleItalian": "Ieri sono stato a casa.",
+      "exampleEnglish": "Jučer sam bio kod kuće."
+    },
+    {
+      "lemma": "l'altro ieri",
+      "italian": "l'altro ieri",
+      "english": "prekjučer",
+      "partOfSpeech": "izraz",
+      "usageNote": "Koristi se s određenim članom.",
+      "exampleItalian": "L'altro ieri ho comprato una macchina.",
+      "exampleEnglish": "Prekjučer sam kupio auto."
+    },
+    {
+      "lemma": "scorso",
+      "italian": "scorso / scorsa",
+      "english": "prošli / prošla",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Dolazi nakon imenice s članom (la settimana scorsa).",
+      "exampleItalian": "La settimana scorsa ho lavorato molto.",
+      "exampleEnglish": "Prošli tjedan sam puno radio."
+    },
+    {
+      "lemma": "fa",
+      "italian": "fa",
+      "english": "prije (vremenski pomak)",
+      "partOfSpeech": "prijedlog",
+      "usageNote": "Dolazi uvijek na kraj vremenskog izraza.",
+      "exampleItalian": "Tre giorni fa ho incontrato Marco.",
+      "exampleEnglish": "Prije tri dana sreo sam Marca."
+    },
+    {
+      "lemma": "fare",
+      "italian": "fare (fatto)",
+      "english": "učiniti / raditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izrazito čest nepravilan particip (fatto).",
+      "exampleItalian": "Ho fatto tutti i compiti.",
+      "exampleEnglish": "Napravio sam sve zadatke."
+    },
+    {
+      "lemma": "dire",
+      "italian": "dire (detto)",
+      "english": "reći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip je detto.",
+      "exampleItalian": "Che cosa hai detto?",
+      "exampleEnglish": "Što si rekao?"
+    },
+    {
+      "lemma": "vedere",
+      "italian": "vedere (visto)",
+      "english": "vidjeti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često korišten i oblik veduto, ali visto je češći.",
+      "exampleItalian": "Ho visto un bel film.",
+      "exampleEnglish": "Vidio sam dobar film."
+    },
+    {
+      "lemma": "prendere",
+      "italian": "prendere (preso)",
+      "english": "uzeti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip je preso.",
+      "exampleItalian": "Ho preso un caffè.",
+      "exampleEnglish": "Uzeo sam kavu."
+    },
+    {
+      "lemma": "scrivere",
+      "italian": "scrivere (scritto)",
+      "english": "pisati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip je scritto.",
+      "exampleItalian": "Ho scritto una lettera.",
+      "exampleEnglish": "Napisao sam pismo."
+    },
+    {
+      "lemma": "leggere",
+      "italian": "leggere (letto)",
+      "english": "čitati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip je letto.",
+      "exampleItalian": "Ho letto questo libro.",
+      "exampleEnglish": "Pročitao sam ovu knjigu."
+    },
+    {
+      "lemma": "già",
+      "italian": "già",
+      "english": "već",
+      "partOfSpeech": "prilog",
+      "usageNote": "Stavlja se između pomoćnog glagola i participa.",
+      "exampleItalian": "Ho già fatto la spesa.",
+      "exampleEnglish": "Već sam obavio kupovinu."
+    },
+    {
+      "lemma": "ancora",
+      "italian": "non... ancora",
+      "english": "još ne",
+      "partOfSpeech": "izraz",
+      "usageNote": "Negacija za radnju koja se još nije dogodila.",
+      "exampleItalian": "Non ho ancora letto il giornale.",
+      "exampleEnglish": "Još nisam pročitao novine."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana razgovaraju u uredu o tome što su radili proteklog vikenda.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Ciao Ana! Come è andato il tuo fine settimana?",
+        "english": "Bok Ana! Kako ti je prošao vikend?",
+        "note": "Pozdrav i uobičajeno pitanje o vikendu.",
+        "keyTokens": [
+          {
+            "surface": "è andato",
+            "lemma": "andare",
+            "partOfSpeech": "glagol (perfekt)",
+            "contextualMeaning": "je prošao",
+            "grammarNote": "Glagol andare koristi pomoćni glagol essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Ciao Marco! È stato bellissimo. Sabato ho fatto una gita fuori porta.",
+        "english": "Bok Marko! Bilo je prekrasno. U subotu sam išla na izlet izvan grada.",
+        "note": "Upotreba glagola fare u perfektu.",
+        "keyTokens": [
+          {
+            "surface": "ho fatto",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (perfekt)",
+            "contextualMeaning": "sam napravila",
+            "grammarNote": "Nepravilan particip glagola fare je fatto."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Davvero? E dove sei stata?",
+        "english": "Stvarno? I gdje si bila?",
+        "note": "Pitanje o lokaciji.",
+        "keyTokens": [
+          {
+            "surface": "sei stata",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (perfekt)",
+            "contextualMeaning": "si bila",
+            "grammarNote": "Ženski rod participa (stata) slaže se sa subjektom."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Sono andata al lago e ho visto un paesaggio meraviglioso.",
+        "english": "Išla sam na jezero i vidjela prekrasan krajolik.",
+        "note": "Kombinacija andare (essere) i vedere (avere).",
+        "keyTokens": [
+          {
+            "surface": "ho visto",
+            "lemma": "vedere",
+            "partOfSpeech": "glagol (perfekt)",
+            "contextualMeaning": "sam vidjela",
+            "grammarNote": "Nepravilan particip glagola vedere je visto."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Che bello! Io invece sono rimasto a casa e ho letto un libro interessante.",
+        "english": "Baš lijepo! Ja sam pak ostao kod kuće i pročitao zanimljivu knjigu.",
+        "note": "Korištenje glagola rimanere i leggere.",
+        "keyTokens": [
+          {
+            "surface": "ho letto",
+            "lemma": "leggere",
+            "partOfSpeech": "glagol (perfekt)",
+            "contextualMeaning": "sam pročitao",
+            "grammarNote": "Nepravilan particip glagola leggere je letto."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Hai scritto anche quella relazione per lunedì?",
+        "english": "Jesi li napisao i ono izvješće za ponedjeljak?",
+        "note": "Pitanje o poslovnim obavezama.",
+        "keyTokens": [
+          {
+            "surface": "Hai scritto",
+            "lemma": "scrivere",
+            "partOfSpeech": "glagol (perfekt)",
+            "contextualMeaning": "Si napisao",
+            "grammarNote": "Nepravilan particip glagola scrivere je scritto."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, l'ho scritta ieri sera.",
+        "english": "Da, napisao sam ju sinoć.",
+        "note": "Slaže se izravni objekt s participom kod povratnih i zamjeničkih oblika.",
+        "keyTokens": [
+          {
+            "surface": "l'ho scritta",
+            "lemma": "scrivere",
+            "partOfSpeech": "glagol + zamjenica",
+            "contextualMeaning": "napisao sam ju",
+            "grammarNote": "Kod izravnih zamjenica (lo, la, li, le) particip se slaže u rodu i broju."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Ieri tu ___ una lettera molto lunga.",
+      "answer": "hai scritto",
+      "distractors": [
+        "hai scrivuto",
+        "sei scritto",
+        "hai scrito"
+      ],
+      "englishTranslation": "Jučer si napisao jako dugo pismo.",
+      "grammarTag": "irregular_participles",
+      "explanationEnglish": "Pravilni oblik glagola scrivere u 2. licu jednine s avere jest hai scritto.",
+      "whyExplanation": "Glagol scrivere ima nepravilan particip scritto, a lice tu traži pomoćni oblik hai."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Noi ___ un film bellissimo la settimana scorsa.",
+      "answer": "abbiamo visto",
+      "distractors": [
+        "siamo visti",
+        "abbiamo veduto",
+        "avons visto"
+      ],
+      "englishTranslation": "Gledali smo prekrasan film prošli tjedan.",
+      "grammarTag": "passato_prossimo_avere",
+      "explanationEnglish": "Za 1. lice množine (noi) glagol vedere koristi pomoćni glagol avere (abbiamo) i particip visto.",
+      "whyExplanation": "Prijelazni glagol vedere uzima avere, a najčešći oblik participa je visto."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Che cosa ___ tu ieri?",
+      "answer": "hai fatto",
+      "distractors": [
+        "sei fatto",
+        "hai finto",
+        "hai faceva"
+      ],
+      "englishTranslation": "Što si radio jučer?",
+      "grammarTag": "irregular_participles",
+      "explanationEnglish": "Glagol fare ima nepravilan particip fatto, a u 2. licu jednine ide s hai.",
+      "whyExplanation": "Pitanja o radnjama u prošlosti s glagolom fare traže oblik hai fatto."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Loro ___ tre giorni fa.",
+      "answer": "sono partiti",
+      "distractors": [
+        "hanno partito",
+        "sono partito"
+      ],
+      "englishTranslation": "Oni su otputovali prije tri dana.",
+      "grammarTag": "past_time_markers",
+      "explanationEnglish": "Glagol partire je neprelazan i glagol kretanja, stoga uzima essere (sono partiti) te vremensku oznaku fa.",
+      "whyExplanation": "Izraz fa dolazi na kraj rečenice, a glagol partire tvori perfekt s pomoćnim glagolom essere."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "fare",
+      "tense": "passato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ la spesa al supermercato.",
+      "conjugatedAnswer": "ho fatto",
+      "distractors": [
+        "sono fatto",
+        "ho faceva",
+        "ho farto"
+      ],
+      "englishTranslation": "Obavio sam kupovinu u supermarketu.",
+      "explanationEnglish": "Prvo lice jednine glagola fare u perfektu glasi ho fatto.",
+      "whyExplanation": "Avere u 1. licu je ho, a particip od fare je fatto."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "dire",
+      "tense": "passato prossimo",
+      "person": "lui",
+      "contextSentenceWithBlank": "Lui non mi ___ niente.",
+      "conjugatedAnswer": "ha detto",
+      "distractors": [
+        "è detto",
+        "ha dicuto",
+        "ha dicendo"
+      ],
+      "englishTranslation": "On mi nije ništa rekao.",
+      "explanationEnglish": "Treće lice jednine glagola dire u perfektu glasi ha detto.",
+      "whyExplanation": "Particip glagola dire je detto, a pomoćni glagol za lui je ha."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "leggere",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ un libro interessante.",
+      "conjugatedAnswer": "abbiamo letto",
+      "distractors": [
+        "siamo letti",
+        "abbiamo legguto",
+        "avevamo letto"
+      ],
+      "englishTranslation": "Pročitali smo zanimljivu knjigu.",
+      "explanationEnglish": "Prvo lice množine glagola leggere glasi abbiamo letto.",
+      "whyExplanation": "Pomoćni glagol za noi je abbiamo, a particip od leggere je letto."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "prendere",
+      "tense": "passato prossimo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Voi ___ il treno in orario?",
+      "conjugatedAnswer": "avete preso",
+      "distractors": [
+        "siete presi",
+        "avete prenduto",
+        "avete presato"
+      ],
+      "englishTranslation": "Jeste li vi uhvatili vlak na vrijeme?",
+      "explanationEnglish": "Drugo lice množine glagola prendere glasi avete preso.",
+      "whyExplanation": "Za voi koristimo avete, dok je nepravilan particip od prendere preso."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Jučer sam kupio novi auto.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ieri ho comprato una macchina nuova.",
+      "acceptableVariants": [
+        "Ieri ho comprato una nuova automobile."
+      ],
+      "keyGrammarPoint": "Upotreba priložne oznake ieri, pomoćnog glagola avere i redovnog participa na -ato."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Što si rekao jučer?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Che cosa hai detto ieri?",
+      "acceptableVariants": [
+        "Cosa hai detto ieri?"
+      ],
+      "keyGrammarPoint": "Nepravilan particip glagola dire (detto) u upitnoj rečenici."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Prošli tjedan smo vidjeli prekrasnu izložbu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La settimana scorsa abbiamo visto una mostra meravigliosa.",
+      "acceptableVariants": [
+        "La scorsa settimana abbiamo visto una bella mostra."
+      ],
+      "keyGrammarPoint": "Izraz la settimana scorsa i nepravilan particip visto."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "ho fatto",
+      "croatian": "učinio sam / napravio sam"
+    },
+    {
+      "italian": "hai detto",
+      "croatian": "rekao si"
+    },
+    {
+      "italian": "abbiamo visto",
+      "croatian": "vidjeli smo"
+    },
+    {
+      "italian": "avete preso",
+      "croatian": "uzeli ste"
+    },
+    {
+      "italian": "hanno scritto",
+      "croatian": "napisali su"
+    },
+    {
+      "italian": "tre giorni fa",
+      "croatian": "prije tri dana"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite sugovorniku što ste radili prošlu subotu.",
+      "targetItalian": "Sabato scorso ho fatto una passeggiata in centro.",
+      "acceptableVariants": [
+        "Sabato scorso sono stato al mare."
+      ],
+      "whyExplanation": "Koristite prošlo vrijeme za opisivanje završenih vikend aktivnosti."
+    },
+    {
+      "cueCroatian": "Upitajte kolegu je li pročitao izvješće.",
+      "targetItalian": "Hai letto la relazione?",
+      "acceptableVariants": [
+        "Hai già letto il rapporto?"
+      ],
+      "whyExplanation": "Upitna rečenica u perfektu s nepravilnim participom letto."
+    }
+  ]
+}

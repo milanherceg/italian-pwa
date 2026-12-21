@@ -40,6 +40,10 @@ import {
   buildExerciseQueue,
   type LessonExercise,
 } from "@/lib/lesson/buildExerciseQueue";
+import {
+  getVocabExampleHr,
+  getVocabMeaningHr,
+} from "@/lib/lesson/croatian-fields";
 import { convertExerciseFallback } from "@/lib/lesson/convertExerciseFallback";
 import {
   clearLessonDraft,
@@ -670,11 +674,11 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
         cardType: "vocabulary",
         lemma: item.lemma,
         frontItalian: item.italian,
-        backEnglish: item.english,
+        backEnglish: getVocabMeaningHr(item),
         contextSentence: item.exampleItalian,
         grammarTag: lesson.meta.grammarTags[0],
         exampleIt: item.exampleItalian,
-        exampleHr: item.exampleEnglish,
+        exampleHr: getVocabExampleHr(item),
         sourceLabel: `${lesson.meta.lessonId} · ${lesson.meta.title}`,
       });
       setSavedVocabLemmas((prev) => {
@@ -1059,7 +1063,7 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                         )}
                         <span lang="it">{item.italian}</span>
                         <span className="text-muted-foreground">
-                          · {item.english}
+                          · {getVocabMeaningHr(item)}
                         </span>
                       </button>
                     );

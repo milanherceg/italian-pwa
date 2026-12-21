@@ -1,0 +1,607 @@
+{
+  "meta": {
+    "lessonId": "B1.07.L2",
+    "moduleId": "B1.07",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Izražavanje sumnje, emocija i nesigurnosti",
+    "objective": "Usvajanje naprednog vokabulara i kolokacija za opisivanje unutarnjih stanja, sumnji, nade i emocionalnih reakcija u suvremenom talijanskom jeziku.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "congiuntivo_passato",
+      "subjunctive_triggers",
+      "same_subject_infinitive"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kombinacije i kolokacije s konjunktivom",
+    "conciseRule": "U talijanskom jeziku izrazi sumnje, emocija i nade redovito traže konjunktiv u zavisnoj rečenici ako se subjekti razlikuju. Kada je subjekt u glavnoj i zavisnoj rečenici isti, koristimo prijedlog 'di' i infinitiv umjesto konjunktiva. Pazite na lažne prijatelje poput 'delusione' (razočaranje, a ne iluzija).",
+    "quickHook": "U čemu je fora? Kada se u rečenici mijenja osoba, glagoli poput 'sperare' ili 'dubitare' traže 'che' i konjunktiv. Ako ja nadam se da ću ja nešto učiniti, odmah prelazimo na infinitiv s 'di'.",
+    "patternFormula": "Glavni glagol (sumnja/emocija) + [che + subjekt + congiuntivo] ILI [di + infinitiv]",
+    "patternTable": [
+      {
+        "cue": "Sumnja / Dubito che",
+        "form": "dubito che sia vero",
+        "example": "Dubito che tu abbia ragione."
+      },
+      {
+        "cue": "Nada / Spero che",
+        "form": "spero che sia arrivato",
+        "example": "Spero che Marco abbia risolto."
+      },
+      {
+        "cue": "Isti subjekt / Spero di",
+        "form": "spero di capire",
+        "example": "Spero di capire la situazione."
+      },
+      {
+        "cue": "Emocija / Mi dispiace che",
+        "form": "mi dispiace che tu abbia perso",
+        "example": "Mi dispiace che tu abbia perso il treno."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje želje za istim subjektom",
+        "croatianLogic": "Hrvatski koristi veznik 'da' uz prezent (Nadam se da ću uspjeti).",
+        "italianLogic": "Talijanski koristi isključivo prijedlog 'di' i infinitiv (Spero di riuscire).",
+        "takeaway": "Nakon istog subjekta u glavnoj i zavisnoj rečenici nikada ne ide 'che' + konjunktiv, već 'di' + infinitiv."
+      },
+      {
+        "aspect": "Lažni prijatelji (falsi amici)",
+        "croatianLogic": "Riječ 'deluzija' u hrvatskom označava suludu ideju ili obmanu.",
+        "italianLogic": "Talijanska riječ 'delusione' znači razočaranje.",
+        "takeaway": "Budite oprezni s imenicom 'delusione'; ona označava emocionalni pad ili razočaranje."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje indikativa umjesto konjunktiva nakon glagola sumnje i straha.",
+      "Korištenje 'che' kada su subjekti u glavnoj i zavisnoj rečenici potpuno isti."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Spero che ho capito.",
+        "right": "Spero di aver capito.",
+        "explanation": "Kada je subjekt u obje rečenice isti ('ja'), obavezno se koristi 'di' i infinitiv."
+      },
+      {
+        "wrong": "Penso che lui è sincero.",
+        "right": "Penso che lui sia sincero.",
+        "explanation": "Glagol 'pensare' u značenju mišljenja ili nesigurnosti u zavisnoj rečenici traži konjunktiv."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Temo che tu non abbia capito la gravità della situazione.",
+        "english": "Bojim se da nisi shvatio ozbiljnost situacije.",
+        "highlight": "Temo che tu non abbia capito"
+      },
+      {
+        "italian": "Spero sinceramente di ricevere notizie positive entro domani.",
+        "english": "Iskreno se nadam da ću primiti pozitivne vijesti do sutra.",
+        "highlight": "Spero sinceramente di ricevere"
+      },
+      {
+        "italian": "Nonostante la grande delusione, non dobbiamo perdere la speranza.",
+        "english": "Unatoč velikom razočaranju, ne smijemo izgubiti nadu.",
+        "highlight": "grande delusione"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il dubbio",
+      "italian": "il dubbio",
+      "english": "sumnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u frazi 'mettere in dubbio' (dovesti u sumnju).",
+      "exampleItalian": "Questo fatto non lascia alcun dubbio.",
+      "exampleEnglish": "Ova činjenica ne ostavlja nikakvu sumnju."
+    },
+    {
+      "lemma": "la delusione",
+      "italian": "la delusione",
+      "english": "razočaranje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Lažni prijatelj! Ne znači iluzija, već isključivo razočaranje.",
+      "exampleItalian": "La sua risposta è stata una grande delusione.",
+      "exampleEnglish": "Njegov odgovor je bio veliko razočaranje."
+    },
+    {
+      "lemma": "la speranza",
+      "italian": "la speranza",
+      "english": "nada",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često dolazi u kolokaciji 'perdere la speranza' (izgubiti nadu).",
+      "exampleItalian": "L'ultima a morire è la speranza.",
+      "exampleEnglish": "Nada umire posljednja."
+    },
+    {
+      "lemma": "la preoccupazione",
+      "italian": "la preoccupazione",
+      "english": "zabrinutost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izvedeno od glagola 'preoccuparsi' (zabrinjavati se).",
+      "exampleItalian": "Le sue preoccupazioni sono completamente infondate.",
+      "exampleEnglish": "Njegove brige su potpuno neutemeljene."
+    },
+    {
+      "lemma": "temere",
+      "italian": "temere",
+      "english": "bojati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalniji sinonim za 'aver paura', redovito traži konjunktiv.",
+      "exampleItalian": "Temo che sia troppo tardi per rimediare.",
+      "exampleEnglish": "Bojim se da je prekasno za ispravljanje."
+    },
+    {
+      "lemma": "dubitare",
+      "italian": "dubitare",
+      "english": "sumnjati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Glagol koji izražava sumnju i pokreće konjunktiv u zavisnoj rečenici.",
+      "exampleItalian": "Dubito che loro abbiano capito il problema.",
+      "exampleEnglish": "Sumnjam da su oni shvatili problem."
+    },
+    {
+      "lemma": "sperare",
+      "italian": "sperare",
+      "english": "nadati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Ako je subjekt isti, slijedi prijedlog 'di' i infinitiv.",
+      "exampleItalian": "Spero di vederti presto a Roma.",
+      "exampleEnglish": "Nadam se da ću te uskoro vidjeti u Rimu."
+    },
+    {
+      "lemma": "immaginare",
+      "italian": "immaginare",
+      "english": "zamišljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u uvjerenjima ili pretpostavkama s konjunktivom.",
+      "exampleItalian": "Immagino che tu sia stanco dopo il viaggio.",
+      "exampleEnglish": "Pretpostavljam da si umoran nakon puta."
+    },
+    {
+      "lemma": "incerto",
+      "italian": "incerto, incerta",
+      "english": "nesiguran",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje stanje neodlučnosti ili nestabilne situacije.",
+      "exampleItalian": "Il futuro economico appare ancora molto incerto.",
+      "exampleEnglish": "Ekonomska budućnost čini se još uvijek vrlo neizvjesnom."
+    },
+    {
+      "lemma": "preoccupato",
+      "italian": "preoccupato, preoccupata",
+      "english": "zabrinut",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Koristi se uz pomoćni glagol 'essere' ili 'stare'.",
+      "exampleItalian": "Sono molto preoccupato per i risultati dell'esame.",
+      "exampleEnglish": "Vrlo sam zabrinut zbog rezultata ispita."
+    },
+    {
+      "lemma": "deluso",
+      "italian": "deluso, delusa",
+      "english": "razočaran",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Često se koristi s prijedlogom 'da' za označavanje uzroka.",
+      "exampleItalian": "È rimasto deluso dal comportamento dei colleghi.",
+      "exampleEnglish": "Ostao je razočaran ponašanjem kolega."
+    },
+    {
+      "lemma": "ansioso",
+      "italian": "ansioso, ansiosa",
+      "english": "anksiozan / napet",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Može značiti i 'nestrpljiv' u pozitivnom kontekstu (ansioso di sapere).",
+      "exampleItalian": "Sono ansioso di conoscere la tua decisione finale.",
+      "exampleEnglish": "Nestrpljiv sam saznati tvoju konačnu odluku."
+    },
+    {
+      "lemma": "forse",
+      "italian": "forse",
+      "english": "možda",
+      "partOfSpeech": "prilog",
+      "usageNote": "Neutralni prilog za izražavanje mogućnosti.",
+      "exampleItalian": "Forse domani faremo una gita fuori porta.",
+      "exampleEnglish": "Možda ćemo sutra ići na izlet izvan grada."
+    },
+    {
+      "lemma": "probabilmente",
+      "italian": "probabilmente",
+      "english": "vjerojatno",
+      "partOfSpeech": "prilog",
+      "usageNote": "Ukazuje na visok stupanj vjerojatnosti.",
+      "exampleItalian": "Questo progetto richiederà probabilmente più tempo.",
+      "exampleEnglish": "Ovaj projekt vjerojatno će zahtijevati više vremena."
+    },
+    {
+      "lemma": "purtroppo",
+      "italian": "purtroppo",
+      "english": "nažalost",
+      "partOfSpeech": "prilog",
+      "usageNote": "Vrlo česta uvodna riječ za izražavanje žaljenja.",
+      "exampleItalian": "Purtroppo non abbiamo trovato i biglietti.",
+      "exampleEnglish": "Nažalost nismo našli ulaznice."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marta i Mateo razgovaraju u uredu o neočekivanim poslovnim vijestima i svojim sumnjama u vezi s novim projektom.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "italian": "Ciao Mateo, hai saputo le ultime notizie riguardo al contratto con il nostro cliente principale?",
+        "english": "Bok Mateo, jesi li čuo najnovije vijesti u vezi s ugovorom s našim glavnim klijentom?",
+        "note": "Uobičajeni prijateljski početak poslovnog razgovora.",
+        "keyTokens": [
+          {
+            "surface": "notizie",
+            "lemma": "la notizia",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "vijesti",
+            "grammarNote": "Množina imenice 'la notizia'."
+          },
+          {
+            "surface": "riguardo",
+            "lemma": "riguardo",
+            "partOfSpeech": "prijedložni izraz",
+            "contextualMeaning": "u vezi s",
+            "grammarNote": "Koristi se s prijedlogom 'a'."
+          }
+        ]
+      },
+      {
+        "speaker": "Mateo",
+        "italian": "Sì, ho letto la mail questa mattina e temo che la situazione sia molto più complessa del previsto.",
+        "english": "Da, pročitao sam mail jutros i bojim se da je situacija puno složenija nego što je predviđeno.",
+        "note": "Glagol 'temere' zahtijeva konjunktiv u zavisnoj rečenici.",
+        "keyTokens": [
+          {
+            "surface": "temo",
+            "lemma": "temere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "bojim se",
+            "grammarNote": "Prezent glagola temere, 1. lice jednine."
+          },
+          {
+            "surface": "complessa",
+            "lemma": "complesso",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "složena",
+            "grammarNote": "Ženski rod pridjeva prema imenici 'situazione'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marta",
+        "italian": "Immagino che tu sia preoccupato, ma dubito fortemente che loro vogliano cancellare tutto.",
+        "english": "Pretpostavljam da si zabrinut, ali snažno sumnjam da oni žele sve otkazati.",
+        "note": "Kombinacija 'immaginare' i 'dubitare' s oblicima konjunktiva.",
+        "keyTokens": [
+          {
+            "surface": "preoccupato",
+            "lemma": "preoccupato",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "zabrinut",
+            "grammarNote": "Muški rod pridjeva za govornika."
+          },
+          {
+            "surface": "dubito",
+            "lemma": "dubitare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "sumnjam",
+            "grammarNote": "Uvodi rečenicu sa sumnjom."
+          }
+        ]
+      },
+      {
+        "speaker": "Mateo",
+        "italian": "Spero sinceramente di sbagliarmi, eppure sento che c'è un grosso dubbio nell'aria.",
+        "english": "Iskreno se nadam da se varam, pa ipak osjećam da je velika sumnja u zraku.",
+        "note": "Isti subjekt u prvoj rečenici traži 'di' + infinitiv.",
+        "keyTokens": [
+          {
+            "surface": "spero",
+            "lemma": "sperare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "nadam se",
+            "grammarNote": "Nakon 'spero' slijedi 'di' jer je subjekt isti."
+          },
+          {
+            "surface": "dubbio",
+            "lemma": "il dubbio",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "sumnja",
+            "grammarNote": "Osnovna imenica za nesigurnost."
+          }
+        ]
+      },
+      {
+        "speaker": "Marta",
+        "italian": "Non dobbiamo cedere alla delusione prima di aver esaminato tutte le opzioni possibili.",
+        "english": "Ne smijemo podleći razočaranju prije nego što proučimo sve moguće opcije.",
+        "note": "Imenica 'delusione' ovdje označava razočaranje, a ne iluziju.",
+        "keyTokens": [
+          {
+            "surface": "delusione",
+            "lemma": "la delusione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "razočaranje",
+            "grammarNote": "Važan lažni prijatelj za govornike hrvatskog."
+          },
+          {
+            "surface": "opzioni",
+            "lemma": "l'opzione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "opcije",
+            "grammarNote": "Množina od 'opzione'."
+          }
+        ]
+      },
+      {
+        "speaker": "Mateo",
+        "italian": "Hai ragione, forse sono stato troppo pessimista riguardo al futuro immediato.",
+        "english": "U pravu si, možda sam bio previše pesimističan u vezi s neposrednom budućnošću.",
+        "note": "Prilog 'forse' ublažava ton izjave.",
+        "keyTokens": [
+          {
+            "surface": "forse",
+            "lemma": "forse",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "možda",
+            "grammarNote": "Nepromjenjivi prilog za vjerojatnost."
+          },
+          {
+            "surface": "pessimista",
+            "lemma": "pessimista",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "pesimističan",
+            "grammarNote": "Pridjev s istim oblikom za muški i ženski rod u jednini."
+          }
+        ]
+      },
+      {
+        "speaker": "Marta",
+        "italian": "Esatto, conserviamo la speranza e affrontiamo questo problema con calma e determinazione.",
+        "english": "Tako je, sačuvajmo nadu i suočimo se s ovim problemom mirno i odlučno.",
+        "note": "Imperativ u funkciji ohrabrenja.",
+        "keyTokens": [
+          {
+            "surface": "speranza",
+            "lemma": "la speranza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "nada",
+            "grammarNote": "Ključna pozitivna imenica u leksikonu."
+          },
+          {
+            "surface": "determinazione",
+            "lemma": "la determinazione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "odlučnost",
+            "grammarNote": "Apstraktna imenica na -zione."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Dubito fortemente che lui ___ la verità su questa faccenda.",
+      "answer": "dica",
+      "distractors": [
+        "dice",
+        "dirà",
+        "disse"
+      ],
+      "englishTranslation": "Snažno sumnjam da on govori istinu o ovoj stvari.",
+      "grammarTag": "subjunctive_triggers",
+      "explanationEnglish": "Glagol 'dubitare' u glavnoj rečenici traži konjunktiv prezenta ('dica') u zavisnoj rečenici."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Spero sinceramente ___ di persona la prossima settimana.",
+      "answer": "di incontrarti",
+      "distractors": [
+        "che ti incontro",
+        "di incontrare te",
+        "che ti incontrerò"
+      ],
+      "englishTranslation": "Iskreno se nadam da ću te sresti osobno sljedeći tjedan.",
+      "grammarTag": "same_subject_infinitive",
+      "explanationEnglish": "Kada je subjekt u glavnoj i zavisnoj rečenici isti, koristimo strukturu s prijedlogom 'di' i infinitivom."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Questa improvvisa sconfitta è stata una grande ___ per tutti noi.",
+      "answer": "delusione",
+      "distractors": [
+        "illusione",
+        "soluzione"
+      ],
+      "englishTranslation": "Ovaj iznenadni poraz bio je veliko razočaranje za sve nas.",
+      "grammarTag": "lexical_false_friends",
+      "explanationEnglish": "Talijanska riječ 'delusione' znači razočaranje, što je čest lažni prijatelj za govornike hrvatskog."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Temo che la riunione di oggi ___ rimandata a data da destinarsi.",
+      "answer": "sia",
+      "distractors": [
+        "è",
+        "sarà",
+        "fu"
+      ],
+      "englishTranslation": "Bojim se da je današnji sastanak odgođen do daljnjega.",
+      "grammarTag": "congiuntivo_passato",
+      "explanationEnglish": "Nakon glagola straha i sumnje 'temere' u pasivnoj konstrukciji koristimo pomoćni glagol u konjunktivu ('sia')."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Il futuro economico rimane molto ___ a causa della crisi globale.",
+      "answer": "incerto",
+      "distractors": [
+        "certo",
+        "sicuro",
+        "chiaro"
+      ],
+      "englishTranslation": "Ekonomska budućnost ostaje vrlo neizvjesna zbog globalne krize.",
+      "grammarTag": "adjective_agreement",
+      "explanationEnglish": "Pridjev 'incerto' opisuje stanje neizvjesnosti i slaže se s rodom i brojem subjekta."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "temere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ che questo progetto comporti troppi rischi finanziari.",
+      "conjugatedAnswer": "temo",
+      "distractors": [
+        "temi",
+        "teme",
+        "temiamo"
+      ],
+      "englishTranslation": "Bojim se da ovaj projekt nosi previše financijskih rizika.",
+      "explanationEnglish": "Prvo lice jednine prezenta glagola 'temere' glasi 'temo'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "dubitare",
+      "tense": "congiuntivo presente",
+      "person": "tu",
+      "contextSentenceWithBlank": "Dubito che tu ___ le reali intenzioni del nostro partner.",
+      "conjugatedAnswer": "abbia capito",
+      "distractors": [
+        "capisci",
+        "capirai",
+        "capiva"
+      ],
+      "englishTranslation": "Sumnjam da si shvatio stvarne namjere našeg partnera.",
+      "explanationEnglish": "Za izražavanje prošle radnje u konjunktivu nakon sumnje koristimo konjunktiv prošli od glagola 'capire'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "sperare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ di trovare una soluzione pacifica al più presto.",
+      "conjugatedAnswer": "speriamo",
+      "distractors": [
+        "sperate",
+        "sperano",
+        "spero"
+      ],
+      "englishTranslation": "Mi se nadamo da ćemo pronaći mirno rješenje što je prije moguće.",
+      "explanationEnglish": "Prvo lice množine glagola 'sperare' glasi 'speriamo'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "essere",
+      "tense": "congiuntivo presente",
+      "person": "egli / ella",
+      "contextSentenceWithBlank": "Immagino che Marco ___ molto felice per la promozione.",
+      "conjugatedAnswer": "sia",
+      "distractors": [
+        "è",
+        "fosse",
+        "sarà"
+      ],
+      "englishTranslation": "Pretpostavljam da je Marco jako sretan zbog promaknuća.",
+      "explanationEnglish": "Treće lice jednine konjunktiva prezenta glagola 'essere' glasi 'sia'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Bojim se da niste dobro razumjeli moje pitanje.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Temo che Lei non abbia capito bene la mia domanda.",
+      "acceptableVariants": [
+        "Ho paura che Lei non abbia capito la mia domanda."
+      ],
+      "keyGrammarPoint": "Temere + che + congiuntivo passato (abbiate/abbia capito)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Nadam se da ću uskoro dobiti dobre vijesti.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Spero di ricevere presto buone notizie.",
+      "acceptableVariants": [
+        "Spero di avere presto buone notizie."
+      ],
+      "keyGrammarPoint": "Isti subjekt zahtijeva 'spero di' + infinitiv."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Sumnjam da su oni zaboravili naš dogovor.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dubito che loro abbiano dimenticato il nostro accordo.",
+      "acceptableVariants": [
+        "Dubito che abbiano dimenticato il nostro accordo."
+      ],
+      "keyGrammarPoint": "Dubitare + che + congiuntivo passato."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Ovaj neuspjeh je bio veliko razočaranje za cijelu momčad.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Questo fallimento è stato una grande delusione per tutta la squadra.",
+      "acceptableVariants": [
+        "Questa sconfitta è stata una grande delusione per la squadra."
+      ],
+      "keyGrammarPoint": "Korištenje imenice 'delusione' u značenju razočaranja."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il dubbio",
+      "croatian": "sumnja"
+    },
+    {
+      "italian": "la delusione",
+      "croatian": "razočaranje"
+    },
+    {
+      "italian": "la speranza",
+      "croatian": "nada"
+    },
+    {
+      "italian": "temere",
+      "croatian": "bojati se"
+    },
+    {
+      "italian": "dubitare",
+      "croatian": "sumnjati"
+    },
+    {
+      "italian": "incerto",
+      "croatian": "nesiguran"
+    },
+    {
+      "italian": "purtroppo",
+      "croatian": "nažalost"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite da se nadate brzom rješenju ovog problema.",
+      "targetItalian": "Spero di trovare presto una soluzione a questo problema.",
+      "acceptableVariants": [
+        "Spero che si trovi presto una soluzione."
+      ],
+      "whyExplanation": "Kod istog subjekta koristite konstrukciju 'sperare di' + infinitiv."
+    },
+    {
+      "cueCroatian": "Izrazite sumnju da je on rekao istinu o tome.",
+      "targetItalian": "Dubito che lui abbia detto la verità su questa cosa.",
+      "acceptableVariants": [
+        "Dubito che abbia detto la verità."
+      ],
+      "whyExplanation": "Glagol sumnje traži konjunktiv prošli kada je radnja u zavisnoj rečenici već završena."
+    }
+  ]
+}

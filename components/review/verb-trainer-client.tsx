@@ -820,9 +820,9 @@ export function VerbTrainerClient({ embedded = false }: { embedded?: boolean }) 
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
               {VERB_PERSONS.map((person, idx) => {
                 const form =
-                  currentQuestion.verb.conjugations[currentQuestion.tense][
+                  currentQuestion.verb.conjugations[currentQuestion.tense]?.[
                     idx
-                  ];
+                  ] ?? "—";
                 const isTarget = person === currentQuestion.person;
                 return (
                   <div

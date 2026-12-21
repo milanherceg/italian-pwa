@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import type { ActiveRecallDrill } from "@/lib/schemas/lesson";
+import { getRecallCueHr } from "@/lib/lesson/croatian-fields";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 
 interface StepRecallProps {
@@ -109,7 +110,7 @@ export function StepRecall({
             Izrazi na talijanskom:
           </span>
           <CardTitle className="text-lg leading-snug">
-            „{current.englishCue}”
+            „{getRecallCueHr(current)}”
           </CardTitle>
           {current.keyGrammarPoint && (
             <CardDescription className="text-xs">

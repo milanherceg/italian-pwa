@@ -10,6 +10,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { useKeyboardShortcuts } from "@/lib/hooks/use-keyboard-shortcuts";
 import type { ClozeDrill, VerbDrill } from "@/lib/schemas/lesson";
+import {
+  getDrillExplanationHr,
+  getDrillTranslationHr,
+} from "@/lib/lesson/croatian-fields";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { cn } from "@/lib/utils";
 
@@ -81,8 +85,8 @@ export function StepDrills({
         [c.answer, ...c.distractors.slice(0, 3)],
         `cloze-${c.id}-${c.answer}`
       ),
-      englishTranslation: c.englishTranslation,
-      explanationEnglish: c.explanationEnglish,
+      englishTranslation: getDrillTranslationHr(c),
+      explanationEnglish: getDrillExplanationHr(c),
     }));
 
     const verbItems: UnifiedDrillItem[] = verbDrills.map((v) => ({
@@ -95,8 +99,8 @@ export function StepDrills({
         [v.conjugatedAnswer, ...v.distractors.slice(0, 3)],
         `verb-${v.id}-${v.conjugatedAnswer}`
       ),
-      englishTranslation: v.englishTranslation,
-      explanationEnglish: v.explanationEnglish,
+      englishTranslation: getDrillTranslationHr(v),
+      explanationEnglish: getDrillExplanationHr(v),
     }));
 
     return [...clozeItems, ...verbItems];

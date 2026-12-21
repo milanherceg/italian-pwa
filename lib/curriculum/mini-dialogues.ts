@@ -1590,6 +1590,383 @@ export const MINI_DIALOGUES: readonly MiniDialogue[] = [
       },
     ],
   },
+
+  // =========================================================================
+  // C1 — 1. Pregovori i diplomatsko neslaganje na sastanku u Bologni
+  // =========================================================================
+  {
+    dialogueId: "dlg-c1-bologna-pregovori",
+    cefrLevel: "C1",
+    title: "Trattativa e dissenso diplomatico a Bologna",
+    topicTag: "Poslovni pregovori i diplomacija",
+    settingCroatian: "Sala za sastanke u poslovnom centru u Bologni, pregovor o ugovornim rokovima",
+    register: "formal",
+    culturalNote:
+      "U talijanskom poslovnom okruženju izravno odbijanje ('No, è impossibile') smatra se nediplomatskim. Umjesto toga koriste se formule ograđivanja ('avrei qualche riserva', 'temo che', 'tutt'al più') kako bi se sačuvao odnos i otvorio prostor za kompromis.",
+    turns: [
+      {
+        index: 0,
+        speaker: "Dott. Ferri",
+        role: "Direktor razvoja",
+        italian:
+          "Avendo già esaminato la bozza del contratto, ritengo che la scadenza fissata al trenta giugno sia senz'altro ambiziosa.",
+        croatian:
+          "Budući da sam već pregledao nacrt ugovora, smatram da je rok postavljen na trideseti lipnja bez sumnje ambiciozan.",
+        tokens: [
+          {
+            surface: "Avendo già esaminato",
+            lemma: "esaminare",
+            contextualMeaning: "budući da sam već pregledao",
+            grammarNote: "gerundio composto (implicitna uzročna rečenica)",
+          },
+          {
+            surface: "bozza",
+            lemma: "bozza",
+            contextualMeaning: "nacrt / radna verzija",
+            grammarNote: "imenica ž.r.",
+          },
+          {
+            surface: "senz'altro",
+            lemma: "senz'altro",
+            contextualMeaning: "bez sumnje / zasigurno",
+            grammarNote: "prilog visokog registra",
+          },
+        ],
+      },
+      {
+        index: 1,
+        speaker: "Elena",
+        role: "Voditeljica projekta",
+        italian:
+          "Capisco perfettamente la sua posizione; tuttavia, qualora rinviassimo la consegna, rischieremmo di compromettere l'intera campagna autunnale.",
+        croatian:
+          "Potpuno razumijem vaš stav; međutim, ukoliko bismo odgodili isporuku, riskirali bismo ugroziti cijelu jesensku kampanju.",
+        tokens: [
+          {
+            surface: "qualora rinviassimo",
+            lemma: "rinviare",
+            contextualMeaning: "ukoliko bismo odgodili",
+            grammarNote: "veznik + congiuntivo imperfetto",
+          },
+          {
+            surface: "compromettere",
+            lemma: "compromettere",
+            contextualMeaning: "ugroziti / kompromitirati",
+            grammarNote: "infinitiv",
+          },
+        ],
+      },
+      {
+        index: 2,
+        speaker: "Dott. Ferri",
+        role: "Direktor razvoja",
+        italian:
+          "Mi permetto di dissentire su un dettaglio: non è la qualità a mancare, bensì il margine tecnico per effettuare i collaudi.",
+        croatian:
+          "Dopuštam si ne složiti se oko jednog detalja: ne nedostaje kvaliteta, nego tehnički prostor za provođenje testiranja.",
+        tokens: [
+          {
+            surface: "Mi permetto di dissentire",
+            lemma: "dissentire",
+            contextualMeaning: "dopuštam si izraziti neslaganje",
+            grammarNote: "diplomatska formula ublažavanja",
+          },
+          {
+            surface: "bensì",
+            lemma: "bensì",
+            contextualMeaning: "nego / već (nakon negacije)",
+            grammarNote: "suprotni veznik visokog registra",
+          },
+          {
+            surface: "collaudi",
+            lemma: "collaudo",
+            contextualMeaning: "tehnička testiranja / provjere",
+            grammarNote: "imenica m.r. mn.",
+          },
+        ],
+      },
+      {
+        index: 3,
+        speaker: "Elena",
+        role: "Voditeljica projekta",
+        italian:
+          "Diciamo che avrei qualche riserva sull'estensione di un mese intero. Tutt'al più potremmo concedere dieci giorni per la verifica finale.",
+        croatian:
+          "Recimo da bih imala određenih rezervi oko produljenja od cijelog mjeseca. U krajnjem slučaju mogli bismo odobriti deset dana za završnu provjeru.",
+        tokens: [
+          {
+            surface: "avrei qualche riserva",
+            lemma: "riserva",
+            contextualMeaning: "imala bih određenih rezervi",
+            grammarNote: "kondicional ublažavanja",
+          },
+          {
+            surface: "Tutt'al più",
+            lemma: "tutt'al più",
+            contextualMeaning: "u krajnjem slučaju / najviše",
+            grammarNote: "priložni izraz",
+          },
+        ],
+      },
+      {
+        index: 4,
+        speaker: "Dott. Ferri",
+        role: "Direktor razvoja",
+        italian:
+          "Se avessimo avuto questi dati la settimana scorsa, oggi saremmo già operativi. Ciononostante, dieci giorni rappresentano un compromesso ragionevole.",
+        croatian:
+          "Da smo imali ove podatke prošli tjedan, danas bismo već bili operativni. Unatoč tome, deset dana predstavlja razuman kompromis.",
+        tokens: [
+          {
+            surface: "Se avessimo avuto",
+            lemma: "avere",
+            contextualMeaning: "da smo imali",
+            grammarNote: "congiuntivo trapassato (mješoviti pogodbeni)",
+          },
+          {
+            surface: "Ciononostante",
+            lemma: "ciononostante",
+            contextualMeaning: "unatoč tome",
+            grammarNote: "dopusni veznik visokog registra",
+          },
+        ],
+      },
+      {
+        index: 5,
+        speaker: "Elena",
+        role: "Voditeljica projekta",
+        italian:
+          "Ottimo. L'accordo va dunque formalizzato entro domani, in modo da venirne a capo senza ulteriori rinvii.",
+        croatian:
+          "Odlično. Sporazum stoga treba formalizirati do sutra, kako bismo to riješili bez daljnjih odgoda.",
+        tokens: [
+          {
+            surface: "va dunque formalizzato",
+            lemma: "formalizzare",
+            contextualMeaning: "treba stoga biti formaliziran",
+            grammarNote: "pasiv nužnosti s andare",
+          },
+          {
+            surface: "venirne a capo",
+            lemma: "venire a capo",
+            contextualMeaning: "stati tome na kraj / riješiti",
+            grammarNote: "idiomatski izraz",
+          },
+        ],
+      },
+    ],
+    comprehensionQuestions: [
+      {
+        id: "q1",
+        question: "Zašto Dott. Ferri traži više vremena u pregovoru?",
+        options: [
+          "Zbog tehničkog prostora potrebnog za provođenje testiranja",
+          "Zato što nacrt ugovora još nije napisan",
+          "Jer želi odgoditi kampanju za sljedeću godinu",
+          "Zato što nije zadovoljan kvalitetom proizvoda",
+        ],
+        correctIndex: 0,
+        explanationEnglish:
+          "Dott. Ferri naglašava: 'non è la qualità a mancare, bensì il margine tecnico per effettuare i collaudi.'",
+      },
+      {
+        id: "q2",
+        question: "Kakav je konačni kompromis postignut na sastanku?",
+        options: [
+          "Produljenje od deset dana za završnu provjeru i formalizacija do sutra",
+          "Produljenje od cijelog mjeseca bez ikakvih uvjeta",
+          "Otkazivanje jesenske kampanje",
+          "Prebacivanje roka na kraj kolovoza",
+        ],
+        correctIndex: 0,
+        explanationEnglish:
+          "Elena nudi deset dana ('Tutt'al più potremmo concedere dieci giorni'), što Dott. Ferri prihvaća kao razuman kompromis.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // C1 — 2. Večernja rasprava o filmu, jeziku i kulturi u Napulju
+  // =========================================================================
+  {
+    dialogueId: "dlg-c1-napulj-kultura",
+    cefrLevel: "C1",
+    title: "Dibattito serale su cinema e cultura a Napoli",
+    topicTag: "Kultura, film i društvo",
+    settingCroatian: "Kulturna kavana u četvrti Chiaia u Napulju, nakon projekcije talijanskog autorskog filma",
+    register: "neutral",
+    culturalNote:
+      "U Napulju se visoka književna ili filmska kritika prirodno isprepliće s živim kolokvijalnim izrazima i povijesnim osvrtima u passato remoto, što razgovoru daje toplinu i intelektualnu živost.",
+    turns: [
+      {
+        index: 0,
+        speaker: "Chiara",
+        role: "Filmska kritičarka",
+        italian:
+          "Devo ammettere che il film mi ha spiazzata: evita la retorica facile, il che lo rende al contempo lucido e profondamente umano.",
+        croatian:
+          "Moram priznati da me film zatekao: izbjegava jeftinu retoriku, što ga čini istodobno pronicljivim i duboko ljudskim.",
+        tokens: [
+          {
+            surface: "spiazzata",
+            lemma: "spiazzare",
+            contextualMeaning: "zatečena / iznenađena",
+            grammarNote: "particip prošli ž.r.",
+          },
+          {
+            surface: "il che",
+            lemma: "il che",
+            contextualMeaning: "što (odnosi se na cijelu rečenicu)",
+            grammarNote: "odnosna zamjenica visokog registra",
+          },
+          {
+            surface: "al contempo",
+            lemma: "al contempo",
+            contextualMeaning: "istodobno / u isto vrijeme",
+            grammarNote: "književni prilog",
+          },
+        ],
+      },
+      {
+        index: 1,
+        speaker: "Lorenzo",
+        role: "Redatelj",
+        italian:
+          "È proprio questo il punto che il regista scelse di privilegiare quando scrisse la prima stesura dieci anni fa.",
+        croatian:
+          "Upravo je to točka koju je redatelj odabrao staviti u prvi plan kad je prije deset godina napisao prvu verziju.",
+        tokens: [
+          {
+            surface: "scelse",
+            lemma: "scegliere",
+            contextualMeaning: "odabrao je",
+            grammarNote: "passato remoto, 3. l. jd.",
+          },
+          {
+            surface: "scrisse",
+            lemma: "scrivere",
+            contextualMeaning: "napisao je",
+            grammarNote: "passato remoto, 3. l. jd.",
+          },
+          {
+            surface: "stesura",
+            lemma: "stesura",
+            contextualMeaning: "verzija teksta / nacrt scenarija",
+            grammarNote: "imenica ž.r.",
+          },
+        ],
+      },
+      {
+        index: 2,
+        speaker: "Chiara",
+        role: "Filmska kritičarka",
+        italian:
+          "Eppure la stampa nazionale avrebbe accolto la pellicola con qualche perplessità, almeno a giudicare dalle prime recensioni.",
+        croatian:
+          "Pa ipak je nacionalni tisak navodno dočekao film s određenim nedoumicama, barem sudeći prema prvim recenzijama.",
+        tokens: [
+          {
+            surface: "Eppure",
+            lemma: "eppure",
+            contextualMeaning: "pa ipak",
+            grammarNote: "suprotni veznik",
+          },
+          {
+            surface: "avrebbe accolto",
+            lemma: "accogliere",
+            contextualMeaning: "navodno je dočekao",
+            grammarNote: "novinarski kondicional (nepotvrđena tvrdnja)",
+          },
+        ],
+      },
+      {
+        index: 3,
+        speaker: "Lorenzo",
+        role: "Redatelj",
+        italian:
+          "Mah, certi commenti lasciano il tempo che trovano. Quel film, l'ho visto due volte e ogni volta ne colgo una sfumatura nuova.",
+        croatian:
+          "Ma, neki komentari nemaju nikakvu težinu. Taj sam film pogledao dvaput i svaki put u njemu uhvatim novu nijansu.",
+        tokens: [
+          {
+            surface: "lasciano il tempo che trovano",
+            lemma: "lasciare il tempo che trova",
+            contextualMeaning: "nemaju stvarnu težinu / prazne su priče",
+            grammarNote: "idiom",
+          },
+          {
+            surface: "Quel film, l'ho visto",
+            lemma: "vedere",
+            contextualMeaning: "taj sam film pogledao",
+            grammarNote: "dislocazione a sinistra s zamjeničkom jekom",
+          },
+          {
+            surface: "sfumatura",
+            lemma: "sfumatura",
+            contextualMeaning: "nijansa",
+            grammarNote: "imenica ž.r.",
+          },
+        ],
+      },
+      {
+        index: 4,
+        speaker: "Chiara",
+        role: "Filmska kritičarka",
+        italian:
+          "Non te la prendere per i critici! Anzi, pur avendo un budget ridotto, la troupe se l'è cavata alla grande.",
+        croatian:
+          "Nemoj se ljutiti zbog kritičara! Štoviše, iako je imala skroman budžet, ekipa se sjajno snašla.",
+        tokens: [
+          {
+            surface: "Non te la prendere",
+            lemma: "prendersela",
+            contextualMeaning: "nemoj se ljutiti / uzimati k srcu",
+            grammarNote: "pronominalni glagol (imperativ)",
+          },
+          {
+            surface: "pur avendo",
+            lemma: "avere",
+            contextualMeaning: "iako je imala",
+            grammarNote: "dopusni gerund",
+          },
+          {
+            surface: "se l'è cavata",
+            lemma: "cavarsela",
+            contextualMeaning: "snašla se / izvukla se",
+            grammarNote: "pronominalni glagol u passato prossimo",
+          },
+        ],
+      },
+    ],
+    comprehensionQuestions: [
+      {
+        id: "q1",
+        question: "Što Chiara najviše cijeni kod pogledanog filma?",
+        options: [
+          "To što izbjegava jeftinu retoriku te je istodobno pronicljiv i ljudski",
+          "Skupu produkciju i specijalne efekte",
+          "Jednostavnu komičnu radnju bez drame",
+          "To što je snimljen u rekordnom roku",
+        ],
+        correctIndex: 0,
+        explanationEnglish:
+          "Chiara kaže da film 'evita la retorica facile, il che lo rende al contempo lucido e profondamente umano.'",
+      },
+      {
+        id: "q2",
+        question: "Kako Lorenzo reagira na prve novinske recenzije?",
+        options: [
+          "Odbacuje ih kao nevažne i ističe da u filmu svaki put otkrije novu nijansu",
+          "Priznaje da su kritičari u potpunosti u pravu",
+          "Odlučuje nikada više ne gledati film",
+          "Ljuti se na Chiaru zbog njezina komentara",
+        ],
+        correctIndex: 0,
+        explanationEnglish:
+          "Lorenzo kaže da takvi komentari 'lasciano il tempo che trovano' te da svaki put uoči novu nijansu.",
+      },
+    ],
+  },
 ] as const;
 
 export function findMiniDialogue(dialogueId: string): MiniDialogue | undefined {

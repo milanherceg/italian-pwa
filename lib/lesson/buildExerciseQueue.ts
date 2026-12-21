@@ -1,5 +1,14 @@
 import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
 import {
+  getDialogueLineHr,
+  getDrillExplanationHr,
+  getDrillTranslationHr,
+  getMatchingPairHr,
+  getRecallCueHr,
+  getVocabExampleHr,
+  getVocabMeaningHr,
+} from "@/lib/lesson/croatian-fields";
+import {
   cleanTargetForDisplay,
   expandTargetVariants,
   gradeItalianAnswer,
@@ -293,31 +302,42 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
   const pairSource: MatchPairItem[] =
     extraMatching.length >= 5
       ? extraMatching
-          .filter((p) => p.italian && p.croatian)
           .map((p, idx) => ({
             id: `mp-ext-${idx}`,
-            italian: String(p.italian),
-            croatian: String(p.croatian),
+            italian: String(p.italian ?? "").trim(),
+            croatian: getMatchingPairHr(p),
           }))
+          .filter((p) => p.italian && p.croatian)
       : lesson.vocabulary.map((v, idx) => ({
           id: `mp-voc-${idx}`,
           italian: v.italian,
-          croatian: v.english,
+          croatian: getVocabMeaningHr(v),
         }));
 
   if (pairSource.length >= 4) {
-    const firstChunk = deterministicShuffle(pairSource, rng).slice(0, 5);
+    const shuffledPairs = deterministicShuffle(pairSource, rng);
     buckets.get("match_pairs")!.push({
       id: `${lesson.meta.lessonId}-match-1`,
       type: "match_pairs",
       prompt: "Poveži talijanske izraze s hrvatskim prijevodom",
-      pairs: firstChunk,
+      pairs: shuffledPairs.slice(0, 5),
       whyExplanation: guide.quickHook,
     });
+    if (shuffledPairs.length >= 10) {
+      buckets.get("match_pairs")!.push({
+        id: `${lesson.meta.lessonId}-match-2`,
+        type: "match_pairs",
+        prompt: "Poveži napredne izraze s točnim značenjem",
+        pairs: shuffledPairs.slice(5, 10),
+        whyExplanation: guide.quickHook,
+      });
+    }
   }
 
+  const isC1 = lesson.meta.cefrLevel === "C1";
+
   // 2. FILL BLANK (from clozeDrills + verbDrills)
-  for (const drill of lesson.clozeDrills.slice(0, 3)) {
+  for (const drill of lesson.clozeDrills.slice(0, isC1 ? 4 : 3)) {
     const uniqueOptions = Array.from(
       new Set([drill.answer, ...drill.distractors].filter(Boolean))
     );
@@ -328,15 +348,15 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       prompt: "Umetni točnu riječ u rečenicu",
       sentenceWithBlank: drill.sentenceWithBlank,
       completedSentence: drill.sentenceWithBlank.replace("___", drill.answer),
-      cueCroatian: drill.englishTranslation,
+      cueCroatian: getDrillTranslationHr(drill),
       badgeLabel: drill.grammarTag.replace(/_/g, " "),
       answer: drill.answer,
       options: deterministicShuffle(uniqueOptions, rng),
-      whyExplanation: drill.whyExplanation || drill.explanationEnglish || fallbackWhy,
+      whyExplanation: getDrillExplanationHr(drill) || fallbackWhy,
     });
   }
 
-  for (const vDrill of lesson.verbDrills.slice(0, 2)) {
+  for (const vDrill of lesson.verbDrills.slice(0, isC1 ? 3 : 2)) {
     const uniqueOptions = Array.from(
       new Set([vDrill.conjugatedAnswer, ...vDrill.distractors].filter(Boolean))
     );
@@ -350,11 +370,11 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
         "___",
         vDrill.conjugatedAnswer
       ),
-      cueCroatian: vDrill.englishTranslation,
+      cueCroatian: getDrillTranslationHr(vDrill),
       badgeLabel: `${vDrill.infinitive} · ${vDrill.person}`,
       answer: vDrill.conjugatedAnswer,
       options: deterministicShuffle(uniqueOptions, rng),
-      whyExplanation: vDrill.whyExplanation || vDrill.explanationEnglish || fallbackWhy,
+      whyExplanation: getDrillExplanationHr(vDrill) || fallbackWhy,
     });
   }
 
@@ -374,7 +394,7 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       id: `${lesson.meta.lessonId}-wb-${rc.id}`,
       type: "word_bank",
       prompt: "Složi rečenicu na talijanskom",
-      cueCroatian: rc.englishCue,
+      cueCroatian: getRecallCueHr(rc),
       targetItalian: primaryTarget,
       acceptableVariants: Array.from(
         new Set([...expanded, ...(rc.acceptableVariants ?? [])])
@@ -403,7 +423,7 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       id: `${lesson.meta.lessonId}-wb-voc`,
       type: "word_bank",
       prompt: "Složi rečenicu na talijanskom",
-      cueCroatian: vocabEx.exampleEnglish,
+      cueCroatian: getVocabExampleHr(vocabEx),
       targetItalian: vocabEx.exampleItalian,
       acceptableVariants: [],
       targetTokens: tokens,
@@ -416,11 +436,14 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
   const dialogueLines = lesson.dialogue.lines ?? [];
   if (dialogueLines.length >= 4) {
     const listenCandidates = deterministicShuffle(dialogueLines, rng).slice(0, 2);
-    const allTranslations = dialogueLines.map((l) => l.english).filter(Boolean);
+    const allTranslations = dialogueLines
+      .map((l) => getDialogueLineHr(l))
+      .filter(Boolean);
     for (let i = 0; i < listenCandidates.length; i++) {
       const line = listenCandidates[i];
+      const lineHr = getDialogueLineHr(line);
       const distractors = deterministicShuffle(
-        allTranslations.filter((tr) => tr !== line.english),
+        allTranslations.filter((tr) => tr !== lineHr),
         rng
       ).slice(0, 3);
       if (distractors.length < 2) continue;
@@ -429,8 +452,8 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
         type: "listen_select",
         prompt: "Poslušaj talijansku rečenicu i odaberi značenje",
         audioTextItalian: line.italian,
-        answerCroatian: line.english,
-        options: deterministicShuffle([line.english, ...distractors], rng),
+        answerCroatian: lineHr,
+        options: deterministicShuffle([lineHr, ...distractors], rng),
         whyExplanation: line.note || fallbackWhy,
       });
     }
@@ -453,10 +476,10 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
         setting: lesson.dialogue.setting,
         contextSpeaker: prevLine.speaker,
         contextItalian: prevLine.italian,
-        contextCroatian: prevLine.english,
+        contextCroatian: getDialogueLineHr(prevLine),
         replySpeaker: replyLine.speaker,
         correctReplyItalian: replyLine.italian,
-        correctReplyCroatian: replyLine.english,
+        correctReplyCroatian: getDialogueLineHr(replyLine),
         options: deterministicShuffle([replyLine.italian, ...distractors], rng),
         whyExplanation: replyLine.note || fallbackWhy,
       });
@@ -478,7 +501,7 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
           }))
       : recallItems.slice(-2).map((rc) => ({
           id: `spk-${rc.id}`,
-          cue: rc.englishCue,
+          cue: getRecallCueHr(rc),
           target: rc.targetItalian,
           variants: rc.acceptableVariants ?? [],
           why: rc.keyGrammarPoint || fallbackWhy,
@@ -509,5 +532,5 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
     });
   }
 
-  return interleaveWithoutRepeats(buckets, 12);
+  return interleaveWithoutRepeats(buckets, lesson.meta.cefrLevel === "C1" ? 15 : 12);
 }

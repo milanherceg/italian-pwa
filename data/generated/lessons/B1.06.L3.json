@@ -1,0 +1,558 @@
+{
+  "meta": {
+    "lessonId": "B1.06.L3",
+    "moduleId": "B1.06",
+    "cefrLevel": "B1",
+    "orderIndex": 3,
+    "title": "Vježba: Integrirana praksa congiuntiva i izraza mišljenja",
+    "objective": "Učvrstiti upotrebu prezentnog konjunktiva nakon glagola mišljenja te svladati kontrast između indikativnih konstrukcija i subjunktiva kroz realne poslovne i privatne dijalog situacije.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "congiuntivo_presente",
+      "opinion_triggers",
+      "che_subjunctive"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Sveobuhvatni vodič kroz konjunktiv prezenta i izraze mišljenja",
+    "conciseRule": "Kada u talijanskom jeziku izražavamo osobno mišljenje pomoću glagola poput 'penso che' ili 'credo che', u zavisnoj rečenici obavezno koristimo congiuntivo presente. Ako pak koristimo 'secondo me', konstrukcija ostaje u indikativu jer nema veznika 'che'.",
+    "quickHook": "U čemu je fora? Talijani obožavaju konjunktiv za nijansiranje nesigurnosti i subjektivnih stavova, dok za čvrste činjenice i vlastito mišljenje uz 'secondo me' koriste običan indikativ.",
+    "patternFormula": "[Glagol mišljenja: penso/credo] + che + [Subjekt] + [Glagol u congiuntivo presente]",
+    "patternTable": [
+      {
+        "cue": "Pensare che (ja)",
+        "form": "io pensi che tu abbia ragione",
+        "example": "Mislim da si u pravu."
+      },
+      {
+        "cue": "Credere che (on/ona)",
+        "form": "lui creda che sia difficile",
+        "example": "On vjeruje da je to teško."
+      },
+      {
+        "cue": "Secondo me (indikativ)",
+        "form": "secondo me il progetto è ottimo",
+        "example": "Po mom mišljenju projekt je odličan."
+      },
+      {
+        "cue": "Volere / Potere (nepravilni)",
+        "form": "che tu possa / che tu voglia",
+        "example": "Želim da možeš / da želiš."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje subjektivnog stava",
+        "croatianLogic": "Hrvatski koristi veznik 'da' praćen prezentom indikativa ('Mislim da on ima pravo').",
+        "italianLogic": "Talijanski zahtijeva promjenu glagolskog načina u congiuntivo ('Penso che lui abbia ragione').",
+        "takeaway": "Nakon 'penso che' automatski prebacite glagol u konjunktiv."
+      },
+      {
+        "aspect": "Osobno mišljenje bez veznika",
+        "croatianLogic": "Hrvatski koristi frazu 'Po mom mišljenju' uz indikativ.",
+        "italianLogic": "Talijanski koristi 'secondo me' također uz indikativ.",
+        "takeaway": "Upotreba 'secondo me' ne traži konjunktiv jer nema zavisne rečenice s 'che'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje indikativa nakon 'penso che' pod utjecajem materinskog jezika.",
+      "Miješanje nepravilnih oblika poput 'sia' (biti) i 'abbia' (imati)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Penso che tu sei stanco.",
+        "right": "Penso che tu sia stanco.",
+        "explanation": "Nakon 'penso che' obavezan je congiuntivo ('sia'), a ne indikativ ('sei')."
+      },
+      {
+        "wrong": "Secondo me che domani piove.",
+        "right": "Secondo me domani piove.",
+        "explanation": "Uz 'secondo me' ne ide veznik 'che' ni konjunktiv."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Penso che questo lavoro sia molto impegnativo.",
+        "english": "Mislim da je ovaj posao vrlo zahtjevan.",
+        "highlight": "sia"
+      },
+      {
+        "italian": "Credi che Marco faccia bene?",
+        "english": "Vjeruješ li da Marco postupa ispravno?",
+        "highlight": "faccia"
+      },
+      {
+        "italian": "Secondo me possiamo trovare una soluzione migliore.",
+        "english": "Po mom mišljenju možemo pronaći bolje rješenje.",
+        "highlight": "secondo me"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "ritenere",
+      "italian": "ritenere",
+      "english": "smatrati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalniji sinonim za 'pensare' ili 'credere'.",
+      "exampleItalian": "Ritengo che sia fondamentale.",
+      "exampleEnglish": "Smatram da je to temeljno."
+    },
+    {
+      "lemma": "dubitare",
+      "italian": "dubitare",
+      "english": "sumnjati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Također je snažan okidač za konjunktiv.",
+      "exampleItalian": "Dubito che lui dica la verità.",
+      "exampleEnglish": "Sumnjam da on govori istinu."
+    },
+    {
+      "lemma": "immaginare",
+      "italian": "immaginare",
+      "english": "zamišljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za izražavanje pretpostavki.",
+      "exampleItalian": "Immagino che tu sia stanco.",
+      "exampleEnglish": "Zamišljam da si umoran."
+    },
+    {
+      "lemma": "promuovere",
+      "italian": "promuovere",
+      "english": "promovirati / unaprijediti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u poslovnom okruženju.",
+      "exampleItalian": "Vogliono promuovere nuove idee.",
+      "exampleEnglish": "Oni žele promovirati nove ideje."
+    },
+    {
+      "lemma": "il punto di vista",
+      "italian": "il punto di vista",
+      "english": "gledište / točka gledišta",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Standardni izraz za raspravu o stavovima.",
+      "exampleItalian": "Capisco il tuo punto di vista.",
+      "exampleEnglish": "Razumijem tvoje gledište."
+    },
+    {
+      "lemma": "il parere",
+      "italian": "il parere",
+      "english": "mišljenje / stav",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Sinonim za 'opinione'.",
+      "exampleItalian": "Vorrei conoscere il tuo parere.",
+      "exampleEnglish": "Volio bih čuti tvoje mišljenje."
+    },
+    {
+      "lemma": "d'accordo",
+      "italian": "essere d'accordo",
+      "english": "slagati se",
+      "partOfSpeech": "izraz",
+      "usageNote": "Osnovni izraz za slaganje u razgovoru.",
+      "exampleItalian": "Sono perfettamente d'accordo con te.",
+      "exampleEnglish": "Savršeno se slažem s tobom."
+    },
+    {
+      "lemma": "invece",
+      "italian": "invece",
+      "english": "naprotiv / međutim",
+      "partOfSpeech": "prilog",
+      "usageNote": "Koristi se za uvođenje suprotnog stava.",
+      "exampleItalian": "Io invece penso il contrario.",
+      "exampleEnglish": "Ja naprotiv mislim suprotno."
+    },
+    {
+      "lemma": "fondamentale",
+      "italian": "fondamentale",
+      "english": "temeljni / ključni",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Vrlo čest pridjev u poslovnim i akademskim raspravama.",
+      "exampleItalian": "È fondamentale comunicare bene.",
+      "exampleEnglish": "Ključno je dobro komunicirati."
+    },
+    {
+      "lemma": "evidente",
+      "italian": "evidente",
+      "english": "očigledan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Suprotnost sumnji, koristi se s indikativom.",
+      "exampleItalian": "È evidente che la situazione è complessa.",
+      "exampleEnglish": "Očito je da je situacija složena."
+    },
+    {
+      "lemma": "sostenere",
+      "italian": "sostenere",
+      "english": "tvrditi / zastupati stav",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za ozbiljnije argumente u raspravi.",
+      "exampleItalian": "Luca sostiene che sia l'unica via.",
+      "exampleEnglish": "Luca tvrdi da je to jedini put."
+    },
+    {
+      "lemma": "esprimere",
+      "italian": "esprimere",
+      "english": "izraziti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (pp. espresso).",
+      "exampleItalian": "Devi esprimere la tua opinione.",
+      "exampleEnglish": "Moraš izraziti svoje mišljenje."
+    },
+    {
+      "lemma": "la stima",
+      "italian": "la stima",
+      "english": "procjena / poštovanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Može označavati poslovnu procjenu ili ljudsko poštovanje.",
+      "exampleItalian": "Ho molta stima di lui.",
+      "exampleEnglish": "Imam puno poštovanja prema njemu."
+    },
+    {
+      "lemma": "probabilmente",
+      "italian": "probabilmente",
+      "english": "vjerojatno",
+      "partOfSpeech": "prilog",
+      "usageNote": "Omekšava tvrdnju u rečenici.",
+      "exampleItalian": "Probabilmente faremo così.",
+      "exampleEnglish": "Vjerojatno ćemo učiniti tako."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu nakon sastanka, Marko i Elena razgovaraju o novom poslovnom projektu i iznose svoje različite stavove.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Elena, ho ascoltato la tua presentazione e penso che tu abbia esposto idee molto innovative.",
+        "english": "Elene, poslušao sam tvoju prezentaciju i mislim da si iznijela vrlo inovativne ideje.",
+        "note": "Uvod u pohvalu praćen konjunktivom.",
+        "keyTokens": [
+          {
+            "surface": "penso che tu abbia",
+            "lemma": "pensare che avere",
+            "partOfSpeech": "glagolski sklop + congiuntivo",
+            "contextualMeaning": "mislim da imaš",
+            "grammarNote": "Glagol 'avere' u congiuntivo presente glasi 'abbia'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Ti ringrazio, Marco. Però ritengo che la direzione aziendale non voglia investire abbastanza risorse in questo settore.",
+        "english": "Zahvaljujem ti, Marco. Ipak smatram da uprava poduzeća ne želi uložiti dovoljno resursa u ovaj sektor.",
+        "note": "Upotreba glagola 'ritenere' i konjunktiva od 'volere'.",
+        "keyTokens": [
+          {
+            "surface": "ritengo che",
+            "lemma": "ritenere che",
+            "partOfSpeech": "glagol mišljenja",
+            "contextualMeaning": "smatram da",
+            "grammarNote": "Formalni okidač za konjunktiv prezenta."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Secondo me ti sbagli, perché ho parlato con il direttore stamattina e lui sostiene che il budget sia sufficiente.",
+        "english": "Po mom mišljenju varaš se, jer sam razgovarao s direktorom jutros i on tvrdi da je proračun dovoljan.",
+        "note": "Kontrast 'secondo me' (indikativ) i 'sostiene che' (konjunktiv).",
+        "keyTokens": [
+          {
+            "surface": "Secondo me",
+            "lemma": "secondo me",
+            "partOfSpeech": "izraz za mišljenje",
+            "contextualMeaning": "po mom mišljenju",
+            "grammarNote": "Ne zahtijeva konjunktiv jer nema veznika 'che'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Io invece dubito che i fondi bastino per tutte le nuove attività che abbiamo pianificato.",
+        "english": "Ja naprotiv sumnjam da sredstva dostaju za sve nove aktivnosti koje smo planirali.",
+        "note": "Sumnja kao snažan okidač za konjunktiv.",
+        "keyTokens": [
+          {
+            "surface": "dubito che",
+            "lemma": "dubitare che",
+            "partOfSpeech": "glagol sumnje",
+            "contextualMeaning": "sumnjam da",
+            "grammarNote": "Obvezno povlači congiuntivo presente."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Capisco il tuo punto di vista, ma è evidente che dobbiamo rischiare se vogliamo crescere sul mercato.",
+        "english": "Razumijem tvoje gledište, ali očito je da moramo riskirati ako želimo rasti na tržištu.",
+        "note": "Upotreba izraza 'è evidente' koji traži indikativ.",
+        "keyTokens": [
+          {
+            "surface": "punto di vista",
+            "lemma": "punto di vista",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "gledište",
+            "grammarNote": "Standardna poslovna fraza za uvažavanje tuđeg mišljenja."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Forse hai ragione tu. Vorrei che trovassimo un compromesso prima della riunione di domani.",
+        "english": "Možda si u pravu. Voljela bih da pronađemo kompromis prije sutrašnjeg sastanka.",
+        "note": "Izražavanje želje uz konjunktiv imperfekta.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei che",
+            "lemma": "volere che",
+            "partOfSpeech": "kondicional + congiuntivo",
+            "contextualMeaning": "voljela bih da",
+            "grammarNote": "Izražavanje hipotetske želje."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente. Sono d'accordo con te, lavoriamo insieme su questo piano.",
+        "english": "Svakako. Slažem se s tobom, radimo zajedno na ovom planu.",
+        "note": "Pozitivno slaganje i zaključivanje razgovora.",
+        "keyTokens": [
+          {
+            "surface": "d'accordo",
+            "lemma": "essere d'accordo",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "slagati se",
+            "grammarNote": "Uobičajeni način potvrde suradnje."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Penso che tu ___ assolutamente ragione in questa situazione.",
+      "answer": "abbia",
+      "distractors": [
+        "hai",
+        "avessi",
+        "avrai"
+      ],
+      "englishTranslation": "Mislim da apsolutno imaš pravo u ovoj situaciji.",
+      "grammarTag": "congiuntivo_presente",
+      "explanationEnglish": "Nakon 'penso che' obavezan je congiuntivo presente glagola avere za drugo lice jedine: 'abbia'.",
+      "whyExplanation": "Glagol 'avere' u prezentnom konjunktivu za 'tu' glasi 'abbia'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Secondo me il nuovo direttore ___ un ottimo professionista.",
+      "answer": "è",
+      "distractors": [
+        "sia",
+        "sia stato",
+        "fosse"
+      ],
+      "englishTranslation": "Po mom mišljenju novi direktor je izvrstan stručnjak.",
+      "grammarTag": "opinion_triggers",
+      "explanationEnglish": "Izraz 'secondo me' ne uvodi zavisnu rečenicu s veznikom 'che', stoga se koristi običan indikativ 'è'.",
+      "whyExplanation": "Uz 'secondo me' uvijek dolazi indikativ."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Dubito che loro ___ finire il report entro stasera.",
+      "answer": "possano",
+      "distractors": [
+        "possono",
+        "potevano",
+        "potranno"
+      ],
+      "englishTranslation": "Sumnjam da oni mogu završiti izvještaj do večeras.",
+      "grammarTag": "congiuntivo_presente",
+      "explanationEnglish": "Glagol 'dubitare che' traži congiuntivo, a za treću osobu množine glagola 'potere' oblik je 'possano'.",
+      "whyExplanation": "Pravilni oblik konjunktiva prezenta za 'loro' od glagola potere je 'possano'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "È evidente che voi ___ la nostra massima stima.",
+      "answer": "meritate",
+      "distractors": [
+        "meritiate",
+        "meritaste",
+        "meriterete"
+      ],
+      "englishTranslation": "Očito je da vi zaslužujete naše najveće poštovanje.",
+      "grammarTag": "opinion_triggers",
+      "explanationEnglish": "Izraz 'è evidente che' izražava objektivnu očiglednost pa stoga zahtijeva indikativ, a ne konjunktiv.",
+      "whyExplanation": "Očigledne činjenice u talijanskom traže indikativ prezenta."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Credo che Marco ___ un ottimo lavoro con questo progetto.",
+      "answer": "faccia",
+      "distractors": [
+        "fa",
+        "faceva",
+        "farà"
+      ],
+      "englishTranslation": "Vjerujem da Marco obavlja odličan posao s ovim projektom.",
+      "grammarTag": "congiuntivo_presente",
+      "explanationEnglish": "Nakon 'credo che' koristimo konjunktiv prezenta od glagola fare, što za treću osobu jednine glasi 'faccia'.",
+      "whyExplanation": "Konjunktiv prezenta glagola fare za 'lui/lei' jest 'faccia'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "congiuntivo presente",
+      "person": "io",
+      "contextSentenceWithBlank": "Temo che io non ___ pronto per la riunione.",
+      "conjugatedAnswer": "sia",
+      "distractors": [
+        "sono",
+        "fossi",
+        "sarò"
+      ],
+      "englishTranslation": "Bojim se da nisam spreman za sastanak.",
+      "explanationEnglish": "Za prvo lice jednine glagola essere u congiuntivo presente oblik je 'sia'.",
+      "whyExplanation": "Konjunktiv prezenta glagola essere za 'io' uvijek glasi 'sia'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "congiuntivo presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Pensiamo che noi ___ abbastanza tempo per discutere tutto.",
+      "conjugatedAnswer": "abbiamo",
+      "distractors": [
+        "avessimo",
+        "avremo"
+      ],
+      "englishTranslation": "Mislimo da imamo dovoljno vremena da sve raspravimo.",
+      "explanationEnglish": "U govornom jeziku ponekad se za prvo lice množine koristi isti oblik kao u indikativu, ali ovdje je to 'abbiamo'.",
+      "whyExplanation": "Oblik za 'noi' kod glagola avere u konjunktivu poklapa se s indikativom."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "congiuntivo presente",
+      "person": "tu",
+      "contextSentenceWithBlank": "Credo che tu ___ del tuo meglio ogni giorno.",
+      "conjugatedAnswer": "faccia",
+      "distractors": [
+        "fai",
+        "facessi",
+        "farai"
+      ],
+      "englishTranslation": "Vjerujem da daješ sve od sebe svaki dan.",
+      "explanationEnglish": "Za drugo lice jednine glagola fare congiuntivo presente glasi 'faccia'.",
+      "whyExplanation": "Nepravilan glagol fare u konjunktivu za tu glasi 'faccia'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "volere",
+      "tense": "congiuntivo presente",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Spero che Lei ___ accettare la nostra proposta.",
+      "conjugatedAnswer": "voglia",
+      "distractors": [
+        "vuole",
+        "voleva",
+        "vorrà"
+      ],
+      "englishTranslation": "Nadam se da ćete Vi htjeti prihvatiti naš prijedlog.",
+      "explanationEnglish": "Za formalno obraćanje (Lei) glagol volere u konjunktivu glasi 'voglia'.",
+      "whyExplanation": "Konjunktiv prezenta glagola volere za Lei glasi 'voglia'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Mislim da si potpuno u pravu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Penso che tu abbia completamente ragione.",
+      "acceptableVariants": [
+        "Credo che tu abbia perfettamente ragione."
+      ],
+      "keyGrammarPoint": "Upotreba glagola pensare praćenog veznikom 'che' i konjunktivom od avere."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Po mom mišljenju ovo je najbolje rješenje.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Secondo me questa è la soluzione migliore.",
+      "acceptableVariants": [
+        "A mio parere questa è la soluzione migliore."
+      ],
+      "keyGrammarPoint": "Korištenje izraza 'secondo me' s indikativom."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Sumnjam da će oni stići na vrijeme.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dubito che loro arrivino in orario.",
+      "acceptableVariants": [
+        "Dubito che arrivino in orario."
+      ],
+      "keyGrammarPoint": "Okidač 'dubitare che' i konjunktiv prezenta za glagol arrivare."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Smatram da je to vrlo važno pitanje.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ritengo che sia una questione molto importante.",
+      "acceptableVariants": [
+        "Penso che sia un tema molto importante."
+      ],
+      "keyGrammarPoint": "Formalni glagol 'ritenere' u kombinaciji s konjunktivom glagola essere."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "penso che",
+      "croatian": "mislim da"
+    },
+    {
+      "italian": "secondo me",
+      "croatian": "po mom mišljenju"
+    },
+    {
+      "italian": "dubito che",
+      "croatian": "sumnjam da"
+    },
+    {
+      "italian": "essere d'accordo",
+      "croatian": "slagati se"
+    },
+    {
+      "italian": "il punto di vista",
+      "croatian": "točka gledišta"
+    },
+    {
+      "italian": "ritenere",
+      "croatian": "smatrati"
+    },
+    {
+      "italian": "invece",
+      "croatian": "naprotiv"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazite svoje slaganje s kolegicom i recite da se slažete u potpunosti.",
+      "targetItalian": "Sono perfettamente d'accordo con la tua opinione.",
+      "acceptableVariants": [
+        "Concordo pienamente con quello che dici."
+      ],
+      "whyExplanation": "Korištenje izraza 'essere d'accordo' za profesionalnu potvrdu."
+    },
+    {
+      "cueCroatian": "Iznesite blagu sumnju u uspjeh plana koristeći glagol dubitare.",
+      "targetItalian": "Dubito che questo piano funzioni senza modifiche.",
+      "acceptableVariants": [
+        "Ho dei dubbi sul fatto che questo funzioni."
+      ],
+      "whyExplanation": "Primjena konjunktiva nakon izraza nesigurnosti."
+    }
+  ]
+}

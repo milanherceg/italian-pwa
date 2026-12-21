@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "lessonId": "A2.04.L4",
+    "moduleId": "A2.04",
+    "cefrLevel": "A2",
+    "orderIndex": 4,
+    "title": "Razgovor: Kašnjenje na posao i neočekivani kvar",
+    "objective": "Savladati prirodno pripovijedanje prošlih događaja uz ispravno izmjenjivanje passato prossimo i imperfetto oblika te korištenje narativnih veznika.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "passato_prossimo_vs_imperfetto",
+      "narrative_connectors",
+      "pragmatics"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Prepletanje radnje i pozadine u prošlosti",
+    "conciseRule": "U talijanskom se jeziku passato prossimo koristi za jednokratne, svršene događaje koji su prekinuli radnju, dok se imperfetto koristi za opisivanje stanja, vremenskih prilika ili trajne pozadine. Kada opisujemo neku situaciju, imperfetto postavlja scenu, a passato prossimo donosi glavni događaj.",
+    "quickHook": "U čemu je fora? Imperfetto je kulisa u kazalištu, a passato prossimo je glumac koji uleti na pozornicu i napravi nered!",
+    "patternFormula": "Imperfetto (pozadina / dok je trajaloo) + mentre / quando + Passato prossimo (prekid / glavni događaj)",
+    "patternTable": [
+      {
+        "cue": "Pozadina (trajno stanje)",
+        "form": "imperfetto",
+        "example": "pioveva e c'era traffico"
+      },
+      {
+        "cue": "Iznenadni prekid",
+        "form": "passato prossimo",
+        "example": "all'improvviso si è fermata l'auto"
+      },
+      {
+        "cue": "Istovremena radnja",
+        "form": "imperfetto + imperfetto",
+        "example": "mentre guidavo, parlavo"
+      },
+      {
+        "cue": "Svršeni niz radnji",
+        "form": "passato prossimo + passato prossimo",
+        "example": "sono sceso e ho chiamato il carro attrezzi"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje prošlosti i trajanja",
+        "croatianLogic": "Hrvatski često koristi glagolski vid (nesvršeni vs. svršeni glagoli), no kontekst nam pomaže razumjeti trajanje.",
+        "italianLogic": "Talijanski strogo dijeli gramatičke oblike na passato prossimo (jednokratno) i imperfetto (trajno).",
+        "takeaway": "Uvijek provjeri je li radnja bila u tijeku (imperfetto) ili se dogodila jednom i završila (passato prossimo)."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje passato prossimo za opisivanje vremena ili općeg stanja u prošlosti (npr. 'è piovuto' umjesto 'pioveva').",
+      "Zaboravljanje pomoćnog glagola (essere/avere) kod građenja passato prossimo oblika."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ieri sono piovuto tutto il giorno.",
+        "right": "Ieri pioveva tutto il giorno.",
+        "explanation": "Vremenske prilike u pozadini uvijek traže imperfetto, a ne passato prossimo."
+      },
+      {
+        "wrong": "Mentre mangiavo, ho telefonato il mio capo.",
+        "right": "Mentre mangiavo, ho telefonato al mio capo.",
+        "explanation": "Glagol telefonare traži prijedlog a kad se obraćamo osobi."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Mentre andavo al lavoro, la macchina si è rotta.",
+        "english": "Dok sam išao na posao, auto se pokvario.",
+        "highlight": "Mentre andavo... si è rotta"
+      },
+      {
+        "italian": "Faceva molto freddo e nevicava quando sono uscito.",
+        "english": "Bilo je jako hladno i sniježilo je kad sam izašao.",
+        "highlight": "Faceva... nevicava... sono uscito"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il traffico",
+      "italian": "il traffico",
+      "english": "promet",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u jednini za opisivanje gužvi na cesti.",
+      "exampleItalian": "C'era un traffico incredibile stamattina.",
+      "exampleEnglish": "Jutros je bila nevjerojatna gužva u prometu."
+    },
+    {
+      "lemma": "rompersi",
+      "italian": "rompersi",
+      "english": "pokvariti se",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Često se koristi za strojeve i vozila s pomoćnim glagolom essere.",
+      "exampleItalian": "La mia macchina si è rotta in autostrada.",
+      "exampleEnglish": "Moj auto se pokvario na autocesti."
+    },
+    {
+      "lemma": "all'improvviso",
+      "italian": "all'improvviso",
+      "english": "iznenada",
+      "partOfSpeech": "prilog",
+      "usageNote": "Odličan veznik za prijelaz s imperfetta na passato prossimo.",
+      "exampleItalian": "All'improvviso si è spento il motore.",
+      "exampleEnglish": "Iznenada se ugasio motor."
+    },
+    {
+      "lemma": "mentre",
+      "italian": "mentre",
+      "english": "dok",
+      "partOfSpeech": "veznik",
+      "usageNote": "Obično uvodi rečenicu u imperfettu koja opisuje pozadinsku radnju.",
+      "exampleItalian": "Mentre aspettavo l'autobus, ha iniziato a piovere.",
+      "exampleEnglish": "Dok sam čekao autobus, počela je padati kiša."
+    },
+    {
+      "lemma": "ritardare",
+      "italian": "fare ritardo",
+      "english": "kasniti",
+      "partOfSpeech": "izraz",
+      "usageNote": "Doslovno znači 'raditi kašnjenje', vrlo čest kolokvijalni izraz.",
+      "exampleItalian": "Scusa, faccio ritardo per un guasto.",
+      "exampleEnglish": "Oprosti, kasnim zbog kvara."
+    },
+    {
+      "lemma": "il carro attrezzi",
+      "italian": "il carro attrezzi",
+      "english": "vlak/vozilo vučne službe",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se kada vam treba vučna služba za automobil.",
+      "exampleItalian": "Ho dovuto chiamare il carro attrezzi.",
+      "exampleEnglish": "Morao sam pozvati vučnu službu."
+    },
+    {
+      "lemma": "succedere",
+      "italian": "succedere",
+      "english": "dogoditi se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi pomoćni glagol essere u prošlom vremenu (è successo).",
+      "exampleItalian": "Che cosa è successo?",
+      "exampleEnglish": "Što se dogodilo?"
+    },
+    {
+      "lemma": "la riunione",
+      "italian": "la riunione",
+      "english": "sastanak",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Poslovni termin za radni sastanak.",
+      "exampleItalian": "La riunione è iniziata senza di me.",
+      "exampleEnglish": "Sastanak je počeo bez mene."
+    },
+    {
+      "lemma": "la scusa",
+      "italian": "la scusa",
+      "english": "isprika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se kada objašnjavamo razlog kašnjenja.",
+      "exampleItalian": "Non ho scuse, ho proprio dormito.",
+      "exampleEnglish": "Nemam isprike, stvarno sam prespavao."
+    },
+    {
+      "lemma": "la gomma",
+      "italian": "la gomma a terra",
+      "english": "ispuštena guma",
+      "partOfSpeech": "izraz",
+      "usageNote": "Klasičan razlog za kašnjenje na posao.",
+      "exampleItalian": "Ho trovato una gomma a terra.",
+      "exampleEnglish": "Pronašao sam ispuštenu gumu."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko stiže u ured s velikim zakašnjenjem i kolegici Ani objašnjava što mu se dogodilo na putu.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "italian": "Marco! Finalmente sei arrivato. La riunione è già iniziata.",
+        "english": "Marko! Konačno si stigao. Sastanak je već počeo.",
+        "note": "Uobičajeni pozdrav iznenađenja kad netko kasni.",
+        "keyTokens": [
+          {
+            "surface": "sei arrivato",
+            "lemma": "arrivare",
+            "partOfSpeech": "glagol (passato prossimo)",
+            "contextualMeaning": "stigao si",
+            "grammarNote": "Passato prossimo s pomoćnim glagolom essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Scusami tanto, Anna! Non è colpa mia, mi è successo di tutto stamattina.",
+        "english": "Puno mi oprosti, Ana! Nije moja krivica, svašta mi se dogodilo jutros.",
+        "note": "Uvod u opravdanje kašnjenja.",
+        "keyTokens": [
+          {
+            "surface": "mi è successo",
+            "lemma": "succedere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "dogodilo mi se",
+            "grammarNote": "Povratna konstrukcija u passato prossimo."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Raccontami! Che cosa è successo mentre venivi in ufficio?",
+        "english": "Pričaj mi! Što se dogodilo dok si dolazio u ured?",
+        "note": "Upotreba imperfetta za pozadinsku radnju.",
+        "keyTokens": [
+          {
+            "surface": "mentre venivi",
+            "lemma": "venire",
+            "partOfSpeech": "glagol (imperfetto)",
+            "contextualMeaning": "dok si dolazio",
+            "grammarNote": "Imperfetto izražava radnju koja je trajala."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Mentre guidavo in tangenziale, c'era un traffico terribile.",
+        "english": "Dok sam vozio obilaznicom, bila je užasna gužva.",
+        "note": "Postavljanje scene s imperfettom.",
+        "keyTokens": [
+          {
+            "surface": "c'era",
+            "lemma": "esserci",
+            "partOfSpeech": "glagol (imperfetto)",
+            "contextualMeaning": "bilo je",
+            "grammarNote": "Imperfetto glagola esserci za opisivanje stanja."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "E poi? Come mai hai fatto così tanto ritardo?",
+        "english": "I onda? Kako to da si toliko zakasnio?",
+        "note": "Poticanje sugovornika na nastavak priče.",
+        "keyTokens": [
+          {
+            "surface": "hai fatto",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (passato prossimo)",
+            "contextualMeaning": "zakasnio si",
+            "grammarNote": "Frazem fare ritardo u passato prossimo."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "All'improvviso la macchina si è fermata e non voleva più partire.",
+        "english": "Iznenada se auto zaustavio i više nije htio upaliti.",
+        "note": "Klasičan prijelaz na glavni događaj.",
+        "keyTokens": [
+          {
+            "surface": "si è fermata",
+            "lemma": "fermarsi",
+            "partOfSpeech": "glagol (passato prossimo)",
+            "contextualMeaning": "zaustavio se",
+            "grammarNote": "Svršeni prekid radnje u prošlosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Poverino! Hai dovuto chiamare il carro attrezzi?",
+        "english": "Jadan ti! Jesi li morao zvati vučnu službu?",
+        "note": "Izražavanje suosjećanja uz modalni glagol.",
+        "keyTokens": [
+          {
+            "surface": "Hai dovuto",
+            "lemma": "dovere",
+            "partOfSpeech": "glagol (passato prossimo)",
+            "contextualMeaning": "Morao si",
+            "grammarNote": "Modalni glagol s pomoćnim avere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, ho aspettato un'ora sotto la pioggia prima che arrivassero.",
+        "english": "Da, čekao sam sat vremena pod kišom prije nego što su došli.",
+        "note": "Završetak anegdote.",
+        "keyTokens": [
+          {
+            "surface": "ho aspettato",
+            "lemma": "aspettare",
+            "partOfSpeech": "glagol (passato prossimo)",
+            "contextualMeaning": "čekao sam",
+            "grammarNote": "Radnja koja je trajala određeno vrijeme."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Mentre io cucinavo, il telefono ___.",
+      "answer": "è squillato",
+      "distractors": [
+        "squillava",
+        "ha squillato",
+        "è squillando"
+      ],
+      "englishTranslation": "Dok sam ja kuhao, zazvonio je telefon.",
+      "grammarTag": "passato_prossimo_vs_imperfetto",
+      "explanationEnglish": "Imperfetto (cucinavo) opisuje pozadinsku radnju, dok je zvonjenje telefona jednokratni prekid u passato prossimo.",
+      "whyExplanation": "Prekidni događaj u prošlosti traži passato prossimo."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Ieri sera noi ___ a casa perché faceva freddo.",
+      "answer": "siamo rimasti",
+      "distractors": [
+        "rimanevamo",
+        "abbiamo rimasto",
+        "rimastavamo"
+      ],
+      "englishTranslation": "Jučer navečer smo ostali kod kuće jer je bilo hladno.",
+      "grammarTag": "passato_prossimo_vs_imperfetto",
+      "explanationEnglish": "Ostanak kod kuće je završen događaj pa se koristi passato prossimo s pomoćnim glagolom essere.",
+      "whyExplanation": "Glagol rimanere tvori passato prossimo s glagolom essere."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Quando sono arrivato alla stazione, il treno già ___.",
+      "answer": "partiva",
+      "distractors": [
+        "è partito",
+        "partì",
+        "sarà partito"
+      ],
+      "englishTranslation": "Kad sam stigao na kolodvor, vlak je već kretao.",
+      "grammarTag": "passato_prossimo_vs_imperfetto",
+      "explanationEnglish": "Radnja koja je bila u tijeku u trenutku dolaska zahtijeva imperfetto.",
+      "whyExplanation": "Opisivanje radnje u tijeku koristi imperfetto."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "All'improvviso la luce ___ e siamo rimasti al buio.",
+      "answer": "si è spenta",
+      "distractors": [
+        "si spegneva",
+        "ha spento",
+        "era spenta"
+      ],
+      "englishTranslation": "Iznenada se svjetlo ugasilo i ostali smo u mraku.",
+      "grammarTag": "passato_prossimo_vs_imperfetto",
+      "explanationEnglish": "Iznenadni događaji označavaju se s passato prossimo.",
+      "whyExplanation": "Izraz all'improvviso najčešće najavljuje passato prossimo."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "imperfetto",
+      "person": "io",
+      "contextSentenceWithBlank": "Ieri ___ molto stanco dopo il lavoro.",
+      "conjugatedAnswer": "ero",
+      "distractors": [
+        "fui",
+        "sono",
+        "ero stato"
+      ],
+      "englishTranslation": "Jučer sam bio jako umoran nakon posla.",
+      "explanationEnglish": "Imperfetto glagola essere za prvo lice jednine glasi 'ero'.",
+      "whyExplanation": "Stanja u prošlosti (umor, vrijeme) izražavaju se imperfettom."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "andare",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Dove ___ ieri sera?",
+      "conjugatedAnswer": "sei andato",
+      "distractors": [
+        "hai andato",
+        "andavi",
+        "fosti"
+      ],
+      "englishTranslation": "Kamo si išao sinoć?",
+      "explanationEnglish": "Glagol andare koristi pomoćni glagol essere u passato prossimo.",
+      "whyExplanation": "Glagoli kretanja traže essere u složenim vremenima."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "imperfetto",
+      "person": "tu",
+      "contextSentenceWithBlank": "Che cosa ___ quando ti ho chiamato?",
+      "conjugatedAnswer": "facevi",
+      "distractors": [
+        "hai fatto",
+        "facevo",
+        "facesti"
+      ],
+      "englishTranslation": "Što si radio kad sam te nazvao?",
+      "explanationEnglish": "Imperfetto glagola fare za drugo lice jednine glasi 'facevi'.",
+      "whyExplanation": "Pitanje o radnji koja je bila u tijeku koristi imperfetto."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "succedere",
+      "tense": "passato prossimo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Che cosa ___ alla tua macchina?",
+      "conjugatedAnswer": "è successo",
+      "distractors": [
+        "ha successo",
+        "succedeva",
+        "successe"
+      ],
+      "englishTranslation": "Što se dogodilo s tvojim automobilom?",
+      "explanationEnglish": "Glagol succedere u passato prossimo koristi essere (è successo).",
+      "whyExplanation": "Neprijelazni glagoli koji označavaju događaj koriste essere."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Dok sam vozio, auto se pokvario.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mentre guidavo, la macchina si è rotta.",
+      "acceptableVariants": [
+        "Mentre guidavo, l'auto si è guastata."
+      ],
+      "keyGrammarPoint": "Mentre + imperfetto, seguito da passato prossimo."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Iznenada je počela padati kiša.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "All'improvviso ha iniziato a piovere.",
+      "acceptableVariants": [
+        "All'improvviso è cominciata la pioggia."
+      ],
+      "keyGrammarPoint": "All'improvviso + passato prossimo."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Zašto kasniš jutros?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Perché fai ritardo stamattina?",
+      "acceptableVariants": [
+        "Come mai tardi stamattina?"
+      ],
+      "keyGrammarPoint": "Frare ritardo / fare tardi."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il traffico",
+      "croatian": "promet / gužva"
+    },
+    {
+      "italian": "rompersi",
+      "croatian": "pokvariti se"
+    },
+    {
+      "italian": "all'improvviso",
+      "croatian": "iznenada"
+    },
+    {
+      "italian": "mentre",
+      "croatian": "dok"
+    },
+    {
+      "italian": "il carro attrezzi",
+      "croatian": "vučna služba"
+    },
+    {
+      "italian": "la riunione",
+      "croatian": "sastanak"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci kolegi da si zakasnio jer si imao kvar na autu.",
+      "targetItalian": "Scusa il ritardo, la mia macchina si è rotta sulla strada.",
+      "acceptableVariants": [
+        "Faccio ritardo perché ho avuto un guasto meccanico."
+      ],
+      "whyExplanation": "Kombinirajte ispriku s kratkim objašnjenjem koristeći passato prossimo."
+    },
+    {
+      "cueCroatian": "Opiši kakvo je vrijeme bilo vani dok si putovao.",
+      "targetItalian": "Mentre viaggiavo, pioveva forte e c'era molta nebbia.",
+      "acceptableVariants": [
+        "Faceva freddo e nevicava mentre venivo qui."
+      ],
+      "whyExplanation": "Koristite imperfetto za opis vremenskih uvjeta u pozadini."
+    }
+  ]
+}

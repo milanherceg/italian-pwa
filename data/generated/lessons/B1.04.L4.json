@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "lessonId": "B1.04.L4",
+    "moduleId": "B1.04",
+    "cefrLevel": "B1",
+    "orderIndex": 4,
+    "title": "Razgovor: Slanje poslovne dokumentacije i dogovori",
+    "objective": "Ovladati kombiniranim zamjenicama i njihovim prirodnim korištenjem u svakodnevnom poslovnom razgovoru na talijanskom jeziku.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "combined_pronouns",
+      "glielo_forms",
+      "pronoun_placement"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kombinirane zamjenice u razgovoru",
+    "conciseRule": "Kada se izravna i neizravna objektna zamjenica nađu ispred istog glagola, neizravna zamjenica se mijenja tako da završava na -e (mi -> me, ti -> te, gli/le -> glielo). Sve treće osobe koriste oblik glielo bez obzira na rod i broj, dok se zamjenici ne i li kombiniraju u ce li i ne li.",
+    "quickHook": "U čemu je fora? Talijanski ne trpi gomilanje istih slogova, pa se mi, ti, ci i vi pretvaraju u me, te, ce i ve, dok gli i le postaju jedinstveni glielo.",
+    "patternFormula": "Neizravna zamjenica (-e) + Izravna zamjenica (lo/la/li/le/ne) + Spreginiti glagol",
+    "patternTable": [
+      {
+        "cue": "Me (meni) + lo (to)",
+        "form": "me lo",
+        "example": "Me lo puoi inviare?"
+      },
+      {
+        "cue": "Gli (njemu) + la (nje)",
+        "form": "gliela",
+        "example": "Gliela mando subito."
+      },
+      {
+        "cue": "Ci (nama) + li (njih)",
+        "form": "ce li",
+        "example": "Ce li dai domani?"
+      },
+      {
+        "cue": "Vi (vama) + ne (toga)",
+        "form": "vene",
+        "example": "Vene porto due."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Redoslijed zamjenica",
+        "croatianLogic": "Hrvatski obično stavlja neizravni objekt pa izravni (npr. 'daj mi to').",
+        "italianLogic": "Talijanski uvijek stavlja neizravnu zamjenicu (u obliku na -e) prije izravne.",
+        "takeaway": "Zapamti pravilo: prvo kome, a onda što (me lo, te la, glielo)."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje odvojenih zamjenica umjesto spajanja u jedan oblik (npr. pogrešno mi lo umjesto me lo).",
+      "Nepromjenjivost oblika gli za muško i žensko u kombinaciji s lo/la (uvijek ide glielo, gliela)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Gli lo mando domani.",
+        "right": "Glielo mando domani.",
+        "explanation": "Kada se gli i le susretnu s lo, la, li, le ili ne, spajaju se u jednu riječ: glielo, gliela, glieli, gliele, gliene."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Me lo puoi spiegare un'altra volta?",
+        "english": "Možeš li mi to objasniti još jednom?",
+        "highlight": "Me lo"
+      },
+      {
+        "italian": "Certamente, te la invio via email adesso.",
+        "english": "Svakako, poslat ću ti je e-poštom odmah.",
+        "highlight": "te la"
+      },
+      {
+        "italian": "Il contratto? Glielo firmo questo pomeriggio.",
+        "english": "Ugovor? Potpisat ću mu ga danas popodne.",
+        "highlight": "Glielo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "allegato",
+      "italian": "l'allegato",
+      "english": "privitak",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u kontekstu e-pošte i poslovne dokumentacije.",
+      "exampleItalian": "Hai ricevuto l'allegato?",
+      "exampleEnglish": "Jesi li primio privitak?"
+    },
+    {
+      "lemma": "spedire",
+      "italian": "spedire",
+      "english": "poslati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan glagol treće konjugacije s umetkom -isc-.",
+      "exampleItalian": "Spedisco il pacco oggi.",
+      "exampleEnglish": "Šaljem paket danas."
+    },
+    {
+      "lemma": "documento",
+      "italian": "il documento",
+      "english": "dokument",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Standardna poslovna riječ.",
+      "exampleItalian": "Firma questo documento.",
+      "exampleEnglish": "Potpiši ovaj dokument."
+    },
+    {
+      "lemma": "firma",
+      "italian": "la firma",
+      "english": "potpis",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Od glagola firmare.",
+      "exampleItalian": "Manca la tua firma qui.",
+      "exampleEnglish": "Nedostaje tvoj potpis ovdje."
+    },
+    {
+      "lemma": "ricevere",
+      "italian": "ricevere",
+      "english": "primiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Čest glagol u poslovnoj komunikaciji.",
+      "exampleItalian": "Ho ricevuto la tua email.",
+      "exampleEnglish": "Primio sam tvoju e-poštu."
+    },
+    {
+      "lemma": "dubbio",
+      "italian": "il dubbio",
+      "english": "sumnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u izrazima poput 'imati sumnju'.",
+      "exampleItalian": "Se hai dubbi, chiedi pure.",
+      "exampleEnglish": "Ako imaš sumnji, slobodno pitaj."
+    },
+    {
+      "lemma": "spiegazione",
+      "italian": "la spiegazione",
+      "english": "objašnjenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izvedeno od glagola spiegare.",
+      "exampleItalian": "Grazie per la spiegazione chiara.",
+      "exampleEnglish": "Hvala na jasnom objašnjenju."
+    },
+    {
+      "lemma": "pronto",
+      "italian": "pronto",
+      "english": "spreman",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Također se koristi kao telefonski pozdrav.",
+      "exampleItalian": "Il contratto è pronto.",
+      "exampleEnglish": "Ugovor je spreman."
+    },
+    {
+      "lemma": "inviare",
+      "italian": "inviare",
+      "english": "slati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Sinonim za spedire, češći uz digitalne medije.",
+      "exampleItalian": "Ti invio il file.",
+      "exampleEnglish": "Šaljem ti datoteku."
+    },
+    {
+      "lemma": "informazione",
+      "italian": "l'informazione",
+      "english": "informacija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Obično se koristi u množini za podatke.",
+      "exampleItalian": "Ho bisogno di informazioni.",
+      "exampleEnglish": "Trebam informacije."
+    },
+    {
+      "lemma": "controllo",
+      "italian": "il controllo",
+      "english": "provjera, kontrola",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Dolazi od glagola controllare.",
+      "exampleItalian": "Faccio un ultimo controllo.",
+      "exampleEnglish": "Radim posljednju provjeru."
+    },
+    {
+      "lemma": "urgente",
+      "italian": "urgente",
+      "english": "hitno",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Isti oblik za muški i ženski rod u jednini.",
+      "exampleItalian": "È una questione urgente.",
+      "exampleEnglish": "To je hitno pitanje."
+    },
+    {
+      "lemma": "verificare",
+      "italian": "verificare",
+      "english": "provjeriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Standardni poslovni izraz.",
+      "exampleItalian": "Voglio verificare i dati.",
+      "exampleEnglish": "Želim provjeriti podatke."
+    },
+    {
+      "lemma": "conferma",
+      "italian": "la conferma",
+      "english": "potvrda",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Važno u administrativnoj komunikaciji.",
+      "exampleItalian": "Aspetto la tua conferma.",
+      "exampleEnglish": "Čekam tvoju potvrdu."
+    },
+    {
+      "lemma": "cortese",
+      "italian": "cortese",
+      "english": "ljubazan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Neutralan i formalan ton.",
+      "exampleItalian": "Sei molto cortese.",
+      "exampleEnglish": "Vrlo si ljubazan."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredskom okruženju, Marko i Ana razgovaraju o slanju važne poslovne dokumentacije i potvrdi ugovora.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno Anna, hai per caso completato quel report finanziario di cui avevamo discusso ieri pomeriggio?",
+        "english": "Dobar dan, Ana, jesi li slučajno dovršila onaj financijski izvještaj o kojem smo razgovarali jučer popodne?",
+        "note": "Uvod u poslovni razgovor s kolegicom.",
+        "keyTokens": [
+          {
+            "surface": "completato",
+            "lemma": "completare",
+            "partOfSpeech": "glagol (particip prošli)",
+            "contextualMeaning": "dovršen",
+            "grammarNote": "Dio je složenog glagolskog vremena passato prossimo."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Ciao Marco, sì, l'ho quasi finito, ma mi servirebbe un piccolo aiuto da parte tua per un dettaglio.",
+        "english": "Bok, Marko, da, skoro sam ga završila, ali trebala bi mi mala pomoć s tvoje strane oko jednog detalja.",
+        "note": "Korištenje izravne objektne zamjenice l' za izvještaj.",
+        "keyTokens": [
+          {
+            "surface": "l'ho",
+            "lemma": "lo",
+            "partOfSpeech": "zamjenica + pomoćni glagol",
+            "contextualMeaning": "ga + sam",
+            "grammarNote": "Izravna zamjenica lo ispred glagola avere skraćuje se u l'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente, dimmi pure. Me lo puoi mostrare sullo schermo del tuo computer?",
+        "english": "Svakako, reci mi slobodno. Možeš li mi ga pokazati na ekranu svog računala?",
+        "note": "Primjer kombinirane zamjenice me lo ispred modalnog glagola.",
+        "keyTokens": [
+          {
+            "surface": "Me lo",
+            "lemma": "me lo",
+            "partOfSpeech": "kombinirane zamjenice",
+            "contextualMeaning": "meni to",
+            "grammarNote": "Mi se mijenja u me i stvara spoj s lo ispred spregnutog glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Ecco qua. Guarda questa tabella: non capisco bene quei dati e vorrei che tu me li chiarissi.",
+        "english": "Evo ga. Pogledaj ovu tablicu: ne razumijem dobro te podatke i htjela bih da mi ih ti pojasniš.",
+        "note": "Upotreba kombinacije me li u zavisnoj rečenici.",
+        "keyTokens": [
+          {
+            "surface": "me li",
+            "lemma": "me li",
+            "partOfSpeech": "kombinirane zamjenice",
+            "contextualMeaning": "meni njih",
+            "grammarNote": "Kombinacija neizravnog mi (u me) i izravnog li za mušku množinu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Nessun problema, te li spiego subito. Quei numeri indicano i costi operativi del trimestre scorso.",
+        "english": "Nema problema, objasnit ću ti ih odmah. Ti brojevi označavaju operativne troškove prošlog tromjesečja.",
+        "note": "Obrnuta kombinacija te li (tebi njih).",
+        "keyTokens": [
+          {
+            "surface": "te li",
+            "lemma": "te li",
+            "partOfSpeech": "kombinirane zamjenice",
+            "contextualMeaning": "tebi njih",
+            "grammarNote": "Ti se mijenja u te ispred izravne zamjenice li."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Ah, adesso è tutto chiaro! Senti, il direttore mi ha chiesto il documento finale firmato. Glielo mandi tu oggi?",
+        "english": "Ah, sad je sve jasno! Slušaj, direktor me tražio potpisani završni dokument. Hoćeš li mu ga ti poslati danas?",
+        "note": "Ključna upotreba oblika glielo za treću osobu.",
+        "keyTokens": [
+          {
+            "surface": "Glielo",
+            "lemma": "glielo",
+            "partOfSpeech": "kombinirane zamjenice",
+            "contextualMeaning": "njemu to",
+            "grammarNote": "Gli i lo se stapaju u jedinstvenu riječ glielo."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente, glielo spedisco via email appena finiamo questa riunione.",
+        "english": "Svakako, poslat ću mu ga e-poštom čim završimo ovaj sastanak.",
+        "note": "Potvrda radnje uz glielo.",
+        "keyTokens": [
+          {
+            "surface": "glielo spedisco",
+            "lemma": "glielo spedire",
+            "partOfSpeech": "zamjenica + glagol",
+            "contextualMeaning": "mu to šaljem",
+            "grammarNote": "Zamjenice dolaze ispred spregnutog glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Perfetto, ti ringrazio molto per la disponibilità e per l'aiuto prezioso.",
+        "english": "Savršeno, puno ti zahvaljujem na susretljivosti i dragocjenoj pomoći.",
+        "note": "Završna pristovna zahvala u uredu.",
+        "keyTokens": [
+          {
+            "surface": "ti ringrazio",
+            "lemma": "ringraziare",
+            "partOfSpeech": "zamjenica + glagol",
+            "contextualMeaning": "ti zahvaljujem",
+            "grammarNote": "Povratna/objektna zamjenica stoji ispred glagola u indikativu."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Se hai il contratto pronto, ___ mandi per favore?",
+      "answer": "me lo",
+      "distractors": [
+        "mi lo",
+        "gli lo",
+        "te lo"
+      ],
+      "englishTranslation": "Ako imaš spreman ugovor, pošalješ li mi ga molim te?",
+      "grammarTag": "combined_pronouns",
+      "explanationEnglish": "Kombinacija mi + lo mijenja se u me lo ispred glagola.",
+      "whyExplanation": "Neizravna zamjenica mi prelazi u me kada se nalazi ispred izravnih zamjenica lo, la, li, le ili ne."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "I documenti richiesti? ___ spedisco subito al cliente.",
+      "answer": "Glielo",
+      "distractors": [
+        "Gli lo",
+        "Le lo",
+        "Lo gli"
+      ],
+      "englishTranslation": "Traženi dokumenti? Poslat ću mu ih odmah.",
+      "grammarTag": "glielo_forms",
+      "explanationEnglish": "Oblik za treću osobu (mu/joj) i izravni objekt stapaju se u glielo.",
+      "whyExplanation": "Gli se pred lo, la, li, le i ne uvijek pretvara u gli-, dajući spojene oblike poput glielo."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Le chiavi dell'ufficio? ___ do io domani mattina.",
+      "answer": "Te le",
+      "distractors": [
+        "Ti le",
+        "Me le",
+        "Gli le"
+      ],
+      "englishTranslation": "Ključevi ureda? Dat ću ti ih ja sutra ujutro.",
+      "grammarTag": "combined_pronouns",
+      "explanationEnglish": "Ti (tebi) + le (njih ž. r.) daje oblik te le.",
+      "whyExplanation": "Neizravna zamjenica ti mijenja se u te ispred ženskog oblika množine le."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Hai le informazioni? Sì, ___ spiego in due parole.",
+      "answer": "te le",
+      "distractors": [
+        "ti le",
+        "me le",
+        "ce le"
+      ],
+      "englishTranslation": "imaš li informacije? Da, objasnit ću ti ih u dvije riječi.",
+      "grammarTag": "combined_pronouns",
+      "explanationEnglish": "Kombinacija tebi (ti) i njih (le) daje te le.",
+      "whyExplanation": "Pravilo nalaže pretvaranje ti u te ispred zamjenice le."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Questi moduli sono importanti, quindi ___ compiliamo con attenzione.",
+      "answer": "celi",
+      "distractors": [
+        "ci li",
+        "ve li",
+        "ne li"
+      ],
+      "englishTranslation": "Ovi su obrasci važni, stoga ih ispunjavamo pažljivo.",
+      "grammarTag": "combined_pronouns",
+      "explanationEnglish": "Ci (nama) + li (njih) spaja se u celi ispred glagola.",
+      "whyExplanation": "Uvijek se ci mijenja u ce kada se kombinira s izravnim zamjenicama lo, la, li, le, ne."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "spedire",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Domani mattina ___ il pacco urgente.",
+      "conjugatedAnswer": "spedisco",
+      "distractors": [
+        "spediro",
+        "spedito",
+        "spedisce"
+      ],
+      "englishTranslation": "Sutra ujutro šaljem hitan paket.",
+      "explanationEnglish": "Pravilan oblik glagola spedire za prvo lice jednine ima umetak -isc-.",
+      "whyExplanation": "Glagoli treće konjugacije s nastavkom -ire često umeću -isc- u prezentu za jedninu i 3. lice množine."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "ricevere",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ la mia email di conferma ieri?",
+      "conjugatedAnswer": "hai ricevuto",
+      "distractors": [
+        "è ricevuto",
+        "hai ricevento",
+        "sei ricevuto"
+      ],
+      "englishTranslation": "Jesi li primio moju e-poštu potvrde jučer?",
+      "explanationEnglish": "Passato prossimo glagola ricevere gradi se s pomoćnim glagolom avere i participom ricevuto.",
+      "whyExplanation": "Prijelazni glagoli u talijanskom koriste pomoćni glagol avere."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "verificare",
+      "tense": "futuro semplice",
+      "person": "noi",
+      "contextSentenceWithBlank": "Prima di firmare, ___ tutti i dati insieme.",
+      "conjugatedAnswer": "verificheremo",
+      "distractors": [
+        "verificiamo",
+        "verificaremo",
+        "verifichiamo"
+      ],
+      "englishTranslation": "Prije potpisivanja provjerit ćemo sve podatke zajedno.",
+      "explanationEnglish": "Futur glagola na -are mijenja osnovni samoglasnik u -e- (verificare -> verifichero/verificheremo).",
+      "whyExplanation": "Glagoli na -care i -gare dodaju slovo -h- u futuru radi očuvanja izgovora, ali ovdje je riječ o -care koje prelazi u -cheremo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "spiegare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Per favore, mi ___ questo passaggio oscuro?",
+      "conjugatedAnswer": "spieghi",
+      "distractors": [
+        "spiegi",
+        "spiegate",
+        "spiega"
+      ],
+      "englishTranslation": "Molim te, objašnjavaš li mi ovaj nejasan odlomak?",
+      "explanationEnglish": "U drugom licu jednine glagola na -care (spiegare) umeće se slovo h kako bi se očuvao glas /g/.",
+      "whyExplanation": "Da bi se zadržalo tvrdo 'g', iza njega se piše 'h' ispred nastavaka koji počinju s 'i'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Možeš li mi to poslati danas?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Me lo puoi inviare oggi?",
+      "acceptableVariants": [
+        "Puoi inviarmelo oggi?",
+        "Me lo mandi oggi?"
+      ],
+      "keyGrammarPoint": "Kombinirana zamjenica me lo ispred modala ili spojena s infinitivom."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Poslat ću mu dokumente poslijepodne.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Glielo mando nel pomeriggio.",
+      "acceptableVariants": [
+        "Gli spedisco i documenti nel pomeriggio."
+      ],
+      "keyGrammarPoint": "Oblik glielo za muško/žensko u trećoj osobi."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Jesi li joj objasnio pravila?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Gliela hai spiegata?",
+      "acceptableVariants": [
+        "Le hai spiegato le regole?"
+      ],
+      "keyGrammarPoint": "Kombinacija glie + la za ženski rod u prošlom vremenu."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Objasnit ću ti to za pet minuta.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Te lo spiego tra cinque minuti.",
+      "acceptableVariants": [
+        "Te lo spiegherò tra cinque minuti."
+      ],
+      "keyGrammarPoint": "Kombinacija te lo ispred prezenta."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "me lo",
+      "croatian": "meni to"
+    },
+    {
+      "italian": "te la",
+      "croatian": "tebi nju"
+    },
+    {
+      "italian": "glielo",
+      "croatian": "njemu/joj to"
+    },
+    {
+      "italian": "ce li",
+      "croatian": "nama njih (m.)"
+    },
+    {
+      "italian": "vene",
+      "croatian": "vama toga"
+    },
+    {
+      "italian": "l'allegato",
+      "croatian": "privitak"
+    },
+    {
+      "italian": "la conferma",
+      "croatian": "potvrda"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci kolegi da možeš poslati izvještaj njemu (direktoru) odmah.",
+      "targetItalian": "Glielo spedisco immediatamente.",
+      "acceptableVariants": [
+        "Posso glielo mandare subito.",
+        "Glielo mando adesso."
+      ],
+      "whyExplanation": "Koristi se oblik glielo za izravno upućivanje na treću osobu i objekt."
+    },
+    {
+      "cueCroatian": "Upitaj kolegu može li ti to objasniti još jednom.",
+      "targetItalian": "Me lo puoi spiegare un'altra volta?",
+      "acceptableVariants": [
+        "Puoi spiegarmelo ancora una volta?"
+      ],
+      "whyExplanation": "Zamjenice mogu stajati ispred modala (me lo puoi) ili spojene na kraju infinitiva (spiegarmelo)."
+    }
+  ]
+}

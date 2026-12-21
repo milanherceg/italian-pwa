@@ -100,7 +100,7 @@ interface CurriculumPathClientProps {
   fromLessonId?: string | null;
 }
 
-const LEVEL_RANK: Record<CefrLevel, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
+const LEVEL_RANK: Record<CefrLevel, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
 
 async function fetchPathModulesFromSupabase(): Promise<PathModuleItem[]> {
   const supabase = createClient();
@@ -224,6 +224,8 @@ const PATH_VOICE_MISSION_SLOTS: Record<string, string> = {
   "B1:8": "b1-milano-amico",
   "B2:4": "b2-volo-ritardo",
   "B2:8": "b2-aperitivo-lavoro",
+  "C1:4": "c1-bologna-pregovori",
+  "C1:8": "c1-napulj-debata",
 };
 
 function getMissionForUnit(
@@ -433,7 +435,7 @@ export function CurriculumPathClient({
   );
 
   const countByLevel = React.useMemo(() => {
-    const counts: Record<CefrLevel, number> = { A1: 0, A2: 0, B1: 0, B2: 0 };
+    const counts: Record<CefrLevel, number> = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 };
     for (const mod of modules) {
       counts[mod.cefrLevel] += 1;
     }

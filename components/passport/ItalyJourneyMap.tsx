@@ -57,6 +57,13 @@ const HUB_NODES: readonly HubNode[] = [
     pinY: 70,
     secondaryPin: { x: 224, y: 262, label: "Napulj" },
   },
+  {
+    level: "C1",
+    cityLabel: "Bologna & Napulj",
+    regionLabel: "Emilia i jug",
+    pinX: 162,
+    pinY: 108,
+  },
 ];
 
 interface ItalyJourneyMapProps {
@@ -100,6 +107,7 @@ export function ItalyJourneyMap({
       A2: { unlocked: false, passed: false, percent: 0 },
       B1: { unlocked: false, passed: false, percent: 0 },
       B2: { unlocked: false, passed: false, percent: 0 },
+      C1: { unlocked: false, passed: false, percent: 0 },
     };
     for (const node of HUB_NODES) {
       map[node.level] = {
@@ -241,9 +249,9 @@ export function ItalyJourneyMap({
             strokeLinejoin="round"
           />
 
-          {/* Dotted Travel Route: A1 -> A2 -> B1 -> B2 (Venice) -> B2 (Naples) */}
+          {/* Dotted Travel Route: A1 -> A2 -> B1 -> B2 (Venice) -> C1 (Bologna) -> B2/C1 (Naples) */}
           <path
-            d="M 186 214 Q 162 184 154 148 Q 134 108 114 74 Q 154 58 194 70 Q 222 164 224 262"
+            d="M 186 214 Q 162 184 154 148 Q 134 108 114 74 Q 154 58 194 70 Q 178 90 162 108 Q 208 184 224 262"
             fill="none"
             stroke="#D97706"
             strokeWidth="2"
@@ -362,7 +370,7 @@ export function ItalyJourneyMap({
 
       {/* Selected Chapter Detail Card */}
       <div className="flex flex-col gap-3 lg:col-span-6">
-        <div className="grid grid-cols-4 gap-1.5">
+        <div className="grid grid-cols-5 gap-1.5">
           {HUB_NODES.map((node) => {
             const st = levelStatus[node.level];
             const isSelected = selectedLevel === node.level;

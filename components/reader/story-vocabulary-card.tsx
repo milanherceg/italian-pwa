@@ -22,6 +22,7 @@ import {
   type StorySentence,
   type StoryToken,
 } from "@/lib/schemas/story";
+import { getTokenMeaningHr } from "@/lib/lesson/croatian-fields";
 import { cn } from "@/lib/utils";
 
 export interface StoryVocabularyItem {
@@ -181,7 +182,7 @@ export function StoryVocabularyCard({
                         )}
                       </div>
                       <p className="mt-0.5 text-sm text-foreground/90">
-                        {item.token.contextualMeaning}
+                        {getTokenMeaningHr(item.token)}
                       </p>
                     </div>
                   </div>

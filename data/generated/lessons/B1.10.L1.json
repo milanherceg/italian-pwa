@@ -1,0 +1,591 @@
+{
+  "meta": {
+    "lessonId": "B1.10.L1",
+    "moduleId": "B1.10",
+    "cefrLevel": "B1",
+    "orderIndex": 1,
+    "title": "Gramatika: Neupravni govor i diskursne oznake",
+    "objective": "Naučiti prenositi tuđe izjave u neupravnom govoru u prezentu te strukturirati argumente pomoću naprednih diskursnih oznaka.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "reported_speech_present",
+      "discourse_markers",
+      "argument_structure"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Neupravni govor i povezivanje argumenata",
+    "conciseRule": "Kada prenosimo tuđe riječi u sadašnjem vremenu, koristimo veznike poput 'che' (da) ili 'se' (ako/da li). Za savjete i zapovijedi koristimo strukture s prijedlogom 'di' i infinitivom. Diskursne oznake poput 'tuttavia' ili 'inoltre' pomažu u suvislom povezivanju složenih argumenata.",
+    "quickHook": "U čemu je fora? Talijanski neupravni govor u prezentu ne mijenja glagolsko vrijeme ako je uvodni glagol u prezentu (dire, pensare, chiedere). Samo pripazi na promjenu zamjenica i prijedloga!",
+    "patternFormula": "Glagol govorenja (prez.) + che / se / di + rečenica / infinitiv",
+    "patternTable": [
+      {
+        "cue": "Izjava (da)",
+        "form": "dice che + indikativ",
+        "example": "Lui dice che il lavoro da remoto è utile."
+      },
+      {
+        "cue": "Pitanje (da li / je li)",
+        "form": "chiede se + indikativ",
+        "example": "Maria chiede se partiamo domani."
+      },
+      {
+        "cue": "Savjet / Poticaj",
+        "form": "consiglia di + infinitiv",
+        "example": "Il professore consiglia di studiare di più."
+      },
+      {
+        "cue": "Suprotnost",
+        "form": "tuttavia / d'altra parte",
+        "example": "Tuttavia, i costi sono molto alti."
+      },
+      {
+        "cue": "Dodavanje",
+        "form": "inoltre / per di più",
+        "example": "Inoltre, la città offre molte opportunità."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Prijenos izjava (neupravni govor)",
+        "croatianLogic": "Hrvatski koristi veznik 'da' uz odgovarajući glagol u prošlom ili sadašnjem vremenu.",
+        "italianLogic": "Talijanski koristi 'dice che' praćen prezentom ili odgovarajućim vremenom bez pomaka u vremenima ako je glavni glagol u prezentu.",
+        "takeaway": "Zadrži isto glagolsko vrijeme u zavisnoj rečenici kada je uvodni glagol u prezentu."
+      },
+      {
+        "aspect": "Konstrukcija prijedloga kod savjeta",
+        "croatianLogic": "Hrvatski često koristi 'da' + prezent ili glagolski prilog.",
+        "italianLogic": "Talijanski koristi izravni prijedlog 'di' ispred infinitiva kada je subjekt uvodnog i zavisnog glagola isti.",
+        "takeaway": "Nikada ne zaboravi prijedlog 'di' iza glagola poput consigliare, volere, sperare."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje engleskog izraza 'that' umjesto talijanskog 'che'.",
+      "Izostavljanje prijedloga 'di' ispred infinitiva u neupravnom govoru.",
+      "Pogrešno korištenje veznika 'che' umjesto 'se' kod neizravnih pitanja."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Lui dice che lavora molto.",
+        "right": "Lui dice che lavora molto. (Ispravno je, ali paziti na zamjenice)",
+        "explanation": "Često se zaboravlja prilagoditi lice i zamjenice u neupravnom govoru prema kontekstu."
+      },
+      {
+        "wrong": "Marco consiglia studiare di più.",
+        "right": "Marco consiglia di studiare di più.",
+        "explanation": "Iza glagola consigliare obavezno ide prijedlog di prije infinitiva."
+      },
+      {
+        "wrong": "Ti chiedo che vieni con me.",
+        "right": "Ti chiedo se vieni con me.",
+        "explanation": "Kod neizravnih pitanja uvijek koristimo se, a nikada che."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Marco dice che la vita in città è stimolante.",
+        "english": "Marco kaže da je život u gradu poticajan.",
+        "highlight": "dice che"
+      },
+      {
+        "italian": "La direttrice chiede se abbiamo completato il rapporto.",
+        "english": "Direktorica pita jesmo li dovršili izvještaj.",
+        "highlight": "chiede se"
+      },
+      {
+        "italian": "Da un lato vogliamo la modernità, dall'altro difendiamo la tradizione.",
+        "english": "S jedne strane želimo modernost, s druge strane branimo tradiciju.",
+        "highlight": "Da un lato... dall'altro"
+      },
+      {
+        "italian": "Inoltre, l'università consiglia di frequentare i seminari.",
+        "english": "Osim toga, sveučilište savjetuje pohađanje seminara.",
+        "highlight": "consiglia di"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "dire",
+      "italian": "dire",
+      "english": "reći, kazati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol koji se često koristi u neupravnom govoru.",
+      "exampleItalian": "Cosa dici di questa proposta?",
+      "exampleEnglish": "Što kažeš na ovaj prijedlog?"
+    },
+    {
+      "lemma": "chiedere",
+      "italian": "chiedere",
+      "english": "pitati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za uvođenje neizravnih pitanja s veznikom se.",
+      "exampleItalian": "Ti chiedo se vieni stasera.",
+      "exampleEnglish": "Pitam te dolaziš li večeras."
+    },
+    {
+      "lemma": "consigliare",
+      "italian": "consigliare",
+      "english": "savjetovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Zahtijeva prijedlog di ispred infinitiva.",
+      "exampleItalian": "Ti consiglio di riposare.",
+      "exampleEnglish": "Savjetujem ti da se odmoriš."
+    },
+    {
+      "lemma": "tuttavia",
+      "italian": "tuttavia",
+      "english": "ipak, međutim",
+      "partOfSpeech": "prilog",
+      "usageNote": "Diskursna oznaka za uvođenje suprotnosti.",
+      "exampleItalian": "Il progetto è costoso, tuttavia è utile.",
+      "exampleEnglish": "Projekt je skup, međutim koristan je."
+    },
+    {
+      "lemma": "inoltre",
+      "italian": "inoltre",
+      "english": "osim toga, štoviše",
+      "partOfSpeech": "prilog",
+      "usageNote": "Korisno za dodavanje novog argumenta u raspravi.",
+      "exampleItalian": "Inoltre, abbiamo bisogno di tempo.",
+      "exampleEnglish": "Osim toga, potrebno nam je vrijeme."
+    },
+    {
+      "lemma": "da un lato",
+      "italian": "da un lato",
+      "english": "s jedne strane",
+      "partOfSpeech": "izraz",
+      "usageNote": "Često u paru s dall'altra parte.",
+      "exampleItalian": "Da un lato capisco il tuo punto.",
+      "exampleEnglish": "S jedne strane razumijem tvoju točku."
+    },
+    {
+      "lemma": "dall'altro",
+      "italian": "dall'altro",
+      "english": "s druge strane",
+      "partOfSpeech": "izraz",
+      "usageNote": "Slijedi nakon da un lato za kontrast.",
+      "exampleItalian": "Dall'altro i costi sono alti.",
+      "exampleEnglish": "S druge strane troškovi su visoki."
+    },
+    {
+      "lemma": "in conclusione",
+      "italian": "in conclusione",
+      "english": "zaključno, u zaključku",
+      "partOfSpeech": "izraz",
+      "usageNote": "Služi za sažimanje i završetak argumentacije.",
+      "exampleItalian": "In conclusione, dobbiamo agire subito.",
+      "exampleEnglish": "Zaključno, moramo odmah djelovati."
+    },
+    {
+      "lemma": "sostenere",
+      "italian": "sostenere",
+      "english": "podržavati, tvrditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Čest u javnoj raspravi za iznošenje stava.",
+      "exampleItalian": "Molti sostengono che il futuro sia verde.",
+      "exampleEnglish": "Mnogi tvrde da je budućnost zelena."
+    },
+    {
+      "lemma": "opinione",
+      "italian": "l'opinione",
+      "english": "mišljenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u izrazima poput secondo la mia opinione.",
+      "exampleItalian": "Questa è la mia opinione personale.",
+      "exampleEnglish": "Ovo je moje osobno mišljenje."
+    },
+    {
+      "lemma": "vantaggio",
+      "italian": "il vantaggio",
+      "english": "prednost",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Suprotno od svantaggio.",
+      "exampleItalian": "Il lavoro da remoto ha molti vantaggi.",
+      "exampleEnglish": "Rad na daljinu ima mnogo prednosti."
+    },
+    {
+      "lemma": "svantaggio",
+      "italian": "lo svantaggio",
+      "english": "nedostatak, mana",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Počinje sa s+suglasnik pa ima član lo.",
+      "exampleItalian": "Qual è il principale svantaggio?",
+      "exampleEnglish": "Koji je glavni nedostatak?"
+    },
+    {
+      "lemma": "riflettere",
+      "italian": "riflettere",
+      "english": "razmisliti, promisliti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip prošli riflettuto.",
+      "exampleItalian": "Dobbiamo riflettere su questa decisione.",
+      "exampleEnglish": "Moramo razmisliti o ovoj odluci."
+    },
+    {
+      "lemma": "dibattito",
+      "italian": "il dibattito",
+      "english": "debata, rasprava",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u kontekstu društvenih tema.",
+      "exampleItalian": "Il dibattito è stato molto acceso.",
+      "exampleEnglish": "Rasprava je bila vrlo žustra."
+    },
+    {
+      "lemma": "sostenibilità",
+      "italian": "la sostenibilità",
+      "english": "održivost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Neizmjenjiva imenica na naglašeni vokal.",
+      "exampleItalian": "La sostenibilità urbana è fondamentale.",
+      "exampleEnglish": "Urbana održivost je temeljna."
+    }
+  ],
+  "dialogue": {
+    "setting": "Elena i Paolo razgovaraju u gradskom kafiću o prednostima i nedostacima života i rada u velikom gradu.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "italian": "Paolo, ho letto che il sindaco dice che la città diventerà più verde nei prossimi anni.",
+        "english": "Paolo, pročitala sam da gradonačelnik kaže kako će grad postati zeleniji u idućim godinama.",
+        "note": "Uvođenje neupravnog govora pomoću 'dice che'.",
+        "keyTokens": [
+          {
+            "surface": "dice che",
+            "lemma": "dire",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "kaže da",
+            "grammarNote": "Uvodni glagol u prezentu praćen prezentom ili budućim vremenom."
+          }
+        ]
+      },
+      {
+        "speaker": "Paolo",
+        "italian": "È vero, Elena, ma molti cittadini si chiedono se il comune abbia abbastanza fondi per farlo.",
+        "english": "Istina je, Elena, ali mnogi građani se pitaju ima li općina dovoljno sredstava za to.",
+        "note": "Korištenje neizravnog pitanja s veznikom 'se'.",
+        "keyTokens": [
+          {
+            "surface": "si chiedono se",
+            "lemma": "chiedersi",
+            "partOfSpeech": "povratni glagol",
+            "contextualMeaning": "pitaju se da li",
+            "grammarNote": "Neizravno pitanje uvijek koristi 'se'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Da un lato capisco le loro preoccupazioni, tuttavia la sostenibilità urbana è urgente.",
+        "english": "S jedne strane razumijem njihove brige, međutim urbana održivost je hitna.",
+        "note": "Kombiniranje diskursnih oznaka za kontrast.",
+        "keyTokens": [
+          {
+            "surface": "Da un lato",
+            "lemma": "da un lato",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "s jedne strane",
+            "grammarNote": "Uvodi prvi aspekt argumenta."
+          },
+          {
+            "surface": "tuttavia",
+            "lemma": "tuttavia",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "ipak / međutim",
+            "grammarNote": "Uvodi suprotan stav."
+          }
+        ]
+      },
+      {
+        "speaker": "Paolo",
+        "italian": "Hai ragione. Inoltre, gli esperti consigliano di investire di più nei trasporti pubblici.",
+        "english": "U pravu si. Osim toga, stručnjaci savjetuju ulaganje više u javni prijevoz.",
+        "note": "Korištenje izraza 'consiglia di' + infinitiv.",
+        "keyTokens": [
+          {
+            "surface": "consigliano di",
+            "lemma": "consigliare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "savjetuju da",
+            "grammarNote": "Zahtijeva prijedlog 'di' ispred infinitiva."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Esatto! Il mio capo sostiene che il lavoro da remoto riduca lo stress del traffico.",
+        "english": "Tako je! Moj šef tvrdi da rad na daljinu smanjuje stres u prometu.",
+        "note": "Prenositi tuđe mišljenje s glagolom 'sostenere'.",
+        "keyTokens": [
+          {
+            "surface": "sostiene che",
+            "lemma": "sostenere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "tvrdi da",
+            "grammarNote": "Izražava čvrst stav u neupravnom govoru."
+          }
+        ]
+      },
+      {
+        "speaker": "Paolo",
+        "italian": "Dall'altro lato, però, riduce anche i momenti di socializzazione in ufficio.",
+        "english": "S druge strane, međutim, smanjuje i trenutke druženja u uredu.",
+        "note": "Nastavak diskursa s 'dall'altro lato'.",
+        "keyTokens": [
+          {
+            "surface": "Dall'altro lato",
+            "lemma": "dall'altro lato",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "s druge strane",
+            "grammarNote": "Balansira prethodni argument."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "In conclusione, dobbiamo trovare un buon equilibrio tra flessibilità e presenza.",
+        "english": "Zaključno, moramo pronaći dobru ravnotežu između fleksibilnosti i prisutnosti.",
+        "note": "Završna formula za sažimanje rasprave.",
+        "keyTokens": [
+          {
+            "surface": "In conclusione",
+            "lemma": "in conclusione",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "zaključno",
+            "grammarNote": "Označava kraj izlaganja ili argumentacije."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Marco ___ che il progetto sarà pronto domani.",
+      "answer": "dice",
+      "distractors": [
+        "chiede",
+        "parla",
+        "risponde"
+      ],
+      "englishTranslation": "Marco kaže da će projekt biti spreman sutra.",
+      "grammarTag": "reported_speech_present",
+      "explanationEnglish": "Za prenošenje izjave u neupravnom govoru koristimo glagol dire (dice che).",
+      "whyExplanation": "Glagol dire uvodi izjavu, dok chiedere uvodi pitanje."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "La professoressa ci chiede ___ abbiamo capito la regola.",
+      "answer": "se",
+      "distractors": [
+        "che",
+        "di",
+        "perché"
+      ],
+      "englishTranslation": "Profesorica nas pita jesmo li razumjeli pravilo.",
+      "grammarTag": "reported_speech_present",
+      "explanationEnglish": "U neizravnim pitanjima obavezno koristimo veznik se.",
+      "whyExplanation": "Kod pitanja u neupravnom govoru koristimo se, a ne che."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il direttore consiglia ___ arrivare in orario.",
+      "answer": "di",
+      "distractors": [
+        "che",
+        "a",
+        "da"
+      ],
+      "englishTranslation": "Direktor savjetuje dolazak na vrijeme.",
+      "grammarTag": "reported_speech_present",
+      "explanationEnglish": "Glagol consigliare uz isti subjekt u zavisnoj rečenici traži prijedlog di i infinitiv.",
+      "whyExplanation": "Struktura glagol + di + infinitiv obavezna je kod savjeta."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "___ un lato la città è vivace, dall'altro è molto rumorosa.",
+      "answer": "Da",
+      "distractors": [
+        "In",
+        "Per",
+        "Con"
+      ],
+      "englishTranslation": "S jedne strane grad je živahan, s druge strane je vrlo bučan.",
+      "grammarTag": "argument_structure",
+      "explanationEnglish": "Fiksni izraz za suprotstavljanje dvaju gledišta je Da un lato... dall'altro.",
+      "whyExplanation": "Prikladna diskursna oznaka za uvođenje prvog argumenta počinje s Da."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Il traffico è intenso; ___, i mezzi pubblici funzionano bene.",
+      "answer": "tuttavia",
+      "distractors": [
+        "inoltre",
+        "quindi",
+        "anche"
+      ],
+      "englishTranslation": "Promet je gust; međutim, javni prijevoz dobro funkcionira.",
+      "grammarTag": "discourse_markers",
+      "explanationEnglish": "Za izražavanje kontrasta ili suprotnosti u rečenici koristimo tuttavia.",
+      "whyExplanation": "Tuttavia označava ustupak ili suprotnost prethodnoj tvrdnji."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "dire",
+      "tense": "presente indicativo",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Il direttore ___ che la riunione comincia alle dieci.",
+      "conjugatedAnswer": "dice",
+      "distractors": [
+        "dici",
+        "diciamo",
+        "dicono"
+      ],
+      "englishTranslation": "Direktor kaže da sastanak počinje u deset.",
+      "explanationEnglish": "Za treće lice jednine glagola dire oblik je dice.",
+      "whyExplanation": "Nepravilan glagol dire u prezentu glasi: dico, dici, dice, diciamo, dite, dicono."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "chiedere",
+      "tense": "presente indicativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Voi mi ___ se il treno è in orario.",
+      "conjugatedAnswer": "chiedete",
+      "distractors": [
+        "chiediamo",
+        "chiedono",
+        "chiedi"
+      ],
+      "englishTranslation": "Vi me pitate je li vlak na vremenu.",
+      "explanationEnglish": "Za drugo lice množine (voi) pravilnog glagola na -ere nastavak je -ete.",
+      "whyExplanation": "Osnova chieder- dobiva nastavak -ete za zamjenicu voi."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "consigliare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi vi ___ di visitare il centro storico.",
+      "conjugatedAnswer": "consigliamo",
+      "distractors": [
+        "consigliate",
+        "consigliano",
+        "consiglio"
+      ],
+      "englishTranslation": "Mi vam savjetujemo da posjetite povijesnu jezgru.",
+      "explanationEnglish": "Za prvo lice množine (noi) glagola na -are nastavak je -iamo.",
+      "whyExplanation": "Glagoli na -are u osobi noi imaju nastavak -iamo (consigliamo)."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "sostenere",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Molti esperti ___ che la digitalizzazione sia utile.",
+      "conjugatedAnswer": "sostengono",
+      "distractors": [
+        "sostiene",
+        "sostieni",
+        "sosteniamo"
+      ],
+      "englishTranslation": "Mnogi stručnjaci tvrde da je digitalizacija korisna.",
+      "explanationEnglish": "Za treće lice množine (loro) glagola sostenere oblik je sostengono.",
+      "whyExplanation": "Glagol sostenere se spregiba poput tenere: sostengo, tieni, sostiene, sosteniamo, sostenete, sostengono."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Reci da on kaže kako je grad lijep.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Lui dice che la città è bella.",
+      "acceptableVariants": [
+        "Dice che la città è bella."
+      ],
+      "keyGrammarPoint": "Uporaba glagola dire u prezentu s veznikom che."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Pitaj je li ona spremna za polazak.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Chiedo se lei è pronta a partire.",
+      "acceptableVariants": [
+        "Ti chiedo se sei pronta."
+      ],
+      "keyGrammarPoint": "Neizravno pitanje s veznikom se."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Upotrijebi izraz: S jedne strane... s druge strane...",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Da un lato è comodo, dall'altro è costoso.",
+      "acceptableVariants": [
+        "Da un lato sì, dall'altro no."
+      ],
+      "keyGrammarPoint": "Diskursne oznake za sučeljavanje argumenata."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Reci da savjetujem učenje talijanskog jezika.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Consiglio di studiare la lingua italiana.",
+      "acceptableVariants": [
+        "Ti consiglio di studiare l'italiano."
+      ],
+      "keyGrammarPoint": "Konstrukcija consigliare di + infinitiv."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "dice che",
+      "croatian": "kaže da"
+    },
+    {
+      "italian": "chiede se",
+      "croatian": "pita da li / je li"
+    },
+    {
+      "italian": "consiglia di",
+      "croatian": "savjetuje da"
+    },
+    {
+      "italian": "tuttavia",
+      "croatian": "međutim / ipak"
+    },
+    {
+      "italian": "inoltre",
+      "croatian": "osim toga"
+    },
+    {
+      "italian": "da un lato",
+      "croatian": "s jedne strane"
+    },
+    {
+      "italian": "in conclusione",
+      "croatian": "zaključno"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazi svoje mišljenje o radu na daljinu koristeći 'sostiene che'.",
+      "targetItalian": "Il mio collega sostiene che lavorare da casa sia rilassante.",
+      "acceptableVariants": [
+        "Molti sostengono che il lavoro da remoto sia ottimo."
+      ],
+      "whyExplanation": "Korištenje glagola sostenere u neupravnom govoru za iznošenje radnog stava."
+    },
+    {
+      "cueCroatian": "Poveži dva suprotna argumenta o gradu koristeći 'tuttavia'.",
+      "targetItalian": "La città offre molti servizi, tuttavia il traffico è terribile.",
+      "acceptableVariants": [
+        "Vivere in centro è bello, tuttavia costa molto."
+      ],
+      "whyExplanation": "Diskursna oznaka tuttavia unosi elegantan kontrast u rečenicu."
+    }
+  ]
+}

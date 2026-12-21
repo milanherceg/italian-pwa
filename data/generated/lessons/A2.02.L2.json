@@ -1,0 +1,604 @@
+{
+  "meta": {
+    "lessonId": "A2.02.L2",
+    "moduleId": "A2.02",
+    "cefrLevel": "A2",
+    "orderIndex": 2,
+    "title": "Rječnik: Putovanja i hotelski smještaj",
+    "objective": "Usvojiti napredne izraze za rezervaciju hotela, putovanja i snalaženje u kolokacijama s kretanjem.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "passato_prossimo_essere",
+      "participle_agreement",
+      "verbs_of_motion"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kolokacije i leksik putovanja uz pomoćni glagol essere",
+    "conciseRule": "Kada opisujemo kretanje ili dolazak u talijanskom jeziku, koristimo glagol essere i nužno usklađujemo particip u rodu i broju s podmetom (muški rod -o/-i, ženski rod -a/-e). Važno je zapamtiti specifične izraze za rezervacije i boravak u hotelu.",
+    "quickHook": "U čemu je fora? Kod glagola kretanja particip se ponaša kao pridjev i mora se slagati s osobom koja putuje.",
+    "patternFormula": "subjekt + essere (presente) + particip prošli (-o / -a / -i / -e)",
+    "patternTable": [
+      {
+        "cue": "Muški rod jednine (Marco)",
+        "form": "è arrivato",
+        "example": "Marco è arrivato ieri."
+      },
+      {
+        "cue": "Ženski rod jednine (Anna)",
+        "form": "è arrivata",
+        "example": "Anna è arrivata ieri."
+      },
+      {
+        "cue": "Muški rod množine (i ragazzi)",
+        "form": "sono partiti",
+        "example": "I ragazzi sono partiti presto."
+      },
+      {
+        "cue": "Ženski rod množine (le amiche)",
+        "form": "sono partite",
+        "example": "Le amiche sono partite presto."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Slaganje participa",
+        "croatianLogic": "U hrvatskom jeziku radni glagolski pridjev slaže se u rodu i broju samo u složenim glagolskim oblicima (ja sam došao/došla).",
+        "italianLogic": "Talijanski koristi pomoćni glagol essere isključivo uz obavezno slaganje participa u rodu i broju sa subjektom.",
+        "takeaway": "Pazite na završetak participa -o, -a, -i, -e ovisno o tko vrši radnju kretanja."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola avere umjesto essere uz glagole kretanja.",
+      "Zaboravljanje promjene završetka participa u ženskom rodu ili množini."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Maria ha arrivato a Roma.",
+        "right": "Maria è arrivata a Roma.",
+        "explanation": "Glagol arrivare zahtijeva pomoćni glagol essere i ženski rod participa."
+      },
+      {
+        "wrong": "Noi siamo partito ieri.",
+        "right": "Noi siamo partiti ieri.",
+        "explanation": "U množini se particip mora prilagoditi rodu i broju subjekta."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Siamo partiti tardi a causa del traffico.",
+        "english": "Krenuli smo kasno zbog prometa.",
+        "highlight": "Siamo partiti"
+      },
+      {
+        "italian": "La prenotazione è stata confermata via email.",
+        "english": "Rezervacija je potvrđena putem e-pošte.",
+        "highlight": "è stata confermata"
+      },
+      {
+        "italian": "Signora Rossi, è già andata alla reception?",
+        "english": "Gospođo Rossi, jeste li već išli na recepciju?",
+        "highlight": "è già andata"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "la prenotazione",
+      "italian": "la prenotazione",
+      "english": "rezervacija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u hotelima, restoranima i prijevozu.",
+      "exampleItalian": "Ho una prenotazione a nome Rossi.",
+      "exampleEnglish": "Imam rezervaciju na ime Rossi."
+    },
+    {
+      "lemma": "la camera doppia",
+      "italian": "la camera doppia",
+      "english": "dvokrevetna soba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Standardni izraz za hotelski smještaj za dvije osobe.",
+      "exampleItalian": "Vorremmo prenotare una camera doppia.",
+      "exampleEnglish": "Htjeli bismo rezervirati dvokrevetnu sobu."
+    },
+    {
+      "lemma": "la carta d'identità",
+      "italian": "la carta d'identità",
+      "english": "osobna iskaznica",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Obavezan dokument pri prijavi u hotel.",
+      "exampleItalian": "Mi serve la vostra carta d'identità, per favore.",
+      "exampleEnglish": "Potrebna mi je vaša osobna iskaznica, molim vas."
+    },
+    {
+      "lemma": "la chiave",
+      "italian": "la chiave",
+      "english": "ključ",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se ostavlja na recepciji prilikom izlaska iz hotela.",
+      "exampleItalian": "Ecco la chiave della vostra camera.",
+      "exampleEnglish": "Izvolite ključ vaše sobe."
+    },
+    {
+      "lemma": "la reception",
+      "italian": "la reception",
+      "english": "recepcija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Mjesto dolaska i prijave gostiju u hotelu.",
+      "exampleItalian": "Il personale alla reception è molto gentile.",
+      "exampleEnglish": "Osoblje na recepciji je vrlo ljubazno."
+    },
+    {
+      "lemma": "il soggiorno",
+      "italian": "il soggiorno",
+      "english": "boravak",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava vrijeme provedeno na nekom mjestu.",
+      "exampleItalian": "Vi auguriamo un buon soggiorno nel nostro hotel.",
+      "exampleEnglish": "Želimo vam ugodan boravak u našem hotelu."
+    },
+    {
+      "lemma": "partire",
+      "italian": "partire",
+      "english": "krenuti / otputovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Glagol kretanja koji u passato prossimo uzima essere.",
+      "exampleItalian": "Siamo partiti alle sei di mattina.",
+      "exampleEnglish": "Krenuli smo u šest ujutro."
+    },
+    {
+      "lemma": "arrivare",
+      "italian": "arrivare",
+      "english": "stići / doći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Označava dolazak na odredište.",
+      "exampleItalian": "A che ora siete arrivati in albergo?",
+      "exampleEnglish": "U koliko ste sati stigli u hotel?"
+    },
+    {
+      "lemma": "rimanere",
+      "italian": "rimanere",
+      "english": "ostati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol s participom rimasto, koristi essere.",
+      "exampleItalian": "Siamo rimasti a Roma per tre giorni.",
+      "exampleEnglish": "Ostali smo u Rimu tri dana."
+    },
+    {
+      "lemma": "tornare",
+      "italian": "tornare",
+      "english": "vratiti se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za povratak s putovanja.",
+      "exampleItalian": "Siamo tornati ieri sera dal mare.",
+      "exampleEnglish": "Vratili smo se sinoć s mora."
+    },
+    {
+      "lemma": "la coincidenza",
+      "italian": "la coincidenza",
+      "english": "veza / presjedanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za vlakove, autobuse i letove.",
+      "exampleItalian": "Abbiamo perso la coincidenza per Firenze.",
+      "exampleEnglish": "Propustili smo vezu za Firentsku."
+    },
+    {
+      "lemma": "il binario",
+      "italian": "il binario",
+      "english": "peron / kolosijek",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Službeno mjesto dolaska i odlaska vlakova na željezničkoj stanici.",
+      "exampleItalian": "Il treno per Milano parte dal binario tre.",
+      "exampleEnglish": "Vlak za Milano polazi s perona tri."
+    }
+  ],
+  "dialogue": {
+    "setting": "Gosti dolaze na recepciju hotela nakon dugog puta i obavljaju prijavu kod recepcionara.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Portiere",
+        "italian": "Buongiorno e benvenuti all'hotel Miramare! Siete arrivati finalmente.",
+        "english": "Dobar dan i dobrodošli u hotel Miramare! Konačno ste stigli.",
+        "note": "Standardni pozdrav osoblja gostima uz glagol kretanja.",
+        "keyTokens": [
+          {
+            "surface": "benvenuti",
+            "lemma": "benvenuto",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "dobrodošli",
+            "grammarNote": "Pridjev u množini koji se slaže s gostima."
+          },
+          {
+            "surface": "arrivati",
+            "lemma": "arrivare",
+            "partOfSpeech": "glagol (particip)",
+            "contextualMeaning": "stigli",
+            "grammarNote": "Particip prošli uz pomoćni glagol essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, buongiorno. Siamo partiti molto presto stamattina ma il traffico è stato terribile.",
+        "english": "Da, dobar dan. Krenuli smo vrlo rano jutros, ali promet je bio užasan.",
+        "note": "Opisivanje okolnosti putovanja uz passato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "Siamo partiti",
+            "lemma": "partire",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "krenuli smo",
+            "grammarNote": "Prvo lice množine s pomoćnim glagolom essere."
+          },
+          {
+            "surface": "presto",
+            "lemma": "presto",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "rano",
+            "grammarNote": "Prilog za vrijeme."
+          }
+        ]
+      },
+      {
+        "speaker": "Portiere",
+        "italian": "Capisco perfettamente. Avete una prenotazione per una camera doppia?",
+        "english": "Savršeno razumijem. Imate li rezervaciju za dvokrevetnu sobu?",
+        "note": "Provjera hotelskih podataka.",
+        "keyTokens": [
+          {
+            "surface": "prenotazione",
+            "lemma": "prenotazione",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "rezervacija",
+            "grammarNote": "Ključna imenica za hotelske aranžmane."
+          },
+          {
+            "surface": "camera doppia",
+            "lemma": "camera doppia",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "dvokrevetna soba",
+            "grammarNote": "Uobičajen tip sobe za parove."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Esatto, la prenotazione è a nome di Anna Rossi per tre notti.",
+        "english": "Tako je, rezervacija glasi na ime Anna Rossi na tri noći.",
+        "note": "Potvrda identiteta rezervacije.",
+        "keyTokens": [
+          {
+            "surface": "nome",
+            "lemma": "nome",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "ime",
+            "grammarNote": "Koristi se u izrazu a nome di."
+          },
+          {
+            "surface": "notti",
+            "lemma": "notte",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "noći",
+            "grammarNote": "Množina imenice notte."
+          }
+        ]
+      },
+      {
+        "speaker": "Portiere",
+        "italian": "Benissimo. Mi serve solo la vostra carta d'identità per registrare il soggiorno.",
+        "english": "Odlično. Potrebna mi je samo vaša osobna iskaznica kako bih registrirao boravak.",
+        "note": "Zakon propisuje prijavu gostiju.",
+        "keyTokens": [
+          {
+            "surface": "carta d'identità",
+            "lemma": "carta d'identità",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "osobna iskaznica",
+            "grammarNote": "Obavezan dokument na recepciji."
+          },
+          {
+            "surface": "soggiorno",
+            "lemma": "soggiorno",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "boravak",
+            "grammarNote": "Označava vrijeme provedeno u objektu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente, ecco i nostri documenti e la conferma via email.",
+        "english": "Svakako, izvolite naše dokumente i potvrdu putem e-pošte.",
+        "note": "Predaja dokumentacije.",
+        "keyTokens": [
+          {
+            "surface": "documenti",
+            "lemma": "documento",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "dokumenti",
+            "grammarNote": "Množina od documento."
+          },
+          {
+            "surface": "conferma",
+            "lemma": "conferma",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "potvrda",
+            "grammarNote": "Izvedeno od glagola confermare."
+          }
+        ]
+      },
+      {
+        "speaker": "Portiere",
+        "italian": "Grazie mille. Siete rimasti bloccati nel traffico, ma adesso potete rilassarvi.",
+        "english": "Puno hvala. Ostali ste zaglavljeni u prometu, ali sada se možete opustiti.",
+        "note": "Ljubazan ton recepcionara.",
+        "keyTokens": [
+          {
+            "surface": "rimasti",
+            "lemma": "rimanere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "ostali",
+            "grammarNote": "Particip prošli glagola rimanere u muškom rodu množine."
+          },
+          {
+            "surface": "rilassarvi",
+            "lemma": "rilassarsi",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "opustiti se",
+            "grammarNote": "Povratni glagol s enklitičkom zamjenicom vi."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Siamo davvero stanchi e vogliamo salire subito in camera nostra.",
+        "english": "Stvarno smo umorni i želimo odmah otići u našu sobu.",
+        "note": "Izražavanje umora nakon puta.",
+        "keyTokens": [
+          {
+            "surface": "stanchi",
+            "lemma": "stanco",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "umorni",
+            "grammarNote": "Pridjev u muškom rodu množine (za mješovito društvo)."
+          },
+          {
+            "surface": "camera",
+            "lemma": "camera",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "soba",
+            "grammarNote": "Označava hotelsku sobu."
+          }
+        ]
+      },
+      {
+        "speaker": "Portiere",
+        "italian": "Ecco la chiave della camera numero dodici al secondo piano. Buon soggiorno!",
+        "english": "Izvolite ključ sobe broj dvanaest na drugom katu. Ugodan boravak!",
+        "note": "Završetak prijave gostiju.",
+        "keyTokens": [
+          {
+            "surface": "chiave",
+            "lemma": "chiave",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "ključ",
+            "grammarNote": "Ženska imenica treće deklinacije."
+          },
+          {
+            "surface": "piano",
+            "lemma": "piano",
+            "partOfSpeech": "imenica",
+            "contextualMeaning": "kat",
+            "grammarNote": "Označava etažu u zgradi."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Ieri noi siamo ___ a Roma molto tardi.",
+      "answer": "arrivati",
+      "distractors": [
+        "arrivato",
+        "arrivate",
+        "arrivata"
+      ],
+      "englishTranslation": "Jučer smo stigli u Rim vrlo kasno.",
+      "grammarTag": "participle_agreement",
+      "explanationEnglish": "Subjekt je 'noi' u muškom rodu, pa particip glasi 'arrivati'.",
+      "whyExplanation": "Kod pomoćnog glagola essere particip se slaže u rodu i broju sa subjektom."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Signora Rossi, ha la ___ per la camera doppia?",
+      "answer": "prenotazione",
+      "distractors": [
+        "chiave",
+        "binario",
+        "reception"
+      ],
+      "englishTranslation": "Gospođo Rossi, imate li rezervaciju za dvokrevetnu sobu?",
+      "grammarTag": "vocabulary_hotel",
+      "explanationEnglish": "Za potvrdu smještaja u hotelu pitamo za rezervaciju.",
+      "whyExplanation": "Riječ 'prenotazione' označava unaprijed rezerviran smještaj."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il treno per Milano parte dal ___ tre.",
+      "answer": "binario",
+      "distractors": [
+        "soggiorno",
+        "chiave",
+        "coincidenza"
+      ],
+      "englishTranslation": "Vlak za Milano polazi s perona tri.",
+      "grammarTag": "vocabulary_travel",
+      "explanationEnglish": "Peron ili kolosijek na željezničkoj stanici naziva se 'binario'.",
+      "whyExplanation": "U željezničkom prometu koristimo naziv binario za kolosijek."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Anna è ___ in albergo con un'ora di ritardo.",
+      "answer": "arrivata",
+      "distractors": [
+        "arrivato",
+        "arrivati",
+        "partite"
+      ],
+      "englishTranslation": "Anna je stigla u hotel s sat vremena kašnjenja.",
+      "grammarTag": "participle_agreement",
+      "explanationEnglish": "Subjekt 'Anna' je ženskog roda jednine, pa particip glasi 'arrivata'.",
+      "whyExplanation": "Ženski rod u jednini zahtijeva nastavak -a na participu."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "partire",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ presto per il viaggio.",
+      "conjugatedAnswer": "siamo partiti",
+      "distractors": [
+        "abbiamo partito",
+        "siamo partito",
+        "siamo partite"
+      ],
+      "englishTranslation": "Krenuli smo rano na put.",
+      "explanationEnglish": "Glagol partire koristi pomoćni glagol essere i nastavak -i za mušku množinu.",
+      "whyExplanation": "Glagol kretanja traži essere i slaganje u rodu i broju."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "arrivare",
+      "tense": "passato prossimo",
+      "person": "tu (ženski rod)",
+      "contextSentenceWithBlank": "Tu ___ tardi ieri sera?",
+      "conjugatedAnswer": "sei arrivata",
+      "distractors": [
+        "hai arrivata",
+        "sei arrivato",
+        "è arrivata"
+      ],
+      "englishTranslation": "Jesi li stigla kasno sinoć?",
+      "explanationEnglish": "Za ženski rod u drugom licu jednine koristimo 'sei' i particip 'arrivata'.",
+      "whyExplanation": "Pomoćni glagolessere u 2. licu jednine je 'sei', a particip završava na '-a'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "rimanere",
+      "tense": "passato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ a Firenze per una settimana.",
+      "conjugatedAnswer": "sono rimasti",
+      "distractors": [
+        "hanno rimasto",
+        "sono rimanuti",
+        "hanno rimasti"
+      ],
+      "englishTranslation": "Ostali su u Firentskoj tjedan dana.",
+      "explanationEnglish": "Glagol rimanere je nepravilan i u passato prossimo ima oblik 'sono rimasti'.",
+      "whyExplanation": "Glagol rimanere tvori složeni prošli oblik s glagolom essere."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "tornare",
+      "tense": "passato prossimo",
+      "person": "Maria e Giulia",
+      "contextSentenceWithBlank": "Maria e Giulia ___ ieri dal mare.",
+      "conjugatedAnswer": "sono tornate",
+      "distractors": [
+        "hanno tornate",
+        "sono tornati",
+        "è tornata"
+      ],
+      "englishTranslation": "Maria i Giulia vratile su se jučer s mora.",
+      "explanationEnglish": "Subjekt je ženskog roda množine, pa koristimo 'sono tornate'.",
+      "whyExplanation": "Množina ženskog roda zahtijeva pomoćni glagol essere i particip s nastavkom -ete/-ate."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Imamo rezervaciju za dvokrevetnu sobu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Abbiamo una prenotazione per una camera doppia.",
+      "acceptableVariants": [
+        "Abbiamo prenotato una camera doppia."
+      ],
+      "keyGrammarPoint": "Korištenje izraza 'avere una prenotazione' i 'camera doppia'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Krenuli smo rano ujutro.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Siamo partiti la mattina presto.",
+      "acceptableVariants": [
+        "Siamo partiti presto la mattina."
+      ],
+      "keyGrammarPoint": "Upotreba passato prossimo s glagolom essere i slaganje participa."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Gdje je ključ naše sobe?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Dov'è la chiave della nostra camera?",
+      "acceptableVariants": [
+        "Dov'è la chiave della camera?"
+      ],
+      "keyGrammarPoint": "Upitna zamjenica dov'è i imenica chiave."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la prenotazione",
+      "croatian": "rezervacija"
+    },
+    {
+      "italian": "la camera doppia",
+      "croatian": "dvokrevetna soba"
+    },
+    {
+      "italian": "la carta d'identità",
+      "croatian": "osobna iskaznica"
+    },
+    {
+      "italian": "la chiave",
+      "croatian": "ključ"
+    },
+    {
+      "italian": "il binario",
+      "croatian": "peron"
+    },
+    {
+      "italian": "il soggiorno",
+      "croatian": "boravak"
+    },
+    {
+      "italian": "la coincidenza",
+      "croatian": "veza / presjedanje"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite recepcionaru da imate rezervaciju na svoje ime.",
+      "targetItalian": "Ho una prenotazione a mio nome.",
+      "acceptableVariants": [
+        "C'è una prenotazione a nome mio."
+      ],
+      "whyExplanation": "Izraz 'a name di...' ili 'a mio nome' standardno se koristi pri dolasku u hotel."
+    },
+    {
+      "cueCroatian": "Pitajte s kojeg perona polazi vlak za Rim.",
+      "targetItalian": "Da quale binario parte il treno per Roma?",
+      "acceptableVariants": [
+        "Il treno per Roma da quale binario parte?"
+      ],
+      "whyExplanation": "Pitanje s prijedlogom 'da quale binario' služi za pronalaženje pravog perona."
+    }
+  ]
+}

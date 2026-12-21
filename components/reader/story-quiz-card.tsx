@@ -20,6 +20,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import type { StoryComprehensionQuestion } from "@/lib/schemas/story";
+import { getStoryExplanationHr } from "@/lib/lesson/croatian-fields";
 import { cn } from "@/lib/utils";
 
 interface StoryQuizCardProps {
@@ -248,7 +249,7 @@ export function StoryQuizCard({
             <strong className="font-semibold">
               {isCorrect ? "Točno — " : "Objašnjenje — "}
             </strong>
-            {currentQuestion.explanationEnglish}
+            {getStoryExplanationHr(currentQuestion)}
           </div>
         )}
 

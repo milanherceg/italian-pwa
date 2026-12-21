@@ -256,7 +256,7 @@ function InlineVerbCard({
                   {person}
                 </span>
                 <span lang="it" className="font-semibold text-foreground break-words">
-                  {tuple[idx]}
+                  {tuple?.[idx] ?? "—"}
                 </span>
               </div>
             ))}

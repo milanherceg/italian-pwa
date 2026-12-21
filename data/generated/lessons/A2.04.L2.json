@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "lessonId": "A2.04.L2",
+    "moduleId": "A2.04",
+    "cefrLevel": "A2",
+    "orderIndex": 2,
+    "title": "Rječnik: Nezgode na putu i opisivanje pozadine",
+    "objective": "Usvojiti napredne izraze i kolokacije za opisivanje neočekivanih događaja i nesreća na putu uz prirodnu primjenu prošlih vremena.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "passato_prossimo_vs_imperfetto",
+      "narrative_connectors"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kolokacije i izrazi za pripovijedanje",
+    "conciseRule": "Kada pripovijedamo o prošlim događajima na talijanskom jeziku, koristimo specifične kolokacije kako bismo naglasili iznenadnost ili trajnost radnje. Izrazi poput 'rimanere bloccato' ili 'forare una gomma' zahtijevaju precizne prijedloge i glagole. Imperfekt oslikava pozadinu, dok passato prossimo donosi glavni dinamični događaj.",
+    "quickHook": "U čemu je fora? Talijani ne kažu samo 'zakasnio sam' nego koriste slikovite fraze poput 'restare bloccato nel traffico' koje odmah dočaravaju prometni kaos!",
+    "patternFormula": "glagol (essere/restare/perdere) + imenica/pridjev + veznik (mentre/quando)",
+    "patternTable": [
+      {
+        "cue": "Kvar na vozilu",
+        "form": "rimanere bloccato",
+        "example": "Sono rimasto bloccato in autostrada."
+      },
+      {
+        "cue": "Iznenadni događaj",
+        "form": "forare una gomma",
+        "example": "Ho forato la gomma mentre pioveva."
+      },
+      {
+        "cue": "Vremenski izraz",
+        "form": "all'improvviso",
+        "example": "All'improvviso è suonato il telefono."
+      },
+      {
+        "cue": "Kašnjenje",
+        "form": "fare tardi",
+        "example": "Ho fatto tardi a causa del traffico."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje iznenadnih stanja",
+        "croatianLogic": "Hrvatski koristi glagole poput ostati ili zapeti uz prijedlog.",
+        "italianLogic": "Talijanski koristi specifične izraze s glagolom rimanere ili restare praćene pridjevom.",
+        "takeaway": "Zapamtite kolokaciju 'rimanere bloccato' umjesto doslovnog prevođenja s hrvatskog."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje izraza perdere la coincidenza i perdere il treno.",
+      "Korištenje pogrešnog pomoćnog glagola kod povratnih glagola u prošlom vremenu."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho rimasto bloccato nel traffico.",
+        "right": "Sono rimasto bloccato nel traffico.",
+        "explanation": "Glagol rimanere zahtijeva pomoćni glagol essere jer označava stanje i promjenu mjesta."
+      },
+      {
+        "wrong": "Ho fatto un incidente stradale con il treno.",
+        "right": "Ho avuto un guasto meccanico con la macchina.",
+        "explanation": "Prometna nesreća se događa vozilom, a kvar je guasto meccanico."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Mentre andavo al lavoro, ho forato una gomma.",
+        "english": "Dok sam išao na posao, pukla mi je guma.",
+        "highlight": "ho forato una gomma"
+      },
+      {
+        "italian": "All'improvviso il treno si è fermato in mezzo alla campagna.",
+        "english": "Neočekivano se vlak zaustavio usred polja.",
+        "highlight": "All'improvviso"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "rimanere bloccato",
+      "italian": "rimanere bloccato",
+      "english": "ostati blokiran / zaglaviti",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Koristi se uz pomoćni glagol essere u passato prossimo.",
+      "exampleItalian": "Sono rimasto bloccato nella metro per un'ora.",
+      "exampleEnglish": "Ostao sam zaglavljen u podzemnoj sat vremena."
+    },
+    {
+      "lemma": "forare",
+      "italian": "forare una gomma",
+      "english": "probušiti gumu",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Vrlo česta kolokacija kod putovanja automobilom.",
+      "exampleItalian": "Ho forato la gomma sulla tangenziale.",
+      "exampleEnglish": "Probušio sam gumu na obilaznici."
+    },
+    {
+      "lemma": "guasto",
+      "italian": "il guasto meccanico",
+      "english": "mehanički kvar",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Ozbiljniji problem na vozilu ili stroju.",
+      "exampleItalian": "Il treno ha avuto un guasto tecnico.",
+      "exampleEnglish": "Vlak je imao tehnički kvar."
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "accumulare ritardo",
+      "english": "nakupiti kašnjenje",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Službeni izraz za kašnjenje u prometu.",
+      "exampleItalian": "Il volo ha accumulato due ore di ritardo.",
+      "exampleEnglish": "Let je nakupio dva sata kašnjenja."
+    },
+    {
+      "lemma": "coincidenza",
+      "italian": "perdere la coincidenza",
+      "english": "propustiti vezu (vlak/avion)",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Koristi se kod presjedanja na putovanjima.",
+      "exampleItalian": "Ho perso la coincidenza per Roma.",
+      "exampleEnglish": "Propustio sam vezu za Rim."
+    },
+    {
+      "lemma": "all'improvviso",
+      "italian": "all'improvviso",
+      "english": "neočekivano / odjednom",
+      "partOfSpeech": "prilog",
+      "usageNote": "Označava prekid radnje u imperfektu.",
+      "exampleItalian": "All'improvviso ha iniziato a nevicare.",
+      "exampleEnglish": "Odjednom je počeo padati snijeg."
+    },
+    {
+      "lemma": "strada",
+      "italian": "la strada sbarrata",
+      "english": "blokirana / zatvorena cesta",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Opisuje prepreku na prometnici.",
+      "exampleItalian": "Abbiamo trovato la strada sbarrata.",
+      "exampleEnglish": "Našli smo blokiranu cestu."
+    },
+    {
+      "lemma": "scusa",
+      "italian": "inventare una scusa",
+      "english": "izmisliti ispriku",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Koristi se kada opravdavamo kašnjenje.",
+      "exampleItalian": "Non serve inventare scuse.",
+      "exampleEnglish": "Nema potrebe izmišljati isprike."
+    },
+    {
+      "lemma": "panico",
+      "italian": "andare nel panico",
+      "english": "paničariti / pasti u paniku",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Opisuje iznenadnu tjeskobu.",
+      "exampleItalian": "Sono andato nel panico totale.",
+      "exampleEnglish": "Pao sam u potpunu paniku."
+    },
+    {
+      "lemma": "biglietteria",
+      "italian": "la biglietteria",
+      "english": "blagajna (za karte)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Mjesto gdje se kupuju karte na kolodvoru.",
+      "exampleItalian": "Devo correre alla biglietteria.",
+      "exampleEnglish": "Moram trčati do blagajne."
+    },
+    {
+      "lemma": "inconveniente",
+      "italian": "un piccolo inconveniente",
+      "english": "mala nezgoda",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Blaga riječ za neočekivani problem.",
+      "exampleItalian": "C'è stato solo un piccolo inconveniente.",
+      "exampleEnglish": "Dogodila se samo mala nezgoda."
+    },
+    {
+      "lemma": "navetta",
+      "italian": "l'autobus navetta",
+      "english": "autobusni kombi / linija",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Zamjenski ili kružni prijevoz.",
+      "exampleItalian": "Abbiamo preso una navetta sostitutiva.",
+      "exampleEnglish": "Ukrcali smo se na zamjenski autobus."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i njegova kolegica Anna razgovaraju u uredu o njegovom stresnom dolasku na posao.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Anna",
+        "italian": "Marco, sei arrivato con mezz'ora di ritardo! Cosa è successo?",
+        "english": "Marko, stigao si s pol sata kašnjenja! Što se dogodilo?",
+        "note": "Upotreba passato prossimo za završeni događaj dolaska.",
+        "keyTokens": [
+          {
+            "surface": "ritardo",
+            "lemma": "ritardo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "kašnjenje",
+            "grammarNote": "Dio izraza za kašnjenje."
+          },
+          {
+            "surface": "è successo",
+            "lemma": "succedere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "se dogodilo",
+            "grammarNote": "Pomoćni glagol essere u participu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Non me ne parlare! Stamattina sono rimasto bloccato nel traffico.",
+        "english": "Nemoj mi ni pričati! Jutros sam zaglavio u prometu.",
+        "note": "Kolokacija rimanere bloccato.",
+        "keyTokens": [
+          {
+            "surface": "rimasto bloccato",
+            "lemma": "rimanere bloccato",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "zaglavio",
+            "grammarNote": "Zahtijeva povratnu logiku sa essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Mentre guidavo verso l'ufficio, ho visto che c'era un incidente.",
+        "english": "Dok sam vozila prema uredu, vidjela sam da je bila nesreća.",
+        "note": "Kombinacija imperfekta i passato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "Mentre guidavo",
+            "lemma": "guidare",
+            "partOfSpeech": "glagol (imperfetto)",
+            "contextualMeaning": "Dok sam vozila",
+            "grammarNote": "Imperfekt izražava pozadinsku radnju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto, ma non è tutto. All'improvviso ho anche forato una gomma.",
+        "english": "Tako je, ali to nije sve. Odjednom sam i probušio gumu.",
+        "note": "Upotreba izraza all'improvviso.",
+        "keyTokens": [
+          {
+            "surface": "All'improvviso",
+            "lemma": "all'improvviso",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "Odjednom",
+            "grammarNote": "Uvodi iznenadni prekid."
+          },
+          {
+            "surface": "forato una gomma",
+            "lemma": "forare una gomma",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "probušio gumu",
+            "grammarNote": "Fiksna kolokacija."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Che disastro! Sei andato nel panico?",
+        "english": "Kakva katastrofa! Jesi li paničario?",
+        "note": "Faza emocionalne reakcije.",
+        "keyTokens": [
+          {
+            "surface": "andato nel panico",
+            "lemma": "andare nel panico",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "pao u paniku",
+            "grammarNote": "Kolokacija za naglu tjeskobu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Un po' sì, soprattutto quando ho perso la coincidenza con l'autobus navetta.",
+        "english": "Malo jesam, pogotovo kad sam propustio vezu sa zamjenskim autobusom.",
+        "note": "Složenija rečenica s vremenskom klauzulom.",
+        "keyTokens": [
+          {
+            "surface": "perso la coincidenza",
+            "lemma": "perdere la coincidenza",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "propustio vezu",
+            "grammarNote": "Standardna putna terminologija."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "L'importante è che tu sia arrivato sano e salvo alla fine.",
+        "english": "Najvažnije je da si na kraju stigao živ i zdrav.",
+        "note": "Izraz olakšanja.",
+        "keyTokens": [
+          {
+            "surface": "sano e salvo",
+            "lemma": "sano e salvo",
+            "partOfSpeech": "pridjevski izraz",
+            "contextualMeaning": "živ i zdrav",
+            "grammarNote": "Fiksni idiomatski par."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Stamattina sono ___ bloccato nel traffico pesante.",
+      "answer": "rimasto",
+      "distractors": [
+        "venuto",
+        "andato",
+        "stato"
+      ],
+      "englishTranslation": "Jutros sam ostao blokiran u teškom prometu.",
+      "grammarTag": "passato_prossimo_vs_imperfetto",
+      "explanationEnglish": "Glagol rimanere u passato prossimo traži oblik rimasto uz pomoćni glagol essere.",
+      "whyExplanation": "Rimanere izražava stanje i traži pomoćni glagol essere te particip rimasto."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Mentre andavo in ufficio, ho ___ una gomma.",
+      "answer": "forato",
+      "distractors": [
+        "rotto",
+        "guastato",
+        "aperto"
+      ],
+      "englishTranslation": "Dok sam išao u ured, probušio sam gumu.",
+      "grammarTag": "narrative_connectors",
+      "explanationEnglish": "Za gumu koristimo kolokaciju forare una gomma.",
+      "whyExplanation": "Fiksna kolokacija za bušenje gume je forare."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "___, il treno si è fermato senza motivo.",
+      "answer": "All'improvviso",
+      "distractors": [
+        "Finalmente",
+        "Ieri",
+        "Sempre"
+      ],
+      "englishTranslation": "Odjednom se vlak zaustavio bez razloga.",
+      "grammarTag": "narrative_connectors",
+      "explanationEnglish": "All'improvviso označava iznenadni prijelom u priči.",
+      "whyExplanation": "Veznik ili prilog za iznenadni događaj je all'improvviso."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "A causa del ritardo, ho perso la ___ con il treno.",
+      "answer": "coincidenza",
+      "distractors": [
+        "strada",
+        "macchina",
+        "biglietteria"
+      ],
+      "englishTranslation": "Zbog kašnjenja propustio sam vezu s vlakom.",
+      "grammarTag": "passato_prossimo_vs_imperfetto",
+      "explanationEnglish": "Propuštanje presjedanja naziva se perdere la coincidenza.",
+      "whyExplanation": "Poveznica putovanja i presjedanja zahtijeva riječ coincidenza."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "rimanere",
+      "tense": "passato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Ieri ___ bloccato in autostrada per ore.",
+      "conjugatedAnswer": "sono rimasto",
+      "distractors": [
+        "ho rimasto",
+        "sono rimasta",
+        "ho rimasta"
+      ],
+      "englishTranslation": "Jučer sam satima ostao blokiran na autocesti.",
+      "explanationEnglish": "Muški rod jednine glagola rimanere traži sono rimasto.",
+      "whyExplanation": "Povratni i statički glagoli poput rimanere uzimaju essere u passato prossimo."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "forare",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Hai ___ la gomma proprio stamattina?",
+      "conjugatedAnswer": "forato",
+      "distractors": [
+        "forata",
+        "forati",
+        "forate"
+      ],
+      "englishTranslation": "Jesi li probušio gumu baš jutros?",
+      "explanationEnglish": "Pomoćni glagol avere ne mijenja particip ovisno o subjektu u ovom obliku.",
+      "whyExplanation": "Uz pomoćni glagol avere particip ostaje u osnovnom muškom obliku -ato."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "guidare",
+      "tense": "imperfetto",
+      "person": "io",
+      "contextSentenceWithBlank": "Mentre ___ verso casa, ha iniziato a piovere.",
+      "conjugatedAnswer": "guidavo",
+      "distractors": [
+        "guidai",
+        "ho guidato",
+        "guidevo"
+      ],
+      "englishTranslation": "Dok sam vozio prema kući, počeo je padati kiša.",
+      "explanationEnglish": "Imperfekt glagola guidare za 1. lice jednine je guidavo.",
+      "whyExplanation": "Glagoli na -are u imperfektu glase -avo u prvom licu."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "succedere",
+      "tense": "passato prossimo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Cosa è ___ sulla strada principale?",
+      "conjugatedAnswer": "successo",
+      "distractors": [
+        "ha successo",
+        "è succeso"
+      ],
+      "englishTranslation": "Što se dogodilo na glavnoj cesti?",
+      "explanationEnglish": "Glagol succedere uzima essere i ima nepravilan particip successo.",
+      "whyExplanation": "Nepravilni particip glagola succedere u passato prossimo je successo."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Ostao sam zaglavljen u prometu jutros.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Sono rimasto bloccato nel traffico stamattina.",
+      "acceptableVariants": [
+        "Stamattina sono rimasto bloccato nel traffico."
+      ],
+      "keyGrammarPoint": "Upotreba glagola rimanere s passato prossimo."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Dok sam vozio, probušio sam gumu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mentre guidavo, ho forato una gomma.",
+      "acceptableVariants": [
+        "Ho forato una gomma mentre guidavo."
+      ],
+      "keyGrammarPoint": "Kombinacija imperfekta i passato prossimo uz mentre."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Odjednom smo propustili vezu za vlak.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "All'improvviso abbiamo perso la coincidenza con il treno.",
+      "acceptableVariants": [
+        "Abbiamo perso la coincidenza con il treno all'improvviso."
+      ],
+      "keyGrammarPoint": "Izraz perdere la coincidenza."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "rimanere bloccato",
+      "croatian": "ostati blokiran"
+    },
+    {
+      "italian": "forare una gomma",
+      "croatian": "probušiti gumu"
+    },
+    {
+      "italian": "all'improvviso",
+      "croatian": "odjednom"
+    },
+    {
+      "italian": "perdere la coincidenza",
+      "croatian": "propustiti vezu"
+    },
+    {
+      "italian": "il guasto meccanico",
+      "croatian": "mehanički kvar"
+    },
+    {
+      "italian": "andare nel panico",
+      "croatian": "pasti u paniku"
+    },
+    {
+      "italian": "la strada sbarrata",
+      "croatian": "blokirana cesta"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opišite kako ste jednom kasnili na posao zbog kvara na vozilu.",
+      "targetItalian": "Sono arrivato in ritardo perché ho avuto un guasto meccanico.",
+      "acceptableVariants": [
+        "Ho fatto tardi a causa di un guasto alla macchina."
+      ],
+      "whyExplanation": "Koristite passato prossimo za nagli kvar i uzročne veznike."
+    },
+    {
+      "cueCroatian": "Recite da vam je odjednom pukla guma dok ste vozili.",
+      "targetItalian": "All'improvviso ho forato una gomma mentre guidavo.",
+      "acceptableVariants": [
+        "Mentre guidavo, all'improvviso ho forato."
+      ],
+      "whyExplanation": "Klasičan primjer pripovijedanja s promjenom aspekta vremena."
+    }
+  ]
+}

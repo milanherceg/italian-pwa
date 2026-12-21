@@ -17,11 +17,11 @@ export const StoryTokenSchema = z.object({
     ),
   contextualMeaning: z
     .string()
-    .describe("Concise English meaning in this specific sentence."),
+    .describe("Concise Croatian meaning in this specific sentence (MUST be in Croatian)."),
   grammarNote: z
     .string()
     .describe(
-      "Brief grammatical tag in English/Italian, e.g. 'imperfetto, 1st sg.' or 'masculine noun'."
+      "Brief grammatical tag in Croatian, e.g. 'imperfekt, 1. l. jd.' or 'imenica m. r.'."
     ),
 });
 
@@ -35,7 +35,7 @@ export const StorySentenceSchema = z.object({
     .describe("Single natural Italian sentence with accurate punctuation and accents."),
   english: z
     .string()
-    .describe("Idiomatic English translation of this sentence."),
+    .describe("Idiomatic Croatian translation of this sentence (MUST be in Croatian)."),
   tokens: z
     .array(StoryTokenSchema)
     .describe(
@@ -47,17 +47,17 @@ export const StoryComprehensionQuestionSchema = z.object({
   id: z.string().describe("Short question identifier, e.g. 'q1'."),
   question: z
     .string()
-    .describe("Clear comprehension question in English testing story understanding."),
+    .describe("Clear comprehension question in Croatian testing story understanding."),
   options: z
     .array(z.string())
-    .describe("Exactly 4 answer choices in English."),
+    .describe("Exactly 4 answer choices in Croatian."),
   correctIndex: z
     .number()
     .int()
     .describe("0-based index (0, 1, 2, or 3) of the correct option in `options`."),
   explanationEnglish: z
     .string()
-    .describe("1-sentence explanation in English referencing what happened in the story."),
+    .describe("1-sentence explanation in Croatian referencing what happened in the story."),
 });
 
 export const StorySchema = z.object({
@@ -66,13 +66,13 @@ export const StorySchema = z.object({
     .describe("Unique story identifier, e.g. 'A1.S1', 'A2.S1', 'A2.S2', 'B1.S1'."),
   cefrLevel: z
     .enum(CEFR_LEVELS)
-    .describe("CEFR level ('A1', 'A2', 'B1', or 'B2')."),
+    .describe("CEFR level ('A1', 'A2', 'B1', 'B2', or 'C1')."),
   title: z
     .string()
     .describe("Engaging Italian title for the story."),
   topicTag: z
     .string()
-    .describe("Short 1–3 word English topic label, e.g. 'Cafe Culture', 'Weekend Travel', 'Remote Work'."),
+    .describe("Short 1–3 word Croatian topic label, e.g. 'Kultura kafića', 'Vikend putovanje', 'Rad na daljinu'."),
   register: z.enum(STORY_REGISTERS),
   sentences: z
     .array(StorySentenceSchema)

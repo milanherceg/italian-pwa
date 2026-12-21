@@ -1,0 +1,594 @@
+{
+  "meta": {
+    "lessonId": "B1.05.L2",
+    "moduleId": "B1.05",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Svakodnevne fraze i čestice u razgovoru",
+    "objective": "Usvojiti napredne talijanske kolokacije i idiomatske izraze s česticama ci i ne kroz prirodne razgovore odraslih.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "pronoun_ci",
+      "pronoun_ne",
+      "volerci_vs_metterci",
+      "andarsene"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kombinacije i čestice u svakodnevnom govoru",
+    "conciseRule": "Na razini B1 čestice 'ci' i 'ne' više nisu samo gramatička pravila, već postaju dio stalnih kolokacija i fraza koje daju prirodnost talijanskom izrazu. Čestica 'ci' zamjenjuje mjesta ili prijedložne izraze s 'a', dok 'ne' obično označava količinu ili zamjenjuje izraze s 'di'. Kombiniranjem s glagolima dobivamo idiomatska značenja koja se ne prevode doslovno na hrvatski jezik.",
+    "quickHook": "U čemu je fora? Kada Talijan kaže 'non ne posso più', on ne misli na fizički predmet, nego koristi česticu 'ne' kako bi izrazio zasićenje, slično kao naš izraz 'dosta mi je toga'.",
+    "patternFormula": "Glagol + (ci / ne) + dopuna značenja",
+    "patternTable": [
+      {
+        "cue": "Vrijeme potrebno za radnju",
+        "form": "ci vuole / ci vogliono",
+        "example": "Ci vuole un'ora per arrivare."
+      },
+      {
+        "cue": "Osobni napor i utrošeno vrijeme",
+        "form": "metterci",
+        "example": "Ci metto dieci minuti."
+      },
+      {
+        "cue": "Odlazak s nekog mjesta",
+        "form": "andarsene",
+        "example": "Me ne vado subito."
+      },
+      {
+        "cue": "Količinski izraz (dosta je)",
+        "form": "averne abbastanza",
+        "example": "Ne ho abbastanza di questo lavoro."
+      },
+      {
+        "cue": "Razmišljanje o nečemu",
+        "form": "pensarci",
+        "example": "Ci penso io a tutto."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje izraza 'ci vuole' (opće trajanje) i 'ci mettimmo' (vlastiti napor).",
+      "Izostavljanje čestice 'ne' kod izraza količine koji zahtijevaju prijedlog 'di'.",
+      "Doslovno prevođenje glagola 'andarsene' bez povratnih zamjenica u odgovarajućem licu."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Basta dieci minuti per finire.",
+        "right": "Ci vogliono dieci minuti per finire.",
+        "explanation": "Za neosobno trajanje potrebnog vremena uvijek se koristi oblik 'ci vuole' ili 'ci vogliono'."
+      },
+      {
+        "wrong": "Vado via adesso.",
+        "right": "Me ne vado adesso.",
+        "explanation": "Za energičniji ili konačni odlazak s nekog mjesta prirodnije je koristiti idiomatski glagol 'andarsene'."
+      },
+      {
+        "wrong": "Ho fame di questo.",
+        "right": "Ne ho abbastanza.",
+        "explanation": "Kada želimo reći da nam je nečega preko glave, koristimo kolokaciju s česticom 'ne'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Non ci metto molto a preparare il caffè.",
+        "english": "Ne treba mi puno vremena da pripremim kavu.",
+        "highlight": "ci metto"
+      },
+      {
+        "italian": "Quanto tempo ci vuole per andare a Roma?",
+        "english": "Koliko vremena treba za put do Rima?",
+        "highlight": "ci vuole"
+      },
+      {
+        "italian": "Me ne vado perché ho un appuntamento importante.",
+        "english": "Idem odavde jer imam važan sastanak.",
+        "highlight": "Me ne vado"
+      },
+      {
+        "italian": "Di questo problema non voglio più parlarne.",
+        "english": "O ovom problemu više ne želim govoriti.",
+        "highlight": "parlarne"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "volerci",
+      "italian": "ci vuole / ci vogliono",
+      "english": "biti potrebno (vremena ili sredstava)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se u neosobnim rečenicama za iskazivanje potrebnog vremena.",
+      "exampleItalian": "Per fare una buona pizza ci vuole pazienza.",
+      "exampleEnglish": "Za napraviti dobru pizzu potrebna je strpljivost."
+    },
+    {
+      "lemma": "metterci",
+      "italian": "metterci",
+      "english": "potrošiti vremena (od strane subjekta)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Mijenja se po licima (ci metto, ci metti, ci mette...).",
+      "exampleItalian": "Quanto ci metti ad arrivare in ufficio?",
+      "exampleEnglish": "Koliko ti treba da stigneš u ured?"
+    },
+    {
+      "lemma": "andarsene",
+      "italian": "andarsene",
+      "english": "otići, pobjeći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Složeni povratni glagol koji uključuje čestice 'ne' i 'si'.",
+      "exampleItalian": "È tardi, è meglio andarsene.",
+      "exampleEnglish": "Kasno je, bolje je otići."
+    },
+    {
+      "lemma": "averne abbastanza",
+      "italian": "averne abbastanza",
+      "english": "imati nečega preko glave",
+      "partOfSpeech": "izraz",
+      "usageNote": "Izražava zasićenost ili ljutnju nekom situacijom.",
+      "exampleItalian": "Ne ho abbastanza di queste lamentele.",
+      "exampleEnglish": "Dosta mi je ovih prigovora."
+    },
+    {
+      "lemma": "pensarci",
+      "italian": "pensarci",
+      "english": "razmisliti o tome / pobrinuti se za to",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u značenju 'ja ću se pobrinuti za to'.",
+      "exampleItalian": "Non ti preoccupare, ci penso io.",
+      "exampleEnglish": "Ne brini se, ja ću se pobrinuti za to."
+    },
+    {
+      "lemma": "crederci",
+      "italian": "crederci",
+      "english": "vjerovati u to",
+      "partOfSpeech": "glagol",
+      "usageNote": "Označava vjerovanje u istinitost nečega ili u neku osobu.",
+      "exampleItalian": "Questa storia è incredibile, non ci posso credere.",
+      "exampleEnglish": "Ova priča je nevjerojatna, ne mogu vjerovati u to."
+    },
+    {
+      "lemma": "rimanerci",
+      "italian": "rimanerci male",
+      "english": "razočarati se, osjećati se povrijeđeno",
+      "partOfSpeech": "izraz",
+      "usageNote": "Vrlo česta kolokacija u svakodnevnom govoru.",
+      "exampleItalian": "Ci sono rimasto male quando non mi ha salutato.",
+      "exampleEnglish": "Razočarao sam se kad me nije pozdravio."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "snalažljivo proći, izvući se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se kada se uspješno nosimo s teškom situacijom.",
+      "exampleItalian": "Con l'italiano me la cavo abbastanza bene.",
+      "exampleEnglish": "S talijanskim se snalazim sasvim dobro."
+    },
+    {
+      "lemma": "volontà",
+      "italian": "la volontà",
+      "english": "volja",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u frazi 'buona volontà' (dobra volja).",
+      "exampleItalian": "Ci vuole tanta buona volontà per imparare una lingua.",
+      "exampleEnglish": "Potrebno je puno dobre volje da bi se naučio jezik."
+    },
+    {
+      "lemma": "traguardo",
+      "italian": "il traguardo",
+      "english": "cilj, ishodište, meta",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava važan uspjeh ili završnu točku napora.",
+      "exampleItalian": "Oggi abbiamo raggiunto un grande traguardo insieme.",
+      "exampleEnglish": "Danas smo zajedno ostvarili veliki cilj."
+    },
+    {
+      "lemma": "impegno",
+      "italian": "l'impegno",
+      "english": "obveza, trud",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava posvećenost nekom zadatku.",
+      "exampleItalian": "Questo progetto richiede molto impegno e tempo.",
+      "exampleEnglish": "Ovaj projekt zahtijeva puno truda i vremena."
+    },
+    {
+      "lemma": "soddisfazione",
+      "italian": "la soddisfazione",
+      "english": "zadovoljstvo",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Osjećaj ispunjenosti nakon uspjeha.",
+      "exampleItalian": "Vedere i risultati dà una grande soddisfazione.",
+      "exampleEnglish": "Vidjeti rezultate pruža veliko zadovoljstvo."
+    },
+    {
+      "lemma": "dubbio",
+      "italian": "il dubbio",
+      "english": "sumnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se s glagolima poput 'avere' ili 'mettere in dubbio'.",
+      "exampleItalian": "Se hai un dubbio, chiedi pure spiegazioni.",
+      "exampleEnglish": "Ako imaš sumnju, slobodno zatraži objašnjenja."
+    },
+    {
+      "lemma": "decisione",
+      "italian": "la decisione",
+      "english": "odluka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u frazi 'prendere una decisione'.",
+      "exampleItalian": "È stata una decisione difficile da prendere.",
+      "exampleEnglish": "Bila je to teška odluka za donijeti."
+    },
+    {
+      "lemma": "ragione",
+      "italian": "la ragione",
+      "english": "razum, pravo",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u izrazu 'avere ragione' (biti u pravu).",
+      "exampleItalian": "Hai ragione tu, questa volta non ho fatto attenzione.",
+      "exampleEnglish": "Ti si u pravu, ovaj put nisam obratio pozornost."
+    },
+    {
+      "lemma": "soluzione",
+      "italian": "la soluzione",
+      "english": "rješenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Nalaženje izlaza iz problema.",
+      "exampleItalian": "Dobbiamo trovare una soluzione rapida a questo problema.",
+      "exampleEnglish": "Moramo pronaći brzo rješenje za ovaj problem."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i Sara razgovaraju u uredu nakon napornog radnog tjedna o planovima za vikend i izazovima s projektom.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Sara, finalmente è venerdì! Non ne posso più di questa settimana.",
+        "english": "Sara, napokon je petak! Preko glave mi je ovog tjedna.",
+        "note": "Izraz 'non ne posso più' koristi česticu 'ne' za iskazivanje zasićenja.",
+        "keyTokens": [
+          {
+            "surface": "Non ne posso più",
+            "lemma": "poterne più",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "dosta mi je",
+            "grammarNote": "Standardna idiomatska fraza s česticom 'ne'."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Ti capisco perfettamente, Marco. Ci è voluto un impegno enorme per finire tutto.",
+        "english": "Potpuno te razumijem, Marco. Bio je potreban ogroman trud da se sve završi.",
+        "note": "Glagolski oblik 'ci è voluto' označava utrošeno vrijeme ili napor.",
+        "keyTokens": [
+          {
+            "surface": "Ci è voluto",
+            "lemma": "volerci",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "bilo je potrebno",
+            "grammarNote": "Perfekt neosobnog glagola 'volerci'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "E quanto ci hai messo tu a preparare il rapporto finale?",
+        "english": "A koliko je tebi trebalo vremena da pripremiš završni izvještaj?",
+        "note": "Pitanje o vlastitom naporu koristi glagol 'metterci'.",
+        "keyTokens": [
+          {
+            "surface": "ci hai messo",
+            "lemma": "metterci",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "potrošio si vremena",
+            "grammarNote": "Povratni oblik s prijedlogom 'ci'."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Ci ho messo circa tre ore, ma alla fine me la sono cavata bene.",
+        "english": "Trebalo mi je oko tri sata, ali na kraju sam se prilično dobro snašla.",
+        "note": "Izraz ' cavarsela' znači uspješno se izvući iz situacije.",
+        "keyTokens": [
+          {
+            "surface": "me la sono cavata",
+            "lemma": "cavarsela",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "snalazila sam se",
+            "grammarNote": "Složeni povratni glagol sa zamjenicama."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sei sempre troppo modesta. Tu credi sempre nelle tue capacità e questo fa la differenza.",
+        "english": "Ti si uvijek previše skromna. Ti uvijek vjeruješ u svoje sposobnosti i to čini razliku.",
+        "note": "Glagol 'crederci' ovdje znači vjerovati u uspjeh.",
+        "keyTokens": [
+          {
+            "surface": "credi sempre",
+            "lemma": "credere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "uvijek vjeruješ",
+            "grammarNote": "Prezentski oblik glagola 'credere'."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Grazie! Comunque adesso basta parlare di lavoro, me ne vado a casa.",
+        "english": "Hvala! U svakom slučaju, sada je dosta priče o poslu, idem kući.",
+        "note": "Glagol 'andarsene' označava konačni odlazak.",
+        "keyTokens": [
+          {
+            "surface": "me ne vado",
+            "lemma": "andarsene",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "odlazim",
+            "grammarNote": "Kombinacija čestica 'ne' i povratnog 'mi'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai ragione. Ci penso io a chiudere tutte le finestre dell'ufficio.",
+        "english": "U pravu si. Ja ću se pobrinuti da zatvorim sve prozore u uredu.",
+        "note": "Izraz 'ci penso io' znači da netko preuzima odgovornost.",
+        "keyTokens": [
+          {
+            "surface": "Ci penso io",
+            "lemma": "pensarci",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "ja ću to riješiti",
+            "grammarNote": "Naglašena osobna zamjenica na kraju za isticanje subjekta."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Perfetto, allora buon fine settimana e riposati bene!",
+        "english": "Savršeno, onda ugodan vikend i dobro se odmorzi!",
+        "note": "Klasičan pozdrav na kraju radnog tjedna.",
+        "keyTokens": [
+          {
+            "surface": "buon fine settimana",
+            "lemma": "fine settimana",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "ugodan vikend",
+            "grammarNote": "Standardna kolokacija za vikend."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Per finire questo progetto ___ molto tempo e pazienza.",
+      "answer": "ci vuole",
+      "distractors": [
+        "ci metto",
+        "ne ho",
+        "me ne vado"
+      ],
+      "englishTranslation": "Za završetak ovog projekta potrebno je puno vremena i strpljenja.",
+      "grammarTag": "pronoun_ci",
+      "explanationEnglish": "Za općenito iskazivanje potrebnog vremena i sredstava koristimo neosobni oblik 'ci vuole'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Non ne posso più di questi problemi, ___ adesso.",
+      "answer": "me ne vado",
+      "distractors": [
+        "ci metto",
+        "ci penso",
+        "ne parlo"
+      ],
+      "englishTranslation": "Dosta mi je ovih problema, odlazim odmah sada.",
+      "grammarTag": "andarsene",
+      "explanationEnglish": "Glagol 'andarsene' u prvom licu jednine glasi 'me ne vado'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Quindi, per arrivare in centro, quanto tempo ___ tu?",
+      "answer": "ci metti",
+      "distractors": [
+        "ci vuole",
+        "ne vuoi",
+        "ti metti"
+      ],
+      "englishTranslation": "Dakle, koliko tebi treba vremena da stigneš u centar?",
+      "grammarTag": "volerci_vs_metterci",
+      "explanationEnglish": "Kada pitamo konkretnu osobu koliko vremena troši na radnju, koristimo glagol 'metterci'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Se ci sono problemi con i documenti, ___ io.",
+      "answer": "ci penso",
+      "distractors": [
+        "ci metto",
+        "ne vado",
+        "ne ho"
+      ],
+      "englishTranslation": "Ako bude problema s dokumentima, ja ću se pobrinuti za to.",
+      "grammarTag": "pronoun_ci",
+      "explanationEnglish": "Izraz 'ci penso io' znači da preuzimamo rješavanje situacije na sebe."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Ho lavorato tutto il giorno e adesso ___ abbastanza.",
+      "answer": "ne ho",
+      "distractors": [
+        "ci ho",
+        "mi ho",
+        "ti ho"
+      ],
+      "englishTranslation": "Radio sam cijeli dan i sada mi je svega toga dosta.",
+      "grammarTag": "pronoun_ne",
+      "explanationEnglish": "Kolokacija 'averne abbastanza' koristi česticu 'ne' za iskazivanje zasićenosti."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volerci",
+      "tense": "presente indicativo",
+      "person": "terza persona singolare",
+      "contextSentenceWithBlank": "Per fare una buona torta ___ almeno un'ora.",
+      "conjugatedAnswer": "ci vuole",
+      "distractors": [
+        "ci vogliono",
+        "ci metto",
+        "ci metti"
+      ],
+      "englishTranslation": "Za napraviti dobru tortu potrebno je barem sat vremena.",
+      "explanationEnglish": "Imenica 'un'ora' je u jednini, pa koristimo jedninski oblik 'ci vuole'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "metterci",
+      "tense": "passato prossimo",
+      "person": "prima persona singolare",
+      "contextSentenceWithBlank": "Ieri ___ due ore per arrivare a casa a causa del traffico.",
+      "conjugatedAnswer": "ci ho messo",
+      "distractors": [
+        "ci è voluto",
+        "ci ho voluto",
+        "ci sono messo"
+      ],
+      "englishTranslation": "Jučer mi je trebalo dva sata da stignem kući zbog prometa.",
+      "explanationEnglish": "Prvo lice jednine glagola 'metterci' u passato prossimu je 'ci ho messo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "andarsene",
+      "tense": "presente indicativo",
+      "person": "prima persona plurale",
+      "contextSentenceWithBlank": "È tardi, ragazzi, è ora che ___.",
+      "conjugatedAnswer": "ne andiamo",
+      "distractors": [
+        "andiamo",
+        "ce ne andiamo",
+        "ci andiamo"
+      ],
+      "englishTranslation": "Kasno je, gospodo, vrijeme je da idemo.",
+      "explanationEnglish": "U obliku konjunktiva ili subjunktiva za prvo lice množine glagol 'andarsene' glasi 'ce ne andiamo'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "rimanerci",
+      "tense": "passato prossimo",
+      "person": "prima persona singolare",
+      "contextSentenceWithBlank": "___ male quando ho sentito quella brutta notizia.",
+      "conjugatedAnswer": "ci sono rimasto",
+      "distractors": [
+        "ho rimasto",
+        "mi sono rimasto",
+        "ci ho rimasto"
+      ],
+      "englishTranslation": "Razočarao sam se kad sam čuo tu lošu vijest.",
+      "explanationEnglish": "Glagol 'rimanerci' u perfektu koristi pomoćni glagol 'essere'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Koliko ti vremena treba da stigneš do kolodvora?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quanto ci metti ad arrivare alla stazione?",
+      "acceptableVariants": [
+        "Quanto tempo ci metti per arrivare in stazione?"
+      ],
+      "keyGrammarPoint": "Uporaba glagola 'metterci' s osobnim subjektom."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Dosta mi je ovog posla, idem kući.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ne ho abbastanza di questo lavoro, me ne vado a casa.",
+      "acceptableVariants": [
+        "Ne ho abbastanza, vado via a casa."
+      ],
+      "keyGrammarPoint": "Kombinacija izraza 'averne abbastanza' i glagola 'andarsene'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Ne brini se, ja ću se pobrinuti za sve.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non ti preoccupare, ci penso io a tutto.",
+      "acceptableVariants": [
+        "Tranquillo, ci penso io."
+      ],
+      "keyGrammarPoint": "Fiksna fraza 'ci penso io'."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Za ovaj zadatak potrebno je puno strpljenja.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Per questo compito ci vuole molta pazienza.",
+      "acceptableVariants": [
+        "Ci vuole molta pazienza per questo compito."
+      ],
+      "keyGrammarPoint": "Neosobni oblik 'ci vuole' za potrebna sredstva."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "ci vuole",
+      "croatian": "potrebno je"
+    },
+    {
+      "italian": "metterci",
+      "croatian": "potrošiti vremena"
+    },
+    {
+      "italian": "andarsene",
+      "croatian": "otići, pobjeći"
+    },
+    {
+      "italian": "averne abbastanza",
+      "croatian": "imati nečega preko glave"
+    },
+    {
+      "italian": "pensarci",
+      "croatian": "pobrinuti se za to"
+    },
+    {
+      "italian": "rimanerci male",
+      "croatian": "razočarati se"
+    },
+    {
+      "italian": "cavarsela",
+      "croatian": "snalaziti se"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite sugovorniku da vam je dosta stresa i da idete kući.",
+      "targetItalian": "Ne ho abbastanza di questo stress, me ne vado a casa.",
+      "acceptableVariants": [
+        "Basta, me ne vado."
+      ],
+      "whyExplanation": "Kombinacija čestice 'ne' za količinu i povratnog glagola kretanja."
+    },
+    {
+      "cueCroatian": "Pitajte kolegu koliko mu je vremena trebalo za izvještaj.",
+      "targetItalian": "Quanto ci hai messo a finire il rapporto?",
+      "acceptableVariants": [
+        "Quanto tempo ci hai messo per il report?"
+      ],
+      "whyExplanation": "Korištenje glagola 'metterci' u perfektu."
+    },
+    {
+      "cueCroatian": "Potvrdite da ćete se vi osobno pobrinuti za rješenje problema.",
+      "targetItalian": "Tranquillo, ci penso io a risolvere tutto.",
+      "acceptableVariants": [
+        "Ci penso io."
+      ],
+      "whyExplanation": "Naglašavanje vlastite inicijative izrazom 'ci penso io'."
+    }
+  ]
+}

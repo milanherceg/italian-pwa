@@ -66,7 +66,7 @@ function ParlaWordmark({
   return (
     <span
       className={cn(
-        "inline-flex items-baseline font-brand-serif font-bold leading-none tracking-tight text-[#1B4332] select-none dark:text-[#FAF9F6]",
+        "inline-flex items-baseline pt-[0.14em] font-brand-serif font-bold leading-none tracking-tight text-[#1B4332] select-none dark:text-[#FAF9F6]",
         WORDMARK_SIZE_CLASSES[size],
         className
       )}
@@ -77,7 +77,7 @@ function ParlaWordmark({
           aria-hidden="true"
           viewBox="0 0 28 24"
           fill="none"
-          className="pointer-events-none absolute -top-[0.16em] left-[0.06em] h-[0.34em] w-[0.4em]"
+          className="pointer-events-none absolute -top-[0.2em] left-[0.04em] h-[0.38em] w-[0.44em]"
         >
           <path
             d="M4.2 3.2C6.4 1.2 9.8 1.6 11.4 4.1L23.4 19.6C24.2 20.6 23.2 21.9 22 21.3L4.4 9.7C2.1 8.1 1.9 5.2 4.2 3.2Z"

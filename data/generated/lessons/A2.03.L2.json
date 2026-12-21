@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "lessonId": "A2.03.L2",
+    "moduleId": "A2.03",
+    "cefrLevel": "A2",
+    "orderIndex": 2,
+    "title": "Rječnik: Uspomene iz djetinjstva i školske navike",
+    "objective": "Usvojiti ključne izraze i kolokacije za opisivanje djetinjstva, prošlih navika i školskih dana pomoću imperfetta.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "imperfetto",
+      "habitual_past",
+      "past_descriptions"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kolokacije i izrazi za izražavanje prošlih navika",
+    "conciseRule": "Kada u talijanskom jeziku opisujemo radnje koje su se ponavljale u prošlosti ili naša stanja dok smo bili djeca, koristimo specifične vremenske izraze poput 'da piccolo' ili 'da bambino'. Također, važno je birati glagole koji prirodno pristaju uz svakodnevne školske i životne situacije.",
+    "quickHook": "U čemu je fora? Talijani za izražavanje nečega što se događalo 'uvijek' ili 'često' u prošlosti često spajaju imperfekt s prilozima učestalosti bez ikakvih komplikacija.",
+    "patternFormula": "da bambino/a + imperfetto glagola + dopuna",
+    "patternTable": [
+      {
+        "cue": "Vremenski izraz za djetinjstvo",
+        "form": "Da piccolo / Da piccola",
+        "example": "Da piccolo giocavo sempre in cortile."
+      },
+      {
+        "cue": "Izražavanje česte radnje",
+        "form": "Di solito + imperfetto",
+        "example": "Di solito mangio... (sada) / Di solito mangiavo... (tada)"
+      },
+      {
+        "cue": "Školski kontekst",
+        "form": "Andare a scuola / Frequentare",
+        "example": "Frequentavo la scuola elementare."
+      },
+      {
+        "cue": "Stanje u prošlosti",
+        "form": "Avere paura / Essere timido",
+        "example": "Ero un bambino molto timido."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje dobi u prošlosti",
+        "croatianLogic": "Kažemo 'Kada sam imao osam godina...'",
+        "italianLogic": "Talijani koriste izraz 'Da piccolo' ili 'A otto anni...'",
+        "takeaway": "Umjesto doslovnog prevođenja, koristite ustaljenu frazu 'da piccolo'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje passato prossima umjesto imperfetta za opisivanje trajnih stanja i navika u djetinjstvu.",
+      "Doslovno prevođenje hrvatskih prijedloga u vremenskim izrazima."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Sono stato un bambino tranquillo.",
+        "right": "Ero un bambino tranquillo.",
+        "explanation": "Za trajna stanja i osobine u prošlosti obavezno se koristi imperfekt (ero), a ne passato prossimo."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Da piccolo abitavo in una casa con un grande giardino.",
+        "english": "Kao mali živio sam u kući s velikim vrtom.",
+        "highlight": "Da piccolo"
+      },
+      {
+        "italian": "Tutti i pomeriggi facevo i compiti in cucina.",
+        "english": "Svako poslijepodne pisao sam zadaću u kuhinji.",
+        "highlight": "facevo i compiti"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "detto",
+      "italian": "da piccolo",
+      "english": "kao mali / u djetinjstvu",
+      "partOfSpeech": "izraz",
+      "usageNote": "Koristi se u muškom rodu općenito ili se mijenja u 'da piccola' za ženski rod.",
+      "exampleItalian": "Da piccolo sognavo di viaggiare.",
+      "exampleEnglish": "Kao mali sanjao sam o putovanjima."
+    },
+    {
+      "lemma": "il cortile",
+      "italian": "il cortile",
+      "english": "dvorište",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Vrlo česta riječ za mjesto gdje su se djeca igrala.",
+      "exampleItalian": "I bambini correvano nel cortile della scuola.",
+      "exampleEnglish": "Djeca su trčala po školskom dvorištu."
+    },
+    {
+      "lemma": "le elementari",
+      "italian": "la scuola elementare",
+      "english": "osnovna škola",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u množini: le elementari.",
+      "exampleItalian": "Ricordo con nostalgia la scuola elementare.",
+      "exampleEnglish": "S nostalgijom se sjećam osnovne škole."
+    },
+    {
+      "lemma": "le medie",
+      "italian": "la scuola media",
+      "english": "niža srednja škola",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava talijanski ekvivalent viših razreda osnovne škole.",
+      "exampleItalian": "Alle medie avevo un professore severo.",
+      "exampleEnglish": "U nižoj srednjoj školi imao sam strogo nastavnika."
+    },
+    {
+      "lemma": "la pagella",
+      "italian": "la pagella",
+      "english": "đačka knjižica / svjedodžba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava dokument s ocjenama na kraju polugodišta ili godine.",
+      "exampleItalian": "I miei genitori guardavano sempre la mia pagella.",
+      "exampleEnglish": "Moji roditelji su uvijek gledali moju svjedodžbu."
+    },
+    {
+      "lemma": "il banco",
+      "italian": "il banco",
+      "english": "školska klupa",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Mjesto gdje učenici sjede u razredu.",
+      "exampleItalian": "Sedevo sempre nell'ultimo banco.",
+      "exampleEnglish": "Uvijek sam sjedio u zadnjoj klupi."
+    },
+    {
+      "lemma": "il compito",
+      "italian": "il compito in classe",
+      "english": "pismeni ispit / školska zadaća",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava provjeru znanja u razredu.",
+      "exampleItalian": "Avevo sempre molta ansia prima del compito in classe.",
+      "exampleEnglish": "Uvijek sam imao puno tjeskobe prije pismenog ispita."
+    },
+    {
+      "lemma": "la ricreazione",
+      "italian": "la ricreazione",
+      "english": "veliki odmor",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Omiljeni dio dana svakog učenika.",
+      "exampleItalian": "Durante la ricreazione mangiavo un panino.",
+      "exampleEnglish": "Tijekom velikog odmora jeo sam sendvič."
+    },
+    {
+      "lemma": "litigare",
+      "italian": "litigare",
+      "english": "svađati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan glagol koji u imperfektu glasi 'litigavo'.",
+      "exampleItalian": "Con mio fratello litigavo spesso per i giocattoli.",
+      "exampleEnglish": "S bratom sam se često svađao oko igračaka."
+    },
+    {
+      "lemma": "la marachella",
+      "italian": "la marachella",
+      "english": "dječja nestašluk / psina",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za opisivanje malih dječjih nestašluka.",
+      "exampleItalian": "Ero un bambino pieno di energia e facevo molte marachelle.",
+      "exampleEnglish": "Bio sam dijete puno energije i radio sam mnoge nestašluke."
+    },
+    {
+      "lemma": "la merenda",
+      "italian": "la merenda",
+      "english": "užina",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Lagani obrok između obroka, osobito popularan kod djece.",
+      "exampleItalian": "La nonna preparava sempre una buona merenda.",
+      "exampleEnglish": "Baka je uvijek pripremala finu užinu."
+    },
+    {
+      "lemma": "la memoria",
+      "italian": "il ricordo",
+      "english": "sjećanje / uspomena",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Vrlo česta riječ kada se govori o prošlosti.",
+      "exampleItalian": "Ho bellissimi ricordi della mia infanzia.",
+      "exampleEnglish": "Imam prekrasne uspomene iz svog djetinjstva."
+    }
+  ],
+  "dialogue": {
+    "setting": "Dvoje prijatelja razgovara u kafiću o svojim školskim danima i uspomenama iz djetinjstva.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Sai, ieri pensavo a quando frequentavamo la scuola elementare in quel vecchio quartiere.",
+        "english": "Znaš, jučer sam razmišljao o tome kada smo pohađali osnovnu školu u onom starom kvartu.",
+        "note": "Upotreba glagola u imperfektu za radnju u tijeku.",
+        "keyTokens": [
+          {
+            "surface": "frequentavamo",
+            "lemma": "frequentare",
+            "partOfSpeech": "glagol (1. l. mn. imperfetta)",
+            "contextualMeaning": "pohađali smo",
+            "grammarNote": "Redoviti nastavak -avamo za prvo lice množine u imperfektu."
+          },
+          {
+            "surface": "scuola elementare",
+            "lemma": "scuola elementare",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "osnovna škola",
+            "grammarNote": "Standardni naziv za niže razrede osnovnog obrazovanja."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Ma è vero! Io ricordo che tu sedevi sempre nell'ultimo banco vicino alla finestra.",
+        "english": "Ma to je istina! Sjećam se da si ti uvijek sjedio u zadnjoj klupi blizu prozora.",
+        "note": "Izraz 'sedevi' označava trajnu radnju u prošlosti.",
+        "keyTokens": [
+          {
+            "surface": "sedevi",
+            "lemma": "sedere",
+            "partOfSpeech": "glagol (2. l. jd. imperfetta)",
+            "contextualMeaning": "sjedio si",
+            "grammarNote": "Imperfekt glagola sedere za drugo lice jednine."
+          },
+          {
+            "surface": "ultimo banco",
+            "lemma": "ultimo banco",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "zadnja klupa",
+            "grammarNote": "Tipična školska kolokacija."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto! E durante la ricreazione mangiavo sempre una merenda deliziosa preparata da mia madre.",
+        "english": "Tako je! A tijekom velikog odmora uvijek sam jeo finu užinu koju mi je pripremala mama.",
+        "note": "Opisivanje uobičajenih navika.",
+        "keyTokens": [
+          {
+            "surface": "ricreazione",
+            "lemma": "ricreazione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "veliki odmor",
+            "grammarNote": "Omiljeno vrijeme za odmor učenika."
+          },
+          {
+            "surface": "merenda",
+            "lemma": "merenda",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "užina",
+            "grammarNote": "Jutarnji ili poslijepodnevni lagani obrok."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Invece io litigavo spesso con i compagni perché volevo sempre vincere a calcio nel cortile.",
+        "english": "Nasuprot tomu, ja sam se često svađala s prijateljima jer sam uvijek htjela pobijediti u nogometu u dvorištu.",
+        "note": "Glazbeni ritam prošlih navika.",
+        "keyTokens": [
+          {
+            "surface": "litigavo",
+            "lemma": "litigare",
+            "partOfSpeech": "glagol (1. l. jd. imperfetta)",
+            "contextualMeaning": "svađala sam se",
+            "grammarNote": "Pravilan oblik imperfetta za prvo lice jednine."
+          },
+          {
+            "surface": "cortile",
+            "lemma": "cortile",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "dvorište",
+            "grammarNote": "Vanjski prostor škole."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ah, che bei ricordi! Eri una bambina piena di energia e facevi sempre tante marachelle.",
+        "english": "Ah, kakve lijepe uspomene! Bila si dijete puno energije i uvijek si radila puno nestašluka.",
+        "note": "Kombinacija opisa stanja (eri) i ponavljane radnje (facevi).",
+        "keyTokens": [
+          {
+            "surface": "ricordi",
+            "lemma": "ricordo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "uspomene",
+            "grammarNote": "Množina imenice ricordo."
+          },
+          {
+            "surface": "marachelle",
+            "lemma": "marachella",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "nestašluci",
+            "grammarNote": "Simpatičan naziv za dječje nepodopštine."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Veramente sì! La mia pagella era sempre piena di ottimi voti, ma qualche nota c'era sempre.",
+        "english": "Baš tako! Moja svjedodžba je uvijek bila puna odličnih ocjena, ali pokoja opaska bi se uvijek našla.",
+        "note": "Obrada školskog uspjeha.",
+        "keyTokens": [
+          {
+            "surface": "pagella",
+            "lemma": "pagella",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "svjedodžba",
+            "grammarNote": "Dokument s ocjenama."
+          },
+          {
+            "surface": "voti",
+            "lemma": "voto",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "ocjene",
+            "grammarNote": "Školske ocjene."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Da piccolo giocavo sempre nel ___ della scuola.",
+      "answer": "cortile",
+      "distractors": [
+        "banco",
+        "pagella",
+        "ricreazione"
+      ],
+      "englishTranslation": "Kao mali uvijek sam se igrao u školskom dvorištu.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Za igru na otvorenom unutar škole koristi se imenica cortile."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Durante la ___ mangiavo sempre un panino.",
+      "answer": "ricreazione",
+      "distractors": [
+        "cortile",
+        "pagella",
+        "banco"
+      ],
+      "englishTranslation": "Tijekom velikog odmora uvijek sam jeo sendvič.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Vrijeme odmora između sati naziva se ricreazione."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "I miei genitori controllavano sempre la mia ___ alla fine dell'anno.",
+      "answer": "pagella",
+      "distractors": [
+        "merenda",
+        "cortile",
+        "ricreazione"
+      ],
+      "englishTranslation": "Moji roditelji su uvijek provjeravali moju svjedodžbu na kraju godine.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Dokument s ocjenama je pagella."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Io sedevo sempre nell'ultimo ___ vicino alla porta.",
+      "answer": "banco",
+      "distractors": [
+        "cortile",
+        "pagella",
+        "merenda"
+      ],
+      "englishTranslation": "Ja sam uvijek sjedio u zadnjoj klupi blizu vrata.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Školska klupa na kojoj se sjedi naziva se banco."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "frequentare",
+      "tense": "imperfetto indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ la scuola elementare in centro.",
+      "conjugatedAnswer": "frequentavamo",
+      "distractors": [
+        "frequentavate",
+        "frequentavano",
+        "frequentivo"
+      ],
+      "englishTranslation": "Mi smo pohađali osnovnu školu u centru.",
+      "explanationEnglish": "Za prvo lice množine (-iamo) nastavak u imperfektu je -avamo."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "litigare",
+      "tense": "imperfetto indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ spesso con i tuoi compagni di classe.",
+      "conjugatedAnswer": "litigavi",
+      "distractors": [
+        "litigavo",
+        "litigavamo",
+        "litigavate"
+      ],
+      "englishTranslation": "Ti si se često svađao sa svojim školskim kolegama.",
+      "explanationEnglish": "Za drugo lice jednine (tu) nastavak je -vi."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "imperfetto indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Da piccolo io ___ molte marachelle.",
+      "conjugatedAnswer": "facevo",
+      "distractors": [
+        "facevi",
+        "facevamo",
+        "facevano"
+      ],
+      "englishTranslation": "Kao mali ja sam radio mnoge nestašluke.",
+      "explanationEnglish": "Nepravilan glagol fare u prvom licu jednine glasi facevo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "essere",
+      "tense": "imperfetto indicativo",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Mia nonna ___ una persona molto dolce.",
+      "conjugatedAnswer": "era",
+      "distractors": [
+        "ero",
+        "eravamo",
+        "erano"
+      ],
+      "englishTranslation": "Moja baka je bila vrlo blaga osoba.",
+      "explanationEnglish": "Imperfekt glagola essere za treće lice jednine je era."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Kao mali uvijek sam se igrao u dvorištu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Da piccolo giocavo sempre nel cortile.",
+      "acceptableVariants": [
+        "Da piccola giocavo sempre nel cortile."
+      ],
+      "keyGrammarPoint": "Uporaba izraza 'da piccolo' i imperfetta 'giocavo'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Tijekom velikog odmora jeo sam užinu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Durante la ricreazione mangiavo la merenda.",
+      "acceptableVariants": [
+        "Durante la ricreazione mangiavo una merenda."
+      ],
+      "keyGrammarPoint": "Kolokacije 'durante la ricreazione' i 'mangiare la merenda'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Moja svjedodžba je uvijek bila puna odličnih ocjena.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La mia pagella era sempre piena di ottimi voti.",
+      "acceptableVariants": [
+        "La mia pagella era sempre piena di voti alti."
+      ],
+      "keyGrammarPoint": "Opis stanja s 'era' i vokabularom 'pagella'."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "da piccolo",
+      "croatian": "kao mali"
+    },
+    {
+      "italian": "il cortile",
+      "croatian": "dvorište"
+    },
+    {
+      "italian": "la ricreazione",
+      "croatian": "veliki odmor"
+    },
+    {
+      "italian": "la pagella",
+      "croatian": "svjedodžba"
+    },
+    {
+      "italian": "il banco",
+      "croatian": "školska klupa"
+    },
+    {
+      "italian": "la marachella",
+      "croatian": "nestašluk"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite kako ste kao mali uvijek sjedili u zadnjoj klupi.",
+      "targetItalian": "Da piccolo sedevo sempre nell'ultimo banco.",
+      "acceptableVariants": [
+        "Da piccola sedevo sempre nell'ultimo banco."
+      ],
+      "whyExplanation": "Kombinacija vremenskog izraza i imperfetta glagola sedere."
+    },
+    {
+      "cueCroatian": "Opišite da ste tijekom velikog odmora jeli finu užinu.",
+      "targetItalian": "Durante la ricreazione mangiavo una buona merenda.",
+      "acceptableVariants": [
+        "Durante la ricreazione mangiavo sempre la merenda."
+      ],
+      "whyExplanation": "Izvrsna upotreba vokabulara vezanog uz školsku svakodnevicu."
+    }
+  ]
+}

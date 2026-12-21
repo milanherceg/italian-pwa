@@ -1,0 +1,578 @@
+{
+  "meta": {
+    "lessonId": "B1.02.L1",
+    "moduleId": "B1.02",
+    "cefrLevel": "B1",
+    "orderIndex": 1,
+    "title": "Gramatika: Izražavanje žaljenja i prošlih namjera kroz passato del condizionale",
+    "objective": "Savladati tvorbu i uporabu prošlog kondizionala za iskazivanje žaljenja, neostvarenih planova i prenošenje budućnosti u prošlosti.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "condizionale_passato",
+      "future_in_the_past",
+      "regrets"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Prošli kondizional (Condizionale Passato)",
+    "conciseRule": "Prošli kondizional gradimo od pomoćnog glagola avere ili essere u sadašnjem kondizionalu (avrei/sarei) i glagolskog pridjeva prošlog (participio passato). Koristimo ga kada želimo izraziti žaljenje zbog nečega što nismo učinili u prošlosti, neostvarene namjere ili kada prenosimo tuđe obećanje s gledišta prošlosti.",
+    "quickHook": "Žališ li za propuštenom prilikom? Talijani za to koriste složenu formulu sa sarei ili avrei i participom.",
+    "patternFormula": "avere/essere (u kondizionalu) + participio passato",
+    "patternTable": [
+      {
+        "cue": "ja (govoriti)",
+        "form": "avrei parlato",
+        "example": "Avrei parlato con lui."
+      },
+      {
+        "cue": "ti (otići - pomoćni essere)",
+        "form": "saresti partito",
+        "example": "Saresti partito prima?"
+      },
+      {
+        "cue": "on / ona (kupiti)",
+        "form": "avrebbe comprato",
+        "example": "Avrebbe comprato la macchina."
+      },
+      {
+        "cue": "mi (vratiti se - pomoćni essere)",
+        "form": "saremmo tornati",
+        "example": "Saremmo tornati ieri."
+      },
+      {
+        "cue": "oni (učiniti)",
+        "form": "avrebbero fatto",
+        "example": "Avrebbero fatto di meglio."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje prošlog žaljenja",
+        "croatianLogic": "Hrvatski koristi glagol htjeti u kondizionalu uz infinitiv (npr. 'Htio bih to učiniti') ili prošli oblik uz žaljenje.",
+        "italianLogic": "Talijanski koristi izravno prošli kondizional pomoćnog glagola i participa (avrei voluto).",
+        "takeaway": "Za žaljenja iz prošlosti uvijek birajte prošli kondizional, a ne sadašnji."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje sadašnjeg kondizionala umjesto prošlog kada govorimo o radnji koja je završena u prošlosti.",
+      "Pogrešan odabir pomoćnog glagola (avere umjesto essere kod glagola kretanja)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Vorrei andare ieri.",
+        "right": "Sarei voluto andare ieri.",
+        "explanation": "Za žaljenje o prošlom događaju koristimo prošli kondizional, a ne sadašnji."
+      },
+      {
+        "wrong": "Ho avrei detto.",
+        "right": "Avrei detto.",
+        "explanation": "Pomoćni glagol u kondizionalu sam po sebi nosi značenje, ne treba dodavati 'ho'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Al posto tuo, avrei accettato quell'offerta di lavoro.",
+        "english": "Na tvom mjestu, prihvatio bih tu ponudu za posao.",
+        "highlight": "avrei accettato"
+      },
+      {
+        "italian": "Saremmo arrivati in orario se il treno non avesse avuto ritto.",
+        "english": "Stigli bismo na vrijeme da vlak nije imao kašnjenje.",
+        "highlight": "Saremmo arrivati"
+      },
+      {
+        "italian": "Hai detto che saresti venuto alla festa!",
+        "english": "Rekao si da ćeš doći na zabavu!",
+        "highlight": "saresti venuto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "rimpianto",
+      "italian": "il rimpianto",
+      "english": "žaljenje, propuštena prilika",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za osjećaj žaljenja za prošlim odlukama.",
+      "exampleItalian": "Ho molti rimpianti nella vita.",
+      "exampleEnglish": "Imam mnogo žaljenja u životu."
+    },
+    {
+      "lemma": "occasione",
+      "italian": "l'occasione",
+      "english": "prilika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u frazi 'perdere un'occasione' (propustiti priliku).",
+      "exampleItalian": "Questa è un'occasione unica.",
+      "exampleEnglish": "Ovo je jedinstvena prilika."
+    },
+    {
+      "lemma": "perdere",
+      "italian": "perdere",
+      "english": "izgubiti, propustiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (passato prossimo: ho perso).",
+      "exampleItalian": "Ho perso il treno per Roma.",
+      "exampleEnglish": "Izgubio sam vlak za Rim."
+    },
+    {
+      "lemma": "promettere",
+      "italian": "promettere",
+      "english": "obećati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan glagol druge konjugacije.",
+      "exampleItalian": "Mi ha promesso di chiamare.",
+      "exampleEnglish": "Obećao mi je nazvati."
+    },
+    {
+      "lemma": "ritardo",
+      "italian": "il ritardo",
+      "english": "kašnjenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se uz glagol avere ('essere in ritardo' znači kasniti).",
+      "exampleItalian": "Il volo ha un'ora di ritardo.",
+      "exampleEnglish": "Let kasni sat vremena."
+    },
+    {
+      "lemma": "scelta",
+      "italian": "la scelta",
+      "english": "izbor, odluka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izvedeno od glagola scegliere.",
+      "exampleItalian": "È stata una scelta difficile.",
+      "exampleEnglish": "To je bio težak izbor."
+    },
+    {
+      "lemma": "futuro",
+      "italian": "il futuro",
+      "english": "budućnost",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Neutralna imenica.",
+      "exampleItalian": "Penso al mio futuro.",
+      "exampleEnglish": "Mislim na svoju budućnost."
+    },
+    {
+      "lemma": "dubbio",
+      "italian": "il dubbio",
+      "english": "sumnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u izrazu 'senza dubbio' (bez sumnje).",
+      "exampleItalian": "Ho un dubbio su questo esercizio.",
+      "exampleEnglish": "Imam sumnju u vezi ovog zadatka."
+    },
+    {
+      "lemma": "fallire",
+      "italian": "fallire",
+      "english": "propasti, ne uspjeti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pripada skupini glagola s umetkom -isc-.",
+      "exampleItalian": "Non voglio fallire questo obiettivo.",
+      "exampleEnglish": "Ne želim propustiti ovaj cilj."
+    },
+    {
+      "lemma": "colpa",
+      "italian": "la colpa",
+      "english": "krivnja",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u frazi 'è colpa mia' (moja je krivica).",
+      "exampleItalian": "Non è colpa tua.",
+      "exampleEnglish": "Nije tvoja krivica."
+    },
+    {
+      "lemma": "consiglio",
+      "italian": "il consiglio",
+      "english": "savjet",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Glagol je consigliare (savjetovati).",
+      "exampleItalian": "Segui il mio consiglio.",
+      "exampleEnglish": "Poslušaj moj savjet."
+    },
+    {
+      "lemma": "aspettare",
+      "italian": "aspettare",
+      "english": "čekati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan prijelazni glagol.",
+      "exampleItalian": "Ti aspetto alla stazione.",
+      "exampleEnglish": "Čekam te na kolodvoru."
+    },
+    {
+      "lemma": "immaginare",
+      "italian": "immaginare",
+      "english": "zamisliti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u refleksivnom obliku immaginarsi.",
+      "exampleItalian": "Non posso immaginarlo.",
+      "exampleEnglish": "Ne mogu to zamisliti."
+    },
+    {
+      "lemma": "soluzione",
+      "italian": "la soluzione",
+      "english": "rješenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Dolazi od glagola risolvere.",
+      "exampleItalian": "Abbiamo trovato una soluzione.",
+      "exampleEnglish": "Našli smo rješenje."
+    },
+    {
+      "lemma": "delusione",
+      "italian": "la delusione",
+      "english": "razočaranje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Povezano s osjećajem neispunjenih očekivanja.",
+      "exampleItalian": "È stata una grande delusione.",
+      "exampleEnglish": "Bilo je to veliko razočaranje."
+    },
+    {
+      "lemma": "cambiare",
+      "italian": "cambiare",
+      "english": "promijeniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Može biti prijelazni i neprijelazni.",
+      "exampleItalian": "Voglio cambiare la mia vita.",
+      "exampleEnglish": "Želim promijeniti svoj život."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i njegova prijateljica Elena razgovaraju u kafiću o propuštenoj poslovnoj prilici i prošlim odlukama.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "italian": "Marco, ho saputo che hai rifiutato quell'importante offerta di lavoro a Milano la settimana scorsa.",
+        "english": "Marko, saznala sam da si odbio onu važnu ponudu za posao u Milu prošli tjedan.",
+        "note": "Uvod u temu propuštene prilike.",
+        "keyTokens": [
+          {
+            "surface": "rifiutato",
+            "lemma": "rifiutare",
+            "partOfSpeech": "glagol (particip prošli)",
+            "contextualMeaning": "odbio",
+            "grammarNote": "Dio passato prossima glagola rifiutare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Eh sì, Elena. A ripensarci adesso, avrei dovuto accettarla senza esitare troppo.",
+        "english": "E da, Elena. Kad bolje razmislim sada, trebao sam je prihvatiti bez previše oklijevanja.",
+        "note": "Izražavanje kasnog žaljenja.",
+        "keyTokens": [
+          {
+            "surface": "avrei dovuto",
+            "lemma": "dovere",
+            "partOfSpeech": "glagol (prošli kondizional)",
+            "contextualMeaning": "trebao sam",
+            "grammarNote": "Prošli kondizional modalnog glagola dovere."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Te lo avevo detto! Tutti dicevano che sarebbe stata un'opportunità straordinaria per la tua carriera.",
+        "english": "Rekla sam ti to! Svi su govorili da će to biti izvanredna prilika za tvoju karijeru.",
+        "note": "Budućnost u prošlosti (sarebbe stata).",
+        "keyTokens": [
+          {
+            "surface": "sarebbe stata",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (prošli kondizional)",
+            "contextualMeaning": "bila bi",
+            "grammarNote": "Izražavanje budućnosti u prošlosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai perfettamente ragione. Se avessi ascoltato i tuoi consigli, le cose oggi sarebbero molto diverse.",
+        "english": "Potpuno si u pravu. Da sam poslušao tvoje savjete, stvari bi danas bile potpuno drukčije.",
+        "note": "Kondicionalna rečenica za prošlost (hypothetical past).",
+        "keyTokens": [
+          {
+            "surface": "avessi ascoltato",
+            "lemma": "ascoltare",
+            "partOfSpeech": "glagol (konjunktiv imperfekta)",
+            "contextualMeaning": "da sam poslušao",
+            "grammarNote": "Uvjetni dio rečenice s konjunktivom."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Non piangere sul latte versato. Ormai quel treno è partito e non puoi più fermarlo.",
+        "english": "Ne plali za prolivenim mlijekom. Taj vlak je sada već otišao i više ga ne možeš zaustaviti.",
+        "note": "Uobičajena fraza za prošla žaljenja.",
+        "keyTokens": [
+          {
+            "surface": "è partito",
+            "lemma": "partire",
+            "partOfSpeech": "glagol (passato prossimo)",
+            "contextualMeaning": "je otišao",
+            "grammarNote": "Glagol kretanja koji koristi pomoćni glagol essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Lo so benissimo, ma ammetto che avrei voluto fare una scelta completamente diversa.",
+        "english": "Znam to vrlo dobro, ali priznajem da bih bio želio donijeti potpuno drugačiju odluku.",
+        "note": "Izražavanje dubokog žaljenja.",
+        "keyTokens": [
+          {
+            "surface": "avrei voluto",
+            "lemma": "volere",
+            "partOfSpeech": "glagol (prošli kondizional)",
+            "contextualMeaning": "htio bih / želio bih",
+            "grammarNote": "Prošli kondizional glagola volere."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Pensa al futuro invece! Sono sicura che si presenterà un'altra occasione simile molto presto.",
+        "english": "Misli radije na budućnost! Sigurna sam da će se uskoro pojaviti nova slična prilika.",
+        "note": "Ohrabrenje i optimizam.",
+        "keyTokens": [
+          {
+            "surface": "si presenterà",
+            "lemma": "presentarsi",
+            "partOfSpeech": "glagol (futur)",
+            "contextualMeaning": "pojavit će se",
+            "grammarNote": "Refleksivni glagol u futuru."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Speriamo proprio di sì. La prossima volta non commetterò lo stesso errore.",
+        "english": "Nadamo se da hoće. Sljedeći put neću ponoviti istu pogrešku.",
+        "note": "Zaključak s pozitivnim stavom.",
+        "keyTokens": [
+          {
+            "surface": "commetterò",
+            "lemma": "commettere",
+            "partOfSpeech": "glagol (futur)",
+            "contextualMeaning": "počinit ću / napravit ću",
+            "grammarNote": "Futur jednostavni glagola commettere."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Al posto tuo, io___ quell'offerta di lavoro senza esitare.",
+      "answer": "avrei accettato",
+      "distractors": [
+        "avrei accettare",
+        "ho accettato",
+        "avrei accetta"
+      ],
+      "englishTranslation": "Na tvom mjestu, ja bih prihvatio onu ponudu za posao bez oklijevanja.",
+      "grammarTag": "condizionale_passato",
+      "explanationEnglish": "Za iskazivanje žaljenja koristimo prošli kondizional od avere i participa.",
+      "whyExplanation": "Subjekt je 'io', a glagol 'accettare' zahtijeva pomoćni glagol avere (avrei) i particip (accettato)."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Se fossi partito prima, non___ il treno.",
+      "answer": "avrei perso",
+      "distractors": [
+        "avrei perdere",
+        "sarei perso",
+        "ho perso"
+      ],
+      "englishTranslation": "Da sam krenuo ranije, ne bih propustio vlak.",
+      "grammarTag": "condizionale_passato",
+      "explanationEnglish": "Glagol perdere traži pomoćni glagol avere u prošlom kondizionalu.",
+      "whyExplanation": "Glavna rečenica hipotetskog sklopa zahtijeva prošli kondizional: avrei + perso."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Hai detto che tu___ alla festa ieri sera.",
+      "answer": "saresti venuto",
+      "distractors": [
+        "avresti venuto",
+        "saresti venire",
+        "sei venuto"
+      ],
+      "englishTranslation": "Rekao si da ćeš doći na zabavu sinoć.",
+      "grammarTag": "future_in_the_past",
+      "explanationEnglish": "Kada prenosimo prošlu namjeru o budućem događaju, koristimo prošli kondizional.",
+      "whyExplanation": "Glagol venire je glagol kretanja i koristi pomoćni glagol essere (saresti venuto)."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Loro___ di aiutarci, ma non lo hanno fatto.",
+      "answer": "avrebbero dovuto",
+      "distractors": [
+        "avrebbero dovere",
+        "sarebbero dovuto"
+      ],
+      "englishTranslation": "Oni su trebali pomoći nam, ali to nisu učinili.",
+      "grammarTag": "condizionale_passato",
+      "explanationEnglish": "Modalni glagol dovere u trećem licu množine glasi avrebbero dovuto.",
+      "whyExplanation": "Uz pomoćni glagol avere u množini koristimo oblik avrebbero + particip dovuto."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Non pensavo che la riunione___ così a lungo.",
+      "answer": "sarebbe durata",
+      "distractors": [
+        "avrebbe durato",
+        "sarebbe durare",
+        "è durata"
+      ],
+      "englishTranslation": "Nisam mislio da će sastanak trajati tako dugo.",
+      "grammarTag": "future_in_the_past",
+      "explanationEnglish": "Glagol durare u neizravnom govoru u prošlosti traži pomoćni glagol essere.",
+      "whyExplanation": "Durare označava trajanje i u složenim vremenima koristi essere (sarebbe durata)."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "fare",
+      "tense": "condizionale passato",
+      "person": "io",
+      "contextSentenceWithBlank": "Al posto tuo, io ___ diversamente.",
+      "conjugatedAnswer": "avrei fatto",
+      "distractors": [
+        "sarei fatto",
+        "avrei fare",
+        "ho fatto"
+      ],
+      "englishTranslation": "Na tvom mjestu, ja bih postupio drugačije.",
+      "explanationEnglish": "Za prvo lice jednine glagola fare oblik je avrei fatto.",
+      "whyExplanation": "Pomoćni glagol avere glasi avrei, a nepravilan particip glagola fare je fatto."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "partire",
+      "tense": "condizionale passato",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ con noi ieri, se fossi stato libero.",
+      "conjugatedAnswer": "saresti partito",
+      "distractors": [
+        "avresti partito",
+        "saresti partire",
+        "sei partito"
+      ],
+      "englishTranslation": "Ti bi otputovao s nama jučer, da si bio slobodan.",
+      "explanationEnglish": "Glagol partire koristi pomoćni glagol essere (saresti) jer je glagol kretanja.",
+      "whyExplanation": "Za drugo lice jednine uz glagol kretanja koristimo saresti partito."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dire",
+      "tense": "condizionale passato",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Lei___ la verità, se non avesse avuto paura.",
+      "conjugatedAnswer": "avrebbe detto",
+      "distractors": [
+        "sarebbe detto",
+        "avrebbe dire",
+        "ha detto"
+      ],
+      "englishTranslation": "Ona bi rekla istinu da se nije bojala.",
+      "explanationEnglish": "Treće lice jednine glagola dire u prošlom kondizionalu je avrebbe detto.",
+      "whyExplanation": "Avere glasi avrebbe, a nepravilan particip od dire je detto."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "venire",
+      "tense": "condizionale passato",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi___ volentieri, ma eravamo troppo stanchi.",
+      "conjugatedAnswer": "saremmo venuti",
+      "distractors": [
+        "avremmo venuto",
+        "saremmo venire",
+        "siamo venuti"
+      ],
+      "englishTranslation": "Mi bismo rado došli, ali bili smo preumorni.",
+      "explanationEnglish": "Prvo lice množine glagola venire zahtijeva saremmo venuti.",
+      "whyExplanation": "Venire koristi pomoćni glagol essere, pa u množini imamo saremmo venuti."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Na tvom mjestu, prihvatio bih tu ponudu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Al posto tuo, avrei accettato quell'offerta.",
+      "acceptableVariants": [],
+      "keyGrammarPoint": "Prošli kondizional za savjetovanje i žaljenje."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Rekao si da ćeš doći jučer!",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Hai detto che saresti venuto ieri!",
+      "acceptableVariants": [],
+      "keyGrammarPoint": "Prenošenje budućnosti u prošlosti (saresti venuto)."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Stigli bismo na vrijeme da vlak nije kasnio.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Saremmo arrivati in orario se il treno non avesse avuto ritardo.",
+      "acceptableVariants": [],
+      "keyGrammarPoint": "Hipotetska rečenica za prošlost (condizionale passato + congiuntivo trapassato)."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Trebao sam razgovarati s njim prije odluke.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avrei dovuto parlare con lui prima della decisione.",
+      "acceptableVariants": [],
+      "keyGrammarPoint": "Modalni glagol dovere u prošlom kondizionalu."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "avrei fatto",
+      "croatian": "učinio bih"
+    },
+    {
+      "italian": "saresti partito",
+      "croatian": "ti bi otputovao"
+    },
+    {
+      "italian": "il rimpianto",
+      "croatian": "žaljenje"
+    },
+    {
+      "italian": "perdere un'occasione",
+      "croatian": "propustiti priliku"
+    },
+    {
+      "italian": "essere in ritardo",
+      "croatian": "kasniti"
+    },
+    {
+      "italian": "la scelta",
+      "croatian": "izbor"
+    },
+    {
+      "italian": "avrebbe detto",
+      "croatian": "on/ona bi rekao/rekla"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci da bi na tuđem mjestu učinio drugačije u prošlosti.",
+      "targetItalian": "Al posto tuo, avrei fatto diversamente.",
+      "acceptableVariants": [],
+      "whyExplanation": "Koristite 'avrei fatto' za izražavanje prošle odluke."
+    },
+    {
+      "cueCroatian": "Izrazi žaljenje što nisi ranije otišao na putovanje.",
+      "targetItalian": "Sarei voluto partire prima.",
+      "acceptableVariants": [],
+      "whyExplanation": "Pomoćni glagol essere uz glagol volere u kombinaciji s povratnim/kretnim glagolom."
+    }
+  ]
+}

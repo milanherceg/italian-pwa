@@ -1,0 +1,494 @@
+{
+  "meta": {
+    "title": "Rječnik: Usporedba stanova, cijena i kvartova",
+    "lessonId": "A2.08.L2",
+    "moduleId": "A2.08",
+    "register": "neutral",
+    "cefrLevel": "A2",
+    "objective": "Usvojiti vokabular i kolokacije vezane uz traženje stana, usporedbu kvadrature, cijena najma i karakteristika kvartova.",
+    "orderIndex": 2,
+    "grammarTags": [
+      "comparatives",
+      "superlatives",
+      "irregular_comparatives"
+    ],
+    "estimatedMinutes": 15
+  },
+  "dialogue": {
+    "lines": [
+      {
+        "note": "Uobičajeni neformalni pozdrav i vijest.",
+        "english": "Bok Marko, čuo sam da si našao novi stan.",
+        "italian": "Ciao Marko, ho sentito che hai trovato un appartamento nuovo.",
+        "speaker": "Luca",
+        "keyTokens": [
+          {
+            "lemma": "appartamento",
+            "surface": "appartamento",
+            "grammarNote": "Muški rod, množina je appartamenti.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "stan"
+          }
+        ]
+      },
+      {
+        "note": "Usporedba s 'più ... del'.",
+        "english": "Da, istina je! Puno je svjetliji od mog starog jednosobnog stana.",
+        "italian": "Sì, è vero! È molto più luminoso del mio vecchio monolocale.",
+        "speaker": "Marko",
+        "keyTokens": [
+          {
+            "lemma": "luminoso",
+            "surface": "luminoso",
+            "grammarNote": "Pridjev koji opisuje količinu svjetlosti.",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "svijetao"
+          },
+          {
+            "lemma": "monolocale",
+            "surface": "monolocale",
+            "grammarNote": "Sastoji se od korijena 'mono-' (jedan) i 'locale' (prostorija).",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "garsonijera"
+          }
+        ]
+      },
+      {
+        "note": "Pitanje o karakteristikama kvarta.",
+        "english": "I kakva je zona? Je li to mirna stambena četvrt?",
+        "italian": "E com'è la zona? È una zona residenziale tranquilla?",
+        "speaker": "Luca",
+        "keyTokens": [
+          {
+            "lemma": "zona residenziale",
+            "surface": "zona residenziale",
+            "grammarNote": "Uobičajena kolokacija za mirne dijelove grada.",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "stambena četvrt"
+          }
+        ]
+      },
+      {
+        "note": "Korištenje nepravilnog komparativa 'migliore'.",
+        "english": "Da, odlično. Iznos najamnine je visok, ali je kvaliteta života bolja.",
+        "italian": "Sì, benissimo. Il canone d'affitto è alto, ma la qualità della vita è migliore.",
+        "speaker": "Marko",
+        "keyTokens": [
+          {
+            "lemma": "canone d'affitto",
+            "surface": "canone d'affitto",
+            "grammarNote": "Službeni izraz za cijenu najma.",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "iznos najamnine"
+          },
+          {
+            "lemma": "migliore",
+            "surface": "migliore",
+            "grammarNote": "Nepravilni komparativ pridjeva buono.",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "bolja"
+          }
+        ]
+      },
+      {
+        "note": "Upit o dodatnim troškovima.",
+        "english": "A koliko koštaju troškovi održavanja zgrade?",
+        "italian": "E le spese condominiali quanto costano?",
+        "speaker": "Luca",
+        "keyTokens": [
+          {
+            "lemma": "spese condominiali",
+            "surface": "spese condominiali",
+            "grammarNote": "Uvijek u množini u ovom kontekstu.",
+            "partOfSpeech": "imenica ž. r. mn.",
+            "contextualMeaning": "troškovi zgrade / pričuva"
+          }
+        ]
+      },
+      {
+        "note": "Apsolutni superlativ 'nuovissimo'.",
+        "english": "Niske su zato što je zgrada potpuno nova i dobro renovirana.",
+        "italian": "Sono basse perché il palazzo è nuovissimo e ben ristrutturato.",
+        "speaker": "Marko",
+        "keyTokens": [
+          {
+            "lemma": "nuovo",
+            "surface": "nuovissimo",
+            "grammarNote": "Apsolutni superlativ s nastavkom -issimo.",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "potpuno nov"
+          },
+          {
+            "lemma": "ristrutturato",
+            "surface": "ristrutturato",
+            "grammarNote": "Particip pasivni koji se koristi kao pridjev.",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "renoviran"
+          }
+        ]
+      }
+    ],
+    "setting": "Marko razgovara s prijateljem Lukom o novom stanu koji je unajmio u centru grada.",
+    "register": "informal"
+  },
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "tense": "presente indicativo",
+      "person": "lui/lei",
+      "infinitive": "essere",
+      "distractors": [
+        "sono",
+        "sei",
+        "siamo"
+      ],
+      "whyExplanation": "Subjekt je 'la cucina' (3. lice jednine), pa glasi 'è'.",
+      "conjugatedAnswer": "è",
+      "englishTranslation": "Kuhinja je potpuno renovirana.",
+      "explanationEnglish": "Treće lice jednine glagola essere za ženski rod (kuhinja).",
+      "contextSentenceWithBlank": "La cucina ___ completamente ristrutturata."
+    },
+    {
+      "id": "verb-2",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "infinitive": "avere",
+      "distractors": [
+        "avete",
+        "hanno",
+        "hai"
+      ],
+      "whyExplanation": "Uz zamjenicu 'noi' ide oblik 'abbiamo'.",
+      "conjugatedAnswer": "abbiamo",
+      "englishTranslation": "Mi imamo prekrasnu terasu s pogledom na park.",
+      "explanationEnglish": "Oblik glagola avere za prvo lice množine (noi).",
+      "contextSentenceWithBlank": "Noi ___ un bellissimo terrazzo con vista sul parco."
+    },
+    {
+      "id": "verb-3",
+      "tense": "passato prossimo",
+      "person": "io",
+      "infinitive": "pagare",
+      "distractors": [
+        "sono pagato",
+        "ho pagata",
+        "è pagato"
+      ],
+      "whyExplanation": "Prijelazni glagol 'pagare' uz pomoćni glagol avere daje 'ho pagato'.",
+      "conjugatedAnswer": "ho pagato",
+      "englishTranslation": "Platio/la sam polog prošli tjedan.",
+      "explanationEnglish": "Glagol pagare tvori passato prossimo s pomoćnim glagolom avere.",
+      "contextSentenceWithBlank": "Io ___ la cauzione la settimana scorsa."
+    },
+    {
+      "id": "verb-4",
+      "tense": "presente indicativo",
+      "person": "loro",
+      "infinitive": "cercare",
+      "distractors": [
+        "cercate",
+        "cerchiamo",
+        "cerca"
+      ],
+      "whyExplanation": "Za subjekt 'loro' kod glagola na -are nastavak je -ano.",
+      "conjugatedAnswer": "cercano",
+      "englishTranslation": "Oni traže svijetao stan u centru.",
+      "explanationEnglish": "Treće lice množine za glagol cercare završava na -ano.",
+      "contextSentenceWithBlank": "Loro ___ un appartamento luminoso in centro."
+    }
+  ],
+  "vocabulary": [
+    {
+      "lemma": "canone d'affitto",
+      "english": "iznos najamnine",
+      "italian": "il canone d'affitto",
+      "usageNote": "Službeni naziv za mjesečnu najamninu u ugovorima.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Iznos najamnine već uključuje grijanje.",
+      "exampleItalian": "Il canone d'affitto include già il riscaldamento."
+    },
+    {
+      "lemma": "spese condominiali",
+      "english": "troškovi održavanja zgrade / pričuva",
+      "italian": "le spese condominiali",
+      "usageNote": "Često se spominje uz osnovnu cijenu stana.",
+      "partOfSpeech": "imenica ž. r. mn.",
+      "exampleEnglish": "Troškovi zgrade iznose sto eura mjesečno.",
+      "exampleItalian": "Le spese condominiali ammontano a cento euro al mese."
+    },
+    {
+      "lemma": "cauzione",
+      "english": "jamčevina / polog",
+      "italian": "la cauzione",
+      "usageNote": "Obično se plaća unaprijed u visini nekoliko stanarina.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Vlasnik traži tri mjeseca pologa.",
+      "exampleItalian": "Il proprietario richiede tre mesi di cauzione."
+    },
+    {
+      "lemma": "luminoso",
+      "english": "svijetao, osunčan",
+      "italian": "luminoso",
+      "usageNote": "Izuzetno cijenjena karakteristika nekretnina.",
+      "partOfSpeech": "pridjev",
+      "exampleEnglish": "Stan je vrlo svijetao zahvaljujući velikim prozorima.",
+      "exampleItalian": "L'appartamento è molto luminoso grazie alle grandi finestre."
+    },
+    {
+      "lemma": "ristrutturato",
+      "english": "renoviran, adaptiran",
+      "italian": "ristrutturato",
+      "usageNote": "Označava obnovljeni stambeni prostor.",
+      "partOfSpeech": "pridjev",
+      "exampleEnglish": "Kuhinja je potpuno renovirana.",
+      "exampleItalian": "La cucina è completamente ristrutturata."
+    },
+    {
+      "lemma": "zona residenziale",
+      "english": "stambena četvrt",
+      "italian": "la zona residenziale",
+      "usageNote": "Mirniji dijelovi grada pogodni za obitelji.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Živimo u mirnoj i zelenoj stambenoj četvrti.",
+      "exampleItalian": "Viviamo in una zona residenziale tranquilla e verde."
+    },
+    {
+      "lemma": "inquilino",
+      "english": "podstanar, stanar",
+      "italian": "l'inquilino",
+      "usageNote": "Osoba koja unajmljuje nekretninu.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Novi će podstanar potpisati ugovor sutra.",
+      "exampleItalian": "Il nuovo inquilino firmerà il contratto domani."
+    },
+    {
+      "lemma": "proprietario",
+      "english": "vlasnik",
+      "italian": "il proprietario",
+      "usageNote": "Osoba koja iznajmljuje stan.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Razgovarao sam s vlasnikom u vezi popravaka.",
+      "exampleItalian": "Ho parlato con il proprietario riguardo alle riparazioni."
+    },
+    {
+      "lemma": "riscaldamento autonomo",
+      "english": "etažno grijanje",
+      "italian": "il riscaldamento autonomo",
+      "usageNote": "Omogućuje samostalnu kontrolu potrošnje plina.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Ovaj stan ima etažno grijanje.",
+      "exampleItalian": "Questo appartamento ha il riscaldamento autonomo."
+    },
+    {
+      "lemma": "metratura",
+      "english": "kvadratura / površina",
+      "italian": "la metratura",
+      "usageNote": "Izražava se u kvadratnim metrima (mq).",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Ukupna kvadratura iznosi osamdeset kvadratnih metara.",
+      "exampleItalian": "La metratura complessiva è di ottanta metri quadrati."
+    }
+  ],
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "answer": "luminoso",
+      "grammarTag": "comparatives",
+      "distractors": [
+        "luminosa",
+        "luminosi",
+        "luminose"
+      ],
+      "whyExplanation": "Imenica 'appartamento' je muškog roda u jednini, stoga traži muški oblik pridjeva 'luminoso'.",
+      "sentenceWithBlank": "Questo appartamento è molto più ___ del mio vecchio alloggio.",
+      "englishTranslation": "Ovaj stan je puno svjetliji od mog starog smještaja.",
+      "explanationEnglish": "Pridjev se slaže u rodu s imenicom 'appartamento' koja je muškog roda jednine."
+    },
+    {
+      "id": "cloze-2",
+      "answer": "cauzione",
+      "grammarTag": "vocabulary",
+      "distractors": [
+        "canone",
+        "inquilino",
+        "metratura"
+      ],
+      "whyExplanation": "Riječ 'cauzione' označava financijski polog koji se daje vlasniku kao osiguranje.",
+      "sentenceWithBlank": "Il proprietario chiede tre mesi di ___ prima di firmare il contratto.",
+      "englishTranslation": "Vlasnik traži tri mjeseca pologa prije potpisivanja ugovora.",
+      "explanationEnglish": "Polog ili jamčevina pri najmu naziva se 'cauzione'."
+    },
+    {
+      "id": "cloze-3",
+      "answer": "spese",
+      "grammarTag": "collocations",
+      "distractors": [
+        "case",
+        "zone",
+        "entrate"
+      ],
+      "whyExplanation": "Fiksni izraz za troškove zgrade glasi 'spese condominiali'.",
+      "sentenceWithBlank": "Le ___ condominiali sono incluse nel prezzo totale dell'affitto.",
+      "englishTranslation": "Troškovi zgrade uključeni su u ukupnu cijenu najma.",
+      "explanationEnglish": "Uobičajena kolokacija za režije i održavanje zgrade jest 'spese condominiali'."
+    },
+    {
+      "id": "cloze-4",
+      "answer": "più",
+      "grammarTag": "superlatives",
+      "distractors": [
+        "meno",
+        "molto",
+        "tanto"
+      ],
+      "whyExplanation": "Uz pridjev 'cara' u komparativu stoji prilog 'più'.",
+      "sentenceWithBlank": "Questa zona è tranquilla, ma quella vicina è rumorosissima e ___ cara.",
+      "englishTranslation": "Ovaj kvart je miran, ali onaj u blizini je iznimno bučan i skuplji.",
+      "explanationEnglish": "Koristimo prilog 'più' za izražavanje usporedbe nadmoćnosti."
+    }
+  ],
+  "grammarNote": {
+    "examples": [
+      {
+        "english": "Naš novi stan je puno svjetliji od starog.",
+        "italian": "Il nostro nuovo appartamento è molto più luminoso del vecchio.",
+        "highlight": "più luminoso del"
+      },
+      {
+        "english": "Tražili smo mirnu četvrt, ali ovaj kvart je jako bučan.",
+        "italian": "Cercavamo una zona tranquilla, ma questo quartiere è rumorosissimo.",
+        "highlight": "rumorosissimo"
+      },
+      {
+        "english": "Režije u zgradi niže su u odnosu na prošli mjesec.",
+        "italian": "Le spese condominiali sono inferiori rispetto allo scorso mese.",
+        "highlight": "spese condominiali"
+      }
+    ],
+    "headline": "Izrazi za usporedbu i opis stanova u svakodnevnom govoru",
+    "quickHook": "U čemu je fora? Talijani za stan s najboljim omjerom cijene i kvalitete kažu da ima 'il miglior rapporto qualità-prezzo', pri čemu se 'migliore' koristi češće nego 'più buono'.",
+    "commonTraps": [
+      "Korištenje izraza 'più buono' umjesto nepravilnog oblika 'migliore'.",
+      "Zaboravljanje promjene roda i broja kod pridjeva s nastavkom '-issimo'."
+    ],
+    "conciseRule": "Kada uspoređujemo stanove u talijanskom jeziku, koristimo strukture 'più... di' za nadmoćnost te 'meno... di' za podređenost. Nepravilni oblici poput 'buono -> migliore' i 'cattivo -> peggiore' iznimno su česti pri opisu kvalitete stanogradnje i režija.",
+    "patternTable": [
+      {
+        "cue": "Nadmoćnost (pozitivno)",
+        "form": "più ... di",
+        "example": "Questo appartamento è più luminoso di quello."
+      },
+      {
+        "cue": "Podređenost",
+        "form": "meno ... di",
+        "example": "L'affitto è meno caro del previsto."
+      },
+      {
+        "cue": "Nepravilni komparativ",
+        "form": "migliore / peggiore",
+        "example": "La cucina è migliore rispetto a prima."
+      },
+      {
+        "cue": "Apsolutni superlativ",
+        "form": "-issimo / -issima",
+        "example": "Il palazzo è nuovissimo e silenzioso."
+      }
+    ],
+    "patternFormula": "imenica + è + [più / meno / migliore] + [di / che] + imenica",
+    "commonTrapCards": [
+      {
+        "right": "Questa casa è migliore.",
+        "wrong": "Questo vino è più buono del mio, ma questa casa è più buona.",
+        "explanation": "Za kvalitetu i ocjenu prostora obavezno koristimo nepravilni oblik 'migliore'."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Uporaba prijedloga kod usporedbe",
+        "takeaway": "Pazi na spajanje prijedloga 'di' i određenog člana kada uspoređuješ dva objekta.",
+        "italianLogic": "U talijanskom se koristi 'di' koji se spaja s određenim članom (del, dello, della...).",
+        "croatianLogic": "U hrvatskom koristimo genitiv s prijedlogom 'od' (veći od stana)."
+      }
+    ]
+  },
+  "matchingPairs": [
+    {
+      "italian": "il canone d'affitto",
+      "croatian": "iznos najamnine"
+    },
+    {
+      "italian": "le spese condominiali",
+      "croatian": "troškovi zgrade / pričuva"
+    },
+    {
+      "italian": "la cauzione",
+      "croatian": "polog / jamčevina"
+    },
+    {
+      "italian": "luminoso",
+      "croatian": "svijetao"
+    },
+    {
+      "italian": "ristrutturato",
+      "croatian": "renoviran"
+    },
+    {
+      "italian": "la zona residenziale",
+      "croatian": "stambena četvrt"
+    },
+    {
+      "italian": "l'inquilino",
+      "croatian": "podstanar"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opiši svoj stan prijatelju naglašavajući da je vrlo svijetao i renoviran.",
+      "targetItalian": "Il mio appartamento è molto luminoso e completamente ristrutturato.",
+      "whyExplanation": "Kombinacija pridjeva za opis stanja nekretnine.",
+      "acceptableVariants": [
+        "La mia casa è luminosa e ristrutturata."
+      ]
+    },
+    {
+      "cueCroatian": "Upitaj kolika je cijena mjesečne najamnine i uključuje li režije.",
+      "targetItalian": "Quanto costa il canone d'affitto e include le spese?",
+      "whyExplanation": "Korisno pitanje prilikom razgledavanja stana.",
+      "acceptableVariants": [
+        "Qual è il prezzo dell'affitto e comprende le spese condominiali?"
+      ]
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Ovaj stan je puno veći od onoga.",
+      "targetItalian": "Questo appartamento è molto più grande di quello.",
+      "keyGrammarPoint": "Usporedba nadmoćnosti s 'più ... di'.",
+      "acceptableVariants": [
+        "Questo appartamento è assai più grande di quello."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Koliki su mjesečni troškovi održavanja zgrade?",
+      "targetItalian": "A quanto ammontano le spese condominiali mensili?",
+      "keyGrammarPoint": "Upotreba izraza 'spese condominiali'.",
+      "acceptableVariants": [
+        "Quanto costano le spese condominiali al mese?"
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Vlasnik traži tromjesečni polog.",
+      "targetItalian": "Il proprietario richiede tre mesi di cauzione.",
+      "keyGrammarPoint": "Korištenje imenice 'cauzione'.",
+      "acceptableVariants": [
+        "Il proprietario vuole una cauzione di tre mesi."
+      ],
+      "spokenPauseSeconds": 5
+    }
+  ]
+}

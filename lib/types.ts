@@ -1,6 +1,6 @@
 import { createEmptyCard, fsrs, type Card as FsrsCard } from "ts-fsrs";
 
-export const CEFR_LEVELS = ["A1", "A2", "B1", "B2"] as const;
+export const CEFR_LEVELS = ["A1", "A2", "B1", "B2", "C1"] as const;
 export type CefrLevel = (typeof CEFR_LEVELS)[number];
 
 export interface StudyOverview {

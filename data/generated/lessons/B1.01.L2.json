@@ -1,0 +1,637 @@
+{
+  "meta": {
+    "lessonId": "B1.01.L2",
+    "moduleId": "B1.01",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Korisnička služba i ugostiteljstvo",
+    "objective": "Usvajanje naprednog rječnika i kolokacija za uljudno komuniciranje, naručivanje usluga i rješavanje problema u ugostiteljstvu.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "condizionale_presente",
+      "polite_softening",
+      "modal_conditional"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kolokacije i uljudni izrazi u uslužnom sektoru",
+    "conciseRule": "U svakodnevnoj poslovnoj i društvenoj komunikaciji na talijanskom jeziku, umjesto izravnih zapovijedi koristimo ublažene izraze pomoću kondizionala i ustaljenih kolokacija. Ključno je poznavati razliku između neutralnih glagola i uljudnih fraza koje smanjuju napetost u komunikaciji. Pripazite na specifične prijedloge i glagolske spojeve koji se razlikuju od hrvatskog jezika.",
+    "quickHook": "U čemu je fora? Talijani cijene diplomatski ton. Umjesto da kažete da nešto želite, reći ćete da biste to rado učinili ili zatražili.",
+    "patternFormula": "glagol u kondizionalu (vorrei/potrei/dovrei) + prijedlog + dopuna",
+    "patternTable": [
+      {
+        "cue": "Izražavanje želje",
+        "form": "vorrei + infinitiv",
+        "example": "Vorrei prenotare un tavolo."
+      },
+      {
+        "cue": "Mogućnost / Dopuštenje",
+        "form": "potrei + infinitiv",
+        "example": "Potrei avere il conto, per favore?"
+      },
+      {
+        "cue": "Preporuka / Obveza",
+        "form": "dovrei + infinitiv",
+        "example": "Dovrei cambiare questa prenotazione."
+      },
+      {
+        "cue": "Upit za mišljenje",
+        "form": "le dispiacerebbe + infinitiv",
+        "example": "Le dispiacerebbe ripetere?"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Ublažavanje zahtjeva",
+        "croatianLogic": "Hrvati često koriste prezent s česticom 'molim' ili kondizional 'htio bih'.",
+        "italianLogic": "Talijani izrazito često koriste kondizional prez entera glagola volere, potere i dovere.",
+        "takeaway": "Uvijek posegnite za oblicima vorrei, potrei ili dovrei umjesto običnog prezenta."
+      }
+    ],
+    "commonTraps": [
+      "Doslovno prevođenje izraza 'htio bih' preko glagola volere u nepravilnom obliku (npr. volerei umjesto vorrei).",
+      "Korištenje izravnog imperativa u restoranima i hotelima bez uvodnih uljudnih formula."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Volerei un caffè.",
+        "right": "Vorrei un caffè.",
+        "explanation": "Nepravilan oblik kondizionala glagola volere; osnova je vorr-, a ne vol-."
+      },
+      {
+        "wrong": "Voglio il conto.",
+        "right": "Potrei avere il conto?",
+        "explanation": "Izravan prezent zvuči previše grubo u ugostiteljstvu; koristite potrei."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei prenotare una camera doppia per il weekend prossimo.",
+        "english": "Rezervirao bih dvokrevetnu sobu za idući vikend.",
+        "highlight": "Vorrei prenotare"
+      },
+      {
+        "italian": "Potrebbe consigliarci un buon ristorante tipico in centro?",
+        "english": "Možete li nam preporučiti dobar tradicionalni restoran u centru?",
+        "highlight": "Potrebbe consigliarci"
+      },
+      {
+        "italian": "Le dispiacerebbe spostare l'appuntamento a domani?",
+        "english": "Bi li vam smetalo pomaknuti sastanak na sutra?",
+        "highlight": "Le dispiacerebbe"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "prenotare",
+      "italian": "prenotare",
+      "english": "rezervirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Vrlo čest glagol u turizmu i ugostiteljstvu.",
+      "exampleItalian": "Vorrei prenotare un tavolo per quattro persone.",
+      "exampleEnglish": "Rezervirao bih stol za četvero ljudi."
+    },
+    {
+      "lemma": "disdetta",
+      "italian": "la disdetta",
+      "english": "otkazivanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za otkazivanje rezervacija ili ugovora.",
+      "exampleItalian": "La disdetta deve essere comunicata con anticipo.",
+      "exampleEnglish": "Otkazivanje se mora javiti unaprijed."
+    },
+    {
+      "lemma": "trattamento",
+      "italian": "il trattamento",
+      "english": "tretman / usluga",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u kontekstu hotelskih usluga (npr. polupansion).",
+      "exampleItalian": "Il trattamento di mezza pensione include la colazione.",
+      "exampleEnglish": "Usluga polupansiona uključuje doručak."
+    },
+    {
+      "lemma": "reclamo",
+      "italian": "il reclamo",
+      "english": "prigovor / reklamacija",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Službeni naziv za prigovor korisnika.",
+      "exampleItalian": "Ho dovuto presentare un reclamo alla reception.",
+      "exampleEnglish": "Morao sam podnijeti prigovor recepciji."
+    },
+    {
+      "lemma": "disponibilità",
+      "italian": "la disponibilità",
+      "english": "raspoloživost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se pri provjeri slobodnih soba ili mjesta.",
+      "exampleItalian": "Verifico subito la disponibilità delle camere.",
+      "exampleEnglish": "Odmah provjeravam raspoloživost soba."
+    },
+    {
+      "lemma": "tariffa",
+      "italian": "la tariffa",
+      "english": "tarifa / cijena",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Odnosi se na cijene usluga, hotela ili prijevoza.",
+      "exampleItalian": "Questa tariffa include anche la connessione Wi-Fi.",
+      "exampleEnglish": "Ova tarifa uključuje i Wi-Fi vezu."
+    },
+    {
+      "lemma": "acconto",
+      "italian": "l'acconto",
+      "english": "predujam / akontacija",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Novčani predujam za potvrdu rezervacije.",
+      "exampleItalian": "È necessario versare un acconto del trenta percento.",
+      "exampleEnglish": "Potrebno je uplatiti akontaciju od trideset posto."
+    },
+    {
+      "lemma": "servizio clienti",
+      "italian": "il servizio clienti",
+      "english": "korisnička služba",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Odjel za rad s korisnicima.",
+      "exampleItalian": "Potreste mettermi in contatto con il servizio clienti?",
+      "exampleEnglish": "Možete li me spojiti s korisničkom službom?"
+    },
+    {
+      "lemma": "rimborso",
+      "italian": "il rimborso",
+      "english": "povrat novca",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Zahtjev za vraćanje novca zbog otkazivanja ili greške.",
+      "exampleItalian": "Ho chiesto il rimborso del biglietto aereo.",
+      "exampleEnglish": "Zatražio sam povrat novca za avionsku kartu."
+    },
+    {
+      "lemma": "consigliare",
+      "italian": "consigliare",
+      "english": "savjetovati / preporučiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izuzetno korisno za davanje preporuka gostima.",
+      "exampleItalian": "Cosa mi consiglia di ordinare da bere?",
+      "exampleEnglish": "Što mi preporučujete naručiti za piti?"
+    },
+    {
+      "lemma": "soggiorno",
+      "italian": "il soggiorno",
+      "english": "boravak",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Odnosi se na vrijeme provedeno u hotelu ili gradu.",
+      "exampleItalian": "Vi auguriamo un piacevole soggiorno nel nostro hotel.",
+      "exampleEnglish": "Želimo vam ugodan boravak u našem hotelu."
+    },
+    {
+      "lemma": "esigenze",
+      "italian": "le esigenze",
+      "english": "potrebe / zahtjevi",
+      "partOfSpeech": "imenica ž. r. mn.",
+      "usageNote": "Koristi se za prilagodbu usluge klijentu.",
+      "exampleItalian": "Cerchiamo di soddisfare tutte le esigenze dei nostri ospiti.",
+      "exampleEnglish": "Nastojimo zadovoljiti sve potrebe naših gostiju."
+    },
+    {
+      "lemma": "conveniente",
+      "italian": "conveniente",
+      "english": "povoljan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje dobru cijenu ili isplativost.",
+      "exampleItalian": "Questa offerta speciale è davvero molto conveniente.",
+      "exampleEnglish": "Ova posebna ponuda je uistinu vrlo povoljna."
+    },
+    {
+      "lemma": "conferma",
+      "italian": "la conferma",
+      "english": "potvrda",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Službena potvrda rezervacije ili narudžbe.",
+      "exampleItalian": "Riceverà la conferma via e-mail entro un'ora.",
+      "exampleEnglish": "Primit ćete potvrdu putem e-pošte unutar sat vremena."
+    },
+    {
+      "lemma": "inconveniente",
+      "italian": "l'inconveniente",
+      "english": "nezgoda / problem",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Uljudan naziv za manji problem ili nesporazum.",
+      "exampleItalian": "Ci scusiamo sinceramente per questo piccolo inconveniente.",
+      "exampleEnglish": "Iskreno se ispričavamo zbog ove male nezgode."
+    },
+    {
+      "lemma": "modificare",
+      "italian": "modificare",
+      "english": "izmijeniti / promijeniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Korisno kod promjene datuma ili detalja rezervacije.",
+      "exampleItalian": "Vorrei modificare la data del mio arrivo.",
+      "exampleEnglish": "Htio bih izmijeniti datum svog dolaska."
+    }
+  ],
+  "dialogue": {
+    "setting": "Gost u luksuznom hotelu razgovara s recepcionerom o izmjeni svoje rezervacije i mogućim dodatnim uslugama.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Direttore",
+        "italian": "Buongiorno signore, ben arrivato al nostro Grand Hotel, come posso esserle utile oggi?",
+        "english": "Dobar dan gospodine, dobro došli u naš Grand Hotel, kako vam mogu pomoći danas?",
+        "note": "Standardna profesionalna dobrodošlica uz formalno obraćanje.",
+        "keyTokens": [
+          {
+            "surface": "ben arrivato",
+            "lemma": "ben arrivato",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "dobro došao",
+            "grammarNote": "Tradicionalni pozdrav gostu uz slaganje pridjeva s rodom."
+          },
+          {
+            "surface": "esserle utile",
+            "lemma": "essere utile",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "biti vam od koristi",
+            "grammarNote": "Kombinacija glagola essere i enklitičkog zamjeničkog oblika -le."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Buongiorno. Avrei una prenotazione a nome Rossi per il trattamento di mezza pensione.",
+        "english": "Dobar dan. Imao bih rezervaciju na ime Rossi za uslugu polupansiona.",
+        "note": "Uporaba kondizionala avrei za ublažavanje izjave.",
+        "keyTokens": [
+          {
+            "surface": "Avrei",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (1. l. jd. kondicionala)",
+            "contextualMeaning": "imao bih",
+            "grammarNote": "Kondizional prezenta glagola avere za uljudno uvođenje informacija."
+          },
+          {
+            "surface": "mezza pensione",
+            "lemma": "mezza pensione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "polupansion",
+            "grammarNote": "Standardna ugostiteljska kolokacija za smještaj s doručkom i večerom."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Certamente signor Rossi, verifico subito la disponibilità nel nostro sistema informatico.",
+        "english": "Svakako gospodine Rossi, odmah provjeravam raspoloživost u našem računalnom sustavu.",
+        "note": "Potvrda s naglaskom na brzu uslugu.",
+        "keyTokens": [
+          {
+            "surface": "disponibilità",
+            "lemma": "la disponibilità",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "raspoloživost",
+            "grammarNote": "Imenica koja označava slobodne kapacitete."
+          },
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Prilog za izražavanje trenutne radnje."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Purtroppo dovrei anche modificare la data della mia partenza a causa di un impegno improvviso.",
+        "english": "Nažalost, morao bih promijeniti i datum svog odlaska zbog nenadanog posla.",
+        "note": "Korištenje glagola dovrei za iskazivanje obveze ublaženo kondizionalom.",
+        "keyTokens": [
+          {
+            "surface": "dovrei",
+            "lemma": "dovere",
+            "partOfSpeech": "glagol (1. l. jd. kondicionala)",
+            "contextualMeaning": "morao bih",
+            "grammarNote": "Modalni glagol u kondizionalu za ublažavanje zahtjeva."
+          },
+          {
+            "surface": "modificare",
+            "lemma": "modificare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "izmijeniti",
+            "grammarNote": "Pravilni glagol prvog konjugacijskog razreda."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Non c'è nessun problema. Posso prolungare il suo soggiorno applicando la stessa tariffa conveniente.",
+        "english": "Nema nikakvog problema. Mogu produljiti vaš boravak primjenjujući istu povoljnu tarifu.",
+        "note": "Demonstracija fleksibilnosti korisničke službe.",
+        "keyTokens": [
+          {
+            "surface": "soggiorno",
+            "lemma": "il soggiorno",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "boravak",
+            "grammarNote": "Označava razdoblje provedeno u objektu."
+          },
+          {
+            "surface": "tariffa conveniente",
+            "lemma": "tariffa conveniente",
+            "partOfSpeech": "imenična fraza",
+            "contextualMeaning": "povoljna tarifa",
+            "grammarNote": "Kolokacija koja spaja imenicu i pridjev."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "Le sarei immensamente grato se potesse includere anche una colazione speciale in camera.",
+        "english": "Bio bih vam neizmjerno zahvalan kad biste mogli uključiti i poseban doručak u sobi.",
+        "note": "Napredna uporaba hipotetske rečenice sa zavisnim kondizionalom.",
+        "keyTokens": [
+          {
+            "surface": "sarei",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (1. l. jd. kondicionala)",
+            "contextualMeaning": "bio bih",
+            "grammarNote": "Osnova pomoćnog glagola essere u kondizionalu."
+          },
+          {
+            "surface": "potesse",
+            "lemma": "potere",
+            "partOfSpeech": "glagol (3. l. jd. konjunktiva imperfekta)",
+            "contextualMeaning": "biste mogli",
+            "grammarNote": "Oblik konjunktiva imperfekta u uvjetnoj rečenici."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Ci mancherebbe altro! Provvedo subito a inviarle la conferma aggiornata via e-mail.",
+        "english": "Nema na čemu / Naravno! Odmah ću vam poslati ažuriranu potvrdu putem e-pošte.",
+        "note": "Idiomatski izraz 'ci mancherebbe altro' izražava apsolutnu spremnost i susretljivost.",
+        "keyTokens": [
+          {
+            "surface": "Ci mancherebbe altro",
+            "lemma": "ci mancherebbe altro",
+            "partOfSpeech": "frazem",
+            "contextualMeaning": "Naravno / Podrazumijeva se",
+            "grammarNote": "Idiomatski uzvik za iskazivanje srdačne potvrde."
+          },
+          {
+            "surface": "conferma aggiornata",
+            "lemma": "conferma aggiornata",
+            "partOfSpeech": "imenična fraza",
+            "contextualMeaning": "ažurirana potvrda",
+            "grammarNote": "Kolokacija s participom u funkciji pridjeva."
+          }
+        ]
+      },
+      {
+        "speaker": "Cliente",
+        "italian": "La ringrazio molto per la sua gentilezza e per la professionalità del servizio clienti.",
+        "english": "Puno vam hvala na ljubaznosti i na profesionalnosti korisničke službe.",
+        "note": "Izražavanje iskrene zahvale na kraju razgovora.",
+        "keyTokens": [
+          {
+            "surface": "La ringrazio",
+            "lemma": "ringraziare",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "Zahvaljujem vam",
+            "grammarNote": "Formalni izraz zahvale s objektvom u 3. licu (Lei)."
+          },
+          {
+            "surface": "servizio clienti",
+            "lemma": "il servizio clienti",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "korisnička služba",
+            "grammarNote": "Ustaljeni naziv za odjel podrške klijentima."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Prima di partire, dobbiamo versare un ___ del trenta percento.",
+      "answer": "acconto",
+      "distractors": [
+        "reclamo",
+        "tariffa",
+        "soggiorno"
+      ],
+      "englishTranslation": "Prije polaska moramo uplatiti predujam od trideset posto.",
+      "grammarTag": "kolokacije_turizam",
+      "explanationEnglish": "Za potvrdu rezervacije u hotelu uplaćuje se predujam (l'acconto)."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Il cliente insoddisfatto ha deciso di presentare un ___ formale.",
+      "answer": "reclamo",
+      "distractors": [
+        "rimborso",
+        "soggiorno",
+        "conferma"
+      ],
+      "englishTranslation": "Nezadovoljni klijent odlučio je podnijeti službeni prigovor.",
+      "grammarTag": "poslovni_rjecnik",
+      "explanationEnglish": "Kada nismo zadovoljni uslugom, podnosimo prigovor (il reclamo)."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Vi auguriamo un piacevole ___ nel nostro albergo.",
+      "answer": "soggiorno",
+      "distractors": [
+        "disdetta",
+        "acconto",
+        "tariffa"
+      ],
+      "englishTranslation": "Želimo vam ugodan boravak u našem hotelu.",
+      "grammarTag": "ugostiteljski_izrazi",
+      "explanationEnglish": "Vrijeme provedeno u hotelu naziva se soggiorno."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Potvreste verificare la ___ di una camera matrimoniale?",
+      "answer": "disponibilità",
+      "distractors": [
+        "disdetta",
+        "esigenze",
+        "tariffa"
+      ],
+      "englishTranslation": "Možete li provjeriti raspoloživost bračne sobe?",
+      "grammarTag": "upiti_rezervacija",
+      "explanationEnglish": "Za slobodne sobe pitamo koristeći imenicu disponibilità."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Ho ricevuto la ___ ufficiale della prenotazione via e-mail.",
+      "answer": "conferma",
+      "distractors": [
+        "inconveniente",
+        "tariffa",
+        "acconto"
+      ],
+      "englishTranslation": "Primio sam službenu potvrdu rezervacije putem e-pošte.",
+      "grammarTag": "poslovna_komunikacija",
+      "explanationEnglish": "Dokument koji potvrđuje rezervaciju je la conferma."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "___ prenotare una camera singola per domani.",
+      "conjugatedAnswer": "Vorrei",
+      "distractors": [
+        "Voglio",
+        "Volei",
+        "Volevamo"
+      ],
+      "englishTranslation": "Htio bih rezervirati jednokrevetnu sobu za sutra.",
+      "explanationEnglish": "Prvo lice jednine kondizionala glagola volere jest vorrei."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "potere",
+      "tense": "condizionale presente",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ aiutarmi con i bagagli, per favore?",
+      "conjugatedAnswer": "Potresti",
+      "distractors": [
+        "Puoi",
+        "Potevi",
+        "Potrai"
+      ],
+      "englishTranslation": "Možeš li mi pomoći s prtljagom, molim te?",
+      "explanationEnglish": "Za uljudno obraćanje u drugom licu koristimo oblik potresti."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "dovere",
+      "tense": "condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "___ partire un po' prima per evitare il traffico.",
+      "conjugatedAnswer": "Dovremmo",
+      "distractors": [
+        "Dobbiamo",
+        "Dovevamo",
+        "Dovrevamo"
+      ],
+      "englishTranslation": "Trebali bismo krenuti malo ranije kako bismo izbjegli gužvu.",
+      "explanationEnglish": "Oblik za prvo lice množine glagola dovere u kondizionalu je dovremmo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "essere",
+      "tense": "condizionale presente",
+      "person": "Lei",
+      "contextSentenceWithBlank": "___ così gentile da ripetere l'indirizzo?",
+      "conjugatedAnswer": "Sarebbe",
+      "distractors": [
+        "È",
+        "Era",
+        "Sia"
+      ],
+      "englishTranslation": "Biste li bili tako ljubazni da ponovite adresu?",
+      "explanationEnglish": "Formalno treće lice (Lei) za glagol essere u kondizionalu glasi sarebbe."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Htio bih rezervirati stol za dvoje pokraj prozora.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vorrei prenotare un tavolo per due vicino alla finestra.",
+      "acceptableVariants": [
+        "Mi piacerebbe prenotare un tavolo per due vicino alla finestra."
+      ],
+      "keyGrammarPoint": "Uporaba kondizionala vorrei za uljudno naručivanje."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Možete li mi preporučiti neki dobar lokalni specijalitet?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Potrebbe consigliarmi una buona specialità locale?",
+      "acceptableVariants": [
+        "Saprebbe consigliarmi una specialità tipica?"
+      ],
+      "keyGrammarPoint": "Korištenje glagola potere u formalnom kondizionalu."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Morali bismo otkazati našu rezervaciju zbog iznenadne nezgode.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": " Dovremmo disdire la nostra prenotazione a causa di un inconveniente improvviso.",
+      "acceptableVariants": [
+        "Saremmo costretti a disdire la prenotazione per un imprevisto."
+      ],
+      "keyGrammarPoint": "Glagol dovere u kondizionalu za iskazivanje obveze."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Bi li vam smetalo da promijenimo datum našeg dolaska?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Le dispiacerebbe modificare la data del nostro arrivo?",
+      "acceptableVariants": [
+        "Leerebbe un problema cambiare la data di arrivo?"
+      ],
+      "keyGrammarPoint": "Izraz 'Le dispiacerebbe' za diplomatsko ublažavanje."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "prenotare",
+      "croatian": "rezervirati"
+    },
+    {
+      "italian": "il reclamo",
+      "croatian": "prigovor"
+    },
+    {
+      "italian": "la disponibilità",
+      "croatian": "raspoloživost"
+    },
+    {
+      "italian": "l'acconto",
+      "croatian": "predujam"
+    },
+    {
+      "italian": "il soggiorno",
+      "croatian": "boravak"
+    },
+    {
+      "italian": "la tariffa",
+      "croatian": "tarifa"
+    },
+    {
+      "italian": "il servizio clienti",
+      "croatian": "korisnička služba"
+    },
+    {
+      "italian": "la disdetta",
+      "croatian": "otkazivanje"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Zatražite od recepcionera račun na vrlo uljudan način.",
+      "targetItalian": "Potrebbe prepararmi il conto, per favore?",
+      "acceptableVariants": [
+        "Scusi, potrei avere il conto?"
+      ],
+      "whyExplanation": "Kondizional glagola potere (potrei) ublažava zahtjev u restoranu ili hotelu."
+    },
+    {
+      "cueCroatian": "Izrazite želju za promjenom sobe jer klima-uređaj ne radi.",
+      "targetItalian": "Vorrei cambiare stanza perché l'aria condizionata non funziona.",
+      "acceptableVariants": [
+        "Dovrei cambiare camera perché c'è un problema con l'aria condizionata."
+      ],
+      "whyExplanation": "Kombinacija vorrei i razloga problema zvuči pristojno, ali jasno."
+    }
+  ]
+}

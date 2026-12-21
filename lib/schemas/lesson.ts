@@ -12,7 +12,7 @@ export const LessonMetaSchema = z.object({
     .describe("Parent module identifier, e.g. 'A1.01' or 'A2.03'."),
   cefrLevel: z
     .enum(CEFR_LEVELS)
-    .describe("CEFR proficiency level ('A1', 'A2', 'B1', or 'B2')."),
+    .describe("CEFR proficiency level ('A1', 'A2', 'B1', 'B2', or 'C1')."),
   orderIndex: z
     .number()
     .int()
@@ -154,7 +154,7 @@ export const DialogueSchema = z.object({
   register: z.enum(REGISTER_VALUES),
   lines: z
     .array(DialogueLineSchema)
-    .describe("6 to 8 realistic back-and-forth dialogue lines."),
+    .describe("Realistic back-and-forth dialogue lines (6–8 for A1/A2, 8–12 for B1/B2, 10–14 for C1)."),
 });
 
 export const ClozeDrillSchema = z.object({
@@ -170,15 +170,15 @@ export const ClozeDrillSchema = z.object({
   distractors: z
     .array(z.string())
     .describe(
-      "Exactly 3 plausible but incorrect Italian distractors. Must NEVER contain the exact answer."
+      "3 WRONG Italian options ONLY — NEVER include the correct answer inside distractors."
     ),
   englishTranslation: z
     .string()
-    .describe("Full Croatian translation of the completed sentence (MUST be in Croatian)."),
+    .describe("Full Croatian translation of the completed sentence (Croatian ONLY — never English)."),
   grammarTag: z.string().describe("Targeted grammar tag for error tracking."),
   explanationEnglish: z
     .string()
-    .describe("1-sentence Croatian explanation of why the answer is correct."),
+    .describe("1-sentence Croatian (hrvatski) explanation ONLY — never English."),
   whyExplanation: z
     .string()
     .optional()
@@ -203,12 +203,12 @@ export const VerbDrillSchema = z.object({
   distractors: z
     .array(z.string())
     .describe(
-      "Exactly 3 plausible wrong conjugations of the same verb. Must NEVER contain conjugatedAnswer."
+      "3 WRONG Italian conjugations ONLY — NEVER include conjugatedAnswer inside distractors."
     ),
-  englishTranslation: z.string().describe("Croatian translation of the completed sentence (MUST be in Croatian)."),
+  englishTranslation: z.string().describe("Croatian translation of the completed sentence (Croatian ONLY — never English)."),
   explanationEnglish: z
     .string()
-    .describe("1-sentence morphological or auxiliary selection note in Croatian."),
+    .describe("1-sentence Croatian (hrvatski) explanation ONLY — never English."),
   whyExplanation: z
     .string()
     .optional()
@@ -276,7 +276,7 @@ export const LessonSchema = z.object({
   grammarNote: GrammarNoteSchema,
   vocabulary: z
     .array(VocabularyItemSchema)
-    .describe("6 to 8 core vocabulary items introduced in the lesson."),
+    .describe("Core vocabulary items introduced in the lesson (6–8 for A1, 10–14 for A2, 14–18 for B1, 18–22 for B2, 22–30 for C1)."),
   dialogue: DialogueSchema,
   clozeDrills: z
     .array(ClozeDrillSchema)

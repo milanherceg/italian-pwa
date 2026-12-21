@@ -1,0 +1,475 @@
+{
+  "meta": {
+    "lessonId": "A2.03.L3",
+    "moduleId": "A2.03",
+    "cefrLevel": "A2",
+    "orderIndex": 3,
+    "title": "Vježba: Prošle navike i kontrast s dovršenim radnjama",
+    "objective": "Usvojiti i učvrstiti upotrebu imperfetta za opisivanje prošlih stanja i uobičajenih radnji te ga razlikovati od passato prossima.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "imperfetto",
+      "habitual_past",
+      "past_descriptions"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Imperfetto vs. Passato Prossimo u praksi",
+    "conciseRule": "Imperfetto koristimo za opisivanje prošlih stanja, kulise, uobičajenih radnji ili onoga što je trajalo bez jasnog početka i kraja. Passato prossimo koristimo za jednokratne, dovršene radnje koje su prekinule tu pozadinu.",
+    "quickHook": "U čemu je fora? Imperfetto je poput proširenog filmskog kadra ili pozadine, dok je passato prossimo bljesak kamere koji bilježi jedan specifičan događaj.",
+    "patternFormula": "Pozadina (Imperfetto: -avo/-evo/-ivo) + Prekid (Passato prossimo: essere/avere + particip)",
+    "patternTable": [
+      {
+        "cue": "Uobičajena radnja u prošlosti",
+        "form": "imperfetto (-vo)",
+        "example": "Da bambino giocavo sempre fuori."
+      },
+      {
+        "cue": "Stalno stanje ili osjećaj",
+        "form": "imperfetto",
+        "example": "Ero molto felice e avevo tanti amici."
+      },
+      {
+        "cue": "Jednokratni događaj (prekid)",
+        "form": "passato prossimo",
+        "example": "Ieri ho comprato una bicicletta nuova."
+      },
+      {
+        "cue": "Istovremene radnje u prošlosti",
+        "form": "imperfetto + imperfetto",
+        "example": "Mentre io leggevo, lui cucinava."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje trajanja i navika",
+        "croatianLogic": "Hrvatski često koristi glagolski vid (nesvršeni glagoli) ili priloge poput 'često', 'uvijek' uz prošlo vrijeme.",
+        "italianLogic": "Talijanski za to isključivo koristi gramatičko vrijeme imperfetto bez obzira na priloge.",
+        "takeaway": "Kada opisuješ što se nekad redovito radilo, uvijek posegni za imperfettom."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje passato prossima za ponavljane radnje iz djetinjstva umjesto imperfetta.",
+      "Zaboravljanje nepravilnih oblika imperfetta kao što su ero, facevo, dicevo."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Quando avevo dieci anni, ho mangiato la pizza ogni domenica.",
+        "right": "Quando avevo dieci anni, mangiavo la pizza ogni domenica.",
+        "explanation": "Za ponavljane radnje u prošlosti obavezno koristimo imperfetto (mangiavo), a ne passato prossimo."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Mentre guardavo la televisione, è suonato il telefono.",
+        "english": "Dok sam gledao televiziju, zazvonio je telefon.",
+        "highlight": "guardavo"
+      },
+      {
+        "italian": "Abitavamo in una piccola casa vicino al mare.",
+        "english": "Živjeli smo u maloj kući blizu mora.",
+        "highlight": "Abitavamo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "abitudine",
+      "italian": "l'abitudine",
+      "english": "navika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u mnoštvu za opisivanje svakodnevnih rituala.",
+      "exampleItalian": "Ho cambiato molte abitudini negli ultimi anni.",
+      "exampleEnglish": "Promijenio sam mnoge navike posljednjih godina."
+    },
+    {
+      "lemma": "ricordo",
+      "italian": "il ricordo",
+      "english": "sjećanje, uspomena",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi u množini (i ricordi).",
+      "exampleItalian": "Ho bellissimi ricordi della mia infanzia.",
+      "exampleEnglish": "Imam prekrasne uspomene iz svog djetinjstva."
+    },
+    {
+      "lemma": "infanzia",
+      "italian": "l'infanzia",
+      "english": "djetinjstvo",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Odnosi se na rano životno razdoblje.",
+      "exampleItalian": "La mia infanzia è stata molto serena.",
+      "exampleEnglish": "Moje djetinjstvo je bilo vrlo spokojno."
+    },
+    {
+      "lemma": "mentre",
+      "italian": "mentre",
+      "english": "dok",
+      "partOfSpeech": "veznik",
+      "usageNote": "Spaja dvije radnje koje se odvijaju istovremeno u prošlosti.",
+      "exampleItalian": "Mentre io studiavo, mia sorella ascoltava la musica.",
+      "exampleEnglish": "Dok sam ja učio, moja sestra je slušala glazbu."
+    },
+    {
+      "lemma": "spesso",
+      "italian": "spesso",
+      "english": "često",
+      "partOfSpeech": "prilog",
+      "usageNote": "Pokazatelj ponavljane radnje koji često aktivira imperfetto.",
+      "exampleItalian": "Da piccolo andavo spesso al parco.",
+      "exampleEnglish": "Kao mali često sam išao u park."
+    },
+    {
+      "lemma": "durante",
+      "italian": "durante",
+      "english": "tijekom",
+      "partOfSpeech": "prijedlog",
+      "usageNote": "Koristi se za označavanje vremenskog razdoblja.",
+      "exampleItalian": "Durante l'estate facevamo sempre il bagno.",
+      "exampleEnglish": "Tijekom ljeta uvijek smo se kupali."
+    },
+    {
+      "lemma": "nostalgia",
+      "italian": "la nostalgia",
+      "english": "nostalgija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izražava žaljenje za prošlim vremenima.",
+      "exampleItalian": "Provo sempre nostalgia quando penso a quel periodo.",
+      "exampleEnglish": "Uvijek osjećam nostalgiju kad pomislim na to razdoblje."
+    },
+    {
+      "lemma": "giocattolo",
+      "italian": "il giocattolo",
+      "english": "igračka",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Tipična leksička jedinica za teme djetinjstva.",
+      "exampleItalian": "Questo era il mio giocattolo preferito.",
+      "exampleEnglish": "Ovo je bila moja omiljena igračka."
+    },
+    {
+      "lemma": "continuare",
+      "italian": "continuare",
+      "english": "nastaviti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često zahtijeva prijedlog 'a' ispred infinitiva.",
+      "exampleItalian": "Ho continuato a leggere nonostante il rumore.",
+      "exampleEnglish": "Nastavio sam čitati unatoč buci."
+    },
+    {
+      "lemma": "improvvisamente",
+      "italian": "improvvisamente",
+      "english": "iznenada",
+      "partOfSpeech": "prilog",
+      "usageNote": "Signalan prilog koji obično uvodi passato prossimo.",
+      "exampleItalian": "Improvvisamente è iniziato a piovere.",
+      "exampleEnglish": "Iznenada je počela padati kiša."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana prisjećaju se svojih školskih dana i navika iz djetinjstva dok šeću starim kvartom.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marko",
+        "italian": "Guarda quella scuola! Quando ero piccolo, frequentavo questo istituto.",
+        "english": "Pogledaj onu školu! Kad sam bio mali, pohađao sam ovu ustanovu.",
+        "note": "Upotreba imperfetta (ero, frequentavo) za trajna stanja i navike.",
+        "keyTokens": [
+          {
+            "surface": "ero",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (1. l. jd. imperfetta)",
+            "contextualMeaning": "bio sam",
+            "grammarNote": "Nepravilan oblik glagola essere u imperfettu za prvo lice jednine."
+          },
+          {
+            "surface": "frequentavo",
+            "lemma": "frequentare",
+            "partOfSpeech": "glagol (1. l. jd. imperfetta)",
+            "contextualMeaning": "pohađao sam",
+            "grammarNote": "Pravilan oblik prvog konjugacijskog razreda na -avo."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Davvero? E cosa facevi di solito dopo le lezioni?",
+        "english": "Stvarno? A što si obično radio nakon nastave?",
+        "note": "Izraz 'di solito' naglašava uobičajenu radnju.",
+        "keyTokens": [
+          {
+            "surface": "facevi",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (2. l. jd. imperfetta)",
+            "contextualMeaning": "radio si",
+            "grammarNote": "Skraćeni nepravilni oblik glagola fare potječe od latinskog facere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Spesso giocavo a calcio nel cortile con gli amici.",
+        "english": "Često sam igrao nogomet u dvorištu s prijateljima.",
+        "note": "Igranje nogometa bila je redovita navika.",
+        "keyTokens": [
+          {
+            "surface": "giocavo",
+            "lemma": "giocare",
+            "partOfSpeech": "glagol (1. l. jd. imperfetta)",
+            "contextualMeaning": "igrao sam",
+            "grammarNote": "Zadržava slovo h u pisanju zbog glasovne promjene."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Io invece leggevo tantissimi libri nella mia cameretta.",
+        "english": "Ja sam pak čitala jako puno knjiga u svojoj sobici.",
+        "note": "Suprostavljanje dviju prošlih navika.",
+        "keyTokens": [
+          {
+            "surface": "leggevo",
+            "lemma": "leggere",
+            "partOfSpeech": "glagol (1. l. jd. imperfetta)",
+            "contextualMeaning": "čitala sam",
+            "grammarNote": "Treća konjugacija na -evo."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Un giorno, mentre pioveva forte, abbiamo deciso di saltare la recita.",
+        "english": "Jednog dana, dok je jako padala kiša, odlučili smo preskočiti priredbu.",
+        "note": "Odličan primjer kombinacije imperfetta (pozadina) i passato prossima (prekid).",
+        "keyTokens": [
+          {
+            "surface": "pioveva",
+            "lemma": "piovere",
+            "partOfSpeech": "glagol (3. l. jd. imperfetta)",
+            "contextualMeaning": "padala je kiša",
+            "grammarNote": "Opis vremenskih prilika u prošlosti traži imperfetto."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Ah, mi ricordo! Ci siamo bagnati tutti prima di arrivare a casa.",
+        "english": "Ah, sjećam se! Svi smo se smočili prije nego što smo stigli kući.",
+        "note": "Refleksivni glagol u passato prossimu.",
+        "keyTokens": [
+          {
+            "surface": "siamo bagnati",
+            "lemma": "bagnarsi",
+            "partOfSpeech": "glagol (1. l. mn. passato prossimo)",
+            "contextualMeaning": "smočili smo se",
+            "grammarNote": "Povratni glagoli u passato prossimu uvijek koriste pomoćni glagol essere."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Quando ero piccolo, ___ sempre con le macchinine.",
+      "answer": "giocavo",
+      "distractors": [
+        "ho giocato",
+        "gioco",
+        "giocherò"
+      ],
+      "englishTranslation": "Kad sam bio mali, uvijek sam se igrao s autićima.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Za ponavljane radnje u prošlosti koristimo imperfetto.",
+      "whyExplanation": "Prilog 'sempre' i kontekst djetinjstva zahtijevaju imperfetto (giocavo)."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Mentre io cucinavo, lui ___ la TV.",
+      "answer": "guardava",
+      "distractors": [
+        "ha guardato",
+        "guarda",
+        "guarderà"
+      ],
+      "englishTranslation": "Dok sam ja kuhao, on je gledao televiziju.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Dvije istovremene radnje u prošlosti izriču se imperfettom.",
+      "whyExplanation": "Veznik 'mentre' povezuje dvije paralelne radnje u tijeku, stoga oba glagola idu u imperfetto."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Ieri sera, improvvisamente, la luce ___.",
+      "answer": "è spenta",
+      "distractors": [
+        "spegneva",
+        "spegne",
+        "spegnerà"
+      ],
+      "englishTranslation": "Sinoć se iznenada ugasila svjetlost.",
+      "grammarTag": "passato_prossimo",
+      "explanationEnglish": "Jednokratni iznenadni događaj traži passato prossimo.",
+      "whyExplanation": "Prilog 'improvvisamente' i isprekidana radnja zahtijevaju perfekt."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Da studentessa, abito ___ a Roma.",
+      "answer": "vivevo",
+      "distractors": [
+        "ho vissuto",
+        "vivo",
+        "vivrò"
+      ],
+      "englishTranslation": "Kao studentica, živjela sam u Rim.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Dugotrajno prošlo stanje izražava se imperfettom.",
+      "whyExplanation": "Razdoblje studiranja bilo je trajno stanje u prošlosti."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "imperfetto",
+      "person": "io",
+      "contextSentenceWithBlank": "Da bambino, io ___ molto timido.",
+      "conjugatedAnswer": "ero",
+      "distractors": [
+        "fui",
+        "ero stato",
+        "sono"
+      ],
+      "englishTranslation": "Kao dijete, bio sam jako sramežljiv.",
+      "explanationEnglish": "Nepravilan oblik glagola essere za prvo lice jednine u imperfettu je 'ero'.",
+      "whyExplanation": "Opis osobnog stanja u djetinjstvu traži imperfetto glagola essere."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "fare",
+      "tense": "imperfetto",
+      "person": "tu",
+      "contextSentenceWithBlank": "Cosa ___ tu ogni estate al mare?",
+      "conjugatedAnswer": "facevi",
+      "distractors": [
+        "fai",
+        "hai fatto",
+        "faceva"
+      ],
+      "englishTranslation": "Što si ti radio svakog ljeta na moru?",
+      "explanationEnglish": "Nepravilan glagol fare u drugom licu jednine imperfetta glasi 'facevi'.",
+      "whyExplanation": "Osniva se na starom obliku face-/fac-. "
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "avere",
+      "tense": "imperfetto",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una grande casa in campagna.",
+      "conjugatedAnswer": "avevamo",
+      "distractors": [
+        "abbiamo",
+        "avevate",
+        "avremo"
+      ],
+      "englishTranslation": "Imali smo veliku kuću na selu.",
+      "explanationEnglish": "Pravilna osnova glagola avere u imperfettu za prvo lice množine je 'avevamo'.",
+      "whyExplanation": "Posjedovanje u prošlosti izražava se imperfettom."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "dire",
+      "tense": "imperfetto",
+      "person": "loro",
+      "contextSentenceWithBlank": "I nonni ___ sempre la stessa storia.",
+      "conjugatedAnswer": "dicevano",
+      "distractors": [
+        "hanno detto",
+        "dicono",
+        "diceva"
+      ],
+      "englishTranslation": "Djed i baka su uvijek pričali istu priču.",
+      "explanationEnglish": "Glagol dire u trećem licu množine imperfetta glasi 'dicevano'.",
+      "whyExplanation": "Ponavljana radnja u prošlosti s trećim licem množine traži nastavak -vano."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Kada sam bio mali, živio sam u Milanu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quando ero piccolo, vivevo a Milano.",
+      "acceptableVariants": [
+        "Da piccolo, vivevo a Milano."
+      ],
+      "keyGrammarPoint": "Kombinacija imperfetta za stanje (ero, vivevo)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Dok sam ja kuhao večeru, zazvonio je telefon.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mentre cucinavo la cena, è suonato il telefono.",
+      "acceptableVariants": [
+        "Mentre preparavo la cena, ha squillato il telefono."
+      ],
+      "keyGrammarPoint": "Imperfetto (pozadina) i passato prossimo (prekid)."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Što si radio svake subote uvečer?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Cosa facevi ogni sabato sera?",
+      "acceptableVariants": [
+        "Che cosa facevi il sabato sera?"
+      ],
+      "keyGrammarPoint": "Ponavljana radnja u prošlosti uz imperfetto glagola fare."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "l'abitudine",
+      "croatian": "navika"
+    },
+    {
+      "italian": "il ricordo",
+      "croatian": "sjećanje"
+    },
+    {
+      "italian": "l'infanzia",
+      "croatian": "djetinjstvo"
+    },
+    {
+      "italian": "mentre",
+      "croatian": "dok"
+    },
+    {
+      "italian": "spesso",
+      "croatian": "često"
+    },
+    {
+      "italian": "la nostalgia",
+      "croatian": "nostalgija"
+    },
+    {
+      "italian": "improvvisamente",
+      "croatian": "iznenada"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opiši svoju omiljenu igračku iz djetinjstva i kako si se njome igrao.",
+      "targetItalian": "Il mio giocattolo preferito era un piccolo trenino rosso.",
+      "acceptableVariants": [
+        "Da bambino giocavo sempre con la mia macchinina preferita."
+      ],
+      "whyExplanation": "Koristi imperfetto za opisivanje starog stanja i predmeta."
+    },
+    {
+      "cueCroatian": "Ispričaj što se dogodilo dok si jučer šetao parkom.",
+      "targetItalian": "Mentre camminavo nel parco, ho incontrato un vecchio amico.",
+      "acceptableVariants": [
+        "Camminavo nel parco quando ho visto un amico."
+      ],
+      "whyExplanation": "Kombinacija dugotrajne šetnje (imperfetto) i iznenadnog susreta (passato prossimo)."
+    }
+  ]
+}

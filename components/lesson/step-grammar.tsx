@@ -10,6 +10,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import type { Lesson } from "@/lib/schemas/lesson";
+import { getGrammarExampleHr } from "@/lib/lesson/croatian-fields";
 
 interface StepGrammarProps {
   grammarNote: Lesson["grammarNote"];
@@ -97,7 +98,7 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
                   {ex.italian}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                  {ex.english}
+                  {getGrammarExampleHr(ex)}
                 </p>
                 {ex.highlight && (
                   <span

@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "lessonId": "A2.09.L2",
+    "moduleId": "A2.09",
+    "cefrLevel": "A2",
+    "orderIndex": 2,
+    "title": "Rječnik: Poslovni ciljevi, putovanja i vremenske prilike",
+    "objective": "Usvojiti naprednije leksičke kolokacije i izraze za planiranje budućnosti, profesionalne ciljeve i opisivanje vremenskih prilika uz pomoć futuro semplice.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "futuro_semplice",
+      "irregular_future_stems",
+      "future_probability"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kolokacije i izrazi za izražavanje budućnosti",
+    "conciseRule": "U talijanskom jeziku planovi za budućnost i profesionalni ciljevi zahtijevaju specifične kolokacije poput fare carriera ili viaggiare per lavoro. Kada kombiniramo glagole u futuro semplice s vremenskim prilozima kao što su tra un anno ili il mese prossimo, gradimo prirodan odrasli registar u poslovnoj i privatnoj komunikaciji.",
+    "quickHook": "U čemu je fora? Talijanski ne trpi doslovne prijevode s hrvatskog; karijera se ne stvara nego se pravi (fare carriera), a putuje se radi posla (per lavoro), a ne s poslom.",
+    "patternFormula": "Vremenski prilog (fra / tra + razdoblje) + subjekatska zamjenica + nepravilna ili pravilna osnova futuro semplice + dopuna/kolokacija",
+    "patternTable": [
+      {
+        "cue": "Karijerni ciljevi",
+        "form": "fare carriera",
+        "example": "L'anno prossimo farò carriera."
+      },
+      {
+        "cue": "Putovanja i kretanje",
+        "form": "partire per un viaggio d'affari",
+        "example": "La settimana prossima partirò."
+      },
+      {
+        "cue": "Vremenska prognoza",
+        "form": "ci sarà il sole / pioverà",
+        "example": "Domani ci sarà il sole."
+      },
+      {
+        "cue": "Vremenski izraz",
+        "form": "tra / fra due mesi",
+        "example": "Fra due mesi firmerò il contratto."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje budućnosti",
+        "croatianLogic": "Hrvatski koristi perfekt ili prezent s prilozima za opis budućih namjera.",
+        "italianLogic": "Talijanski striktno koristi futuro semplice za radnje koje tek dolaze, osobito u formalnim i poluformalnim kontekstima.",
+        "takeaway": "Kada govorite o planovima iduće godine, obavezno koristite futuro semplice."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje izraza fare carriera s doslovnim glagolom graditi karijeru.",
+      "Pogrešno korištenje prijedloga per umjesto u kod izraza vezanih uz putovanja."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Costruirò una carriera nel mio ufficio.",
+        "right": "Farò carriera nella mia azienda.",
+        "explanation": "Talijani za napredovanje u poslu uvijek koriste fiksnu kolokaciju fare carriera, a ne glagol costruire."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "L'anno prossimo farò un viaggio d'affari a Roma.",
+        "english": "Iduće godine ići ću na poslovno putovanje u Rim.",
+        "highlight": "fare un viaggio d'affari"
+      },
+      {
+        "italian": "Fra due mesi firmerò il nuovo contratto di lavoro.",
+        "english": "Za dva mjeseca potpisat ću novi ugovor o radu.",
+        "highlight": "firmare il contratto"
+      },
+      {
+        "italian": "Domani il tempo sarà incerto e pioverà.",
+        "english": "Sutra će vrijeme biti nestabilno i padat će kiša.",
+        "highlight": "il tempo sarà incerto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "fare carriera",
+      "italian": "fare carriera",
+      "english": "graditi karijeru / napredovati u poslu",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Koristi se u profesionalnom okruženju; glagol fare je nepravilan u futuru (farò).",
+      "exampleItalian": "Spero che farò carriera in questa grande azienda.",
+      "exampleEnglish": "Nadam se da ću graditi karijeru u ovoj velikoj tvrtki."
+    },
+    {
+      "lemma": "il viaggio d'affari",
+      "italian": "il viaggio d'affari",
+      "english": "poslovno putovanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi s glagolima andare ili partire.",
+      "exampleItalian": "Il mese prossimo partirò per un viaggio d'affari a Milano.",
+      "exampleEnglish": "Idući mjesec otputovat ću na poslovno putovanje u Milano."
+    },
+    {
+      "lemma": "firmare il contratto",
+      "italian": "firmare il contratto",
+      "english": "potpisati ugovor",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Osnovna kolokacija pri zapošljavanju ili sklapanju poslova.",
+      "exampleItalian": "Domani firmerò il contratto definitivo.",
+      "exampleEnglish": "Sutra ću potpisati konačni ugovor."
+    },
+    {
+      "lemma": "il tempo incerto",
+      "italian": "il tempo incerto",
+      "english": "nestabilno vrijeme",
+      "partOfSpeech": "imenica m. r. + pridjev",
+      "usageNote": "Koristi se u meteorološkim izvještajima i razgovorima o vremenu.",
+      "exampleItalian": "Sabato il tempo sarà incerto, portate l'ombrello.",
+      "exampleEnglish": "U subotu će vrijeme biti nestabilno, ponesite kišobran."
+    },
+    {
+      "lemma": "la previsione del tempo",
+      "italian": "la previsione del tempo",
+      "english": "vremenska prognoza",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Uobičajeno se koristi u množini (le previsioni del tempo).",
+      "exampleItalian": "Le previsioni del tempo dicono che ci sarà il sole.",
+      "exampleEnglish": "Vremenska prognoza kaže da će biti sunčano."
+    },
+    {
+      "lemma": "il traguardo",
+      "italian": "il traguardo",
+      "english": "cilj / prekretnica",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava postignuće ili važnu životnu i poslovnu točku.",
+      "exampleItalian": "Questo è un grande traguardo per la mia carriera.",
+      "exampleEnglish": "Ovo je velika prekretnica za moju karijeru."
+    },
+    {
+      "lemma": "la scadenza",
+      "italian": "la scadenza",
+      "english": "rok / dospijeće",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključna riječ u poslovnom svijetu za rokove izvršenja zadataka.",
+      "exampleItalian": "La scadenza del progetto sarà venerdì prossimo.",
+      "exampleEnglish": "Rok projekta bit će idući petak."
+    },
+    {
+      "lemma": "raggiungere",
+      "italian": "raggiungere",
+      "english": "dostići / postići",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilni treći konjugacijski razred s proširenom osnovom u futuru (raggiungerò).",
+      "exampleItalian": "Entro fine anno raggiungerò tutti i miei obiettivi.",
+      "exampleEnglish": "Do kraja godine dostići ću sve svoje ciljeve."
+    },
+    {
+      "lemma": "rimandare",
+      "italian": "rimandare",
+      "english": "odgoditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u kontekstu poslovnih sastanaka i obveza.",
+      "exampleItalian": "Se pioverà, rimandaremo la riunione all'aperto.",
+      "exampleEnglish": "Ako bude padala kiša, odgodit ćemo sastanak na otvorenom."
+    },
+    {
+      "lemma": "l'obiettivo",
+      "italian": "l'obiettivo",
+      "english": "cilj",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Sinonim za svrhu ili poslovnu metu.",
+      "exampleItalian": "Il nostro obiettivo principale è aumentare le vendite.",
+      "exampleEnglish": "Naš glavni cilj je povećati prodaju."
+    },
+    {
+      "lemma": "la pioggia battente",
+      "italian": "la pioggia battente",
+      "english": "obilna kiša / pljusak",
+      "partOfSpeech": "imenica ž. r. + pridjev",
+      "usageNote": "Opisuje jaku kišu koja ne prestaje.",
+      "exampleItalian": "Nel pomeriggio ci sarà una pioggia battente.",
+      "exampleEnglish": "U poslijepodne bit će obilna kiša."
+    },
+    {
+      "lemma": "il clima",
+      "italian": "il clima",
+      "english": "klima / ozračje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Iako završava na -a, muškog je roda (un ottimo clima).",
+      "exampleItalian": "Il clima aziendale sarà molto positivo quest'anno.",
+      "exampleEnglish": "Poslovna klima bit će vrlo pozitivna ove godine."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marta i Luka razgovaraju u uredu o nadolazećim poslovnim planovima i vremenskoj prognozi za vikend.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marta",
+        "italian": "Ciao Luca, hai visto le previsioni del tempo per il fine settimana?",
+        "english": "Bok Luka, jesi li vidio vremensku prognozu za vikend?",
+        "note": "Uvodno pitanje o vremenu.",
+        "keyTokens": [
+          {
+            "surface": "previsioni del tempo",
+            "lemma": "la previsione del tempo",
+            "partOfSpeech": "imenica ž. r. mn.",
+            "contextualMeaning": "vremenska prognoza",
+            "grammarNote": "Koristi se u množini uz glagol vedere."
+          }
+        ]
+      },
+      {
+        "speaker": "Luka",
+        "italian": "Sì, purtroppo domani ci sarà il tempo incerto e forse pioverà.",
+        "english": "Da, nažalost sutra će biti nestabilno vrijeme i možda će padati kiša.",
+        "note": "Izražavanje buduće nesigurnosti.",
+        "keyTokens": [
+          {
+            "surface": "tempo incerto",
+            "lemma": "il tempo incerto",
+            "partOfSpeech": "imenica m. r. + pridjev",
+            "contextualMeaning": "nestabilno vrijeme",
+            "grammarNote": "Opisuje promjenjive vremenske prilike."
+          },
+          {
+            "surface": "pioverà",
+            "lemma": "piovere",
+            "partOfSpeech": "glagol (3. l. jd. futuro)",
+            "contextualMeaning": "past će kiša",
+            "grammarNote": "Nepravilni bezlični glagol u futuru."
+          }
+        ]
+      },
+      {
+        "speaker": "Marta",
+        "italian": "Peccato! Allora rimanderemo il viaggio d'affari a Firenze.",
+        "english": "Šteta! Onda ćemo odgoditi poslovno putovanje u Firentzu.",
+        "note": "Reakcija na promjenu plana.",
+        "keyTokens": [
+          {
+            "surface": "rimanderemo",
+            "lemma": "rimandare",
+            "partOfSpeech": "glagol (1. l. mn. futuro)",
+            "contextualMeaning": "odgodit ćemo",
+            "grammarNote": "Pravilni oblik futura za prvo lice množine."
+          },
+          {
+            "surface": "viaggio d'affari",
+            "lemma": "il viaggio d'affari",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "poslovno putovanje",
+            "grammarNote": "Standardna poslovna kolokacija."
+          }
+        ]
+      },
+      {
+        "speaker": "Luka",
+        "italian": "Esatto, ma non preoccuparti, la scadenza del progetto è fra due settimane.",
+        "english": "Tako je, ali ne brini, rok projekta je za dva tjedna.",
+        "note": "Smirivanje situacije s obzirom na rokove.",
+        "keyTokens": [
+          {
+            "surface": "scadenza",
+            "lemma": "la scadenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "rok",
+            "grammarNote": "Označava krajnji rok izvršenja."
+          }
+        ]
+      },
+      {
+        "speaker": "Marta",
+        "italian": "Perfetto. Io intanto firmerò il contratto con il nuovo cliente.",
+        "english": "Savršeno. Ja ću dotle potpisati ugovor s novim klijentom.",
+        "note": "Planiranje vlastitih zadataka.",
+        "keyTokens": [
+          {
+            "surface": "firmerò",
+            "lemma": "firmare",
+            "partOfSpeech": "glagol (1. l. jd. futuro)",
+            "contextualMeaning": "potpisat ću",
+            "grammarNote": "Futur jednostavni od glagola firmare."
+          }
+        ]
+      },
+      {
+        "speaker": "Luka",
+        "italian": "Questo sarà un grande traguardo per fare carriera.",
+        "english": "To će biti velika prekretnica za gradnju karijere.",
+        "note": "Ohrabrenje kolege.",
+        "keyTokens": [
+          {
+            "surface": "traguardo",
+            "lemma": "il traguardo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "prekretnica / cilj",
+            "grammarNote": "Metafora iz sporta koja označava ciljnu ravninu."
+          },
+          {
+            "surface": "fare carriera",
+            "lemma": "fare carriera",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "napredovati u karijeri",
+            "grammarNote": "Fiksna kolokacija."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "L'anno prossimo io ___ un importante viaggio d'affari a Berlino.",
+      "answer": "farò",
+      "distractors": [
+        "farai",
+        "faremo",
+        "faranno"
+      ],
+      "englishTranslation": "Iduće godine imat ću važno poslovno putovanje u Berlin.",
+      "grammarTag": "futuro_semplice",
+      "explanationEnglish": "Uz zamjenicu io glagol fare u futuru glasi farò.",
+      "whyExplanation": "Glagol fare ima nepravilnu osnovu u futuru (far-) na koju se dodaje nastavak -ò za prvo lice jednine."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Domani il tempo sarà incerto e forse ___ una pioggia battente.",
+      "answer": "ci sarà",
+      "distractors": [
+        "ci saranno",
+        "c'è",
+        "c'era"
+      ],
+      "englishTranslation": "Sutra će vrijeme biti nestabilno i možda će biti obilne kiše.",
+      "grammarTag": "future_probability",
+      "explanationEnglish": "Za izražavanje postojanja u futuru koristimo ci sarà.",
+      "whyExplanation": "Nepravilni glagol essere u bezličnoj konstrukciji c'è u futuru glasi ci sarà za jedninu."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Fra due mesi noi ___ il contratto definitivo con la nuova azienda.",
+      "answer": "firmeremo",
+      "distractors": [
+        "firmerete",
+        "firmeranno",
+        "firmerai"
+      ],
+      "englishTranslation": "Za dva mjeseca potpisat ćemo konačni ugovor s novom tvrtkom.",
+      "grammarTag": "futuro_semplice",
+      "explanationEnglish": "Za prvo lice množine (noi) nastavak u futuru za prvu konjugaciju je -emo.",
+      "whyExplanation": "Osnove na -are zadržavaju samoglasnik e u futuru (firmare -> firmeremo)."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Il nostro obiettivo principale è ___ una brillante carriera.",
+      "answer": "fare",
+      "distractors": [
+        "avere",
+        "essere",
+        "andare"
+      ],
+      "englishTranslation": "Naš glavni cilj je ostvariti sjajnu karijeru.",
+      "grammarTag": "irregular_future_stems",
+      "explanationEnglish": "Uz imenicu carriera uvijek ide glagol fare.",
+      "whyExplanation": "Fiksna kolokacija za napredovanje glasi fare carriera."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "fare",
+      "tense": "futuro semplice",
+      "person": "io",
+      "contextSentenceWithBlank": "La settimana prossima ___ un viaggio d'affari.",
+      "conjugatedAnswer": "farò",
+      "distractors": [
+        "faccio",
+        "facevo",
+        "feci"
+      ],
+      "englishTranslation": "Idući tjedan ići ću na poslovno putovanje.",
+      "explanationEnglish": "Nepravilan futur glagola fare za prvo lice jednine je farò.",
+      "whyExplanation": "Skraćena osnova far- uz nastavak -ò daje ispravan oblik farò."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "essere",
+      "tense": "futuro semplice",
+      "person": "tu",
+      "contextSentenceWithBlank": "Domani tu ___ molto occupato con le scadenze.",
+      "conjugatedAnswer": "sarai",
+      "distractors": [
+        "sei",
+        "eri",
+        "saresti"
+      ],
+      "englishTranslation": "Sutra ćeš ti biti vrlo zauzet s rokovima.",
+      "explanationEnglish": "Nepravilna osnova glagola essere u futuru za drugo lice je sar-.",
+      "whyExplanation": "Nastavak za drugo lice jednine u futuru je -ai, pa dobivamo oblik sarai."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "raggiungere",
+      "tense": "futuro semplice",
+      "person": "noi",
+      "contextSentenceWithBlank": "Entro l'anno prossimo noi ___ grandi traguardi.",
+      "conjugatedAnswer": "raggiungeremo",
+      "distractors": [
+        "raggiungiamo",
+        "raggiungerete",
+        "raggiungevamo"
+      ],
+      "englishTranslation": "Do iduće godine dostići ćemo velike ciljeve.",
+      "explanationEnglish": "Pravilni glagol treće konjugacije u prvoj osobi množine ima nastavak -eremo.",
+      "whyExplanation": "Zadržava se infinitivna osnova uz odgovarajući nastavak za buduće vrijeme."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "rimandare",
+      "tense": "futuro semplice",
+      "person": "voi",
+      "contextSentenceWithBlank": "Quando ___ voi questa riunione importante?",
+      "conjugatedAnswer": "rimandarete",
+      "distractors": [
+        "rimandate",
+        "rimanderete",
+        "rimandavate"
+      ],
+      "englishTranslation": "Kada ćete vi odgoditi ovaj važan sastanak?",
+      "explanationEnglish": "Za drugo lice množine (voi) prve konjugacije nastavak je -erete.",
+      "whyExplanation": "Glagol rimandare prelazi u rimanderete u futuru za zamjenicu voi."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Iduće godine gradit ću karijeru u Rimu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "L'anno prossimo farò carriera a Roma.",
+      "acceptableVariants": [
+        "Nel prossimo anno farò carriera a Roma."
+      ],
+      "keyGrammarPoint": "Uporaba izraza fare carriera u kombinaciji s futuro semplice (farò)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Za dva mjeseca potpisat ćemo novi ugovor.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Fra due mesi firmeremo il nuovo contratto.",
+      "acceptableVariants": [
+        "Tra due mesi firmeremo il nuovo contratto."
+      ],
+      "keyGrammarPoint": "Izrazi fra/tra + vremenski period te pravilan oblik futura (firmeremo)."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Sutra će vrijeme biti nestabilno i padat će kiša.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Domani il tempo sarà incerto e pioverà.",
+      "acceptableVariants": [
+        "Domani ci sarà il tempo incerto e pioverà."
+      ],
+      "keyGrammarPoint": "Buduće vrijeme za vremenske prilike (sarà, pioverà)."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "fare carriera",
+      "croatian": "graditi karijeru"
+    },
+    {
+      "italian": "il viaggio d'affari",
+      "croatian": "poslovno putovanje"
+    },
+    {
+      "italian": "firmare il contratto",
+      "croatian": "potpisati ugovor"
+    },
+    {
+      "italian": "il tempo incerto",
+      "croatian": "nestabilno vrijeme"
+    },
+    {
+      "italian": "la scadenza",
+      "croatian": "rok"
+    },
+    {
+      "italian": "il traguardo",
+      "croatian": "prekretnica / cilj"
+    },
+    {
+      "italian": "raggiungere",
+      "croatian": "dostići"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite da ćete idući tjedan imati poslovno putovanje.",
+      "targetItalian": "La settimana prossima farò un viaggio d'affari.",
+      "acceptableVariants": [
+        "La prossima settimana partirò per un viaggio d'affari."
+      ],
+      "whyExplanation": "Kombinacija vremenskog priloga i nepravilnog futura glagola fare."
+    },
+    {
+      "cueCroatian": "Izjavite da će sutra vrijeme biti nestabilno i da ćete odgoditi sastanak.",
+      "targetItalian": "Domani il tempo sarà incerto e rimanderemo la riunione.",
+      "acceptableVariants": [
+        "Domani ci sarà tempo incerto e rimanderemo l'incontro."
+      ],
+      "whyExplanation": "Spajanje izraza za vremensku prognozu i odgodu obveza u futuru."
+    }
+  ]
+}

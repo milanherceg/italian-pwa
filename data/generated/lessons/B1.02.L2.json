@@ -1,0 +1,632 @@
+{
+  "meta": {
+    "lessonId": "B1.02.L2",
+    "moduleId": "B1.02",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Žaljenja i propuštene prilike u svakodnevnom životu",
+    "objective": "Usvajanje naprednog rječnika i kolokacija za izražavanje žaljenja, neostvarenih planova i naknadne pameti u talijanskom jeziku.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "condizionale_passato",
+      "future_in_the_past",
+      "regrets"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kolokacije za žaljenje i prošle namjere",
+    "conciseRule": "U talijanskom jeziku izražavanje žaljenja često zahtijeva specifične izraze i kolokacije koje se razlikuju od doslovnog prijevoda. Kada govorimo o neostvarenim prilikama, koristimo glagole u prošlom kondicionalu ili izraze poput 'peccato' i 'avrei dovuto'. Važno je obratiti pozornost na slaganje vremena i prijedloge koji se vežu uz ove strukture.",
+    "quickHook": "U čemu je fora? Talijani ne žale jednostavno – oni koriste 'colpa' i 'occasione' u vrlo specifičnim frazama koje zvuče prirodno samo uz određene prijedloge.",
+    "patternFormula": "izraz za žaljenje + di / a + infinitiv ili rečenica sa congiuntivo passato",
+    "patternTable": [
+      {
+        "cue": "Žaljenje za propuštenim",
+        "form": "avrei dovuto + infinitiv",
+        "example": "Avrei dovuto studiare di più."
+      },
+      {
+        "cue": "Izražavanje štete",
+        "form": "che peccato / è un vero peccato",
+        "example": "Che peccato aver perso il treno!"
+      },
+      {
+        "cue": "Naknadna pamet",
+        "form": "col senno di poi",
+        "example": "Col senno di poi, farei diversamente."
+      },
+      {
+        "cue": "Propuštena prilika",
+        "form": "lasciarsi scappare l'occasione",
+        "example": "Mi sono lasciato scappare un affare."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje propuštenog",
+        "croatianLogic": "Hrvatski koristi perfekt s glagolom trebati ili kondicional (trebao sam učiti).",
+        "italianLogic": "Talijanski koristi prošli kondicional pomoćnog glagola i particip (avrei dovuto studiare).",
+        "takeaway": "Uvijek spregni pomoćni glagol u passato condizionale."
+      }
+    ],
+    "commonTraps": [
+      "Doslovno prevođenje hrvatskog izraza 'trebao sam' bez korištenja prošlog kondicionala.",
+      "Miješanje izraza 'peccato' i 'peccato che' u zavisnim rečenicama."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho dovuto partire ieri.",
+        "right": "Avrei dovuto partire ieri.",
+        "explanation": "Hrvatski izraz 'trebao sam otputovati (ali nisam)' na talijanskom se izražava prošlim kondicionalom avrei dovuto."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Avrei voluto dirti la verità prima.",
+        "english": "Htio sam ti reći istinu ranije.",
+        "highlight": "Avrei voluto"
+      },
+      {
+        "italian": "Che peccato che tu non sia venuto alla festa!",
+        "english": "Šteta što nisi došao na zabavu!",
+        "highlight": "Che peccato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il rimpianto",
+      "italian": "il rimpianto",
+      "english": "žaljenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za dublje emocionalno žaljenje za prošlošću.",
+      "exampleItalian": "Il mio più grande rimpianto è non aver viaggiato di più.",
+      "exampleEnglish": "Moje najveće žaljenje je što nisam više putovao."
+    },
+    {
+      "lemma": "il rimorso",
+      "italian": "il rimorso",
+      "english": "grižnja savjesti",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava moralnu krivnju ili grižnju savjesti.",
+      "exampleItalian": "Agì senza rimorsi.",
+      "exampleEnglish": "Postupio je bez grižnje savjesti."
+    },
+    {
+      "lemma": "sfuggire",
+      "italian": "sfuggire (un'occasione)",
+      "english": "izmići (prilika)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u refleksivnom obliku sfuggirsi.",
+      "exampleItalian": "L'occasione della vita mi è sfuggita.",
+      "exampleEnglish": "Prilika života mi je izmakla."
+    },
+    {
+      "lemma": "il treno",
+      "italian": "perdere il treno",
+      "english": "propustiti vlak (priliku)",
+      "partOfSpeech": "fraza",
+      "usageNote": "Metafora za propuštanje važne životne šanse.",
+      "exampleItalian": "Non voglio perdere questo treno.",
+      "exampleEnglish": "Ne želim propustiti ovu priliku."
+    },
+    {
+      "lemma": "il senno di poi",
+      "italian": "col senno di poi",
+      "english": "s naknadnom pameti",
+      "partOfSpeech": "izraz",
+      "usageNote": "Fiksna fraza koja znači 'gledajući unatrag'.",
+      "exampleItalian": "Col senno di poi, avrei agito diversamente.",
+      "exampleEnglish": "S naknadnom pameti, postupio bih drugačije."
+    },
+    {
+      "lemma": "rimandare",
+      "italian": "rimandare",
+      "english": "odgoditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Sinonim za odgađanje obveza ili odluka.",
+      "exampleItalian": "Non bisogna mai rimandare a domani.",
+      "exampleEnglish": "Nikada ne treba odgađati za sutra."
+    },
+    {
+      "lemma": "il fallimento",
+      "italian": "il fallimento",
+      "english": "neuspjeh",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava potpuni poslovni ili životni krah.",
+      "exampleItalian": "Ogni fallimento è una lezione.",
+      "exampleEnglish": "Svaki neuspjeh je lekcija."
+    },
+    {
+      "lemma": "tentennare",
+      "italian": "tentennare",
+      "english": "kolebati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Opisuje neodlučnost u ključnom trenutku.",
+      "exampleItalian": "Ha tentennato troppo prima di rispondere.",
+      "exampleEnglish": "Predugo se kolebao prije nego što je odgovorio."
+    },
+    {
+      "lemma": "sciupare",
+      "italian": "sciupare",
+      "english": "proćerdati / upropastiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za trošenje prilika ili resursa.",
+      "exampleItalian": "Hai sciupato una buona occasione.",
+      "exampleEnglish": "Upropastio si dobru priliku."
+    },
+    {
+      "lemma": "il rimedio",
+      "italian": "porre rimedio",
+      "english": "popraviti stvar",
+      "partOfSpeech": "fraza",
+      "usageNote": "Nalaženje rješenja za nastalu štetu.",
+      "exampleItalian": "È tardi per porre rimedio.",
+      "exampleEnglish": "Prekasno je za popravak štete."
+    },
+    {
+      "lemma": "commettere",
+      "italian": "commettere un errore",
+      "english": "počiniti pogrešku",
+      "partOfSpeech": "fraza",
+      "usageNote": "Standardna kolokacija s imenicom errore.",
+      "exampleItalian": "Tutti possiamo commettere errori.",
+      "exampleEnglish": "Svi možemo počiniti pogreške."
+    },
+    {
+      "lemma": "la svista",
+      "italian": "la svista",
+      "english": "propust / previd",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Manja nenamjerna pogreška zbog nepažnje.",
+      "exampleItalian": "È stata solo una svista.",
+      "exampleEnglish": "Bilo je to samo previd."
+    },
+    {
+      "lemma": "rimpiangere",
+      "italian": "rimpiangere",
+      "english": "žaliti za nečim",
+      "partOfSpeech": "glagol",
+      "usageNote": "Prijelazni glagol koji ne traži prijedlog.",
+      "exampleItalian": "Non rimpiango nulla.",
+      "exampleEnglish": "Ne žalim ni za čim."
+    },
+    {
+      "lemma": "ostacolo",
+      "italian": "l'ostacolo",
+      "english": "prepreka",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Fizička ili apstraktna prepreka na putu.",
+      "exampleItalian": "Abbiamo superato ogni ostacolo.",
+      "exampleEnglish": "Prevladali smo svaku prepreku."
+    },
+    {
+      "lemma": "sprecare",
+      "italian": "sprecare",
+      "english": "traćiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Rasipanje vremena, novca ili talenta.",
+      "exampleItalian": "Non sprecare le tue energie.",
+      "exampleEnglish": "Nemoj traćiti svoju energiju."
+    },
+    {
+      "lemma": "pentirsi",
+      "italian": "pentirsi",
+      "english": "pokajati se",
+      "partOfSpeech": "glagol povratni",
+      "usageNote": "Zahtijeva prijedlog di prije dopune.",
+      "exampleItalian": "Si è pentito di averlo fatto.",
+      "exampleEnglish": "Pokajao se što je to učinio."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i njegova prijateljica Elena razgovaraju u kafiću o propuštenoj poslovnoj prilici iz prošlosti i analiziraju što su mogli učiniti drugačije.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Sai, Elena, ci ho pensato molto ultimamente. Avrei dovuto accettare quell'offerta di lavoro a Milano l'anno scorso.",
+        "english": "Znaš, Eleno, puno sam razmišljao o tome u posljednje vrijeme. Trebao sam prihvatiti onu ponudu za posao u Milanu prošle godine.",
+        "note": "Izražavanje žaljenja pomoću prošlog kondicionala glagola dovere.",
+        "keyTokens": [
+          {
+            "surface": "Avrei dovuto",
+            "lemma": "dovere",
+            "partOfSpeech": "glagol (1. l. jd. condizionale passato)",
+            "contextualMeaning": "trebao sam",
+            "grammarNote": "Gradnja s pomoćnim glagolom avere i participom."
+          },
+          {
+            "surface": "offerta",
+            "lemma": "offerta",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "ponuda",
+            "grammarNote": "Označava poslovnu ponudu."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Col senno di poi è facile parlare, Marco. All'époque avevi troppi dubbi e hai preferito tentennare anziché rischiare.",
+        "english": "S naknadnom pameti je lako govoriti, Marco. U ono vrijeme si imao previše dvojbi i radije si oklijevao nego riskirao.",
+        "note": "Uporaba izraza col senno di poi za naknadnu pamet.",
+        "keyTokens": [
+          {
+            "surface": "Col senno di poi",
+            "lemma": "col senno di poi",
+            "partOfSpeech": "fraza",
+            "contextualMeaning": "s naknadnom pameti",
+            "grammarNote": "Fiksna idiomatska fraza."
+          },
+          {
+            "surface": "tentennare",
+            "lemma": "tentennare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "kolebati se",
+            "grammarNote": "Pravilan glagol prvog konjugacijskog razreda."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai ragione, ho paura di essermi lasciato sfuggire l'occasione della vita per pura insicurezza.",
+        "english": "U pravu si, bojim se da sam dopustio da mi prilika života izmakne zbog čiste nesigurnosti.",
+        "note": "Kolokacija 'lasciarsi sfuggire' znači propustiti priliku.",
+        "keyTokens": [
+          {
+            "surface": "lasciato sfuggire",
+            "lemma": "sfuggire",
+            "partOfSpeech": "glagol (particip passato)",
+            "contextualMeaning": "izmaka",
+            "grammarNote": "Refleksivna konstrukcija s modalnim nijansama."
+          },
+          {
+            "surface": "occasione",
+            "lemma": "occasione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "prilika",
+            "grammarNote": "Označava životnu šansu."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Non serve a nulla rimuginare sul passato e sprecare energie preziose. Ora devi concentrarti sul presente.",
+        "english": "Ne koristi ničemu razglabati o prošlosti i trošiti dragocjenu energiju. Sada se moraš usredotočiti na sadašnjost.",
+        "note": "Glagol rimuginare označava opsesivno razmišljanje o prošlosti.",
+        "keyTokens": [
+          {
+            "surface": "rimuginare",
+            "lemma": "rimuginare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "prebirati po glavi",
+            "grammarNote": "Vrlo ekspresivan glagol za mentalno opterećenje."
+          },
+          {
+            "surface": "sprecare",
+            "lemma": "sprecare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "traćiti",
+            "grammarNote": "Sinonim za rasipanje."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Lo so, ma ho il forte rimpianto di aver commesso un grave errore di valutazione.",
+        "english": "Znam, ali imam snažno žaljenje što sam počinio ozbiljnu pogrešku u procjeni.",
+        "note": "Imenica rimpianto izražava duboko unutarnje žaljenje.",
+        "keyTokens": [
+          {
+            "surface": "rimpianto",
+            "lemma": "rimpianto",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "žaljenje",
+            "grammarNote": "Izvedeno od glagola rimpiangere."
+          },
+          {
+            "surface": "commesso",
+            "lemma": "commettere",
+            "partOfSpeech": "glagol (particip passato)",
+            "contextualMeaning": "počinio",
+            "grammarNote": "Nepravilan particip od commettere."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Anche se hai fatto una svista, puoi sempre porre rimedio cercando nuove opportunità simili.",
+        "english": "Iako si napravio previd, uvijek možeš popraviti stvar tražeći nove slične prilike.",
+        "note": "Izraz porre rimedio znači naći rješenje za problem.",
+        "keyTokens": [
+          {
+            "surface": "svista",
+            "lemma": "svista",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "previd",
+            "grammarNote": "Označava manju nenamjernu pogrešku."
+          },
+          {
+            "surface": "porre rimedio",
+            "lemma": "porre rimedio",
+            "partOfSpeech": "fraza",
+            "contextualMeaning": "popraviti štetu",
+            "grammarNote": "Idiomatski izraz s glagolom porre."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai perfettamente ragione. Prometto che non rimanderò più le mie decisioni importanti.",
+        "english": "Potpuno si u pravu. Obećavam da više neću odgađati svoje važne odluke.",
+        "note": "Glagol rimandare koristi se za odgađanje obveza.",
+        "keyTokens": [
+          {
+            "surface": "rimanderò",
+            "lemma": "rimandare",
+            "partOfSpeech": "glagol (1. l. jd. futur semplice)",
+            "contextualMeaning": "odgodit ću",
+            "grammarNote": "Futur jednostavni od pravilnog glagola."
+          },
+          {
+            "surface": "decisioni",
+            "lemma": "decisione",
+            "partOfSpeech": "imenica ž. r. mn.",
+            "contextualMeaning": "odluke",
+            "grammarNote": "Množina od ženske imenice."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Così ti voglio! Adesso andiamo a prendere un caffè per festeggiare la tua nuova determinazione.",
+        "english": "Tako te želim vidjeti! Idemo sada popiti kavu da proslavimo tvoju novu odlučnost.",
+        "note": "Ohrabrujući završetak dijaloga u prijateljskom tonu.",
+        "keyTokens": [
+          {
+            "surface": "determinazione",
+            "lemma": "determinazione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "odlučnost",
+            "grammarNote": "Apstraktna imenica sa sufiksom -zione."
+          },
+          {
+            "surface": "festeggiare",
+            "lemma": "festeggiare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "proslaviti",
+            "grammarNote": "Prijelazni glagol."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Col senno di ___, avrei fatto una scelta completamente diversa.",
+      "answer": "poi",
+      "distractors": [
+        "prima",
+        "ieri",
+        "domani"
+      ],
+      "englishTranslation": "S naknadnom pameti, bio bih donio potpuno drugačiji izbor.",
+      "grammarTag": "condizionale_passato",
+      "explanationEnglish": "Fiksna fraza glasi 'col senno di poi' što znači s naknadnom pameti.",
+      "whyExplanation": "Izraz 'poi' označava naknadni trenutak osvrta na prošlost."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Non voglio assolutamente ___ questa grande occasione di lavoro.",
+      "answer": "perdere",
+      "distractors": [
+        "vincere",
+        "prendere",
+        "tenere"
+      ],
+      "englishTranslation": "Nikako ne želim propustiti ovu sjajnu poslovnu priliku.",
+      "grammarTag": "regrets",
+      "explanationEnglish": "Kolokacija za propuštanje prilike ili vlaka je 'perdere l'occasione'.",
+      "whyExplanation": "Glagol 'perdere' se standardno koristi uz imenice koje označavaju prilike ili vlakove."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Mi sono pentito di ___ troppo tempo prima di decidere.",
+      "answer": "aver perso",
+      "distractors": [
+        "essere perso",
+        "aver vincere",
+        "stare perdendo"
+      ],
+      "englishTranslation": "Pokajao sam se što sam potrošio previše vremena prije nego što sam odlučio.",
+      "grammarTag": "condizionale_passato",
+      "explanationEnglish": "Uz glagol pentirsi di u prošlosti koristi se infinitiv prošli.",
+      "whyExplanation": "Složeni infinitiv 'aver perso' ispravno prenosi radnju koja se dogodila prije trenutka kajanja."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "È stato solo un piccolo errore, possiamo facilmente porre ___.",
+      "answer": "rimedio",
+      "distractors": [
+        "fine",
+        "termine",
+        "scopo"
+      ],
+      "englishTranslation": "Bila je to samo mala pogreška, lako možemo popraviti stvar.",
+      "grammarTag": "regrets",
+      "explanationEnglish": "Faza 'porre rimedio' znači pronaći rješenje za nastalu štetu.",
+      "whyExplanation": "Imenica 'rimedio' je ključni dio ove ustaljene kolokacije."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Hai ___ una grande opportunità lasciandola scappare così.",
+      "answer": "sciupato",
+      "distractors": [
+        "pulito",
+        "guidato",
+        "scritto"
+      ],
+      "englishTranslation": "Upropastio si veliku priliku dopustivši joj da ti tako pobjegne.",
+      "grammarTag": "regrets",
+      "explanationEnglish": "Glagol 'sciupare' znači upropastiti ili proćerdati priliku.",
+      "whyExplanation": "Particip 'sciupato' se slaže s pomoćnim glagolom avere u tvorbi perfekta."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "dovere",
+      "tense": "condizionale passato",
+      "person": "io",
+      "contextSentenceWithBlank": "___ accettare quell'offerta quando ne avevo la possibilità.",
+      "conjugatedAnswer": "Avrei dovuto",
+      "distractors": [
+        "Ho dovuto",
+        "Dovrei",
+        "Avevo dovuto"
+      ],
+      "englishTranslation": "Trebao sam prihvatiti tu ponudu kad sam imao priliku.",
+      "explanationEnglish": "Za izražavanje neostvarene obveze u prošlosti koristimo passato condizionale.",
+      "whyExplanation": "Prvo lice jednine glagola dovere u prošlom kondicionalu jest 'avrei dovuto'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "volere",
+      "tense": "condizionale passato",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ comportarti in modo diverso con i tuoi colleghi.",
+      "conjugatedAnswer": "Saresti dovuto",
+      "distractors": [
+        "Avresti voluto",
+        "Volevi",
+        "Avresti dovuto"
+      ],
+      "englishTranslation": "Trebao si se ponašati drugačije sa svojim kolegama.",
+      "explanationEnglish": "Kod modalnih glagola s povratnim glagolima bira se pomoćni glagol essere.",
+      "whyExplanation": "Oblik 'saresti dovuto' slaže se s povratnim glagolom comportarsi."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "pentirsi",
+      "tense": "passato prossimo",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Si ___ di aver rifiutato quella proposta.",
+      "conjugatedAnswer": "è pentito",
+      "distractors": [
+        "ha pentito",
+        "è pentita",
+        "si è pentita"
+      ],
+      "englishTranslation": "Pokajao se što je odbio taj prijedlog.",
+      "explanationEnglish": "Povratni glagol pentirsi u perfektu uvijek koristi pomoćni glagol essere.",
+      "whyExplanation": "Za muški rod treće osobe jednine oblik je 'è pentito'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "rimandare",
+      "tense": "futuro semplice",
+      "person": "noi",
+      "contextSentenceWithBlank": "Non ___ più le nostre decisioni importanti.",
+      "conjugatedAnswer": "rimanderemo",
+      "distractors": [
+        "rimandiamo",
+        "rimandremmo",
+        "avevamo rimandato"
+      ],
+      "englishTranslation": "Više nećemo odgađati naše važne odluke.",
+      "explanationEnglish": "Futur jednostavni za prvo lice množine glagola na -are završava na -eremo.",
+      "whyExplanation": "Osnova glagola rimandare dobiva nastavak -remo za 'noi'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "S naknadnom pameti, učinio bih to drugačije.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Col senno di poi, avrei fatto diversamente.",
+      "acceptableVariants": [
+        "Col senno di poi, l'avrei fatto in modo diverso."
+      ],
+      "keyGrammarPoint": "Uporaba izraza col senno di poi i prošlog kondicionala."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Trebao sam poslušati tvoj savjet prošli tjedan.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avrei dovuto ascoltare il tuo consiglio la settimana scorsa.",
+      "acceptableVariants": [
+        "Avrei dovuto seguire il tuo consiglio la settimana scorsa."
+      ],
+      "keyGrammarPoint": "Gradnja avrei dovuto + infinitiv za izražavanje žaljenja."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Bojim se da sam propustio priliku života.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Temo di aver perso l'occasione della vita.",
+      "acceptableVariants": [
+        "Ho paura di essermi lasciato sfuggire l'occasione della vita."
+      ],
+      "keyGrammarPoint": "Kolokacija perdere l'occasione ili lasciarsi sfuggire."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Šteta što nisi došao na sastanak na vrijeme.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Che peccato che tu non sia arrivato alla riunione in orario.",
+      "acceptableVariants": [
+        "È un peccato che tu non sia venuto alla riunione puntuale."
+      ],
+      "keyGrammarPoint": "Konstrukcija che peccato che + congiuntivo passato."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il rimpianto",
+      "croatian": "žaljenje"
+    },
+    {
+      "italian": "col senno di poi",
+      "croatian": "s naknadnom pameti"
+    },
+    {
+      "italian": "tentennare",
+      "croatian": "kolebati se"
+    },
+    {
+      "italian": "la svista",
+      "croatian": "previd"
+    },
+    {
+      "italian": "porre rimedio",
+      "croatian": "popraviti štetu"
+    },
+    {
+      "italian": "sciupare un'occasione",
+      "croatian": "upropastiti priliku"
+    },
+    {
+      "italian": "il rimorso",
+      "croatian": "grižnja savjesti"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci da si trebao ranije započeti taj projekt.",
+      "targetItalian": "Avrei dovuto iniziare quel progetto prima.",
+      "acceptableVariants": [
+        "Avrei dovuto cominciare quel progetto in anticipo."
+      ],
+      "whyExplanation": "Prošli kondicional izražava žaljenje za neizvršenom radnjom u prošlosti."
+    },
+    {
+      "cueCroatian": "Izrazi žaljenje što si propustio sjajnu priliku.",
+      "targetItalian": "Mi dispiace di aver perso una grande occasione.",
+      "acceptableVariants": [
+        "Che peccato essersi lasciato sfuggire questa opportunità."
+      ],
+      "whyExplanation": "Kombinacija izraza za žaljenje i perfektog infinitiva."
+    }
+  ]
+}

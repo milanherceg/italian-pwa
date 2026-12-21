@@ -1,0 +1,504 @@
+{
+  "meta": {
+    "title": "Gramatika: Povratni glagoli i radnja u tijeku kod liječnika",
+    "lessonId": "A2.05.L1",
+    "moduleId": "A2.05",
+    "register": "neutral",
+    "cefrLevel": "A2",
+    "objective": "Naučiti tvoriti passato prossimo povratnih glagola uz pomoć pomoćnog glagola essere te izražavati radnju u tijeku pomoću konstrukcije stare + gerund.",
+    "orderIndex": 1,
+    "grammarTags": [
+      "reflexive_passato_prossimo",
+      "stare_gerundio",
+      "health_vocabulary"
+    ],
+    "estimatedMinutes": 15
+  },
+  "dialogue": {
+    "lines": [
+      {
+        "note": "Ljubazan početak pregleda u formalnom obliku.",
+        "english": "Dobar dan, recite slobodno, kako se danas osjećate?",
+        "italian": "Buongiorno, dica pure, come si sente oggi?",
+        "speaker": "Medico",
+        "keyTokens": [
+          {
+            "lemma": "sentirsi",
+            "surface": "si sente",
+            "grammarNote": "Koristi se uz formalnu zamjenicu Lei.",
+            "partOfSpeech": "povratni glagol (3. l. jd.)",
+            "contextualMeaning": "osjećate se"
+          }
+        ]
+      },
+      {
+        "note": "Primjer upotrebe povratnog glagola u prošlom vremenu.",
+        "english": "Dobar dan, doktore. Probudio sam se s visokom temperaturom i jakom glavoboljom.",
+        "italian": "Buongiorno dottore. Mi sono svegliato con la febbre alta e un forte mal di testa.",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "svegliarsi",
+            "surface": "Mi sono svegliato",
+            "grammarNote": "Zahtijeva pomoćni glagol essere i muški particip.",
+            "partOfSpeech": "povratni glagol (passato prossimo)",
+            "contextualMeaning": "probudio sam se"
+          }
+        ]
+      },
+      {
+        "note": "Upotreba trajanja u talijanskom.",
+        "english": "Razumijem. Koliko dugo već imate ove simptome?",
+        "italian": "Capisco. Da quanto tempo sta avendo questi sintomi?",
+        "speaker": "Medico",
+        "keyTokens": [
+          {
+            "lemma": "avere",
+            "surface": "sta avendo",
+            "grammarNote": "Naglašava radnju koja traje.",
+            "partOfSpeech": "glagol (stare + gerund)",
+            "contextualMeaning": "imate / proživljavate"
+          }
+        ]
+      },
+      {
+        "note": "Opis trajnih simptoma.",
+        "english": "Kašljem od sinoć i boli me cijelo tijelo.",
+        "italian": "Sto tossendo da ieri sera e mi fa male tutto il corpo.",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "tossire",
+            "surface": "Sto tossendo",
+            "grammarNote": "Glagol na -ire tvori gerund s nastavkom -endo.",
+            "partOfSpeech": "glagol (stare + gerund)",
+            "contextualMeaning": "kašljem (trenutno/u tijeku)"
+          }
+        ]
+      },
+      {
+        "note": "Opis radnje koja se odvija u ovom trenutku.",
+        "english": "U redu, sada vas pregledavam kako bih bolje razumio.",
+        "italian": "Va bene, adesso la sto visitando per capire meglio.",
+        "speaker": "Medico",
+        "keyTokens": [
+          {
+            "lemma": "visitare",
+            "surface": "sto visitando",
+            "grammarNote": "Spoj glagola stare i gerunda na -ando.",
+            "partOfSpeech": "glagol (stare + gerund)",
+            "contextualMeaning": "pregledavam"
+          }
+        ]
+      },
+      {
+        "note": "Još jedan primjer povratnog glagola u prošlosti u ženskom rodu.",
+        "english": "Moja se supruga jako zabrinula za mene.",
+        "italian": "Mia moglie si è preoccupata molto per me.",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "preoccuparsi",
+            "surface": "si è preoccupata",
+            "grammarNote": "Subjekt je u ženskom rodu, pa particip završava na -ata.",
+            "partOfSpeech": "povratni glagol (passato prossimo)",
+            "contextualMeaning": "zabrinula se"
+          }
+        ]
+      },
+      {
+        "note": "Savjet liječnika pacijentu.",
+        "english": "Ne brinite se, morate se samo odmoriti i uzeti ovaj lijek.",
+        "italian": "Non si preoccupi, deve solo riposarsi e prendere questa medicina.",
+        "speaker": "Medico",
+        "keyTokens": [
+          {
+            "lemma": "riposarsi",
+            "surface": "riposarsi",
+            "grammarNote": "Povratna čestica -si spaja se na kraj infinitiva.",
+            "partOfSpeech": "povratni glagol (infinitiv)",
+            "contextualMeaning": "odmoriti se"
+          }
+        ]
+      }
+    ],
+    "setting": "Pacijent dolazi u liječničku ordinaciju i razgovara s liječnikom o svojim simptomima.",
+    "register": "neutral"
+  },
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "tense": "passato prossimo",
+      "person": "io",
+      "infinitive": "alzarsi",
+      "distractors": [
+        "ho alzato",
+        "sono alzato",
+        "mi ho alzato"
+      ],
+      "whyExplanation": "Obavezna je kombinacija povratne čestice, glagola essere i odgovarajućeg participa.",
+      "conjugatedAnswer": "mi sono alzato",
+      "englishTranslation": "Jutros sam ustao rano kako bih otišao liječniku.",
+      "explanationEnglish": "Povratni glagol alzarsi u passato prossimo glasi mi sono alzato.",
+      "contextSentenceWithBlank": "Questa mattina ____ presto per andare dal medico."
+    },
+    {
+      "id": "verb-2",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "infinitive": "sentirsi",
+      "distractors": [
+        "hai sentito",
+        "sei sentito",
+        "ti hai sentito"
+      ],
+      "whyExplanation": "Zamjenica ti i pomoćni glagol sei čine ispravnu strukturu.",
+      "conjugatedAnswer": "ti sei sentito",
+      "englishTranslation": "Kako si se osjećao sinoć?",
+      "explanationEnglish": "Za drugo lice jednine povratnog glagola koristi se ti sei + particip.",
+      "contextSentenceWithBlank": "Come ____ ieri sera?"
+    },
+    {
+      "id": "verb-3",
+      "tense": "presente (stare + gerund)",
+      "person": "lui",
+      "infinitive": "visitare",
+      "distractors": [
+        "è visitando",
+        "stanno visitando",
+        "stai visitando"
+      ],
+      "whyExplanation": "Treće lice jednine glagola stare jest sta, a gerund glagola visitare je visitando.",
+      "conjugatedAnswer": "sta visitando",
+      "englishTranslation": "Liječnik upravo pregledava pacijenta.",
+      "explanationEnglish": "Za treće lice jednine glagola stare uz gerund koristimo sta visitando.",
+      "contextSentenceWithBlank": "Il dottore ____ un paziente adesso."
+    },
+    {
+      "id": "verb-4",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "infinitive": "riposarsi",
+      "distractors": [
+        "abbiamo riposato",
+        "siamo riposati",
+        "ci abbiamo riposato"
+      ],
+      "whyExplanation": "Povratna čestica za noi jest ci, a pomoćni glagol je siamo.",
+      "conjugatedAnswer": "ci siamo riposati",
+      "englishTranslation": "Jučer smo se cijeli dan odmarali kod kuće.",
+      "explanationEnglish": "Za prvo lice množine povratnih glagola koristimo ci siamo + particip u množini.",
+      "contextSentenceWithBlank": "Ieri ____ tutto il giorno a casa."
+    }
+  ],
+  "vocabulary": [
+    {
+      "lemma": "sentirsi",
+      "english": "osjećati se",
+      "italian": "sentirsi",
+      "usageNote": "Koristi se za opisivanje zdravstvenog stanja.",
+      "partOfSpeech": "povratni glagol",
+      "exampleEnglish": "Kako se danas osjećaš?",
+      "exampleItalian": "Come ti senti oggi?"
+    },
+    {
+      "lemma": "la febbre",
+      "english": "temperatura, groznica",
+      "italian": "la febbre",
+      "usageNote": "Čest simptom prehlade.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Imam visoku temperaturu.",
+      "exampleItalian": "Ho la febbre alta."
+    },
+    {
+      "lemma": "il mal di testa",
+      "english": "glavobolja",
+      "italian": "il mal di testa",
+      "usageNote": "Fiksni izraz s prijedlogom di.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Imam jaku glavobolju.",
+      "exampleItalian": "Ho un forte mal di testa."
+    },
+    {
+      "lemma": "la farmacia",
+      "english": "ljekarna",
+      "italian": "la farmacia",
+      "usageNote": "Mjesto gdje se kupuju lijekovi.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Idem u ljekarnu kupiti lijekove.",
+      "exampleItalian": "Vado in farmacia a comprare le medicine."
+    },
+    {
+      "lemma": "la medicina",
+      "english": "lijek",
+      "italian": "la medicina",
+      "usageNote": "Može značiti i medicinu kao znanost.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Moram uzeti ovaj lijek.",
+      "exampleItalian": "Devo prendere questa medicina."
+    },
+    {
+      "lemma": "visitare",
+      "english": "pregledati, posjetiti",
+      "italian": "visitare",
+      "usageNote": "Koriste liječnici kada pregledavaju pacijenta.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Liječnik me upravo pregledava.",
+      "exampleItalian": "Il medico mi sta visitando."
+    },
+    {
+      "lemma": "stare",
+      "english": "biti, stajati",
+      "italian": "stare",
+      "usageNote": "Koristi se u trajnom prezentu uz gerund.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Čekam svoj red.",
+      "exampleItalian": "Sto aspettando il mio turno."
+    },
+    {
+      "lemma": "la ricetta",
+      "english": "recept (liječnički ili kulinarski)",
+      "italian": "la ricetta",
+      "usageNote": "U ljekarni je često potreban liječnički recept.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "imaš li liječnički recept?",
+      "exampleItalian": "Hai la ricetta del medico?"
+    },
+    {
+      "lemma": "riposarsi",
+      "english": "odmoriti se",
+      "italian": "riposarsi",
+      "usageNote": "Važan savjet kod oporavka.",
+      "partOfSpeech": "povratni glagol",
+      "exampleEnglish": "Moraš se odmoriti kod kuće.",
+      "exampleItalian": "Devi riposarti a casa."
+    },
+    {
+      "lemma": "lo studio medico",
+      "english": "liječnička ordinacija",
+      "italian": "lo studio medico",
+      "usageNote": "Prostorija u kojoj liječnik prima pacijente.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Čekam u liječničkoj ordinaciji.",
+      "exampleItalian": "Aspetto nello studio medico."
+    }
+  ],
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "answer": "mi sono",
+      "grammarTag": "reflexive_passato_prossimo",
+      "distractors": [
+        "ho",
+        "sono mi",
+        "ho mi"
+      ],
+      "whyExplanation": "Uz subjekt io i glagol alzarsi, oblik je mi sono alzado.",
+      "sentenceWithBlank": "Ieri ____ alzato molto tardi.",
+      "englishTranslation": "Jučer sam ustao jako kasno.",
+      "explanationEnglish": "Povratni glagoli u passato prossimo traže povratnu zamjenicu i pomoćni glagol essere."
+    },
+    {
+      "id": "cloze-2",
+      "answer": "si è",
+      "grammarTag": "reflexive_passato_prossimo",
+      "distractors": [
+        "è si",
+        "ha",
+        "si ha"
+      ],
+      "whyExplanation": "Glagol sentirsi u ženskom rodu glasi si è sentita.",
+      "sentenceWithBlank": "Maria ____ sentita male durante la lezione.",
+      "englishTranslation": "Marija se osjećala loše tijekom predavanja.",
+      "explanationEnglish": "Za treće lice jednine ženskog roda koristimo si è + particip na -ata."
+    },
+    {
+      "id": "cloze-3",
+      "answer": "sto",
+      "grammarTag": "stare_gerundio",
+      "distractors": [
+        "stanno",
+        "sei",
+        "siamo"
+      ],
+      "whyExplanation": "Uz io oblik pomoćnog glagola stare jest sto.",
+      "sentenceWithBlank": "In questo momento ____ scrivendo una ricetta.",
+      "englishTranslation": "U ovom trenutku pišem recept.",
+      "explanationEnglish": "Za izražavanje radnje u tijeku za prvo lice jednine koristimo sto + gerund."
+    },
+    {
+      "id": "cloze-4",
+      "answer": "state",
+      "grammarTag": "stare_gerundio",
+      "distractors": [
+        "stai",
+        "stiamo",
+        "sto"
+      ],
+      "whyExplanation": "Ovdje se postavlja pitanje u množini, stoga ide oblik state.",
+      "sentenceWithBlank": "Cosa ____ facendo i bambini adesso?",
+      "englishTranslation": "Što djeca sada rade?",
+      "explanationEnglish": "Konstrukcija za radnju u tijeku zahtijeva odgovarajući oblik glagola stare."
+    }
+  ],
+  "grammarNote": {
+    "examples": [
+      {
+        "english": "Jutros sam se osjećao loše.",
+        "italian": "Mi sono sentito male questa mattina.",
+        "highlight": "Mi sono sentito"
+      },
+      {
+        "english": "Što radiš kod liječnika?",
+        "italian": "Che cosa stai facendo dal medico?",
+        "highlight": "stai facendo"
+      },
+      {
+        "english": "Ona se jučer jako odmorila.",
+        "italian": "Lei si è riposata molto ieri.",
+        "highlight": "si è riposata"
+      }
+    ],
+    "headline": "Povratni glagoli u prošlosti i radnja u tijeku",
+    "quickHook": "U čemu je fora? Kod povratnih glagola u prošlosti zaboravite avere! Uvijek ide essere, a čestica (mi, ti, si...) mijenja oblik ispred njega u m-, t-, s- (mi -> m'è, ti -> t'sei...). Za radnju u tijeku jednostavno spojite stare i glagol s nastavkom.",
+    "commonTraps": [
+      "Korištenje glagola avere umjesto essere kod povratnih glagola.",
+      "Zaboravljanje slaganja roda na participu (muški vs. ženski rod)."
+    ],
+    "conciseRule": "Kada govorimo o povratnim glagolima u prošlom vremenu (passato prossimo), uvijek koristimo pomoćni glagol essere, a ne avere. Zbog toga se prošli pridjev mora slagati u rodu i broju s podmetom. Za radnju koja se odvija upravo sada ili se odvijala u određenom trenutku, koristimo glagol stare uz gerund na -ando ili -endo.",
+    "patternTable": [
+      {
+        "cue": "io (svegliarsi)",
+        "form": "mi sono svegliato/a",
+        "example": "Mi sono svegliato con la febbre."
+      },
+      {
+        "cue": "tu (sentirsi)",
+        "form": "ti sei sentito/a",
+        "example": "Ti sei sentito male ieri?"
+      },
+      {
+        "cue": "lui / lei (alzarsi)",
+        "form": "si è alzato/a",
+        "example": "Lei si è alzata tardi."
+      },
+      {
+        "cue": "noi (stare + gerund)",
+        "form": "stiamo visitando",
+        "example": "Stiamo visitando il medico."
+      },
+      {
+        "cue": "voi (stare + gerund)",
+        "form": "state aspettando",
+        "example": "State aspettando il vostro turno?"
+      }
+    ],
+    "patternFormula": "Povratni glagol: povratna čestica (mi/ti/si...) + essere + particip prošli (-ato/-uto/-ito) | Radnja u tijeku: stare + gerund (-ando/-endo)",
+    "commonTrapCards": [
+      {
+        "right": "Mi sono svegliato alle sette.",
+        "wrong": "Ho mi svegliato alle sette.",
+        "explanation": "Povratni glagoli u talijanskom obavezno traže pomoćni glagol essere, nikada avere."
+      },
+      {
+        "right": "Maria si è alzata presto.",
+        "wrong": "Maria si è alzato presto.",
+        "explanation": "Budući da koristimo essere, particip se mora slagati u rodu s subjektom (Maria je ženski rod -> alzata)."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Pomoćni glagol za prošlo vrijeme povratnih glagola",
+        "takeaway": "Pamti: nema avere kod povratnih glagola, uvijek ide essere.",
+        "italianLogic": "Talijanski koristi isključivo pomoćni glagol essere i zahtijeva slaganje participa.",
+        "croatianLogic": "U hrvatskom koristimo povratnu zamjenicu se i radni glagolski pridjev (npr. probudio sam se)."
+      },
+      {
+        "aspect": "Izražavanje radnje u tijeku",
+        "takeaway": "Koristi stare + -ando/-endo kada želiš naglasiti da se radnja upravo događa.",
+        "italianLogic": "Talijanski naglašava trenutnu radnju konstrukcijom stare + gerund.",
+        "croatianLogic": "Hrvatski obično koristi prezent svršenih ili nesvršenih glagola (npr. čekam)."
+      }
+    ]
+  },
+  "matchingPairs": [
+    {
+      "italian": "sentirsi",
+      "croatian": "osjećati se"
+    },
+    {
+      "italian": "la febbre",
+      "croatian": "temperatura"
+    },
+    {
+      "italian": "il mal di testa",
+      "croatian": "glavobolja"
+    },
+    {
+      "italian": "la farmacia",
+      "croatian": "ljekarna"
+    },
+    {
+      "italian": "la ricetta",
+      "croatian": "recept"
+    },
+    {
+      "italian": "riposarsi",
+      "croatian": "odmoriti se"
+    },
+    {
+      "italian": "visitare",
+      "croatian": "pregledati"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite da ste se jučer umorili i da se danas morate odmoriti.",
+      "targetItalian": "Ieri mi sono stancato e oggi devo riposarmi.",
+      "whyExplanation": "Kombinacija passato prossimo s povratnim glagolom i infinitiva.",
+      "acceptableVariants": [
+        "Mi sono stancato ieri e oggi devo riposarmi."
+      ]
+    },
+    {
+      "cueCroatian": "Recite liječniku da vas glava boli i da kašljete.",
+      "targetItalian": "Ho il mal di testa e sto tossendo.",
+      "whyExplanation": "Izražavanje trenutnih simptoma uporabom prezenta i gerunda.",
+      "acceptableVariants": [
+        "Mi fa male la testa e sto tossendo."
+      ]
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Jutros sam se probudio s temperaturom.",
+      "targetItalian": "Mi sono svegliato con la febbre stamattina.",
+      "keyGrammarPoint": "Upotreba povratnog glagola u passato prossimo uz essere.",
+      "acceptableVariants": [
+        "Stamattina mi sono svegliato con la febbre."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Što sada radiš u ljekarni?",
+      "targetItalian": "Che cosa stai facendo in farmacia adesso?",
+      "keyGrammarPoint": "Konstrukcija stare + gerund za radnju u tijeku.",
+      "acceptableVariants": [
+        "Cosa stai facendo adesso in farmacia?"
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Moja se prijateljica jučer osjećala loše.",
+      "targetItalian": "La mia amica si è sentita male ieri.",
+      "keyGrammarPoint": "Moja se prijateljica jučer osjećala loše.",
+      "acceptableVariants": [
+        "Ieri la mia amica si è sentita male."
+      ],
+      "spokenPauseSeconds": 7
+    }
+  ]
+}

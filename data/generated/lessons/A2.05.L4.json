@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "lessonId": "A2.05.L4",
+    "moduleId": "A2.05",
+    "cefrLevel": "A2",
+    "orderIndex": 4,
+    "title": "Razgovor: Kod liječnika s opisom simptoma i tegoba",
+    "objective": "Naučiti voditi prirodan razgovor u ordinaciji, opisati zdravstvene tegobe te koristiti passato prossimo i trajne radnje u opisu stanja.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "reflexive_passato_prossimo",
+      "stare_gerundio",
+      "health_vocabulary"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Izražavanje zdravstvenog stanja i opisa simptoma",
+    "conciseRule": "Kada opisujemo što nam se dogodilo u prošlosti (npr. 'razbolio sam se'), koristimo passato prossimo s pomoćnim glagolom essere i slaganjem pridjeva. Za radnju koja se odvija upravo sada koristimo konstrukciju stare + gerund.",
+    "quickHook": "U čemu je fora? Talijani kod povratnih glagola uvijek traže pomoćni glagol essere, a ne avere!",
+    "patternFormula": "essere + povratni glagol (npr. mi sono svegliato) / stare + gerund (-ando/-endo)",
+    "patternTable": [
+      {
+        "cue": "Ja (muški rod)",
+        "form": "mi sono svegliato",
+        "example": "Mi sono svegliato con la febbre."
+      },
+      {
+        "cue": "Ja (ženski rod)",
+        "form": "mi sono svegliata",
+        "example": "Mi sono svegliata con la febbre."
+      },
+      {
+        "cue": "Ona",
+        "form": "si è sentita male",
+        "example": "Si è sentita male ieri."
+      },
+      {
+        "cue": "Radnja u tijeku",
+        "form": "sto + -ando/-endo",
+        "example": "Sto prendendo le medicine."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izbor pomoćnog glagola kod povratnih glagola",
+        "croatianLogic": "U hrvatskom koristimo povratnu zamjenicu 'se' i glagol u prošlom vremenu (razbolio sam se).",
+        "italianLogic": "U talijanskom se uvijek koristi pomoćni glagol essere uz povratne glagole (mi sono ammalato).",
+        "takeaway": "Nikada ne koristite 'ho mi ammalato', uvijek 'mi sono ammalato'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola avere umjesto essere kod povratnih glagola u prošlom vremenu.",
+      "Doslovno prevođenje hrvatskih izraza za bolove."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho mi sentito male.",
+        "right": "Mi sono sentito male.",
+        "explanation": "Povratni glageli u passato prossimo uvijek zahtijevaju pomoćni glagol essere."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Mi sono svegliato con un forte mal di testa.",
+        "english": "Probudio sam se s jakom glavoboljom.",
+        "highlight": "Mi sono svegliato"
+      },
+      {
+        "italian": "Che cosa le succede?",
+        "english": "Što vam se događa?",
+        "highlight": "Che cosa le succede"
+      },
+      {
+        "italian": "Sto prendendo questo sciroppo per la tosse.",
+        "english": "Uzimam ovaj sirup protiv kašlja.",
+        "highlight": "Sto prendendo"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "visita medica",
+      "italian": "la visita medica",
+      "english": "liječnički pregled",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za zakazivanje termina kod liječnika.",
+      "exampleItalian": "Ho bisogno di una visita medica.",
+      "exampleEnglish": "Trebam liječnički pregled."
+    },
+    {
+      "lemma": "febbre",
+      "italian": "la febbre",
+      "english": "temperatura / groznica",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često dolazi s glagolima avere ili salire.",
+      "exampleItalian": "Ho la febbre alta.",
+      "exampleEnglish": "Imam visoku temperaturu."
+    },
+    {
+      "lemma": "tosse",
+      "italian": "la tosse",
+      "english": "kašalj",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Simptom prehlade ili gripe.",
+      "exampleItalian": "Prendo lo sciroppo per la tosse.",
+      "exampleEnglish": "Uzimam sirup protiv kašlja."
+    },
+    {
+      "lemma": "mal di testa",
+      "italian": "il mal di testa",
+      "english": "glavobolja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Fiksni izraz s prijedlogom di.",
+      "exampleItalian": "Mi scoppia la testa dal mal di testa.",
+      "exampleEnglish": "Puca mi glava od glavobolje."
+    },
+    {
+      "lemma": "ricetta",
+      "italian": "la ricetta",
+      "english": "liječnički recept",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Potrebno za podizanje lijekova u ljekarni.",
+      "exampleItalian": "Ecco la ricetta per i farmaci.",
+      "exampleEnglish": "Evo recepta za lijekove."
+    },
+    {
+      "lemma": "farmacia",
+      "italian": "la farmacia",
+      "english": "ljekarna",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Mjesto gdje se kupuju lijekovi.",
+      "exampleItalian": "La farmacia è aperta 24 ore su 24.",
+      "exampleEnglish": "Ljekarna je otvorena 24 sata dnevno."
+    },
+    {
+      "lemma": "dolore",
+      "italian": "il dolore",
+      "english": "bol",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Može se odnositi na bilo koji dio tijela.",
+      "exampleItalian": "Sento un dolore forte al petto.",
+      "exampleEnglish": "Osjećam jaku bol u prsima."
+    },
+    {
+      "lemma": "stare male",
+      "italian": "stare male",
+      "english": "osjećati se loše",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izraz za opće loše zdravstveno stanje.",
+      "exampleItalian": "Ieri sono stato male tutto il giorno.",
+      "exampleEnglish": "Jučer sam se cijeli dan osjećao loše."
+    },
+    {
+      "lemma": "passare",
+      "italian": "passare",
+      "english": "proći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se kada simptomi nestanu.",
+      "exampleItalian": "Spero che questo mal di gola passi presto.",
+      "exampleEnglish": "Nadam se da će ova grlobolja uskoro proći."
+    },
+    {
+      "lemma": "misurare",
+      "italian": "misurare",
+      "english": "mjeriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi s temperaturom ili tlakom.",
+      "exampleItalian": "Devi misurare la febbre.",
+      "exampleEnglish": "Moraš izmjeriti temperaturu."
+    },
+    {
+      "lemma": "consigliare",
+      "italian": "consigiare",
+      "english": "savjetovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Što liječnik preporučuje pacijentu.",
+      "exampleItalian": "Il medico mi ha consigliato di riposare.",
+      "exampleEnglish": "Liječnik mi je savjetovao da odmaram."
+    },
+    {
+      "lemma": "riposo",
+      "italian": "il riposo",
+      "english": "odmor",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Važan dio terapije kod prehlade.",
+      "exampleItalian": "Ho bisogno di qualche giorno di riposo.",
+      "exampleEnglish": "Trebam nekoliko dana odmora."
+    }
+  ],
+  "dialogue": {
+    "setting": "Pacijent dolazi u liječničku ordinaciju i žali se na simptome prehlade.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Dottore",
+        "italian": "Buongiorno, dica pure. Che cosa le succede?",
+        "english": "Dobar dan, recite slobodno. Što vam se događa?",
+        "note": "Liječnik koristi formalno obraćanje 'Le'.",
+        "keyTokens": [
+          {
+            "surface": "succede",
+            "lemma": "succedere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "događa se",
+            "grammarNote": "Prezent glagola succedere u 3. licu jednine."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno dottore. Mi sono svegliato con la febbre alta e un forte mal di testa.",
+        "english": "Dobar dan, doktore. Probudio sam se s visokom temperaturom i jakom glavoboljom.",
+        "note": "Upotreba povratnog glagola u passato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "Mi sono svegliato",
+            "lemma": "svegliarsi",
+            "partOfSpeech": "glagol (povratni)",
+            "contextualMeaning": "probudio sam se",
+            "grammarNote": "Passato prossimo s pomoćnim glagolom essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Dottore",
+        "italian": "Capisco. Da quanto tempo ha questi sintomi?",
+        "english": "Razumijem. Koliko dugo imate ove simptome?",
+        "note": "Standardno pitanje za anamnezu.",
+        "keyTokens": [
+          {
+            "surface": "sintomi",
+            "lemma": "sintomo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "simptomi",
+            "grammarNote": "Množina imenice sintomo."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sto male da ieri sera. E adesso sto anche tossendo molto.",
+        "english": "Loše se osjećam od sinoć. A sada i jako kašljem.",
+        "note": "Kombinacija opisa stanja i radnje u tijeku.",
+        "keyTokens": [
+          {
+            "surface": "sto tossendo",
+            "lemma": "tossire",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "kašljem (upravo)",
+            "grammarNote": "Konstrukcija stare + gerund."
+          }
+        ]
+      },
+      {
+        "speaker": "Dottore",
+        "italian": "Vediamo un po'. Le misuro la pressione e controllo la gola.",
+        "english": "Da vidimo malo. Izmjerit ću vam tlak i pregledati grlo.",
+        "note": "Liječnik najavljuje svoje radnje.",
+        "keyTokens": [
+          {
+            "surface": "pressione",
+            "lemma": "pressione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "tlak",
+            "grammarNote": "Ženski rod, često uz glagol misurare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Va bene. Spero non sia nulla di grave.",
+        "english": "U redu. Nadam se da nije ništa ozbiljno.",
+        "note": "Izražavanje nade.",
+        "keyTokens": [
+          {
+            "surface": "grave",
+            "lemma": "grave",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "ozbiljno",
+            "grammarNote": "Pridjev s jednim oblikom za muški i ženski rod."
+          }
+        ]
+      },
+      {
+        "speaker": "Dottore",
+        "italian": "Tranquillo, è solo una forte influenza. Le prescrivo uno sciroppo e riposo assoluto.",
+        "english": "Mirno, to je samo jaka gripa. Propisujem vam sirup i strogo mirovanje.",
+        "note": "Umirivanje pacijenta i preporuka terapije.",
+        "keyTokens": [
+          {
+            "surface": "influenza",
+            "lemma": "influenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "gripa",
+            "grammarNote": "Označava sezonsku prehladu ili gripu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Grazie mille dottore, arrivederci.",
+        "english": "Puno hvala doktore, do viđenja.",
+        "note": "Ljubazan završetak razgovora.",
+        "keyTokens": [
+          {
+            "surface": "arrivederci",
+            "lemma": "arrivederci",
+            "partOfSpeech": "uzvik",
+            "contextualMeaning": "do viđenja",
+            "grammarNote": "Standardni pozdrav pri odlasku."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Ieri mattina ___ svegliato con un forte mal di testa.",
+      "answer": "mi sono",
+      "distractors": [
+        "ho mi",
+        "sono mi",
+        "mi ho"
+      ],
+      "englishTranslation": "Jučer ujutro probudio sam se s jakom glavoboljom.",
+      "grammarTag": "reflexive_passato_prossimo",
+      "explanationEnglish": "Povratni glagol u passato prossimo traži zamjenicu mi i pomoćni glagol essere."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Adesso sto ___ le medicine prescritte dal medico.",
+      "answer": "prendendo",
+      "distractors": [
+        "prendere",
+        "preso"
+      ],
+      "englishTranslation": "Sada uzimam lijekove koje je propisao liječnik.",
+      "grammarTag": "stare_gerundio",
+      "explanationEnglish": "Konstrukcija stare + gerund za glagole na -ere koristi nastavak -endo."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il medico mi ha ___ di stare a riposo per tre giorni.",
+      "answer": "consigliato",
+      "distractors": [
+        "consigliare",
+        "consigliata",
+        "consiglio"
+      ],
+      "englishTranslation": "Liječnik mi je savjetovao da mirujem tri dana.",
+      "grammarTag": "health_vocabulary",
+      "explanationEnglish": "Particip prošli glagola consigliare koristi se s pomoćnim glagolom avere."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ho la febbre alta e non mi sento ___.",
+      "answer": "bene",
+      "distractors": [
+        "buono",
+        "male",
+        "meglio"
+      ],
+      "englishTranslation": "Imam visoku temperaturu i ne osjećam se dobro.",
+      "grammarTag": "health_vocabulary",
+      "explanationEnglish": "Izraz 'sentirsi bene' znači osjećati se dobro."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "sentirsi",
+      "tense": "passato prossimo",
+      "person": "io (m)",
+      "contextSentenceWithBlank": "Ieri ___ male tutto il giorno.",
+      "conjugatedAnswer": "mi sono sentito",
+      "distractors": [
+        "ho sentito",
+        "sono sentito",
+        "mi ho sentito"
+      ],
+      "englishTranslation": "Jučer sam se cijeli dan osjećao loše.",
+      "explanationEnglish": "Povratni glagol u passato prossimo za muški rod jednine."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "misurare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Adesso ti ___ la febbre con questo termometro.",
+      "conjugatedAnswer": "misuro",
+      "distractors": [
+        "misuri",
+        "misura",
+        "misuriamo"
+      ],
+      "englishTranslation": "Sada ti mjerim temperaturu s ovim toplomjerom.",
+      "explanationEnglish": "Prezent glagola misurare za 1. lice jednine (io)."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "passare",
+      "tense": "futuro semplice",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Spero che questo mal di gola ___ presto.",
+      "conjugatedAnswer": "passi",
+      "distractors": [
+        "passa",
+        "passerà",
+        "passerebbe"
+      ],
+      "englishTranslation": "Nadam se da će ova grlobolja uskoro proći.",
+      "explanationEnglish": "Konjunktiv prezenta koristi se nakon izraza nade i želje."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "stare",
+      "tense": "stare + gerundio",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ a casa perché siamo ammalati.",
+      "conjugatedAnswer": "stiamo riposando",
+      "distractors": [
+        "state riposando",
+        "stanno riposando",
+        "stiamo riposato"
+      ],
+      "englishTranslation": "Mi odmaramo kod kuće jer smo bolesni.",
+      "explanationEnglish": "Oblik za 1. lice množine u trajnoj radnji."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Probudio sam se s visokom temperaturom.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi sono svegliato con la febbre alta.",
+      "acceptableVariants": [
+        "Mi sono svegliato con la febbre alta."
+      ],
+      "keyGrammarPoint": "Povratni glagol u passato prossimo s pomoćnim glagolom essere."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Loše se osjećam od jučer.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi sento male da ieri.",
+      "acceptableVariants": [
+        "Sto male da ieri."
+      ],
+      "keyGrammarPoint": "Izražavanje trajanja stanja s prijedlogom da."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Upravljam uzimanjem ovog sirupa.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Sto prendendo questo sciroppo.",
+      "acceptableVariants": [
+        "Sto prendendo questo sciroppo."
+      ],
+      "keyGrammarPoint": "Konstrukcija stare + gerund za radnju u tijeku."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la visita medica",
+      "croatian": "liječnički pregled"
+    },
+    {
+      "italian": "la febbre",
+      "croatian": "temperatura"
+    },
+    {
+      "italian": "la tosse",
+      "croatian": "kašalj"
+    },
+    {
+      "italian": "il mal di testa",
+      "croatian": "glavobolja"
+    },
+    {
+      "italian": "la ricetta",
+      "croatian": "recept"
+    },
+    {
+      "italian": "la farmacia",
+      "croatian": "ljekarna"
+    },
+    {
+      "italian": "stare male",
+      "croatian": "osjećati se loše"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite liječniku da se od jučer osjećate loše i da imate temperaturu.",
+      "targetItalian": "Dottore, mi sento male da ieri e ho la febbre.",
+      "acceptableVariants": [
+        "Buongiorno dottore, sto male da ieri con la febbre."
+      ],
+      "whyExplanation": "Kombinacija opisa stanja u prezentu i izraza trajanja s prijedlogom da."
+    },
+    {
+      "cueCroatian": "Upitajte liječnika trebate li piti ovaj sirup tri puta dnevno.",
+      "targetItalian": "Devo prendere questo sciroppo tre volte al giorno?",
+      "acceptableVariants": [
+        "Bisogna prendere questo sciroppo tre volte al giorno?"
+      ],
+      "whyExplanation": "Korištenje modalnog glagola dovere za upit o doziranju lijeka."
+    }
+  ]
+}

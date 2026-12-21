@@ -480,4 +480,118 @@ export const CURRICULUM_MODULES: readonly CurriculumModule[] = [
       "Rasprava, medijska analiza, parafraziranje složenih stavova, suptilno neslaganje i ironija",
     grammar_tags: ["reported_speech_past", "pragmatic_particles", "register_nuance"],
   },
+
+  // =========================================================================
+  // CEFR C1 (10 modula: C1.01 – C1.10)
+  // =========================================================================
+  {
+    id: "C1.01",
+    cefr_level: "C1",
+    order_index: 41,
+    title: "Passato remoto i pripovijedanje",
+    grammar_focus:
+      "Potpuno aktivno vladanje pravilnim i nepravilnim oblicima passato remoto (visse, scelse, decise, chiese, rispose, nacque, prese, fece); stilska i regionalna razlika prema passato prossimo i imperfetto u književnosti, povijesti i na jugu Italije",
+    lexical_focus:
+      "Književni pripovjedni izraz, povijesne prekretnice, biografije, pripovijedanje s juga Italije",
+    grammar_tags: ["passato_remoto_mastery", "literary_narrative", "regional_tense_contrast"],
+  },
+  {
+    id: "C1.02",
+    cefr_level: "C1",
+    order_index: 42,
+    title: "Congiuntivo trapassato i mješoviti pogodbeni oblici",
+    grammar_focus:
+      "Mješoviti pogodbeni oblici (periodo ipotetico misto: prošli uzrok + sadašnja posljedica i obrnuto), izostavljanje 'se' (inversione / gerundio ipotetico), te finese žaljenja i naknadne procjene uz congiuntivo trapassato",
+    lexical_focus:
+      "Alternativni scenariji, strateško odlučivanje, suptilna žaljenja, retrospektivna analiza",
+    grammar_tags: ["congiuntivo_trapassato", "periodo_ipotetico_misto", "hypothetical_nuance"],
+  },
+  {
+    id: "C1.03",
+    cefr_level: "C1",
+    order_index: 43,
+    title: "Implicitne rečenice (gerundio, participio, infinito)",
+    grammar_focus:
+      "Sažimanje složenih zavisnih rečenica u prirodne implicitne konstrukcije: gerundio semplice/composto (uzročni, dopusni, pogodbeni), participio passato assoluto i infinito passato (dopo aver..., per non aver..., pur essendo...)",
+    lexical_focus:
+      "Sažeto akademsko i uredničko pisanje, govorna ekonomija, prijelazi među argumentima",
+    grammar_tags: ["implicit_clauses_c1", "gerundio_composto", "participio_assoluto"],
+  },
+  {
+    id: "C1.04",
+    cefr_level: "C1",
+    order_index: 44,
+    title: "Nominalizacija i visoki javni / poslovni stil",
+    grammar_focus:
+      "Pretvorba glagolskih struktura u imenske skupine (nominalizacija), formalni pasiv s venire/andare, bezlične institucionalne formule te pravno-administrativna sintaksa",
+    lexical_focus:
+      "Novinski članci, ugovori, formalni e-mailovi, službena priopćenja, institucionalni vokabular",
+    grammar_tags: ["nominalization", "formal_business_style", "institutional_italian"],
+  },
+  {
+    id: "C1.05",
+    cefr_level: "C1",
+    order_index: 45,
+    title: "Diskursni markeri, naglašavanje i red riječi",
+    grammar_focus:
+      "Informacijska struktura rečenice: dislocazione a sinistra i a destra s obveznim povratnim zamjenicama (il caffè lo prendo dopo), frase scissa (è lui che...), tema sospeso te konektori visokog registra (eppure, bensì, ciononostante, tutt'al più)",
+    lexical_focus:
+      "Retoričko naglašavanje, kontrastiranje argumenata, prirodni tok razgovora i eseja",
+    grammar_tags: ["dislocazione", "frase_scissa", "discourse_markers_c1"],
+  },
+  {
+    id: "C1.06",
+    cefr_level: "C1",
+    order_index: 46,
+    title: "Idiomi, metafore i živi kolokvijalni registri",
+    grammar_focus:
+      "Napredni pronominalni glagoli (andarsene, cavarsela, prendersela, darci dentro, farcela, venirne a capo), metaforičke kolokacije i brzo prebacivanje iz formalnog registra u duhoviti, izravni govor",
+    lexical_focus:
+      "Živi idiomi, slikovite metafore, svakodnevni humor, kulturne reference i ulična elegancija",
+    grammar_tags: ["verbi_pronominali_c1", "idioms_metaphors", "register_switching"],
+  },
+  {
+    id: "C1.07",
+    cefr_level: "C1",
+    order_index: 47,
+    title: "Ironija, ublažavanje i diplomatska rasprava",
+    grammar_focus:
+      "Pragmatičko ublažavanje (epistemički futur, kondicional ograđivanja, litota, 'diciamo che', 'a dire il vero'), suptilna ironija putem intonacije i poretka riječi te konstruktivno neslaganje",
+    lexical_focus:
+      "Argumentacija, kulturno neslaganje, suptilno uvjeravanje, pregovaračka diplomacija",
+    grammar_tags: ["hedging_pragmatics", "irony_register", "diplomatic_disagreement"],
+  },
+  {
+    id: "C1.08",
+    cefr_level: "C1",
+    order_index: 48,
+    title: "Talijanski tisak, kultura i društvene teme",
+    grammar_focus:
+      "Novinarska i kritička sintaksa: kondicional novinarskog ograđivanja (avrebbe dichiarato), citiranje i parafraziranje tuđih teza, složeni relativni veznici (il che, laddove, qualora)",
+    lexical_focus:
+      "Urednički komentari, filmske i književne recenzije, društvene nijanse, kulturna kritika",
+    grammar_tags: ["press_syntax", "journalistic_conditional", "cultural_commentary"],
+  },
+  {
+    id: "C1.09",
+    cefr_level: "C1",
+    order_index: 49,
+    title: "Fine zamke za govornike hrvatskog na C1 razini",
+    grammar_focus:
+      "Suptilne razlike sinonima i registra (sapere/conoscere, riuscire/potere, chiedere/domandare, magari/forse, ormai/già), lažni prijatelji visokog registra i izbjegavanje doslovnih hrvatskih kalkova (izostavljanje/upotreba člana, prijedložne rekcije)",
+    lexical_focus:
+      "Precizne kolokacije, lažni prijatelji visokog registra, semantičke nijanse, leksička preciznost",
+    grammar_tags: ["croatian_c1_traps", "high_register_false_friends", "collocation_precision"],
+  },
+  {
+    id: "C1.10",
+    cefr_level: "C1",
+    order_index: 50,
+    title: "Sloboda izražavanja i majstorstvo",
+    grammar_focus:
+      "Sinteza svih registara i struktura C1 razine: svjesno prebacivanje između književnog, poslovnog, novinarskog i kolokvijalnog talijanskog bez gubitka gramatičke točnosti",
+    lexical_focus:
+      "Sveobuhvatna komunikacijska sloboda, stilska fleksibilnost, priprema za završni C1 ispit",
+    grammar_tags: ["c1_synthesis", "stylistic_mastery", "c1_exam_readiness"],
+  },
 ];

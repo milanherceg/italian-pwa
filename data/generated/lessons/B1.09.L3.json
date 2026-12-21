@@ -1,0 +1,573 @@
+{
+  "meta": {
+    "lessonId": "B1.09.L3",
+    "moduleId": "B1.09",
+    "cefrLevel": "B1",
+    "orderIndex": 3,
+    "title": "Vježba: Formalni imperativ i uzročni veznici",
+    "objective": "Uvježbavanje formalnog imperativa s priloškim zamjenicama i naprednim uzročnim veznicima u poslovnom kontekstu.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "formal_imperative",
+      "imperative_with_pronouns",
+      "causal_connectors"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Formalni imperativ i uzročne rečenice na razini B1",
+    "conciseRule": "Formalni imperativ za personiranje (vi/Lei) gradi se pomoću prezenta konjunktiva. Kada koristimo nenaglašene zamjenice (mi, ti, lo, la, li, le, ne) s imperativom u obliku Lei, one obavezno dolaze ispred glagola, dok se u neformalnom obliku (tu) potvrdne zamjenice spajaju iza glagola. Za izražavanje uzroka koristimo veznike siccome, poiché i dato che na početku rečenice.",
+    "quickHook": "U čemu je fora? Kod formalnog obraćanja uvijek krekirate oblik konjunktiva i zamjenica ide ISPRED, dok u neformalnom ide iza i lijepi se na glagol!",
+    "patternFormula": "[Veznik: siccome / poiché] + [Rečenica] + [Lei oblik konjunktiva] + [Zamjenica ispred]",
+    "patternTable": [
+      {
+        "cue": "Lei (kompilirati dokument)",
+        "form": "lo compili",
+        "example": "La prego, lo compili subito."
+      },
+      {
+        "cue": "Lei (reći meni)",
+        "form": "me lo dica",
+        "example": "Per favore, me lo dica chiaramente."
+      },
+      {
+        "cue": "Lei negacija (ne brinuti se)",
+        "form": "non si preoccupi",
+        "example": "Signore, non si preoccupi di questo."
+      },
+      {
+        "cue": "Uzrok (budući da)",
+        "form": "siccome / poiché",
+        "example": "Poiché il sistema è lento, aspetti un attimo."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje zapovijedi ili zamolbe osobi koju viđamo",
+        "croatianLogic": "Hrvatski koristi glagol u imperativu drugog lica množine (npr. 'pošaljite mi to').",
+        "italianLogic": "Talijanski koristi treće lice jednine konjunktiva prezenta uz zamjenicu 'Lei' (npr. 'me lo invii').",
+        "takeaway": "Pamti: u talijanskom poslovnom jeziku formalna zapovijed zvuči kao pristojna molba kroz konjunktiv."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje neformalnog spajanja zamjenica (compilalo) s formalnim oblikom koji zahtijeva zamjenicu ispred (lo compili).",
+      "Korištenje pogrešnih uzročnih veznika u formalnim e-mail porukama."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Compilalo subito, Professore!",
+        "right": "Lo compili subito, Professore!",
+        "explanation": "Uz formalno obraćanje (Professore) i imperativ Lei, zamjenica mora stajati ispred glagola."
+      },
+      {
+        "wrong": "Perché il programma non funziona, telefono.",
+        "right": "Siccome il programma non funziona, chiamo.",
+        "explanation": "Za uvodno objašnjenje uzroka na početku rečenice na razini B1 češće koristimo siccome ili poiché."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Siccome ci sono problemi tecnici, la prego di riavviare il computer.",
+        "english": "Budući da postoje tehnički problemi, molim vas da ponovno pokrenete računalo.",
+        "highlight": "Siccome"
+      },
+      {
+        "italian": "Signor Rossi, mi invii il rapporto entro le ore quattordici.",
+        "english": "Gospodine Rossi, pošaljite mi izvještaj do četrnaest sati.",
+        "highlight": "mi invii"
+      },
+      {
+        "italian": "Poiché la linea è instabile, non si preoccupi se la chiamata cade.",
+        "english": "Budući da je linija nestabilna, nemojte brinuti ako se poziv prekine.",
+        "highlight": "non si preoccupi"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "siccome",
+      "italian": "siccome",
+      "english": "budući da, jer",
+      "partOfSpeech": "veznik",
+      "usageNote": "Koristi se obavezno na početku rečenice za uvod u uzrok.",
+      "exampleItalian": "Siccome il server è occupato, attendere prego.",
+      "exampleEnglish": "Budući da je poslužitelj zauzet, molimo pričekajte."
+    },
+    {
+      "lemma": "poiché",
+      "italian": "poiché",
+      "english": "budući da, jer (formalnije)",
+      "partOfSpeech": "veznik",
+      "usageNote": "Izrazito formalan uzročni veznik u poslovnoj korespondenciji.",
+      "exampleItalian": "Poiché mancano i dati, non possiamo procedere.",
+      "exampleEnglish": "Budući da nedostaju podaci, ne možemo nastaviti."
+    },
+    {
+      "lemma": "quindi",
+      "italian": "quindi",
+      "english": "stoga, dakle",
+      "partOfSpeech": "prilog / veznik",
+      "usageNote": "Označava posljedicu ili zaključak u rečenici.",
+      "exampleItalian": "Il file è corrotto, quindi deve ricrearlo.",
+      "exampleEnglish": "Datoteka je oštećena, stoga je morate ponovno izraditi."
+    },
+    {
+      "lemma": "dato che",
+      "italian": "dato che",
+      "english": "s obzirom na to da",
+      "partOfSpeech": "veznik",
+      "usageNote": "Sinonim za siccome, koristi se u neutralnom i formalnom registru.",
+      "exampleItalian": "Dato che Lei ha i permessi, modifichi pure il file.",
+      "exampleEnglish": "S obzirom na to da Vi imate dozvole, slobodno uredite datoteku."
+    },
+    {
+      "lemma": "la password",
+      "italian": "la password",
+      "english": "lozinka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Engleska posuđenica koja se koristi u IT kontekstu.",
+      "exampleItalian": "Mi dica la sua nuova password temporanea.",
+      "exampleEnglish": "Recite mi svoju novu privremenu lozinku."
+    },
+    {
+      "lemma": "il file",
+      "italian": "il file",
+      "english": "datoteka",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Osnovni informatički pojam.",
+      "exampleItalian": "La prego di allegare il file corretto.",
+      "exampleEnglish": "Molim vas da priložite ispravnu datoteku."
+    },
+    {
+      "lemma": "la procedura",
+      "italian": "la procedura",
+      "english": "postupak, procedura",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava formalni korak u radu.",
+      "exampleItalian": "Segua attentamente questa procedura di sicurezza.",
+      "exampleEnglish": "Pažljivo pratite ovu sigurnosnu proceduru."
+    },
+    {
+      "lemma": "risolvere",
+      "italian": "risolvere",
+      "english": "riješiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (prošlo vrijeme: ho risolto).",
+      "exampleItalian": "Cerchiamo di risolvere questo guasto insieme.",
+      "exampleEnglish": "Pokušajmo zajedno riješiti ovaj kvar."
+    },
+    {
+      "lemma": "aggiornare",
+      "italian": "aggiornare",
+      "english": "ažurirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Čest glagol u tehničkoj podršci.",
+      "exampleItalian": "La prego di aggiornare il software.",
+      "exampleEnglish": "Molim vas da ažurirate softver."
+    },
+    {
+      "lemma": "preoccuparsi",
+      "italian": "preoccuparsi",
+      "english": "zabrinjavati se",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "U formalnom imperativu glasi: non si preoccupi.",
+      "exampleItalian": "Non si preoccupi per il ritardo.",
+      "exampleEnglish": "Ne brinite se zbog kašnjenja."
+    },
+    {
+      "lemma": "allegare",
+      "italian": "allegare",
+      "english": "priložiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se uz slanje dokumenata i datoteka.",
+      "exampleItalian": "Mi allegu il documento firmato.",
+      "exampleEnglish": "Priložite mi potpisani dokument."
+    },
+    {
+      "lemma": "il sistema",
+      "italian": "il sistema",
+      "english": "sustav",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Muški rod, množina je i sistemi.",
+      "exampleItalian": "Il sistema informatico è momentaneamente bloccato.",
+      "exampleEnglish": "Informatički sustav je trenutno blokiran."
+    },
+    {
+      "lemma": "la richiesta",
+      "italian": "la richiesta",
+      "english": "zahtjev",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Službeni zahtjev ili molba.",
+      "exampleItalian": "Ho ricevuto la sua richiesta di supporto.",
+      "exampleEnglish": "Primio sam vaš zahtjev za podršku."
+    },
+    {
+      "lemma": "verificare",
+      "italian": "verificare",
+      "english": "provjeriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Standardni glagol za kontrolu podataka.",
+      "exampleItalian": "Verifichi la connessione internet, la prego.",
+      "exampleEnglish": "Provjerite internetsku vezu, molim vas."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu za tehničku podršku, voditelj IT odjela gospodin Bianchi razgovara s klijentom gospodinom Marinom koji ima problema s pristupom korporativnoj mreži.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Bianchi",
+        "italian": "Buongiorno signor Marino, siccome mi ha scritto che il sistema non risponde, vediamo insieme cosa succede.",
+        "english": "Dobar dan gospodine Marino, budući da ste mi pisali kako sustav ne odgovara, pogledajmo zajedno što se događa.",
+        "note": "Uvodna rečenica s veznikom siccome i glagolom u prvom licu množine.",
+        "keyTokens": [
+          {
+            "surface": "siccome",
+            "lemma": "siccome",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "budući da",
+            "grammarNote": "Uvodi uzročnu rečenicu na početku."
+          }
+        ]
+      },
+      {
+        "speaker": "Marino",
+        "italian": "Buongiorno ingegnere. Poiché ho urgentemente bisogno di accedere ai file, la prego di aiutarmi.",
+        "english": "Dobar dan inženjere. Budući da hitno trebam pristup datotekama, molim vas da mi pomognete.",
+        "note": "Upotreba formalnog veznika poiché i zamolbe.",
+        "keyTokens": [
+          {
+            "surface": "Poiché",
+            "lemma": "poiché",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "budući da",
+            "grammarNote": "Formalna alternativa za siccome."
+          }
+        ]
+      },
+      {
+        "speaker": "Bianchi",
+        "italian": "Certamente signor Marino. Innanzitutto, non si preoccupi, risolveremo tutto in pochi minuti.",
+        "english": "Svakako gospodine Marino. Prije svega, ne brinite se, riješit ćemo sve u nekoliko minuta.",
+        "note": "Formalni imperativ u niječnom obliku.",
+        "keyTokens": [
+          {
+            "surface": "non si preoccupi",
+            "lemma": "preoccuparsi",
+            "partOfSpeech": "povratni glagol (formalni imperativ)",
+            "contextualMeaning": "ne brinite se",
+            "grammarNote": "Konjunktiv prezenta s povratnom zamjenicom si ispred."
+          }
+        ]
+      },
+      {
+        "speaker": "Marino",
+        "italian": "Grazie. Ditemi cosa devo fare esattamente sul mio schermo.",
+        "english": "Hvala. Recite mi što točno moram učiniti na svom ekranu.",
+        "note": "Neformalno obraćanje u množini (voi).",
+        "keyTokens": [
+          {
+            "surface": "Ditemi",
+            "lemma": "dire",
+            "partOfSpeech": "glagol (imperativ)",
+            "contextualMeaning": "recite mi",
+            "grammarNote": "Imperativ glagola dire za drugo lice množine sa spojenom zamjenom."
+          }
+        ]
+      },
+      {
+        "speaker": "Bianchi",
+        "italian": "Prima di tutto, mi invii la schermata d'errore via e-mail.",
+        "english": "Prije svega, pošaljite mi snimku zaslona s pogreškom putem e-pošte.",
+        "note": "Formalni imperativ s dvije zamjenice.",
+        "keyTokens": [
+          {
+            "surface": "mi invii",
+            "lemma": "inviare",
+            "partOfSpeech": "glagol (formalni imperativ)",
+            "contextualMeaning": "pošaljite mi",
+            "grammarNote": "Konjunktiv prezenta trećeg lica jednine (Lei) s prethodnom zamjenicom."
+          }
+        ]
+      },
+      {
+        "speaker": "Marino",
+        "italian": "Va bene, ho fatto. Dato che il file è pronto, lo allegato subito.",
+        "english": "U redu, učinio sam to. S obzirom na to da je datoteka spremna, prilažem ju odmah.",
+        "note": "Uporaba veznika dato che za uzrok.",
+        "keyTokens": [
+          {
+            "surface": "Dato che",
+            "lemma": "dato che",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "s obzirom na to da",
+            "grammarNote": "Veznik za izražavanje uzroka u rečenici."
+          }
+        ]
+      },
+      {
+        "speaker": "Bianchi",
+        "italian": "Ottimo. Adesso verifichi la sua connessione di rete e inserisca la nuova password.",
+        "english": "Odlično. Sada provjerite svoju mrežnu vezu i unesite novu lozinku.",
+        "note": "Nizanje dvaju formalnih imperativa.",
+        "keyTokens": [
+          {
+            "surface": "verifichi",
+            "lemma": "verificare",
+            "partOfSpeech": "glagol (formalni imperativ)",
+            "contextualMeaning": "provjerite",
+            "grammarNote": "Oblik trećeg lica jednine konjunktiva."
+          }
+        ]
+      },
+      {
+        "speaker": "Marino",
+        "italian": "Fatto. Il sistema funziona di nuovo, quindi La ringrazio molto per l'assistenza tempestiva.",
+        "english": "Učinjeno. Sustav ponovno radi, stoga vam puno zahvaljujem na brzoj pomoći.",
+        "note": "Zaključak s veznikom quindi i formalnim obraćanjem.",
+        "keyTokens": [
+          {
+            "surface": "quindi",
+            "lemma": "quindi",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "stoga",
+            "grammarNote": "Veznik za izražavanje posljedice."
+          }
+        ]
+      },
+      {
+        "speaker": "Bianchi",
+        "italian": "Di nulla, signor Marino. Se ha altri problemi, mi contatti senza esitazione.",
+        "english": "Nema na čemu, gospodine Marino. Ako budete imali drugih problema, kontaktirajte me bez oklijevanja.",
+        "note": "Završni poziv na suradnju s formalnim imperativom.",
+        "keyTokens": [
+          {
+            "surface": "mi contatti",
+            "lemma": "contattare",
+            "partOfSpeech": "glagol (formalni imperativ)",
+            "contextualMeaning": "kontaktirajte me",
+            "grammarNote": "Formalni imperativ s zamjenicom mi ispred glagola."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ il server è sovraccarico, la prego di attendere qualche minuto.",
+      "answer": "Siccome",
+      "distractors": [
+        "Quindi",
+        "Nonostante",
+        "Mentre"
+      ],
+      "englishTranslation": "Budući da je poslužitelj preopterećen, molim vas da pričekate nekoliko minuta.",
+      "grammarTag": "causal_connectors",
+      "explanationEnglish": "Uzročni veznik na početku rečenice koji znači 'budući da' jest siccome.",
+      "whyExplanation": "Siccome se koristi na početku rečenice za uvođenje uzroka."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Signor direttore, ___ subito questo documento importante.",
+      "answer": "firmi",
+      "distractors": [
+        "firma",
+        "firmalo",
+        "firmiamo"
+      ],
+      "englishTranslation": "Gospodine direktore, potpišite odmah ovaj važan dokument.",
+      "grammarTag": "formal_imperative",
+      "explanationEnglish": "Za formalno obraćanje (direttore) u imperativu koristimo konjunktiv prezenta: firmi.",
+      "whyExplanation": "Formalni imperativ za glagol firmare glasi firmi."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "La linea è instabile, ___ non si preoccupi se la chiamata si interrompe.",
+      "answer": "quindi",
+      "distractors": [
+        "siccome",
+        "poiché",
+        "ma"
+      ],
+      "englishTranslation": "Linija je nestabilna, stoga nemojte brinuti ako se poziv prekine.",
+      "grammarTag": "causal_connectors",
+      "explanationEnglish": "Posljedični veznik koji povezuje dvije rečenice jest quindi (stoga).",
+      "whyExplanation": "Quindi izražava logičan zaključak ili posljedicu."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Dottore, ___ questo file e invi_lo al reparto tecnico.",
+      "answer": "scarichi",
+      "distractors": [
+        "scarica",
+        "scaricando",
+        "scarichiamo"
+      ],
+      "englishTranslation": "Doktore, preuzmite ovu datoteku i pošaljite je tehničkom odjelu.",
+      "grammarTag": "formal_imperative",
+      "explanationEnglish": "Za formalnu zapovijed osobi označenoj s Dottore koristimo oblik scarichi.",
+      "whyExplanation": "Glagol scaricare u formalnom imperativu glasi scarichi."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "___ non abbiamo ricevuto la conferma, dobbiamo ripetere la procedura.",
+      "answer": "Poiché",
+      "distractors": [
+        "Quindi",
+        "Oppure",
+        "Anche"
+      ],
+      "englishTranslation": "Budući da nismo primili potvrdu, moramo ponoviti postupak.",
+      "grammarTag": "causal_connectors",
+      "explanationEnglish": "Formalni uzročni veznik koji stoji na početku rečenice jest poiché.",
+      "whyExplanation": "Poiché je odlična formalna alternativa za siccome u poslovnom stilu."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "compilare",
+      "tense": "imperativo formale (Lei)",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Signora Rossi, la prego, ___ il modulo online.",
+      "conjugatedAnswer": "compili",
+      "distractors": [
+        "compila",
+        "compilate",
+        "compiliamo"
+      ],
+      "englishTranslation": "Gospođo Rossi, molim vas, ispunite online obrazac.",
+      "explanationEnglish": "Formalni imperativ glagola compilare za osobu Lei jest compili.",
+      "whyExplanation": "U formalnom imperativu glagoli na -are dobivaju nastavak -i."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "leggere",
+      "tense": "imperativo formale (Lei)",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Professore, ___ attentamente queste istruzioni.",
+      "conjugatedAnswer": "legga",
+      "distractors": [
+        "leggi",
+        "leggete",
+        "leggano"
+      ],
+      "englishTranslation": "Profesore, pažljivo pročitajte ove upute.",
+      "explanationEnglish": "Formalni imperativ glagola leggere za treće lice jednine glasi legga.",
+      "whyExplanation": "Glagoli treće konjugacije na -ere u formalnom imperativu imaju nastavak -a."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "venire",
+      "tense": "imperativo formale (Lei)",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Direttore, ___ nel mio ufficio per favore.",
+      "conjugatedAnswer": "venga",
+      "distractors": [
+        "vieni",
+        "venite",
+        "vengo"
+      ],
+      "englishTranslation": "Direktore, dođite u moj ured molim vas.",
+      "explanationEnglish": "Nepravilan glagol venire u formalnom imperativu glasi venga.",
+      "whyExplanation": "Osnova konjunktiva prezenta glagola venire jest veng-, stoga je oblik venga."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "spedire",
+      "tense": "imperativo formale (Lei)",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Dottoressa, ___ il pacco entro oggi.",
+      "conjugatedAnswer": "spedisca",
+      "distractors": [
+        "spedisci",
+        "spedite",
+        "spediscono"
+      ],
+      "englishTranslation": "Doktorice, pošaljite paket do danas.",
+      "explanationEnglish": "Glagol spedire s umetkom -isc- u formalnom imperativu glasi spedisca.",
+      "whyExplanation": "Glagoli s nastavkom -isc- zadržavaju taj umetak u obliku konjunktiva."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Budući da sustav ne radi, molim vas da nazovete tehničku podršku.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Siccome il sistema non funziona, la prego di chiamare il supporto tecnico.",
+      "acceptableVariants": [
+        "Poiché il sistema non funziona, chiami il supporto tecnico per favore."
+      ],
+      "keyGrammarPoint": "Kombinacija uzročnog veznika siccome i formalnog imperativa la prego."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Gospodine Bianchi, nemojte brinuti zbog ove pogreške.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Signor Bianchi, non si preoccupi di questo errore.",
+      "acceptableVariants": [
+        "Signor Bianchi, non si preoccupi per questo errore."
+      ],
+      "keyGrammarPoint": "Niječni formalni imperativ s povratnom zamjenicom ispred glagola."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "S obzirom na to da je datoteka prevelika, pošaljite mi poveznicu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dato che il file è troppo grande, mi invii il link.",
+      "acceptableVariants": [
+        "Siccome il file è troppo grande, mi mandi il collegamento."
+      ],
+      "keyGrammarPoint": "Upotreba dato che i formalnog imperativa s predmetnom zamjenicom mi."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "siccome",
+      "croatian": "budući da"
+    },
+    {
+      "italian": "poiché",
+      "croatian": "budući da (formalno)"
+    },
+    {
+      "italian": "quindi",
+      "croatian": "stoga, dakle"
+    },
+    {
+      "italian": "non si preoccupi",
+      "croatian": "ne brinite se"
+    },
+    {
+      "italian": "mi invii",
+      "croatian": "pošaljite mi"
+    },
+    {
+      "italian": "la procedura",
+      "croatian": "postupak"
+    },
+    {
+      "italian": "la richiesta",
+      "croatian": "zahtjev"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite poslovnom partneru da ne brine i da pošalje datoteku.",
+      "targetItalian": "Non si preoccupi e mi invii il file.",
+      "acceptableVariants": [
+        "Stia tranquillo e mi mandi la documentazione."
+      ],
+      "whyExplanation": "Kombiniranje dvaju formalnih imperativa u jednoj rečenici za tečnu komunikaciju."
+    },
+    {
+      "cueCroatian": "Objasnite da zbog kvara na mreži morate prekinuti poziv.",
+      "targetItalian": "Siccome c'è un guasto di rete, devo interrompere la chiamata.",
+      "acceptableVariants": [
+        "Poiché la rete non va, devo chiudere la chiamata."
+      ],
+      "whyExplanation": "Izražavanje uzroka s veznikom siccome praćenim izjavnom rečenicom."
+    }
+  ]
+}

@@ -173,6 +173,30 @@ const CHAPTER_STAMP_META: Record<
       },
     ],
   },
+  C1: {
+    stampTitle: "Timbro di Maestria",
+    subtitle: "Poglavlje C1 · Bologna i Napulj",
+    code: "IT · BOLOGNA · C1",
+    tiltDeg: -4,
+    shape: "circle",
+    inkColor: "terracotta",
+    culturalNoteHr:
+      "Pod arkadama Bologne i u živim raspravama Napulja talijanski postaje alat za finu ironiju, diplomaciju, književnost i potpun izričaj.",
+    phrases: [
+      {
+        italian: "Ciononostante, ritengo che la proposta vada rivista.",
+        croatian: "Unatoč tome, smatram da prijedlog treba revidirati.",
+      },
+      {
+        italian: "Qualora avessi voluto farlo, me ne sarei accorto prima.",
+        croatian: "Da sam to htio učiniti, bio bih to ranije primijetio.",
+      },
+      {
+        italian: "Alla fin fine, siamo riusciti a venirne a capo.",
+        croatian: "Na kraju krajeva, uspjeli smo tome stati na kraj.",
+      },
+    ],
+  },
 };
 
 export function PassportClient() {

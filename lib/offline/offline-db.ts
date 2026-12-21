@@ -4,7 +4,7 @@ import type { Story } from "@/lib/schemas/story";
 import type { CefrLevel } from "@/lib/types";
 
 const DB_NAME = "italiano-studio-offline-v1";
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 export type OfflineStoreName = "curriculum" | "stories" | "srs" | "syncQueue";
 
@@ -66,8 +66,9 @@ function openOfflineDb(): Promise<IDBDatabase | null> {
     try {
       const request = window.indexedDB.open(DB_NAME, DB_VERSION);
 
-      request.onupgradeneeded = () => {
+      request.onupgradeneeded = (event) => {
         const db = request.result;
+        const tx = request.transaction;
         if (!db.objectStoreNames.contains("curriculum")) {
           db.createObjectStore("curriculum", { keyPath: "id" });
         }
@@ -81,6 +82,18 @@ function openOfflineDb(): Promise<IDBDatabase | null> {
           const store = db.createObjectStore("syncQueue", { keyPath: "id" });
           store.createIndex("dedupeKey", "dedupeKey", { unique: false });
           store.createIndex("createdAt", "createdAt", { unique: false });
+        }
+        // Purge cached lesson/story/SRS server payloads on schema upgrade without wiping pending syncQueue
+        if (event.oldVersion > 0 && event.oldVersion < 2 && tx) {
+          if (db.objectStoreNames.contains("curriculum")) {
+            tx.objectStore("curriculum").clear();
+          }
+          if (db.objectStoreNames.contains("stories")) {
+            tx.objectStore("stories").clear();
+          }
+          if (db.objectStoreNames.contains("srs")) {
+            tx.objectStore("srs").clear();
+          }
         }
       };
 

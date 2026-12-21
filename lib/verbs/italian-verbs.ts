@@ -17,7 +17,9 @@ export type VerbTenseKey =
   | "imperfetto"
   | "futuro"
   | "condizionale"
-  | "congiuntivo";
+  | "congiuntivo"
+  | "passato_remoto"
+  | "congiuntivo_imperfetto";
 
 export interface VerbTenseMeta {
   key: VerbTenseKey;
@@ -32,6 +34,8 @@ export const VERB_TENSES: readonly VerbTenseMeta[] = [
   { key: "futuro", label: "Futuro", cefrLevel: "B1" },
   { key: "condizionale", label: "Condizionale", cefrLevel: "B1" },
   { key: "congiuntivo", label: "Congiuntivo", cefrLevel: "B2" },
+  { key: "passato_remoto", label: "Passato remoto", cefrLevel: "C1" },
+  { key: "congiuntivo_imperfetto", label: "Congiuntivo imperfetto", cefrLevel: "C1" },
 ] as const;
 
 export type VerbGroup = "-are" | "-ere" | "-ire" | "-ire (-isc-)" | "nepravilni" | "povratni";
@@ -46,6 +50,16 @@ export interface VerbSentenceTemplate {
   preferredTenses?: VerbTenseKey[];
 }
 
+export type BaseVerbTenseKey =
+  | "presente"
+  | "passato_prossimo"
+  | "imperfetto"
+  | "futuro"
+  | "condizionale"
+  | "congiuntivo";
+
+export type AdvancedVerbTenseKey = "passato_remoto" | "congiuntivo_imperfetto";
+
 export interface ItalianVerbEntry {
   infinitive: string;
   croatian: string;
@@ -53,7 +67,8 @@ export interface ItalianVerbEntry {
   cefrLevel: CefrLevel;
   auxiliary: "essere" | "avere";
   tip: string;
-  conjugations: Record<VerbTenseKey, ConjugationTuple>;
+  conjugations: Record<BaseVerbTenseKey, ConjugationTuple> &
+    Partial<Record<AdvancedVerbTenseKey, ConjugationTuple>>;
   templates: VerbSentenceTemplate[];
 }
 
@@ -127,6 +142,22 @@ function regAre(stem: string, futureStem?: string): Record<VerbTenseKey, Conjuga
       iDrop ? `${stem}ate` : `${stem}iate`,
       iDrop ? `${stem}no` : `${stem}ino`,
     ],
+    passato_remoto: [
+      `${stem}ai`,
+      `${stem}asti`,
+      `${stem}ò`,
+      `${stem}ammo`,
+      `${stem}aste`,
+      `${stem}arono`,
+    ],
+    congiuntivo_imperfetto: [
+      `${stem}assi`,
+      `${stem}assi`,
+      `${stem}asse`,
+      `${stem}assimo`,
+      `${stem}aste`,
+      `${stem}assero`,
+    ],
   };
 }
 
@@ -162,6 +193,22 @@ function regIre(
     congiuntivo: isc
       ? [`${stem}isca`, `${stem}isca`, `${stem}isca`, `${stem}iamo`, `${stem}iate`, `${stem}iscano`]
       : [`${stem}a`, `${stem}a`, `${stem}a`, `${stem}iamo`, `${stem}iate`, `${stem}ano`],
+    passato_remoto: [
+      `${stem}ii`,
+      `${stem}isti`,
+      `${stem}ì`,
+      `${stem}immo`,
+      `${stem}iste`,
+      `${stem}irono`,
+    ],
+    congiuntivo_imperfetto: [
+      `${stem}issi`,
+      `${stem}issi`,
+      `${stem}isse`,
+      `${stem}issimo`,
+      `${stem}iste`,
+      `${stem}issero`,
+    ],
   };
 }
 
@@ -181,6 +228,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["sarò", "sarai", "sarà", "saremo", "sarete", "saranno"],
       condizionale: ["sarei", "saresti", "sarebbe", "saremmo", "sareste", "sarebbero"],
       congiuntivo: ["sia", "sia", "sia", "siamo", "siate", "siano"],
+      passato_remoto: ["fui", "fosti", "fu", "fummo", "foste", "furono"],
+      congiuntivo_imperfetto: ["fossi", "fossi", "fosse", "fossimo", "foste", "fossero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ molto contento oggi.", croatian: "Ja sam jako sretan danas." },
@@ -188,6 +237,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       { person: "lui/lei", italianWithBlank: "Marco ___ a Roma per lavoro.", croatian: "Marco je u Rimu zbog posla." },
       { person: "noi", italianWithBlank: "Noi ___ amici da dieci anni.", croatian: "Mi smo prijatelji deset godina." },
       { person: "loro", italianWithBlank: "Loro ___ già al ristorante.", croatian: "Oni su već u restoranu." },
+      { person: "lui/lei", italianWithBlank: "Quella decisione ___ una svolta per l'azienda.", croatian: "Ta je odluka bila prekretnica za tvrtku.", preferredTenses: ["passato_remoto"] },
+      { person: "io", italianWithBlank: "Se ___ al tuo posto, accetterei subito.", croatian: "Da sam na tvom mjestu, odmah bih prihvatio.", preferredTenses: ["congiuntivo_imperfetto"] },
     ],
   },
   // 2. avere
@@ -205,6 +256,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["avrò", "avrai", "avrà", "avremo", "avrete", "avranno"],
       condizionale: ["avrei", "avresti", "avrebbe", "avremmo", "avreste", "avrebbero"],
       congiuntivo: ["abbia", "abbia", "abbia", "abbiamo", "abbiate", "abbiano"],
+      passato_remoto: ["ebbi", "avesti", "ebbe", "avemmo", "aveste", "ebbero"],
+      congiuntivo_imperfetto: ["avessi", "avessi", "avesse", "avessimo", "aveste", "avessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ bisogno di un caffè.", croatian: "Treba mi jedna kava." },
@@ -212,6 +265,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       { person: "lui/lei", italianWithBlank: "Sara ___ un appuntamento alle tre.", croatian: "Sara ima sastanak u tri." },
       { person: "noi", italianWithBlank: "Noi ___ due biglietti per il treno.", croatian: "Imamo dvije karte za vlak." },
       { person: "loro", italianWithBlank: "Loro ___ una casa al mare.", croatian: "Oni imaju kuću na moru." },
+      { person: "lui/lei", italianWithBlank: "L'autore ___ un enorme successo a Bologna.", croatian: "Autor je doživio golem uspjeh u Bologni.", preferredTenses: ["passato_remoto"] },
+      { person: "io", italianWithBlank: "Magari ___ più tempo per approfondire il tema!", croatian: "Kad bih barem imao više vremena za produbiti temu!", preferredTenses: ["congiuntivo_imperfetto"] },
     ],
   },
   // 3. fare
@@ -229,12 +284,16 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["farò", "farai", "farà", "faremo", "farete", "faranno"],
       condizionale: ["farei", "faresti", "farebbe", "faremmo", "fareste", "farebbero"],
       congiuntivo: ["faccia", "faccia", "faccia", "facciamo", "facciate", "facciano"],
+      passato_remoto: ["feci", "facesti", "fece", "facemmo", "faceste", "fecero"],
+      congiuntivo_imperfetto: ["facessi", "facessi", "facesse", "facessimo", "faceste", "facessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ colazione al bar.", croatian: "Doručkujem u kafiću." },
       { person: "tu", italianWithBlank: "Che cosa ___ stasera?", croatian: "Što radiš večeras?" },
       { person: "noi", italianWithBlank: "Noi ___ una passeggiata in centro.", croatian: "Mi idemo u šetnju centrom." },
       { person: "voi", italianWithBlank: "Voi ___ sempre un ottimo lavoro.", croatian: "Vi uvijek odradite odličan posao." },
+      { person: "lui/lei", italianWithBlank: "Il regista ___ di tutto per salvare il progetto.", croatian: "Redatelj je učinio sve da spasi projekt.", preferredTenses: ["passato_remoto"] },
+      { person: "noi", italianWithBlank: "Sebbene ___ del nostro meglio, non bastò.", croatian: "Iako smo dali sve od sebe, nije bilo dovoljno.", preferredTenses: ["congiuntivo_imperfetto"] },
     ],
   },
   // 4. andare
@@ -275,6 +334,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["verrò", "verrai", "verrà", "verremo", "verrete", "verranno"],
       condizionale: ["verrei", "verresti", "verrebbe", "verremmo", "verreste", "verrebbero"],
       congiuntivo: ["venga", "venga", "venga", "veniamo", "veniate", "vengano"],
+      passato_remoto: ["venni", "venisti", "venne", "venimmo", "veniste", "vennero"],
+      congiuntivo_imperfetto: ["venissi", "venissi", "venisse", "venissimo", "veniste", "venissero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ con te volentieri.", croatian: "Rado dolazim s tobom." },
@@ -320,6 +381,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["dirò", "dirai", "dirà", "diremo", "direte", "diranno"],
       condizionale: ["direi", "diresti", "direbbe", "diremmo", "direste", "direbbero"],
       congiuntivo: ["dica", "dica", "dica", "diciamo", "diciate", "dicano"],
+      passato_remoto: ["dissi", "dicesti", "disse", "dicemmo", "diceste", "dissero"],
+      congiuntivo_imperfetto: ["dicessi", "dicessi", "dicesse", "dicessimo", "diceste", "dicessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ sempre la verità.", croatian: "Ja uvijek govorim istinu." },
@@ -496,6 +559,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["prenderò", "prenderai", "prenderà", "prenderemo", "prenderete", "prenderanno"],
       condizionale: ["prenderei", "prenderesti", "prenderebbe", "prenderemmo", "prendereste", "prenderebbero"],
       congiuntivo: ["prenda", "prenda", "prenda", "prendiamo", "prendiate", "prendano"],
+      passato_remoto: ["presi", "prendesti", "prese", "prendemmo", "prendeste", "presero"],
+      congiuntivo_imperfetto: ["prendessi", "prendessi", "prendesse", "prendessimo", "prendeste", "prendessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ la metro ogni mattina.", croatian: "Svako jutro idem metroom." },
@@ -518,6 +583,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["vedrò", "vedrai", "vedrà", "vedremo", "vedrete", "vedranno"],
       condizionale: ["vedrei", "vedresti", "vedrebbe", "vedremmo", "vedreste", "vedrebbero"],
       congiuntivo: ["veda", "veda", "veda", "vediamo", "vediate", "vedano"],
+      passato_remoto: ["vidi", "vedesti", "vide", "vedemmo", "vedeste", "videro"],
+      congiuntivo_imperfetto: ["vedessi", "vedessi", "vedesse", "vedessimo", "vedeste", "vedessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ Marco tutti i giorni.", croatian: "Viđam Marca svaki dan." },
@@ -540,6 +607,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["sceglierò", "sceglierai", "sceglierà", "sceglieremo", "sceglierete", "sceglieranno"],
       condizionale: ["sceglierei", "sceglieresti", "sceglierebbe", "sceglieremmo", "scegliereste", "sceglierebbero"],
       congiuntivo: ["scelga", "scelga", "scelga", "scegliamo", "scegliate", "scelgano"],
+      passato_remoto: ["scelsi", "scegliesti", "scelse", "scegliemmo", "sceglieste", "scelsero"],
+      congiuntivo_imperfetto: ["scegliessi", "scegliessi", "scegliesse", "scegliessimo", "sceglieste", "scegliessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ sempre il posto vicino al finestrino.", croatian: "Uvijek biram mjesto uz prozor." },
@@ -655,6 +724,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["scriverò", "scriverai", "scriverà", "scriveremo", "scriverete", "scriveranno"],
       condizionale: ["scriverei", "scriveresti", "scriverebbe", "scriveremmo", "scrivereste", "scriverebbero"],
       congiuntivo: ["scriva", "scriva", "scriva", "scriviamo", "scriviate", "scrivano"],
+      passato_remoto: ["scrissi", "scrivesti", "scrisse", "scrivemmo", "scriveste", "scrissero"],
+      congiuntivo_imperfetto: ["scrivessi", "scrivessi", "scrivesse", "scrivessimo", "scriveste", "scrivessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ un messaggio a Paolo.", croatian: "Pišem poruku Paolu." },
@@ -677,6 +748,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["leggerò", "leggerai", "leggerà", "leggeremo", "leggerete", "leggeranno"],
       condizionale: ["leggerei", "leggeresti", "leggerebbe", "leggeremmo", "leggereste", "leggerebbero"],
       congiuntivo: ["legga", "legga", "legga", "leggiamo", "leggiate", "leggano"],
+      passato_remoto: ["lessi", "leggesti", "lesse", "leggemmo", "leggeste", "lessero"],
+      congiuntivo_imperfetto: ["leggessi", "leggessi", "leggesse", "leggessimo", "leggeste", "leggessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ un romanzo italiano la sera.", croatian: "Navečer čitam talijanski roman." },
@@ -699,6 +772,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["vivrò", "vivrai", "vivrà", "vivremo", "vivrete", "vivranno"],
       condizionale: ["vivrei", "vivresti", "vivrebbe", "vivremmo", "vivreste", "vivrebbero"],
       congiuntivo: ["viva", "viva", "viva", "viviamo", "viviate", "vivano"],
+      passato_remoto: ["vissi", "vivesti", "visse", "vivemmo", "viveste", "vissero"],
+      congiuntivo_imperfetto: ["vivessi", "vivessi", "vivesse", "vivessimo", "viveste", "vivessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ a Zagabria da molti anni.", croatian: "Živim u Zagrebu već mnogo godina." },
@@ -721,6 +796,8 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["chiederò", "chiederai", "chiederà", "chiederemo", "chiederete", "chiederanno"],
       condizionale: ["chiederei", "chiederesti", "chiederebbe", "chiederemmo", "chiedereste", "chiederebbero"],
       congiuntivo: ["chieda", "chieda", "chieda", "chiediamo", "chiediate", "chiedano"],
+      passato_remoto: ["chiesi", "chiedesti", "chiese", "chiedemmo", "chiedeste", "chiesero"],
+      congiuntivo_imperfetto: ["chiedessi", "chiedessi", "chiedesse", "chiedessimo", "chiedeste", "chiedessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ informazioni alla reception.", croatian: "Tražim informacije na recepciji." },
@@ -743,11 +820,62 @@ export const ITALIAN_VERBS: readonly ItalianVerbEntry[] = [
       futuro: ["risponderò", "risponderai", "risponderà", "risponderemo", "risponderete", "risponderanno"],
       condizionale: ["risponderei", "risponderesti", "risponderebbe", "risponderemmo", "rispondereste", "risponderebbero"],
       congiuntivo: ["risponda", "risponda", "risponda", "rispondiamo", "rispondiate", "rispondano"],
+      passato_remoto: ["risposi", "rispondesti", "rispose", "rispondemmo", "rispondeste", "risposero"],
+      congiuntivo_imperfetto: ["rispondessi", "rispondessi", "rispondesse", "rispondessimo", "rispondeste", "rispondessero"],
     },
     templates: [
       { person: "io", italianWithBlank: "Io ___ subito al tuo messaggio.", croatian: "Odmah odgovaram na tvoju poruku." },
       { person: "lui/lei", italianWithBlank: "Luca ___ sempre con gentilezza.", croatian: "Luca uvijek ljubazno odgovara." },
       { person: "voi", italianWithBlank: "Voi ___ alle domande del quiz.", croatian: "Vi odgovarate na pitanja u kvizu." },
+      { person: "lui/lei", italianWithBlank: "Alle critiche della stampa, il direttore ___ con ironia.", croatian: "Na kritike tiska ravnatelj je odgovorio s ironijom.", preferredTenses: ["passato_remoto"] },
+    ],
+  },
+  // 28b. nascere (C1 key irregular)
+  {
+    infinitive: "nascere",
+    croatian: "roditi se / nastati",
+    group: "nepravilni",
+    cefrLevel: "C1",
+    auxiliary: "essere",
+    tip: "U passato prossimo koristi 'essere' + 'nato', a u passato remoto nepravilnu osnovu 'nacqu-' (nacqui, nacque, nacquero).",
+    conjugations: {
+      presente: ["nasco", "nasci", "nasce", "nasciamo", "nascete", "nascono"],
+      passato_prossimo: makePassato("essere", "nato"),
+      imperfetto: ["nascevo", "nascevi", "nasceva", "nascevamo", "nascevate", "nascevano"],
+      futuro: ["nascerò", "nascerai", "nascerà", "nasceremo", "nascerete", "nasceranno"],
+      condizionale: ["nascerei", "nasceresti", "nascerebbe", "nasceremmo", "nascereste", "nascerebbero"],
+      congiuntivo: ["nasca", "nasca", "nasca", "nasciamo", "nasciate", "nascano"],
+      passato_remoto: ["nacqui", "nascesti", "nacque", "nascemmo", "nasceste", "nacquero"],
+      congiuntivo_imperfetto: ["nascessi", "nascessi", "nascesse", "nascessimo", "nasceste", "nascessero"],
+    },
+    templates: [
+      { person: "lui/lei", italianWithBlank: "L'Università di Bologna ___ nel 1088.", croatian: "Sveučilište u Bologni osnovano je (nastalo je) 1088. godine.", preferredTenses: ["passato_remoto"] },
+      { person: "loro", italianWithBlank: "Da quell'incontro ___ diverse collaborazioni culturali.", croatian: "Iz tog susreta nastale su razne kulturne suradnje.", preferredTenses: ["passato_remoto"] },
+      { person: "lui/lei", italianWithBlank: "Qualora ___ un equivoco, chiaritelo subito.", croatian: "Ukoliko bi nastao nesporazum, odmah ga razjasnite.", preferredTenses: ["congiuntivo_imperfetto"] },
+    ],
+  },
+  // 28c. decidere (C1 key irregular)
+  {
+    infinitive: "decidere",
+    croatian: "odlučiti",
+    group: "nepravilni",
+    cefrLevel: "C1",
+    auxiliary: "avere",
+    tip: "Nepravilan particip 'deciso' i osnova u passato remoto 'decis-' (decisi, decise, decisero). Uz infinitiv traži 'di'.",
+    conjugations: {
+      presente: ["decido", "decidi", "decide", "decidiamo", "decidete", "decidono"],
+      passato_prossimo: makePassato("avere", "deciso"),
+      imperfetto: ["decidevo", "decidevi", "decideva", "decidevamo", "decidevate", "decidevano"],
+      futuro: ["deciderò", "deciderai", "deciderà", "decideremo", "deciderete", "decideranno"],
+      condizionale: ["deciderei", "decideresti", "deciderebbe", "decideremmo", "decidereste", "deciderebbero"],
+      congiuntivo: ["decida", "decida", "decida", "decidiamo", "decidiate", "decidano"],
+      passato_remoto: ["decisi", "decidesti", "decise", "decidemmo", "decideste", "decisero"],
+      congiuntivo_imperfetto: ["decidessi", "decidessi", "decidesse", "decidessimo", "decideste", "decidessero"],
+    },
+    templates: [
+      { person: "loro", italianWithBlank: "Dopo lunghe trattative, ___ di firmare l'intesa.", croatian: "Nakon dugih pregovora odlučili su potpisati sporazum.", preferredTenses: ["passato_remoto"] },
+      { person: "io", italianWithBlank: "Se ___ di cambiare rotta ora, dovremmo avvisare tutti.", croatian: "Kad bih sada odlučio promijeniti smjer, morali bismo sve obavijestiti.", preferredTenses: ["congiuntivo_imperfetto"] },
+      { person: "noi", italianWithBlank: "___ insieme quale strategia adottare.", croatian: "Zajedno ćemo odlučiti koju strategiju usvojiti." },
     ],
   },
   // 29. dormire
@@ -899,6 +1027,7 @@ const CEFR_RANK: Record<CefrLevel, number> = {
   A2: 2,
   B1: 3,
   B2: 4,
+  C1: 5,
 };
 
 function shuffleArray<T>(arr: readonly T[]): T[] {
@@ -917,7 +1046,7 @@ function buildSmartDistractors(
   expected: string
 ): string[] {
   const candidates = new Set<string>();
-  const forms = verb.conjugations[tense];
+  const forms = verb.conjugations[tense] ?? [];
 
   // 1. Other persons of the same verb & tense
   for (let i = 0; i < forms.length; i += 1) {
@@ -941,7 +1070,7 @@ function buildSmartDistractors(
   const otherTenses: VerbTenseKey[] = ["presente", "imperfetto", "futuro"];
   for (const ot of otherTenses) {
     if (ot !== tense) {
-      const f = verb.conjugations[ot][personIdx];
+      const f = verb.conjugations[ot]?.[personIdx];
       if (f && f !== expected) candidates.add(f);
     }
   }
@@ -968,32 +1097,48 @@ export function generateVerbDrillSession(params: {
         ? ["presente", "passato_prossimo"]
         : levelFilter === "A2"
           ? ["presente", "passato_prossimo", "imperfetto"]
-          : VERB_TENSES.map((t) => t.key)
+          : levelFilter === "B1"
+            ? ["presente", "passato_prossimo", "imperfetto", "futuro", "condizionale"]
+            : levelFilter === "B2"
+              ? ["presente", "passato_prossimo", "imperfetto", "futuro", "condizionale", "congiuntivo"]
+              : VERB_TENSES.map((t) => t.key)
       : [tense];
+
+  const tenseFilteredVerbs = verbPool.filter((v) =>
+    allowedTenses.some((t) => Boolean(v.conjugations[t]))
+  );
+  const effectiveVerbs = tenseFilteredVerbs.length > 0 ? tenseFilteredVerbs : verbPool;
 
   const questions: LocalVerbDrillQuestion[] = [];
   const usedSignatures = new Set<string>();
-  const shuffledVerbs = shuffleArray(verbPool);
+  const shuffledVerbs = shuffleArray(effectiveVerbs);
 
   let guard = 0;
-  while (questions.length < count && guard < count * 12) {
+  while (questions.length < count && guard < count * 16) {
     const verb = shuffledVerbs[guard % shuffledVerbs.length]!;
     guard += 1;
 
+    const verbSupportedTenses = allowedTenses.filter((t) => Boolean(verb.conjugations[t]));
+    if (verbSupportedTenses.length === 0) continue;
+
     const pickedTense =
-      allowedTenses[Math.floor(Math.random() * allowedTenses.length)]!;
-    const template =
-      verb.templates[Math.floor(Math.random() * verb.templates.length)]!;
+      verbSupportedTenses[Math.floor(Math.random() * verbSupportedTenses.length)]!;
+    const preferredTemplates = verb.templates.filter(
+      (tpl) => !tpl.preferredTenses || tpl.preferredTenses.includes(pickedTense)
+    );
+    const tplPool = preferredTemplates.length > 0 ? preferredTemplates : verb.templates;
+    const template = tplPool[Math.floor(Math.random() * tplPool.length)]!;
     const personIdx = VERB_PERSONS.indexOf(template.person);
     if (personIdx < 0) continue;
 
     const signature = `${verb.infinitive}:${pickedTense}:${template.person}`;
-    if (usedSignatures.has(signature) && guard < verbPool.length * 4) {
+    if (usedSignatures.has(signature) && guard < effectiveVerbs.length * 4) {
       continue;
     }
     usedSignatures.add(signature);
 
-    const expected = verb.conjugations[pickedTense][personIdx]!;
+    const expected = verb.conjugations[pickedTense]?.[personIdx];
+    if (!expected) continue;
     const tenseLabel =
       VERB_TENSES.find((t) => t.key === pickedTense)?.label ?? pickedTense;
 

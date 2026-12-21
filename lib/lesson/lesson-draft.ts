@@ -1,8 +1,8 @@
 import type { LessonExercise } from "@/lib/lesson/buildExerciseQueue";
 
-export const LESSON_DRAFT_SCHEMA_VERSION = 1;
+export const LESSON_DRAFT_SCHEMA_VERSION = 2;
 const LESSON_DRAFT_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
-const DRAFT_KEY_PREFIX = "lesson_draft_v1";
+const DRAFT_KEY_PREFIX = "lesson_draft_v2";
 
 export interface LessonDraft {
   schemaVersion: number;

@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "lessonId": "B1.10.L2",
+    "moduleId": "B1.10",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Gradski život i suvremene teme",
+    "objective": "Usvojiti napredan rječnik, kolokacije i diskursne oznake za raspravu o urbanom životu, radu na daljini i održivosti u talijanskom društvu.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "reported_speech_present",
+      "discourse_markers",
+      "argument_structure"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kolokacije i diskursne oznake u raspravi",
+    "conciseRule": "U raspravama na talijanskom jeziku ključno je koristiti prirodne kolokacije umjesto doslovnih prijevoda. Diskursne oznake poput 'da un lato', 'dall'altro' i 'tuttavia' daju strukturu i ozbiljnost vašem izlaganju.",
+    "quickHook": "U čemu je fora? Talijani cijene uglađenu strukturu rečenice. Umjesto jednostavnog 'ma', u raspravi koristite 'tuttavia' ili 'però' kako biste zvučali profesionalnije.",
+    "patternFormula": "Diskursna oznaka + Glagol u prezentu + Izjava (npr. 'Inoltre, ritengo che...')",
+    "patternTable": [
+      {
+        "cue": "Suprotnost / Kontrast",
+        "form": "da un lato... dall'altro...",
+        "example": "Da un lato la città offre servizi, dall'altro c'est il caos."
+      },
+      {
+        "cue": "Dodavanje argumenta",
+        "form": "inoltre / per giunta",
+        "example": "Inoltre, i costi degli affitti sono alle stelle."
+      },
+      {
+        "cue": "Ograničenje",
+        "form": "tuttavia / ciononostante",
+        "example": "Il lavoro da remoto è comodo; tuttavia manca il contatto umano."
+      },
+      {
+        "cue": "Zaključivanje",
+        "form": "in conclusione / insomma",
+        "example": "In conclusione, dobbiamo investire nella sostenibilità."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje engleskog izraza 'remote working' umjesto talijanskog 'lavoro da remoto' ili 'smart working'.",
+      "Pogrešno slaganje veznika 'nonostante' s indikativom umjesto sa subjuntivom ili infinitivom."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Lavoro a casa.",
+        "right": "Lavoro da remoto / Lavoro agile.",
+        "explanation": "U talijanskom poslovnom kontekstu češće se koriste termini 'lavoro da remoto' ili popularni 'smart working'."
+      },
+      {
+        "wrong": "Sono d'accordo con te che...",
+        "right": "Sono d'accordo sul fatto che...",
+        "explanation": "Kada se slažete s nečijom tvrdnjom, u talijanskom se koristi prijedlog 'sul fatto che' praćen subjuntivom ili indikativom."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Da un lato il centro storico è bellissimo, dall'altro è impossibile parcheggiare.",
+        "english": "S jedne strane je povijesna jezgra prelijepa, s druge strane je nemoguće parkirati.",
+        "highlight": "Da un lato... dall'altro..."
+      },
+      {
+        "italian": "Tuttavia, molti giovani preferiscono vivere in periferia per risparmiare.",
+        "english": "Ipak, mnogi mladi radije žive na periferiji kako bi uštedjeli.",
+        "highlight": "Tuttavia"
+      },
+      {
+        "italian": "Inoltre, il traffico urbano sta diventando un problema insostenibile.",
+        "english": "Osim toga, gradski promet postaje neodrživ problem.",
+        "highlight": "Inoltre"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "sostenibilità",
+      "italian": "la sostenibilità",
+      "english": "održivost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključna riječ u modernim raspravama o ekologiji i urbanizmu.",
+      "exampleItalian": "La sostenibilità urbana è una sfida cruciale per il futuro.",
+      "exampleEnglish": "Urbana održivost je ključan izazov za budućnost."
+    },
+    {
+      "lemma": "pendolare",
+      "italian": "il pendolare / la pendolare",
+      "english": "putnik (koji putuje na posao/fakultet)",
+      "partOfSpeech": "imenica m./ž. r.",
+      "usageNote": "Označava osobu koja svakodnevno putuje između mjesta stanovanja i posla.",
+      "exampleItalian": "Essere un pendolare stressa molto le persone.",
+      "exampleEnglish": "Biti putnik na posao jako stresira ljude."
+    },
+    {
+      "lemma": "pendolarismo",
+      "italian": "il pendolarismo",
+      "english": "svakodnevno putovanje na posao",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Apstraktna imenica koja opisuje fenomen putovanja.",
+      "exampleItalian": "Il pendolarismo incide negativamente sulla qualità della vita.",
+      "exampleEnglish": "Svakodnevno putovanje na posao negativno utječe na kvalitetu života."
+    },
+    {
+      "lemma": "lavoro da remoto",
+      "italian": "il lavoro da remoto",
+      "english": "rad na daljinu",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi i anglicizam 'smart working' u Italiji.",
+      "exampleItalian": "Il lavoro da remoto offre maggiore flessibilità.",
+      "exampleEnglish": "Rad na daljinu nudi veću fleksibilnost."
+    },
+    {
+      "lemma": "costo della vita",
+      "italian": "il costo della vita",
+      "english": "trošak života",
+      "partOfSpeech": "izraz",
+      "usageNote": "Česta kolokacija u raspravama o gradskim sredinama.",
+      "exampleItalian": "Nelle grandi città il costo della vita è altissimo.",
+      "exampleEnglish": "U velikim gradovima trošak života je iznimno visok."
+    },
+    {
+      "lemma": "periferia",
+      "italian": "la periferia",
+      "english": "predgrađe / periferija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Suprotnost centru grada ('il centro').",
+      "exampleItalian": "Molti famiglie comprano casa in periferia.",
+      "exampleEnglish": "Mnoge obitelji kupuju kuću u predgrađu."
+    },
+    {
+      "lemma": "traffico",
+      "italian": "il traffico urbano",
+      "english": "gradski promet",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava gužve i promet u urbanim sredinama.",
+      "exampleItalian": "Il traffico urbano paralizza la città ogni mattina.",
+      "exampleEnglish": "Gradski promet paralizira grad svako jutro."
+    },
+    {
+      "lemma": "inquinamento",
+      "italian": "l'inquinamento acustico / atmosferico",
+      "english": "zagađenje (buke / zraka)",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Dolazi od glagola 'inquinare' (zagađivati).",
+      "exampleItalian": "L'inquinamento atmosferico danneggia la salute.",
+      "exampleEnglish": "Zagađenje zraka šteti zdravlju."
+    },
+    {
+      "lemma": "servizi",
+      "italian": "i servizi pubblici",
+      "english": "javne usluge / javni servis",
+      "partOfSpeech": "imenica m. r. mn.",
+      "usageNote": "Uključuje prijevoz, zdravstvo, školstvo i komunalije.",
+      "exampleItalian": "I servizi pubblici in centro funzionano meglio.",
+      "exampleEnglish": "Javne usluge u centru funkcioniraju bolje."
+    },
+    {
+      "lemma": "affitto",
+      "italian": "l'affitto",
+      "english": "najamnina / stanarina",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Sinonim je i 'la locazione'.",
+      "exampleItalian": "Pagare l'affitto a Milano è diventato impossibile.",
+      "exampleEnglish": "Plaćati stanarinu u Milanu postalo je nemoguće."
+    },
+    {
+      "lemma": "agevolare",
+      "italian": "agevolare",
+      "english": "olakšati / pogodovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u administrativnom i političkom kontekstu.",
+      "exampleItalian": "Il governo vuole agevolare il lavoro agile.",
+      "exampleEnglish": "Vlada želi olakšati fleksibilan rad."
+    },
+    {
+      "lemma": "confrontare",
+      "italian": "confrontarsi",
+      "english": "suočiti se / raspraviti s nekim",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Koristi se u strukturi 'confrontarsi con qualcuno'.",
+      "exampleItalian": "È importante confrontarsi sui problemi della città.",
+      "exampleEnglish": "Važno je raspraviti o problemima grada."
+    },
+    {
+      "lemma": "vantaggio",
+      "italian": "il vantaggio",
+      "english": "prednost",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Antonim je 'lo svantaggio' (nedostatak).",
+      "exampleItalian": "Un grande vantaggio è la vicinanza ai negozi.",
+      "exampleEnglish": "Velika prednost je blizina trgovina."
+    },
+    {
+      "lemma": "svantaggio",
+      "italian": "lo svantaggio",
+      "english": "nedostatak",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u parovima s 'il vantaggio'.",
+      "exampleItalian": "Il principale svantaggio è il rumore costante.",
+      "exampleEnglish": "Glavni nedostatak je stalna buka."
+    },
+    {
+      "lemma": "ritenere",
+      "italian": "ritenere",
+      "english": "smatrati / držati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalniji sinonim za glagol 'pensare'.",
+      "exampleItalian": "Molti cittadini ritengono che la situazione sia critica.",
+      "exampleEnglish": "Mnogi građani smatraju da je situacija kritična."
+    },
+    {
+      "lemma": "soluzione",
+      "italian": "la soluzione",
+      "english": "rješenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Dolazi od glagola 'risolvere' (riješiti).",
+      "exampleItalian": "Dobbiamo trovare una soluzione ecologica.",
+      "exampleEnglish": "Moramo pronaći ekološko rješenje."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i Elena razgovaraju u kafiću o prednostima i manama života u velikom gradu u usporedbi s radom na daljinu iz predgrađa.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "italian": "Da un lato vivere in centro è comodo, ma dall'altro il costo della vita è altissimo.",
+        "english": "S jedne strane, živjeti u centru je udobno, ali s druge strane trošak života je iznimno visok.",
+        "note": "Klasična struktura za vaganje argumenata.",
+        "keyTokens": [
+          {
+            "surface": "Da un lato",
+            "lemma": "da un lato",
+            "partOfSpeech": "diskursna oznaka",
+            "contextualMeaning": "s jedne strane",
+            "grammarNote": "Uvijek ide u paru s 'dall'altro'."
+          },
+          {
+            "surface": "costo della vita",
+            "lemma": "costo della vita",
+            "partOfSpeech": "kolokacija",
+            "contextualMeaning": "trošak života",
+            "grammarNote": "Česta ekonomska kolokacija."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sono d'accordo sul fatto che gli affitti siano folli. Tuttavia, io non cambierei mai il centro.",
+        "english": "Slažem se s činjenicom da su stanarine lude. Ipak, ja nikada ne bih promijenio centar.",
+        "note": "Korištenje veznika 'tuttavia' za ublažavanje suprotnosti.",
+        "keyTokens": [
+          {
+            "surface": "Sono d'accordo",
+            "lemma": "essere d'accordo",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "slažem se",
+            "grammarNote": "Zahtijeva prijedlog 'su' za slaganje s nečim."
+          },
+          {
+            "surface": "Tuttavia",
+            "lemma": "tuttavia",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "ipak / međutim",
+            "grammarNote": "Formalnija alternativa za 'ma'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Inoltre, c'è sempre troppo traffico urbano e l'inquinamento acustico è insopportabile.",
+        "english": "Osim toga, uvijek je previše gradskog prometa i zagađenje bukom je neizdrživo.",
+        "note": "Dodavanje novog negativnog elementa.",
+        "keyTokens": [
+          {
+            "surface": "Inoltre",
+            "lemma": "inoltre",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "osim toga",
+            "grammarNote": "Služi za nadovezivanje argumenata."
+          },
+          {
+            "surface": "traffico urbano",
+            "lemma": "traffico urbano",
+            "partOfSpeech": "kolokacija",
+            "contextualMeaning": "gradski promet",
+            "grammarNote": "Imenica + pridjev."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Capisco, ma pensa ai servizi pubblici e alla vicinanza ai negozi. Per me sono vantaggi enormi.",
+        "english": "Razumijem, ali pomisli na javne usluge i blizinu trgovina. Za mene su to ogromne prednosti.",
+        "note": "Isticanje prednosti gradskog života.",
+        "keyTokens": [
+          {
+            "surface": "servizi pubblici",
+            "lemma": "servizio pubblico",
+            "partOfSpeech": "kolokacija",
+            "contextualMeaning": "javne usluge",
+            "grammarNote": "Množina od 'servizio pubblico'."
+          },
+          {
+            "surface": "vantaggi",
+            "lemma": "vantaggio",
+            "partOfSpeech": "imenica m. r. mn.",
+            "contextualMeaning": "prednosti",
+            "grammarNote": "Množina od 'vantaggio'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Io invece preferisco il lavoro da remoto e la tranquillità della periferia.",
+        "english": "Ja pak preferiram rad na daljinu i mir predgrađa.",
+        "note": "Suprotstavljanje osobnim izborom.",
+        "keyTokens": [
+          {
+            "surface": "lavoro da remoto",
+            "lemma": "lavoro da remoto",
+            "partOfSpeech": "kolokacija",
+            "contextualMeaning": "rad na daljinu",
+            "grammarNote": "Sve popularniji oblik zaposlenja."
+          },
+          {
+            "surface": "periferia",
+            "lemma": "periferia",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "predgrađe / periferija",
+            "grammarNote": "Suprotnost centru."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Però così diventi una pendolare e passi ore sui mezzi ogni giorno.",
+        "english": "Ali tako postaješ putnik na posao i provodiš sate u prijevozu svaki dan.",
+        "note": "Ukazivanje na nedostatak takvog stila života.",
+        "keyTokens": [
+          {
+            "surface": "pendolare",
+            "lemma": "pendolare",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "putnica na posao",
+            "grammarNote": "Osoba koja putuje."
+          },
+          {
+            "surface": "mezzi",
+            "lemma": "mezzo",
+            "partOfSpeech": "imenica m. r. mn.",
+            "contextualMeaning": "prijevozna sredstva",
+            "grammarNote": "Skraćeno za 'mezzi pubblici'."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Non è detto, se fai smart working eviti il pendolarismo.",
+        "english": "Nije nužno, ako radiš na daljinu izbjegavaš svakodnevno putovanje.",
+        "note": "Iznošenje protuargumenta.",
+        "keyTokens": [
+          {
+            "surface": "smart working",
+            "lemma": "smart working",
+            "partOfSpeech": "izraz",
+            "contextualMeaning": "pametni rad / rad na daljinu",
+            "grammarNote": "Engleski izraz usvojen u Italiji."
+          },
+          {
+            "surface": "pendolarismo",
+            "lemma": "pendolarismo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "fenomen putovanja na posao",
+            "grammarNote": "Apstraktna imenica."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "In conclusione, ritengo che la sostenibilità urbana richieda un compromesso tra centro e periferia.",
+        "english": "Zaključno, smatram da urbana održivost zahtijeva kompromis između centra i periferije.",
+        "note": "Zaključak rasprave uz formalni glagol 'ritenere'.",
+        "keyTokens": [
+          {
+            "surface": "In conclusione",
+            "lemma": "in conclusione",
+            "partOfSpeech": "diskursna oznaka",
+            "contextualMeaning": "zaključno / u zaključku",
+            "grammarNote": "Odličan uvod u zaključni dio."
+          },
+          {
+            "surface": "ritengo che",
+            "lemma": "ritenere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "smatram da",
+            "grammarNote": "Glagol mišljenja koji često otvara subjuntiv."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ un lato la città offre molti servizi, dall'altro c'è troppo traffico.",
+      "answer": "Da",
+      "distractors": [
+        "In",
+        "Per",
+        "Con"
+      ],
+      "englishTranslation": "S jedne strane grad nudi mnogo usluga, s druge strane ima previše prometa.",
+      "grammarTag": "discourse_markers",
+      "explanationEnglish": "Fiksni izraz za suprotnost glasi 'Da un lato... dall'altro...'.",
+      "whyExplanation": "Uvijek koristimo prijedlog 'Da' na početku izraza za prvu stranu argumenta."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Il ___ della vita a Milano è diventato insostenibile per i giovani.",
+      "answer": "costo",
+      "distractors": [
+        "prezzo",
+        "valore",
+        "soldo"
+      ],
+      "englishTranslation": "Trošak života u Milanu postao je neodrživ za mlade.",
+      "grammarTag": "argument_structure",
+      "explanationEnglish": "Standardna ekonomska kolokacija za trošak života je 'il costo della vita'.",
+      "whyExplanation": "Imenica 'costo' se u ovom kontekstu uvijek veže uz život u gradu."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Molti lavoratori preferiscono il lavoro da ___ per evitare lo stress quotidiano.",
+      "answer": "remoto",
+      "distractors": [
+        "casa",
+        "lontano",
+        "ufficio"
+      ],
+      "englishTranslation": "Mnogi radnici preferiraju rad na daljinu kako bi izbjegli svakodnevni stres.",
+      "grammarTag": "argument_structure",
+      "explanationEnglish": "Službeni izraz za rad na daljinu je 'lavoro da remoto'.",
+      "whyExplanation": "Prijedlog 'da' i prilog 'remoto' tvore stalnu kolokaciju."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "___ , la sostenibilità urbana è l'obiettivo principale del nostro progetto.",
+      "answer": "In conclusione",
+      "distractors": [
+        "Per esempio",
+        "Inoltre",
+        "Tuttavia"
+      ],
+      "englishTranslation": "Zaključno, urbana održivost glavni je cilj našeg projekta.",
+      "grammarTag": "discourse_markers",
+      "explanationEnglish": "Za donošenje zaključka u raspravi koristimo 'In conclusione'.",
+      "whyExplanation": "Ova diskursna oznaka jasno signalizira kraj izlaganja."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Il principale ___ di vivere in periferia è la distanza dai servizi.",
+      "answer": "svantaggio",
+      "distractors": [
+        "vantaggio",
+        "guadagno",
+        "beneficio"
+      ],
+      "englishTranslation": "Glavni nedostatak života u predgrađu je udaljenost od usluga.",
+      "grammarTag": "argument_structure",
+      "explanationEnglish": "Suprotnost prednosti ('vantaggio') je nedostatak ('svantaggio').",
+      "whyExplanation": "Kontekst rečenice govori o udaljenosti, što predstavlja negativnu stranu."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "ritenere",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ che il lavoro da remoto sia una grande opportunità.",
+      "conjugatedAnswer": "ritengo",
+      "distractors": [
+        "ritento",
+        "ritenisco",
+        "ritendi"
+      ],
+      "englishTranslation": "Smatram da je rad na daljinu velika prilika.",
+      "explanationEnglish": "Nepravilni glagol 'ritenere' u 1. licu jednine glasi 'ritengo'.",
+      "whyExplanation": "Pripada skupini glagola na -ere s nepravilnim prezentskim nastavcima."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "agevolare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Con queste nuove leggi, ___ i pendolari.",
+      "conjugatedAnswer": "agevoliamo",
+      "distractors": [
+        "agevolamo",
+        "agevolite"
+      ],
+      "englishTranslation": "S ovim novim zakonima olakšavamo putnicima na posao.",
+      "explanationEnglish": "Pravilni glagol na -are u 1. licu množine ima nastavak -iamo.",
+      "whyExplanation": "Osnova glagola je 'agevol-', na koju se dodaje nastavak '-iamo'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "confrontarsi",
+      "tense": "presente indicativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Voi dovete ___ con i problemi reali della città.",
+      "conjugatedAnswer": "confrontarvi",
+      "distractors": [
+        "confrontarsi",
+        "confrontate",
+        "vi confrontate"
+      ],
+      "englishTranslation": "Morate se suočiti s stvarnim problemima grada.",
+      "explanationEnglish": "Uz modalni glagol 'dovere', povratna zamjenica se spaja na infinitiv uz gubljenje krajnjeg slova -e.",
+      "whyExplanation": "Infinitiv 'confrontarsi' gubi 'e' i dobiva zamjenicu '-vi' (confrontarvi)."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "pesare",
+      "tense": "presente indicativo",
+      "person": "il traffico",
+      "contextSentenceWithBlank": "Il traffico urbano ___ negativamente sulla salute dei cittadini.",
+      "conjugatedAnswer": "pesa",
+      "distractors": [
+        "pesano",
+        "pesi",
+        "pesate"
+      ],
+      "englishTranslation": "Gradski promet negativno utječe na zdravlje građana.",
+      "explanationEnglish": "Subjekt je jednina ('il traffico'), pa glagol glasi 'pesa'.",
+      "whyExplanation": "3. lice jednine pravilnog glagola prve konjugacije na -are završava na -a."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "S jedne strane trošak života je visok, s druge strane grad nudi usluge.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Da un lato il costo della vita è alto, dall'altro la città offre servizi.",
+      "acceptableVariants": [
+        "Da un lato il costo della vita è altissimo, dall'altro la città offre i servizi pubblici."
+      ],
+      "keyGrammarPoint": "Upotreba izraza 'Da un lato... dall'altro...' za suprotnost."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Osim toga, gradski promet uzrokuje veliko zagađenje.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Inoltre, il traffico urbano provoca un grande inquinamento.",
+      "acceptableVariants": [
+        "Inoltre, il traffico della città causa molto inquinamento."
+      ],
+      "keyGrammarPoint": "Korištenje diskursne oznake 'Inoltre' za dodavanje argumenta."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Smatram da rad na daljinu poboljšava kvalitetu života.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ritengo che il lavoro da remoto migliori la qualità della vita.",
+      "acceptableVariants": [
+        "Penso che il lavoro agile migliori la qualità della vita."
+      ],
+      "keyGrammarPoint": "Upotreba glagola 'ritenere' u kombinaciji sa subjuntivom."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Zaključno, moramo pronaći ekološka rješenja za predgrađe.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "In conclusione, dobbiamo trovare soluzioni ecologiche per la periferia.",
+      "acceptableVariants": [
+        "Insomma, bisogna trovare delle soluzioni ecologiche per la periferia."
+      ],
+      "keyGrammarPoint": "Korištenje izraza 'In conclusione' za sažimanje."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la sostenibilità",
+      "croatian": "održivost"
+    },
+    {
+      "italian": "il pendolare",
+      "croatian": "putnik na posao"
+    },
+    {
+      "italian": "il costo della vita",
+      "croatian": "trošak života"
+    },
+    {
+      "italian": "il lavoro da remoto",
+      "croatian": "rad na daljinu"
+    },
+    {
+      "italian": "la periferia",
+      "croatian": "predgrađe"
+    },
+    {
+      "italian": "il traffico urbano",
+      "croatian": "gradski promet"
+    },
+    {
+      "italian": "lo svantaggio",
+      "croatian": "nedostatak"
+    },
+    {
+      "italian": "ritenere",
+      "croatian": "smatrati"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazite svoj stav o radu na daljinu koristeći 'ritengo che'.",
+      "targetItalian": "Ritengo che il lavoro da remoto sia molto utile per i giovani.",
+      "acceptableVariants": [
+        "Credo che lavorare da remoto offra grandi vantaggi."
+      ],
+      "whyExplanation": "Vježbanje izražavanja osobnog stava s glagolima mišljenja."
+    },
+    {
+      "cueCroatian": "Opišite prednosti i mane života u gradu koristeći 'da un lato... dall'altro'.",
+      "targetItalian": "Da un lato la città è comoda, dall'altro il costo della vita è alto.",
+      "acceptableVariants": [
+        "Da un lato ci sono i servizi, dall'altro c'è troppo traffico."
+      ],
+      "whyExplanation": "Primjena strukture za balansiranje dvaju suprotnih argumenata."
+    },
+    {
+      "cueCroatian": "Donesite zaključak o urbanoj održivosti koristeći 'in conclusione'.",
+      "targetItalian": "In conclusione, dobbiamo investire di più nella mobilità sostenibile.",
+      "acceptableVariants": [
+        "Insomma, la sostenibilità urbana richiede nuove soluzioni."
+      ],
+      "whyExplanation": "Korištenje diskursne oznake za efektan završetak rasprave."
+    }
+  ]
+}

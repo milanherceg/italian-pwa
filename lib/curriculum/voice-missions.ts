@@ -680,6 +680,186 @@ export const VOICE_MISSIONS: readonly VoiceMission[] = [
       },
     ],
   },
+
+  // ---------------------------------------------------------------------------
+  // C1
+  // ---------------------------------------------------------------------------
+  {
+    id: "c1-bologna-pregovori",
+    level: "C1",
+    title: "Poslovni pregovor u Bologni",
+    location: "Poslovna komora, Bologna",
+    characterName: "Dott.ssa Conti",
+    characterRole: "Pregovaračica",
+    openingLineIt:
+      "Buongiorno. Avendo esaminato la vostra proposta, temo che la scadenza fissata sia difficilmente sostenibile.",
+    openingLineHr:
+      "Dobar dan. Budući da smo pregledali vaš prijedlog, bojim se da je postavljeni rok teško održiv.",
+    closingLineIt:
+      "Ottimo compromesso. Provvederemo subito alla stesura definitiva dell'accordo.",
+    closingLineHr:
+      "Odličan kompromis. Odmah ćemo pristupiti izradi konačnog nacrta sporazuma.",
+    goals: [
+      {
+        id: "g1",
+        label: "Diplomatski se ne složi i obrazloži rizik odgode",
+        keywords: ["dissentire", "riserva", "tuttavia", "ciononostante", "compromettere", "rischio", "qualora"],
+        samplePhrases: [
+          "Mi permetto di dissentire: qualora rinviassimo la consegna, rischieremmo di compromettere il progetto",
+          "Capisco il suo punto di vista, tuttavia avrei qualche riserva su un rinvio",
+        ],
+        offlineReplyIt:
+          "Capisco le sue perplessità; ciononostante, senza un margine tecnico rischiamo errori nei collaudi.",
+        offlineReplyHr:
+          "Razumijem vaše nedoumice; unatoč tome, bez tehničkog prostora riskiramo pogreške u testiranjima.",
+      },
+      {
+        id: "g2",
+        label: "Predloži konkretan kompromis ublažavanjem (tutt'al più)",
+        keywords: ["tutt'al più", "tuttalpiu", "compromesso", "giorni", "settimana", "potremmo", "concedere"],
+        samplePhrases: [
+          "Tutt'al più potremmo concedere dieci giorni per la verifica finale",
+          "Potremmo trovare un compromesso concedendo una settimana in più",
+        ],
+        offlineReplyIt:
+          "Dieci giorni potrebbero bastare, a patto che il team tecnico riceva subito le specifiche.",
+        offlineReplyHr:
+          "Deset dana bi moglo biti dovoljno, pod uvjetom da tehnički tim odmah dobije specifikacije.",
+      },
+      {
+        id: "g3",
+        label: "Zaključi dogovor koristeći nominalizaciju ili pasiv s andare",
+        keywords: ["formalizzato", "formalizzare", "va", "attuazione", "stesura", "capo", "intesa"],
+        samplePhrases: [
+          "L'intesa va formalizzata entro domani per venirne a capo",
+          "Possiamo procedere alla formalizzazione dell'accordo entro domani",
+        ],
+        offlineReplyIt:
+          "Perfetto, procediamo allora alla formalizzazione entro domani mattina.",
+        offlineReplyHr:
+          "Savršeno, pristupimo onda formalizaciji do sutra ujutro.",
+      },
+    ],
+    suggestedHints: [
+      {
+        goalId: "g1",
+        it: "Capisco il suo punto di vista; tuttavia, qualora rinviassimo la consegna, rischieremmo di compromettere il progetto.",
+        hr: "Razumijem vaše gledište; međutim, ukoliko bismo odgodili isporuku, riskirali bismo ugroziti projekt.",
+      },
+      {
+        goalId: "g2",
+        it: "Tutt'al più potremmo concedere dieci giorni per la verifica finale.",
+        hr: "U krajnjem slučaju mogli bismo odobriti deset dana za završnu provjeru.",
+      },
+      {
+        goalId: "g3",
+        it: "L'accordo va formalizzato entro domani per venirne a capo.",
+        hr: "Sporazum treba formalizirati do sutra kako bismo to riješili.",
+      },
+    ],
+    keyPhrases: [
+      {
+        lemma: "ciononostante",
+        frontItalian: "Ciononostante, ritengo opportuno procedere.",
+        backCroatian: "Unatoč tome, smatram uputnim nastaviti.",
+        grammarTag: "Visoki poslovni stil (C1)",
+      },
+      {
+        lemma: "venire a capo",
+        frontItalian: "Siamo riusciti a venirne a capo.",
+        backCroatian: "Uspjeli smo to riješiti / stati tome na kraj.",
+        grammarTag: "Idiom (C1)",
+      },
+    ],
+  },
+  {
+    id: "c1-napulj-debata",
+    level: "C1",
+    title: "Kulturna debata u Napulju",
+    location: "Caffè Letterario, Napulj",
+    characterName: "Chiara",
+    characterRole: "Filmska kritičarka",
+    openingLineIt:
+      "Allora, che te ne pare del film? La critica lo avrebbe accolto con parecchio scetticismo!",
+    openingLineHr:
+      "Dakle, što misliš o filmu? Kritika ga je navodno dočekala s priličnom dozom skepticizma!",
+    closingLineIt:
+      "Hai perfettamente ragione: è proprio nelle sfumature che si riconosce un'opera autentica!",
+    closingLineHr:
+      "Potpuno si u pravu: upravo se u nijansama prepoznaje autentično djelo!",
+    goals: [
+      {
+        id: "g1",
+        label: "Osvrni se na film koristeći 'il che' ili dislokaciju",
+        keywords: ["il che", "film", "l'ho", "lho", "sfumatura", "retorica", "eppure"],
+        samplePhrases: [
+          "Quel film l'ho trovato lucido, il che lo rende molto autentico",
+          "Evita la retorica facile, il che mi ha colpito molto",
+        ],
+        offlineReplyIt:
+          "Vero! E pensare che il regista scelse quel finale solo all'ultimo momento.",
+        offlineReplyHr:
+          "Istina! I zamisli da je redatelj odabrao taj kraj tek u posljednjem trenutku.",
+      },
+      {
+        id: "g2",
+        label: "Upotrijebi passato remoto ili mješoviti pogodbeni oblik",
+        keywords: ["scelse", "scrisse", "nacque", "decise", "avessi", "fossi", "sarei"],
+        samplePhrases: [
+          "Quando scrisse la sceneggiatura, scelse una strada coraggiosa",
+          "Se avessi diretto io il film, oggi non cambierei una virgola",
+        ],
+        offlineReplyIt:
+          "Concordo pienamente! Anche la colonna sonora nacque da un'intuizione geniale.",
+        offlineReplyHr:
+          "Potpuno se slažem! I filmska glazba nastala je iz genijalne intuicije.",
+      },
+      {
+        id: "g3",
+        label: "Ubaci živi kolokvijalni idiom ili pronominalni glagol",
+        keywords: ["cavata", "cavarsela", "prendertela", "prendersela", "lasciano", "tempo", "alla grande"],
+        samplePhrases: [
+          "Certi commenti lasciano il tempo che trovano; la troupe se l'è cavata alla grande",
+          "Non bisogna prendersela per le critiche superficiali",
+        ],
+        offlineReplyIt:
+          "Hai proprio ragione, se la sono cavata benissimo nonostante tutto!",
+        offlineReplyHr:
+          "Potpuno si u pravu, sjajno su se snašli unatoč svemu!",
+      },
+    ],
+    suggestedHints: [
+      {
+        goalId: "g1",
+        it: "Quel film l'ho trovato molto lucido, il che lo rende davvero autentico.",
+        hr: "Taj mi se film činio vrlo pronicljivim, što ga čini doista autentičnim.",
+      },
+      {
+        goalId: "g2",
+        it: "Quando il regista scrisse la scena finale, scelse una soluzione coraggiosa.",
+        hr: "Kad je redatelj napisao završnu scenu, odabrao je hrabro rješenje.",
+      },
+      {
+        goalId: "g3",
+        it: "Certi commenti lasciano il tempo che trovano: la troupe se l'è cavata alla grande!",
+        hr: "Neki komentari nemaju težinu: ekipa se sjajno snašla!",
+      },
+    ],
+    keyPhrases: [
+      {
+        lemma: "cavarsela",
+        frontItalian: "Nonostante le difficoltà, se l'è cavata alla grande.",
+        backCroatian: "Unatoč poteškoćama, sjajno se snašao/la.",
+        grammarTag: "Pronominalni glagol (C1)",
+      },
+      {
+        lemma: "lasciare il tempo che trova",
+        frontItalian: "Quella critica lascia il tempo che trova.",
+        backCroatian: "Ta kritika nema stvarnu težinu.",
+        grammarTag: "Idiom (C1)",
+      },
+    ],
+  },
 ];
 
 export function getVoiceMissionById(id: string): VoiceMission | undefined {

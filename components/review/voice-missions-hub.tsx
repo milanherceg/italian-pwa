@@ -35,6 +35,7 @@ const LEVEL_BADGE_STYLES: Record<CefrLevel, string> = {
   A2: "border-sky-500/25 bg-sky-500/12 text-sky-800 dark:text-sky-300",
   B1: "border-amber-500/25 bg-amber-500/12 text-amber-800 dark:text-amber-300",
   B2: "border-violet-500/25 bg-violet-500/12 text-violet-800 dark:text-violet-300",
+  C1: "border-rose-600/25 bg-rose-600/12 text-rose-900 dark:text-rose-300",
 };
 
 export function VoiceMissionsHub() {

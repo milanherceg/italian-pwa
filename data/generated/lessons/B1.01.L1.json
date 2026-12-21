@@ -1,0 +1,586 @@
+{
+  "meta": {
+    "lessonId": "B1.01.L1",
+    "moduleId": "B1.01",
+    "cefrLevel": "B1",
+    "orderIndex": 1,
+    "title": "Gramatika: Izražavanje želja i uljudnosti prezentskim kondizionalom",
+    "objective": "Savladati tvorbu i upotrebu prezentskoga kondizionala za izražavanje uljudnih zahtjeva, želja i savjeta na talijanskom jeziku.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "condizionale_presente",
+      "polite_softening",
+      "modal_conditional"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Prezentski kondizional (Il condizionale presente)",
+    "conciseRule": "Prezentski se kondizional u talijanskom jeziku koristi za ublažavanje zahtjeva, izražavanje osobnih želja i davanje savjeta na vrlo uljudan način. Tvorba se temelji na infinitivnoj osnovi kojoj se dodaju specifični nastavci koji su kod svih triju konjugacija (-are, -ere, -ire) međusobno posve identični.",
+    "quickHook": "U čemu je fora? Umjesto da kažete grubi naredbeni iskaz ili izravan zahtjev, kondizionalom zvučite poput uglađenoga govornika koji ne želi nikoga opteretiti.",
+    "patternFormula": "Infinitive root (-ar-, -er-, -ir-) + -ei, -esti, -ebbe, -emmo, -este, -ebbero",
+    "patternTable": [
+      {
+        "cue": "io (ja)",
+        "form": "-ei / -erei",
+        "example": "vorrei un caffè"
+      },
+      {
+        "cue": "tu (ti)",
+        "form": "-esti / -eresti",
+        "example": "faresti questo favore?"
+      },
+      {
+        "cue": "Lei / lui / lei (on / ona / Vi)",
+        "form": "-ebbe / -erebbe",
+        "example": "potrebbe aiutarmi?"
+      },
+      {
+        "cue": "noi (mi)",
+        "form": "-emmo / -eremmo",
+        "example": "vorremmo prenotare"
+      },
+      {
+        "cue": "voi (vi)",
+        "form": "-este / -ereste",
+        "example": "gradste li ulaznice?"
+      },
+      {
+        "cue": "loro (oni)",
+        "form": "-ebbero / -erebbero",
+        "example": "verrebbero volentieri"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje želje ili mogućnosti",
+        "croatianLogic": "Hrvatski koristi kondenzirani oblik radnog glagolskog pridjeva s česticom 'bih' (npr. želio bih).",
+        "italianLogic": "Talijanski koristi jedan jedini sintetizirani glagolski oblik s vlastitim nastavcima (npr. vorrei).",
+        "takeaway": "Zaboravite pomoćne glagole; talijanski kondizional uvijek je jedna riječ."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje futurskih osnova i kondizionalskih osnova kod nepravilnih glagola poput avere ili essere.",
+      "Korištenje indikativa prezenta umjesto kondizionala pri traženju usluge u formalnom okruženju."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Voglio un caffè, per favore.",
+        "right": "Vorrei un caffè, per favore.",
+        "explanation": "Glativ izraz 'voglio' zvuči previše izravno i zahtjevno, dok 'vorrei' pokazuje uljudnu suzdržanost."
+      },
+      {
+        "wrong": "Tu puoi fare questo?",
+        "right": "Potresti fare questo?",
+        "explanation": "Za ublažavanje upita u pregovorima ili uslužnim djelatnostima obavezno koristite oblik kondizionala."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Vorrei prenotare un tavolo per due persone stasera.",
+        "english": "Volio bih rezervirati stol za dvoje ljudi večeras.",
+        "highlight": "Vorrei"
+      },
+      {
+        "italian": "Potrebbe ripetere l'indirizzo, per cortesia?",
+        "english": "Biste li mogli ponoviti adresu, molim vas?",
+        "highlight": "Potrebbe"
+      },
+      {
+        "italian": "Al posto tuo, io accetterei questa offerta di lavoro.",
+        "english": "Na tvom mjestu, ja bih prihvatio ovu ponudu za posao.",
+        "highlight": "accetterei"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "vorrei",
+      "italian": "vorrei",
+      "english": "želio bih / htio bih",
+      "partOfSpeech": "glagol",
+      "usageNote": "Kondizional glagola volere; koristi se za iznimno uljudno naručivanje.",
+      "exampleItalian": "Vorrei un cappuccino con latte di soia.",
+      "exampleEnglish": "Želio bih cappuccino s obligatnim sojinim mlijekom."
+    },
+    {
+      "lemma": "potere",
+      "italian": "potrebbe",
+      "english": "biste li mogli",
+      "partOfSpeech": "glagol",
+      "usageNote": "Treće lice jednine za formalno obraćanje (Lei).",
+      "exampleItalian": "Potrebbe aiutarmi con questi documenti?",
+      "exampleEnglish": "Biste li mi mogli pomoći s ovim dokumentima?"
+    },
+    {
+      "lemma": "dovere",
+      "italian": "dovrebbe",
+      "english": "trebali biste",
+      "partOfSpeech": "glagol",
+      "usageNote": "Služi za davanja savjeta i preporuka bez nametanja.",
+      "exampleItalian": "Secondo me, dovrebbe riposare un po'.",
+      "exampleEnglish": "Po mom mišljenju, trebali biste se malo odmoriti."
+    },
+    {
+      "lemma": "essere",
+      "italian": "sarei",
+      "english": "bio bih",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilni oblik pomoćnoga glagola essere.",
+      "exampleItalian": "Sarei molto felice di partecipare.",
+      "exampleEnglish": "Bio bih jako sretan sudjelovati."
+    },
+    {
+      "lemma": "avere",
+      "italian": "avrei",
+      "english": "imao bih",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilni oblik pomoćnoga glagola avere.",
+      "exampleItalian": "Avrei una domanda da fare.",
+      "exampleEnglish": "Imao bih jedno pitanje za postaviti."
+    },
+    {
+      "lemma": "fare",
+      "italian": "farebbe",
+      "english": "učinio bi / napravio bi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Osnova se krati u far-.",
+      "exampleItalian": "Un caffè mi farebbe proprio bene adesso.",
+      "exampleEnglish": "Kava bi mi sada doista dobro došla."
+    },
+    {
+      "lemma": "sapere",
+      "italian": "saprei",
+      "english": "znao bih",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilna osnova sapr-.",
+      "exampleItalian": "Non saprei cosa rispondere.",
+      "exampleEnglish": "Ne bih znao što odgovoriti."
+    },
+    {
+      "lemma": "volentieri",
+      "italian": "volentieri",
+      "english": "rado",
+      "partOfSpeech": "prilog",
+      "usageNote": "Čest dodatak uz kondizional za prihvaćanje ponude.",
+      "exampleItalian": "Accetterei l'invito volentieri.",
+      "exampleEnglish": "Rado bih prihvatio poziv."
+    },
+    {
+      "lemma": "consiglio",
+      "italian": "il consiglio",
+      "english": "savjet",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se uz glagol dare.",
+      "exampleItalian": "Le do un buon consiglio.",
+      "exampleEnglish": "Dajem vam dobar savjet."
+    },
+    {
+      "lemma": "cortesia",
+      "italian": "la cortesia",
+      "english": "uljudnost / ljubaznost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Dio fraze 'per cortesia'.",
+      "exampleItalian": "Mi faccia questa cortesia.",
+      "exampleEnglish": "Učinite mi ovu ljubaznost."
+    },
+    {
+      "lemma": "richiesta",
+      "italian": "la richiesta",
+      "english": "zahtjev / molba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Povezano s poslovnom korespondencijom.",
+      "exampleItalian": "La sua richiesta è stata accettata.",
+      "exampleEnglish": "Vaš je zahtjev prihvaćen."
+    },
+    {
+      "lemma": "preferenza",
+      "italian": "la preferenza",
+      "english": "preferencija / sklonost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izražavanje osobnog ukusa.",
+      "exampleItalian": "Esprima la sua preferenza.",
+      "exampleEnglish": "Izrazite svoju sklonost."
+    },
+    {
+      "lemma": "disponibilità",
+      "italian": "la disponibilità",
+      "english": "raspoloživost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u hotelijerstvu.",
+      "exampleItalian": "Verifichiamo la disponibilità delle camere.",
+      "exampleEnglish": "Provjeravamo raspoloživost soba."
+    },
+    {
+      "lemma": "gentilmente",
+      "italian": "gentilmente",
+      "english": "ljubazno",
+      "partOfSpeech": "prilog",
+      "usageNote": "Pojačava uljudni ton rečenice.",
+      "exampleItalian": "Potrebbe gentilmente firmare qui?",
+      "exampleEnglish": "Biste li ljubazno potpisali ovdje?"
+    },
+    {
+      "lemma": "gradire",
+      "italian": "gradire",
+      "english": "željeti / rado prihvatiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Vrlo formalan sinonim za voljeti u ugostiteljstvu.",
+      "exampleItalian": "Gradirebbe un bicchiere di vino?",
+      "exampleEnglish": "Biste li rado popili čašu vina?"
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu za informacije u putničkoj agenciji, klijent razgovara s službenicom o rezervaciji putovanja.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno, signora Moretti. Avrei bisogno di alcune informazioni riguardo ai vostri pacchetti turistici per la Toscana.",
+        "english": "Dobar dan, gospođo Moretti. Trebao bih neke informacije u vezi s vašim turističkim paketima za Toskanu.",
+        "note": "Izvrsna upotreba glagola avere u kondizionalu za omekšavanje početka razgovora.",
+        "keyTokens": [
+          {
+            "surface": "Avrei",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (1. l. jd. kondicionala)",
+            "contextualMeaning": "imao bih",
+            "grammarNote": "Nepravilan oblik kondizionala prezenta za izražavanje potrebe."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Buongiorno, signor Rossi! Certamente, la ascolto molto volentieri. Quali sono le sue preferenze principali?",
+        "english": "Dobar dan, gospodine Rossi! Svakako, slušam vas vrlo rado. Koje su vaše glavne sklonosti?",
+        "note": "Službenica koristi neutralan i gostoljubiv ton.",
+        "keyTokens": [
+          {
+            "surface": "volentieri",
+            "lemma": "volentieri",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "rado",
+            "grammarNote": "Prilog koji izražava zadovoljstvo i susretljivost."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Vorrei trascorrere un fine settimana romantico a Firenze, possibilmente in un hotel storico nel centro.",
+        "english": "Želio bih provesti romantični vikend u Firenci, po mogućnosti u povijesnom hotelu u centru.",
+        "note": "Standardna formula za iskazivanje želje u turizmu.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "glagol (1. l. jd. kondicionala)",
+            "contextualMeaning": "želio bih",
+            "grammarNote": "Temeljni izraz pristojne želje."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Capisco perfettamente. Potremmo proporvi un pacchetto esclusivo che include anche una degustazione di vini locali.",
+        "english": "Savršeno razumijem. Mogli bismo vam ponuditi ekskluzivni paket koji uključuje i kušanje lokalnih vina.",
+        "note": "Upotreba oblika 'potremmo' (mi bismo mogli) djeluje profesionalno.",
+        "keyTokens": [
+          {
+            "surface": "Potremmo",
+            "lemma": "potere",
+            "partOfSpeech": "glagol (1. l. mn. kondicionala)",
+            "contextualMeaning": "mogli bismo",
+            "grammarNote": "Prvo lice množine uključuje i ponuđača i klijenta."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sarebbe fantastico! E secondo lei, quale sarebbe il periodo migliore per partire quest'autunno?",
+        "english": "To bi bilo fantastično! I po vašem mišljenju, koje bi bilo najbolje razdoblje za polazak ove jeseni?",
+        "note": "Kondizional glagola essere kombinira se za oduševljenje i upit.",
+        "keyTokens": [
+          {
+            "surface": "Sarebbe",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (3. l. jd. kondicionala)",
+            "contextualMeaning": "bilo bi",
+            "grammarNote": "Izražava visoki stupanj odobravanja."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Le consiglierei di prenotare per la seconda metà di ottobre, quando ci sono meno turisti e i colori della natura sono splendidi.",
+        "english": "Savjetovala bih vam da rezervirate za drugu polovicu listopada, kada ima manje turista i boje prirode su predivne.",
+        "note": "Glagol 'consigliare' u kondizionalu daje diskretnu preporuku.",
+        "keyTokens": [
+          {
+            "surface": "consiglierei",
+            "lemma": "consigliare",
+            "partOfSpeech": "glagol (1. l. jd. kondicionala)",
+            "contextualMeaning": "savjetovao/savjetovala bih",
+            "grammarNote": "Pravilna konjugacija prvog lica jednine s nastavkom -ei."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Accetterei volentieri questo consiglio. Mi farebbe anche piacere avere una guida privata per i musei.",
+        "english": "Rado bih prihvatio ovaj savjet. Također bi mi bilo drago imati privatnog vodiča za muzeje.",
+        "note": "Kombinacija prihvaćanja i nove želje.",
+        "keyTokens": [
+          {
+            "surface": "farebbe",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (3. l. jd. kondicionala)",
+            "contextualMeaning": "učinilo bi",
+            "grammarNote": "Dio je ustaljene fraze 'mi farebbe piacere' (bilo bi mi drago)."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Benissimo, preparo subito il preventivo dettagliato che le invierò via email entro un'ora.",
+        "english": "Odlično, odmah pripremam detaljnu ponudu koju ću vam poslati e-poštom u roku od sat vremena.",
+        "note": "Prijelaz na izvršenje zadatka nakon usklađivanja želja.",
+        "keyTokens": [
+          {
+            "surface": "preparo",
+            "lemma": "preparare",
+            "partOfSpeech": "glagol (1. l. jd. prezenta)",
+            "contextualMeaning": "pripremam",
+            "grammarNote": "Prezent indikativa za brzu radnju koja slijedi."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Buongiorno, ___ un biglietto per Roma, per favore.",
+      "answer": "vorrei",
+      "distractors": [
+        "voglio",
+        "vulevo",
+        "vorrò"
+      ],
+      "englishTranslation": "Dobar dan, želio bih kartu za Rim, molim vas.",
+      "grammarTag": "condizionale_presente",
+      "explanationEnglish": "Za iznimno uljudno traženje karte koristi se oblik 'vorrei'.",
+      "whyExplanation": "Glativ izraz 'voglio' previše je izravan, stoga se u uslužnim djelatnostima uvijek rabi uljudni 'vorrei'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Signora, ___ dirmi che ore sono?",
+      "answer": "potrebbe",
+      "distractors": [
+        "può",
+        "poteva",
+        "potrà"
+      ],
+      "englishTranslation": "Gospođo, biste li mi mogli reći koliko je sati?",
+      "grammarTag": "polite_softening",
+      "explanationEnglish": "Formalno obraćanje nepoznatoj osobi (Lei) traži treće lice jednine kondizionala 'potrebbe'.",
+      "whyExplanation": "Kada se obraćamo s 'Lei', modalni glagol u kondizionalu glasi 'potrebbe'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Secondo me, tu ___ studiare di più per l'esame.",
+      "answer": "dovresti",
+      "distractors": [
+        "devi",
+        "doresti",
+        "dovro"
+      ],
+      "englishTranslation": "Po mom mišljenju, ti bi trebao više učiti za ispit.",
+      "grammarTag": "modal_conditional",
+      "explanationEnglish": "Za davanja prijateljskog savjeta koristi se 'dovresti' (ti bi trebao).",
+      "whyExplanation": "Nastavak za drugo lice jednine u kondizionalu glasi '-esti', uz osnovu glagola dovere."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Al posto tuo, io non ___ questa proposta.",
+      "answer": "accetterei",
+      "distractors": [
+        "accetto",
+        "accetterò",
+        "accettarei"
+      ],
+      "englishTranslation": "Na tvom mjestu, ja ne bih prihvatio ovu ponudu.",
+      "grammarTag": "condizionale_presente",
+      "explanationEnglish": "Prvo lice jednine pravilnog glagola na -are dobiva nastavak -ei.",
+      "whyExplanation": "Osnova accetta- spaja se s nastavkom -ei, čime se dobiva pravilan oblik kondizionala 'accetterei'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Un buon caffè caldo ___ proprio bene adesso.",
+      "answer": "farebbe",
+      "distractors": [
+        "fa",
+        "faceva"
+      ],
+      "englishTranslation": "Jedna dobra topla kava sada bi mi jako dobro došla.",
+      "grammarTag": "modal_conditional",
+      "explanationEnglish": "Nepravilni glagol fare u trećem licu jednine glasi 'farebbe'.",
+      "whyExplanation": "Osnova glagola fare krati se u far-, a nastavak za treće lice je -ebbe."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "volere",
+      "tense": "condizionale presente",
+      "person": "io",
+      "contextSentenceWithBlank": "___ un tavolo vicino alla finestra, per cortesia.",
+      "conjugatedAnswer": "Vorrei",
+      "distractors": [
+        "Voglio",
+        "Volevo",
+        "Vorrò"
+      ],
+      "englishTranslation": "Želio bih stol blizu prozora, iz ljubaznosti.",
+      "explanationEnglish": "Prvo lice jednine glagola volere u kondizionalu jest vorrei.",
+      "whyExplanation": "Osnova se mijenja u vorr-, a nastavak je -ei."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "potere",
+      "tense": "condizionale presente",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Gentile cliente, mi ___ dare il suo passaporto?",
+      "conjugatedAnswer": "potrebbe",
+      "distractors": [
+        "può",
+        "poteva",
+        "potrà"
+      ],
+      "englishTranslation": "Dragi klijent, biste li mi mogli dati svoju putovnicu?",
+      "explanationEnglish": "Formalno treće lice jednine glagola potere jest potrebbe.",
+      "whyExplanation": "Osnova potr- uzima nastavak -ebbe za formalno iskazivanje molbe."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "essere",
+      "tense": "condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ molto felici di aiutarvi con il progetto.",
+      "conjugatedAnswer": "saremmo",
+      "distractors": [
+        "siamo",
+        "eravamo",
+        "sarémmo"
+      ],
+      "englishTranslation": "Bili bismo jako sretni pomoći vam s projektom.",
+      "explanationEnglish": "Prvo lice množine glagola essere u kondizionalu glasi saremmo.",
+      "whyExplanation": "Nepravilna osnova sar- spaja se s nastavkom -emmo."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "avere",
+      "tense": "condizionale presente",
+      "person": "tu",
+      "contextSentenceWithBlank": "Dimmi, tu ___ un minuto per parlare?",
+      "conjugatedAnswer": "avresti",
+      "distractors": [
+        "hai",
+        "avevi",
+        "avrai"
+      ],
+      "englishTranslation": "Reci mi, bi li ti imao minutu za razgovor?",
+      "explanationEnglish": "Drugo lice jednine glagola avere u kondizionalu jest avresti.",
+      "whyExplanation": "Osnova avr- spaja se s nastavkom -esti."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Želio bih rezervirati dvokrevetnu sobu za idući tjedan.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vorrei prenotare una camera doppia per la prossima settimana.",
+      "acceptableVariants": [
+        "Vorrei prenotare una stanza doppia per la settimana prossima."
+      ],
+      "keyGrammarPoint": "Upotreba izraza 'vorrei' i infinitiva za uljudnu rezervaciju."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Biste li mi mogli ponoviti ovu adresu, molim vas?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Potrebbe ripetere questo indirizzo, per favore?",
+      "acceptableVariants": [
+        "Mi potrebbe ripetere questo indirizzo, per cortesia?"
+      ],
+      "keyGrammarPoint": "Formalni kondizional 'potrebbe' s glagolom u infinitivu."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Po mom mišljenju, trebali biste posjetiti povijesni centar.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Secondo me, dovrebbe visitare il centro storico.",
+      "acceptableVariants": [
+        "A mio parere, dovrebbe visitare il centro storico."
+      ],
+      "keyGrammarPoint": "Davanje savjeta s 'dovrebbe' u formalnom registru."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "To bi bilo izvrsno rješenje za naš problem.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Sarebbe un'ottima soluzione per il nostro problema.",
+      "acceptableVariants": [
+        "Questa sarebbe una soluzione ottima per il nostro problema."
+      ],
+      "keyGrammarPoint": "Kondizional glagola essere ('sarebbe') za izražavanje procjene."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "Vorrei",
+      "croatian": "Želio bih"
+    },
+    {
+      "italian": "Potrebbe",
+      "croatian": "Biste li mogli"
+    },
+    {
+      "italian": "Dovresti",
+      "croatian": "Trebao bi"
+    },
+    {
+      "italian": "Saremmo",
+      "croatian": "Bili bismo"
+    },
+    {
+      "italian": "Farebbe",
+      "croatian": "Učinio bi"
+    },
+    {
+      "italian": "Volentieri",
+      "croatian": "Rado"
+    },
+    {
+      "italian": "La cortesia",
+      "croatian": "Uljudnost"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazite želju da popijete čašu svježe vode u kafiću.",
+      "targetItalian": "Vorrei un bicchiere di acqua fresca, per favore.",
+      "acceptableVariants": [
+        "Mi piacerebbe avere un bicchiere d'acqua fresca."
+      ],
+      "whyExplanation": "Uporaba 'vorrei' automatski osigurava uljudan ton u ugostiteljskim objektima."
+    },
+    {
+      "cueCroatian": "Upitajte službenicu možete li dobiti račun.",
+      "targetItalian": "Potrebbe portarmi il conto, per cortesia?",
+      "acceptableVariants": [
+        "Mi potrebbe fare il conto?"
+      ],
+      "whyExplanation": "Formalno traženje usluge s 'potrebbe' i dodatak 'per cortesia' ostavljaju izvanredan dojam."
+    }
+  ]
+}

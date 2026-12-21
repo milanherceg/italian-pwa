@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "lessonId": "B1.03.L1",
+    "moduleId": "B1.03",
+    "cefrLevel": "B1",
+    "orderIndex": 1,
+    "title": "Gramatika: Izražavanje pretprošlih radnji s trapassato prossimo",
+    "objective": "Naučiti tvorbu i uporabu talijanskog trapassato prossimo za radnje koje su se dogodile prije neke druge prošle radnje.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "trapassato_prossimo",
+      "past_time_sequencing"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Trapassato prossimo: Radnja prije radnje u prošlosti",
+    "conciseRule": "Trapassato prossimo gradimo od imperfekta pomoćnog glagola (avere ili essere) i particip prošlog (participio passato). Koristimo ga kada želimo izraziti radnju koja se dogodila prije neke druge već spomenute prošle radnje u rečenici.",
+    "quickHook": "U čemu je fora? Kad u prošlosti pričate o nečemu što se dogodilo, a onda se sjetite da se *još ranije* dogodilo nešto drugo, koristite trapassato prossimo (talijanski ekvivalent našem pluskvamperfektu).",
+    "patternFormula": "Imperfekt glagola avere/essere + particip prošli (participio passato)",
+    "patternTable": [
+      {
+        "cue": "io (avere)",
+        "form": "avevo parlato",
+        "example": "Avevo già mangiato prima che arrivassero."
+      },
+      {
+        "cue": "tu (essere)",
+        "form": "eri partito",
+        "example": "Eri partito quando ho chiamato."
+      },
+      {
+        "cue": "lui/lei (avere)",
+        "form": "aveva capito",
+        "example": "Non aveva capito la situazione."
+      },
+      {
+        "cue": "noi (essere)",
+        "form": "eravamo arrivati",
+        "example": "Eravamo arrivati in anticipo."
+      },
+      {
+        "cue": "voi (avere)",
+        "form": "avevate visto",
+        "example": "Avevate visto quel film prima?"
+      },
+      {
+        "cue": "loro (essere)",
+        "form": "erano usciti",
+        "example": "Erano già usciti quando siamo entrati."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje pretprošlosti",
+        "croatianLogic": "Hrvatski koristi složeno vrijeme pluskvamperfekt (npr. 'bio sam došao' ili rjeđe 'bila sam jela'), iako se u govornom jeziku često zamjenjuje običnim perfektom uz vremenske priloge.",
+        "italianLogic": "Talijanski sustavno i vrlo dosljedno koristi trapassato prossimo (avevo/ero + particip) čim se naglašava prethodnost jedne radnje nad drugom u prošlosti.",
+        "takeaway": "Uvijek kada u glavi imate hrvatski pluskvamperfekt ili jasnu prethodnost, posegnite za trapassato prossimo."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje prezenta pomoćnog glagola umjesto imperfekta (npr. *ho avuto fatto* umjesto *avevo fatto*).",
+      "Pogrešan odabir pomoćnog glagola avere umjesto essere kod glagola kretanja i stanja."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Quando sono arrivato, Marco ha mangiato.",
+        "right": "Quando sono arrivato, Marco aveva già mangiato.",
+        "explanation": "Ako je Marco jeo *prije* vašeg dolaska, morate koristiti trapassato prossimo (aveva mangiato), a ne passato prossimo."
+      },
+      {
+        "wrong": "Avevo andato a Roma.",
+        "right": "Ero andato a Roma.",
+        "explanation": "Glagol andare traži pomoćni glagol essere, pa glasi ero andato, a ne avevo andato."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Non avevo mai visto un paesaggio così bello prima di quel viaggio.",
+        "english": "Nikad prije tog putovanja nisam vidio tako lijep krajolik.",
+        "highlight": "avevo mai visto"
+      },
+      {
+        "italian": "Appena eravamo arrivati in stazione, il treno era partito.",
+        "english": "Tek što smo stigli na kolodvor, vlak je bio krenuo.",
+        "highlight": "eravamo arrivati"
+      },
+      {
+        "italian": "Mi ha detto che aveva già prenotato l'albergo.",
+        "english": "Rekao mi je da je već bio rezervirao hotel.",
+        "highlight": "aveva già prenotato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il trapassato prossimo",
+      "italian": "il trapassato prossimo",
+      "english": "pluskvamperfekt / pretprošlo vrijeme",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Gramatički naziv za talijansko pretprošlo vrijeme.",
+      "exampleItalian": "Oggi studiamo il trapassato prossimo.",
+      "exampleEnglish": "Danas učimo trapassato prossimo."
+    },
+    {
+      "lemma": "appena",
+      "italian": "appena",
+      "english": "tek, jedva, čim",
+      "partOfSpeech": "prilog",
+      "usageNote": "Često se koristi s trapassato prossimo za radnju koja se dogodila neposredno prije.",
+      "exampleItalian": "Ero appena uscito quando ha iniziato a piovere.",
+      "exampleEnglish": "Tek što sam izašao, počela je kišiti."
+    },
+    {
+      "lemma": "già",
+      "italian": "già",
+      "english": "već",
+      "partOfSpeech": "prilog",
+      "usageNote": "Označava radnju koja se dogodila prije očekivanog trenutka.",
+      "exampleItalian": "Avevano già chiuso il negozio.",
+      "exampleEnglish": "Bili su već zatvorili trgovinu."
+    },
+    {
+      "lemma": "prenotare",
+      "italian": "prenotare",
+      "english": "rezervirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan glagol na -are, pomoćni glagol avere.",
+      "exampleItalian": "Aveva prenotato un tavolo per due.",
+      "exampleEnglish": "Bio je rezervirao stol za dvoje."
+    },
+    {
+      "lemma": "perdere",
+      "italian": "perdere",
+      "english": "izgubiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip: perso.",
+      "exampleItalian": "Avevo perso le chiavi della macchina.",
+      "exampleEnglish": "Izgubio sam ključeve automobila."
+    },
+    {
+      "lemma": "la coincidenza",
+      "italian": "la coincidenza",
+      "english": "veza / presjedanje (vlakova, aviona)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u putnim kontekstima.",
+      "exampleItalian": "Avevamo perso la coincidenza per Firenze.",
+      "exampleEnglish": "Bili smo propustili vezu za Firencu."
+    },
+    {
+      "lemma": "la valigia",
+      "italian": "la valigia",
+      "english": "kofer, putna torba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Množina je le valige.",
+      "exampleItalian": "Aveva preparato la valigia la sera prima.",
+      "exampleEnglish": "Bila je pripremila kofer večer prije."
+    },
+    {
+      "lemma": "dimenticare",
+      "italian": "dimenticare",
+      "english": "zaboraviti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi povratno: dimenticarsi di qualcosa.",
+      "exampleItalian": "Avevo dimenticato il passaporto a casa.",
+      "exampleEnglish": "Zaboravio sam putovnicu kod kuće."
+    },
+    {
+      "lemma": "la stazione",
+      "italian": "la stazione",
+      "english": "kolodvor",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Može biti željeznička (stazione ferroviaria) ili autobusna.",
+      "exampleItalian": "Eravamo arrivati alla stazione in ritardo.",
+      "exampleEnglish": "Bili smo stigli na kolodvor s zakašnjenjem."
+    },
+    {
+      "lemma": "trovare",
+      "italian": "trovare",
+      "english": "pronaći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan prijelazni glagol.",
+      "exampleItalian": "Finalmente avevo trovato un buon ristorante.",
+      "exampleEnglish": "Konačno sam bio pronašao dobar restoran."
+    },
+    {
+      "lemma": "scoprire",
+      "italian": "scoprire",
+      "english": "otkriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Particip je scoperto.",
+      "exampleItalian": "Aveva scoperto la verita troppo tardi.",
+      "exampleEnglish": "Otkrio je istinu prekasno."
+    },
+    {
+      "lemma": "il ritardo",
+      "italian": "il ritardo",
+      "english": "kašnjenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Izraz 'in ritardo' znači u kašnjenju / kasno.",
+      "exampleItalian": "Il treno aveva accumulato un grande ritardo.",
+      "exampleEnglish": "Vlak je bio nakupio veliko kašnjenje."
+    },
+    {
+      "lemma": "finire",
+      "italian": "finire",
+      "english": "završiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pripada -isc glagolima u prezentu, ali u prošlim vremenima ima redoviti particip finito.",
+      "exampleItalian": "Avevano già finito il lavoro.",
+      "exampleEnglish": "Bili su već završili posao."
+    },
+    {
+      "lemma": "la scusa",
+      "italian": "la scusa",
+      "english": "isprika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u kontekstu opravdanja za kašnjenje ili propust.",
+      "exampleItalian": "Non avevo nessuna scusa valida.",
+      "exampleEnglish": "Nisam imao nikakvu valjanu ispriku."
+    },
+    {
+      "lemma": "raccontare",
+      "italian": "raccontare",
+      "english": "ispričati, prepričati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi kad prepričavamo proživljene zgode.",
+      "exampleItalian": "Mi ha raccontato cosa aveva fatto.",
+      "exampleEnglish": "Ispričao mi je što je bio učinio."
+    },
+    {
+      "lemma": "improvviso",
+      "italian": "all'improvviso",
+      "english": "iznenada",
+      "partOfSpeech": "priložni izraz",
+      "usageNote": "Označava neočekivan događaj koji prekida tijek radnje.",
+      "exampleItalian": "All'improvviso avevamo capito l'errore.",
+      "exampleEnglish": "Iznenada smo bili shvatili pogrešku."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana razgovaraju u kafiću o svojoj posljednjoj katastrofalnoj isplovljenoj avanturi na putovanju u Rim.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Non ci posso credere che siamo arrivati con così tanto ritardo l'altra volta.",
+        "english": "Ne mogu vjerovati da smo drugi put stigli s toliko kašnjenja.",
+        "note": "Uvod u prisjećanje na prošlu nezgodu.",
+        "keyTokens": [
+          {
+            "surface": "siamo arrivati",
+            "lemma": "arrivare",
+            "partOfSpeech": "glagol (1. l. mn. passato prossimo)",
+            "contextualMeaning": "stigli smo",
+            "grammarNote": "Glagol kretanja koristi pomoćni glagol essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Beh, la colpa è stata nostra perché avevamo dimenticato i biglietti a casa.",
+        "english": "Pa, kriva je bila naša jer smo bili zaboravili karte kod kuće.",
+        "note": "Uvođenje trapassato prossimo za radnju koja je prethodila dolasku.",
+        "keyTokens": [
+          {
+            "surface": "avevamo dimenticato",
+            "lemma": "dimenticare",
+            "partOfSpeech": "glagol (1. l. mn. trapassato prossimo)",
+            "contextualMeaning": "bili smo zaboravili",
+            "grammarNote": "Imperfekt glagola avere + particip dimenticato."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto! E quando ce ne siamo accorti, eravamo già lontani dalla periferia.",
+        "english": "Tako je! A kad smo to primijetili, već smo bili daleko od predgrađa.",
+        "note": "Kombinacija passato prossimo i trapassato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "eravamo già lontani",
+            "lemma": "essere",
+            "partOfSpeech": "glagol + prilog + pridjev",
+            "contextualMeaning": "bili smo već daleko",
+            "grammarNote": "Stanje u prošlosti izraženo imperfektom glagola essere."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Prima di quel momento, non avevo mai perso un treno in tutta la mia vita.",
+        "english": "Prije tog trenutka nikad u cijelom svom životu nisam bila propustila vlak.",
+        "note": "Klasična uporaba trapassato prossimo uz vremenski izraz.",
+        "keyTokens": [
+          {
+            "surface": "non avevo mai perso",
+            "lemma": "perdere",
+            "partOfSpeech": "glagol (1. l. jd. trapassato prossimo)",
+            "contextualMeaning": "nisam nikada bila izgubila / propustila",
+            "grammarNote": "Negacija se stavlja ispred pomoćnog glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Io invece avevo già prenotato l'albergo a Roma e pensavo che tutto fosse perfetto.",
+        "english": "Ja sam pak bio već rezervirao hotel u rimu i mislio sam da je sve savršeno.",
+        "note": "Iskazivanje ranije radnje rezervacije.",
+        "keyTokens": [
+          {
+            "surface": "aveva già prenotato",
+            "lemma": "prenotare",
+            "partOfSpeech": "glagol (3. l. jd. trapassato prossimo)",
+            "contextualMeaning": "bio je već rezervirao",
+            "grammarNote": "Prilog già stoji između pomoćnog glagola i participa."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "Meno male che avevamo un po' di soldi extra nella borsa di riserva.",
+        "english": "Srećom pa smo imali nešto dodatnog novca u rezervnoj torbi.",
+        "note": "Opis stanja u prošlosti.",
+        "keyTokens": [
+          {
+            "surface": "avevamo",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (1. l. mn. imperfetto)",
+            "contextualMeaning": "imali smo",
+            "grammarNote": "Imperfekt glagola avere za pozadinsku situaciju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, altrimenti non avremmo mai trovato un'altra coincidenza utile per arrivare in orario.",
+        "english": "Da, inače nikada ne bismo pronašli drugu korisnu vezu da stignemo na vrijeme.",
+        "note": "Uporaba kondicionala u složenoj rečenici.",
+        "keyTokens": [
+          {
+            "surface": "avremmo trovato",
+            "lemma": "trovare",
+            "partOfSpeech": "glagol (1. l. mn. condizionale passato)",
+            "contextualMeaning": "bili bismo pronašli",
+            "grammarNote": "Kondicional prošli za hipotetske situacije."
+          }
+        ]
+      },
+      {
+        "speaker": "Anna",
+        "italian": "La prossima volta controlleremo tutto prima di chiudere la porta di casa.",
+        "english": "Sljedeći put ćemo sve provjeriti prije nego što zatvorimo kućna vrata.",
+        "note": "Planiranje za budućnost u prezentu i futuru.",
+        "keyTokens": [
+          {
+            "surface": "controlleremo",
+            "lemma": "controllare",
+            "partOfSpeech": "glagol (1. l. mn. futuro semplice)",
+            "contextualMeaning": "provjerit ćemo",
+            "grammarNote": "Redoviti futur glagola na -are."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai ragione, aver vissuto quell'esperienza ci ha insegnato a essere più prudenti.",
+        "english": "Imaš pravo, proživljavanje tog iskustva nas je naučilo da budemo oprezniji.",
+        "note": "Zaključak razgovora.",
+        "keyTokens": [
+          {
+            "surface": "ci ha insegnato",
+            "lemma": "insegnare",
+            "partOfSpeech": "glagol + zamjenica (passato prossimo)",
+            "contextualMeaning": "nas je naučilo",
+            "grammarNote": "Povratna/objektna zamjenica dolazi ispred pomoćnog glagola."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Quando siamo arrivati alla stazione, il treno ___ già partito.",
+      "answer": "era",
+      "distractors": [
+        "è",
+        "ha",
+        "aveva"
+      ],
+      "englishTranslation": "Kad smo stigli na kolodvor, vlak je već bio otišao.",
+      "grammarTag": "trapassato_prossimo",
+      "explanationEnglish": "Glagol partire traži pomoćni glagol essere, pa u trapassato prossimo glasi era partito.",
+      "whyExplanation": "Budući da je partenza (odlazak) glagol kretanja koji zahtijeva essere, u trapassato prossimo koristimo oblik imperfekta 'era' uz particip 'partito'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Non ___ mai visto un film così emozionante prima di ieri.",
+      "answer": "avevo",
+      "distractors": [
+        "ero",
+        "ho",
+        "sono"
+      ],
+      "englishTranslation": "Nisam bio nikad vidio tako uzbudljiv film prije jučer.",
+      "grammarTag": "trapassato_prossimo",
+      "explanationEnglish": "Glagol vedere tvori trapassato prossimo s pomoćnim glagolom avere (avevo visto).",
+      "whyExplanation": "Prijelazni glagol vedere u prvom licu jednine zahtijeva 'avevo' kao pomoćni glagol."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Prima di partire, Maria ___ preparato tutte le valigie.",
+      "answer": "aveva",
+      "distractors": [
+        "era",
+        "ha",
+        "fù"
+      ],
+      "englishTranslation": "Prije polaska, Maria je bila pripremila sve kofere.",
+      "grammarTag": "trapassato_prossimo",
+      "explanationEnglish": "Glagol preparare traži pomoćni glagol avere u trećem licu jednine (aveva preparato).",
+      "whyExplanation": "Pripremanje kofera je radnja koja se dogodila prije polaska, stoga koristimo treće lice jednine imperfekta od avere: 'aveva'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Loro ___ già usciti quando ho telefonato.",
+      "answer": "erano",
+      "distractors": [
+        "avevano",
+        "sono",
+        "hanno"
+      ],
+      "englishTranslation": "Oni su već bili izašli kad sam telefonirao.",
+      "grammarTag": "trapassato_prossimo",
+      "explanationEnglish": "Glagol uscire je glagol kretanja te u trapassato prossimo koristi essere u mnošini (erano usciti).",
+      "whyExplanation": "Glagoli kretanja poput uscire trebaju essere u pomoćnom glagolu, a u trećem licu množine to je 'erano'."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Voi ___ dimenticato le chiavi sul tavolo.",
+      "answer": "avevate",
+      "distractors": [
+        "eravate",
+        "avete",
+        "siete"
+      ],
+      "englishTranslation": "Biste li zaboravili / bili ste zaboravili ključeve na stolu.",
+      "grammarTag": "trapassato_prossimo",
+      "explanationEnglish": "Za drugo lice množine glagola dimenticare koristimo avevate dimenticato.",
+      "whyExplanation": "Glagol dimenticare (u značenju zaboraviti nešto) koristi avere, pa u drugom licu množine glasi 'avevate'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "mangiare",
+      "tense": "trapassato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Prima che tu arrivassi, io ___ già ___.",
+      "conjugatedAnswer": "avevo mangiato",
+      "distractors": [
+        "ero mangiato",
+        "ho mangiato"
+      ],
+      "englishTranslation": "Prije nego što si došao, ja sam već bio jeo.",
+      "explanationEnglish": "Za glagol mangiare u prvom licu jednine koristimo avevo mangiato.",
+      "whyExplanation": "Glagol mangiare uzima pomoćni glagol avere, a particip je mangiato."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "andare",
+      "tense": "trapassato prossimo",
+      "person": "lei",
+      "contextSentenceWithBlank": "Lei ___ già ___ a Roma l'anno prima.",
+      "conjugatedAnswer": "era andata",
+      "distractors": [
+        "aveva andata",
+        "è andata",
+        "fu andata"
+      ],
+      "englishTranslation": "Ona je već bila otišla u Rim godinu prije.",
+      "explanationEnglish": "Glagol andare koristi essere, a u ženskom rodu particip glasi andata.",
+      "whyExplanation": "Budući da je andare glagol kretanja s esserom, a subjekt je u ženskom rodu (Lei), oblik je 'era andata'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "finire",
+      "tense": "trapassato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ già ___ il progetto quando il capo ha chiamato.",
+      "conjugatedAnswer": "avevamo finito",
+      "distractors": [
+        "eravamo finito",
+        "abbiamo finito"
+      ],
+      "englishTranslation": "Mi smo već bili završili projekt kad je šef nazvao.",
+      "explanationEnglish": "Prvo lice množine glagola finire u trapassato prossimo jest avevamo finito.",
+      "whyExplanation": "Prijelazni glagol finire traži avere, pa u prvom licu množine glasi 'avevamo finito'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "partire",
+      "tense": "trapassato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Loro ___ già ___ prima del nostro arrivo.",
+      "conjugatedAnswer": "erano partiti",
+      "distractors": [
+        "avevano partiti",
+        "sono partiti",
+        "erano partito"
+      ],
+      "englishTranslation": "Oni su već bili otišli prije našeg dolaska.",
+      "explanationEnglish": "Glagol partire u trećem licu množine s essere glasi erano partiti.",
+      "whyExplanation": "Partire je glagol kretanja koji ide uz essere, a u muškoj množini particip glasi 'partiti'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Nikad prije nisam bio vidio takav spektakl.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non avevo mai visto uno spettacolo così.",
+      "acceptableVariants": [
+        "Non avevo mai visto un tale spettacolo."
+      ],
+      "keyGrammarPoint": "Uporaba trapassato prossimo uz prilog mai."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Kad su oni stigli, mi smo već bili večerali.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Quando sono arrivati, avevamo già cenato.",
+      "acceptableVariants": [
+        "Nel momento in cui sono arrivati, eravamo già a cena."
+      ],
+      "keyGrammarPoint": "Kombinacija passato prossimo i trapassato prossimo."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Tek što sam bio izašao, počela je kišiti.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Ero appena uscito quando ha iniziato a piovere.",
+      "acceptableVariants": [
+        "Appena ero uscito, ha cominciato a piovere."
+      ],
+      "keyGrammarPoint": "Prilog appena s trapassato prossimo."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Ona je već bila zaboravila svoje ključeve u uredu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Lei aveva già dimenticato le sue chiavi in ufficio.",
+      "acceptableVariants": [
+        "Aveva già dimenticato le chiavi in ufficio."
+      ],
+      "keyGrammarPoint": "Treće lice jednine trapassato prossimo s avere."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "avevo capito",
+      "croatian": "bio sam shvatio"
+    },
+    {
+      "italian": "eri partito",
+      "croatian": "bio si otišao"
+    },
+    {
+      "italian": "era uscito",
+      "croatian": "bio je izašao"
+    },
+    {
+      "italian": "eravamo arrivati",
+      "croatian": "bili smo stigli"
+    },
+    {
+      "italian": "avevate visto",
+      "croatian": "bili ste vidjeli"
+    },
+    {
+      "italian": "erano tornati",
+      "croatian": "bili su se vratili"
+    },
+    {
+      "italian": "appena",
+      "croatian": "tek / jedva"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite da ste prije tog putovanja već bili posjetili Rim tri puta.",
+      "targetItalian": "Prima di quel viaggio avevo già visitato Roma tre volte.",
+      "acceptableVariants": [
+        "Avevo già visitato Roma tre volte prima di quel viaggio."
+      ],
+      "whyExplanation": "Iskazivanje prethodnosti radnje korištenjem trapassato prossimo i vremenskog izraza prima di."
+    },
+    {
+      "cueCroatian": "Objasnite da ste već bili kupili karte prije nego što se promijenio raspored.",
+      "targetItalian": "Avevo già comprato i biglietti prima che l'orario cambiasse.",
+      "acceptableVariants": [
+        "Avevamo già comprato i biglietti prima del cambio d'orario."
+      ],
+      "whyExplanation": "Prethodnost u odnosu na drugi događaj u prošlosti."
+    }
+  ]
+}

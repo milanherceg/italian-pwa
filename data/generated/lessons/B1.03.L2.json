@@ -1,0 +1,591 @@
+{
+  "meta": {
+    "lessonId": "B1.03.L2",
+    "moduleId": "B1.03",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Pripovijedanje putnih nezgoda i vremenski izrazi",
+    "objective": "Usvojiti napredni vokabular i kolokacije za prepričavanje putnih nezgoda, vremenskih slijedova i nesporazuma.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "trapassato_prossimo",
+      "past_time_sequencing"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Leksičke kolokacije i izrazi za vremenski slijed",
+    "conciseRule": "Za prirodno prepričavanje složenih prošlih događaja na razini B1 nije dovoljno samo poznavati glagolska vremena, već je ključno koristiti ispravne kolokacije. Izrazi poput 'perdere la coincidencia' (propustiti vlak/vezu) ili 'rimanere bloccati' (ostati zaglavljen) daju vašem izričaju izvornu fluidnost. Vremenski prilozi poput 'già' (već) i 'appena' (tek što) pojačavaju osjećaj ranije dovršene radnje.",
+    "quickHook": "U čemu je fora? Talijani za propuštanje vlaka ili autobusa koriste specifičan glagol 'perdere', a za nesporazum na šalteru imaju frazu 'farsi capire'.",
+    "patternFormula": "Vremenski prilog (già / appena) + pomoćni glagol (imperfetto) + particip prošli + imenica/kolokacija",
+    "patternTable": [
+      {
+        "cue": "Propuštanje veze",
+        "form": "perdere la coincidenza",
+        "example": "Avevo perso la coincidenza a Bologna."
+      },
+      {
+        "cue": "Gubljenje prtljage",
+        "form": "smarrire il bagaglio",
+        "example": "La compagnia aerea aveva smarrito il mio bagaglio."
+      },
+      {
+        "cue": "Nevažeća karta",
+        "form": "la carta d'imbarco scaduta",
+        "example": "Avevo la carta d'imbarco scaduta sul telefono."
+      },
+      {
+        "cue": "Kašnjenje zbog gužve",
+        "form": "rimanere bloccato nel traffico",
+        "example": "Ero rimasto bloccato nel traffico per ore."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje propuštanja",
+        "croatianLogic": "Hrvatski koristi glagol 'zakasniti na' ili 'propustiti'.",
+        "italianLogic": "Talijanski doslovno 'gubi' priliku ili vezu glagolom 'perdere'.",
+        "takeaway": "Uvijek koristite 'perdere' u kombinaciji s 'coincidenza' ili 'treno'."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje glagola 'smarrire' (izgubiti formalno/prtljaga) i 'perdere' (izgubiti općenito).",
+      "Doslovno prevođenje izraza za gužvu u prometu umjesto korištenja 'rimanere bloccato'."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho perso il mio bagaglio all'aeroporto.",
+        "right": "La compagnia aerea aveva smarrito il mio bagaglio.",
+        "explanation": "Za prtljagu koju je izgubila služba ili zrakoplovna kompanija koristi se formalniji glagol 'smarrire'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Avevo appena comprato il biglietto quando il treno è partito.",
+        "english": "Upravo sam bio kupio kartu kad je vlak krenuo.",
+        "highlight": "Avevo appena comprato"
+      },
+      {
+        "italian": "Non ero mai stato a Roma prima di quel viaggio disastroso.",
+        "english": "Nikada prije tog katastrofalnog putovanja nisam bio u Rimu.",
+        "highlight": "non ero mai stato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "la coincidenza",
+      "italian": "la coincidenza",
+      "english": "veza (vlak/avion)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se kada se presjeda s jednog prijevoznog sredstva na drugo.",
+      "exampleItalian": "Abbiamo perso la coincidenza per Firenze.",
+      "exampleEnglish": "Propustili smo vezu za Firencu."
+    },
+    {
+      "lemma": "smarrire",
+      "italian": "smarrire",
+      "english": "zametnuti / izgubiti (prtljagu)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Službeniji izraz od 'perdere', često se koristi u zračnim lukama.",
+      "exampleItalian": "La compagnia ha smarrito la mia valigia.",
+      "exampleEnglish": "Kompanija je zametnula moj kofer."
+    },
+    {
+      "lemma": "rimanere bloccato",
+      "italian": "rimanere bloccato",
+      "english": "ostati zaglavljen",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Zahtijeva pomoćni glagol 'essere' u složenim vremenima.",
+      "exampleItalian": "Ero rimasto bloccato in autostrada.",
+      "exampleEnglish": "Ostao sam zaglavljen na autocesti."
+    },
+    {
+      "lemma": "l'imprevisto",
+      "italian": "l'imprevisto",
+      "english": "nepredviđena okolnost / iznenadni događaj",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Vrlo česta riječ na putovanjima za opisivanje gnjavaža.",
+      "exampleItalian": "Ci sono stati molti imprevisti durante il viaggio.",
+      "exampleEnglish": "Bilo je mnogo nepredviđenih okolnosti tijekom putovanja."
+    },
+    {
+      "lemma": "la carta d'imbarco",
+      "italian": "la carta d'imbarco",
+      "english": "ukrcajna propusnica / karta",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Obavezan dokument u zračnom prometu.",
+      "exampleItalian": "Non trovavo più la carta d'imbarco sul telefono.",
+      "exampleEnglish": "Nisam više nalazio ukrcajnu kartu na telefonu."
+    },
+    {
+      "lemma": "lo sportello",
+      "italian": "lo sportello",
+      "english": "šalter / bankomat",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava službeno mjesto ili prozorčić za usluživanje stranaka.",
+      "exampleItalian": "Ho dovuto aspettare allo sportello informazioni.",
+      "exampleEnglish": "Morao sam čekati na informativnom šalteru."
+    },
+    {
+      "lemma": "prenotare",
+      "italian": "prenotare",
+      "english": "rezervirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Osnovni glagol za hotele, restorane i karte.",
+      "exampleItalian": "Avevo prenotato una camera doppia con vista.",
+      "exampleEnglish": "Bio sam rezervirao dvokrevetnu sobu s pogledom."
+    },
+    {
+      "lemma": "ritardare",
+      "italian": "ritardare",
+      "english": "kasniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Može se odnositi na osobu ili na vozni red.",
+      "exampleItalian": "Il volo proveniente da Parigi stava ritardando.",
+      "exampleEnglish": "Let iz Pariza je kasnio."
+    },
+    {
+      "lemma": "la disdetta",
+      "italian": "la disdetta",
+      "english": "otkazivanje / baksuzluk",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U kontekstu putovanja često označava otkazivanje rezervacije.",
+      "exampleItalian": "Abbiamo ricevuto la disdetta dell'hotel all'ultimo minuto.",
+      "exampleEnglish": "Primili smo otkazivanje hotela u posljednji trenutak."
+    },
+    {
+      "lemma": "risolvere",
+      "italian": "risolvere",
+      "english": "riješiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip prošli: risolto.",
+      "exampleItalian": "Per fortuna l'impiegato aveva risolto il problema.",
+      "exampleEnglish": "Srećom, službenik je bio riješio problem."
+    },
+    {
+      "lemma": "l'inconveniente",
+      "italian": "l'inconveniente",
+      "english": "nezgoda / smetnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Blago sinonim za 'imprevisto'.",
+      "exampleItalian": "Si è verificato un piccolo inconveniente tecnico.",
+      "exampleEnglish": "Dogodila se mala tehnička nezgoda."
+    },
+    {
+      "lemma": "affollato",
+      "italian": "affollato",
+      "english": "prepun / krcat ljudi",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Često se koristi za kolodvore, plaže i trgove.",
+      "exampleItalian": "Il terminal era così affollato che non riuscivo a muovermi.",
+      "exampleEnglish": "Terminal je bio toliko krcat da se nisam mogao pomaknuti."
+    },
+    {
+      "lemma": "la coincidenza",
+      "italian": "perdere la pazienza",
+      "english": "izgubiti strpljenje",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Kada situacija na putovanju postane prenapeta.",
+      "exampleItalian": "Avevo già perso la pazienza dopo due ore di attesa.",
+      "exampleEnglish": "Bio sam već izgubio strpljenje nakon dva sata čekanja."
+    },
+    {
+      "lemma": "rimborsare",
+      "italian": "rimborsare",
+      "english": "isplatiti povrat novca",
+      "partOfSpeech": "glagol",
+      "usageNote": "Vezano uz prava putnika i reklamacije.",
+      "exampleItalian": "La compagnia ci aveva rimborsato il biglietto.",
+      "exampleEnglish": "Kompanija nam je bila vratila novac za kartu."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marco i Sara razgovaraju u kafiću u Milanu i prisjećaju se ljetnog putovanja koje je počelo s velikim brojem nepredviđenih nezgoda i komplikacija.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Sara, non crederai mai a quello che mi era successo prima di partire per le vacanze quest'estate!",
+        "english": "Sara, nećeš vjerovati što mi se dogodilo prije nego što sam otputovao na odmor ovog ljeta!",
+        "note": "Uvod u priču korištenjem trapassato prossimo i vremenskog izraza.",
+        "keyTokens": [
+          {
+            "surface": "era successo",
+            "lemma": "succedere",
+            "partOfSpeech": "glagol (3. l. jd. trapassato prossimo)",
+            "contextualMeaning": "se dogodilo",
+            "grammarNote": "Pomoćni glagol essere jer je u pitanju neprijelazni glagol."
+          },
+          {
+            "surface": "prima di partire",
+            "lemma": "prima di partire",
+            "partOfSpeech": "prijedložni izraz",
+            "contextualMeaning": "prije polaska",
+            "grammarNote": "Konstrukcija prima di + infinitiv za prethodnu radnju."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Racconta! Scommetto che avevi combinato qualche guaio con la carta d'imbarco o con i biglietti.",
+        "english": "Pričaj! Kladim se da si zakuhao neku nevolju s ukrcajnom propusnošću ili kartama.",
+        "note": "Tipična prijateljska radoznalost na talijanskom.",
+        "keyTokens": [
+          {
+            "surface": "avevi combinato",
+            "lemma": "combinare",
+            "partOfSpeech": "glagol (2. l. jd. trapassato prossimo)",
+            "contextualMeaning": "si bio zakuhao",
+            "grammarNote": "Izražava radnju koja se odvijala prije trenutka o kojem se govori."
+          },
+          {
+            "surface": "carta d'imbarco",
+            "lemma": "carta d'imbarco",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "ukrcajna karta",
+            "grammarNote": "Fiksna kolokacija za zračni promet."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Peggio! La compagnia aerea aveva smarrito la mia valigia proprio mentre ero rimasto bloccato nel traffico.",
+        "english": "Još gore! Zrakoplovna kompanija mi je bila zametnula kofer baš dok sam bio ostao zaglavljen u prometu.",
+        "note": "Kombinacija trapassato prossimo i imperfetta za pozadinsku radnju.",
+        "keyTokens": [
+          {
+            "surface": "aveva smarrito",
+            "lemma": "smarrire",
+            "partOfSpeech": "glagol (3. l. jd. trapassato prossimo)",
+            "contextualMeaning": "bila zametnula",
+            "grammarNote": "Formalniji glagol za gubitak prtljage od strane službe."
+          },
+          {
+            "surface": "rimasto bloccato",
+            "lemma": "rimanere bloccato",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "ostao zaglavljen",
+            "grammarNote": "Participle se slaže s rodom subjekta."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Incredibile! E tu avevi già perso la pazienza allo sportello informazioni?",
+        "english": "Nevjerojatno! I jesi li ti već bio izgubio strpljenje na informativnom šalteru?",
+        "note": "Uporaba priloga 'già' u trapassato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "perso la pazienza",
+            "lemma": "perdere la pazienza",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "izgubio strpljenje",
+            "grammarNote": "Uobičajena kolokacija za ljutnju i stres."
+          },
+          {
+            "surface": "sportello",
+            "lemma": "sportello",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "šalter",
+            "grammarNote": "Označava službeno mjesto za rješavanje problema."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, perché l'impiegato mi aveva detto che la coincidenza era già partita.",
+        "english": "Da, zato što mi je službenik bio rekao da je veza već bila krenula.",
+        "note": "Slaganje vremena u neizravnom govoru.",
+        "keyTokens": [
+          {
+            "surface": "aveva detto",
+            "lemma": "dire",
+            "partOfSpeech": "glagol (3. l. jd. trapassato prossimo)",
+            "contextualMeaning": "bio rekao",
+            "grammarNote": "Nepravilan particip od dire je detto."
+          },
+          {
+            "surface": "coincidenza",
+            "lemma": "la coincidenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "veza",
+            "grammarNote": "Označava nastavak putovanja vlakom ili avionom."
+          }
+        ]
+      },
+      {
+        "speaker": "Sara",
+        "italian": "Che disdetta! Ma alla fine avevate risolto quell'enorme inconveniente con la prenotazione?",
+        "english": "Koji peh! No, jeste li na kraju bili riješili tu ogromnu nezgodu s rezervacijom?",
+        "note": "Upotreba množine i izraza za rješavanje problema.",
+        "keyTokens": [
+          {
+            "surface": "disdetta",
+            "lemma": "la disdetta",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "peh / otkazivanje",
+            "grammarNote": "Izraz za lošu sreću ili nezgodan splet okolnosti."
+          },
+          {
+            "surface": "avevate risolto",
+            "lemma": "risolvere",
+            "partOfSpeech": "glagol (2. l. mn. trapassato prossimo)",
+            "contextualMeaning": "bili riješili",
+            "grammarNote": "Pomoćni glagol avere s nepravilnim participom risolto."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Per fortuna sì! Dopo che la compagnia ci aveva rimborsato il biglietto, avevamo prenotato un altro volo.",
+        "english": "Srećom, da! Nakon što nam je kompanija bila vratila novac za kartu, bili smo rezervirali drugi let.",
+        "note": "Klasična uporaba veznika 'dopo che' s trapassato prossimo.",
+        "keyTokens": [
+          {
+            "surface": "rimborsato",
+            "lemma": "rimborsare",
+            "partOfSpeech": "glagol (particip prošli)",
+            "contextualMeaning": "vratila novac",
+            "grammarNote": "Glagol vezan uz financijska obeštećenja putnika."
+          },
+          {
+            "surface": "avevamo prenotato",
+            "lemma": "prenotare",
+            "partOfSpeech": "glagol (1. l. mn. trapassato prossimo)",
+            "contextualMeaning": "bili rezervirali",
+            "grammarNote": "Glavna radnja nakon koje slijedi smirivanje situacije."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Quando siamo arrivati in stazione, il treno ___ già partito.",
+      "answer": "era",
+      "distractors": [
+        "aveva",
+        "fui",
+        "è"
+      ],
+      "englishTranslation": "Kad smo stigli na kolodvor, vlak je već bio krenuo.",
+      "grammarTag": "trapassato_prossimo",
+      "explanationEnglish": "Glagol partire zahtijeva pomoćni glagol essere u trapassato prossimo.",
+      "whyExplanation": "Partire je glagol kretanja koji tvori složena vremena s glagolom essere."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "La compagnia aerea aveva ___ il mio bagaglio durante il transito.",
+      "answer": "smarrito",
+      "distractors": [
+        "perso",
+        "dimenticato",
+        "lasciato"
+      ],
+      "englishTranslation": "Zrakoplovna kompanija mi je bila zametnula prtljagu tijekom tranzita.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Za prtljagu koju izgubi zrakoplovna služba koristi se formalni glagol smarrire.",
+      "whyExplanation": "Smarrire je specifičan stručni naziv za izgubljene stvari u prijevozu."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Ero rimasto ___ nel traffico per oltre due ore.",
+      "answer": "bloccato",
+      "distractors": [
+        "fermo",
+        "imbottigliato",
+        "chiuso"
+      ],
+      "englishTranslation": "Bio sam ostao zaglavljen u prometu više od dva sata.",
+      "grammarTag": "collocations",
+      "explanationEnglish": "Standardna kolokacija za prometne gužve jest rimanere bloccato.",
+      "whyExplanation": "Pridjev bloccato točno opisuje stanje automobila koji se ne mogu kretati."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Dopo che avevamo ___ la prenotazione, ci siamo rilassati.",
+      "answer": "confermato",
+      "distractors": [
+        "disdetto",
+        "annullato",
+        "rotto"
+      ],
+      "englishTranslation": "Nakon što smo bili potvrdili rezervaciju, opustili smo se.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Kontekst opuštanja nakon potvrde zahtijeva glagol confermare.",
+      "whyExplanation": "Confermare znači potvrditi, za razliku od disdetto što znači otkazati."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Non riuscivo a trovare la carta d'___ sul mio smartphone.",
+      "answer": "imbarco",
+      "distractors": [
+        "uscita",
+        "partenza",
+        "viaggio"
+      ],
+      "englishTranslation": "Nisam mogao pronaći ukrcajnu kartu na svom pametnom telefonu.",
+      "grammarTag": "collocations",
+      "explanationEnglish": "Fiksna fraza za kartu u zrakoplovu je carta d'imbarco.",
+      "whyExplanation": "Imbarco označava ukrcaj, pa je karta za ukrcaj upravo carta d'imbarco."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "perdere",
+      "tense": "trapassato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Prima di partire, io ___ già ___ la coincidenza.",
+      "conjugatedAnswer": "avevo perso",
+      "distractors": [
+        "ero perso",
+        "avevo perdonato",
+        "ebbi perso"
+      ],
+      "englishTranslation": "Prije polaska već sam bio propustio vezu.",
+      "explanationEnglish": "Glagol perdere tvori trapassato prossimo s pomoćnim glagolom avere.",
+      "whyExplanation": "Perdere je prijelazni glagol i traži pomoćni glagol avere."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "arrivare",
+      "tense": "trapassato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ già ___ a destinazione quando è iniziato il temporale.",
+      "conjugatedAnswer": "eravamo arrivati",
+      "distractors": [
+        "avevamo arrivato",
+        "fummo arrivati",
+        "siamo arrivati"
+      ],
+      "englishTranslation": "Bili smo već stigli na odredište kad je počelo nevrijeme.",
+      "explanationEnglish": "Glagol arrivare traži pomoćni glagol essere i slaganje participa.",
+      "whyExplanation": "Arrivare je glagol kretanja i stanja te koristi essere u složenim vremenima."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "prenotare",
+      "tense": "trapassato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ già ___ l'hotel prima che i prezzi aumentassero?",
+      "conjugatedAnswer": "avevi prenotato",
+      "distractors": [
+        "eri prenotato",
+        "avessi prenotato",
+        "hai prenotato"
+      ],
+      "englishTranslation": "Jesi li ti već bio rezervirao hotel prije nego što su cijene porasle?",
+      "explanationEnglish": "Prenotare koristi pomoćni glagol avere u drugom licu jednine.",
+      "whyExplanation": "Prijelazni glagoli u trapassato prossimo uvijek koriste pomoćni glagol avere."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "dimenticare",
+      "tense": "trapassato prossimo",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Marco ___ ___ il passaporto a casa.",
+      "conjugatedAnswer": "aveva dimenticato",
+      "distractors": [
+        "era dimenticato",
+        "ha dimenticato",
+        "ebbe dimenticato"
+      ],
+      "englishTranslation": "Marco je bio zaboravio putovnicu kod kuće.",
+      "explanationEnglish": "Glagol dimenticare u ovom obliku zahtijeva pomoćni glagol avere.",
+      "whyExplanation": "Dimenticare kao prijelazni glagol uzima avere."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Propustio sam vezu jer je prvi vlak kasnio.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avevo perso la coincidenza perché il primo treno stava ritardando.",
+      "acceptableVariants": [
+        "Avevo perso la coincidenza perché il primo treno aveva ritardato."
+      ],
+      "keyGrammarPoint": "Uporaba trapassato prossimo za prethodnu radnju i imperfetta za pozadinsko kašnjenje."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Zrakoplovna kompanija nam je bila zametnula prtljagu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La compagnia aerea ci aveva smarrito il bagaglio.",
+      "acceptableVariants": [
+        "La compagnia ci aveva smarrito i bagagli."
+      ],
+      "keyGrammarPoint": "Glagol smarrire u funkciji zametanja prtljage s trapassato prossimo."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Ostao sam zaglavljen u prometu prije nego što sam stigao na šalter.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ero rimasto bloccato nel traffico prima di arrivare allo sportello.",
+      "acceptableVariants": [
+        "Ero rimasto imbottigliato nel traffico prima di arrivare allo sportello."
+      ],
+      "keyGrammarPoint": "Konstrukcija rimanere bloccato (essere) + prima di + infinitiv."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Jesi li već bio izgubio strpljenje zbog tih nepredviđenih okolnosti?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avevi già perso la pazienza a causa di quegli imprevisti?",
+      "acceptableVariants": [
+        "Avevi già perso la pazienza per quegli imprevisti?"
+      ],
+      "keyGrammarPoint": "Pitanje u trapassato prossimo s prilogom già i izrazom perdere la pazienza."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la coincidenza",
+      "croatian": "veza / presjedanje"
+    },
+    {
+      "italian": "smarrire",
+      "croatian": "zametnuti / izgubiti"
+    },
+    {
+      "italian": "rimanere bloccato",
+      "croatian": "ostati zaglavljen"
+    },
+    {
+      "italian": "la carta d'imbarco",
+      "croatian": "ukrcajna karta"
+    },
+    {
+      "italian": "lo sportello",
+      "croatian": "šalter"
+    },
+    {
+      "italian": "la disdetta",
+      "croatian": "otkazivanje / peh"
+    },
+    {
+      "italian": "rimborsare",
+      "croatian": "vratiti novac"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite da ste propustili vlak jer ste ostali zaglavljeni u gužvi.",
+      "targetItalian": "Avevo perso il treno perché ero rimasto bloccato nel traffico.",
+      "acceptableVariants": [
+        "Avevo perso la coincidenza perché ero rimasto bloccato."
+      ],
+      "whyExplanation": "Odlična kombinacija trapassato prossimo i izraza za prometni zastoj."
+    },
+    {
+      "cueCroatian": "Upitajte prijatelja je li već bio rezervirao smještaj.",
+      "targetItalian": "Avevi già prenotato l'alloggio?",
+      "acceptableVariants": [
+        "Avevi già prenotato la camera?"
+      ],
+      "whyExplanation": "Pravilno postavljanje upitnog oblika s prilogom già."
+    }
+  ]
+}

@@ -23,7 +23,7 @@ export interface CefrProgressData {
  * Rules:
  * - Starts at "A1".
  * - Only advances to "A2" once "A1" is completed (>= 85% with >= 4 lessons)
- *   or the "A1" mastery exam is passed (and likewise for "B1" / "B2").
+ *   or the "A1" mastery exam is passed (and likewise for "B1" / "B2" / "C1").
  * - Never derived from raw XP or target_level.
  * - Any stale/locked preferredLevel (e.g. a leftover "A2" in localStorage) is
  *   clamped down to the highest unlocked progression level.

@@ -13,6 +13,7 @@ import type {
   Lesson,
 } from "@/lib/schemas/lesson";
 import { useTranslation } from "@/lib/i18n/useTranslation";
+import { getDialogueLineHr, getTokenMeaningHr } from "@/lib/lesson/croatian-fields";
 import { saveVocabularyCardToSrs } from "@/lib/study-db";
 
 interface StepDialogueProps {
@@ -141,7 +142,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
     setSaving(true);
     setSaveError(null);
     try {
-      const meaning = `${selectedToken.token.contextualMeaning} (${selectedToken.token.partOfSpeech})`;
+      const meaning = `${getTokenMeaningHr(selectedToken.token)} (${selectedToken.token.partOfSpeech})`;
 
       await saveVocabularyCardToSrs({
         lemma: selectedToken.token.lemma,
@@ -255,7 +256,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
                   className="flex min-h-11 w-full items-center justify-between rounded-lg bg-secondary/55 px-3 py-2 text-left text-xs transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   {isRevealed ? (
-                    <span className="text-foreground">{line.english}</span>
+                    <span className="text-foreground">{getDialogueLineHr(line)}</span>
                   ) : (
                     <span className="font-medium text-muted-foreground">
                       Dodirni za prikaz prijevoda
@@ -298,7 +299,7 @@ export function StepDialogue({ dialogue, baseDialogue }: StepDialogueProps) {
                   Značenje u kontekstu
                 </span>
                 <p className="mt-0.5 text-base font-semibold text-foreground">
-                  {selectedToken.token.contextualMeaning}
+                  {getTokenMeaningHr(selectedToken.token)}
                 </p>
               </div>
               <AudioButton

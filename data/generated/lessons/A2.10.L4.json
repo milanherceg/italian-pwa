@@ -1,0 +1,537 @@
+{
+  "meta": {
+    "lessonId": "A2.10.L4",
+    "moduleId": "A2.10",
+    "cefrLevel": "A2",
+    "orderIndex": 4,
+    "title": "Razgovor: Popravak perilice rublja i savjeti ukućanima",
+    "objective": "Ovladati neformalnim imperativom i neodređenim zamjenicama u stvarnom razgovoru o popravcima i kućnim poslovima.",
+    "estimatedMinutes": 17,
+    "grammarTags": [
+      "imperative_informal",
+      "negative_imperative",
+      "indefinite_pronouns"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Neformalni imperativ i izražavanje savjeta u praksi",
+    "conciseRule": "Kada prijatelju ili članu obitelji dajemo upute na talijanskom, za zamjenicu tu koristimo oblike na -a/-e, dok za niječni imperativ (zabranu) koristimo non i infinitiv glagola. Neodređene zamjenice poput qualcuno i qualcosa obogaćuju iskaz, a s nessuno i niente pazimo na dvostruku negaciju.",
+    "quickHook": "U čemu je fora? Zabranjuješ li nekome nešto reći 'ne radi'? Zaboravi konjugaciju i jednostavno spoji 'non' i infinitiv!",
+    "patternFormula": "non + infinitiv (za zabranu tu) | glagolski oblik (za potvrdni tu/voi)",
+    "patternTable": [
+      {
+        "cue": "tu (potvrdno)",
+        "form": "-a / -e nastavci",
+        "example": "Ascolta!"
+      },
+      {
+        "cue": "tu (niječno)",
+        "form": "non + infinitiv",
+        "example": "Non toccare!"
+      },
+      {
+        "cue": "voi (potvrdno)",
+        "form": "-ate / -ete / -ite",
+        "example": "Aiutatemi!"
+      },
+      {
+        "cue": "nepravilni tu",
+        "form": "fa', va', di', da', sta'",
+        "example": "Fa' attenzione!"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Niječni imperativ",
+        "croatianLogic": "Hrvatski koristi niječni glagol u imperativu (npr. 'Ne diraj!').",
+        "italianLogic": "Talijanski za drugo lice jednine koristi riječ 'non' i čisti infinitiv glagola ('Non toccare!').",
+        "takeaway": "Za zabranu upućenu jednoj osobi uvijek koristi non + infinitiv."
+      },
+      {
+        "aspect": "Dvostruka negacija",
+        "croatianLogic": "Hrvatski zahtijeva slaganje negacije ('Nitko ništa ne zna').",
+        "italianLogic": "Talijanski također koristi dvostruku negaciju kada nessuno ili niente dolaze iza glagola ('Non conosco nessuno').",
+        "takeaway": "Ne zaboravi staviti 'non' ispred glagola kada koristiš nessuno ili niente na kraju rečenice."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje konjugiranog oblika umjesto infinitiva kod zabrane za tu (pogrešno: non tocchi)",
+      "Zaboravljanje skraćenih oblika nepravilnih imperativa poput fa' ili va'"
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Non tocchi la spina!",
+        "right": "Non toccare la spina!",
+        "explanation": "Za zabranu u drugom licu jednine obavezno se koristi infinitiv glagola."
+      },
+      {
+        "wrong": "Fai attenzione con quel cavo!",
+        "right": "Fa' attenzione con quel cavo!",
+        "explanation": "Nepravilni glagol fare u imperativu za tu ima apostrof i glasi fa'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Non toccare quel cavo elettrico!",
+        "english": "Ne diraj taj električni kabel!",
+        "highlight": "Non toccare"
+      },
+      {
+        "italian": "Fa' attenzione quando accendi la lavatrice.",
+        "english": "Pazi kad uključuješ perilicu rublja.",
+        "highlight": "Fa' attenzione"
+      },
+      {
+        "italian": "C'è qualcuno che sa riparare questo guasto?",
+        "english": "Ima li nekoga tko zna popraviti ovaj kvar?",
+        "highlight": "qualcuno"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "riparare",
+      "italian": "riparare",
+      "english": "popraviti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za popravak kućanskih aparata ili automobila.",
+      "exampleItalian": "Devo riparare la lavatrice oggi.",
+      "exampleEnglish": "Moram popraviti perilicu rublja danas."
+    },
+    {
+      "lemma": "guasto",
+      "italian": "il guasto",
+      "english": "kvar",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi u kontekstu tehničkih problema.",
+      "exampleItalian": "Abbiamo un guasto improvviso.",
+      "exampleEnglish": "Imamo iznenadni kvar."
+    },
+    {
+      "lemma": "spina",
+      "italian": "la spina",
+      "english": "električni utikač",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava utikač koji se uključuje u zid.",
+      "exampleItalian": "Stacca la spina prima di pulire.",
+      "exampleEnglish": "Izvuci utikač prije čišćenja."
+    },
+    {
+      "lemma": "cavo",
+      "italian": "il cavo",
+      "english": "kabel",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Žica ili kabel za struju/uređaje.",
+      "exampleItalian": "Il cavo è danneggiato.",
+      "exampleEnglish": "Kabel je oštećen."
+    },
+    {
+      "lemma": "attenzione",
+      "italian": "l'attenzione",
+      "english": "pažnja",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U izrazu fare attenzione znači paziti.",
+      "exampleItalian": "Fa' molta attenzione.",
+      "exampleEnglish": "Budi jako pažljiv."
+    },
+    {
+      "lemma": "qualcuno",
+      "italian": "qualcuno",
+      "english": "netko",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Određena/neodređena zamjenica za osobe.",
+      "exampleItalian": "C'è qualcuno in cucina?",
+      "exampleEnglish": "Ima li nekoga u kuhinji?"
+    },
+    {
+      "lemma": "qualcosa",
+      "italian": "qualcosa",
+      "english": "nešto",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Neodređena zamjenica za stvari.",
+      "exampleItalian": "Voglio dirti qualcosa.",
+      "exampleEnglish": "Želim ti reći nešto."
+    },
+    {
+      "lemma": "nessuno",
+      "italian": "nessuno",
+      "english": "nitko / nijedan",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Zahtijeva negaciju non ispred glagola ako dolazi iza.",
+      "exampleItalian": "Non vedo nessuno.",
+      "exampleEnglish": "Ne vidim nikoga."
+    },
+    {
+      "lemma": "niente",
+      "italian": "niente",
+      "english": "ništa",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Sinonim za nulla, često u kratkim odgovorima.",
+      "exampleItalian": "Non capisco niente.",
+      "exampleEnglish": "Ne razumijem ništa."
+    },
+    {
+      "lemma": "chiave",
+      "italian": "la chiave",
+      "english": "ključ",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U kontekstu alata koristi se za vijke (chiave inglese).",
+      "exampleItalian": "Passami quella chiave.",
+      "exampleEnglish": "Dodaj mi onaj ključ."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana pokušavaju riješiti kvar na perilici rublja u svojoj kupaonici.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "italian": "Marko, ascolta! La lavatrice non funziona e c'è un guasto strano.",
+        "english": "Marko, slušaj! Perilica rublja ne radi i postoji čudan kvar.",
+        "note": "Uporaba imperativa ascolta za privlačenje pozornosti.",
+        "keyTokens": [
+          {
+            "surface": "ascolta",
+            "lemma": "ascoltare",
+            "partOfSpeech": "glagol (imperativ tu)",
+            "contextualMeaning": "slušaj",
+            "grammarNote": "Potvrdni imperativ za drugo lice jednine od glagola ascoltare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Non toccare niente prima di staccare la spina dalla presa!",
+        "english": "Ne diraj ništa prije nego što izvadiš utikač iz utičnice!",
+        "note": "Primjer niječnog imperativa (non + infinitiv) i zamjenice niente.",
+        "keyTokens": [
+          {
+            "surface": "Non toccare",
+            "lemma": "toccare",
+            "partOfSpeech": "glagol (niječni imperativ)",
+            "contextualMeaning": "ne diraj",
+            "grammarNote": "Zabrana za tu tvori se s non i infinitivom."
+          },
+          {
+            "surface": "niente",
+            "lemma": "niente",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "ništa",
+            "grammarNote": "Dolazi s niječnim oblikom non."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Va bene, ho staccato la spina. C'è qualcuno che può aiutarci?",
+        "english": "U redu, izvukla sam utikač. Ima li nekoga tko nam može pomoći?",
+        "note": "Uvođenje zamjenice qualcuno u uzvičnoj rečenici.",
+        "keyTokens": [
+          {
+            "surface": "qualcuno",
+            "lemma": "qualcuno",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "netko",
+            "grammarNote": "Označava neodređenu osobu u potvrdnoj rečenici."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Fa' attenzione adesso, dammi quella chiave inglese.",
+        "english": "Pazi sada, daj mi onaj francuski ključ.",
+        "note": "Nepravilni oblici imperativa fa' i dammi.",
+        "keyTokens": [
+          {
+            "surface": "Fa'",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (imperativ tu)",
+            "contextualMeaning": "čini / pazi",
+            "grammarNote": "Skraćeni nepravilni oblik imperativa glagola fare."
+          },
+          {
+            "surface": "dammi",
+            "lemma": "dare",
+            "partOfSpeech": "glagol (imperativ tu + zamjenica)",
+            "contextualMeaning": "daj mi",
+            "grammarNote": "Spoj imperativa glagola dare i povratne/neizravne zamjenice mi."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Eccola. Non rompere nulla, per favore!",
+        "english": "Evo je. Nemoj ništa slomiti, molim te!",
+        "note": "Još jedan primjer niječnog imperativa s nulla.",
+        "keyTokens": [
+          {
+            "surface": "Non rompere",
+            "lemma": "rompere",
+            "partOfSpeech": "glagol (niječni imperativ)",
+            "contextualMeaning": "nemoj slomiti",
+            "grammarNote": "Non + infinitiv glagola rompere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Tranquilla, conosco questo problema. Nessuno sa riparare le cose meglio di me.",
+        "english": "Mirna budi, poznajem ovaj problem. Nitko ne zna popravljati stvari bolje od mene.",
+        "note": "Upotreba zamjenice nessuno uz glagol.",
+        "keyTokens": [
+          {
+            "surface": "Nessuno",
+            "lemma": "nessuno",
+            "partOfSpeech": "neodređena zamjenica",
+            "contextualMeaning": "nitko",
+            "grammarNote": "Samostalno stoji na početku rečenice sa značenjem 'nitko'."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Speriamo bene. Dimmi cosa devo fare adesso.",
+        "english": "Nadajmo se najboljem. Reci mi što trebam učiniti sada.",
+        "note": "Upotreba nepravilnog oblika dimmi.",
+        "keyTokens": [
+          {
+            "surface": "Dimmi",
+            "lemma": "dire",
+            "partOfSpeech": "glagol (imperativ tu + zamjenica)",
+            "contextualMeaning": "reci mi",
+            "grammarNote": "Nepravilni imperativ glagola dire s enklitičkom zamjenicom mi."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Tieni la torcia e guarda qui dentro. Perfetto, ora funziona tutto!",
+        "english": "Drži bateriju i pogledaj ovdje unutra. Savršeno, sada sve radi!",
+        "note": "Završni potvrdni imperativi tieni i guarda.",
+        "keyTokens": [
+          {
+            "surface": "guarda",
+            "lemma": "guardare",
+            "partOfSpeech": "glagol (imperativ tu)",
+            "contextualMeaning": "pogledaj",
+            "grammarNote": "Redoviti oblik imperativa prve konjugacije."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ toccare quel cavo con le mani bagnate!",
+      "answer": "Non",
+      "distractors": [
+        "No",
+        "Mai",
+        "Niente"
+      ],
+      "englishTranslation": "Nemoj dirati taj kabel mokrim rukama!",
+      "grammarTag": "negative_imperative",
+      "explanationEnglish": "Za zabranu u drugom licu jednine koristimo riječ non ispred infinitiva.",
+      "whyExplanation": "Niječni imperativ za tu tvori se isključivo kombinacijom 'non' i infinitiva glagola."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Fa' ___ prima di accendere la stufa.",
+      "answer": "attenzione",
+      "distractors": [
+        "pažnja",
+        "cura"
+      ],
+      "englishTranslation": "Pazi prije nego što uključiš peć.",
+      "grammarTag": "imperative_informal",
+      "explanationEnglish": "Fiksni izraz 'fare attenzione' u imperativu glasi 'fa' attenzione'.",
+      "whyExplanation": "Izraz traži imenički dio attenzione koji kompletira značenje 'paziti'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "C'è ___ che può aiutarci con questo mobile?",
+      "answer": "qualcuno",
+      "distractors": [
+        "qualcosa",
+        "nessuno",
+        "chi"
+      ],
+      "englishTranslation": "Ima li nekoga tko nam može pomoći s ovim komadom namještaja?",
+      "grammarTag": "indefinite_pronouns",
+      "explanationEnglish": "Za osobu u potvrdnom kontekstu koristimo zamjenicu qualcuno (netko).",
+      "whyExplanation": "Qualcuno se odnosi na neodređenu osobu, dok se qualcosa odnosi na stvar."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Non capisco ___, puoi ripetere?",
+      "answer": "niente",
+      "distractors": [
+        "qualcosa",
+        "qualcuno",
+        "nessuno"
+      ],
+      "englishTranslation": "Ne razumijem ništa, možeš li ponoviti?",
+      "grammarTag": "indefinite_pronouns",
+      "explanationEnglish": "Uz niječni glagol (non capisco) koristimoiente ili nulla za označavanje 'ništa'.",
+      "whyExplanation": "Niente stoji iza niječnog glagola i čini gramatički ispravnu strukturu."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "ascoltare",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Marco, ___ quello che ti dico!",
+      "conjugatedAnswer": "ascolta",
+      "distractors": [
+        "ascolti",
+        "ascoltate",
+        "ascoltare"
+      ],
+      "englishTranslation": "Marko, slušaj ono što ti govorim!",
+      "explanationEnglish": "Za drugo lice jednine glagola na -are koristimo nastavak -a.",
+      "whyExplanation": "Pravilni glagoli prve konjugacije u imperativu za tu imaju nastavak -a."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "fare",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ attenzione alle istruzioni!",
+      "conjugatedAnswer": "Fa'",
+      "distractors": [
+        "Fai",
+        "Facciamo",
+        "Fate"
+      ],
+      "englishTranslation": "Pazi na upute!",
+      "explanationEnglish": "Nepravilni glagol fare u imperativu za tu glasi fa' s apostrofom.",
+      "whyExplanation": "Skraćeni oblik fa' je standardni imperativ za drugo lice jednine."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "aprire",
+      "tense": "imperativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "Ragazzi, ___ la finestra, fa caldo!",
+      "conjugatedAnswer": "aprite",
+      "distractors": [
+        "apri",
+        "apriamo",
+        "apríte"
+      ],
+      "englishTranslation": "Dečki, otvorite prozor, vruće je!",
+      "explanationEnglish": "Za drugo lice množine (voi) glagoli na -ire imaju nastavak -ite.",
+      "whyExplanation": "Imperativ za voi prati prepoznatljive nastavke prezenta -ate, -ete, -ite."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "dire",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ la verità, cosa è successo?",
+      "conjugatedAnswer": "Di'",
+      "distractors": [
+        "Dici",
+        "Dica",
+        "Dire"
+      ],
+      "englishTranslation": "Reci istinu, što se dogodilo?",
+      "explanationEnglish": "Glagol dire ima skraćeni nepravilni imperativ di' za drugo lice jednine.",
+      "whyExplanation": "Nepravilni oblici poput di', fa' i va' moraju se naučiti napamet."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Reci mu: 'Ne diraj to!'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non toccarlo!",
+      "acceptableVariants": [
+        "Non toccare questo!"
+      ],
+      "keyGrammarPoint": "Niječni imperativ (non + infinitiv) s enklitičkom zamjenicom."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Zamoliti prijatelja: 'Pazi, molim te!'",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Fa' attenzione, per favore!",
+      "acceptableVariants": [
+        "Stai attento, per favore!"
+      ],
+      "keyGrammarPoint": "Nepravilni imperativ glagola fare (fa')."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Upitaj: 'Ima li ovdje nekoga?'",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "C'è qualcuno qui?",
+      "acceptableVariants": [
+        "C'è nessuno qui?"
+      ],
+      "keyGrammarPoint": "Uporaba neodređene zamjenice qualcuno."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Reci: 'Ne razumijem ništa.'",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non capisco niente.",
+      "acceptableVariants": [
+        "Non capisco nulla."
+      ],
+      "keyGrammarPoint": "Dvostruka negacija s non i niente."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "Non toccare",
+      "croatian": "Nemoj dirati"
+    },
+    {
+      "italian": "Fa' attenzione",
+      "croatian": "Pazi"
+    },
+    {
+      "italian": "Qualcuno",
+      "croatian": "Netko"
+    },
+    {
+      "italian": "Niente",
+      "croatian": "Ništa"
+    },
+    {
+      "italian": "La spina",
+      "croatian": "Utikač"
+    },
+    {
+      "italian": "Il guasto",
+      "croatian": "Kvar"
+    },
+    {
+      "italian": "Riparare",
+      "croatian": "Popraviti"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci svom cimeru da ne dira električni kabel jer je opasno.",
+      "targetItalian": "Non toccare quel cavo, è pericoloso!",
+      "acceptableVariants": [
+        "Non toccare il cavo della corrente!"
+      ],
+      "whyExplanation": "Kombinacija non + infinitiv ispravno izražava zabranu za drugo lice jednine."
+    },
+    {
+      "cueCroatian": "Pitaj prijatelja zna li išta o popravku perilice.",
+      "targetItalian": "Sai qualcosa sulla riparazione della lavatrice?",
+      "acceptableVariants": [
+        "Sai niente della lavatrice?"
+      ],
+      "whyExplanation": "Qualcosa se koristi u pitanjima i potvrdnim rečenicama za označavanje 'nešto'."
+    }
+  ]
+}

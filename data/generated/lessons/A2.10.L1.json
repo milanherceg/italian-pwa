@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "lessonId": "A2.10.L1",
+    "moduleId": "A2.10",
+    "cefrLevel": "A2",
+    "orderIndex": 1,
+    "title": "Gramatika: Neformalni imperativ i neodređene zamjenice",
+    "objective": "Naučiti davati neformalne upute i savjete pomoću imperativa za tu, noi i voi te koristiti neodređene zamjenice u svakodnevnim situacijama.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "imperative_informal",
+      "negative_imperative",
+      "indefinite_pronouns"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Neformalni imperativ i neodređene zamjenice",
+    "conciseRule": "Imperativ se koristi za izdavanje naredbi, uputa i savjeta. Za zamjenicu tu (ti) kod glagola prve konjugacije (-are) oblik završava na -a, dok kod druge i treće (-ere, -ire) završava na -i. Kada zabranjujemo radnju u drugom licu jednine (tu), koristimo česticu non i infinitiv glagola (npr. non parlare).",
+    "quickHook": "U čemu je fora? Kod potvrdnog imperativa za tu glagoli na -are imaju nastavak -a, ali kod niječnog imperativa za tu uvijek stavljaš čistu zabranu s običnim infinitivom glagola!",
+    "patternFormula": "tu: -a / -i | noi: -iamo | voi: -ate / -ete / -ite | niječni tu: non + infinitiv",
+    "patternTable": [
+      {
+        "cue": "tu (parlare)",
+        "form": "parla!",
+        "example": "Parla più lentamente, per favore."
+      },
+      {
+        "cue": "tu (prendere)",
+        "form": "prendi!",
+        "example": "Prendi questo cacciavite."
+      },
+      {
+        "cue": "tu (non finire)",
+        "form": "non finire!",
+        "example": "Non finire la vernice oggi."
+      },
+      {
+        "cue": "noi (fare)",
+        "form": "facciamo!",
+        "example": "Facciamo questo lavoro insieme."
+      },
+      {
+        "cue": "voi (aprire)",
+        "form": "aprite!",
+        "example": "Aprite la finestra della cucina."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Niječni imperativ (zabrana za ti)",
+        "croatianLogic": "U hrvatskom jeziku koristimo niječni glagol u imperativu (npr. 'Ne govori!').",
+        "italianLogic": "U talijanskom se za drugo lice jednine (tu) koristi čestica non i pravi infinitiv glagola.",
+        "takeaway": "Umjesto konjugiranog glagola za zabranu ti, koristi non + infinitiv."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje konjugiranog oblika umjesto infinitiva u niječnom imperativu za tu (pogrešno: non parli, točno: non parlare).",
+      "Miješanje nastavaka za prvu konjugaciju -are i ostale konjugacije u imperativu."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Non parli così forte!",
+        "right": "Non parlare così forte!",
+        "explanation": "Za niječni imperativ u drugom licu jednine (tu) obavezno se koristi čestica non i infinitiv glagola."
+      },
+      {
+        "wrong": "Prenda questo!",
+        "right": "Prendi questo!",
+        "explanation": "U neformalnom razgovaranju s prijateljem ili bliskom osobom koristi se tu oblik prendi, a ne formalni Lei."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Ascolta bene quello che ti dico.",
+        "english": "Slušaj dobro ono što ti govorim.",
+        "highlight": "Ascolta"
+      },
+      {
+        "italian": "Non toccare i cavi scoperti!",
+        "english": "Nemoj dirati ogoljene žice!",
+        "highlight": "Non toccare"
+      },
+      {
+        "italian": "Qualcuno può aiutarmi con questo scaffale?",
+        "english": "Netko mi može pomoći s ovom policom?",
+        "highlight": "Qualcuno"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "aggiustare",
+      "italian": "aggiustare",
+      "english": "popraviti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Redoviti glagol prve konjugacije koji se često koristi u kućnim popravcima.",
+      "exampleItalian": "Devo aggiustare la sedia rotta.",
+      "exampleEnglish": "Moram popraviti slomljenu stolicu."
+    },
+    {
+      "lemma": "cacciavite",
+      "italian": "il cacciavite",
+      "english": "odvijač, šarafciger",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Osnovni alat koji ima nepravidnu množinu ili se koristi uz određeni član.",
+      "exampleItalian": "Passami quel cacciavite, per favore.",
+      "exampleEnglish": "Dodaj mi taj odvijač, molim te."
+    },
+    {
+      "lemma": "martello",
+      "italian": "il martello",
+      "english": "čekić",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Muški rod, koristi se pri zabijanju čavala.",
+      "exampleItalian": "Prendi il martello dalla cassetta.",
+      "exampleEnglish": "Uzmi čekić iz kutije."
+    },
+    {
+      "lemma": "chiave inglese",
+      "italian": "la chiave inglese",
+      "english": "francuski ključ",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u vodoinstalaterskim radovima.",
+      "exampleItalian": "Usa la chiave inglese per stringere il tubo.",
+      "exampleEnglish": "Upotrijebi francuski ključ da zategneš cijev."
+    },
+    {
+      "lemma": "qualcuno",
+      "italian": "qualcuno",
+      "english": "netko",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Koristi se samo za osobe u potvrdnim rečenicama.",
+      "exampleItalian": "C'è qualcuno in cucina?",
+      "exampleEnglish": "Ima li koga u kuhinji?"
+    },
+    {
+      "lemma": "qualcosa",
+      "italian": "qualcosa",
+      "english": "nešto",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Nepromjenjiva zamjenica za stvari, uvijek uz pridjev muškog roda u jednini (npr. qualcosa di bello).",
+      "exampleItalian": "Voglio mangiare qualcosa.",
+      "exampleEnglish": "Želim pojesti nešto."
+    },
+    {
+      "lemma": "nessuno",
+      "italian": "nessuno",
+      "english": "nitko, nijedan",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Kada stoji iza glagola, zahtijeva negaciju non ispred glagola.",
+      "exampleItalian": "Non ho visto nessuno.",
+      "exampleEnglish": "Nisam vidio nikoga."
+    },
+    {
+      "lemma": "niente",
+      "italian": "niente",
+      "english": "ništa",
+      "partOfSpeech": "zamjenica",
+      "usageNote": "Sinonim za nulla, koristi se uz non.",
+      "exampleItalian": "Non capisco niente di idraulica.",
+      "exampleEnglish": "Ne razumijem ništa o vodoinstalaterstvu."
+    },
+    {
+      "lemma": "spiegare",
+      "italian": "spiegare",
+      "english": "objasniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Čest glagol kada tražimo upute.",
+      "exampleItalian": "Mi puoi spiegare come fare?",
+      "exampleEnglish": "Možeš li mi objasniti kako se to radi?"
+    },
+    {
+      "lemma": "rotto",
+      "italian": "rotto",
+      "english": "slomljen, pokvaren",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje stanje predmeta koji ne radi.",
+      "exampleItalian": "Il rubinetto è rotto.",
+      "exampleEnglish": "Slavina je pokvarena."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana pokušavaju popraviti pokvarenu policu u dnevnom boravku i daju si međusobne upute.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marko",
+        "italian": "Ana, dodaj mi onaj cacciavite che sta sul tavolo.",
+        "english": "Ana, dodaj mi onaj odvijač koji stoji na stolu.",
+        "note": "Imperativ glagola dare (daj) skraćen je na da' ili se koristi zamjenički dodatak.",
+        "keyTokens": [
+          {
+            "surface": "cacciavite",
+            "lemma": "cacciavite",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "odvijač",
+            "grammarNote": "Sastavljena imenica koja označava alat za vijke."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Eccolo! Prendi anche il martello se serve.",
+        "english": "Evo ga! Uzmi i čekić ako treba.",
+        "note": "Prendi je pravilan neformalni imperativ za tu od glagola prendere.",
+        "keyTokens": [
+          {
+            "surface": "Prendi",
+            "lemma": "prendere",
+            "partOfSpeech": "glagol (2. l. jd. imperativa)",
+            "contextualMeaning": "uzmi",
+            "grammarNote": "Drugi oblik imperativa za tu kod glagola na -ere."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Non toccare quel cavo elettrico con le mani bagnate!",
+        "english": "Nemoj dirati taj električni kabel mokrim rukama!",
+        "note": "Niječni imperativ za tu koristi non i infinitiv toccare.",
+        "keyTokens": [
+          {
+            "surface": "Non toccare",
+            "lemma": "toccare",
+            "partOfSpeech": "glagol (niječni imperativ tu)",
+            "contextualMeaning": "nemoj dirati",
+            "grammarNote": "Sastoji se od čestice non i čistog infinitiva glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Stai tranquillo, non sono così distratta.",
+        "english": "Budi miran, nisam toliko rasejana.",
+        "note": "Stai je nepravilan oblik imperativa od glagola stare.",
+        "keyTokens": [
+          {
+            "surface": "Stai",
+            "lemma": "stare",
+            "partOfSpeech": "glagol (2. l. jd. imperativa)",
+            "contextualMeaning": "budi",
+            "grammarNote": "Nepravilni oblik imperativa za tu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Qualcuno può aiutarmi a reggere questa tavola di legno?",
+        "english": "Netko mi može pomoći pridržati ovu drvenu dasku?",
+        "note": "Qualcuno se koristi u značenju netko u potvrdnim rečenicama.",
+        "keyTokens": [
+          {
+            "surface": "Qualcuno",
+            "lemma": "qualcuno",
+            "partOfSpeech": "zamjenica",
+            "contextualMeaning": "netko",
+            "grammarNote": "Neodređena zamjenica koja se odnosi isključivo na osobe."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Ecco, facciamo così: tu tieni fermo e io avvito.",
+        "english": "Evo, napravimo ovako: ti drži mirno, a ja šarafim.",
+        "note": "Facciamo je oblik imperativa za prvo lice množine (noi).",
+        "keyTokens": [
+          {
+            "surface": "facciamo",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (1. l. mn. imperativa)",
+            "contextualMeaning": "učinimo, napravimo",
+            "grammarNote": "Oblik imperativa za prijedlog zajedničke radnje."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Perfetto. Adesso la mensola è stabile e non cade più.",
+        "english": "Savršeno. Sada je polica stabilna i više ne pada.",
+        "note": "Stabilna struktura i uspješan završetak kućnog popravka.",
+        "keyTokens": [
+          {
+            "surface": "mensola",
+            "lemma": "mensola",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "polica",
+            "grammarNote": "Ženski rod, zidna polica."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Vedi? Con un po' di pazienza aggiustiamo tutto senza problemi.",
+        "english": "Vidiš? S malo strpljenja sve ćemo popraviti bez problema.",
+        "note": "Vedi je oblik imperativa od glagola vedere.",
+        "keyTokens": [
+          {
+            "surface": "aggiustiamo",
+            "lemma": "aggiustare",
+            "partOfSpeech": "glagol (1. l. mn. prezent)",
+            "contextualMeaning": "popravljamo",
+            "grammarNote": "Prezent se često koristi s nijansom bliske budućnosti."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "___ questo cacciavite per favore!",
+      "answer": "Prendi",
+      "distractors": [
+        "Prende",
+        "Prendere",
+        "Prendiamo"
+      ],
+      "englishTranslation": "Uzmi ovaj odvijač molim te!",
+      "grammarTag": "imperative_informal",
+      "explanationEnglish": "Za neformalno drugo lice jednine (tu) glagola prendere koristimo oblik prendi.",
+      "whyExplanation": "Potvrdni imperativ za tu kod glagola druge konjugacije na -ere završava na -i."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Non ___ così forte quando parliamo.",
+      "answer": "parlare",
+      "distractors": [
+        "parla",
+        "parli",
+        "parlando"
+      ],
+      "englishTranslation": "Nemoj govoriti tako glasno dok razgovaramo.",
+      "grammarTag": "negative_imperative",
+      "explanationEnglish": "Kod niječnog imperativa za tu koristimo česticu non i čisti infinitiv glagola.",
+      "whyExplanation": "Zabrana u drugom licu jednine zahtijeva non + infinitiv (non parlare)."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "C'è ___ che può aiutarmi?",
+      "answer": "qualcuno",
+      "distractors": [
+        "qualcosa",
+        "nessuno",
+        "niente"
+      ],
+      "englishTranslation": "Ima li tko tko mi može pomoći?",
+      "grammarTag": "indefinite_pronouns",
+      "explanationEnglish": "Za označavanje nepoznate osobe u potvrdnoj rečenici koristimo qualcuno.",
+      "whyExplanation": "Qualcuno znači 'netko' i odnosi se na osobe, za razliku od qualcosa što se odnosi na stvari."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Non voglio mangiare ___, grazie.",
+      "answer": "niente",
+      "distractors": [
+        "qualcuno",
+        "qualcosa",
+        "nessuno"
+      ],
+      "englishTranslation": "Ne želim jesti ništa, hvala.",
+      "grammarTag": "indefinite_pronouns",
+      "explanationEnglish": "Uz niječni oblik glagola (non voglio) za stvar koristimo niente ili nulla.",
+      "whyExplanation": "Niente u niječnoj rečenici mijenja značenje u 'ništa'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "ascoltare",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ con attenzione quello che ti dico!",
+      "conjugatedAnswer": "Ascolta",
+      "distractors": [
+        "Ascolti",
+        "Ascoltare",
+        "Ascoltiamo"
+      ],
+      "englishTranslation": "Slušaj s pažnjom ono što ti govorim!",
+      "explanationEnglish": "Za glagole prve konjugacije na -are, oblik imperativa za tu završava na -a.",
+      "whyExplanation": "Glagol ascoltare u potvrdnom imperativu za tu ima oblik ascolta."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "fare",
+      "tense": "imperativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "___ questo lavoro insieme.",
+      "conjugatedAnswer": "Facciamo",
+      "distractors": [
+        "Fate",
+        "Fai",
+        "Faccia"
+      ],
+      "englishTranslation": "Učinimo ovaj posao zajedno.",
+      "explanationEnglish": "Za prvo lice množine (noi) imperativ glagola fare glasi facciamo.",
+      "whyExplanation": "Oblik za noi uvijek odgovara obliku prezenta za noi."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "aprire",
+      "tense": "imperativo",
+      "person": "voi",
+      "contextSentenceWithBlank": "___ la finestra della cucina per favore.",
+      "conjugatedAnswer": "Aprite",
+      "distractors": [
+        "Apri",
+        "Apriamo",
+        "Aprono"
+      ],
+      "englishTranslation": "Otvorite prozor kuhinje molim vas.",
+      "explanationEnglish": "Za drugo lice množine (voi) kod treće konjugacije na -ire nastavak je -ite.",
+      "whyExplanation": "Glagol aprire u obliku za voi prelazi u aprite."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "essere",
+      "tense": "imperativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "___ prudente quando usi il martello.",
+      "conjugatedAnswer": "Sii",
+      "distractors": [
+        "Sei",
+        "Essere",
+        "Sia"
+      ],
+      "englishTranslation": "Budi oprezan kada koristiš čekić.",
+      "explanationEnglish": "Glagol essere ima nepravilan imperativni oblik sii za drugo lice jednine.",
+      "whyExplanation": "Imperativ za tu od essere je sii."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Slušaj me dobro!",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ascoltami bene!",
+      "acceptableVariants": [
+        "Ascolta bene!"
+      ],
+      "keyGrammarPoint": "Potvrdni imperativ za tu s priloženom zamjenom mi."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Nemoj to raditi!",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non farlo!",
+      "acceptableVariants": [
+        "Non fare questo!"
+      ],
+      "keyGrammarPoint": "Niječni imperativ za tu: non + infinitiv + zamjenica."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Ima li netko ovdje?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "C'è qualcuno qui?",
+      "acceptableVariants": [
+        "C'è qualcuno?"
+      ],
+      "keyGrammarPoint": "Uporaba neodređene zamjenice qualcuno."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il cacciavite",
+      "croatian": "odvijač"
+    },
+    {
+      "italian": "il martello",
+      "croatian": "čekić"
+    },
+    {
+      "italian": "qualcuno",
+      "croatian": "netko"
+    },
+    {
+      "italian": "niente",
+      "croatian": "ništa"
+    },
+    {
+      "italian": "aggiustare",
+      "croatian": "popraviti"
+    },
+    {
+      "italian": "rotto",
+      "croatian": "slomljen"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci prijatelju da uzme čekić i pomogne ti.",
+      "targetItalian": "Prendi il martello e aiutami!",
+      "acceptableVariants": [
+        "Prendi il martello per favore."
+      ],
+      "whyExplanation": "Kombinacija imperativa za tu (prendi) i zamjeničkog oblika (aiutami)."
+    },
+    {
+      "cueCroatian": "Reci prijatelju da ne dira pokvarenu utičnicu.",
+      "targetItalian": "Non toccare la presa rotta!",
+      "acceptableVariants": [
+        "Non toccare quella presa!"
+      ],
+      "whyExplanation": "Pravilna uporaba niječnog imperativa (non + infinitiv toccare)."
+    }
+  ]
+}

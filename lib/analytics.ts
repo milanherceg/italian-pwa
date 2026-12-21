@@ -170,6 +170,7 @@ export const VOCABULARY_TARGETS: Record<CefrLevel, number> = {
   A2: 1800,
   B1: 3200,
   B2: 5000,
+  C1: 8000,
 };
 
 /** FSRS `State.Review === 2`, or at least two successful repetitions. */
@@ -401,7 +402,7 @@ export function computeGrammarMatrix(
     lessonsByModule.set(lesson.module_id, list);
   }
 
-  const matrix: GrammarMatrix = { A1: [], A2: [], B1: [], B2: [] };
+  const matrix: GrammarMatrix = { A1: [], A2: [], B1: [], B2: [], C1: [] };
   const sortedModules = [...rows.modules].sort(
     (a, b) => a.order_index - b.order_index || a.id.localeCompare(b.id)
   );
@@ -433,12 +434,14 @@ const EXPECTED_LESSONS: Record<CefrLevel, number> = {
   A2: 30,
   B1: 36,
   B2: 40,
+  C1: 40,
 };
 const EXPECTED_STORIES: Record<CefrLevel, number> = {
   A1: 6,
   A2: 10,
   B1: 14,
   B2: 18,
+  C1: 20,
 };
 /** Cumulative words read -> continuous CEFR points (comprehensible input volume). */
 const READING_VOLUME_CURVE = [
@@ -468,7 +471,7 @@ function sumLevelFractions(
 }
 
 function emptyLevelRecord(): Record<CefrLevel, number> {
-  return { A1: 0, A2: 0, B1: 0, B2: 0 };
+  return { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 };
 }
 
 export interface SkillProfileEntry extends SkillLevel {
@@ -1171,6 +1174,7 @@ export function computeLearningAnalytics(
     A2: { total: 0, completed: 0 },
     B1: { total: 0, completed: 0 },
     B2: { total: 0, completed: 0 },
+    C1: { total: 0, completed: 0 },
   };
   for (const lesson of rows.lessons) {
     const entry = lessonCountsByLevel[lesson.cefr_level];

@@ -5,7 +5,7 @@ export interface SrsCardContextMeta {
   updatedAt: number;
 }
 
-const SRS_CONTEXT_STORAGE_KEY = "srs_card_context_v1";
+const SRS_CONTEXT_STORAGE_KEY = "srs_card_context_v2";
 const MAX_ENTRIES = 500;
 
 function normalizeContextKey(value: string | null | undefined): string {

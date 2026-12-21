@@ -16,7 +16,7 @@ interface CacheEntry<T = unknown> {
 
 const MEMORY_CACHE = new Map<TabCacheKey, CacheEntry>();
 const LISTENERS = new Map<TabCacheKey, Set<() => void>>();
-const SESSION_PREFIX = "italiano:tab-cache:v1:";
+const SESSION_PREFIX = "italiano:tab-cache:v2:";
 
 /** Default stale threshold: 30s; cached data still renders immediately while revalidating. */
 export const DEFAULT_STALE_MS = 30_000;

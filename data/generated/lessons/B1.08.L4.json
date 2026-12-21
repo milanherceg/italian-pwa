@@ -1,0 +1,583 @@
+{
+  "meta": {
+    "lessonId": "B1.08.L4",
+    "moduleId": "B1.08",
+    "cefrLevel": "B1",
+    "orderIndex": 4,
+    "title": "Razgovor: Razgovor o novom filmu i kulturnim događajima",
+    "objective": "Savladati upotrebu odnosnih zamjenica che i cui u prirodnom razgovoru o umjetnosti, filmovima i kulturi te izraziti vlastito mišljenje.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "relative_pronouns",
+      "che_vs_cui",
+      "il_quale_chi"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Odnosne zamjenice che i cui u svakodnevnom razgovoru",
+    "conciseRule": "Odnosna zamjenica che zamjenjuje subjekt ili izravni objekt i ne mijenja se, dok cui koristimo nakon prijedloga (di, a, da, in, con) za neizravne objekte i pripadnost. Kada želimo istaknuti rod i broj ili izbjeći dvoznačnost, koristimo složene oblike poput il quale.",
+    "quickHook": "U čemu je fora? Kod kuće često automatski prenosimo strukture iz materinskog jezika, ali u talijanskom prijedlog uvijek stoji ispred cui!",
+    "patternFormula": "imenica + che (subjekt/objekt) / cui (uz prijedlog) + radnja",
+    "patternTable": [
+      {
+        "cue": "Subjekt (koji/koja)",
+        "form": "che",
+        "example": "Il film che ho visto è bellissimo."
+      },
+      {
+        "cue": "Izravni objekt (kojega/koju)",
+        "form": "che",
+        "example": "L'attore che ammiro di più."
+      },
+      {
+        "cue": "S prijedlogom (o kojem, s kojim)",
+        "form": "di cui / con cui",
+        "example": "Il regista di cui parlavamo."
+      },
+      {
+        "cue": "Lokacija ili vrijeme (u kojem)",
+        "form": "in cui",
+        "example": "La sala in cui siamo entrati."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Prijedlozi uz odnosne zamjenice",
+        "croatianLogic": "U hrvatskom često koristimo zamjenicu 'koji' uz odgovarajući padež bez obzira na prijedlog.",
+        "italianLogic": "U talijanskom prijedlog obavezno dolazi neposredno ispred zamjenice cui (npr. con cui, di cui).",
+        "takeaway": "Nikada ne odvajajte prijedlog od zamjenice cui u talijanskom jeziku."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje zamjenice che nakon prijedloga umjesto cui.",
+      "Doslovno prevođenje hrvatskog 'što' u rečenicama gdje je potreban prijedlog i cui."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Il libro che parliamo è interessante.",
+        "right": "Il libro di cui parliamo è interessante.",
+        "explanation": "Glagol parlare traži prijedlog di, stoga ispred odnosne zamjenice moramo upotrijebiti cui."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Ho visto l'ultimo film di Sorrentino, che ha vinto un premio importante.",
+        "english": "Pogledao sam zadnji Sorrentinov film, koji je osvojio važnu nagradu.",
+        "highlight": "che"
+      },
+      {
+        "italian": "Ecco il critico cinematografico di cui ti parlavam jučer.",
+        "english": "Evo filmskog kritičara o kojem sam ti pričao jučer.",
+        "highlight": "di cui"
+      },
+      {
+        "italian": "Questa è la sala cinematografica in cui è stato proiettato il capolavoro.",
+        "english": "Ovo je kino dvorana u kojoj je prikazano remek-djelo.",
+        "highlight": "in cui"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "recensione",
+      "italian": "la recensione",
+      "english": "recenzija, kritika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u novinarstvu i umjetničkim krugovima.",
+      "exampleItalian": "Ho letto una recensione fantastica su quel film.",
+      "exampleEnglish": "Pročitao sam fantastičnu recenziju o tom filmu."
+    },
+    {
+      "lemma": "regista",
+      "italian": "il regista",
+      "english": "redatelj",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Odnosi se na filmskog ili kazališnog redatelja.",
+      "exampleItalian": "Il regista ha vinto il Leone d'Oro a Venezia.",
+      "exampleEnglish": "Redatelj je osvojio Zlatnog lavu u Veneciji."
+    },
+    {
+      "lemma": "capolavoro",
+      "italian": "il capolavoro",
+      "english": "remek-djelo",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Može se koristiti za filmove, knjige i slike.",
+      "exampleItalian": "Questo romanzo è considerato un vero capolavoro.",
+      "exampleEnglish": "Ovaj roman se smatra pravim remek-djelom."
+    },
+    {
+      "lemma": "pellicola",
+      "italian": "la pellicola",
+      "english": "filmska vrpca, filmsko ostvarenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Čest sinonim za film u kulturnom kontekstu.",
+      "exampleItalian": "È una pellicola che fa riflettere molto.",
+      "exampleEnglish": "To je filmsko ostvarenje koje tjera na duboko razmišljanje."
+    },
+    {
+      "lemma": "protagonista",
+      "italian": "il/la protagonista",
+      "english": "protagonist, glavni lik",
+      "partOfSpeech": "imenica m./ž. r.",
+      "usageNote": "Isti oblik za muški i ženski rod u množini se mijenja.",
+      "exampleItalian": "L'attrice principale è la protagonista assoluta della storia.",
+      "exampleEnglish": "Glavna glumica apsolutna je protagonistica priče."
+    },
+    {
+      "lemma": "trama",
+      "italian": "la trama",
+      "english": "radnja, zaplet",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava radnju knjige ili filma.",
+      "exampleItalian": "La trama del film è piuttosto complessa ma affascinante.",
+      "exampleEnglish": "Radnja filma prilično je složena, ali očaravajuća."
+    },
+    {
+      "lemma": "girare",
+      "italian": "girare (un film)",
+      "english": "snimiti (film)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pomoćni glagol je avere.",
+      "exampleItalian": "Hanno girato le scene principali a Roma.",
+      "exampleEnglish": "Glavne scene snimili su u Rimu."
+    },
+    {
+      "lemma": "incasso",
+      "italian": "l'incasso",
+      "english": "blagajnički uspjeh, zarada",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u kontekstu kino blagajni.",
+      "exampleItalian": "Il film ha registrato un incasso record al botteghino.",
+      "exampleEnglish": "Film je zabilježio rekordnu zaradu na blagajnama."
+    },
+    {
+      "lemma": "consigliare",
+      "italian": "consigliare",
+      "english": "preporučiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u preporukama kulturnih sadržaja.",
+      "exampleItalian": "Ti consiglio vivamente di leggere questo libro.",
+      "exampleEnglish": "Toplo ti preporučujem da pročitaš ovu knjigu."
+    },
+    {
+      "lemma": "drammatico",
+      "italian": "drammatico",
+      "english": "dramski, dramatičan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Označava filmski žanr ili ozbiljnu situaciju.",
+      "exampleItalian": "Preferisco i film drammatici alle commedie leggere.",
+      "exampleEnglish": "Preferiram dramske filmove lakim komedijama."
+    },
+    {
+      "lemma": "commovente",
+      "italian": "commovente",
+      "english": "emotivan, dirljiv",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje umjetnička djela koja izazivaju suze.",
+      "exampleItalian": "È stata una scena finale davvero commovente.",
+      "exampleEnglish": "Bila je to doista dirljiva završna scena."
+    },
+    {
+      "lemma": "colonna sonora",
+      "italian": "la colonna sonora",
+      "english": "filmska glazba, soundtrack",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Sastavni dio svake filmske produkcije.",
+      "exampleItalian": "La colonna sonora di questo film è stata composta da Morricone.",
+      "exampleEnglish": "Filmsku glazbu za ovaj film komponirao je Morricone."
+    },
+    {
+      "lemma": "spettacolo",
+      "italian": "lo spettacolo",
+      "english": "predstava, spektakl",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za kazalište i scenske izvedbe.",
+      "exampleItalian": "Lo spettacolo teatrale è iniziato con dieci minuti di ritardo.",
+      "exampleEnglish": "Kazališna predstava počela je s deset minuta kašnjenja."
+    },
+    {
+      "lemma": "intervistare",
+      "italian": "intervistare",
+      "english": "intervjuirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Česta novinarska aktivnost.",
+      "exampleItalian": "Il giornalista ha intervistato il famoso scrittore ieri.",
+      "exampleEnglish": "Novinar je jučer intervjuirao poznatog pisca."
+    },
+    {
+      "lemma": "discutere",
+      "italian": "discutere",
+      "english": "raspravljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Zahtijeva prijedlog su o nečemu ili con s nekim.",
+      "exampleItalian": "Abbiamo discusso a lungo sulla qualità del romanzo.",
+      "exampleEnglish": "Dugo smo raspravljali o kvaliteti romana."
+    },
+    {
+      "lemma": "esposizione",
+      "italian": "l'esposizione",
+      "english": "izložba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Sinonim za mostra u umjetničkom kontekstu.",
+      "exampleItalian": "L'esposizione d'arte contemporanea chiuderà domenica.",
+      "exampleEnglish": "Izložba suvremene umjetnosti zatvorit će se u nedjelju."
+    }
+  ],
+  "dialogue": {
+    "setting": "Marko i Ana sjede u kafiću nakon što su pogledali novi talijanski film u kinu i razgovaraju o dojmovima.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "italian": "Ciao Marko! Dimmi subito che cosa ne pensi del film che abbiamo appena visto insieme.",
+        "english": "Bodi Marko! Reci mi odmah što misliš o filmu koji smo upravo zajedno pogledali.",
+        "note": "Uporaba odnosne zamjenice che za izravni objekt.",
+        "keyTokens": [
+          {
+            "surface": "che",
+            "lemma": "che",
+            "partOfSpeech": "odnosna zamjenica",
+            "contextualMeaning": "koji",
+            "grammarNote": "Zamjenjuje imenicu film kao izravni objekt."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Ciao Ana! Devo ammettere che sono rimasto senza parole di fronte alla bravura del regista.",
+        "english": "Bok Ana! Moram priznati da sam ostao bez riječi pred redateljevim umijećem.",
+        "note": "Izraz 'rimanere senza parole' znači ostati bez riječi.",
+        "keyTokens": [
+          {
+            "surface": "regista",
+            "lemma": "regista",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "redatelj",
+            "grammarNote": "Muški rod s nastavkom -a u jednini."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Concordo pienamente con te. La pellicola di cui mi parlavi la settimana scorsa è davvero un capolavoro.",
+        "english": "Potpuno se slažem s tobom. Film o kojem si mi pričao prošli tjedan zaista je remek-djelo.",
+        "note": "Obvezna uporaba prijedloga di uz cui jer glagol parlare traži di.",
+        "keyTokens": [
+          {
+            "surface": "di cui",
+            "lemma": "di cui",
+            "partOfSpeech": "odnosna zamjenica s prijedlogom",
+            "contextualMeaning": "o kojem",
+            "grammarNote": "Prijedlog di stoji neposredno ispred cui."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Esatto! E hai notato la sala cinematografica in cui è stata proiettata la prima scena?",
+        "english": "Tako je! I jesi li primijetila kino dvoranu u kojoj je prikazana prva scena?",
+        "note": "Uporaba in cui za lokaciju u kojoj se nešto odvija.",
+        "keyTokens": [
+          {
+            "surface": "in cui",
+            "lemma": "in cui",
+            "partOfSpeech": "odnosna zamjenica s prijedlogom",
+            "contextualMeaning": "u kojoj",
+            "grammarNote": "Označava mjesto radnje."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Sì, era magnifica! Mi è piaciuto molto anche l'attore con cui il protagonista ha girato le sequenze più drammatiche.",
+        "english": "Da, bila je veličanstvena! Jako mi se svidio i glumac s kojim je glavni lik snimio najdramatičnije sekvence.",
+        "note": "Uporaba con cui za društvo ili osobu s kojom se vrši radnja.",
+        "keyTokens": [
+          {
+            "surface": "con cui",
+            "lemma": "con cui",
+            "partOfSpeech": "odnosna zamjenica s prijedlogom",
+            "contextualMeaning": "s kojim",
+            "grammarNote": "Prijedlog con ide ispred zamjenice cui."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "La colonna sonora che accompagna tutte le scene chiave rende l'atmosfera ancora più emozionante.",
+        "english": "Glazba koja prati sve ključne scene čini atmosferu još emotivnijom.",
+        "note": "Upotreba che kao subjekta za neživi pojam.",
+        "keyTokens": [
+          {
+            "surface": "colonna sonora",
+            "lemma": "colonna sonora",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "filmska glazba",
+            "grammarNote": "Složenica koja označava soundtrack."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Domani leggerò la recensione che uscirà sul giornale culturale per vedere se altri critici la pensano così.",
+        "english": "Sutra ću pročitati recenziju koja će izaći u kulturnim novinama da vidim misle li i drugi kritičari tako.",
+        "note": "Futur jednostavni za izražavanje radnje u budućnosti.",
+        "keyTokens": [
+          {
+            "surface": "recensione",
+            "lemma": "recensione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "recenzija",
+            "grammarNote": "Ženski rod, označava kritički osvrt."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Ottima idea! Sicuramente troveremo molti spunti interessanti per la nostra prossima discussione culturale.",
+        "english": "Odlična ideja! Sigurno ćemo pronaći mnogo zanimljivih tema za našu sljedeću kulturnu raspravu.",
+        "note": "Završna prijateljska potvrda dogovora.",
+        "keyTokens": [
+          {
+            "surface": "discussione",
+            "lemma": "discussione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "rasprava",
+            "grammarNote": "Izvedeno od glagola discutere."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Questo è il libro ___ ho comprato ieri alla libreria centrale.",
+      "answer": "che",
+      "distractors": [
+        "cui",
+        "chi",
+        "dove"
+      ],
+      "englishTranslation": "Ovo je knjiga koju sam jučer kupio u centralnoj knjižari.",
+      "grammarTag": "relative_pronouns",
+      "explanationEnglish": "Zamjenica che zamjenjuje izravni objekt u rečenici i ne mijenja se.",
+      "whyExplanation": "Budući da je knjiga izravni objekt (što sam kupio?), koristimo che."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "L'artista di ___ mi parli spesso esporrà le sue opere a Roma.",
+      "answer": "cui",
+      "distractors": [
+        "che",
+        "il quale",
+        "chi"
+      ],
+      "englishTranslation": "Umjetnik o kojem mi često pričaš izložit će svoja djela u Rimu.",
+      "grammarTag": "che_vs_cui",
+      "explanationEnglish": "Nakon prijedloga di u funkciji neizravnog objekta obavezno koristimo cui.",
+      "whyExplanation": "Glagol parlare zahtijeva prijedlog di, stoga koristimo oblik di cui."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "La città ___ siamo stati in vacanza ha una cultura cinematografica straordinaria.",
+      "answer": "in cui",
+      "distractors": [
+        "che",
+        "di cui",
+        "il cui"
+      ],
+      "englishTranslation": "Grad u kojem smo bili na odmoru ima izvanrednu filmsku kulturu.",
+      "grammarTag": "relative_pronouns",
+      "explanationEnglish": "Za izražavanje mjesta u kojem se nešto odvija koristimo in cui.",
+      "whyExplanation": "Prijedlog in spojen s cui označava lokaciju boravka."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ho conosciuto il regista con ___ hai lavorato l'anno scorso.",
+      "answer": "cui",
+      "distractors": [
+        "che",
+        "dove",
+        "quale"
+      ],
+      "englishTranslation": "Upoznao sam redatelja s kojim si radio prošle godine.",
+      "grammarTag": "che_vs_cui",
+      "explanationEnglish": "Uz prijedlog con za društvo koristimo cui.",
+      "whyExplanation": "Prijedlog con uvijek stoji ispred zamjenice cui."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Non capisco ___ tu possa preferire questo film mediocre.",
+      "answer": "come",
+      "distractors": [
+        "che",
+        "cui",
+        "chi"
+      ],
+      "englishTranslation": "Ne razumijem kako možeš preferirati ovaj osrednji film.",
+      "grammarTag": "relative_pronouns",
+      "explanationEnglish": "Prilog come uvodi zavisnu rečenicu načina u ovom kontekstu.",
+      "whyExplanation": "Izražava se čuđenje načinom na koji netko nešto preferira."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "consigliare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Ti ___ di vedere assolutamente questo capolavoro.",
+      "conjugatedAnswer": "consiglio",
+      "distractors": [
+        "consigli",
+        "consiglia",
+        "consigliamo"
+      ],
+      "englishTranslation": "Toplo ti savjetujem da pogledaš ovo remek-djelo.",
+      "explanationEnglish": "Oblik za 1. osobu jednine prezenta glagola consigliare jest consiglio.",
+      "whyExplanation": "Subjekt je io, pa nastavak glagola prve konjugacije glasi -o."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "girare",
+      "tense": "passato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I registi ___ il film in un paesino pittoresco.",
+      "conjugatedAnswer": "hanno girato",
+      "distractors": [
+        "è girato",
+        "hanno girati",
+        "avete girato"
+      ],
+      "englishTranslation": "Redatelji su snimili film u pitoresknom selu.",
+      "explanationEnglish": "Passato prossimo za glagol girare s pomoćnim glagolom avere glasi hanno girato.",
+      "whyExplanation": "Glagol girare kao prijelazni glagol koristi pomoćni glagol avere i particip -ato."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "discutere",
+      "tense": "imperfetto",
+      "person": "noi",
+      "contextSentenceWithBlank": "Ieri sera noi ___ a lungo sulla trama del romanzo.",
+      "conjugatedAnswer": "discutevamo",
+      "distractors": [
+        "discutavamo",
+        "discutevate",
+        "discutevano"
+      ],
+      "englishTranslation": "Sinoć smo dugo raspravljali o radnji romana.",
+      "explanationEnglish": "Imperfetto za 1. osobu množine glagola discutere jest discutevamo.",
+      "whyExplanation": "Treća konjugacija na -ere u imperfektu ima nastavak -evamo za prvo lice množine."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "leggere",
+      "tense": "futuro semplice",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ la recensione critica domani mattina.",
+      "conjugatedAnswer": "leggerai",
+      "distractors": [
+        "leggerò",
+        "leggerà",
+        "leggerete"
+      ],
+      "englishTranslation": "Pročitat ćeš kritičku recenziju sutra ujutro.",
+      "explanationEnglish": "Futur jednostavni za 2. osobu jednine glagola leggere glasi leggerai.",
+      "whyExplanation": "Nepravilni futur glagola leggere skraćuje osnovu na legger- uz nastavak -ai za tu."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Ovo je film o kojem svi pričaju.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Questo è il film di cui tutti parlano.",
+      "acceptableVariants": [
+        "Questo è il film del quale tutti parlano."
+      ],
+      "keyGrammarPoint": "Uporaba odnosne zamjenice di cui uz glagol parlare."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Redatelj s kojim sam razgovarao bio je vrlo ljubazan.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Il regista con cui ho parlato è stato molto gentile.",
+      "acceptableVariants": [
+        "Il regista con il quale ho parlato è stato molto gentile."
+      ],
+      "keyGrammarPoint": "Prijedlog con ispred zamjenice cui."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Kino dvorana u kojoj smo gledali predstavu bila je puna.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La sala cinematografica in cui abbiamo visto lo spettacolo era piena.",
+      "acceptableVariants": [
+        "La sala in cui abbiamo visto lo spettacolo era piena."
+      ],
+      "keyGrammarPoint": "Uporaba in cui za lokaciju u rečenici."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Preporučujem ti da pročitaš ovu zanimljivu knjigu.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Ti consiglio di leggere questo libro interessante.",
+      "acceptableVariants": [
+        "Le consiglio di leggere questo libro interessante."
+      ],
+      "keyGrammarPoint": "Struktura consigliare di + infinitiv."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la recensione",
+      "croatian": "recenzija"
+    },
+    {
+      "italian": "il regista",
+      "croatian": "redatelj"
+    },
+    {
+      "italian": "il capolavoro",
+      "croatian": "remek-djelo"
+    },
+    {
+      "italian": "la trama",
+      "croatian": "radnja"
+    },
+    {
+      "italian": "girare un film",
+      "croatian": "snimiti film"
+    },
+    {
+      "italian": "la colonna sonora",
+      "croatian": "filmska glazba"
+    },
+    {
+      "italian": "di cui",
+      "croatian": "o kojem / o kojoj"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite svom sugovorniku koji vam se filmski žanr najviše sviđa i zašto koristeći odnosnu zamjenicu.",
+      "targetItalian": "Adoro i film drammatici che fanno riflettere sulla vita.",
+      "acceptableVariants": [
+        "Preferisco le pellicole che raccontano storie vere.",
+        "Mi piacciono molto i film di cui parlano tutti."
+      ],
+      "whyExplanation": "Upotrijebite che za izravni objekt ili di cui za neizravni objekt uz prijedlog."
+    },
+    {
+      "cueCroatian": "Preporučite prijatelju knjigu ili film koji ste nedavno pogledali i spomenite autora.",
+      "targetItalian": "Ti consiglio di vedere l'ultimo film del regista di cui ti ho parlato.",
+      "acceptableVariants": [
+        "Devi assolutamente leggere il romanzo che ho comprato ieri.",
+        "Ti consiglio questo capolavoro che ha vinto molti premi."
+      ],
+      "whyExplanation": "Koristite glagol consigliare u kombinaciji s prijedlogom di i infinitivom."
+    }
+  ]
+}

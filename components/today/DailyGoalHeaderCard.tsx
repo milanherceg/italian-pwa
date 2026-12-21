@@ -48,8 +48,8 @@ export function DailyGoalHeaderCard({
   const goalDone = minutesToday >= dailyGoalMinutes;
 
   // SVG ring geometry
-  const ringSize = 84;
-  const strokeWidth = 7;
+  const ringSize = 76;
+  const strokeWidth = 6.5;
   const radius = (ringSize - strokeWidth) / 2;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference * (1 - progressRatio);
@@ -68,11 +68,11 @@ export function DailyGoalHeaderCard({
       href="/progress"
       prefetch={true}
       aria-label="Dnevni cilj i tjedni ritam — otvori detaljan napredak"
-      className="group block rounded-3xl border border-black/[0.06] bg-white/92 p-4 shadow-sm transition-colors hover:border-primary/30 active:scale-[0.995] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/92"
+      className="group block rounded-3xl border border-black/[0.06] bg-white/92 p-3.5 shadow-sm transition-colors hover:border-primary/30 active:scale-[0.995] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-4 dark:border-white/[0.08] dark:bg-[#121D19]/92"
     >
-      <div className="flex items-center justify-between gap-4">
+      <div className="flex items-center justify-between gap-3.5">
         {/* Left: Greeting + Chapter pill + Weekly pace strip */}
-        <div className="flex min-w-0 flex-1 flex-col gap-2.5">
+        <div className="flex min-w-0 flex-1 flex-col gap-2">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-2.5 py-0.5 text-[11px] font-semibold text-primary">
               <Sparkles aria-hidden="true" className="size-3" />
@@ -160,7 +160,7 @@ export function DailyGoalHeaderCard({
         </div>
 
         {/* Right: Compact Circular Minutes Ring */}
-        <div className="relative flex size-[84px] shrink-0 items-center justify-center">
+        <div className="relative flex size-[76px] shrink-0 items-center justify-center">
           <svg
             width={ringSize}
             height={ringSize}

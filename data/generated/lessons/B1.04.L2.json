@@ -1,0 +1,625 @@
+{
+  "meta": {
+    "lessonId": "B1.04.L2",
+    "moduleId": "B1.04",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Slanje datoteka i svakodnevne usluge",
+    "objective": "Usvojiti napredan leksikon vezan uz dijeljenje datoteka, tehničku pomoć i svakodnevne usluge uz pravilnu upotrebu zamjeničkih kombinacija.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "combined_pronouns",
+      "glielo_forms",
+      "pronoun_placement"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kolokacije i leksikon usluga uz zamjenice",
+    "conciseRule": "U svakodnevnoj poslovnoj i privatnoj komunikaciji često koristimo izraze za prosljeđivanje, tehničku podršku i dogovore. Kada uz te izraze dodajemo zamjenice poput 'glielo' (mu to / joj to), moramo paziti na slaganje i red riječi. Spojene zamjenice uvijek dolaze neposredno ispred spregnutog glagola ili se spajaju na kraj infinitiva.",
+    "quickHook": "U čemu je fora? Talijanski voli sažimanje pa se izrazi poput 'daj mi to' stapaju u 'dammi-lo', dok se u formalnom govoru razdvajaju.",
+    "patternFormula": "Indirektna zamjenica (mi/ti/gli/ci/vi) + Direktna zamjenica (lo/la/li/le/ne) + Spregmuti glagol",
+    "patternTable": [
+      {
+        "cue": "Kome to? + Što to?",
+        "form": "glielo / gliela",
+        "example": "Glielo spiego volentieri."
+      },
+      {
+        "cue": "Meni to (ispred glagola)",
+        "form": "me lo / me la",
+        "example": "Non me lo dire!"
+      },
+      {
+        "cue": "Vama to (uz infinitiv)",
+        "form": "ve lo + infinitiv",
+        "example": "Posso velo inviare oggi."
+      },
+      {
+        "cue": "Nama dio (stranke/količina)",
+        "form": "ce ne",
+        "example": "Ce ne sono molti."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Redoslijed zamjenica u rečenici",
+        "croatianLogic": "U hrvatskom jeziku dativ obično dolazi prije akuzativa (daj mi ga), ali uz naglaske može varirati.",
+        "italianLogic": "U talijanskom jeziku indirektna zamjenica uvijek prethodi direktnoj (me lo, te la, glielo).",
+        "takeaway": "Zapamtite strogi redoslijed: prvo indirektna, zatim direktna zamjenica."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje oblika gli, le i loro u kombinaciji s direktnim zamjenicama u jedinstveni oblik 'glielo'.",
+      "Pogrešan redoslijed zamjenica (npr. 'lo me' umjesto 'me lo')."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Spiego lo a lui.",
+        "right": "Glielo spiego.",
+        "explanation": "Talijanski zahtijeva spajanje indirektne i direktne zamjenice ispred glagola u 'glielo'."
+      },
+      {
+        "wrong": "Voglio dare te lo.",
+        "right": "Voglio dartelo.",
+        "explanation": "Kada se zamjenice vežu na infinitiv, gubi se zadnji samoglasnik infinitiva i sve se piše kao jedna riječ."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Posso spedirti il file zippato entro stasera.",
+        "english": "Mogu ti poslati komprimiranu datoteku do večeras.",
+        "highlight": "spedirti il file"
+      },
+      {
+        "italian": "Se non hai capito il testo, te lo spiego io volentieri.",
+        "english": "Ako nisi shvatio tekst, rado ću ti ga ja objasniti.",
+        "highlight": "te lo spiego"
+      },
+      {
+        "italian": "Il direttore ha chiesto il report e gliel'ho mandato subito.",
+        "english": "Direktor je zatražio izvještaj i poslao sam mu ga odmah.",
+        "highlight": "gliel'ho mandato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "allegare",
+      "italian": "allegare (un file)",
+      "english": "priložiti (datoteku)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Vrlo čest glagol u digitalnoj komunikaciji i slanju e-pošte.",
+      "exampleItalian": "Devi allegare il documento prima di inviare l'email.",
+      "exampleEnglish": "Moraš priložiti dokument prije nego što pošalješ e-poruku."
+    },
+    {
+      "lemma": "scaricare",
+      "italian": "scaricare",
+      "english": "preuzeti / skinuti (s interneta)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za preuzimanje datoteka, aplikacija ili sadržaja.",
+      "exampleItalian": "Ho scaricato l'aggiornamento sul mio computer.",
+      "exampleEnglish": "Preuzeo sam ažuriranje na svoje računalo."
+    },
+    {
+      "lemma": "il file",
+      "italian": "il file",
+      "english": "datoteka / fajl",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Strana riječ uzeta iz engleskog jezika, ali potpuno usvojena.",
+      "exampleItalian": "Questo file è troppo grande per essere inviato.",
+      "exampleEnglish": "Ova je datoteka prevelika za slanje."
+    },
+    {
+      "lemma": "la cartella",
+      "italian": "la cartella",
+      "english": "mapa / direktorij (na računalu) ili aktovka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U računalnom kontekstu označava folder, a u svakodnevnom školsku torbu ili aktovku.",
+      "exampleItalian": "Ho salvato tutto dentro una nuova cartella.",
+      "exampleEnglish": "Spremio sam sve unutar nove mape."
+    },
+    {
+      "lemma": "condividere",
+      "italian": "condividere",
+      "english": "dijeliti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za dijeljenje datoteka, linkova ili mišljenja.",
+      "exampleItalian": "Posso condividere lo schermo con voi?",
+      "exampleEnglish": "Mogu li podijeliti ekran s vama?"
+    },
+    {
+      "lemma": "la password",
+      "italian": "la password",
+      "english": "lozinka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Nepromjenjiva imenica stranog podrijetla.",
+      "exampleItalian": "Non ricordo la password per accedere al sistema.",
+      "exampleEnglish": "Ne sjećam se lozinke za pristup sustavu."
+    },
+    {
+      "lemma": "la stampante",
+      "italian": "la stampante",
+      "english": "pisač / printer",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Dolazi od glagola stampare (tiskati / printati).",
+      "exampleItalian": "La stampante dell'ufficio è di nuovo guasta.",
+      "exampleEnglish": "Uredski pisač je ponovno u kvaru."
+    },
+    {
+      "lemma": "la connessione",
+      "italian": "la connessione",
+      "english": "internetska veza / konekcija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključna riječ za opisivanje problema s internetom.",
+      "exampleItalian": "Oggi la connessione è davvero molto lenta.",
+      "exampleEnglish": "Danas je veza uistinu jako spora."
+    },
+    {
+      "lemma": "risolvere",
+      "italian": "risolvere",
+      "english": "riješiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (prošlo vrijeme: ho risolto).",
+      "exampleItalian": "Dobbiamo risolvere questo problema tecnico subito.",
+      "exampleEnglish": "Moramo riješiti ovaj tehnički problem odmah."
+    },
+    {
+      "lemma": "spiegare",
+      "italian": "spiegare",
+      "english": "objasniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u kombinaciji s objektim zamjenicama (npr. glielo spiego).",
+      "exampleItalian": "Potresti spiegare questa procedura un'altra volta?",
+      "exampleEnglish": "Bi li mogao objasniti ovaj postupak još jednom?"
+    },
+    {
+      "lemma": "il servizio",
+      "italian": "il servizio",
+      "english": "usluga",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava uslugu ili servis u nekoj ustanovi ili tvrtki.",
+      "exampleItalian": "Offriamo un servizio di assistenza tecnica 24 ore su 24.",
+      "exampleEnglish": "Nudimo uslugu tehničke podrške dvadeset i četiri sata dnevno."
+    },
+    {
+      "lemma": "la richiesta",
+      "italian": "la richiesta",
+      "english": "zahtjev / molba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izvedeno od glagola chiedere (pitati / tražiti).",
+      "exampleItalian": "La tua richiesta è stata presa in carico dal supporto.",
+      "exampleEnglish": "Vaš je zahtjev zaprimila služba za podršku."
+    },
+    {
+      "lemma": "consegnare",
+      "italian": "consegnare",
+      "english": "predati / uručiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za predaju dokumenata, paketa ili zadataka.",
+      "exampleItalian": "Devo consegnare il modulo compilato entro domani.",
+      "exampleEnglish": "Moram predati ispunjeni obrazac do sutra."
+    },
+    {
+      "lemma": "urgente",
+      "italian": "urgente",
+      "english": "hitno",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Ostaje isti u muškom i ženskom rodu u jednini (urgente/urgenti).",
+      "exampleItalian": "Ho una comunicazione urgente per il capoufficio.",
+      "exampleEnglish": "Imam hitnu obavijest za voditelja ureda."
+    },
+    {
+      "lemma": "disponibile",
+      "italian": "disponibile",
+      "english": "dostupan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Koristi se za osobe koje imaju vremena ili za resurse koji su na raspolaganju.",
+      "exampleItalian": "Il tecnico sarà disponibile nel pomeriggio.",
+      "exampleEnglish": "Tehničar će biti dostupan poslijepodne."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu, Marko i Ana razgovaraju o rješavanju tehničkog problema i slanju važnih datoteka klijentu.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marko",
+        "italian": "Ana, hai un attimo? Ho un problema urgente con la connessione e non riesco a spedire i documenti al cliente.",
+        "english": "Ano, imaš li trenutak? Imam hitan problem s vezom i ne uspijevam poslati dokumente klijentu.",
+        "note": "Izraz 'avere un attimo' koristi se za traženje kratke pažnje.",
+        "keyTokens": [
+          {
+            "surface": "urgente",
+            "lemma": "urgente",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "hitan",
+            "grammarNote": "Pridjev koji završava na -e za oba roda u jednini."
+          },
+          {
+            "surface": "connessione",
+            "lemma": "connessione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "internetska veza",
+            "grammarNote": "Ženska imenica koja označava mrežni signal ili vezu."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Certo, Marko. Qual è esattamente il problema con il file che devi allegare?",
+        "english": "Naravno, Marko. U čemu je točno problem s datotekom koju moraš priložiti?",
+        "note": "Pitanje usmjereno na specifičan tehnički detalj.",
+        "keyTokens": [
+          {
+            "surface": "allegare",
+            "lemma": "allegare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "priložiti",
+            "grammarNote": "Pravilan glagol prve konjugacije na -are."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "La cartella è troppo pesante e la password del server è scaduta.",
+        "english": "Mapa je preteška i lozinka za poslužitelj je istekla.",
+        "note": "Spominjanje ograničenja veličine datoteka.",
+        "keyTokens": [
+          {
+            "surface": "cartella",
+            "lemma": "cartella",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "mapa",
+            "grammarNote": "Računalna mapa ili folder."
+          },
+          {
+            "surface": "password",
+            "lemma": "password",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "lozinka",
+            "grammarNote": "Nepromjenjiva tuđica u talijanskom jeziku."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Capisco. Se vuoi, posso scaricare l'aggiornamento e spiegarti la procedura passo dopo passo.",
+        "english": "Razumijem. Ako želiš, mogu preuzeti ažuriranje i objasniti ti postupak korak po korak.",
+        "note": "Nuda se konkretna pomoć uz zamjeničku strukturu.",
+        "keyTokens": [
+          {
+            "surface": "scaricare",
+            "lemma": "scaricare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "preuzeti",
+            "grammarNote": "Glagol vezan uz preuzimanje sadržaja s mreže."
+          },
+          {
+            "surface": "spiegarti",
+            "lemma": "spiegare",
+            "partOfSpeech": "glagol (infinitiv + zamjenica)",
+            "contextualMeaning": "objasniti ti",
+            "grammarNote": "Povratna/objektna zamjenica se stapa s krajem infinitiva."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Sarebbe fantastico! Me lo faresti vedere sul tuo schermo?",
+        "english": "To bi bilo fantastično! Bi li mi to pokazala na svom ekranu?",
+        "note": "Ljubazna molba u kondicionalu.",
+        "keyTokens": [
+          {
+            "surface": "Me lo",
+            "lemma": "me lo",
+            "partOfSpeech": "kombinirane zamjenice",
+            "contextualMeaning": "meni to",
+            "grammarNote": "Kombinacija indirektne (mi) i direktne (lo) zamjenice ispred glagola."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Subito. Posso condividere il mio desktop e gliel'mando anche via chat.",
+        "english": "Odmah. Mogu podijeliti svoju radnu površinu i poslati mu to također putem chata.",
+        "note": "Korištenje glagola 'gliel'mando' za treću osobu.",
+        "keyTokens": [
+          {
+            "surface": "condividere",
+            "lemma": "condividere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "dijeliti",
+            "grammarNote": "Treća konjugacija, nepravilan oblik u participa (condiviso)."
+          },
+          {
+            "surface": "gliel'mando",
+            "lemma": "glielo mandare",
+            "partOfSpeech": "glagolski izraz sa zamjenicom",
+            "contextualMeaning": "mu to šaljem",
+            "grammarNote": "Skraćeni oblik glielo ispred glagola koji počinje samoglasnikom."
+          }
+        ]
+      },
+      {
+        "speaker": "Marko",
+        "italian": "Ottimo servizio, Ana! Ora ho capito tutto e posso consegnare il lavoro in tempo.",
+        "english": "Odlična usluga, Ano! Sada sam sve shvatio i mogu predati posao na vrijeme.",
+        "note": "Izraz zadovoljstva obavljenom pomoći.",
+        "keyTokens": [
+          {
+            "surface": "servizio",
+            "lemma": "servizio",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "usluga",
+            "grammarNote": "Muška imenica s nastavkom -io."
+          },
+          {
+            "surface": "consegnare",
+            "lemma": "consegnare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "predati",
+            "grammarNote": "Često se koristi za predaju zadataka ili dokumenata."
+          }
+        ]
+      },
+      {
+        "speaker": "Ana",
+        "italian": "Figurati, siamo qui apposta per risolvere ogni richiesta tecnica insieme.",
+        "english": "Nema na čemu, ovdje smo upravo zato da zajedno riješimo svaki tehnički zahtjev.",
+        "note": "Standardni odgovor na zahvalu 'figurati' (ma nema na čemu).",
+        "keyTokens": [
+          {
+            "surface": "risolvere",
+            "lemma": "risolvere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "riješiti",
+            "grammarNote": "Nepravilan glagol s participom risolto."
+          },
+          {
+            "surface": "richiesta",
+            "lemma": "richiesta",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "zahtjev",
+            "grammarNote": "Imenica izvedena od glagola chiedere."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Prima di inviare il messaggio, ricordati di ___ il documento.",
+      "answer": "allegare",
+      "distractors": [
+        "scaricare",
+        "stampare",
+        "condividere"
+      ],
+      "englishTranslation": "Prije nego što pošalješ poruku, sjeti se priložiti dokument.",
+      "grammarTag": "vocabulary_verbs",
+      "explanationEnglish": "Glagol 'allegare' znači priložiti datoteku uz poruku ili e-mail.",
+      "whyExplanation": "U kontekstu slanja poruka s dokumentima, ispravan leksički izbor je priložiti odnosno allegare."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Non riesco a connettermi perché la ___ è troppo debole oggi.",
+      "answer": "connessione",
+      "distractors": [
+        "stampante",
+        "password",
+        "cartella"
+      ],
+      "englishTranslation": "Ne mogu se povezati jer je internetska veza danas previše slaba.",
+      "grammarTag": "vocabulary_nouns",
+      "explanationEnglish": "Imenica 'connessione' označava internetsku vezu.",
+      "whyExplanation": "Slaba ili spora može biti upravo internetska veza, stoga je točan izbor connessione."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il capo ha chiesto il report e io ___ ho inviato subito via email.",
+      "answer": "glielo",
+      "distractors": [
+        "me lo",
+        "te la",
+        "ce ne"
+      ],
+      "englishTranslation": "Šef je zatražio izvještaj i ja sam mu ga odmah poslao e-poštom.",
+      "grammarTag": "combined_pronouns",
+      "explanationEnglish": "Zamjenička kombinacija za 'mu to' u trećoj osobi jest 'glielo'.",
+      "whyExplanation": "Kada šaljemo nešto (lo) nekoj osobi (gli), spajamo ih u oblik glielo ispred glagola."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Ho bisogno di una nuova ___ per accedere al database aziendale.",
+      "answer": "password",
+      "distractors": [
+        "stampante",
+        "cartella",
+        "connessione"
+      ],
+      "englishTranslation": "Trebam novu lozinku za pristup poslovnoj bazi podataka.",
+      "grammarTag": "vocabulary_nouns",
+      "explanationEnglish": "Za pristup sustavu koristi se lozinka, odnosno 'password'.",
+      "whyExplanation": "Pristup zaštićenim sustavima zahtijeva unos tajne šifre ili lozinke (password)."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Se hai dubiti sulla procedura, te ___ spiego io volentieri.",
+      "answer": "lo",
+      "distractors": [
+        "la",
+        "li",
+        "ne"
+      ],
+      "englishTranslation": "Ako imaš nedoumica oko postupka, rado ću ti ga ja objasniti.",
+      "grammarTag": "combined_pronouns",
+      "explanationEnglish": "Direktna zamjenica za muški rod jednine ('il procedimento') u kombinaciji s 'te' jest 'te lo'.",
+      "whyExplanation": "Pošto je 'procedimento' muškog roda u jednini, koristimo zamjenicu 'lo'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "allegare",
+      "tense": "presente indicativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ sempre tutti i documenti necessari prima di spedire?",
+      "conjugatedAnswer": "alleghi",
+      "distractors": [
+        "allega",
+        "allegiamo",
+        "allegano"
+      ],
+      "englishTranslation": "Prilažeš li uvijek sve potrebne dokumente prije slanja?",
+      "explanationEnglish": "Glagoli na -are u drugom licu jednine (tu) imaju nastavak -i (allegare -> alleghi).",
+      "whyExplanation": "Kod glagola čiji infinitiv završava na -care, u drugom licu jednine umeće se slovo -h- radi očuvanja izgovora."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "scaricare",
+      "tense": "passato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ il file pesante dal server aziendale stamattina.",
+      "conjugatedAnswer": "ho scaricato",
+      "distractors": [
+        "sono scaricato",
+        "ho scaricati",
+        "è scaricato"
+      ],
+      "englishTranslation": "Preuzeo sam tešku datoteku s poslovnog poslužitelja jutros.",
+      "explanationEnglish": "Glagol 'scaricare' tvori prošlo vrijeme s pomoćnim glagolom 'avere'.",
+      "whyExplanation": "Pretežito prijelazni glagoli poput scaricare uzimaju pomoćni glagol avere."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "risolvere",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ tutti i problemi tecnici della stampante ieri.",
+      "conjugatedAnswer": "abbiamo risolto",
+      "distractors": [
+        "siamo risolti",
+        "abbiamo risolvuto",
+        "avevamo risolto"
+      ],
+      "englishTranslation": "Riješili smo sve tehničke probleme s pisačem jučer.",
+      "explanationEnglish": "Nepravilan particip glagola 'risolvere' jest 'risolto'.",
+      "whyExplanation": "Glagol risolvere ima nepravilan oblik participa koji se koristi s pomoćnim glagolom avere."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "spiegare",
+      "tense": "presente indicativo",
+      "person": "Lei",
+      "contextSentenceWithBlank": "Signora, mi ___ per favore come funziona questa applicazione?",
+      "conjugatedAnswer": "spiega",
+      "distractors": [
+        "spieghi",
+        "spiegate",
+        "spiego"
+      ],
+      "englishTranslation": "Gospođo, možete li mi molim vas objasniti kako radi ova aplikacija?",
+      "explanationEnglish": "Formalno obraćanje (Lei) koristi nastavak za treću osobu jednine.",
+      "whyExplanation": "Uz zamjenicu Lei za glagole prve konjugacije koristimo oblik na -a (spiega)."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Mogu li ti priložiti tu datoteku u poruci?",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Posso allegarti quel file nel messaggio?",
+      "acceptableVariants": [
+        "Ti posso allegare quel file nel messaggio?",
+        "Posso allegare quel file a te nel messaggio?"
+      ],
+      "keyGrammarPoint": "Spajanje zamjenice na infinitiv (allegare + ti = allegarti)."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Ako ne razumiješ postupak, objasnit ću ti ga rado.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Se non capisci la procedura, te lo spiego volentieri.",
+      "acceptableVariants": [
+        "Se non capisci il procedimento, te lo spiego volentieri."
+      ],
+      "keyGrammarPoint": "Upotreba kombiniranih zamjenica 'te lo' ispred glagola."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Jučer sam skinuo novu mapu s poslužitelja.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ieri ho scaricato una nuova cartella dal server.",
+      "acceptableVariants": [
+        "Ho scaricato una nuova cartella dal server ieri."
+      ],
+      "keyGrammarPoint": "Passato prossimo s pomoćnim glagolom avere i novim vokabularom."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Šef je zatražio izvještaj i poslao sam mu ga.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Il capo ha chiesto il report e gliel'ho mandato.",
+      "acceptableVariants": [
+        "Il direttore ha chiesto la relazione e gliel'ho mandata."
+      ],
+      "keyGrammarPoint": "Oblik 'gliel'ho' za treću osobu muškog ili ženskog roda."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "allegare",
+      "croatian": "priložiti"
+    },
+    {
+      "italian": "scaricare",
+      "croatian": "preuzeti"
+    },
+    {
+      "italian": "la cartella",
+      "croatian": "mapa"
+    },
+    {
+      "italian": "la password",
+      "croatian": "lozinka"
+    },
+    {
+      "italian": "la connessione",
+      "croatian": "internetska veza"
+    },
+    {
+      "italian": "risolvere",
+      "croatian": "riješiti"
+    },
+    {
+      "italian": "urgente",
+      "croatian": "hitno"
+    },
+    {
+      "italian": "consegnare",
+      "croatian": "predati"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite kolegi da ćete mu odmah poslati traženu datoteku.",
+      "targetItalian": "Te la mando subito via email.",
+      "acceptableVariants": [
+        "Gliela mando subito.",
+        "Te la invio adesso."
+      ],
+      "whyExplanation": "Upotreba kombinirane zamjenice (te la) za direktno slanje nečega drugoj osobi."
+    },
+    {
+      "cueCroatian": "Pitajte tehničku podršku zašto je internetska veza tako spora danas.",
+      "targetItalian": "Perché la connessione è così lenta oggi?",
+      "acceptableVariants": [
+        "Mi dica perché la connessione è così lenta."
+      ],
+      "whyExplanation": "Prirodan upit za rješavanje tehničkih poteškoća u uredu."
+    }
+  ]
+}

@@ -46,7 +46,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <TopStatusBar />
         </Suspense>
 
-        <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-5 px-4 pb-28 pt-5 sm:gap-6 sm:px-6 md:pb-12 lg:px-8 lg:py-8">
+        <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-3.5 px-4 pb-28 pt-3 sm:gap-5 sm:px-6 sm:pt-5 md:pb-12 lg:px-8 lg:py-8">
           {children}
         </main>
       </div>

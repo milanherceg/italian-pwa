@@ -239,6 +239,7 @@ export function runLocalSearch(
     if (normQuery.length >= 2) {
       for (const tenseMeta of VERB_TENSES) {
         const tuple = verb.conjugations[tenseMeta.key];
+        if (!tuple) continue;
         for (let i = 0; i < tuple.length; i += 1) {
           const form = tuple[i]!;
           const formScore = scoreFieldMatch(normQuery, form, 1.0);

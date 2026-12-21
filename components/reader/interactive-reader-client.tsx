@@ -33,6 +33,10 @@ import {
   type StoryToken,
 } from "@/lib/schemas/story";
 import {
+  getStorySentenceHr,
+  getTokenMeaningHr,
+} from "@/lib/lesson/croatian-fields";
+import {
   completeDialogueLocal,
   getDialogueProgress,
   updateDialogueReadingProgressLocal,
@@ -454,7 +458,7 @@ export function InteractiveReaderClient({
       await saveReaderTokenToSrs({
         lemma: item.lemmaKey,
         surface: item.token.surface,
-        contextualMeaning: item.token.contextualMeaning,
+        contextualMeaning: getTokenMeaningHr(item.token),
         contextSentence: item.contextSentence,
         grammarNote: item.token.grammarNote,
         exampleIt: item.contextSentence,
@@ -477,7 +481,7 @@ export function InteractiveReaderClient({
         lemmaKey: selectedNormLemma,
         token: selectedToken.token,
         contextSentence: selectedToken.sentence.italian,
-        exampleHr: selectedToken.sentence.english,
+        exampleHr: getStorySentenceHr(selectedToken.sentence),
       });
     } catch (err) {
       setInspectorError(
@@ -1009,7 +1013,7 @@ export function InteractiveReaderClient({
 
                       {showTranslation && (
                         <p className="mt-1.5 font-sans text-sm leading-relaxed text-muted-foreground">
-                          {sentence.english}
+                          {getStorySentenceHr(sentence)}
                         </p>
                       )}
                     </div>

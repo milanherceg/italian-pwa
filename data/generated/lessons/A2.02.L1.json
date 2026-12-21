@@ -1,0 +1,494 @@
+{
+  "meta": {
+    "title": "Gramatika: Passato prossimo s glagolom essere i slaganje participa",
+    "lessonId": "A2.02.L1",
+    "moduleId": "A2.02",
+    "register": "neutral",
+    "cefrLevel": "A2",
+    "objective": "Naučiti tvoriti passato prossimo s pomoćnim glagolom essere za glagole kretanja i stanja te ispravno slagati particip u rodu i broju.",
+    "orderIndex": 1,
+    "grammarTags": [
+      "passato_prossimo_essere",
+      "participle_agreement",
+      "verbs_of_motion"
+    ],
+    "estimatedMinutes": 15
+  },
+  "dialogue": {
+    "lines": [
+      {
+        "note": "Upotreba glagola arrivare s essere i ženskim rodom participa.",
+        "english": "Bok Ana! Kada si stigla u Milano?",
+        "italian": "Ciao Anna! Quando sei arrivata a Milano?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "arrivare",
+            "surface": "sei arrivata",
+            "grammarNote": "Pomoćni glagol essere + particip u ženskom rodu.",
+            "partOfSpeech": "glagol (2. l. jd. passato prossimo)",
+            "contextualMeaning": "si stigla"
+          }
+        ]
+      },
+      {
+        "note": "Odgovor u prvom licu jednine ženskog roda.",
+        "english": "Stigla sam sinoć vlakom u osam.",
+        "italian": "Sono arrivata ieri sera con il treno delle otto.",
+        "speaker": "Anna",
+        "keyTokens": [
+          {
+            "lemma": "arrivare",
+            "surface": "Sono arrivata",
+            "grammarNote": "Nastavak -a označava ženski rod govornika.",
+            "partOfSpeech": "glagol (1. l. jd. passato prossimo)",
+            "contextualMeaning": "stigla sam"
+          }
+        ]
+      },
+      {
+        "note": "Pitanje o kretanju.",
+        "english": "I kamo si otišla nakon dolaska?",
+        "italian": "E dove sei andata dopo l'arrivo?",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "andare",
+            "surface": "sei andata",
+            "grammarNote": "Andare zahtijeva essere.",
+            "partOfSpeech": "glagol (2. l. jd. passato prossimo)",
+            "contextualMeaning": "si otišla"
+          }
+        ]
+      },
+      {
+        "note": "Izraz kretanja prema mjestu.",
+        "english": "Otišla sam izravno u hotel odmoriti se.",
+        "italian": "Sono andata direttamente in albergo a riposare.",
+        "speaker": "Anna",
+        "keyTokens": [
+          {
+            "lemma": "andare",
+            "surface": "Sono andata",
+            "grammarNote": "Slaganje participa u ženskom rodu.",
+            "partOfSpeech": "glagol (1. l. jd. passato prossimo)",
+            "contextualMeaning": "otišla sam"
+          }
+        ]
+      },
+      {
+        "note": "Muški rod subjekta.",
+        "english": "Ja sam pak otputovao u Rim prošli tjedan.",
+        "italian": "Io invece sono partito per Roma la settimana scorsa.",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "partire",
+            "surface": "sono partito",
+            "grammarNote": "Nastavak -o za muški rod jednine.",
+            "partOfSpeech": "glagol (1. l. jd. passato prossimo)",
+            "contextualMeaning": "otputovao sam"
+          }
+        ]
+      },
+      {
+        "note": "Množina u pitanju.",
+        "english": "A kada ste se vratili ti i Luka?",
+        "italian": "E quando siete tornati tu e Luca?",
+        "speaker": "Anna",
+        "keyTokens": [
+          {
+            "lemma": "tornare",
+            "surface": "siete tornati",
+            "grammarNote": "Mješovito društvo koristi muški rod množine -i.",
+            "partOfSpeech": "glagol (2. l. mn. passato prossimo)",
+            "contextualMeaning": "ste se vratili"
+          }
+        ]
+      },
+      {
+        "note": "Završetak razgovora o povratku.",
+        "english": "Vratili smo se u nedjelju popodne jeftinim letom.",
+        "italian": "Siamo tornati domenica pomeriggio con un volo low cost.",
+        "speaker": "Marco",
+        "keyTokens": [
+          {
+            "lemma": "tornare",
+            "surface": "Siamo tornati",
+            "grammarNote": "Pomoćni glagol essere u 1. licu množine.",
+            "partOfSpeech": "glagol (1. l. mn. passato prossimo)",
+            "contextualMeaning": "vratili smo se"
+          }
+        ]
+      }
+    ],
+    "setting": "Marko i Ana razgovaraju na željezničkom kolodvoru o svojim nedavnim putovanjima.",
+    "register": "informal"
+  },
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "tense": "passato prossimo",
+      "person": "io (ženski rod)",
+      "infinitive": "partire",
+      "distractors": [
+        "ho partito",
+        "sono partito",
+        "ho partita"
+      ],
+      "whyExplanation": "Partire ide uz essere, a govornica je ženskog roda.",
+      "conjugatedAnswer": "sono partita",
+      "englishTranslation": "Ja sam otputovala u Francusku jučer ujutro.",
+      "explanationEnglish": "Za ženski rod u 1. licu jednine koristimo sono partita.",
+      "contextSentenceWithBlank": "Io ___ per la Francia ieri mattina."
+    },
+    {
+      "id": "verb-2",
+      "tense": "passato prossimo",
+      "person": "lei",
+      "infinitive": "andare",
+      "distractors": [
+        "ha andato",
+        "è andato",
+        "ha andata"
+      ],
+      "whyExplanation": "Glagol andare u passato prossimo glasi è andata za ženski rod.",
+      "conjugatedAnswer": "è andata",
+      "englishTranslation": "Ana je išla u Firencu vlakom.",
+      "explanationEnglish": "Za treće lice jednine ženskog roda koristimo è andata.",
+      "contextSentenceWithBlank": "Anna ___ a Firenze in treno."
+    },
+    {
+      "id": "verb-3",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "infinitive": "rimanere",
+      "distractors": [
+        "abbiamo rimasto",
+        "siamo rimaste",
+        "rimaniamo"
+      ],
+      "whyExplanation": "Pomoćni glagol je essere, a particip glasi rimasti za mušku/mješovitu množinu.",
+      "conjugatedAnswer": "siamo rimasti",
+      "englishTranslation": "Mi smo ostali kod kuće cijeli vikend.",
+      "explanationEnglish": "Rimanere koristi essere u passato prossimo, a za mješovito društvo koristimo siamo rimasti.",
+      "contextSentenceWithBlank": "Noi ___ a casa tutto il fine settimana."
+    },
+    {
+      "id": "verb-4",
+      "tense": "passato prossimo",
+      "person": "voi",
+      "infinitive": "arrivare",
+      "distractors": [
+        "avete arrivati",
+        "siete arrivate",
+        "è arrivato"
+      ],
+      "whyExplanation": "Arrivare ima pomoćni glagol essere, a u množini se particip usklađuje sa subjektom.",
+      "conjugatedAnswer": "siete arrivati",
+      "englishTranslation": "U koliko ste sati vi stigli na kolodvor?",
+      "explanationEnglish": "Za drugo lice množine koristimo siete arrivati.",
+      "contextSentenceWithBlank": "A che ora ___ voi in stazione?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "lemma": "partire",
+      "english": "otputovati, krenuti",
+      "italian": "partire",
+      "usageNote": "Koristi se s pomoćnim glagolom essere.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "U koliko sati krećeš sutra?",
+      "exampleItalian": "A che ora parti domani?"
+    },
+    {
+      "lemma": "arrivare",
+      "english": "stići, doći",
+      "italian": "arrivare",
+      "usageNote": "Označava dolazak na odredište.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Vlak je stigao na vrijeme.",
+      "exampleItalian": "Il treno è arrivato in orario."
+    },
+    {
+      "lemma": "andare",
+      "english": "ići",
+      "italian": "andare",
+      "usageNote": "Nepravilan glagol kretanja.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Idem na aerodrom taksijem.",
+      "exampleItalian": "Vado in aeroporto in taxi."
+    },
+    {
+      "lemma": "tornare",
+      "english": "vratiti se",
+      "italian": "tornare",
+      "usageNote": "Sinonim za ritornare.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Kada se vraćaš iz Rima?",
+      "exampleItalian": "Quando torni da Roma?"
+    },
+    {
+      "lemma": "rimanere",
+      "english": "ostati",
+      "italian": "rimanere",
+      "usageNote": "Također gradi passato prossimo s essere.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Ostali smo u hotelu cijeli dan.",
+      "exampleItalian": "Siamo rimasti in hotel tutto il giorno."
+    },
+    {
+      "lemma": "stare",
+      "english": "boraviti, biti",
+      "italian": "stare",
+      "usageNote": "Koristi se za privremena stanja i boravak.",
+      "partOfSpeech": "glagol",
+      "exampleEnglish": "Bio sam u Veneciji preko vikenda.",
+      "exampleItalian": "Sono stato a Venezia per un weekend."
+    },
+    {
+      "lemma": "il binario",
+      "english": "peron, kolosijek",
+      "italian": "il binario",
+      "usageNote": "Ključno na željezničkom kolodvoru.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Vlak kreće s perona tri.",
+      "exampleItalian": "Il treno parte dal binario tre."
+    },
+    {
+      "lemma": "la stazione",
+      "english": "kolodvor, stanica",
+      "italian": "la stazione",
+      "usageNote": "Željeznička ili autobusna stanica.",
+      "partOfSpeech": "imenica ž. r.",
+      "exampleEnglish": "Vidimo se ispred kolodvora.",
+      "exampleItalian": "Ci vediamo davanti alla stazione."
+    },
+    {
+      "lemma": "il biglietto",
+      "english": "karta, ulaznica",
+      "italian": "il biglietto",
+      "usageNote": "Karta za vlak, avion ili muzej.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Kupio sam kartu preko interneta.",
+      "exampleItalian": "Ho comprato il biglietto online."
+    },
+    {
+      "lemma": "l'aeroporto",
+      "english": "aerodrom, zračna luka",
+      "italian": "l'aeroporto",
+      "usageNote": "Početna točka za letove.",
+      "partOfSpeech": "imenica m. r.",
+      "exampleEnglish": "Idemo na aerodrom autobusom.",
+      "exampleItalian": "Andiamo all'aeroporto in autobus."
+    }
+  ],
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "answer": "è arrivata",
+      "grammarTag": "passato_prossimo_essere",
+      "distractors": [
+        "ha arrivato",
+        "è arrivato",
+        "ha arrivata"
+      ],
+      "whyExplanation": "Arrivare je glagol kretanja i koristi essere, a ženski rod zahtijeva nastavak -ata.",
+      "sentenceWithBlank": "Ieri Maria ___ a Roma con il treno mattutino.",
+      "englishTranslation": "Jučer je Marija stigla u Rim jutarnjim vlakom.",
+      "explanationEnglish": "Glagol arrivare traži essere, a subjekt Maria je ženskog roda pa je particip -ata."
+    },
+    {
+      "id": "cloze-2",
+      "answer": "siamo andati",
+      "grammarTag": "verbs_of_motion",
+      "distractors": [
+        "abbiamo andati",
+        "siamo andate",
+        "siamo stato"
+      ],
+      "whyExplanation": "Glagol andare u prvoj osobi množine ima oblik siamo andati.",
+      "sentenceWithBlank": "Noi ___ in vacanza in montagna la settimana scorsa.",
+      "englishTranslation": "Mi smo išli na odmor u planine prošli tjedan.",
+      "explanationEnglish": "Za noi koristimo siamo andati (ili andate za čisto ženski rod)."
+    },
+    {
+      "id": "cloze-3",
+      "answer": "sei stata",
+      "grammarTag": "passato_prossimo_essere",
+      "distractors": [
+        "hai stato",
+        "sei stato",
+        "hai stata"
+      ],
+      "whyExplanation": "Stare u passato prossimo tvori se s essere, a sugovornica je u ženskom rodu.",
+      "sentenceWithBlank": "Dove ___ tu ieri sera? Non ti ho vista a casa.",
+      "englishTranslation": "Gdje si bila sinoć? Nisam te vidio kod kuće.",
+      "explanationEnglish": "Glagol stare koristi essere, a za žensku osobu oblik je sei stata."
+    },
+    {
+      "id": "cloze-4",
+      "answer": "sono tornati",
+      "grammarTag": "participle_agreement",
+      "distractors": [
+        "hanno tornati",
+        "sono tornate",
+        "è tornato"
+      ],
+      "whyExplanation": "Subjekt u muškoj množini zahtijeva pomoćni glagol essere i particip s nastavkom -i.",
+      "sentenceWithBlank": "I miei amici ___ molto tardi ieri notte.",
+      "englishTranslation": "Moji prijatelji su se vratili vrlo kasno sinoć.",
+      "explanationEnglish": "Moji prijatelji (muška množina) traže oblik sono tornati."
+    }
+  ],
+  "grammarNote": {
+    "examples": [
+      {
+        "english": "Marko je otputovao u Firencu jutros.",
+        "italian": "Marco è partito per Firenze stamattina.",
+        "highlight": "è partito"
+      },
+      {
+        "english": "Ana je stigla na kolodvor s zakašnjenjem.",
+        "italian": "Anna è arrivata in stazione in ritardo.",
+        "highlight": "è arrivata"
+      },
+      {
+        "english": "Mi smo se jučer vratili s odmora.",
+        "italian": "Noi siamo tornati dalle vacanze ieri.",
+        "highlight": "siamo tornati"
+      }
+    ],
+    "headline": "Passato prossimo s pomoćnim glagolom essere",
+    "quickHook": "U čemu je fora? Kod glagola kretanja kao što su andare ili partire, zaboravi na avere. Pomoćni glagol je uvijek essere, a particip se ponaša kao pridjev i mijenja nastavak ovisno o tko putuje!",
+    "commonTraps": [
+      "Korištenje glagola avere umjesto essere uz glagole kretanja (npr. *ho andato* umjesto sono andato).",
+      "Zaboravljanje promjene nastavka participa u ženskom rodu ili množini (*lei è partito* umjesto è partita)."
+    ],
+    "conciseRule": "Talijanski passato prossimo za glagole kretanja, dolaska, odlaska i promjene stanja koristi pomoćni glagol essere umjesto avere. Budući da koristimo essere, particip se mora slagati u rodu i broju s objektom ili subjektom rečenice (-o za muški rod jednine, -a za ženski rod jednine, -i za muški rod množine, -e za ženski rod množine).",
+    "patternTable": [
+      {
+        "cue": "io (muški rod)",
+        "form": "sono partito",
+        "example": "Sono partito ieri."
+      },
+      {
+        "cue": "io (ženski rod)",
+        "form": "sono partita",
+        "example": "Sono partita ieri."
+      },
+      {
+        "cue": "tu (ženski rod)",
+        "form": "sei arrivata",
+        "example": "Sei arrivata tardi."
+      },
+      {
+        "cue": "lui / Lei",
+        "form": "è andato / è andata",
+        "example": "Lei è andata a Roma."
+      },
+      {
+        "cue": "noi (množina)",
+        "form": "siamo tornati / tornate",
+        "example": "Siamo tornati a casa."
+      }
+    ],
+    "patternFormula": "Subjekt + essere (presente) + particip prošli (slaganje: -o / -a / -i / -e)",
+    "commonTrapCards": [
+      {
+        "right": "Io sono andato a Milano.",
+        "wrong": "Io ho andato a Milano.",
+        "explanation": "Glagoli kretanja poput andare uvijek traže pomoćni glagol essere."
+      },
+      {
+        "right": "Maria è partita ieri.",
+        "wrong": "Maria è partito ieri.",
+        "explanation": "Kad je subjekt u ženskom rodu, particip na essere mora završavati na -a."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Pomoćni glagol u prošlom vremenu",
+        "takeaway": "Pazi na izbor pomoćnog glagolaessere i obavezno prilagodi kraj participa osobi koja govori!",
+        "italianLogic": "Talijanski uvijek zahtijeva pomoćni glagol essere za glagole kretanja uz obaveznu promjenu participa.",
+        "croatianLogic": "Hrvatski koristi radni pridjev s perfektom pomoćnog glagola biti samo u množini ili rodu (bio sam / bila sam)."
+      }
+    ]
+  },
+  "matchingPairs": [
+    {
+      "italian": "partire",
+      "croatian": "otputovati"
+    },
+    {
+      "italian": "arrivare",
+      "croatian": "stići"
+    },
+    {
+      "italian": "tornare",
+      "croatian": "vratiti se"
+    },
+    {
+      "italian": "il binario",
+      "croatian": "peron"
+    },
+    {
+      "italian": "la stazione",
+      "croatian": "kolodvor"
+    },
+    {
+      "italian": "il biglietto",
+      "croatian": "karta"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci da si jučer otišao u Milano.",
+      "targetItalian": "Ieri sono andato a Milano.",
+      "whyExplanation": "Koristi se passato prossimo s glagolom essere i participom andato.",
+      "acceptableVariants": [
+        "Sono andato a Milano ieri."
+      ]
+    },
+    {
+      "cueCroatian": "Reci da je tvoja prijateljica stigla rano ujutro.",
+      "targetItalian": "La mia amica è arrivata la mattina presto.",
+      "whyExplanation": "Obavezno prilagodi particip u ženskom rodu (-ata).",
+      "acceptableVariants": [
+        "È arrivata la mia amica presto la mattina."
+      ]
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Jučer sam otputovao u Rim.",
+      "targetItalian": "Ieri sono partito per Roma.",
+      "keyGrammarPoint": "Passato prossimo s glagolom essere i muškim rodom participa (-ito).",
+      "acceptableVariants": [
+        "Sono partito per Roma ieri."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Ana je stigla kasno navečer.",
+      "targetItalian": "Anna è arrivata tardi la sera.",
+      "keyGrammarPoint": "Treće lice jednine ženskog roda s arrivata.",
+      "acceptableVariants": [
+        "Anna è arrivata a sera tardi."
+      ],
+      "spokenPauseSeconds": 6
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Gdje ste bili prošli tjedan?",
+      "targetItalian": "Dove siete stati la settimana scorsa?",
+      "keyGrammarPoint": "Upotreba glagola essere u množini.",
+      "acceptableVariants": [
+        "Dove siete stati la scorsa settimana?"
+      ],
+      "spokenPauseSeconds": 7
+    }
+  ]
+}

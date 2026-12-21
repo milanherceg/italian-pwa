@@ -1,0 +1,632 @@
+{
+  "meta": {
+    "lessonId": "B1.08.L2",
+    "moduleId": "B1.08",
+    "cefrLevel": "B1",
+    "orderIndex": 2,
+    "title": "Rječnik: Filmska umjetnost, kritike i kulturni događaji",
+    "objective": "Usvajanje naprednog vokabulara vezanog uz filmove, kulturne recenzije, književnost i medije s posebnim naglaskom na kolokacije i izražavanje mišljenja.",
+    "estimatedMinutes": 16,
+    "grammarTags": [
+      "relative_pronouns",
+      "che_vs_cui",
+      "il_quale_chi"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kolokacije i leksičke veze u kulturnom diskursu",
+    "conciseRule": "U talijanskom jeziku, kada govorimo o umjetnosti i filmovima, ključno je koristiti prirodne kolokacije umjesto doslovnih prijevoda. Glagoli poput 'girare' (snimiti film) ili 'recensire' (recenzirati) traže točne imenice i prijedloge, osobito kada se kombiniraju s odnosnim zamjenicama 'che' i 'cui'.",
+    "quickHook": "U čemu je fora? Talijanski i hrvatski ne dijele iste glagole uz pojmove poput 'film' ili 'izložba'. Nemoj reći da 'radiš film', nego da ga 'snimaš' (girare un film)!",
+    "patternFormula": "Glagol (npr. dirigere, girare, recensire) + Odgovarajuća imenica (regia, pellicola, recensione) + Odnosna zamjenica (che / cui)",
+    "patternTable": [
+      {
+        "cue": "Snimiti film",
+        "form": "girare un film",
+        "example": "Il regista ha girato un film straordinario."
+      },
+      {
+        "cue": "Održati izložbu",
+        "form": "allestire una mostra",
+        "example": "La galleria allestirà una mostra d'arte contemporanea."
+      },
+      {
+        "cue": "Napisati recenziju",
+        "form": "scrivere una recensione",
+        "example": "Ho letto una recensione molto critica su quel romanzo."
+      },
+      {
+        "cue": "Glavna uloga",
+        "form": "il ruolo principale",
+        "example": "L'attore interpreta il ruolo principale con grande talento."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje radnje i snimanja",
+        "croatianLogic": "U hrvatskom koristimo izraze poput 'snimiti film' ili 'raditi na filmu'.",
+        "italianLogic": "Talijanski koristi specifične termine kao što su 'girare un film' za snimanje i 'ambientare' za smještanje radnje.",
+        "takeaway": "Zapamti da se filmovi 'snimaju' (girare), a radnja 'smješta' (ambientare)."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola 'fare' umjesto preciznih glagola poput 'girare' ili 'interpretare'.",
+      "Miješanje prijedložnih odnosa s 'cui' (npr. ispuštanje potrebnog prijedloga)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho fatto un film l'anno scorso.",
+        "right": "Ho girato un film l'anno scorso.",
+        "explanation": "Za snimanje filmova u talijanskom se koristi isključivo glagol girare, dok je fare preopćenito."
+      },
+      {
+        "wrong": "Il libro che parlo è noioso.",
+        "right": "Il libro di cui parlo è noioso.",
+        "explanation": "Glagol parlare tražiti prijedlog di, stoga se mora koristiti odnosna zamjenica di cui."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Il film che abbiamo visto ieri sera ha vinto un premio importante.",
+        "english": "Film koji smo gledali sinoć osvojio je važnu nagradu.",
+        "highlight": "che abbiamo visto"
+      },
+      {
+        "italian": "L'autore di cui parliamo spesso sarà ospite alla fiera del libro.",
+        "english": "Autor o kojem često govorimo bit će gost na sajmu knjiga.",
+        "highlight": "di cui parliamo"
+      },
+      {
+        "italian": "La galleria in cui si tiene la mostra è molto frequentata.",
+        "english": "Galerija u kojoj se održava izložba vrlo je posjećena.",
+        "highlight": "in cui si tiene"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "girare",
+      "italian": "girare un film",
+      "english": "snimiti film",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se isključivo u kontekstu filmske produkcije i snimanja.",
+      "exampleItalian": "Il famoso regista girerà un nuovo film a Roma.",
+      "exampleEnglish": "Poznati redatelj snimit će novi film u Rimu."
+    },
+    {
+      "lemma": "recensione",
+      "italian": "la recensione",
+      "english": "recenzija, kritika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava stručni ili novinarski osvrt na knjigu, film ili predstavu.",
+      "exampleItalian": "La recensione del critico cinematografico è stata molto positiva.",
+      "exampleEnglish": "Recenzija filmskog kritičara bila je vrlo pozitivna."
+    },
+    {
+      "lemma": "pellicola",
+      "italian": "la pellicola",
+      "english": "filmska vrpca, film",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u književnijem ili filmskom stilu kao sinonim za film.",
+      "exampleItalian": "Questa pellicola ha ottenuto un grandioso successo internazionale.",
+      "exampleEnglish": "Ovaj film postigao je ogroman međunarodni uspjeh."
+    },
+    {
+      "lemma": "trama",
+      "italian": "la trama",
+      "english": "radnja, zaplet",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Odnosi se na sadržaj romana, drame ili filma.",
+      "exampleItalian": "La trama di questo romanzo è complessa ma affascinante.",
+      "exampleEnglish": "Radnja ovog romana je složena, ali očaravajuća."
+    },
+    {
+      "lemma": "ambientare",
+      "italian": "ambientare",
+      "english": "smjestiti radnju",
+      "partOfSpeech": "glagol",
+      "usageNote": "Najčešće se koristi u pasivu ili povratnom obliku (ambientarsi).",
+      "exampleItalian": "Il regista ha ambientato la storia nella Firenze rinascimentale.",
+      "exampleEnglish": "Redatelj je radnju smjestio u renesansnu Firentinu."
+    },
+    {
+      "lemma": "interprete",
+      "italian": "l'interprete",
+      "english": "glumac, tumač uloge",
+      "partOfSpeech": "imenica m./ž. r.",
+      "usageNote": "Može označavati i prevoditelja, ali u umjetnosti se odnosi na glumca.",
+      "exampleItalian": "Gli interpreti principali hanno convinto il pubblico.",
+      "exampleEnglish": "Glavni glumci uvjerili su publiku."
+    },
+    {
+      "lemma": "spettacolo",
+      "italian": "lo spettacolo",
+      "english": "predstava, spektakl",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za kazališne komade, show programe i scenske izvedbe.",
+      "exampleItalian": "Lo spettacolo teatrale inizierà esattamente alle ore venti.",
+      "exampleEnglish": "Kazališna predstava počet će točno u dvadeset sati."
+    },
+    {
+      "lemma": "mostra",
+      "italian": "la mostra",
+      "english": "izložba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Glavni izraz za umjetničke i muzejske izložbe.",
+      "exampleItalian": "Dobbiamo assolutamente visitare la mostra d'arte moderna.",
+      "exampleEnglish": "Moramo obavezno posjetiti izložbu moderne umjetnosti."
+    },
+    {
+      "lemma": "romanzo",
+      "italian": "il romanzo",
+      "english": "roman",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Standardni naziv za dulje književno djelo proze.",
+      "exampleItalian": "Ho letto d'un fiato l'ultimo romanzo di questo autore.",
+      "exampleEnglish": "U jednom sam dahu pročitao posljednji roman ovog autora."
+    },
+    {
+      "lemma": "critico",
+      "italian": "il critico",
+      "english": "kritičar",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Osoba koja profesionalno ocjenjuje umjetnička djela.",
+      "exampleItalian": "Il parere del critico cinematografico ha influenzato gli incassi.",
+      "exampleEnglish": "Mišljenje filmskog kritičara utjecalo je na zaradu."
+    },
+    {
+      "lemma": "colonna",
+      "italian": "la colonna sonora",
+      "english": "filmska glazba, soundtrack",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Doslovno 'zvučni stupac', označava glazbenu pratnju filma.",
+      "exampleItalian": "La colonna sonora di questo film è stata composta da Ennio Morricone.",
+      "exampleEnglish": "Filmsku glazbu ovog filma komponirao je Ennio Morricone."
+    },
+    {
+      "lemma": "capolavoro",
+      "italian": "il capolavoro",
+      "english": "remek-djelo",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za vrhunska umjetnička ostvarenja.",
+      "exampleItalian": "Molti considerano quest'opera cinematografica un vero capolavoro.",
+      "exampleEnglish": "Mnogi smatraju ovo filmsko ostvarenje pravim remek-djelom."
+    },
+    {
+      "lemma": "autore",
+      "italian": "l'autore",
+      "english": "autor, pisac",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava stvaratelja književnog ili umjetničkog djela.",
+      "exampleItalian": "L'autore ha firmato le copie del suo libro dopo la presentazione.",
+      "exampleEnglish": "Autor je potpisao primjerke svoje knjige nakon predstavljanja."
+    },
+    {
+      "lemma": "premio",
+      "italian": "il premio",
+      "english": "nagrada",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi u kontekstu filmskih festivala i nagrada (npr. Oscar).",
+      "exampleItalian": "Il film ha vinto il primo premio al festival di Venezia.",
+      "exampleEnglish": "Film je osvojio prvu nagradu na venecijanskom festivalu."
+    },
+    {
+      "lemma": "pubblico",
+      "italian": "il pubblico",
+      "english": "publika",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava gledateljstvo na koncertima, filmovima i predstavama.",
+      "exampleItalian": "Il pubblico ha applaudito calorosamente alla fine della proiezione.",
+      "exampleEnglish": "Publika je toplo pljeskala na kraju projekcije."
+    }
+  ],
+  "dialogue": {
+    "setting": "Dva prijatelja, Marco i Elena, razgovaraju u kafiću nakon što su pogledali novi talijanski film i posjetili književnu večer.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Elena, hai letto l'ultima recensione che è stata pubblicata sul giornale culturale?",
+        "english": "Elene, jesi li pročitala posljednju recenziju koja je objavljena u kulturnom listu?",
+        "note": "Upotreba odnosne zamjenice 'che' kao subjekta.",
+        "keyTokens": [
+          {
+            "surface": "recensione",
+            "lemma": "recensione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "recenzija",
+            "grammarNote": "Ženski rod, označava kritički osvrt."
+          },
+          {
+            "surface": "pubblicata",
+            "lemma": "pubblicare",
+            "partOfSpeech": "pridjev / particip",
+            "contextualMeaning": "objavljena",
+            "grammarNote": "Slaže se u rodu i broju s riječju recensione."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Sì, l'ho letta stamattina. Parla di quel film straordinario di cui mi avevi parlato tu.",
+        "english": "Da, pročitala sam je jutros. Govori o onom izvanrednom filmu o kojem si mi ti pričao.",
+        "note": "Upotreba 'di cui' uz glagol parlare.",
+        "keyTokens": [
+          {
+            "surface": "straordinario",
+            "lemma": "straordinario",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "izvanredan",
+            "grammarNote": "Opisni pridjev koji pojačava dojam."
+          },
+          {
+            "surface": "di cui",
+            "lemma": "di cui",
+            "partOfSpeech": "odnosna zamjenica",
+            "contextualMeaning": "o kojem",
+            "grammarNote": "Zahtijeva prijedlog di jer glagol parlare traži di."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto! La pellicola ha una trama complessa in cui ogni dettaglio ha un significato profondo.",
+        "english": "Tako je! Film ima složenu radnju u kojoj svaki detalj ima duboko značenje.",
+        "note": "Upotreba 'in cui' za lociranje unutar djela.",
+        "keyTokens": [
+          {
+            "surface": "pellicola",
+            "lemma": "pellicola",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "film",
+            "grammarNote": "Elegantniji naziv za filmsko ostvarenje."
+          },
+          {
+            "surface": "trama",
+            "lemma": "trama",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "radnja",
+            "grammarNote": "Glavni pojam za filmski ili književni zaplet."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Concordo pienamente. E hai notato la colonna sonora che accompagna le scene più drammatiche?",
+        "english": "Potpuno se slažem. I jesi li primijetio filmsku glazbu koja prati najdramatičnije scene?",
+        "note": "Upotreba izraza 'colonna sonora'.",
+        "keyTokens": [
+          {
+            "surface": "colonna sonora",
+            "lemma": "colonna sonora",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "filmska glazba",
+            "grammarNote": "Fiksna kolokacija za glazbenu podlogu."
+          },
+          {
+            "surface": "drammatiche",
+            "lemma": "drammatico",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "dramatične",
+            "grammarNote": "Množina ženskog roda pridjeva na -ico."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Quella musica è un capolavoro assoluto che rende l'opera indimenticabile per il pubblico.",
+        "english": "Ta glazba je apsolutno remek-djelo koje čine djelo nezaboravnim za publiku.",
+        "note": "Uvođenje pojma 'capolavoro'.",
+        "keyTokens": [
+          {
+            "surface": "capolavoro",
+            "lemma": "capolavoro",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "remek-djelo",
+            "grammarNote": "Složenica od capo (glava) i lavoro (rad)."
+          },
+          {
+            "surface": "pubblico",
+            "lemma": "pubblico",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "publika",
+            "grammarNote": "Označava gledatelje u cjelini."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Domani sera c'è anche la mostra d'arte moderna in galleria, ci andiamo insieme?",
+        "english": "Sutra navečer je i izložba moderne umjetnosti u galeriji, idemo li zajedno?",
+        "note": "Poziv na kulturni događaj.",
+        "keyTokens": [
+          {
+            "surface": "mostra",
+            "lemma": "mostra",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "izložba",
+            "grammarNote": "Standardna riječ za galerijska postavljanja."
+          },
+          {
+            "surface": "galleria",
+            "lemma": "galleria",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "galerija",
+            "grammarNote": "Prostor za izlaganje umjetnina."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Volentieri! Ho letto che l'autore delle opere esposte terrà una conferenza introduttiva.",
+        "english": "Rado! Pročitao sam da će autor izloženih djela održati uvodno predavanje.",
+        "note": "Upotreba glagola tenere u prenesenom značenju.",
+        "keyTokens": [
+          {
+            "surface": "autore",
+            "lemma": "autore",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "autor",
+            "grammarNote": "Stvaratelj umjetničkih djela."
+          },
+          {
+            "surface": "conferenza",
+            "lemma": "conferenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "predavanje",
+            "grammarNote": "Stručni javni govor ili izlaganje."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Perfetto, allora ci incontriamo davanti all'ingresso principale alle otto in punto.",
+        "english": "Savršeno, onda se nalazimo ispred glavnog ulaza u osam sati točno.",
+        "note": "Dogovor o susretu.",
+        "keyTokens": [
+          {
+            "surface": "ingresso",
+            "lemma": "ingresso",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "ulaz",
+            "grammarNote": "Mjesto kroz koje se ulazi u zgradu."
+          },
+          {
+            "surface": "principale",
+            "lemma": "principale",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "glavni",
+            "grammarNote": "Pridjev s jednim oblikom za muški i ženski rod."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Il famoso regista ha deciso di ___ un nuovo film storico a Firenze.",
+      "answer": "girare",
+      "distractors": [
+        "fare",
+        "dire",
+        "venire"
+      ],
+      "englishTranslation": "Poznati redatelj odlučio je snimiti novi povijesni film u Firentini.",
+      "grammarTag": "collocations",
+      "explanationEnglish": "Uz imenicu film u značenju snimanja uvijek koristimo glagol girare.",
+      "whyExplanation": "Glagol girare je standardna kolokacija za snimanje filmova."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "La ___ scritta dal critico cinematografico è stata molto severa.",
+      "answer": "recensione",
+      "distractors": [
+        "pellicola",
+        "trama",
+        "mostra"
+      ],
+      "englishTranslation": "Recenzija koju je napisao filmski kritičar bila je vrlo stroga.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Kritički osvrt u novinama ili časopisu naziva se recensione.",
+      "whyExplanation": "Recensione označava stručnu kritiku ili osvrt na umjetničko djelo."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Questo romanzo ha una ___ così avvincente che non riesco a smettere di leggerlo.",
+      "answer": "trama",
+      "distractors": [
+        "galleria",
+        "colonna",
+        "premio"
+      ],
+      "englishTranslation": "Ovaj roman ima toliko privlačnu radnju da ne mogu prestati čitati ga.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Radnja ili zaplet knjige ili filma naziva se trama.",
+      "whyExplanation": "Trama je ključna riječ za opisivanje unutarnjeg sadržaja i zapleta."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "La galleria d'arte ospita una bellissima ___ di pittura contemporanea.",
+      "answer": "mostra",
+      "distractors": [
+        "recensione",
+        "trama",
+        "pellicola"
+      ],
+      "englishTranslation": "Umjetnička galerija ugošćuje prekrasnu izložbu suvremenog slikarstva.",
+      "grammarTag": "collocations",
+      "explanationEnglish": "Izložba umjetnina u galeriji naziva se mostra.",
+      "whyExplanation": "Mostra je primjeren izraz za likovne i kulturne izložbe."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "La colonna sonora di questo capolavoro è stata composta ___ un famoso musicista.",
+      "answer": "da",
+      "distractors": [
+        "di",
+        "in",
+        "con"
+      ],
+      "englishTranslation": "Filmsku glazbu ovog remek-djela komponirao je poznati glazbenik.",
+      "grammarTag": "passive_agent",
+      "explanationEnglish": "U pasivnim rečenicama vršitelj radnje uvodi se prijedlogom da.",
+      "whyExplanation": "Prijedlog da označava vršitelja radnje u pasivu."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "girare",
+      "tense": "passato prossimo",
+      "person": "lui",
+      "contextSentenceWithBlank": "Il regista ___ un film straordinario l'anno scorso.",
+      "conjugatedAnswer": "ha girato",
+      "distractors": [
+        "è girato",
+        "aveva girato"
+      ],
+      "englishTranslation": "Redatelj je prošle godine snimio izvanredan film.",
+      "explanationEnglish": "Pomoćni glagol za girare u passato prossimo jest avere.",
+      "whyExplanation": "Glagol girare je prijelazan te koristi pomoćni glagol avere."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "ambientare",
+      "tense": "presente indicativo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Nel nostro nuovo libro ___ la storia in una piccola isola.",
+      "conjugatedAnswer": "ambientiamo",
+      "distractors": [
+        "ambientate",
+        "ambientano",
+        "ambiento"
+      ],
+      "englishTranslation": "U našoj novoj knjizi smještamo radnju na mali otok.",
+      "explanationEnglish": "Oblik za prvo lice množine (noi) glagola na -are završava na -iamo.",
+      "whyExplanation": "Nastavak za noi u prezentu redovito glasi -iamo."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "leggere",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ la recensione del nuovo romanzo?",
+      "conjugatedAnswer": "hai letto",
+      "distractors": [
+        "sei letto",
+        "hai legguto",
+        "avevi letto"
+      ],
+      "englishTranslation": "Jesi li ti pročitao recenziju novog romana?",
+      "explanationEnglish": "Nepravilan particip glagola leggere u passato prossimo je letto.",
+      "whyExplanation": "Glagol leggere ima nepravilan particip passato - letto."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "vincere",
+      "tense": "passato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "I film italiani ___ molti premi prestigiosi al festival.",
+      "conjugatedAnswer": "hanno vinto",
+      "distractors": [
+        "sono vinti",
+        "hanno vinciuto",
+        "vincevano"
+      ],
+      "englishTranslation": "Talijanski filmovi osvojili su mnoge prestižne nagrade na festivalu.",
+      "explanationEnglish": "Glagol vincere u passato prossimo koristi pomoćni glagol avere i ima nepravilan particip vinto.",
+      "whyExplanation": "Avere + vinto tvore perfekt za glagol vincere."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Poznati redatelj snimit će novi film u Rimu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Il famoso regista girerà un nuovo film a Roma.",
+      "acceptableVariants": [
+        "Un famoso regista girerà un nuovo film a Roma."
+      ],
+      "keyGrammarPoint": "Upotreba futura i kolokacije girare un film."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Pročitao sam zanimljivu recenziju o kojoj svi govore.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ho letto un'interessante recensione di cui tutti parlano.",
+      "acceptableVariants": [
+        "Ho letto una recensione interessante di cui parlano tutti."
+      ],
+      "keyGrammarPoint": "Upotreba odnosne zamjenice di cui uz glagol parlare."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Radnja ovog romana smještena je u srednjovjekovnoj Italiji.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La trama di questo romanzo è ambientata nell'Italia medievale.",
+      "acceptableVariants": [
+        "La trama di questo libro si ambienta nell'Italia medievale."
+      ],
+      "keyGrammarPoint": "Pasivni oblik s ambientata i izraz trama."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Glazba u ovom filmu pravo je remek-djelo.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "La colonna sonora di questo film è un vero capolavoro.",
+      "acceptableVariants": [
+        "La musica di questo film è un vero capolavoro."
+      ],
+      "keyGrammarPoint": "Usvajanje izraza colonna sonora i capolavoro."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "girare un film",
+      "croatian": "snimiti film"
+    },
+    {
+      "italian": "la recensione",
+      "croatian": "recenzija"
+    },
+    {
+      "italian": "la trama",
+      "croatian": "radnja"
+    },
+    {
+      "italian": "il capolavoro",
+      "croatian": "remek-djelo"
+    },
+    {
+      "italian": "la colonna sonora",
+      "croatian": "filmska glazba"
+    },
+    {
+      "italian": "la mostra",
+      "croatian": "izložba"
+    },
+    {
+      "italian": "il pubblico",
+      "croatian": "publika"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opiši ukratko film koji ti se jako svidio prošle godine.",
+      "targetItalian": "L'anno scorso ho visto un film straordinario la cui trama mi ha colpito molto.",
+      "acceptableVariants": [
+        "Ho visto un film bellissimo l'anno scorso che mi è piaciuto moltissimo."
+      ],
+      "whyExplanation": "Korištenje izraza za iskazivanje osobnog dojma o filmu."
+    },
+    {
+      "cueCroatian": "Reci da voliš posjećivati umjetničke izložbe vikendom.",
+      "targetItalian": "Nel fine settimana mi piace molto visitare le mostre d'arte moderna.",
+      "acceptableVariants": [
+        "Vado spesso a visitare le mostre d'arte durante il weekend."
+      ],
+      "whyExplanation": "Izražavanje slobodnih aktivnosti i kulturnih interesa."
+    }
+  ]
+}

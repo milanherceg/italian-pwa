@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "lessonId": "A2.03.L1",
+    "moduleId": "A2.03",
+    "cefrLevel": "A2",
+    "orderIndex": 1,
+    "title": "Gramatika: Imperfetto za opisivanje prošlosti i navika",
+    "objective": "Naučiti tvorbu i uporabu talijanskog imperfetta za opisivanje prošlih stanja, pozadinskih radnji i uobičajenih navika iz djetinjstva.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "imperfetto",
+      "habitual_past",
+      "past_descriptions"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Kako graditi i koristiti imperfetto",
+    "conciseRule": "Talijanski imperfetto koristi se za opisivanje trajnih ili uobičajenih radnji u prošlosti te pozadinskih stanja (vrijeme, osjećaji, godine). Gradi se tako da se na osnovu glagola (odbacivanjem nastavka -are, -ere, -ire) dodaju prepoznatljivi nastavci. Za razliku od passato prossima koji označava jednokratne završene događaje, imperfetto oslikava širu sliku prošlosti.",
+    "quickHook": "U čemu je fora? Dok passé prossimo odgovara na pitanje 'što se dogodilo?', imperfetto odgovara na pitanje 'kakva je bila atmosfera i što se radilo stalno ili u pozadini?'.",
+    "patternFormula": "Osnnova glagola + nastavci (-avo, -evo, -ivo)",
+    "patternTable": [
+      {
+        "cue": "io (-are)",
+        "form": "-avo",
+        "example": "parlavo"
+      },
+      {
+        "cue": "tu (-ere)",
+        "form": "-evi",
+        "example": "vedevi"
+      },
+      {
+        "cue": "lui/lei (-ire)",
+        "form": "-iva",
+        "example": "partiva"
+      },
+      {
+        "cue": "noi",
+        "form": "-avamo / -evamo / -ivamo",
+        "example": "abitavamo"
+      },
+      {
+        "cue": "voi",
+        "form": "-avate / -evate / -ivate",
+        "example": "scrivevate"
+      },
+      {
+        "cue": "loro",
+        "form": "-avano / -evano / -ivano",
+        "example": "dormivano"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje prošlih navika i stanja",
+        "croatianLogic": "Hrvatski jezik koristi nesvršene glagole (npr. 'igrao sam se', 'živio sam') ili priloge poput 'često' i 'nekad'.",
+        "italianLogic": "Talijanski koristi isključivo oblik imperfetta za ponavljane radnje i stanja u prošlosti.",
+        "takeaway": "Svaki put kad u hrvatskom opisujete nešto što se radilo redovito, koristite talijanski imperfetto."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje passato prossima i imperfetta kod opisivanja okoline.",
+      "Nepravilni oblici poput essere (ero) ili fare (facevo)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ieri sono piovuto tutto il giorno.",
+        "right": "Ieri pioveva tutto il giorno.",
+        "explanation": "Vremenske prilike u prošlosti uvijek se opisuju imperfettom, a ne passato prossimom."
+      },
+      {
+        "wrong": "Da bambino io ero un bicchiere.",
+        "right": "Da bambino io bevevo molto latte.",
+        "explanation": "Pazite na značenje riječi i ispravnu upotrebu nepravilnog glagola bere."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Da piccolo abitavo in un piccolo paese.",
+        "english": "Kao mali živio sam u malom selu.",
+        "highlight": "abitavo"
+      },
+      {
+        "italian": "Quando avevo dieci anni, giocavo sempre a calcio.",
+        "english": "Kad sam imao deset godina, stalno sam igrao nogomet.",
+        "highlight": "avevo"
+      },
+      {
+        "italian": "Mentre mia madre cucinava, io facevo i compiti.",
+        "english": "Dok je moja majka kuhala, ja sam pisao zadaću.",
+        "highlight": "cucinava"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "abitare",
+      "italian": "abitare",
+      "english": "stanovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilni glagol na -are, u imperfettu glasi abitavo.",
+      "exampleItalian": "Da piccolo abitavo a Roma.",
+      "exampleEnglish": "Kao mali stanovao sam u Rimu."
+    },
+    {
+      "lemma": "giocare",
+      "italian": "giocare",
+      "english": "igrati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Glagol na -care zadržava slovo h u oblicima gdje je potrebno (giocavamo).",
+      "exampleItalian": "Giocavamo sempre nel parco.",
+      "exampleEnglish": "Uvijek smo se igrali u parku."
+    },
+    {
+      "lemma": "scuola elementare",
+      "italian": "la scuola elementare",
+      "english": "osnovna škola",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u množini (le scuole elementari).",
+      "exampleItalian": "Ricordo bene la mia scuola elementare.",
+      "exampleEnglish": "Dobro se sjećam svoje osnovne škole."
+    },
+    {
+      "lemma": "dizionario",
+      "italian": "il ricordo",
+      "english": "uspomena",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Množina je i ricordi.",
+      "exampleItalian": "Ho tanti bei ricordi d'infanzia.",
+      "exampleEnglish": "Imam puno lijepih uspomena iz djetinjstva."
+    },
+    {
+      "lemma": "infanzia",
+      "italian": "l'infanzia",
+      "english": "djetinjstvo",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se s prijedlogom da (da bambino / da piccola).",
+      "exampleItalian": "La mia infanzia è stata felice.",
+      "exampleEnglish": "Moje djetinjstvo je bilo sretno."
+    },
+    {
+      "lemma": "spesso",
+      "italian": "spesso",
+      "english": "često",
+      "partOfSpeech": "prilog",
+      "usageNote": "Prilog za učestalost koji se odlično slaže s imperfettom.",
+      "exampleItalian": "Spesso andavamo al mare con i nonni.",
+      "exampleEnglish": "Često smo išli na more s djedom i bakom."
+    },
+    {
+      "lemma": "neve",
+      "italian": "la neve",
+      "english": "snijeg",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Kada opisujemo zimu, često koristimo glagol nevicare u imperfettu (nevischiava / nevica).",
+      "exampleItalian": "D'inverno cadeva sempre molta neve.",
+      "exampleEnglish": "Zimi je uvijek padalo puno snijega."
+    },
+    {
+      "lemma": "nonno",
+      "italian": "i nonni",
+      "english": "djed i baka",
+      "partOfSpeech": "imenica m. r. mn.",
+      "usageNote": "Uobičajena množina za baka i djed zajedno.",
+      "exampleItalian": "I miei nonni vivevano in campagna.",
+      "exampleEnglish": "Moji djed i baka živjeli su na selu."
+    },
+    {
+      "lemma": "dire",
+      "italian": "dire",
+      "english": "reći",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol, u imperfettu glasi dicevo, dicevi, diceva...",
+      "exampleItalian": "Cosa diceva il professore?",
+      "exampleEnglish": "Što je profesor govorio?"
+    },
+    {
+      "lemma": "fare",
+      "italian": "fare",
+      "english": "raditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan imperfetto: facevo, facevi, faceva...",
+      "exampleItalian": "Cosa facevi da ragazzo?",
+      "exampleEnglish": "Što si radio kao mladić?"
+    }
+  ],
+  "dialogue": {
+    "setting": "Dva prijatelja razgovaraju uz kavu o svojim uspomenama iz djetinjstva i starim navikama.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Te lo ricordi il nostro vecchio quartiere?",
+        "english": "Sjećaš li se našeg starog kvarta?",
+        "note": "Upotreba povratnog glagola ricordarsi.",
+        "keyTokens": [
+          {
+            "surface": "ricordi",
+            "lemma": "ricordare",
+            "partOfSpeech": "glagol (2. l. jd. prezenta)",
+            "contextualMeaning": "sjećaš se",
+            "grammarNote": "Prezent glagola ricordarsi s povratnom zamjenicom."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Certamente! Da piccolo abitavo proprio lì vicino.",
+        "english": "Naravno! Kao mali stanovao sam upravo tu blizu.",
+        "note": "Uvod u opisivanje prošlog stanja pomoću imperfetta.",
+        "keyTokens": [
+          {
+            "surface": "abitavo",
+            "lemma": "abitare",
+            "partOfSpeech": "glagol (1. l. jd. imperfetta)",
+            "contextualMeaning": "stanovao sam",
+            "grammarNote": "Pravilni nastavak -avo za prvo lice jednine."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "È vero. Ogni pomeriggio giocavamo a calcio in cortile.",
+        "english": "Istina je. Svako poslijepodne igrali smo nogomet u dvorištu.",
+        "note": "Izražavanje ponavljane radnje u prošlosti.",
+        "keyTokens": [
+          {
+            "surface": "giocavamo",
+            "lemma": "giocare",
+            "partOfSpeech": "glagol (1. l. mn. imperfetta)",
+            "contextualMeaning": "igrali smo",
+            "grammarNote": "Oblik za prvo lice množine imperfetta."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "E d'estate faceva sempre molto caldo.",
+        "english": "A ljeti je uvijek bilo jako vruće.",
+        "note": "Opisivanje vremenskih prilika u imperfettu.",
+        "keyTokens": [
+          {
+            "surface": "faceva",
+            "lemma": "fare",
+            "partOfSpeech": "glagol (3. l. jd. imperfetta)",
+            "contextualMeaning": "bilo je (vruće)",
+            "grammarNote": "Nepravilan oblik imperfetta od glagola fare."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, mangiavamo sempre il gelato al cioccolato.",
+        "english": "Da, uvijek smo jeli čokoladni sladoled.",
+        "note": "Navika iz djetinjstva.",
+        "keyTokens": [
+          {
+            "surface": "mangiavamo",
+            "lemma": "mangiare",
+            "partOfSpeech": "glagol (1. l. mn. imperfetta)",
+            "contextualMeaning": "jeli smo",
+            "grammarNote": "Glagoli na -ciare gube slovo i ispred nastavka -avamo."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Che bei ricordi! Tu avevi un cane, vero?",
+        "english": "Kakve lijepe uspomene! Ti si imao psa, zar ne?",
+        "note": "Upitni oblik s potvrdom.",
+        "keyTokens": [
+          {
+            "surface": "avevi",
+            "lemma": "avere",
+            "partOfSpeech": "glagol (2. l. jd. imperfetta)",
+            "contextualMeaning": "imao si",
+            "grammarNote": "Imperfetto glagola avere za drugo lice jednine."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, si chiamava Rex e mi voleva molto bene.",
+        "english": "Da, zvao se Rex i jako me volio.",
+        "note": "Opisivanje prošlih stanja i odnosa.",
+        "keyTokens": [
+          {
+            "surface": "chiamava",
+            "lemma": "chiamarsi",
+            "partOfSpeech": "glagol (3. l. jd. imperfetta)",
+            "contextualMeaning": "zvao se",
+            "grammarNote": "Povratni glagol u imperfettu."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "I nostri tempi erano proprio spensierati.",
+        "english": "Naša vremena su bila baš bezbrižna.",
+        "note": "Završni nostalgični komentar.",
+        "keyTokens": [
+          {
+            "surface": "erano",
+            "lemma": "essere",
+            "partOfSpeech": "glagol (3. l. mn. imperfetta)",
+            "contextualMeaning": "bila su",
+            "grammarNote": "Nepravilni oblik imperfetta od glagola essere."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Da bambino io ___ a Milano con i miei genitori.",
+      "answer": "abitavo",
+      "distractors": [
+        "abito",
+        "abiterò",
+        "ho abitato"
+      ],
+      "englishTranslation": "Kao dijete živio sam u Milanu s roditeljima.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Za izražavanje prošle navike i stanja u prvom licu jednine koristimo nastavak -avo.",
+      "whyExplanation": "Subjekt je 'io' (ja), a glagol je 'abitare' čija je osnova 'abit-', pa s nastavkom -avo daje 'abitavo'."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Quando noi eravamo piccoli, ___ sempre la bicicletta.",
+      "answer": "usavamo",
+      "distractors": [
+        "usiamo",
+        "useremo",
+        "usavate"
+      ],
+      "englishTranslation": "Kad smo mi bili mali, uvijek smo koristili bicikl.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Za prvo lice množine (noi) kod glagola na -are nastavak je -avamo.",
+      "whyExplanation": "Uz subjekt 'noi' i glagol 'usare', ispravan oblik imperfetta glasi 'usavamo'."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "D'inverno fa molto freddo, ma l'anno scorso ___ sempre.",
+      "answer": "nevica",
+      "distractors": [
+        "nevicava",
+        "pioveva",
+        "faceva"
+      ],
+      "englishTranslation": "Zimi je jako hladno, ali prošle godine je uvijek sniježilo.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Za opisivanje vremenskih prilika koje su se ponavljale koristimo imperfetto.",
+      "whyExplanation": "Glagol 'nevicare' u trećem licu jednine imperfetta ima oblik 'nevicava'."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Tu ___ molte domande durante la lezione di storia.",
+      "answer": "facevi",
+      "distractors": [
+        "fai",
+        "faceva",
+        "facevamo"
+      ],
+      "englishTranslation": "Ti si postavljao puno pitanja tijekom sata povijesti.",
+      "grammarTag": "imperfetto",
+      "explanationEnglish": "Glagol fare ima nepravilan oblik u imperfettu za drugo lice jednine 'facevi'.",
+      "whyExplanation": "Uz zamjenicu 'tu' nepravilni glagol 'fare' glasi 'facevi'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "imperfetto",
+      "person": "io",
+      "contextSentenceWithBlank": "Da ragazzo io ___ molto timido.",
+      "conjugatedAnswer": "ero",
+      "distractors": [
+        "sono",
+        "fui",
+        "sarò"
+      ],
+      "englishTranslation": "Kao mladić bio sam jako sramežljiv.",
+      "explanationEnglish": "Nepravilni glagol essere u prvom licu jednine imperfetta glasi ero.",
+      "whyExplanation": "Za izražavanje prošlog stanja s 'io' glagol essere prelazi u 'ero'."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "imperfetto",
+      "person": "loro",
+      "contextSentenceWithBlank": "I miei nonni ___ una bellissima casa al mare.",
+      "conjugatedAnswer": "avevano",
+      "distractors": [
+        "hanno",
+        "ebbero",
+        "avranno"
+      ],
+      "englishTranslation": "Moji djed i baka imali su prekrasnu kuću na moru.",
+      "explanationEnglish": "Glagol avere u trećem licu množine imperfetta glasi avevano.",
+      "whyExplanation": "Subjekt su 'i nonni' (oni), stoga koristimo oblik 'avevano'."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "parlare",
+      "tense": "imperfetto",
+      "person": "tu",
+      "contextSentenceWithBlank": "Con chi ___ al telefono ieri sera?",
+      "conjugatedAnswer": "parlavi",
+      "distractors": [
+        "parli",
+        "parlerai",
+        "parlavamo"
+      ],
+      "englishTranslation": "S kim si razgovarao na telefonu sinoć?",
+      "explanationEnglish": "Za drugo lice jednine glagola na -are u imperfettu dodajemo nastavak -evi.",
+      "whyExplanation": "Uz zamjenicu 'tu' i glagol 'parlare' nastavak je '-evi', što daje 'parlavi'."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "leggere",
+      "tense": "imperfetto",
+      "person": "lei",
+      "contextSentenceWithBlank": "Da studentessa, Maria ___ molti romanzi.",
+      "conjugatedAnswer": "leggeva",
+      "distractors": [
+        "legge",
+        "leggevo",
+        "leggerà"
+      ],
+      "englishTranslation": "Kao studentica, Maria je čitala mnogo romana.",
+      "explanationEnglish": "Glagoli na -ere u trećem licu jednine dobivaju nastavak -eva.",
+      "whyExplanation": "Za treće lice jednine (Maria/lei) glagol 'leggere' glasi 'leggeva'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Kao mali živio sam u Rimu.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Da piccolo abitavo a Roma.",
+      "acceptableVariants": [
+        "Quando ero piccolo abitavo a Roma."
+      ],
+      "keyGrammarPoint": "Upotreba izraza 'da piccolo' i imperfetta 'abitavo'."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Svako ljeto išli smo na more.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ogni estate andavamo al mare.",
+      "acceptableVariants": [
+        "D'estate andavamo sempre al mare."
+      ],
+      "keyGrammarPoint": "Izražavanje ponavljane radnje s 'andavamo'."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Što si radio jučer navečer?",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Cosa facevi ieri sera?",
+      "acceptableVariants": [
+        "Che cosa facevi ieri sera?"
+      ],
+      "keyGrammarPoint": "Pitanje o pozadinskoj radnji uz nepravilni imperfetto glagola fare."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "abitavo",
+      "croatian": "stanovao sam"
+    },
+    {
+      "italian": "giocavamo",
+      "croatian": "igrali smo se"
+    },
+    {
+      "italian": "faceva",
+      "croatian": "radio je / bilo je"
+    },
+    {
+      "italian": "avevi",
+      "croatian": "imao si"
+    },
+    {
+      "italian": "erano",
+      "croatian": "bili su"
+    },
+    {
+      "italian": "il ricordo",
+      "croatian": "uspomena"
+    },
+    {
+      "italian": "l'infanzia",
+      "croatian": "djetinjstvo"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite gdje ste stanovali i što ste radili kao dijete.",
+      "targetItalian": "Da piccolo abitavo a Zagabria e giocavo sempre fuori.",
+      "acceptableVariants": [
+        "Quando ero piccolo vivevo a Spalato e giocavo a calcio."
+      ],
+      "whyExplanation": "Kombinirajte 'da piccolo' s imperfettom za opisivanje prošlosti."
+    },
+    {
+      "cueCroatian": "Opišite kakvo je vrijeme obično bilo ljeti u vašem djetinjstvu.",
+      "targetItalian": "D'estate faceva sempre molto caldo e c'era sempre il sole.",
+      "acceptableVariants": [
+        "L'estate faceva sempre caldo."
+      ],
+      "whyExplanation": "Vremenske prilike u prošlosti opisuju se imperfettom glagola fare i essere."
+    }
+  ]
+}

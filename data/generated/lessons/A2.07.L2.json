@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "lessonId": "A2.07.L2",
+    "moduleId": "A2.07",
+    "cefrLevel": "A2",
+    "orderIndex": 2,
+    "title": "Rječnik: Uredski zadaci, e-mailovi i rokovi",
+    "objective": "Usvajanje naprednog uredskog rječnika, kolokacija i izraza za e-mail komunikaciju te službene telefonske pozive.",
+    "estimatedMinutes": 15,
+    "grammarTags": [
+      "indirect_object_pronouns",
+      "formal_lei_pronouns",
+      "work_communication"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Uredske fraze i kolokacije u poslovnom talijanskom",
+    "conciseRule": "U poslovnoj komunikaciji na talijanskom jeziku ključno je koristiti točne kolokacije umjesto doslovnog prevođenja s hrvatskog. Kada nekome šaljete dokument ili odgovarate na poruku, koristite izraze poput inviare un allegato ili dare una risposta.",
+    "quickHook": "U čemu je fora? Talijani u uredu ne govore samo općenite glagole, već biraju specifične imenice koje idu uz točno određene glagole, poput 'fissare una riunióne' za zakazivanje sastanka.",
+    "patternFormula": "Glagol (npr. inviare, fissare, rispondere) + Odgovarajuća imenica (npr. un'email, un appuntamento, una telefonata)",
+    "patternTable": [
+      {
+        "cue": "Slanje dokumenta",
+        "form": "inviare un allegato",
+        "example": "Invio un allegato importante."
+      },
+      {
+        "cue": "Zakazivanje sastanka",
+        "form": "fissare una riunione",
+        "example": "Dobbiamo fissare una riunione."
+      },
+      {
+        "cue": "Odgovaranje na poziv",
+        "form": "rispondere al telefono",
+        "example": "Non posso rispondere al telefono ora."
+      },
+      {
+        "cue": "Poštivanje roka",
+        "form": "rispettare la scadenza",
+        "example": "Rispettiamo sempre la scadenza."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Zakazivanje sastanka",
+        "croatianLogic": "Govorimo 'zakazati' ili 'dogovoriti' sastanak.",
+        "italianLogic": "Talijani koriste glagol 'fissare' (doslovno pričvrstiti) uz imenicu 'riunione'.",
+        "takeaway": "Zapamtite kolokaciju fissare una riunione."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola 'mandare' umjesto 'inviare' u formalnim e-mailovima.",
+      "Doslovni prijevod roka kao 'tempo' umjesto ispravne riječi 'scadenza'."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "mandare un documento ufficiale",
+        "right": "inviare un documento ufficiale",
+        "explanation": "U službenim e-mailovima znatno je profesionalnije koristiti glagol inviare."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Ho inviato un'email urgente al cliente stamattina.",
+        "english": "Jutros sam poslao hitan e-mail klijentu.",
+        "highlight": "inviato un'email urgente"
+      },
+      {
+        "italian": "Le ricordo che la scadenza è domani alle ore dieci.",
+        "english": "Podsjećam Vas da je rok sutra u deset sati.",
+        "highlight": "scadenza"
+      },
+      {
+        "italian": "Possiamo fissare un appuntamento per giovedì pomeriggio?",
+        "english": "Možemo li dogovoriti sastanak za četvrtak poslijepodne?",
+        "highlight": "fissare un appuntamento"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "scadenza",
+      "italian": "la scadenza",
+      "english": "rok",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za rokove predaje projekata, računa ili ponuda.",
+      "exampleItalian": "Dobbiamo rispettare questa scadenza.",
+      "exampleEnglish": "Moramo poštivati ovaj rok."
+    },
+    {
+      "lemma": "allegato",
+      "italian": "l'allegato",
+      "english": "privitak",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava dokument priložen uz e-mail poruku.",
+      "exampleItalian": "Ha letto l'allegato che ho inviato?",
+      "exampleEnglish": "Jeste li pročitali privitak koji sam poslao?"
+    },
+    {
+      "lemma": "riunione",
+      "italian": "la riunione",
+      "english": "sastanak",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Standardna riječ za poslovni sastanak u uredu.",
+      "exampleItalian": "La riunione comincia tra dieci minuti.",
+      "exampleEnglish": "Sastanak počinje za deset minuta."
+    },
+    {
+      "lemma": "collega",
+      "italian": "il collega",
+      "english": "kolega",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Množina je i colleghe za ženske kolege ili mješovito društvo.",
+      "exampleItalian": "Il mio collega lavora da remoto oggi.",
+      "exampleEnglish": "Moj kolega danas radi na daljinu."
+    },
+    {
+      "lemma": "promemoria",
+      "italian": "il promemoria",
+      "english": "podsjetnik",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Ne mijenja oblik u množini (i promemoria).",
+      "exampleItalian": "Le mando un promemoria per domani.",
+      "exampleEnglish": "Šaljem Vam podsjetnik za sutra."
+    },
+    {
+      "lemma": "inviare",
+      "italian": "inviare",
+      "english": "slati, poslati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalnija alternativa glagolu mandare.",
+      "exampleItalian": "Posso inviare il file adesso.",
+      "exampleEnglish": "Mogu poslati datoteku odmah."
+    },
+    {
+      "lemma": "fissare",
+      "italian": "fissare",
+      "english": "zakazati, dogovoriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se uz imenice poput appuntamento ili riunione.",
+      "exampleItalian": "Vorrei fissare un colloquio.",
+      "exampleEnglish": "Htio bih dogovoriti razgovor."
+    },
+    {
+      "lemma": "rispondere",
+      "italian": "rispondere",
+      "english": "odgovoriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol s prijedlogom a (rispondere a qualcuno).",
+      "exampleItalian": "Devo rispondere a questa e-mail.",
+      "exampleEnglish": "Moram odgovoriti na ovaj e-mail."
+    },
+    {
+      "lemma": "urgente",
+      "italian": "urgente",
+      "english": "hitan, hitno",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Ostaje isti u muškom i ženskom rodu u jednini (urgente).",
+      "exampleItalian": "Questo messaggio è molto urgente.",
+      "exampleEnglish": "Ova poruka je vrlo hitna."
+    },
+    {
+      "lemma": "ufficio",
+      "italian": "l'ufficio",
+      "english": "ured",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Mjesto gdje se obavljaju poslovne djelatnosti.",
+      "exampleItalian": "Arrivo in ufficio alle otto.",
+      "exampleEnglish": "Dolazim u ured u osam sati."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredskom okruženju, kolega i voditeljica raspravljaju o hitnom projektu i nadolazećim rokovima.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Diretoressa",
+        "italian": "Buongiorno Marco, Le scrivo perché dobbiamo discutere urgentemente di una scadenza importante.",
+        "english": "Dobar dan, Marco, pišem Vam jer moramo hitno raspraviti o važnom roku.",
+        "note": "Uporaba formalnog oblika 'Le' za izravnu zamjenicu.",
+        "keyTokens": [
+          {
+            "surface": "Le",
+            "lemma": "Le",
+            "partOfSpeech": "zamjenica",
+            "contextualMeaning": "Vam",
+            "grammarNote": "Neizravna objektna zamjenica za formalno Vi."
+          },
+          {
+            "surface": "scadenza",
+            "lemma": "scadenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "rok",
+            "grammarNote": "Označava krajnji datum za izvršenje zadatka."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Buongiorno direttrice, ho ricevuto la sua e-mail un'ora fa e ho preparato subito l'allegato.",
+        "english": "Dobar dan gospođo direktorice, primio sam Vaš e-mail prije sat vremena i odmah pripremio privitak.",
+        "note": "Izraz 'ho ricevuto' u prošlom vremenu.",
+        "keyTokens": [
+          {
+            "surface": "allegato",
+            "lemma": "allegato",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "privitak",
+            "grammarNote": "Dokument priložen uz poruku."
+          }
+        ]
+      },
+      {
+        "speaker": "Diretoressa",
+        "italian": "Perfetto. Le dispiace inviare questo documento anche al nostro collega Rossi entro le dodici?",
+        "english": "Odlično. Smeta li Vam poslati ovaj dokument i našem kolegi Rossiju do dvanaest sati?",
+        "note": "Konstrukcija 'Le dispiace' za uljudan zahtjev.",
+        "keyTokens": [
+          {
+            "surface": "inviare",
+            "lemma": "inviare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "slati",
+            "grammarNote": "Glagol za slanje dokumenata."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Certamente, glielo mando subito e poi posso fissare una riunione per domani mattina.",
+        "english": "Naravno, poslat ću mu to odmah, a zatim mogu zakazati sastanak za sutra ujutro.",
+        "note": "Kombinacija zamjenica 'glielo' (mu to).",
+        "keyTokens": [
+          {
+            "surface": "fissare",
+            "lemma": "fissare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "zakazati",
+            "grammarNote": "Koristi se uz imenicu riunione."
+          },
+          {
+            "surface": "riunione",
+            "lemma": "riunione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "sastanak",
+            "grammarNote": "Poslovni sastanak."
+          }
+        ]
+      },
+      {
+        "speaker": "Diretoressa",
+        "italian": "Ottimo lavoro Marco, La ringrazio molto per la disponibilità e la professionalità.",
+        "english": "Odličan posao, Marco, puno Vam zahvaljujem na susretljivosti i profesionalnosti.",
+        "note": "Formalni izraz zahvale.",
+        "keyTokens": [
+          {
+            "surface": "La",
+            "lemma": "La",
+            "partOfSpeech": "zamjenica",
+            "contextualMeaning": "Vas",
+            "grammarNote": "Izravna objektna zamjenica za formalno obraćanje."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Dobbiamo rispettare questa ___ severa entro venerdì.",
+      "answer": "scadenza",
+      "distractors": [
+        "allegato",
+        "ufficio",
+        "promemoria"
+      ],
+      "englishTranslation": "Moramo poštivati ovaj strogi rok do petka.",
+      "grammarTag": "work_communication",
+      "explanationEnglish": "Riječ scadenza označava krajnji rok za neki poslovni zadatak.",
+      "whyExplanation": "Imenica scadenza logično opisuje vremenski rok koji se mora poštivati."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Ho inserito tutti i dati importanti dentro l'___ dell'e-mail.",
+      "answer": "allegato",
+      "distractors": [
+        "scadenza",
+        "riunione",
+        "collega"
+      ],
+      "englishTranslation": "Unio sam sve važne podatke unutar privitka e-maila.",
+      "grammarTag": "work_communication",
+      "explanationEnglish": "Privitak u e-mailu naziva se allegato.",
+      "whyExplanation": "Allegato je standardni naziv za priloženu datoteku u elektroničkoj pošti."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Il direttore vuole ___ una riunione straordinaria per domani.",
+      "answer": "fissare",
+      "distractors": [
+        "inviare",
+        "rispondere",
+        "leggere"
+      ],
+      "englishTranslation": "Direktor želi zakazati izvanredni sastanak za sutra.",
+      "grammarTag": "work_communication",
+      "explanationEnglish": "Uz imenicu riunione redovito se koristi glagol fissare.",
+      "whyExplanation": "Fissare predstavlja uobičajenu kolokaciju za dogovaranje termina i sastanaka."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Devo ___ a questo messaggio urgente prima di uscire.",
+      "answer": "rispondere",
+      "distractors": [
+        "fissare",
+        "inviare",
+        "parlare"
+      ],
+      "englishTranslation": "Moram odgovoriti na ovu hitnu poruku prije izlaska.",
+      "grammarTag": "indirect_object_pronouns",
+      "explanationEnglish": "Glagol rispondere zahtijeva prijedlog a kada se odnosi na poruku ili osobu.",
+      "whyExplanation": "Rispondere a qualcosa znači dati odgovor na određenu poruku ili upit."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "inviare",
+      "tense": "presente indicativo",
+      "person": "io",
+      "contextSentenceWithBlank": "Io ___ i documenti richiesti adesso.",
+      "conjugatedAnswer": "invio",
+      "distractors": [
+        "invia",
+        "inviamo",
+        "inviate"
+      ],
+      "englishTranslation": "Ja sada šaljem tražene dokumente.",
+      "explanationEnglish": "Oblik glagola inviare za prvo lice jednine glasi invio.",
+      "whyExplanation": "Pravilni glagoli na -are u prvom licu jednine završavaju na -o."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "rispondere",
+      "tense": "passato prossimo",
+      "person": "Lei (formale)",
+      "contextSentenceWithBlank": "Gentile cliente, Lei ___ alla mia richiesta ieri?",
+      "conjugatedAnswer": "ha risposto",
+      "distractors": [
+        "ha risponto",
+        "ha rispunduto",
+        "ha risponso"
+      ],
+      "englishTranslation": "Poštovani klijenti, jeste li jučer odgovorili na moj zahtjev?",
+      "explanationEnglish": "Glagol rispondere ima nepravilan particip prošli risposto.",
+      "whyExplanation": "Pomoćni glagol avere uz particip risposto tvori passato prossimo."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fissare",
+      "tense": "futuro semplice",
+      "person": "noi",
+      "contextSentenceWithBlank": "Domani noi ___ un nuovo appuntamento.",
+      "conjugatedAnswer": "fisseremo",
+      "distractors": [
+        "fissiamo",
+        "fisserete",
+        "fisseranno"
+      ],
+      "englishTranslation": "Sutra ćemo mi zakazati novi sastanak.",
+      "explanationEnglish": "Buduće vrijeme za prvo lice množine (noi) glasi fisseremo.",
+      "whyExplanation": "Osnova fisser- uz nastavak -emo daje futur glagola fissare."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "ricevere",
+      "tense": "passato prossimo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Tu ___ il promemoria stamattina?",
+      "conjugatedAnswer": "hai ricevuto",
+      "distractors": [
+        "ha ricevuto",
+        "avete ricevuto",
+        "ho ricevuto"
+      ],
+      "englishTranslation": "Jesi li ti primio podsjetnik jutros?",
+      "explanationEnglish": "Za drugo lice jednine (tu) u passato prossimo koristimo hai ricevuto.",
+      "whyExplanation": "Oblik pomoćnog glagola avere za tu jest hai, a particip glasi ricevuto."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Pošaljite mi taj privitak do podneva, molim Vas.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Mi invii quell'allegato entro mezzogiorno, per favore.",
+      "acceptableVariants": [
+        "Mi mandi quell'allegato entro le dodici, per favore."
+      ],
+      "keyGrammarPoint": "Uporaba imperativa za formalno obraćanje (Lei) i izraz inviare un allegato."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Moramo zakazati sastanak s novim kolegama.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Dobbiamo fissare una riunione con i nuovi colleghi.",
+      "acceptableVariants": [
+        "Bisogna fissare una riunione con i nuovi colleghi."
+      ],
+      "keyGrammarPoint": "Kolokacija fissare una riunione."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Podsjećam Vas da je rok sutra ujutro.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Le ricordo che la scadenza è domani mattina.",
+      "acceptableVariants": [
+        "Vi ricordo che la scadenza è domani mattina."
+      ],
+      "keyGrammarPoint": "Uporaba neizravne zamjenice Le i imenice scadenza."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la scadenza",
+      "croatian": "rok"
+    },
+    {
+      "italian": "l'allegato",
+      "croatian": "privitak"
+    },
+    {
+      "italian": "la riunione",
+      "croatian": "sastanak"
+    },
+    {
+      "italian": "il collega",
+      "croatian": "kolega"
+    },
+    {
+      "italian": "il promemoria",
+      "croatian": "podsjetnik"
+    },
+    {
+      "italian": "fissare",
+      "croatian": "zakazati"
+    },
+    {
+      "italian": "inviare",
+      "croatian": "poslati"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite kolegi da ćete mu poslati hitan e-mail odmah.",
+      "targetItalian": "Ti mando un'email urgente adesso.",
+      "acceptableVariants": [
+        "Invio un'email urgente subito."
+      ],
+      "whyExplanation": "Brza komunikacija unutar ureda s kolegama na neformalnoj razini."
+    },
+    {
+      "cueCroatian": "Upitajte šefa možete li zakazati sastanak za poslijepodne.",
+      "targetItalian": "Possiamo fissare una riunione per il pomeriggio?",
+      "acceptableVariants": [
+        "Le dispiace se fissiamo una riunione oggi pomeriggio?"
+      ],
+      "whyExplanation": "Uljudan upit pretpostavlja korištenje prikladnih poslovnih glagola."
+    }
+  ]
+}

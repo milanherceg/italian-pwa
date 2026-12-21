@@ -7,8 +7,13 @@ import * as z from "zod";
 import {
   assertLessonQuality,
   LessonSchema,
+  REGISTER_VALUES,
   type Lesson,
 } from "../lib/schemas/lesson";
+import {
+  applyLocalEnglishPrepass,
+  detectLeakedEnglish,
+} from "../lib/lesson/english-leak-check";
 import type { Database } from "../lib/supabase";
 import { CEFR_LEVELS, type CefrLevel } from "../lib/types";
 import {
@@ -20,12 +25,124 @@ import {
 dotenv.config({ path: path.resolve(process.cwd(), ".env.local") });
 
 const DEFAULT_MODEL =
-  process.env.GEMINI_LESSON_MODEL?.trim() || "gemini-3.5-flash-lite";
+  process.env.GEMINI_MODEL?.trim() ||
+  process.env.GEMINI_LESSON_MODEL?.trim() ||
+  "gemini-3.5-flash-lite";
+const DEFAULT_MODEL_C1 =
+  process.env.GEMINI_MODEL_C1?.trim() || DEFAULT_MODEL;
+
 const LESSONS_DIR = path.resolve(process.cwd(), "data", "generated", "lessons");
-const DEFAULT_DELAY_MS = 4500;
-const MAX_RETRIES = 3; // Up to 3 retries (4 total attempts)
-const BASE_BACKOFF_MS = 4000;
-const REQUEST_TIMEOUT_MS = 90_000;
+const DEFAULT_DELAY_MS = 2000;
+const MAX_RETRIES = 4; // Up to 4 retries (5 total attempts)
+const BASE_BACKOFF_MS = 3000;
+const REQUEST_TIMEOUT_MS = 120_000;
+
+interface CefrBlueprint {
+  vocabMin: number;
+  vocabTargetMin: number;
+  vocabTargetMax: number;
+  wordMin: number;
+  wordTargetMin: number;
+  wordTargetMax: number;
+  dialogueLinesMin: number;
+  dialogueLinesMax: number;
+  clozeCount: string;
+  verbCount: string;
+  recallCount: string;
+  matchingCount: string;
+  estimatedMinutesBase: number;
+  styleInstruction: string;
+}
+
+const CEFR_BLUEPRINTS: Record<CefrLevel, CefrBlueprint> = {
+  A1: {
+    vocabMin: 6,
+    vocabTargetMin: 6,
+    vocabTargetMax: 8,
+    wordMin: 35,
+    wordTargetMin: 45,
+    wordTargetMax: 85,
+    dialogueLinesMin: 6,
+    dialogueLinesMax: 8,
+    clozeCount: "4 to 5",
+    verbCount: "4 to 5",
+    recallCount: "3 to 4",
+    matchingCount: "5 to 6",
+    estimatedMinutesBase: 14,
+    styleInstruction:
+      "Clear, everyday survival Italian with high-frequency concrete words and short, natural turns.",
+  },
+  A2: {
+    vocabMin: 9,
+    vocabTargetMin: 10,
+    vocabTargetMax: 14,
+    wordMin: 55,
+    wordTargetMin: 85,
+    wordTargetMax: 120,
+    dialogueLinesMin: 8,
+    dialogueLinesMax: 10,
+    clozeCount: "4 to 5",
+    verbCount: "4 to 5",
+    recallCount: "3 to 4",
+    matchingCount: "6 to 8",
+    estimatedMinutesBase: 15,
+    styleInstruction:
+      "Practical everyday Italian (passato prossimo vs. imperfetto, pronouns, travel/work/home) with clear Croatian hints.",
+  },
+  B1: {
+    vocabMin: 12,
+    vocabTargetMin: 14,
+    vocabTargetMax: 18,
+    wordMin: 95,
+    wordTargetMin: 130,
+    wordTargetMax: 170,
+    dialogueLinesMin: 8,
+    dialogueLinesMax: 11,
+    clozeCount: "5",
+    verbCount: "4 to 5",
+    recallCount: "4",
+    matchingCount: "6 to 8",
+    estimatedMinutesBase: 16,
+    styleInstruction:
+      "Realistic intermediate Italian with authentic connectors, register shifts (tu vs. Lei), and nuanced Croatian explanations.",
+  },
+  B2: {
+    vocabMin: 16,
+    vocabTargetMin: 18,
+    vocabTargetMax: 22,
+    wordMin: 135,
+    wordTargetMin: 175,
+    wordTargetMax: 220,
+    dialogueLinesMin: 9,
+    dialogueLinesMax: 12,
+    clozeCount: "5 to 6",
+    verbCount: "5",
+    recallCount: "4",
+    matchingCount: "8",
+    estimatedMinutesBase: 18,
+    styleInstruction:
+      "Upper-intermediate editorial/debate Italian with idiomatic usage, complex clauses, subjunctive nuances, and collocations.",
+  },
+  C1: {
+    vocabMin: 20,
+    vocabTargetMin: 22,
+    vocabTargetMax: 30,
+    wordMin: 190,
+    wordTargetMin: 240,
+    wordTargetMax: 320,
+    dialogueLinesMin: 10,
+    dialogueLinesMax: 14,
+    clozeCount: "6",
+    verbCount: "5 to 6",
+    recallCount: "4 to 5",
+    matchingCount: "10",
+    estimatedMinutesBase: 20,
+    styleInstruction: `ADVANCED C1 MASTERY:
+- Vocabulary MUST contain 22 to 30 rich C1 entries: prioritize collocations, verbi pronominali (farcela, andarsene, cavarsela, prendersela, venirne a capo), discourse markers (ciononostante, bensì, tutt'al più, laddove), precise synonyms, and formal/informal register pairs. NEVER include filler A1/A2 words like "casa", "ciao", "molto", "buono".
+- Dialogue/Text MUST be 240 to 320 Italian words in natural, educated Italian (newspaper opinion, literary excerpt, sharp workplace negotiation, or cultural podcast transcript) with full token-level Croatian contextual meanings and register/nuance annotations.
+- Every drill's whyExplanation MUST provide pragmatic Croatian "Zašto?" insight explaining WHY a native Italian chooses that mood, word order, or register instead of a literal Croatian calque.`,
+  },
+};
 
 function formatApiError(err: unknown): string {
   if (!err || typeof err !== "object") return String(err);
@@ -50,11 +167,13 @@ interface LessonSpec {
 interface CliOptions {
   level: CefrLevel | "ALL" | null;
   moduleId: string | null;
+  lessonId: string | null;
   lessonsPerModule: number;
   force: boolean;
+  dryRun: boolean;
   delayMs: number;
   reuseCache: boolean;
-  model: string;
+  modelOverride: string | null;
 }
 
 type JsonSchemaObject = Record<string, unknown>;
@@ -78,20 +197,252 @@ function sanitizeJsonSchema(schema: JsonSchemaObject): JsonSchemaObject {
   return clean;
 }
 
+const GeminiGrammarExampleSchema = z.object({
+  italian: z.string().describe("Prirodan talijanski primjer rečenice."),
+  croatian: z.string().describe("Prirodan hrvatski prijevod."),
+  highlight: z
+    .string()
+    .describe("Točna riječ ili kratka fraza iz talijanske rečenice koja ilustrira pravilo."),
+});
+
+const GeminiPatternTableRowSchema = z.object({
+  cue: z.string().describe("Zamjenica, kontekst ili gramatička uloga."),
+  form: z.string().describe("Ciljani talijanski morfološki oblik ili obrazac."),
+  example: z.string().describe("Kratka talijanska fraza koja ilustrira ovaj redak."),
+});
+
+const GeminiCroatianComparisonItemSchema = z.object({
+  aspect: z.string().describe("Gramatički aspekt koji se uspoređuje između hrvatskog i talijanskog."),
+  croatianLogic: z.string().describe("Kako hrvatski izražava ovaj pojam."),
+  italianLogic: z.string().describe("Kako talijanski izražava ovaj pojam."),
+  takeaway: z.string().describe("Kratak praktični zaključak na hrvatskom."),
+});
+
+const GeminiCommonTrapCardSchema = z.object({
+  wrong: z.string().describe("Česta pogrešna talijanska fraza."),
+  right: z.string().describe("Točna talijanska fraza."),
+  explanation: z.string().describe("Jednorečenično hrvatsko objašnjenje zašto govornici griješe."),
+});
+
+const GeminiGrammarNoteSchema = z.object({
+  headline: z.string().describe("Kratak hrvatski naslov za temeljno gramatičko pravilo."),
+  conciseRule: z.string().describe("Jasno, sažeto objašnjenje na hrvatskom (2–4 rečenice)."),
+  quickHook: z.string().optional().describe("2–3 kratke rečenice na hrvatskom ('U čemu je fora?')."),
+  patternFormula: z.string().describe("Sažeta strukturna formula."),
+  patternTable: z.array(GeminiPatternTableRowSchema),
+  croatianComparison: z.array(GeminiCroatianComparisonItemSchema).optional(),
+  commonTraps: z.array(z.string()).describe("2 do 3 česte zamke na hrvatskom."),
+  commonTrapCards: z.array(GeminiCommonTrapCardSchema).optional(),
+  examples: z.array(GeminiGrammarExampleSchema),
+});
+
+const GeminiVocabularyItemSchema = z.object({
+  lemma: z.string().describe("Osnovni rječnički oblik (infinitiv ili jednina)."),
+  italian: z.string().describe("Prikazni talijanski oblik (s članom za imenice gdje je korisno)."),
+  meaningHr: z.string().describe("Sažeto hrvatsko značenje u kontekstu."),
+  partOfSpeech: z.string().describe("Vrsta riječi na hrvatskom, npr. 'glagol', 'imenica m. r.', 'prilog'."),
+  usageNote: z.string().describe("Kratka napomena o registru, izgovoru ili upotrebi na hrvatskom."),
+  exampleItalian: z.string().describe("Kratka autentična talijanska rečenica."),
+  exampleHr: z.string().describe("Hrvatski prijevod rečenice exampleItalian."),
+});
+
+const GeminiDialogueKeyTokenSchema = z.object({
+  surface: z.string().describe("Točan podniz kako se pojavljuje u talijanskoj rečenici."),
+  lemma: z.string().describe("Osnovni rječnički oblik."),
+  partOfSpeech: z.string().describe("Gramatička uloga na hrvatskom."),
+  contextualMeaningHr: z.string().describe("Sažeto hrvatsko značenje u ovoj rečenici."),
+  grammarNote: z.string().describe("Jednorečenična napomena na hrvatskom o morfologiji ili registru."),
+});
+
+const GeminiDialogueLineSchema = z.object({
+  speaker: z.string().describe("Ime ili uloga govornika na talijanskom."),
+  italian: z.string().describe("Izgovorena talijanska rečenica."),
+  croatian: z.string().describe("Prirodan hrvatski prijevod."),
+  note: z.string().describe("Kratka kulturna ili gramatička napomena na hrvatskom (ili prazan niz)."),
+  keyTokens: z.array(GeminiDialogueKeyTokenSchema),
+});
+
+const GeminiClozeDrillSchema = z.object({
+  id: z.string(),
+  sentenceWithBlank: z.string().describe("Talijanska rečenica s točnim mjestom '___'."),
+  answer: z.string().describe("Točna talijanska riječ koja zamjenjuje '___'."),
+  distractors: z.array(z.string()).describe("3 POGREŠNE talijanske opcije."),
+  croatianTranslation: z.string().describe("Potpuni hrvatski prijevod dovršene rečenice."),
+  grammarTag: z.string(),
+  explanationHr: z.string().describe("Jednorečenično objašnjenje na hrvatskom."),
+  whyExplanation: z.string().optional().describe("Konkretan hrvatski 'Zašto?' razlog."),
+});
+
+const GeminiVerbDrillSchema = z.object({
+  id: z.string(),
+  infinitive: z.string(),
+  tense: z.string(),
+  person: z.string(),
+  contextSentenceWithBlank: z.string().describe("Talijanska rečenica s '___'."),
+  conjugatedAnswer: z.string(),
+  distractors: z.array(z.string()).describe("3 POGREŠNE talijanske konjugacije."),
+  croatianTranslation: z.string().describe("Hrvatski prijevod dovršene rečenice."),
+  explanationHr: z.string().describe("Jednorečenično objašnjenje na hrvatskom."),
+  whyExplanation: z.string().optional().describe("Konkretan hrvatski 'Zašto?' razlog."),
+});
+
+const GeminiActiveRecallDrillSchema = z.object({
+  id: z.string(),
+  croatianCue: z.string().describe("Prirodna hrvatska rečenica koju polaznik treba izgovoriti na talijanskom."),
+  spokenPauseSeconds: z.number().int(),
+  targetItalian: z.string(),
+  acceptableVariants: z.array(z.string()),
+  keyGrammarPoint: z.string().describe("Kratki hrvatski podsjetnik na ciljanu strukturu."),
+});
+
+const GeminiProductionTaskSchema = z.object({
+  prompt: z.string().describe("Jasan scenarij i zadatak pisanja na hrvatskom (2–3 rečenice)."),
+  targetSentencesCount: z.number().int(),
+  targetStructures: z.array(z.string()),
+  modelResponseItalian: z.string(),
+  modelResponseHr: z.string().describe("Hrvatski prijevod oglednog odgovora modelResponseItalian."),
+});
+
+const GeminiLessonSchema = z.object({
+  meta: z.object({
+    lessonId: z.string(),
+    moduleId: z.string(),
+    cefrLevel: z.enum(CEFR_LEVELS),
+    orderIndex: z.number().int(),
+    title: z.string().describe("Sažet naslov lekcije na hrvatskom."),
+    objective: z.string().describe("Jasan komunikacijski i gramatički cilj na hrvatskom."),
+    estimatedMinutes: z.number().int(),
+    grammarTags: z.array(z.string()),
+    register: z.enum(REGISTER_VALUES),
+  }),
+  grammarNote: GeminiGrammarNoteSchema,
+  vocabulary: z.array(GeminiVocabularyItemSchema),
+  dialogue: z.object({
+    setting: z.string().describe("Opis situacije u 1–2 rečenice na hrvatskom."),
+    register: z.enum(REGISTER_VALUES),
+    lines: z.array(GeminiDialogueLineSchema),
+  }),
+  clozeDrills: z.array(GeminiClozeDrillSchema),
+  verbDrills: z.array(GeminiVerbDrillSchema),
+  activeRecallDrills: z.array(GeminiActiveRecallDrillSchema),
+  matchingPairs: z
+    .array(
+      z.object({
+        italian: z.string(),
+        croatian: z.string().describe("Prirodan hrvatski prijevod."),
+      })
+    )
+    .optional(),
+  speakingPrompts: z
+    .array(
+      z.object({
+        cueCroatian: z.string().describe("Prirodan hrvatski poticaj za govor na talijanskom."),
+        targetItalian: z.string(),
+        acceptableVariants: z.array(z.string()),
+        whyExplanation: z.string().optional().describe("Jednorečenični hrvatski savjet."),
+      })
+    )
+    .optional(),
+  productionTask: GeminiProductionTaskSchema.optional(),
+});
+
+type GeminiLesson = z.infer<typeof GeminiLessonSchema>;
+
+function mapGeminiLessonToDbLesson(raw: GeminiLesson): Lesson {
+  return LessonSchema.parse({
+    meta: raw.meta,
+    grammarNote: {
+      ...raw.grammarNote,
+      examples: raw.grammarNote.examples.map((ex) => ({
+        italian: ex.italian,
+        english: ex.croatian,
+        highlight: ex.highlight,
+      })),
+    },
+    vocabulary: raw.vocabulary.map((v) => ({
+      lemma: v.lemma,
+      italian: v.italian,
+      english: v.meaningHr,
+      partOfSpeech: v.partOfSpeech,
+      usageNote: v.usageNote,
+      exampleItalian: v.exampleItalian,
+      exampleEnglish: v.exampleHr,
+    })),
+    dialogue: {
+      setting: raw.dialogue.setting,
+      register: raw.dialogue.register,
+      lines: raw.dialogue.lines.map((line) => ({
+        speaker: line.speaker,
+        italian: line.italian,
+        english: line.croatian,
+        note: line.note,
+        keyTokens: line.keyTokens.map((tok) => ({
+          surface: tok.surface,
+          lemma: tok.lemma,
+          partOfSpeech: tok.partOfSpeech,
+          contextualMeaning: tok.contextualMeaningHr,
+          grammarNote: tok.grammarNote,
+        })),
+      })),
+    },
+    clozeDrills: raw.clozeDrills.map((d) => ({
+      id: d.id,
+      sentenceWithBlank: d.sentenceWithBlank,
+      answer: d.answer,
+      distractors: d.distractors,
+      englishTranslation: d.croatianTranslation,
+      grammarTag: d.grammarTag,
+      explanationEnglish: d.explanationHr,
+      whyExplanation: d.whyExplanation,
+    })),
+    verbDrills: raw.verbDrills.map((d) => ({
+      id: d.id,
+      infinitive: d.infinitive,
+      tense: d.tense,
+      person: d.person,
+      contextSentenceWithBlank: d.contextSentenceWithBlank,
+      conjugatedAnswer: d.conjugatedAnswer,
+      distractors: d.distractors,
+      englishTranslation: d.croatianTranslation,
+      explanationEnglish: d.explanationHr,
+      whyExplanation: d.whyExplanation,
+    })),
+    activeRecallDrills: raw.activeRecallDrills.map((d) => ({
+      id: d.id,
+      englishCue: d.croatianCue,
+      spokenPauseSeconds: d.spokenPauseSeconds,
+      targetItalian: d.targetItalian,
+      acceptableVariants: d.acceptableVariants,
+      keyGrammarPoint: d.keyGrammarPoint,
+    })),
+    matchingPairs: raw.matchingPairs,
+    speakingPrompts: raw.speakingPrompts,
+    productionTask: raw.productionTask
+      ? {
+          prompt: raw.productionTask.prompt,
+          targetSentencesCount: raw.productionTask.targetSentencesCount,
+          targetStructures: raw.productionTask.targetStructures,
+          modelResponseItalian: raw.productionTask.modelResponseItalian,
+          modelResponseEnglish: raw.productionTask.modelResponseHr,
+        }
+      : undefined,
+  });
+}
+
 const LESSON_JSON_SCHEMA = sanitizeJsonSchema(
-  z.toJSONSchema(LessonSchema) as JsonSchemaObject
+  z.toJSONSchema(GeminiLessonSchema) as JsonSchemaObject
 );
 
-const SYSTEM_INSTRUCTION = `You are an expert Italian curriculum designer creating rigorous, minimalist, adult-oriented Italian lessons (CEFR A1–B2) natively for adult Croatian speakers.
+const SYSTEM_INSTRUCTION = `You are an expert Italian curriculum designer creating rigorous, minimalist, adult-oriented Italian lessons (CEFR A1–C1) natively for adult Croatian speakers.
 
 Strict authoring rules:
 1. Return valid JSON adhering strictly to the provided JSON Schema.
-2. ALL learner-facing explanations, meta.objective, grammarNote (headline, conciseRule, quickHook, patternFormula explanations, patternTable notes, croatianComparison, commonTraps, commonTrapCards, example translations), vocabulary definitions/usageNotes/translations, dialogue line translations, EVERY keyToken's contextualMeaning and grammarNote, drill explanations/whyExplanation/hints, matchingPairs, speakingPrompts, and activeRecallDrills prompts (Croatian cue -> Italian answer) MUST be written in natural, energetic, idiomatic adult Croatian.
-3. Leverage helpful Croatian–Italian comparisons naturally in grammarNote.croatianComparison (e.g., grammatical gender, reflexive verbs with si/se, verb aspect such as svršeni vs. nesvršeni glagoli for passato prossimo vs. imperfetto, pro-drop subject pronouns) and include quickHook ("U čemu je fora?") + commonTrapCards (wrong vs. right + Croatian explanation).
-4. ALL target Italian text—dialogue italian lines, keyTokens[].surface, keyTokens[].lemma, clozeDrills[].sentenceWithBlank, answer, distractors, verbDrills[].contextSentenceWithBlank, conjugatedAnswer, distractors, and activeRecallDrills[].targetItalian—MUST be authentic, CEFR-graded contemporary Italian with proper accents.
+2. ALL learner-facing explanations, meta.objective, grammarNote (headline, conciseRule, quickHook, patternFormula explanations, patternTable notes, croatianComparison, commonTraps, commonTrapCards, example translations), vocabulary definitions/usageNotes/translations, dialogue setting/line translations, EVERY keyToken's contextualMeaningHr and grammarNote, drill explanations/whyExplanation/hints, matchingPairs.croatian, speakingPrompts.cueCroatian/whyExplanation, and activeRecallDrills prompts (Croatian cue -> Italian answer) MUST be 100% natural, idiomatic adult Croatian (hrvatski). NEVER use any other language in Croatian fields.
+3. Leverage helpful Croatian–Italian comparisons naturally in grammarNote.croatianComparison and include quickHook ("U čemu je fora?") + commonTrapCards (wrong vs. right + Croatian explanation).
+4. ALL target Italian text MUST be authentic, CEFR-graded contemporary Italian with proper accents.
 5. Every single item in clozeDrills MUST include the literal three-underscore blank "___" inside sentenceWithBlank, and replacing "___" with answer must yield a grammatically impeccable Italian sentence.
-6. Every clozeDrill.distractors array MUST contain exactly 3 plausible Italian distractors (same part of speech/domain) and MUST NEVER include clozeDrill.answer (even with different capitalization).
-7. Every verbDrill.contextSentenceWithBlank MUST contain "___" where conjugatedAnswer belongs, and verbDrill.distractors MUST contain exactly 3 plausible wrong conjugations and NEVER include conjugatedAnswer.
+6. Every clozeDrill.distractors array MUST contain 3 WRONG options ONLY — NEVER include the correct answer inside distractors.
+7. Every verbDrill.contextSentenceWithBlank MUST contain "___" where conjugatedAnswer belongs, and verbDrill.distractors MUST contain 3 WRONG conjugations ONLY — NEVER include conjugatedAnswer inside distractors.
 8. Every dialogue line's keyTokens[].surface MUST be an exact substring appearing verbatim in that line's italian text.
 9. meta.title MUST begin with the exact requested Croatian prefix ("Gramatika: ", "Rječnik: ", "Vježba: ", or "Razgovor: ") followed by a concise, specific Croatian topic.`;
 
@@ -105,21 +456,28 @@ function getArgValue(flag: string): string | null {
   return match ? match.slice(prefix.length).trim() : null;
 }
 
+function normalizeLessonIdArg(raw: string): string {
+  return raw.trim().toUpperCase().replace(/-L(\d+)$/, ".L$1");
+}
+
 function printUsage(): void {
   console.log(`
 Usage:
-  npx tsx scripts/generate-lessons.ts --level=A1
+  npx tsx scripts/generate-lessons.ts --level=C1
   npx tsx scripts/generate-lessons.ts --level=ALL
-  npx tsx scripts/generate-lessons.ts --module=A1.01
+  npx tsx scripts/generate-lessons.ts --module=C1.01
+  npx tsx scripts/generate-lessons.ts --lesson=C1.01-L1
 
 Options:
-  --level=A1|A2|B1|B2|ALL   Generate lessons for all 10 modules in a level (or all 40 for ALL)
-  --module=A1.01            Generate lessons for one specific module
-  --lessons=4               Lessons per module (1..4, default: 4)
-  --force                   Overwrite existing lessons in Supabase (default: skip existing)
-  --delay=4500              Delay in ms between Gemini API calls (default: 4500)
-  --reuse-cache             Upload valid local JSONs from data/generated/lessons/ if present
-  --model=gemini-3.5-flash-lite  Override Gemini model (default: ${DEFAULT_MODEL})
+  --level=A1|A2|B1|B2|C1|ALL  Generate lessons for all 10 modules in a level (or all 50 for ALL)
+  --module=C1.01              Generate lessons for one specific module
+  --lesson=C1.01-L1           Generate one specific lesson (accepts C1.01.L1 or C1.01-L1)
+  --lessons=4                 Lessons per module (1..4, default: 4)
+  --force                     Overwrite existing lessons in Supabase (default: skip existing)
+  --dry-run                   Validate plan/generation locally without writing to Supabase
+  --delay=2000                Delay in ms between Gemini API calls (default: ${DEFAULT_DELAY_MS})
+  --reuse-cache               Upload valid local JSONs from data/generated/lessons/ if present
+  --model=...                 Override Gemini model (default: ${DEFAULT_MODEL}, C1 env: GEMINI_MODEL_C1=${DEFAULT_MODEL_C1})
 `);
 }
 
@@ -131,6 +489,7 @@ function parseCliOptions(): CliOptions {
 
   const rawLevel = getArgValue("--level");
   const rawModule = getArgValue("--module");
+  const rawLesson = getArgValue("--lesson");
   const rawLessons = getArgValue("--lessons");
   const rawDelay = getArgValue("--delay");
   const rawModel = getArgValue("--model");
@@ -142,16 +501,21 @@ function parseCliOptions(): CliOptions {
       level = upper as CefrLevel | "ALL";
     } else {
       throw new Error(
-        `Invalid --level="${rawLevel}". Expected A1, A2, B1, B2, or ALL.`
+        `Invalid --level="${rawLevel}". Expected A1, A2, B1, B2, C1, or ALL.`
       );
     }
   }
 
-  const moduleId = rawModule ? rawModule.toUpperCase() : null;
+  const lessonId = rawLesson ? normalizeLessonIdArg(rawLesson) : null;
+  const moduleId = rawModule
+    ? rawModule.toUpperCase()
+    : lessonId
+      ? lessonId.replace(/\.L\d+$/, "")
+      : null;
 
-  if (!level && !moduleId) {
+  if (!level && !moduleId && !lessonId) {
     printUsage();
-    throw new Error("Please specify either --level=... or --module=...");
+    throw new Error("Please specify --level=..., --module=..., or --lesson=...");
   }
 
   let lessonsPerModule = 4;
@@ -179,11 +543,13 @@ function parseCliOptions(): CliOptions {
   return {
     level,
     moduleId,
+    lessonId,
     lessonsPerModule,
     force: process.argv.includes("--force"),
+    dryRun: process.argv.includes("--dry-run"),
     delayMs,
     reuseCache: process.argv.includes("--reuse-cache"),
-    model: rawModel || DEFAULT_MODEL,
+    modelOverride: rawModel || null,
   };
 }
 
@@ -192,7 +558,7 @@ function selectTargetModules(options: CliOptions): CurriculumModule[] {
     const found = CURRICULUM_MODULES.find((m) => m.id === options.moduleId);
     if (!found) {
       throw new Error(
-        `Unknown module "${options.moduleId}". Valid IDs range from A1.01 to B2.10.`
+        `Unknown module "${options.moduleId}". Valid IDs range from A1.01 to C1.10.`
       );
     }
     return [found];
@@ -207,11 +573,13 @@ function selectTargetModules(options: CliOptions): CurriculumModule[] {
 
 function buildLessonSpecs(
   modules: CurriculumModule[],
-  lessonsPerModule: number
+  lessonsPerModule: number,
+  singleLessonId: string | null
 ): LessonSpec[] {
   const specs: LessonSpec[] = [];
 
   for (const mod of modules) {
+    const bp = CEFR_BLUEPRINTS[mod.cefr_level];
     const allFour: LessonSpec[] = [
       {
         lessonId: `${mod.id}.L1`,
@@ -219,17 +587,17 @@ function buildLessonSpecs(
         orderIndex: 1,
         type: "Gramatika",
         titlePrefix: "Gramatika: ",
-        estimatedMinutes: 15,
-        pedagogicalBrief: `Lesson Role: L1 — TEMELJNA GRAMATIKA
-- meta.title MUST start with "Gramatika: " followed by the specific grammatical focus in Croatian (e.g. "Gramatika: Glagoli essere, avere i osobne zamjenice").
-- grammarNote: Provide a thorough, crystal-clear Croatian explanation in conciseRule (using natural Croatian–Italian comparisons where helpful), a compact patternFormula, 4 to 6 structured conjugation/pattern rows in patternTable, 2 to 3 common learner traps in commonTraps (in Croatian), and 3 to 4 illustrative examples with Croatian translations.
-- vocabulary: 6 to 8 core lexical items needed to practice the grammar cleanly (with Croatian translations & usageNotes).
-- dialogue: Concise illustrative dialogue (6 to 8 Italian lines with Croatian translations) highlighting the target grammatical structure naturally, with 1 to 3 clickable keyTokens per line (contextualMeaning and grammarNote in Croatian).
-- clozeDrills: 4 to 5 structural cloze drills targeting the module's grammar rules (explanations & whyExplanation in Croatian, Italian sentences/answers/distractors).
-- verbDrills: 4 to 5 contextual verb conjugation drills targeting the module's core forms (with concrete Croatian whyExplanation on each).
-- activeRecallDrills: 3 to 4 grammar-focused Croatian-to-Italian spoken recall drills (prompt in Croatian -> targetItalian in Italian, spokenPauseSeconds: 5 to 7).
-- matchingPairs: 5 to 6 crisp Italian-Croatian pairs for fast tactile matching.
-- speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues, acceptableVariants, and Croatian whyExplanation. Do NOT generate essay productionTask rubrics.`,
+        estimatedMinutes: bp.estimatedMinutesBase,
+        pedagogicalBrief: `Lesson Role: L1 — TEMELJNA GRAMATIKA (${mod.cefr_level})
+- meta.title MUST start with "Gramatika: " followed by the specific grammatical focus in Croatian.
+- grammarNote: Thorough, crystal-clear Croatian explanation in conciseRule, quickHook, patternFormula, 4 to 6 patternTable rows, croatianComparison, commonTrapCards, 2 to 3 commonTraps, and 3 to 4 examples.
+- vocabulary: ${bp.vocabTargetMin} to ${bp.vocabTargetMax} core lexical items/collocations (Croatian translations & usageNotes).
+- dialogue: ${bp.dialogueLinesMin} to ${bp.dialogueLinesMax} Italian lines totaling ${bp.wordTargetMin}–${bp.wordTargetMax} Italian words, with Croatian translations and 1 to 3 clickable keyTokens per line.
+- clozeDrills: ${bp.clozeCount} structural cloze drills (Croatian explanations & whyExplanation).
+- verbDrills: ${bp.verbCount} contextual verb drills (Croatian whyExplanation).
+- activeRecallDrills: ${bp.recallCount} Croatian-to-Italian recall drills (spokenPauseSeconds: 5 to 7).
+- matchingPairs: ${bp.matchingCount} crisp Italian-Croatian pairs.
+- speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues. Omit productionTask.`,
       },
       {
         lessonId: `${mod.id}.L2`,
@@ -237,16 +605,16 @@ function buildLessonSpecs(
         orderIndex: 2,
         type: "Rječnik",
         titlePrefix: "Rječnik: ",
-        estimatedMinutes: 14,
-        pedagogicalBrief: `Lesson Role: L2 — LEKSIK I KOLOKACIJE
-- meta.title MUST start with "Rječnik: " followed by the specific lexical theme in Croatian (e.g. "Rječnik: Naručivanje u kafiću i restoranu").
-- grammarNote: Focus on lexical usage notes in Croatian, high-frequency collocations, register tips (tu vs. Lei / formalno vs. neformalno), and false friends (lažni prijatelji) in commonTraps; use patternTable (4 to 6 rows) for collocation patterns, word families, or register contrasts.
-- vocabulary: 7 to 8 high-value, adult-relevant Italian words/phrases with clear Croatian usageNotes and authentic examples.
-- dialogue: Vocabulary-rich Italian dialogue (6 to 8 lines with Croatian translations) packed with 2 to 3 high-value clickable keyTokens per line (surface & lemma in Italian; contextualMeaning & grammarNote in Croatian) worth saving to SRS.
-- clozeDrills: 4 to 5 contextual word-choice and collocation cloze drills (explanations & whyExplanation in Croatian).
-- verbDrills: 4 contextual verb drills pairing the module's core verbs with the new vocabulary (with Croatian whyExplanation).
-- activeRecallDrills: 3 to 4 lexical active recall prompts in Croatian testing high-frequency Italian phrases (spokenPauseSeconds: 5 to 7).
-- matchingPairs: 6 high-frequency Italian-Croatian pairs from the lesson's lexical focus.
+        estimatedMinutes: bp.estimatedMinutesBase,
+        pedagogicalBrief: `Lesson Role: L2 — LEKSIK I KOLOKACIJE (${mod.cefr_level})
+- meta.title MUST start with "Rječnik: " followed by the specific lexical theme in Croatian.
+- grammarNote: Focus on lexical usage notes in Croatian, high-frequency collocations, register tips, and false friends (lažni prijatelji) in commonTraps/commonTrapCards; patternTable (4 to 6 rows) for collocation patterns or register contrasts.
+- vocabulary: ${bp.vocabTargetMin} to ${bp.vocabTargetMax} high-value, adult-relevant Italian words/collocations/idioms with clear Croatian usageNotes and authentic examples.
+- dialogue: ${bp.dialogueLinesMin} to ${bp.dialogueLinesMax} Italian lines totaling ${bp.wordTargetMin}–${bp.wordTargetMax} Italian words, packed with 2 to 3 clickable keyTokens per line.
+- clozeDrills: ${bp.clozeCount} contextual word-choice and collocation cloze drills.
+- verbDrills: ${bp.verbCount} contextual verb drills pairing core verbs with the new vocabulary.
+- activeRecallDrills: ${bp.recallCount} lexical active recall prompts in Croatian.
+- matchingPairs: ${bp.matchingCount} high-frequency Italian-Croatian pairs.
 - speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues. Omit productionTask.`,
       },
       {
@@ -255,16 +623,16 @@ function buildLessonSpecs(
         orderIndex: 3,
         type: "Vježba",
         titlePrefix: "Vježba: ",
-        estimatedMinutes: 16,
-        pedagogicalBrief: `Lesson Role: L3 — INTEGRIRANA VJEŽBA I KONTRASTIVNA PRAKSA
+        estimatedMinutes: bp.estimatedMinutesBase + 1,
+        pedagogicalBrief: `Lesson Role: L3 — INTEGRIRANA VJEŽBA I KONTRASTIVNA PRAKSA (${mod.cefr_level})
 - meta.title MUST start with "Vježba: " followed by the integrated skill focus in Croatian.
-- grammarNote: Concise Croatian cheat-sheet recap combining the module's grammar (L1) and key lexical rules (L2), highlighting contrastive edge cases (Croatian vs. Italian) and common mistakes in commonTraps.
-- vocabulary: 6 reinforcement/nuance items (including connectors, particles, or contrastive pairs) with Croatian explanations.
-- dialogue: Short, focused contextual warmup dialogue (6 Italian lines with Croatian translations) weaving together L1 grammar and L2 vocabulary.
-- clozeDrills: 5 intensive mixed cloze drills testing grammar + vocabulary together with tricky Italian distractors and Croatian whyExplanation.
-- verbDrills: 5 intensive verb drills covering irregulars, agreement, or tense/mood contrasts with Croatian whyExplanation.
-- activeRecallDrills: 4 mixed Croatian-to-Italian recall drills requiring simultaneous grammar and vocabulary accuracy (spokenPauseSeconds: 5 to 7).
-- matchingPairs: 5 to 6 contrastive Italian-Croatian pairs.
+- grammarNote: Concise Croatian cheat-sheet recap combining L1 grammar and L2 lexical rules, highlighting Croatian vs. Italian contrastive edge cases.
+- vocabulary: ${bp.vocabTargetMin} to ${bp.vocabTargetMax} reinforcement/nuance items (connectors, particles, contrastive pairs, idiomatic verbs).
+- dialogue: ${bp.dialogueLinesMin} to ${bp.dialogueLinesMax} Italian lines totaling ${bp.wordTargetMin}–${bp.wordTargetMax} Italian words weaving together L1 grammar and L2 vocabulary.
+- clozeDrills: ${bp.clozeCount} intensive mixed cloze drills with tricky Italian distractors and Croatian whyExplanation.
+- verbDrills: ${bp.verbCount} intensive verb drills covering irregulars, agreement, or tense/mood contrasts.
+- activeRecallDrills: ${bp.recallCount} mixed Croatian-to-Italian recall drills.
+- matchingPairs: ${bp.matchingCount} contrastive Italian-Croatian pairs.
 - speakingPrompts: 2 to 3 short spoken Italian phrases with Croatian cues. Omit productionTask.`,
       },
       {
@@ -273,16 +641,16 @@ function buildLessonSpecs(
         orderIndex: 4,
         type: "Razgovor",
         titlePrefix: "Razgovor: ",
-        estimatedMinutes: 18,
-        pedagogicalBrief: `Lesson Role: L4 — STVARNI RAZGOVOR I PRAGMATIKA
+        estimatedMinutes: bp.estimatedMinutesBase + 2,
+        pedagogicalBrief: `Lesson Role: L4 — STVARNI RAZGOVOR I PRAGMATIKA (${mod.cefr_level})
 - meta.title MUST start with "Razgovor: " followed by the real-world communicative scenario in Croatian.
-- grammarNote: Focus in Croatian on pragmatics, conversational fillers, turn-taking, and natural spoken-Italian phrasing (patternTable: 4 to 6 spoken discourse patterns; commonTraps: literal-translation traps from Croatian in speech).
-- vocabulary: 6 to 8 conversational expressions, fillers, and pragmatic phrases used in real Italian interaction, explained in Croatian.
-- dialogue: Longer, authentic multi-turn real-world Italian dialogue (8 to 10 lines with Croatian translations) ideal for listening and shadowing, with natural pacing and 1 to 3 keyTokens per line.
-- clozeDrills: 4 to 5 conversational-response cloze drills (choosing the most natural Italian reply or discourse marker; explanations & whyExplanation in Croatian).
-- verbDrills: 4 spoken-context verb drills drawn from realistic conversational turns (with Croatian whyExplanation).
-- activeRecallDrills: 3 to 4 Croatian-cue active recall drills simulating fast conversational turns in Italian (spokenPauseSeconds: 5 to 6).
-- matchingPairs: 5 to 6 conversational Italian-Croatian pairs.
+- grammarNote: Focus in Croatian on pragmatics, conversational fillers, turn-taking, and natural phrasing (commonTraps: literal-translation traps from Croatian).
+- vocabulary: ${bp.vocabTargetMin} to ${bp.vocabTargetMax} conversational expressions, discourse markers, and pragmatic phrases explained in Croatian.
+- dialogue: ${bp.dialogueLinesMin} to ${bp.dialogueLinesMax} Italian lines totaling ${bp.wordTargetMin}–${bp.wordTargetMax} Italian words ideal for listening and shadowing, with 1 to 3 keyTokens per line.
+- clozeDrills: ${bp.clozeCount} conversational-response cloze drills.
+- verbDrills: ${bp.verbCount} spoken-context verb drills.
+- activeRecallDrills: ${bp.recallCount} Croatian-cue active recall drills simulating fast conversational turns.
+- matchingPairs: ${bp.matchingCount} conversational Italian-Croatian pairs.
 - speakingPrompts: 2 to 3 realistic conversational Italian turns with Croatian cues and acceptableVariants. Omit productionTask.`,
       },
     ];
@@ -290,7 +658,220 @@ function buildLessonSpecs(
     specs.push(...allFour.slice(0, lessonsPerModule));
   }
 
+  if (singleLessonId) {
+    const matched = specs.filter((s) => s.lessonId === singleLessonId);
+    if (matched.length === 0) {
+      throw new Error(
+        `Lesson "${singleLessonId}" not found in selected module. Expected .L1–.L4.`
+      );
+    }
+    return matched;
+  }
+
   return specs;
+}
+
+function countWords(text: string): number {
+  return text
+    .replace(/[«»"“”„()[\]{}.,!?;:—–-]/g, " ")
+    .split(/[\s'’]+/)
+    .map((w) => w.trim())
+    .filter((w) => w.length > 0).length;
+}
+
+interface MutableCroatianField {
+  path: string;
+  text: string;
+  set: (val: string) => void;
+}
+
+function collectCroatianQualityFields(lesson: Lesson): MutableCroatianField[] {
+  const fields: MutableCroatianField[] = [
+    { path: "meta.title", text: lesson.meta.title, set: (v) => { lesson.meta.title = v; } },
+    { path: "meta.objective", text: lesson.meta.objective, set: (v) => { lesson.meta.objective = v; } },
+    { path: "grammarNote.headline", text: lesson.grammarNote.headline, set: (v) => { lesson.grammarNote.headline = v; } },
+    { path: "grammarNote.conciseRule", text: lesson.grammarNote.conciseRule, set: (v) => { lesson.grammarNote.conciseRule = v; } },
+    { path: "dialogue.setting", text: lesson.dialogue.setting, set: (v) => { lesson.dialogue.setting = v; } },
+  ];
+
+  if (lesson.grammarNote.quickHook) {
+    fields.push({ path: "grammarNote.quickHook", text: lesson.grammarNote.quickHook, set: (v) => { lesson.grammarNote.quickHook = v; } });
+  }
+  lesson.grammarNote.commonTraps.forEach((t, i) =>
+    fields.push({ path: `grammarNote.commonTraps[${i}]`, text: t, set: (v) => { lesson.grammarNote.commonTraps[i] = v; } })
+  );
+  lesson.grammarNote.commonTrapCards?.forEach((c, i) =>
+    fields.push({ path: `grammarNote.commonTrapCards[${i}].explanation`, text: c.explanation, set: (v) => { c.explanation = v; } })
+  );
+  lesson.grammarNote.croatianComparison?.forEach((c, i) => {
+    fields.push({ path: `grammarNote.croatianComparison[${i}].croatianLogic`, text: c.croatianLogic, set: (v) => { c.croatianLogic = v; } });
+    fields.push({ path: `grammarNote.croatianComparison[${i}].takeaway`, text: c.takeaway, set: (v) => { c.takeaway = v; } });
+  });
+  lesson.grammarNote.examples.forEach((e, i) =>
+    fields.push({ path: `grammarNote.examples[${i}].english`, text: e.english, set: (v) => { e.english = v; } })
+  );
+
+  lesson.vocabulary.forEach((v, i) => {
+    fields.push({ path: `vocabulary[${i}].english`, text: v.english, set: (val) => { v.english = val; } });
+    fields.push({ path: `vocabulary[${i}].partOfSpeech`, text: v.partOfSpeech, set: (val) => { v.partOfSpeech = val; } });
+    fields.push({ path: `vocabulary[${i}].usageNote`, text: v.usageNote, set: (val) => { v.usageNote = val; } });
+    fields.push({ path: `vocabulary[${i}].exampleEnglish`, text: v.exampleEnglish, set: (val) => { v.exampleEnglish = val; } });
+  });
+
+  lesson.dialogue.lines.forEach((l, i) => {
+    fields.push({ path: `dialogue.lines[${i}].english`, text: l.english, set: (val) => { l.english = val; } });
+    if (l.note) fields.push({ path: `dialogue.lines[${i}].note`, text: l.note, set: (val) => { l.note = val; } });
+    l.keyTokens.forEach((kt, j) => {
+      fields.push({ path: `dialogue.lines[${i}].keyTokens[${j}].contextualMeaning`, text: kt.contextualMeaning, set: (val) => { kt.contextualMeaning = val; } });
+      fields.push({ path: `dialogue.lines[${i}].keyTokens[${j}].grammarNote`, text: kt.grammarNote, set: (val) => { kt.grammarNote = val; } });
+    });
+  });
+
+  lesson.clozeDrills.forEach((d, i) => {
+    fields.push({ path: `clozeDrills[${i}].englishTranslation`, text: d.englishTranslation, set: (val) => { d.englishTranslation = val; } });
+    fields.push({ path: `clozeDrills[${i}].explanationEnglish`, text: d.explanationEnglish, set: (val) => { d.explanationEnglish = val; } });
+    if (d.whyExplanation) {
+      fields.push({ path: `clozeDrills[${i}].whyExplanation`, text: d.whyExplanation, set: (val) => { d.whyExplanation = val; } });
+    }
+  });
+
+  lesson.verbDrills.forEach((d, i) => {
+    fields.push({ path: `verbDrills[${i}].englishTranslation`, text: d.englishTranslation, set: (val) => { d.englishTranslation = val; } });
+    fields.push({ path: `verbDrills[${i}].explanationEnglish`, text: d.explanationEnglish, set: (val) => { d.explanationEnglish = val; } });
+    if (d.whyExplanation) {
+      fields.push({ path: `verbDrills[${i}].whyExplanation`, text: d.whyExplanation, set: (val) => { d.whyExplanation = val; } });
+    }
+  });
+
+  lesson.activeRecallDrills.forEach((d, i) => {
+    fields.push({ path: `activeRecallDrills[${i}].englishCue`, text: d.englishCue, set: (val) => { d.englishCue = val; } });
+    fields.push({ path: `activeRecallDrills[${i}].keyGrammarPoint`, text: d.keyGrammarPoint, set: (val) => { d.keyGrammarPoint = val; } });
+  });
+
+  lesson.matchingPairs?.forEach((mp, i) =>
+    fields.push({ path: `matchingPairs[${i}].croatian`, text: mp.croatian, set: (val) => { mp.croatian = val; } })
+  );
+
+  lesson.speakingPrompts?.forEach((sp, i) => {
+    fields.push({ path: `speakingPrompts[${i}].cueCroatian`, text: sp.cueCroatian, set: (val) => { sp.cueCroatian = val; } });
+    if (sp.whyExplanation) {
+      fields.push({ path: `speakingPrompts[${i}].whyExplanation`, text: sp.whyExplanation, set: (val) => { sp.whyExplanation = val; } });
+    }
+  });
+
+  return fields;
+}
+
+const RepairArraySchema = z.object({
+  repairs: z.array(
+    z.object({
+      index: z.number().int(),
+      croatian: z.string(),
+    })
+  ),
+});
+
+async function autoRepairLeakedCroatian(
+  ai: GoogleGenAI,
+  model: string,
+  lesson: Lesson
+): Promise<void> {
+  const fields = collectCroatianQualityFields(lesson);
+  const flagged: Array<{ index: number; field: MutableCroatianField }> = [];
+
+  fields.forEach((field, idx) => {
+    const prepass = applyLocalEnglishPrepass(field.text);
+    if (prepass) {
+      field.set(prepass);
+      field.text = prepass;
+    }
+    if (detectLeakedEnglish(field.text)) {
+      flagged.push({ index: idx, field });
+    }
+  });
+
+  if (flagged.length === 0) return;
+
+  const payload = flagged.map((f) => ({
+    index: f.index,
+    text: f.field.text,
+  }));
+
+  const res = await ai.models.generateContent({
+    model,
+    contents: [
+      {
+        role: "user",
+        parts: [
+          {
+            text: `Prevedi ili ispravi sljedeće stavke na prirodan, standardni hrvatski jezik (hrvatski). Zadrži citirane talijanske primjere ako postoje unutar objašnjenja. Vrati JSON { "repairs": [ { "index": <broj>, "croatian": "<hrvatski tekst>" } ] }.\n\n${JSON.stringify(payload)}`,
+          },
+        ],
+      },
+    ],
+    config: {
+      responseMimeType: "application/json",
+      responseJsonSchema: z.toJSONSchema(RepairArraySchema),
+      temperature: 0.1,
+    },
+  });
+
+  const raw = res.text?.trim() ?? '{"repairs":[]}';
+  const parsed = RepairArraySchema.parse(JSON.parse(raw));
+  for (const r of parsed.repairs) {
+    const target = fields[r.index];
+    if (target && r.croatian.trim()) {
+      target.set(r.croatian.trim());
+    }
+  }
+}
+
+function assertCefrAndCroatianQuality(lesson: Lesson): void {
+  const bp = CEFR_BLUEPRINTS[lesson.meta.cefrLevel];
+
+  if (lesson.vocabulary.length < bp.vocabMin) {
+    throw new Error(
+      `CEFR ${lesson.meta.cefrLevel} vocabulary count too low: got ${lesson.vocabulary.length}, expected at least ${bp.vocabMin}.`
+    );
+  }
+
+  const dialogueText = lesson.dialogue.lines.map((l) => l.italian).join(" ");
+  const wordCount = countWords(dialogueText);
+  if (wordCount < bp.wordMin) {
+    throw new Error(
+      `CEFR ${lesson.meta.cefrLevel} dialogue word count too low: got ${wordCount} words, expected at least ${bp.wordMin}.`
+    );
+  }
+
+  for (const drill of lesson.clozeDrills) {
+    if (drill.distractors.length < 2) {
+      throw new Error(
+        `clozeDrill "${drill.id}" has fewer than 2 valid distinct distractors after sanitization (got ${drill.distractors.length}).`
+      );
+    }
+  }
+  for (const vDrill of lesson.verbDrills) {
+    if (vDrill.distractors.length < 2) {
+      throw new Error(
+        `verbDrill "${vDrill.id}" has fewer than 2 valid distinct distractors after sanitization (got ${vDrill.distractors.length}).`
+      );
+    }
+  }
+
+  const fields = collectCroatianQualityFields(lesson);
+  const leaks: string[] = [];
+  for (const field of fields) {
+    const matched = detectLeakedEnglish(field.text);
+    if (matched) {
+      leaks.push(`${field.path} (matched "${matched}" in "${field.text.slice(0, 60)}")`);
+    }
+  }
+
+  if (leaks.length > 0) {
+    throw new Error(
+      `Croatian quality gate failed — detected leaked English in ${leaks.length} field(s): ${leaks.slice(0, 3).join("; ")}`
+    );
+  }
 }
 
 class DailyQuotaExhaustedError extends Error {
@@ -306,14 +887,16 @@ function parseDailyQuotaError(err: unknown): string | null {
   if (!is429) return null;
 
   const isPerDay = /PerDay/i.test(msg);
-  const delayMatch = msg.match(/retryDelay["']?\s*[:=]\s*["']?(\d+(?:\.\d+)?)s/i)
-    ?? msg.match(/retry in\s+(\d+(?:\.\d+)?)s/i);
+  const delayMatch =
+    msg.match(/retryDelay["']?\s*[:=]\s*["']?(\d+(?:\.\d+)?)s/i) ??
+    msg.match(/retry in\s+(\d+(?:\.\d+)?)s/i);
   const delaySeconds = delayMatch ? Number.parseFloat(delayMatch[1]) : 0;
 
   if (isPerDay || delaySeconds > 60) {
-    const resetHint = delaySeconds > 0
-      ? `Quota resets in ~${Math.ceil(delaySeconds / 60)} min (${Math.round(delaySeconds)}s).`
-      : "Daily quota (PerDay) reached; resets at midnight Pacific Time.";
+    const resetHint =
+      delaySeconds > 0
+        ? `Quota resets in ~${Math.ceil(delaySeconds / 60)} min (${Math.round(delaySeconds)}s).`
+        : "Daily quota (PerDay) reached; resets at midnight Pacific Time.";
     return resetHint;
   }
 
@@ -325,6 +908,27 @@ function isRetryableError(err: unknown): boolean {
   return /\b429\b|\b500\b|\b502\b|\b503\b|\b504\b|RESOURCE_EXHAUSTED|UNAVAILABLE|rate limit|quota|overloaded|high demand|ECONNRESET|ETIMEDOUT|fetch failed/i.test(
     msg
   );
+}
+
+function sanitizeDistractors(
+  answer: string,
+  rawDistractors: readonly string[]
+): string[] {
+  const answerNorm = answer.trim().toLowerCase();
+  const seen = new Set<string>();
+  const cleaned: string[] = [];
+
+  for (const item of rawDistractors) {
+    const trimmed = item.trim();
+    if (!trimmed) continue;
+    const norm = trimmed.toLowerCase();
+    if (norm === answerNorm || seen.has(norm)) continue;
+    seen.add(norm);
+    cleaned.push(trimmed);
+    if (cleaned.length >= 3) break;
+  }
+
+  return cleaned;
 }
 
 function normalizeGeneratedLesson(lesson: Lesson, spec: LessonSpec): Lesson {
@@ -354,7 +958,26 @@ function normalizeGeneratedLesson(lesson: Lesson, spec: LessonSpec): Lesson {
       title: normalizedTitle,
       grammarTags: normalizedTags,
     },
+    clozeDrills: lesson.clozeDrills.map((drill) => ({
+      ...drill,
+      answer: drill.answer.trim(),
+      distractors: sanitizeDistractors(drill.answer, drill.distractors),
+    })),
+    verbDrills: lesson.verbDrills.map((vDrill) => ({
+      ...vDrill,
+      conjugatedAnswer: vDrill.conjugatedAnswer.trim(),
+      distractors: sanitizeDistractors(
+        vDrill.conjugatedAnswer,
+        vDrill.distractors
+      ),
+    })),
   };
+}
+
+function resolveModelForSpec(options: CliOptions, level: CefrLevel): string {
+  if (options.modelOverride) return options.modelOverride;
+  if (level === "C1") return DEFAULT_MODEL_C1;
+  return DEFAULT_MODEL;
 }
 
 async function generateAndValidateLesson(
@@ -362,12 +985,13 @@ async function generateAndValidateLesson(
   model: string,
   spec: LessonSpec
 ): Promise<Lesson> {
+  const bp = CEFR_BLUEPRINTS[spec.module.cefr_level];
   let lastError: unknown = null;
 
   for (let attempt = 1; attempt <= MAX_RETRIES + 1; attempt++) {
     const retryNote =
       attempt > 1 && lastError instanceof Error
-        ? `\n\nPREVIOUS ATTEMPT FAILED VALIDATION: ${lastError.message}\nFix this issue strictly.`
+        ? `\n\nPREVIOUS ATTEMPT FAILED BECAUSE: ${lastError.message}. Fix this specifically in your new JSON (keep 100% Croatian in all translations/glosses/explanations, put 3 WRONG options ONLY in distractors, and meet CEFR ${spec.module.cefr_level} targets: ${bp.vocabTargetMin}–${bp.vocabTargetMax} vocab, ${bp.wordTargetMin}–${bp.wordTargetMax} dialogue words).`
         : "";
 
     const prompt = `Generate a complete Italian lesson as JSON with these exact metadata identifiers:
@@ -378,6 +1002,9 @@ async function generateAndValidateLesson(
 - meta.estimatedMinutes: ${spec.estimatedMinutes}
 - meta.title MUST start with: "${spec.titlePrefix}"
 - Suggested meta.grammarTags (snake_case): ${JSON.stringify(spec.module.grammar_tags)}
+
+CEFR ${spec.module.cefr_level} Quality Blueprint:
+${bp.styleInstruction}
 
 Parent Module Context:
 - Module Title: "${spec.module.title}"
@@ -424,8 +1051,13 @@ ${spec.pedagogicalBrief}${retryNote}`;
       }
 
       const parsedJson: unknown = JSON.parse(rawText);
-      const parsedLesson = LessonSchema.parse(parsedJson);
-      const lesson = normalizeGeneratedLesson(parsedLesson, spec);
+      const parsedGeminiLesson = GeminiLessonSchema.parse(parsedJson);
+      const lesson = normalizeGeneratedLesson(
+        mapGeminiLessonToDbLesson(parsedGeminiLesson),
+        spec
+      );
+
+      await autoRepairLeakedCroatian(ai, model, lesson);
 
       assertLessonQuality(lesson, {
         lessonId: spec.lessonId,
@@ -433,6 +1065,7 @@ ${spec.pedagogicalBrief}${retryNote}`;
         cefrLevel: spec.module.cefr_level,
         orderIndex: spec.orderIndex,
       });
+      assertCefrAndCroatianQuality(lesson);
 
       return lesson;
     } catch (err) {
@@ -475,6 +1108,7 @@ async function loadCachedLesson(spec: LessonSpec): Promise<Lesson | null> {
       cefrLevel: spec.module.cefr_level,
       orderIndex: spec.orderIndex,
     });
+    assertCefrAndCroatianQuality(lesson);
     return lesson;
   } catch {
     return null;
@@ -500,46 +1134,53 @@ function toLessonInsertRow(
 async function main() {
   const options = parseCliOptions();
   const targetModules = selectTargetModules(options);
-  const specs = buildLessonSpecs(targetModules, options.lessonsPerModule);
+  const specs = buildLessonSpecs(
+    targetModules,
+    options.lessonsPerModule,
+    options.lessonId
+  );
 
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim();
   const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
-  if (!supabaseUrl || !serviceRoleKey) {
+  if (!options.dryRun && (!supabaseUrl || !serviceRoleKey)) {
     throw new Error(
-      "Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in .env.local."
+      "Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in .env.local (or pass --dry-run)."
     );
   }
 
   const geminiApiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!geminiApiKey && !options.reuseCache) {
+  if (!geminiApiKey && !options.reuseCache && !options.dryRun) {
     throw new Error(
-      "Missing GEMINI_API_KEY in .env.local. Set GEMINI_API_KEY or pass --reuse-cache."
+      "Missing GEMINI_API_KEY in .env.local. Set GEMINI_API_KEY or pass --reuse-cache / --dry-run."
     );
   }
 
   await mkdir(LESSONS_DIR, { recursive: true });
 
-  const supabase = createClient<Database>(supabaseUrl, serviceRoleKey, {
-    auth: {
-      persistSession: false,
-      autoRefreshToken: false,
-    },
-  });
+  const supabase =
+    !options.dryRun && supabaseUrl && serviceRoleKey
+      ? createClient<Database>(supabaseUrl, serviceRoleKey, {
+          auth: {
+            persistSession: false,
+            autoRefreshToken: false,
+          },
+        })
+      : null;
 
-  // Ensure target modules exist in Supabase before upserting child lessons
-  const moduleRows = targetModules.map(toModuleInsertRow);
-  const { error: moduleUpsertError } = await supabase
-    .from("modules")
-    .upsert(moduleRows, { onConflict: "id" });
-  if (moduleUpsertError) {
-    throw new Error(
-      `Failed to ensure target modules exist: ${moduleUpsertError.message}`
-    );
+  if (supabase) {
+    const moduleRows = targetModules.map(toModuleInsertRow);
+    const { error: moduleUpsertError } = await supabase
+      .from("modules")
+      .upsert(moduleRows, { onConflict: "id" });
+    if (moduleUpsertError) {
+      throw new Error(
+        `Failed to ensure target modules exist: ${moduleUpsertError.message}`
+      );
+    }
   }
 
-  // Check which lesson IDs already exist in Supabase so interrupted runs resume cleanly
   const existingIds = new Set<string>();
-  if (!options.force) {
+  if (supabase && !options.force) {
     const { data: existingRows, error: fetchError } = await supabase
       .from("lessons")
       .select("id")
@@ -566,8 +1207,23 @@ async function main() {
     : null;
 
   console.log(
-    `Model: ${options.model} | Modules: ${targetModules.length} | Lessons queued: ${specs.length} | Delay: ${options.delayMs}ms | Force: ${options.force}`
+    `DryRun: ${options.dryRun} | Modules: ${targetModules.length} | Lessons queued: ${specs.length} | Delay: ${options.delayMs}ms | Force: ${options.force}`
   );
+
+  if (options.dryRun && !ai) {
+    for (const spec of specs) {
+      const bp = CEFR_BLUEPRINTS[spec.module.cefr_level];
+      const model = resolveModelForSpec(options, spec.module.cefr_level);
+      const cached = await loadCachedLesson(spec);
+      console.log(
+        `[DRY-RUN] ${spec.lessonId} (${spec.module.cefr_level} · ${spec.type}) | model=${model} | vocab=${bp.vocabTargetMin}-${bp.vocabTargetMax} (floor ${bp.vocabMin}) | words=${bp.wordTargetMin}-${bp.wordTargetMax} (floor ${bp.wordMin}) | cachedValid=${Boolean(cached)}`
+      );
+    }
+    console.log(
+      `\nDry-run complete (${specs.length} lesson specs validated; no GEMINI_API_KEY/Supabase writes performed).`
+    );
+    return;
+  }
 
   let generatedCount = 0;
   let skippedCount = 0;
@@ -575,8 +1231,9 @@ async function main() {
   let madeApiCallPreviously = false;
 
   for (let i = 0; i < specs.length; i++) {
-    const spec = specs[i];
+    const spec = specs[i]!;
     const progressLabel = `[${i + 1}/${specs.length}]`;
+    const model = resolveModelForSpec(options, spec.module.cefr_level);
 
     if (!options.force && existingIds.has(spec.lessonId)) {
       console.log(
@@ -612,11 +1269,11 @@ async function main() {
       }
 
       process.stdout.write(
-        `${progressLabel} Generating ${spec.lessonId} (${spec.type})... `
+        `${progressLabel} Generating ${spec.lessonId} (${spec.type}, model=${model})... `
       );
 
       try {
-        lesson = await generateAndValidateLesson(ai, options.model, spec);
+        lesson = await generateAndValidateLesson(ai, model, spec);
         usedApiCall = true;
         madeApiCallPreviously = true;
       } catch (err) {
@@ -634,29 +1291,32 @@ async function main() {
     const backupPath = path.join(LESSONS_DIR, `${spec.lessonId}.json`);
     await writeFile(backupPath, `${JSON.stringify(lesson, null, 2)}\n`, "utf8");
 
-    const row = toLessonInsertRow(lesson);
-    const { error: upsertError } = await supabase
-      .from("lessons")
-      .upsert(row, { onConflict: "id" });
+    if (supabase) {
+      const row = toLessonInsertRow(lesson);
+      const { error: upsertError } = await supabase
+        .from("lessons")
+        .upsert(row, { onConflict: "id" });
 
-    if (upsertError) {
-      failedCount++;
-      console.log(
-        `${usedApiCall ? "" : `${progressLabel} ${spec.lessonId} `}FAILED (Supabase upsert: ${upsertError.message})`
-      );
-      continue;
+      if (upsertError) {
+        failedCount++;
+        console.log(
+          `${usedApiCall ? "" : `${progressLabel} ${spec.lessonId} `}FAILED (Supabase upsert: ${upsertError.message})`
+        );
+        continue;
+      }
     }
 
     generatedCount++;
+    const wordCount = countWords(lesson.dialogue.lines.map((l) => l.italian).join(" "));
     console.log(
       usedApiCall
-        ? "OK (saved)"
-        : `${progressLabel} ${spec.lessonId} (${spec.type}) -> OK (saved from cache)`
+        ? `OK (${lesson.vocabulary.length} vocab, ${wordCount} words${supabase ? ", saved" : ", dry-run"})`
+        : `${progressLabel} ${spec.lessonId} (${spec.type}) -> OK (${lesson.vocabulary.length} vocab, ${wordCount} words${supabase ? ", saved from cache" : ", dry-run"})`
     );
   }
 
   console.log(
-    `\nSummary: ${generatedCount} saved, ${skippedCount} skipped, ${failedCount} failed (total ${specs.length}).`
+    `\nSummary: ${generatedCount} ${supabase ? "saved" : "validated"}, ${skippedCount} skipped, ${failedCount} failed (total ${specs.length}).`
   );
 
   if (failedCount > 0) {

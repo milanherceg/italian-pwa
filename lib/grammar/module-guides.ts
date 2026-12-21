@@ -1,6 +1,7 @@
 import type { Lesson } from "@/lib/schemas/lesson";
 import { A1_MODULE_GUIDES } from "./guides-a1";
 import { A2_B2_MODULE_GUIDES } from "./guides-a2-b2";
+import { C1_MODULE_GUIDES } from "./guides-c1";
 import type {
   CommonTrap,
   ContextExample,
@@ -22,6 +23,7 @@ export type {
 export const MODULE_GRAMMAR_GUIDES: Record<string, ModuleGrammarGuide> = {
   ...A1_MODULE_GUIDES,
   ...A2_B2_MODULE_GUIDES,
+  ...C1_MODULE_GUIDES,
 };
 
 function splitStemAndEnding(form: string): { stem: string; ending: string } {

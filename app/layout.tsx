@@ -6,6 +6,7 @@ import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
 import { OfflinePwaManager } from "@/components/pwa/OfflinePwaManager";
 import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
+import { WordInspectorProvider } from "@/components/word-inspector/GlobalWordInspector";
 import "./globals.css";
 
 const inter = Inter({
@@ -86,11 +87,13 @@ export default function RootLayout({
       </head>
       <body className="min-h-dvh overflow-x-clip bg-transparent text-foreground selection:bg-accent selection:text-accent-foreground">
         <SettingsProvider>
-          <AmbientBackground />
-          <WinterAtmosphere />
-          {children}
-          <QuickLookupLauncher />
-          <OfflinePwaManager />
+          <WordInspectorProvider>
+            <AmbientBackground />
+            <WinterAtmosphere />
+            {children}
+            <QuickLookupLauncher />
+            <OfflinePwaManager />
+          </WordInspectorProvider>
         </SettingsProvider>
       </body>
     </html>

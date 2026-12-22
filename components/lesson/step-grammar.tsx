@@ -2,6 +2,7 @@
 
 import { AlertCircle } from "lucide-react";
 import { AudioButton } from "@/components/lesson/audio-button";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import {
   Card,
   CardContent,
@@ -66,14 +67,14 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
                       lang="it"
                       className="text-sm font-semibold text-primary"
                     >
-                      {row.form}
+                      <InteractiveItalianText text={row.form} />
                     </span>
                   </div>
                   <div
                     lang="it"
                     className="min-w-0 self-center leading-relaxed text-foreground/90"
                   >
-                    {row.example}
+                    <InteractiveItalianText text={row.example} />
                   </div>
                 </div>
               ))}
@@ -95,7 +96,10 @@ export function StepGrammar({ grammarNote }: StepGrammarProps) {
                   lang="it"
                   className="text-base font-medium leading-snug text-foreground"
                 >
-                  {ex.italian}
+                  <InteractiveItalianText
+                    text={ex.italian}
+                    sentenceHr={getGrammarExampleHr(ex)}
+                  />
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
                   {getGrammarExampleHr(ex)}

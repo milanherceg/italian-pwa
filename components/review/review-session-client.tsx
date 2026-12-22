@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { MemoryStrengthDots } from "@/components/review/memory-strength-dots";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -1326,7 +1327,12 @@ function BackCardFace({
             lang="it"
             className="font-serif text-lg font-semibold text-foreground"
           >
-            {card.front_italian}
+            <InteractiveItalianText
+              text={card.front_italian}
+              fullSentence={sourceSentenceIt || card.front_italian}
+              sentenceHr={sourceSentenceHr || card.back_english}
+              sourceLabel={sourceLabel ?? undefined}
+            />
           </p>
           {!noAudioMode && audioText && (
             <CardAudioPills text={audioText} compact />
@@ -1394,7 +1400,11 @@ function BackCardFace({
                 lang="it"
                 className="text-sm italic leading-relaxed text-foreground"
               >
-                “{renderHighlightedSentence(sourceSentenceIt, card.front_italian)}”
+                “<InteractiveItalianText
+                  text={sourceSentenceIt}
+                  sentenceHr={sourceSentenceHr || card.back_english}
+                  sourceLabel={sourceLabel ?? undefined}
+                />”
               </p>
               {sourceSentenceHr && (
                 <p className="text-xs leading-relaxed text-muted-foreground">

@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { ItalianAccentBar } from "@/components/lesson/italian-accent-bar";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -702,7 +703,11 @@ export function WeakSpotsClient() {
                         className="mt-1 text-sm font-semibold text-foreground"
                         lang="it"
                       >
-                        {currentItem.italianTarget}
+                        <InteractiveItalianText
+                          text={currentItem.italianTarget}
+                          sentenceHr={currentItem.croatianCue}
+                          sourceLabel="Slabe točke"
+                        />
                       </p>
                     )}
 

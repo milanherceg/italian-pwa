@@ -20,6 +20,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -703,7 +704,12 @@ export function AlchemyClient({ embedded = false }: { embedded?: boolean }) {
                   lang="it"
                   className="font-serif text-lg leading-relaxed text-foreground sm:text-xl"
                 >
-                  {sentenceParts.before}
+                  <InteractiveItalianText
+                    text={sentenceParts.before}
+                    fullSentence={currentItem.fullSentence}
+                    sentenceHr={currentItem.croatianTranslation}
+                    sourceLabel="Alkemija riječi"
+                  />
                   <span
                     className={cn(
                       "mx-1 inline-flex min-w-16 items-center justify-center rounded-lg border px-2.5 py-0.5 font-sans text-base font-bold transition-colors",
@@ -714,9 +720,23 @@ export function AlchemyClient({ embedded = false }: { embedded?: boolean }) {
                           : "border-destructive/40 bg-destructive/10 text-destructive"
                     )}
                   >
-                    {hasAnswered ? currentItem.target : "___"}
+                    {hasAnswered ? (
+                      <InteractiveItalianText
+                        text={currentItem.target}
+                        fullSentence={currentItem.fullSentence}
+                        sentenceHr={currentItem.croatianTranslation}
+                        sourceLabel="Alkemija riječi"
+                      />
+                    ) : (
+                      "___"
+                    )}
                   </span>
-                  {sentenceParts.after}
+                  <InteractiveItalianText
+                    text={sentenceParts.after}
+                    fullSentence={currentItem.fullSentence}
+                    sentenceHr={currentItem.croatianTranslation}
+                    sourceLabel="Alkemija riječi"
+                  />
                 </p>
 
                 <Button

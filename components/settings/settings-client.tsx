@@ -705,6 +705,13 @@ export function SettingsClient({
                 />
 
                 <ToggleSwitch
+                  label="Naglasi klikabilne talijanske riječi"
+                  description="Prikazuje suptilnu točkastu crtu ispod talijanskih riječi koje možeš dodirnuti za prijevod i gramatičku analizu."
+                  checked={settings.highlightTappableWords}
+                  onChange={(v) => updateSetting("highlightTappableWords", v)}
+                />
+
+                <ToggleSwitch
                   label={t.settings.winterAtmosphereLabel}
                   description={t.settings.winterAtmosphereDescription}
                   checked={settings.winterAtmosphere}

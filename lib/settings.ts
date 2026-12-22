@@ -34,6 +34,7 @@ export const AppSettingsSchema = z.object({
   // Interface
   theme: z.enum(["light", "dark", "system"]).default("system"),
   showKeyboardHints: z.boolean().default(true),
+  highlightTappableWords: z.boolean().default(true),
   winterAtmosphere: z.boolean().default(true),
 });
 

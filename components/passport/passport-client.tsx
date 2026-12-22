@@ -23,6 +23,7 @@ import {
   type PassportStampData,
 } from "@/components/passport/PassportStamp";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -747,7 +748,11 @@ export function PassportClient() {
                           lang="it"
                           className="font-serif text-sm font-semibold text-foreground"
                         >
-                          {phrase.italian}
+                          <InteractiveItalianText
+                            text={phrase.italian}
+                            sentenceHr={phrase.croatian}
+                            sourceLabel={`Putovnica · ${activeStamp.stampTitle}`}
+                          />
                         </p>
                         <p className="text-xs text-muted-foreground">
                           {phrase.croatian}

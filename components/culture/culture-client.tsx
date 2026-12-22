@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { GestureSvg } from "@/components/culture/GestureSvg";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -302,7 +303,11 @@ export function CultureClient({ embedded = false }: { embedded?: boolean }) {
                         {g.italianName}
                       </span>
                       <CardTitle lang="it" className="font-serif text-lg leading-snug">
-                        {g.italianPhrase}
+                        <InteractiveItalianText
+                          text={g.italianPhrase}
+                          sentenceHr={g.croatianMeaning}
+                          sourceLabel={`Kultura · ${g.italianName}`}
+                        />
                       </CardTitle>
                       <CardDescription className="text-xs font-medium text-foreground/85">
                         {g.croatianMeaning}
@@ -337,7 +342,11 @@ export function CultureClient({ embedded = false }: { embedded?: boolean }) {
                           lang="it"
                           className="font-serif text-sm font-semibold text-foreground"
                         >
-                          {g.exampleIt}
+                          <InteractiveItalianText
+                            text={g.exampleIt}
+                            sentenceHr={g.exampleHr}
+                            sourceLabel={`Kultura · ${g.italianName}`}
+                          />
                         </p>
                         <p className="text-[11px] text-muted-foreground">
                           {g.exampleHr}
@@ -479,7 +488,11 @@ export function CultureClient({ embedded = false }: { embedded?: boolean }) {
                                 lang="it"
                                 className="font-serif text-sm font-semibold text-foreground"
                               >
-                                {s.italian}
+                                <InteractiveItalianText
+                                  text={s.italian}
+                                  sentenceHr={s.croatian}
+                                  sourceLabel={`Kultura · ${rule.titleHr}`}
+                                />
                               </p>
                               <p className="text-[11px] text-muted-foreground">
                                 {s.croatian}

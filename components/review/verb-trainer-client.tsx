@@ -25,6 +25,7 @@ import {
 } from "@/components/motion/MotionPrimitives";
 import { useActiveCefrLevel } from "@/components/shell/nav-items";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { KeycapBadge } from "@/components/ui/keycap-badge";
@@ -686,7 +687,12 @@ export function VerbTrainerClient({ embedded = false }: { embedded?: boolean }) 
           {/* Sentence with blank */}
           <div className="space-y-2.5 py-2">
             <p className="font-serif text-2xl leading-snug text-foreground sm:text-[1.7rem]">
-              {sentenceParts[0]}
+              <InteractiveItalianText
+                text={sentenceParts[0] ?? ""}
+                fullSentence={currentQuestion.completedSentence}
+                sentenceHr={currentQuestion.croatianCue}
+                sourceLabel={`Glagoli · ${currentQuestion.verb.infinitive}`}
+              />
               <span
                 className={cn(
                   "mx-1 inline-block min-w-[84px] border-b-2 px-2 text-center font-sans text-xl font-bold",
@@ -701,7 +707,12 @@ export function VerbTrainerClient({ embedded = false }: { embedded?: boolean }) 
                   ? currentQuestion.expectedAnswer
                   : selectedOption || typedAnswer || "___"}
               </span>
-              {sentenceParts[1]}
+              <InteractiveItalianText
+                text={sentenceParts[1] ?? ""}
+                fullSentence={currentQuestion.completedSentence}
+                sentenceHr={currentQuestion.croatianCue}
+                sourceLabel={`Glagoli · ${currentQuestion.verb.infinitive}`}
+              />
             </p>
             <p className="text-sm text-muted-foreground">
               {currentQuestion.croatianCue}
@@ -897,7 +908,11 @@ export function VerbTrainerClient({ embedded = false }: { embedded?: boolean }) 
                       </p>
                     )}
                     <p className="mt-1 text-xs font-medium text-foreground">
-                      {currentQuestion.completedSentence}
+                      <InteractiveItalianText
+                        text={currentQuestion.completedSentence}
+                        sentenceHr={currentQuestion.croatianCue}
+                        sourceLabel={`Glagoli · ${currentQuestion.verb.infinitive}`}
+                      />
                     </p>
                     <p className="mt-1 text-xs text-muted-foreground">
                       <span className="font-semibold text-foreground">Zašto? </span>

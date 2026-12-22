@@ -10,6 +10,7 @@ import {
   type SpeechEvalResult,
 } from "@/lib/lesson/buildExerciseQueue";
 import { speakItalian } from "@/lib/audio/italian-tts";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { cn } from "@/lib/utils";
 
 interface SpeechRecognitionAlternativeLike {
@@ -362,7 +363,11 @@ export function SpeakMicCard({
                       : "bg-secondary/70 text-muted-foreground"
                   )}
                 >
-                  {word}
+                  <InteractiveItalianText
+                    text={word}
+                    fullSentence={exercise.targetItalian}
+                    sentenceHr={exercise.cueCroatian}
+                  />
                 </span>
               );
             }

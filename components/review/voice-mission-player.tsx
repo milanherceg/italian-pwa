@@ -29,6 +29,7 @@ import {
 import { motion, useReducedMotion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { SESSION_NO_AUDIO_KEY } from "@/lib/audio/no-audio-mode";
 import {
@@ -1016,7 +1017,11 @@ export function VoiceMissionPlayer({ mission }: VoiceMissionPlayerProps) {
                     lang="it"
                     className="text-[15px] leading-relaxed font-medium text-foreground"
                   >
-                    {msg.textIt}
+                    <InteractiveItalianText
+                      text={msg.textIt}
+                      sentenceHr={msg.textHr}
+                      sourceLabel={`Misija · ${mission.title}`}
+                    />
                   </p>
 
                   {msg.showTranslation && msg.textHr && (
@@ -1179,7 +1184,11 @@ export function VoiceMissionPlayer({ mission }: VoiceMissionPlayerProps) {
             <div className="mt-2 flex items-center justify-between gap-2.5 rounded-2xl border border-amber-500/25 bg-amber-500/[0.08] p-3">
               <div className="min-w-0 flex-1 space-y-0.5">
                 <p lang="it" className="text-sm font-semibold text-foreground">
-                  {dynamicHint.it}
+                  <InteractiveItalianText
+                    text={dynamicHint.it}
+                    sentenceHr={dynamicHint.hr}
+                    sourceLabel={`Misija · ${mission.title}`}
+                  />
                 </p>
                 <p className="text-xs text-muted-foreground">
                   {dynamicHint.hr}

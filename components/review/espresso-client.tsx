@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { useActiveCefrLevel } from "@/components/shell/nav-items";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -557,9 +558,16 @@ export function EspressoClient() {
                     <span>{currentItem.tenseLabel}</span>
                   </div>
                   <h2 className="font-serif text-xl font-semibold text-foreground sm:text-2xl">
-                    {answered
-                      ? currentItem.completedSentence
-                      : currentItem.sentenceWithBlank}
+                    <InteractiveItalianText
+                      text={
+                        answered
+                          ? currentItem.completedSentence
+                          : currentItem.sentenceWithBlank
+                      }
+                      fullSentence={currentItem.completedSentence}
+                      sentenceHr={currentItem.croatianCue}
+                      sourceLabel="Espresso runda"
+                    />
                   </h2>
                   <p className="text-xs text-muted-foreground">
                     {currentItem.croatianCue}
@@ -594,7 +602,10 @@ export function EspressoClient() {
                   </Button>
                   {answered && (
                     <p className="text-sm font-medium text-foreground">
-                      «{currentItem.italianAudioText}»
+                      «<InteractiveItalianText
+                        text={currentItem.italianAudioText}
+                        sourceLabel="Espresso runda"
+                      />»
                     </p>
                   )}
                 </div>

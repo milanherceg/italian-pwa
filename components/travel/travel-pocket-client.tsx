@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { MenuScanner } from "@/components/travel/MenuScanner";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -269,7 +270,11 @@ export function TravelPocketClient() {
                       {phrase.croatian}
                     </p>
                     <p className="mt-1 text-base sm:text-lg font-bold text-foreground leading-snug break-words">
-                      {phrase.italian}
+                      <InteractiveItalianText
+                        text={phrase.italian}
+                        sentenceHr={phrase.croatian}
+                        sourceLabel="Putni džep"
+                      />
                     </p>
                     <p className="mt-1.5 text-xs font-mono text-primary/90 dark:text-primary break-words">
                       Izgovor: {phrase.phoneticHint}

@@ -24,6 +24,10 @@ import {
 } from "lucide-react";
 import { GrammarGuideSheet } from "@/components/grammar/GrammarGuideSheet";
 import { ExerciseRenderer } from "@/components/lesson/exercises/ExerciseRenderer";
+import {
+  InteractiveItalianInQuotes,
+  InteractiveItalianText,
+} from "@/components/word-inspector/InteractiveItalianText";
 import { Button } from "@/components/ui/button";
 import { KeycapBadge } from "@/components/ui/keycap-badge";
 import { useDrillShortcuts } from "@/hooks/useDrillShortcuts";
@@ -1509,12 +1513,27 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                       )}
                     </div>
 
+                    {feedback.isCorrect && feedback.correctAnswerDisplay && (
+                      <p
+                        className="mt-1 text-sm font-semibold text-foreground"
+                        lang="it"
+                      >
+                        <InteractiveItalianText
+                          text={feedback.correctAnswerDisplay}
+                          sourceLabel={`${lesson.meta.lessonId} · ${lesson.meta.title}`}
+                        />
+                      </p>
+                    )}
+
                     {!feedback.isCorrect && (
                       <p
                         className="mt-1 text-sm font-semibold text-foreground"
                         lang="it"
                       >
-                        {feedback.correctAnswerDisplay}
+                        <InteractiveItalianText
+                          text={feedback.correctAnswerDisplay}
+                          sourceLabel={`${lesson.meta.lessonId} · ${lesson.meta.title}`}
+                        />
                       </p>
                     )}
 
@@ -1524,7 +1543,10 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                         <span className="font-bold text-rose-700 dark:text-rose-300">
                           Zašto?{" "}
                         </span>
-                        <span>{feedback.whyExplanation}</span>
+                        <InteractiveItalianInQuotes
+                          text={feedback.whyExplanation}
+                          sourceLabel={`${lesson.meta.lessonId} · ${lesson.meta.title}`}
+                        />
                       </div>
                     )}
 
@@ -1542,7 +1564,10 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                           </button>
                         ) : (
                           <p className="mt-1 rounded-xl border border-emerald-500/25 bg-card/90 p-2.5 text-xs leading-relaxed text-foreground">
-                            {feedback.whyExplanation}
+                            <InteractiveItalianInQuotes
+                              text={feedback.whyExplanation}
+                              sourceLabel={`${lesson.meta.lessonId} · ${lesson.meta.title}`}
+                            />
                           </p>
                         )}
                       </div>

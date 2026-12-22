@@ -17,6 +17,7 @@ import {
   getMemoryStrength,
   MemoryStrengthDots,
 } from "@/components/review/memory-strength-dots";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
@@ -429,7 +430,12 @@ export function WordsLibraryClient() {
                           lang="it"
                           className="font-serif text-base font-semibold text-foreground"
                         >
-                          {card.front_italian}
+                          <InteractiveItalianText
+                            text={card.front_italian}
+                            fullSentence={sentenceIt || card.front_italian}
+                            sentenceHr={sentenceHr || card.back_english}
+                            sourceLabel="Moje riječi"
+                          />
                         </span>
                         <MemoryStrengthDots
                           state={card.state ?? 0}
@@ -495,7 +501,11 @@ export function WordsLibraryClient() {
                               lang="it"
                               className="text-sm italic leading-relaxed text-foreground"
                             >
-                              “{sentenceIt}”
+                              “<InteractiveItalianText
+                                text={sentenceIt}
+                                sentenceHr={sentenceHr || card.back_english}
+                                sourceLabel="Moje riječi"
+                              />”
                             </p>
                             {sentenceHr && (
                               <p className="text-xs text-muted-foreground">

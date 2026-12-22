@@ -18,6 +18,7 @@ import {
   X,
 } from "lucide-react";
 import type { ModuleGrammarGuide } from "@/lib/grammar/module-guides";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
 import { FALSE_FRIENDS } from "@/lib/curriculum/false-friends";
 import { REAL_ITALIAN_ITEMS } from "@/lib/curriculum/real-italian";
@@ -356,9 +357,10 @@ export function GrammarGuideSheet({
                               className="break-words text-sm font-medium leading-relaxed text-foreground"
                               lang="it"
                             >
-                              <HighlightedItalian
+                              <InteractiveItalianText
                                 text={ex.italian}
-                                highlight={ex.highlight}
+                                sentenceHr={ex.croatian}
+                                sourceLabel={`Gramatika · ${guide.title}`}
                               />
                             </p>
                             <p className="mt-0.5 break-words text-xs leading-relaxed text-muted-foreground">
@@ -408,10 +410,12 @@ export function GrammarGuideSheet({
                                   className="break-words text-base font-medium text-foreground"
                                   lang="it"
                                 >
-                                  {row.stem}
-                                  <strong className="font-bold text-primary dark:text-emerald-300">
-                                    {row.ending}
-                                  </strong>
+                                  <InteractiveItalianText
+                                    text={`${row.stem}${row.ending}`}
+                                    fullSentence={row.example || `${row.stem}${row.ending}`}
+                                    sentenceHr={row.translation}
+                                    sourceLabel={`Gramatika · ${guide.title}`}
+                                  />
                                 </span>
                               </div>
                               {row.example && (
@@ -419,7 +423,11 @@ export function GrammarGuideSheet({
                                   className="break-words text-sm leading-snug text-foreground/90"
                                   lang="it"
                                 >
-                                  {row.example}
+                                  <InteractiveItalianText
+                                    text={row.example}
+                                    sentenceHr={row.translation}
+                                    sourceLabel={`Gramatika · ${guide.title}`}
+                                  />
                                 </div>
                               )}
                             </div>
@@ -508,9 +516,10 @@ export function GrammarGuideSheet({
                         className="break-words text-base font-medium leading-relaxed text-foreground"
                         lang="it"
                       >
-                        <HighlightedItalian
+                        <InteractiveItalianText
                           text={ex.italian}
-                          highlight={ex.highlight}
+                          sentenceHr={ex.croatian}
+                          sourceLabel={`Gramatika · ${guide.title}`}
                         />
                       </p>
                       <p className="mt-1 break-words text-sm leading-relaxed text-muted-foreground">
@@ -543,13 +552,13 @@ export function GrammarGuideSheet({
                       <div className="flex items-start gap-2 rounded-xl border border-rose-500/25 bg-rose-500/10 px-3 py-2.5 text-sm text-rose-700 dark:text-rose-300">
                         <X aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
                         <span className="min-w-0 flex-1 break-words line-through" lang="it">
-                          {trap.wrong}
+                          <InteractiveItalianText text={trap.wrong} />
                         </span>
                       </div>
                       <div className="flex items-start gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-3 py-2.5 text-sm font-semibold text-emerald-800 dark:text-emerald-300">
                         <Check aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
                         <span className="min-w-0 flex-1 break-words" lang="it">
-                          {trap.right}
+                          <InteractiveItalianText text={trap.right} />
                         </span>
                       </div>
                     </div>
@@ -587,14 +596,23 @@ export function GrammarGuideSheet({
                               {item.titleHr}
                             </span>
                             <p className="mt-1 text-base font-semibold text-foreground" lang="it">
-                              {item.srsFront}
+                              <InteractiveItalianText
+                                text={item.srsFront}
+                                fullSentence={item.srsContext || item.srsFront}
+                                sentenceHr={item.srsBack}
+                                sourceLabel={`Stvarni jezik · ${guide.title}`}
+                              />
                             </p>
                             <p className="mt-0.5 text-sm text-muted-foreground">
                               {item.srsBack}
                             </p>
                             {item.srsContext && (
                               <p className="mt-2 rounded-lg bg-secondary px-2.5 py-1.5 text-xs text-foreground/85" lang="it">
-                                „{item.srsContext}”
+                                „<InteractiveItalianText
+                                  text={item.srsContext}
+                                  sentenceHr={item.srsBack}
+                                  sourceLabel={`Stvarni jezik · ${guide.title}`}
+                                />”
                               </p>
                             )}
                           </div>
@@ -655,7 +673,11 @@ export function GrammarGuideSheet({
                         <div className="flex items-start justify-between gap-3">
                           <div className="min-w-0 flex-1">
                             <p className="text-base font-semibold text-foreground" lang="it">
-                              {ff.italianWord}
+                              <InteractiveItalianText
+                                text={ff.italianWord}
+                                sentenceHr={ff.trueCroatian}
+                                sourceLabel={`Lažni prijatelji · ${guide.title}`}
+                              />
                             </p>
                             <p className="mt-1 text-xs text-rose-700 dark:text-rose-300">
                               Ne znači: <span className="line-through">{ff.trapCroatian}</span>{" "}

@@ -24,6 +24,7 @@ import type {
   WordBankExercise,
 } from "@/lib/lesson/buildExerciseQueue";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { cn } from "@/lib/utils";
 import { SpeakMicCard } from "./SpeakMicCard";
 
@@ -616,7 +617,14 @@ function FillBlankCard({
           className="mt-3 text-lg font-semibold leading-relaxed text-foreground sm:text-xl"
           lang="it"
         >
-          {before}
+          <InteractiveItalianText
+            text={before}
+            fullSentence={exercise.sentenceWithBlank.replace(
+              "___",
+              selectedOption ?? "___"
+            )}
+            sentenceHr={exercise.cueCroatian}
+          />
           <span
             className={cn(
               "mx-1 inline-flex min-w-20 items-center justify-center rounded-xl border-b-2 px-3 py-0.5 text-center font-bold transition-colors",
@@ -627,7 +635,14 @@ function FillBlankCard({
           >
             {selectedOption ?? "___"}
           </span>
-          {after}
+          <InteractiveItalianText
+            text={after}
+            fullSentence={exercise.sentenceWithBlank.replace(
+              "___",
+              selectedOption ?? "___"
+            )}
+            sentenceHr={exercise.cueCroatian}
+          />
         </p>
         <p className="mt-2.5 text-sm text-muted-foreground">
           {exercise.cueCroatian}
@@ -810,7 +825,7 @@ function ReadSelectCard({
           className="mt-3 text-lg font-semibold leading-snug text-foreground sm:text-xl"
           lang="it"
         >
-          {exercise.italianText}
+          <InteractiveItalianText text={exercise.italianText} />
         </p>
         <p className="mt-1.5 text-xs text-muted-foreground">
           Pročitaj talijansku rečenicu i odaberi točan hrvatski prijevod
@@ -925,7 +940,10 @@ function DialogueChoiceCard({
               {exercise.contextSpeaker}
             </div>
             <p className="mt-0.5 text-base font-semibold text-foreground" lang="it">
-              {exercise.contextItalian}
+              <InteractiveItalianText
+                text={exercise.contextItalian}
+                sentenceHr={exercise.contextCroatian}
+              />
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
               {exercise.contextCroatian}

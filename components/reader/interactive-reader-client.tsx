@@ -15,6 +15,8 @@ import {
   X,
 } from "lucide-react";
 import { useSettings } from "@/components/providers/SettingsProvider";
+import { useWordInspector } from "@/components/word-inspector/GlobalWordInspector";
+import { InteractiveItalianText } from "@/components/word-inspector/InteractiveItalianText";
 import { StoryAudioBar } from "@/components/reader/story-audio-bar";
 import { StoryQuizCard } from "@/components/reader/story-quiz-card";
 import {
@@ -216,6 +218,7 @@ export function InteractiveReaderClient({
   const router = useRouter();
   const { settings } = useSettings();
 
+  const { inspectWord } = useWordInspector();
   const [displayPrefs, setDisplayPrefs] = React.useState<ReaderDisplayPrefs>(
     DEFAULT_DISPLAY_PREFS
   );
@@ -431,8 +434,17 @@ export function InteractiveReaderClient({
     // Pause story playback (preserving activeSentenceIndex) and pronounce the tapped word
     selectSentence(sentence.index);
     speakWord(token.surface, 0.85);
-    setInspectorError(null);
-    setSelectedToken({ token, sentence });
+    inspectWord({
+      word: token.surface,
+      sentence: sentence.italian,
+      sentenceHr: getStorySentenceHr(sentence),
+      sourceLabel: `${isDialogue ? "Dijalog" : "Čitač"} · ${story.title}`,
+      vocabHint: {
+        lemma: token.lemma,
+        translationHr: getTokenMeaningHr(token),
+        grammarNoteHr: token.grammarNote,
+      },
+    });
   };
 
   const selectedNormLemma = selectedToken
@@ -937,9 +949,13 @@ export function InteractiveReaderClient({
                           {segments.map((seg, sIdx) => {
                             if (seg.type === "plain") {
                               return (
-                                <React.Fragment key={sIdx}>
-                                  {seg.text}
-                                </React.Fragment>
+                                <InteractiveItalianText
+                                  key={sIdx}
+                                  text={seg.text}
+                                  fullSentence={sentence.italian}
+                                  sentenceHr={getStorySentenceHr(sentence)}
+                                  sourceLabel={`${isDialogue ? "Dijalog" : "Čitač"} · ${story.title}`}
+                                />
                               );
                             }
 

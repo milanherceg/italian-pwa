@@ -1,0 +1,826 @@
+{
+  "meta": {
+    "lessonId": "C1.03.L1",
+    "moduleId": "C1.03",
+    "cefrLevel": "C1",
+    "orderIndex": 1,
+    "title": "Gramatika: Implicitne rečenice (gerundij, particip i infinitiv)",
+    "objective": "Ovladati sažimanjem složenih uzročnih, vremenskih, dopusnih i pogodbenih zavisnih rečenica u prirodne talijanske implicitne konstrukcije na razini C1.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "implicit_clauses_c1",
+      "gerundio_composto",
+      "participio_assoluto"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Govorna i stilska ekonomija: implicitne zavisne rečenice",
+    "conciseRule": "Na razini C1 suvremeni talijanski jezik izbjegava gomilanje veznika poput poiché, dopo che ili benché kad god subjekt glavne i zavisne rečenice ostaje isti. Umjesto toga poseže za implicitnim oblicima: jednostavnim i složenim gerundijem (avendo letto), apsolutnim participom prošlim (chiusa la riunione) i složenim infinitivom s prijedlozima (dopo aver esaminato, per non aver previsto). Ove konstrukcije donose ritam, sažetost i uredničku preciznost u govoru i pismu.",
+    "quickHook": "U čemu je fora? Dok hrvatski gotovo uvijek otvara punu zavisnu rečenicu (nakon što smo pregledali…, premda je znala…), talijanski jednostavno precrta veznik i osobu te sažme radnju u jedan jedini nelicni glagolski oblik. Pazite samo na subjekt: ako se subjekti razlikuju, apsolutni particip spašava stvar.",
+    "patternFormula": "[pur] + gerundio semplice/composto | participio passato + soggetto | dopo / per [non] + infinito passato",
+    "patternTable": [
+      {
+        "cue": "Uzrok ili pogodba (istodobno)",
+        "form": "gerundio semplice",
+        "example": "Lavorando in squadra, riduciamo i margini di errore."
+      },
+      {
+        "cue": "Uzrok (prethodna radnja)",
+        "form": "gerundio composto (avendo/essendo + p.p.)",
+        "example": "Avendo eluso la domanda, il ministro ha suscitato perplessità."
+      },
+      {
+        "cue": "Dopusna nijansa (premda / iako)",
+        "form": "pur + gerundio semplice/composto",
+        "example": "Pur essendo consapevole dei rischi, ha approvato il piano."
+      },
+      {
+        "cue": "Vremenski ili uzročni slijed (različit subjekt)",
+        "form": "participio passato assoluto",
+        "example": "Concluso il dibattito, la commissione si è ritirata."
+      },
+      {
+        "cue": "Vremenski slijed (isti subjekt)",
+        "form": "dopo + infinito passato",
+        "example": "Dopo aver ponderato i dati, abbiamo deciso di rinviare."
+      },
+      {
+        "cue": "Uzrok zbog propusta",
+        "form": "per non + infinito passato",
+        "example": "È stata sanzionata per non aver depositato il bilancio."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Glagolski prilozi u hrvatskom i talijanskom",
+        "croatianLogic": "Hrvatski glagolski prilog prošli (pročitavši, zaključivši) danas zvuči izrazito knjiški, pa govornici gotovo uvijek biraju pune rečenice s veznikom (nakon što je pročitao).",
+        "italianLogic": "Talijanski gerundio composto (avendo letto) i infinito passato (dopo aver letto) potpuno su živi oblici u poslovnom, novinarskom i obrazovanom svakodnevnom govoru.",
+        "takeaway": "Nemojte prevoditi doslovno preko poiché ili dopo che kada isti subjekt obavlja obje radnje."
+      },
+      {
+        "aspect": "Slaganje u rodu i broju kod apsolutnog participa",
+        "croatianLogic": "Hrvatski nema pravu analogiju bezličnom participu koji upravlja vlastitim subjektom ispred glavne rečenice.",
+        "italianLogic": "U apsolutnom participu (esaminata la proposta, ricevuti i pareri) particip se obvezno slaže u rodu i broju s imenicom koja slijedi.",
+        "takeaway": "Kod prijelaznih glagola particip se uvijek ravna prema objektu koji postaje njegov subjekt (letta la relazione)."
+      },
+      {
+        "aspect": "Dopusni prilog pur uz gerundij",
+        "croatianLogic": "Hrvatski dopusnost izražava veznicima premda, iako ili makar s ličnim glagolskim oblikom.",
+        "italianLogic": "Riječca pur ispred gerundija pretvara radnju u elegantnu dopusnu klauzu bez ikakvog konjunktiva (pur non condividendo la scelta).",
+        "takeaway": "Kad poželite izbjeći benché + congiuntivo kod istog subjekta, umetnite pur + gerundio."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje subjekata u gerundiju: ako gerundij nema vlastiti subjekt, talijanski ga automatski veže uz subjekt glavne rečenice.",
+      "Izostavljanje slaganja u rodu i broju kod apsolutnog participa (pogrešno: approvato le modifiche umjesto approvate le modifiche).",
+      "Korištenje infinitiva sadašnjeg umjesto prošlog nakon prijedloga dopo kada je radnja jasno dovršena prije glavnog glagola."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Approvato le nuove misure, il mercato ha reagito bene.",
+        "right": "Approvate le nuove misure, il mercato ha reagito bene.",
+        "explanation": "Apsolutni particip prijelaznog glagola mora se složiti u rodu i broju s imenicom le nuove misure."
+      },
+      {
+        "wrong": "Dopo leggere il rapporto, ha scritto la replica.",
+        "right": "Dopo aver letto il rapporto, ha scritto la replica.",
+        "explanation": "Prijedlog dopo u vremenskim implicitnim rečenicama obvezno traži složeni infinitiv prošli."
+      },
+      {
+        "wrong": "Pur avendo ragione lui, la proposta è stata respinta.",
+        "right": "Pur avendo lui ragione, la proposta è stata respinta.",
+        "explanation": "Ako se subjekt dopusnog gerundija razlikuje od subjekta glavne rečenice, preporučuje se navesti ga odmah iza glagola ili odabrati benché s konjunktivom."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Pur non disponendo di risorse ingenti, il consorzio è riuscito a venirne a capo in pochi mesi.",
+        "english": "Premda nije raspolagao velikim sredstvima, konzorcij se uspio izvući iz toga za nekoliko mjeseci.",
+        "highlight": "Pur non disponendo"
+      },
+      {
+        "italian": "Acquisiti i documenti contabili, i revisori hanno messo in luce diverse anomalie.",
+        "english": "Nakon što su prikupili računovodstvenu dokumentaciju, revizori su iznijeli na vidjelo više nepravilnosti.",
+        "highlight": "Acquisiti i documenti contabili"
+      },
+      {
+        "italian": "Il comitato è stato criticato per non aver ponderato le ricadute sociali della riforma.",
+        "english": "Odbor je kritiziran jer nije promislio društvene posljedice reforme.",
+        "highlight": "per non aver ponderato"
+      },
+      {
+        "italian": "Dopo essersi avvalso della consulenza legale, il direttore ha preferito riformulare la nota.",
+        "english": "Nakon što se poslužio pravnim savjetovanjem, ravnatelj je radije preoblikovao dopis.",
+        "highlight": "Dopo essersi avvalso"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "ciononostante",
+      "italian": "ciononostante",
+      "english": "unatoč tome, ipak",
+      "partOfSpeech": "prilog / veznik",
+      "usageNote": "Visoki, urednički i akademski registar; često stoji na početku rečenice nakon točke ili točke sa zarezom.",
+      "exampleItalian": "I dati erano frammentari; ciononostante, la tesi ha retto al vaglio critico.",
+      "exampleEnglish": "Podaci su bili nepotpuni; unatoč tome, teza je izdržala kritičku provjeru."
+    },
+    {
+      "lemma": "bensì",
+      "italian": "bensì",
+      "english": "nego, već (suprotno)",
+      "partOfSpeech": "veznik",
+      "usageNote": "Uvijek dolazi nakon niječnog dijela rečenice da ispravi tvrdnju; formalniji je od ma.",
+      "exampleItalian": "Non si tratta di un ritardo tecnico, bensì di una scelta politica deliberata.",
+      "exampleEnglish": "Ne radi se o tehničkom kašnjenju, već o namjernoj političkoj odluci."
+    },
+    {
+      "lemma": "laddove",
+      "italian": "laddove",
+      "english": "dok (suprotno); ondje gdje",
+      "partOfSpeech": "veznik",
+      "usageNote": "Elegantna zamjena za mentre ili dove u analitičkim i novinarskim tekstovima.",
+      "exampleItalian": "Il testo è limpido nelle premesse, laddove risulta ambiguo nelle conclusioni.",
+      "exampleEnglish": "Tekst je jasan u polazištima, dok je u zaključcima dvosmislen."
+    },
+    {
+      "lemma": "tutt'al più",
+      "italian": "tutt'al più",
+      "english": "u najboljem slučaju, najviše",
+      "partOfSpeech": "priložni izraz",
+      "usageNote": "Ograničava očekivanja ili ublažava tvrdnju u raspravi.",
+      "exampleItalian": "Non risolverà la crisi; tutt'al più potrà guadagnare qualche settimana.",
+      "exampleEnglish": "Neće riješiti krizu; u najboljem će slučaju dobiti nekoliko tjedana."
+    },
+    {
+      "lemma": "nondimeno",
+      "italian": "nondimeno",
+      "english": "ipak, svejedno, unatoč tomu",
+      "partOfSpeech": "prilog",
+      "usageNote": "Vrlo birani pismeni registar, sinonim za ciononostante.",
+      "exampleItalian": "La bozza presenta lacune; nondimeno, offre uno spunto prezioso.",
+      "exampleEnglish": "Nacrt ima praznina; svejedno pruža vrijedan poticaj."
+    },
+    {
+      "lemma": "a prescindere da",
+      "italian": "a prescindere da",
+      "english": "neovisno o, bez obzira na",
+      "partOfSpeech": "prijedložni izraz",
+      "usageNote": "Izdvaja jedan element iz rasprave; vrlo često u pravnom i poslovnom stilu.",
+      "exampleItalian": "A prescindere dalle divergenze iniziali, occorre trovare un'intesa.",
+      "exampleEnglish": "Neovisno o početnim nesuglasicama, valja postići dogovor."
+    },
+    {
+      "lemma": "venirne a capo",
+      "italian": "venirne a capo",
+      "english": "izići na kraj s čime, razriješiti zamršenu situaciju",
+      "partOfSpeech": "zamjenički glagolski izraz",
+      "usageNote": "Zamjenička čestica ne zamjenjuje problem ili zagonetku o kojoj se govori.",
+      "exampleItalian": "Dopo ore di verifiche, i tecnici non sono ancora riusciti a venirne a capo.",
+      "exampleEnglish": "Nakon sati provjera, tehničari još nisu uspjeli izići na kraj s tim."
+    },
+    {
+      "lemma": "farcela",
+      "italian": "farcela",
+      "english": "uspjeti, izdržati, stići",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Složena čestica ce + la ostaje nepromjenjiva; u složenom vremenu particip se slaže u ženskom rodu (ce l'ha fatta).",
+      "exampleItalian": "Pur lavorando sotto pressione, la redazione ce l'ha fatta a chiudere il numero.",
+      "exampleEnglish": "Premda je radila pod pritiskom, redakcija je uspjela zaključiti broj."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "snaći se, izvući se bez većih posljedica",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "U neutralnom i razgovornom govoru izražava snalažljivost u nezavidnoj situaciji.",
+      "exampleItalian": "Davanti a domande tanto insidiose, il portavoce se l'è cavata con eleganza.",
+      "exampleEnglish": "Pred tako nezgodnim pitanjima, glasnogovornik se elegantno izvukao."
+    },
+    {
+      "lemma": "prendersela",
+      "italian": "prendersela (con)",
+      "english": "uvrijediti se, naljutiti se (na koga)",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Bez prijedloga znači uzeti nešto k srcu; s con uvodi osobu na koju je ljutnja usmjerena.",
+      "exampleItalian": "Non prendertela per un rilievo metodologico: non era una critica personale.",
+      "exampleEnglish": "Nemoj se ljutiti zbog metodološke primjedbe: to nije bila osobna kritika."
+    },
+    {
+      "lemma": "mettere in luce",
+      "italian": "mettere in luce",
+      "english": "istaknuti, iznijeti na vidjelo, osvijetliti",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Uobičajena u izvješćima i akademskim radovima; snažnija od sottolineare.",
+      "exampleItalian": "L'indagine mette in luce una carenza strutturale negli investimenti.",
+      "exampleEnglish": "Istraživanje ističe strukturni manjak u ulaganjima."
+    },
+    {
+      "lemma": "trarre le conclusioni",
+      "italian": "trarre le conclusioni",
+      "english": "izvući zaključke",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "U talijanskom se uvijek koristi glagol trarre (ne fare).",
+      "exampleItalian": "Spetta ora al lettore trarre le conclusioni dai fatti esposti.",
+      "exampleEnglish": "Na čitatelju je sada da izvuče zaključke iz iznesenih činjenica."
+    },
+    {
+      "lemma": "alla luce di",
+      "italian": "alla luce di",
+      "english": "u svjetlu, s obzirom na",
+      "partOfSpeech": "prijedložni izraz",
+      "usageNote": "Uvodi novu činjenicu koja mijenja tumačenje situacije.",
+      "exampleItalian": "Alla luce delle ultime stime, conviene rivedere il bilancio.",
+      "exampleEnglish": "U svjetlu najnovijih procjena, isplati se revidirati proračun."
+    },
+    {
+      "lemma": "in sede di",
+      "italian": "in sede di",
+      "english": "tijekom, u okviru (rasprave, postupka)",
+      "partOfSpeech": "prijedložni izraz",
+      "usageNote": "Tipično za institucionalni, pravni i urednički jezik.",
+      "exampleItalian": "Il punto verrà chiarito in sede di approvazione definitiva.",
+      "exampleEnglish": "Ta će točka biti razjašnjena u okviru konačnog odobrenja."
+    },
+    {
+      "lemma": "svolgere un ruolo chiave",
+      "italian": "svolgere un ruolo chiave",
+      "english": "imati ključnu ulogu",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Prirodnija i formalnija kolokacija od fare un ruolo.",
+      "exampleItalian": "I comuni svolgono un ruolo chiave nella transizione energetica.",
+      "exampleEnglish": "Općine imaju ključnu ulogu u energetskoj tranziciji."
+    },
+    {
+      "lemma": "risultare vano",
+      "italian": "risultare vano",
+      "english": "pokazati se uzaludnim",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Formalniji parnjak izrazu essere inutile.",
+      "exampleItalian": "Senza il consenso locale, qualsiasi tentativo risulterebbe vano.",
+      "exampleEnglish": "Bez lokalnog pristanka svaki bi se pokušaj pokazao uzaludnim."
+    },
+    {
+      "lemma": "suscitare perplessità",
+      "italian": "suscitare perplessità",
+      "english": "izazvati nedoumice, pobuditi skepsu",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Odmjerena novinarska formulacija za kritičku reakciju.",
+      "exampleItalian": "La nomina dell'ex dirigente ha suscitato perplessità tra gli osservatori.",
+      "exampleEnglish": "Imenovanje bivšeg ravnatelja izazvalo je nedoumice među promatračima."
+    },
+    {
+      "lemma": "scalfire",
+      "italian": "scalfire",
+      "english": "okrhnuti, načeti, narušiti (ugled, sigurnost)",
+      "partOfSpeech": "glagol (-isc-)",
+      "usageNote": "U prenesenom značenju opisuje štetu koja tek površinski ili djelomično narušava cjelinu.",
+      "exampleItalian": "Le polemiche non hanno minimamente scalfito la credibilità dell'istituto.",
+      "exampleEnglish": "Polemike nisu ni najmanje narušile vjerodostojnost instituta."
+    },
+    {
+      "lemma": "eludere",
+      "italian": "eludere",
+      "english": "izbjeći, zaobići (pitanje, nadzor)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Precizniji i stroži glagol od evitare kad je riječ o pravilima ili odgovornosti.",
+      "exampleItalian": "Non possiamo eludere il nodo dei costi a lungo termine.",
+      "exampleEnglish": "Ne možemo zaobići ključno pitanje dugoročnih troškova."
+    },
+    {
+      "lemma": "ponderare",
+      "italian": "ponderare",
+      "english": "pomno odvagnuti, promisliti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Visoki registar; naglašava promišljenu procjenu prije odluke.",
+      "exampleItalian": "Prima di replicare, conviene ponderare ogni singola parola.",
+      "exampleEnglish": "Prije odgovora vrijedi odvagnuti svaku pojedinu riječ."
+    },
+    {
+      "lemma": "avvalersi di",
+      "italian": "avvalersi di",
+      "english": "poslužiti se, koristiti se (pravom, stručnjakom)",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Složeni oblici tvore se s essere i participom avvalso.",
+      "exampleItalian": "L'ente si è avvalso di un collegio di revisori indipendenti.",
+      "exampleEnglish": "Ustanova se poslužila vijećem neovisnih revizora."
+    },
+    {
+      "lemma": "sottintendere",
+      "italian": "sottintendere",
+      "english": "podrazumijevati, neizravno sugerirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Particip prošli glasi sottinteso.",
+      "exampleItalian": "Quella frase sottintende una sfiducia profonda verso la dirigenza.",
+      "exampleEnglish": "Ta rečenica neizravno sugerira duboko nepovjerenje prema vodstvu."
+    },
+    {
+      "lemma": "incombere",
+      "italian": "incombere (su)",
+      "english": "prijetiti, nadvijati se; pasti na teret",
+      "partOfSpeech": "glagol",
+      "usageNote": "Opisuje neposrednu prijetnju ili tešku obvezu koja čeka.",
+      "exampleItalian": "Sul bilancio incombono spese impreviste dovute al caro energia.",
+      "exampleEnglish": "Na proračun se nadvijaju nepredviđeni troškovi zbog skupoće energije."
+    },
+    {
+      "lemma": "la ricaduta",
+      "italian": "la ricaduta",
+      "english": "posljedica, odjek, učinak (najčešće u množini)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U množini le ricadute označava konkretne ekonomske ili društvene učinke odluke.",
+      "exampleItalian": "La misura avrà ricadute positive soprattutto sulle piccole imprese.",
+      "exampleEnglish": "Mjera će imati pozitivne učinke ponajprije na mala poduzeća."
+    }
+  ],
+  "dialogue": {
+    "setting": "Redakcijski sastanak uglednog talijanskog tjednika. Glavna urednica Elena i analitičar Marco raspravljaju o nacrtu članka o reformi lokalnog javnog prijevoza.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "italian": "Letta con attenzione la tua bozza, Marco, devo dirti che l'impianto argomentativo regge, pur mancando ancora un passaggio sulle ricadute sociali.",
+        "english": "Nakon što sam pažljivo pročitala tvoj nacrt, Marco, moram ti reći da argumentacijska struktura stoji, premda još nedostaje odlomak o društvenim učincima.",
+        "note": "Apsolutni particip letta la bozza slaže se u ženskom rodu jednine s imenicom bozza.",
+        "keyTokens": [
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Lo immaginavo. Avendo dovuto consegnare il pezzo in anticipo, ho preferito non eludere i dati di bilancio, rimandando l'analisi sui pendolari alla revisione finale.",
+        "english": "To sam i pretpostavljao. Budući da sam članak morao predati ranije, radije nisam zaobišao proračunske podatke, odgodivši analizu o dnevnim migrantima za završnu reviziju.",
+        "note": "Gerundio composto (avendo dovuto) izražava uzrok koji prethodi glavnoj radnji.",
+        "keyTokens": [
+          {
+            "surface": "eludere",
+            "lemma": "eludere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "izbjeći, zaobići (pitanje, nadzor)",
+            "grammarNote": "Precizniji i stroži glagol od evitare kad je riječ o pravilima ili odgovornosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Capisco la fretta; ciononostante, i lettori si aspettano un giudizio netto. Chiusa la fase di consultazione, l'assessorato non può più limitarsi a promesse generiche.",
+        "english": "Razumijem žurbu; unatoč tome, čitatelji očekuju jasnu ocjenu. Sada kad je završena faza savjetovanja, odjel se više ne može ograničavati na općenita obećanja.",
+        "note": "Apsolutni particip chiusa la fase zamjenjuje rečenicu ora che la fase è chiusa.",
+        "keyTokens": [
+          {
+            "surface": "ciononostante",
+            "lemma": "ciononostante",
+            "partOfSpeech": "prilog / veznik",
+            "contextualMeaning": "unatoč tome, ipak",
+            "grammarNote": "Visoki, urednički i akademski registar; često stoji na početku rečenice nakon točke ili točke sa zarezom."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto. Anzi, il documento stesso sottintende che, non avendo reperito fondi statali aggiuntivi, il comune dovrà ridurre alcune linee periferiche.",
+        "english": "Upravo tako. Štoviše, sam dokument neizravno sugerira da će općina, budući da nije pribavila dodatna državna sredstva, morati ukinuti neke prigradske linije.",
+        "note": "Niječni gerundio composto (non avendo reperito) sažima uzročnu zavisnu rečenicu.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Questa è la vera notizia. Pur non volendo alimentare allarmismi, non possiamo tacere una scelta che rischia di penalizzare chi abita fuori dal centro.",
+        "english": "To je prava vijest. Premda ne želimo poticati uzbunu, ne možemo prešutjeti odluku koja bi mogla kazniti one koji žive izvan središta.",
+        "note": "Pur + gerundio stvara elegantnu dopusnu nijansu.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Dopo essermi confrontato con due esperti di mobilità, ho concluso che non si tratta di inefficienza operativa, bensì di una priorità politica mal ponderata.",
+        "english": "Nakon što sam razgovarao s dvojicom stručnjaka za mobilnost, zaključio sam da se ne radi o operativnoj neučinkovitosti, već o loše odvagnutom političkom prioritetu.",
+        "note": "Dopo essermi confrontato: povratni infinitiv prošli zadržava slaganje s muškim subjektom.",
+        "keyTokens": [
+          {
+            "surface": "bensì",
+            "lemma": "bensì",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "nego, već (suprotno)",
+            "grammarNote": "Uvijek dolazi nakon niječnog dijela rečenice da ispravi tvrdnju; formalniji je od ma."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Ottima sintesi. Inseriscila nell'apertura. Un'altra osservazione: il secondo paragrafo è tagliente, laddove il terzo risulta un po' troppo cautelativo.",
+        "english": "Izvrstan sažetak. Uvrsti ga u uvod. Još jedna opaska: drugi odlomak je oštar, dok je treći pomalo preoprezan.",
+        "note": "Laddove uvodi suprotnost između dvaju dijelova teksta.",
+        "keyTokens": [
+          {
+            "surface": "laddove",
+            "lemma": "laddove",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "dok (suprotno); ondje gdje",
+            "grammarNote": "Elegantna zamjena za mentre ili dove u analitičkim i novinarskim tekstovima."
+          },
+          {
+            "surface": "troppo",
+            "lemma": "troppo",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "previše",
+            "grammarNote": "Ispred pridjeva nepromjenjiv, ispred imenice se slaže u rodu i broju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ammetto di essere stato prudente per non aver ancora ricevuto la smentita ufficiale dell'azienda dei trasporti. Tutt'al più posso citare le verbali della commissione.",
+        "english": "Priznajem da sam bio oprezan jer još nisam primio službeni demanti prijevozničkog poduzeća. U najboljem slučaju mogu navesti zapisnike odbora.",
+        "note": "Per non aver ancora ricevuto izražava uzrok zbog radnje koja se još nije dogodila.",
+        "keyTokens": [
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          },
+          {
+            "surface": "Tutt'al più",
+            "lemma": "tutt'al più",
+            "partOfSpeech": "priložni izraz",
+            "contextualMeaning": "u najboljem slučaju, najviše",
+            "grammarNote": "Ograničava očekivanja ili ublažava tvrdnju u raspravi."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Meglio ancora: avvalendoti dei verbali pubblici, metti in luce la contraddizione senza esporti a contestazioni legali.",
+        "english": "Još bolje: služeći se javnim zapisnicima, ističeš proturječnost bez izlaganja pravnim osporavanjima.",
+        "note": "Avvalendoti: zamjenička čestica ti veže se na kraj gerundija.",
+        "keyTokens": [
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto, non è un testo semplice da chiudere, ma alla luce di questi rilievi credo che riusciremo a venirne a capo entro stasera.",
+        "english": "Savršeno, nije to tekst koji je lako zaključiti, ali u svjetlu ovih primjedbi vjerujem da ćemo uspjeti izići na kraj s njim do večeras.",
+        "note": "Venirne a capo znači uspješno privesti kraju složen zadatak.",
+        "keyTokens": [
+          {
+            "surface": "alla luce di",
+            "lemma": "alla luce di",
+            "partOfSpeech": "prijedložni izraz",
+            "contextualMeaning": "u svjetlu, s obzirom na",
+            "grammarNote": "Uvodi novu činjenicu koja mijenja tumačenje situacije."
+          },
+          {
+            "surface": "venirne a capo",
+            "lemma": "venirne a capo",
+            "partOfSpeech": "zamjenički glagolski izraz",
+            "contextualMeaning": "izići na kraj s čime, razriješiti zamršenu situaciju",
+            "grammarNote": "Zamjenička čestica ne zamjenjuje problem ili zagonetku o kojoj se govori."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Ne sono certa. Ricordati soltanto di non prendertela se dovremo tagliare qualche cifra in sede di impaginazione.",
+        "english": "Sigurna sam u to. Samo se sjeti da se ne ljutiš ako budemo morali skratiti pokoj broj tijekom prijeloma.",
+        "note": "In sede di impaginazione je tipičan profesionalni izraz.",
+        "keyTokens": [
+          {
+            "surface": "in sede di",
+            "lemma": "in sede di",
+            "partOfSpeech": "prijedložni izraz",
+            "contextualMeaning": "tijekom, u okviru (rasprave, postupka)",
+            "grammarNote": "Tipično za institucionalni, pravni i urednički jezik."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Assolutamente no. Una volta rifinite le ultime due frasi, ti mando la versione definitiva e la chiudiamo.",
+        "english": "Nipošto. Čim doradim posljednje dvije rečenice, šaljem ti konačnu verziju i zaključujemo je.",
+        "note": "Una volta + apsolutni particip naglašava trenutak završetka radnje.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cl1",
+      "sentenceWithBlank": "___ tutte le verifiche preliminari, la commissione ha autorizzato l'avvio dei lavori.",
+      "answer": "Espletate",
+      "distractors": [
+        "Espletato",
+        "Espletando",
+        "Espletare"
+      ],
+      "englishTranslation": "Nakon što su obavljene sve prethodne provjere, povjerenstvo je odobrilo početak radova.",
+      "grammarTag": "participio_assoluto",
+      "explanationEnglish": "Apsolutni particip slaže se u rodu i broju s imenicom ženskog roda množine tutte le verifiche.",
+      "whyExplanation": "Za razliku od hrvatskog gdje biste rekli nakon što su obavljene, talijanski sažima prijelazni glagol u particip koji se obvezno ravna prema objektu (tutte le verifiche)."
+    },
+    {
+      "id": "cl2",
+      "sentenceWithBlank": "___ di un budget limitato, il festival è riuscito a richiamare ospiti internazionali.",
+      "answer": "Pur disponendo",
+      "distractors": [
+        "Dopo disporre",
+        "Avendo disposto",
+        "Disposto"
+      ],
+      "englishTranslation": "Premda raspolaže ograničenim proračunom, festival je uspio privući međunarodne goste.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Dopusnu nijansu uz isti subjekt najprirodnije izražava pur + gerundio.",
+      "whyExplanation": "Izvorni govornik bira pur disponendo umjesto punog benché disponga jer rečenica dobiva elegantan ritam bez dodatnog konjunktiva."
+    },
+    {
+      "id": "cl3",
+      "sentenceWithBlank": "Il direttore si è dimesso ___ aver concordato la strategia con il consiglio.",
+      "answer": "per non",
+      "distractors": [
+        "dopo non",
+        "pur non",
+        "senza non"
+      ],
+      "englishTranslation": "Ravnatelj je dao ostavku jer nije usuglasio strategiju s vijećem.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Uzrok zbog propuštene radnje uvodi se konstrukcijom per non + infinito passato.",
+      "whyExplanation": "Talijanski koristi per + infinitiv prošli da izravno imenuje uzrok posljedice (ostavke), umjesto opisne rečenice s perché non aveva."
+    },
+    {
+      "id": "cl4",
+      "sentenceWithBlank": "___ il fascicolo in fretta, l'avvocato non si è accorto della clausola nascosta.",
+      "answer": "Avendo scorso",
+      "distractors": [
+        "Scorrendo",
+        "Scorso",
+        "Essendo scorso"
+      ],
+      "englishTranslation": "Budući da je na brzinu preletio spis, odvjetnik nije primijetio skrivenu odredbu.",
+      "grammarTag": "gerundio_composto",
+      "explanationEnglish": "Prijelazni glagol scorrere tvori složeni gerundij s pomoćnim glagolom avere.",
+      "whyExplanation": "Složeni gerundij jasno smješta čitanje spisa prije trenutka neopažanja odredbe, čime izbjegava višeznačnost jednostavnog gerundija scorrendo."
+    },
+    {
+      "id": "cl5",
+      "sentenceWithBlank": "Dopo ___ della consulenza tecnica, il comune ha modificato il tracciato.",
+      "answer": "essersi avvalso",
+      "distractors": [
+        "aver avvalso",
+        "essersi avvalsa",
+        "avvalendosi"
+      ],
+      "englishTranslation": "Nakon što se poslužio tehničkim savjetovanjem, općina je izmijenila trasu.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Povratni glagol avvalersi nakon prijedloga dopo traži infinitiv prošli s essere i slaganje sa subjektom il comune.",
+      "whyExplanation": "Hrvatski govori općina je ženskog roda, no talijanski il comune je muškog roda, pa particip mora glasiti avvalso."
+    },
+    {
+      "id": "cl6",
+      "sentenceWithBlank": "La legge tutela le grandi imprese, ___ penalizza i piccoli laboratori artigiani.",
+      "answer": "laddove",
+      "distractors": [
+        "bensì",
+        "ciononostante",
+        "tutt'al più"
+      ],
+      "englishTranslation": "Zakon štiti velika poduzeća, dok kažnjava male obrtničke radionice.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Veznik laddove u analitičkom stilu suprotstavlja dvije paralelne činjenice.",
+      "whyExplanation": "Dok hrvatski ovdje jednostavno poseže za veznikom dok, talijanski urednički stil bira laddove umjesto mentre radi veće preciznosti i težine."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "vd1",
+      "infinitive": "esaminare",
+      "tense": "participio passato assoluto",
+      "person": "f. pl. (le proposte)",
+      "contextSentenceWithBlank": "___ le proposte emerse dal dibattito, il sindaco ha annunciato la decisione.",
+      "conjugatedAnswer": "Esaminate",
+      "distractors": [
+        "Esaminato",
+        "Esaminati",
+        "Esaminata"
+      ],
+      "englishTranslation": "Nakon što je razmotrio prijedloge proizašle iz rasprave, gradonačelnik je objavio odluku.",
+      "explanationEnglish": "Particip apsolutni slaže se s imenicom ženskog roda množine le proposte.",
+      "whyExplanation": "Za razliku od bezličnog hrvatskog glagolskog priloga prošlog (razmotrivši), talijanski particip obvezno prima rod i broj objekta."
+    },
+    {
+      "id": "vd2",
+      "infinitive": "ponderare",
+      "tense": "gerundio composto",
+      "person": "implicito (istodobni subjekt)",
+      "contextSentenceWithBlank": "Non ___ adeguatamente i costi, il progetto si è rivelato insostenibile.",
+      "conjugatedAnswer": "avendo ponderato",
+      "distractors": [
+        "essendo ponderato",
+        "ponderando",
+        "avendo ponderati"
+      ],
+      "englishTranslation": "Budući da nisu prikladno odvagnuli troškove, projekt se pokazao neodrživim.",
+      "explanationEnglish": "Uzročni složeni gerundij prijelaznog glagola tvori se pomoću avendo + particip nepromjenjivog oblika.",
+      "whyExplanation": "Ovdje talijanski bira složeni oblik jer se procjena troškova morala dogoditi prije nego što se projekt pokazao neodrživim."
+    },
+    {
+      "id": "vd3",
+      "infinitive": "rendersi conto",
+      "tense": "infinito passato",
+      "person": "m. sg.",
+      "contextSentenceWithBlank": "Dopo ___ dell'equivoco, il relatore ha chiesto scusa alla platea.",
+      "conjugatedAnswer": "essersi reso conto",
+      "distractors": [
+        "aver reso conto",
+        "essersi resa conto",
+        "rendendosi conto"
+      ],
+      "englishTranslation": "Nakon što je shvatio nesporazum, predavač se ispričao publici.",
+      "explanationEnglish": "Povratni glagolski izraz nakon prijedloga dopo traži složeni infinitiv s essere.",
+      "whyExplanation": "Zamjenica si veže se na infinitiv pomoćnog glagola (essersi), a particip se slaže s govornikom muškog roda (il relatore)."
+    },
+    {
+      "id": "vd4",
+      "infinitive": "sapere",
+      "tense": "gerundio semplice (dopusni)",
+      "person": "implicito",
+      "contextSentenceWithBlank": "Pur ___ che il voto era in bilico, ha scelto di non modificare la relazione.",
+      "conjugatedAnswer": "sapendo",
+      "distractors": [
+        "saputo",
+        "sapesse",
+        "avendo saputo"
+      ],
+      "englishTranslation": "Premda je znao da je glasanje neizvjesno, odlučio je ne mijenjati izvješće.",
+      "explanationEnglish": "Uz dopusni prilog pur koristi se gerundij za istodobno stanje znanja.",
+      "whyExplanation": "Istodobnost stanja znanja i odluke čini jednostavni gerundij prirodnijim i sažetijim od pune rečenice benché sapesse."
+    },
+    {
+      "id": "vd5",
+      "infinitive": "concludere",
+      "tense": "participio passato assoluto",
+      "person": "m. sg. (il vertice)",
+      "contextSentenceWithBlank": "___ il vertice europeo, le delegazioni hanno diffuso un comunicato congiunto.",
+      "conjugatedAnswer": "Concluso",
+      "distractors": [
+        "Conclusa",
+        "Concludendo",
+        "Concludere"
+      ],
+      "englishTranslation": "Po završetku europskog sastanka na vrhu, izaslanstva su objavila zajedničko priopćenje.",
+      "explanationEnglish": "Particip prošli glagola concludere je nepravilan (concluso) i slaže se s imenicom il vertice.",
+      "whyExplanation": "Apsolutni particip omogućuje gladak prijelaz između različitih subjekata (sastanak na vrhu i izaslanstva) bez teške konstrukcije dopo che si è concluso."
+    },
+    {
+      "id": "vd6",
+      "infinitive": "eludere",
+      "tense": "infinito passato",
+      "person": "implicito",
+      "contextSentenceWithBlank": "L'ente è stato multato per ___ gli obblighi di trasparenza previsti dalla norma.",
+      "conjugatedAnswer": "aver eluso",
+      "distractors": [
+        "essere eluso",
+        "eludendo",
+        "eludere"
+      ],
+      "englishTranslation": "Ustanova je novčano kažnjena jer je zaobišla obveze transparentnosti propisane normom.",
+      "explanationEnglish": "Nakon prijedloga per prijelazni glagol eludere traži složeni infinitiv prošli (nepravilni particip eluso).",
+      "whyExplanation": "Talijanski infinitiv prošli precizno povezuje prošlo kršenje pravila s izrečenom kaznom bez ponavljanja subjekta."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "ar1",
+      "englishCue": "Nakon što su pročitali izvješće, članovi odbora izrazili su nedoumice.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Letto il rapporto, i membri del comitato hanno suscitato perplessità.",
+      "acceptableVariants": [
+        "Dopo aver letto il rapporto, i membri del comitato hanno espresso perplessità.",
+        "Avendo letto il rapporto, i membri del comitato hanno manifestato perplessità."
+      ],
+      "keyGrammarPoint": "Apsolutni particip ili složeni infinitiv nakon dopo za završenu prethodnu radnju."
+    },
+    {
+      "id": "ar2",
+      "englishCue": "Premda nije raspolagala velikim proračunom, redakcija je uspjela.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Pur non disponendo di un grande budget, la redazione ce l'ha fatta.",
+      "acceptableVariants": [
+        "Pur non avendo un grande budget, la redazione ce l'ha fatta."
+      ],
+      "keyGrammarPoint": "Dopusni pur + gerundio i zamjenički glagol farcela."
+    },
+    {
+      "id": "ar3",
+      "englishCue": "Zbog toga što nije odvagnula posljedice, uprava je morala povući odluku.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Per non aver ponderato le ricadute, la direzione ha dovuto ritirare la decisione.",
+      "acceptableVariants": [
+        "Non avendo ponderato le conseguenze, la direzione ha dovuto ritirare la decisione."
+      ],
+      "keyGrammarPoint": "Uzročni infinito passato s prijedlogom per non."
+    },
+    {
+      "id": "ar4",
+      "englishCue": "Kad se poslužila savjetom pravnika, uspjela je izići na kraj s tim.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avvalendosi del parere di un legale, è riuscita a venirne a capo.",
+      "acceptableVariants": [
+        "Dopo essersi avvalsa del parere di un legale, è riuscita a venirne a capo."
+      ],
+      "keyGrammarPoint": "Povratni glagol avvalersi di u implicitnom obliku i izraz venirne a capo."
+    },
+    {
+      "id": "ar5",
+      "englishCue": "Ne radi se o pogrešci, već o namjernom izbjegavanju odgovornosti.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non si tratta di un errore, bensì di un deliberato eludere le responsabilità.",
+      "acceptableVariants": [
+        "Non si tratta di un errore, bensì di eludere volontariamente le responsabilità.",
+        "Non si tratta di un errore, bensì di una scelta voluta per eludere le responsabilità."
+      ],
+      "keyGrammarPoint": "Suprotni veznik bensì nakon niječne rečenice."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "ciononostante",
+      "croatian": "unatoč tome, ipak"
+    },
+    {
+      "italian": "bensì",
+      "croatian": "nego, već (suprotno)"
+    },
+    {
+      "italian": "laddove",
+      "croatian": "dok (suprotno); ondje gdje"
+    },
+    {
+      "italian": "tutt'al più",
+      "croatian": "u najboljem slučaju, najviše"
+    },
+    {
+      "italian": "nondimeno",
+      "croatian": "ipak, svejedno, unatoč tomu"
+    },
+    {
+      "italian": "a prescindere da",
+      "croatian": "neovisno o, bez obzira na"
+    },
+    {
+      "italian": "venirne a capo",
+      "croatian": "izići na kraj s čime, razriješiti zamršenu situaciju"
+    },
+    {
+      "italian": "farcela",
+      "croatian": "uspjeti, izdržati, stići"
+    },
+    {
+      "italian": "cavarsela",
+      "croatian": "snaći se, izvući se bez većih posljedica"
+    },
+    {
+      "italian": "prendersela (con)",
+      "croatian": "uvrijediti se, naljutiti se (na koga)"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Kratko komentiraj kako se tvoj tim izvukao iz teške situacije unatoč kratkim rokovima.",
+      "targetItalian": "Pur avendo tempi strettissimi, ce l'abbiamo fatta e ne siamo venuti a capo senza scalfire la qualità.",
+      "acceptableVariants": [
+        "Pur lavorando con scadenze ravvicinate, ce la siamo cavata bene e ne siamo venuti a capo."
+      ],
+      "whyExplanation": "Spoj dopusnog pur + gerundio i zamjeničkog glagola farcela zvuči potpuno prirodno i jezgrovito."
+    },
+    {
+      "cueCroatian": "Formalno sažmi da je odluka odgođena jer još nisu stigli svi stručni nalazî.",
+      "targetItalian": "Non essendo ancora pervenuti tutti i pareri tecnici, la decisione è stata rinviata.",
+      "acceptableVariants": [
+        "Non avendo ancora ricevuto tutti i pareri tecnici, abbiamo rinviato la decisione."
+      ],
+      "whyExplanation": "Složeni gerundij na početku rečenice odmah izlaže razlog odgode bez suvišnih veznika."
+    },
+    {
+      "cueCroatian": "Izrazi staloženo neslaganje: premda cijenim analizu, mislim da zaobilazi glavno pitanje.",
+      "targetItalian": "Pur apprezzando l'analisi, ritengo che eluda il nodo principale della questione.",
+      "acceptableVariants": [
+        "Pur condividendo parte dell'analisi, credo che stia eludendo il punto centrale."
+      ],
+      "whyExplanation": "U profesionalnoj raspravi pur + gerundio ublažava kritiku i održava visok ton razgovora."
+    }
+  ]
+}

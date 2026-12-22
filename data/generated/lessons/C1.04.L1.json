@@ -1,0 +1,864 @@
+{
+  "meta": {
+    "lessonId": "C1.04.L1",
+    "moduleId": "C1.04",
+    "cefrLevel": "C1",
+    "orderIndex": 1,
+    "title": "Gramatika: Nominalizacija i formalni pasiv u javnom stilu",
+    "objective": "Savladati pretvorbu glagolskih rečenica u zgusnute imenske skupine te primijeniti pasiv s glagolima venire i andare i bezlične obrasce u formalnom, pravno-administrativnom i poslovnom talijanskom.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "nominalization",
+      "formal_business_style",
+      "institutional_italian"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Od glagolske rečenice do imenske skupine i pasiva s venire/andare",
+    "conciseRule": "Visoki javni, poslovni i pravni stil u talijanskom sustavno zamjenjuje zavisne glagolske rečenice apstraktnim imenicama (nominalizacija), čime se postiže sažetost i objektivnost. Osim standardnog pasiva s glagolom essere, u službenim tekstovima radnja u tijeku izražava se glagolom venire + particip prošli, dok obveza i pravilo dobivaju oblik andare + particip prošli. Takve konstrukcije uklanjaju osobu vršitelja i naglašavaju sam postupak ili normu.",
+    "quickHook": "U čemu je fora? Talijanski ugovori i novinski komentari ne vole reći \"kad nisu ispunili uvjete\" – radije kažu \"zbog neispunjenja uvjeta\" jer tako tekst zvuči institucionalno i neopozivo. Slično tome, kad umjesto è compilato čujete va compilato, glagol andare tiho uvodi značenje \"mora se ispuniti\", bez potrebe za težim glagolom dovere.",
+    "patternFormula": "[Art. + Nome astratto + di + complemento]  |  [venire + P.P. (radnja)]  |  [andare + P.P. (obveza)]",
+    "patternTable": [
+      {
+        "cue": "Nominalizacija radnje",
+        "form": "il/la + nome astratto + di + oggetto",
+        "example": "la stipula del contratto"
+      },
+      {
+        "cue": "Nominalizacija negacije",
+        "form": "il/la mancato/-a + nome astratto",
+        "example": "la mancata attuazione del decreto"
+      },
+      {
+        "cue": "Dinamički pasiv (postupak)",
+        "form": "venire (jednostavno vrijeme) + P.P.",
+        "example": "Il bando viene pubblicato domani."
+      },
+      {
+        "cue": "Deontički pasiv (obveza)",
+        "form": "andare (samo jednostavna vremena) + P.P.",
+        "example": "La domanda va inoltrata entro venerdì."
+      },
+      {
+        "cue": "Bezlična pravna formula",
+        "form": "si + verbo / è fatto divieto di + inf.",
+        "example": "Si dispone la revoca della licenza."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Nominalizacija nasuprot zavisnoj rečenici",
+        "croatianLogic": "I hrvatski službeni stil rabi glagolske imenice (\"provedba mjera\", \"izdavanje dozvole\"), ali u svakodnevnom poslovnom govoru češće posežemo za \"da\" ili \"ako\" rečenicama.",
+        "italianLogic": "Talijanski C1 dosljedno sažima cijele klauzule u niz imenica povezanih prijedlozima di, a i per, osobito uz pridjeve poput mancato ili presunto.",
+        "takeaway": "Umjesto \"pošto ugovor nije produljen\" u pisanom registru birajte \"in seguito alla mancata proroga del contratto\"."
+      },
+      {
+        "aspect": "Pasiv s venire nasuprot pasivu s essere",
+        "croatianLogic": "Hrvatski često ne razlikuje jasno je li pasivna radnja dovršeno stanje ili proces u tijeku (\"ugovor je potpisan\" vs. \"ugovor se potpisuje\").",
+        "italianLogic": "Talijanski s venire + P.P. jednoznačno označava samu radnju/postupak (dinamički pasiv), dok essere može ostaviti dvojbu radi li se o stanju ili radnji.",
+        "takeaway": "Koristite venire samo u jednostavnim vremenima (prezent, imperfekt, futur, passato remoto, konjunktiv) kad naglašavate proces."
+      },
+      {
+        "aspect": "Deontički pasiv s andare",
+        "croatianLogic": "Obvezu u hrvatskom izražavamo modalnim glagolima ili bezlično: \"obrazac se mora potpisati\", \"račune treba podmiriti\".",
+        "italianLogic": "Talijanski umjesto passive s dovere elegantno koristi andare + P.P. u jednostavnim vremenima (va firmato, andranno verificati).",
+        "takeaway": "Kad u propisu vidite vanno rispettati, čitajte to kao \"moraju se poštivati\", a ne kao kretanje."
+      }
+    ],
+    "commonTraps": [
+      "Glagol venire u složenim vremenima (npr. è venuto approvato) ne služi kao pomoćni pasivni glagol – u složenim vremenima vraćamo se na essere (è stato approvato).",
+      "Nakon priloga qualora (\"u slučaju da\") u formalnom stilu obvezan je konjunktiv, nikad indikativ.",
+      "Andare + P.P. s deontičkim značenjem (obveze) ne smije se koristiti uz izričito navedenog vršitelja (da parte di...) ako to unosi dvosmislenost – tad je sigurniji venire ili dovere essere."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "La legge è venuta approvata ieri.",
+        "right": "La legge è stata approvata ieri.",
+        "explanation": "Dinamički pasiv s glagolom venire dopušten je samo u jednostavnim glagolskim vremenima, nikad u složenima poput passato prossimo."
+      },
+      {
+        "wrong": "Qualora il fornitore non rispetta la scadenza, applicheremo la penale.",
+        "right": "Qualora il fornitore non rispetti la scadenza, applicheremo la penale.",
+        "explanation": "Formalni veznik qualora uvijek zahtijeva konjunktiv, a ne indikativ."
+      },
+      {
+        "wrong": "Il modulo è andato firmato dal direttore.",
+        "right": "Il modulo va firmato dal direttore.",
+        "explanation": "Za izricanje pravila i obveze koristi se jednoduchno vrijeme glagola andare, a ne složeno."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "In seguito alla mancata attuazione della direttiva, la procedura viene sospesa.",
+        "english": "Uslijed neprovođenja direktive, postupak se obustavlja.",
+        "highlight": "mancata attuazione"
+      },
+      {
+        "italian": "Tali adempimenti vanno portati a termine a decorrere dal primo ottobre.",
+        "english": "Te se obveze moraju ispuniti počevši od prvog listopada.",
+        "highlight": "vanno portati a termine"
+      },
+      {
+        "italian": "In virtù della presente clausola, la stipula del nuovo accordo viene rinviata.",
+        "english": "Na temelju ove klauzule sklapanje novog sporazuma se odgađa.",
+        "highlight": "viene rinviata"
+      },
+      {
+        "italian": "Si richiede la rettifica immediata dei dati trasmessi in sede di gara.",
+        "english": "Zahtijeva se hitan ispravak podataka dostavljenih u sklopu natječaja.",
+        "highlight": "Si richiede la rettifica"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "ottemperanza",
+      "italian": "l'ottemperanza",
+      "english": "poštivanje, postupanje u skladu s propisom",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Izrazito formalan pravni i institucionalni registar; često u frazi in ottemperanza a.",
+      "exampleItalian": "L'ente agisce in piena ottemperanza alla normativa vigente.",
+      "exampleEnglish": "Tijelo postupa u potpunom skladu s važećim propisima."
+    },
+    {
+      "lemma": "mancata attuazione",
+      "italian": "la mancata attuazione",
+      "english": "neprovođenje, izostanak provedbe",
+      "partOfSpeech": "imenska skupina ž. r.",
+      "usageNote": "Nominalizacija negirane rečenice; u novinarstvu i pravu zamjenjuje non attuare.",
+      "exampleItalian": "La mancata attuazione del piano comporta sanzioni immediate.",
+      "exampleEnglish": "Neprovođenje plana povlači za sobom trenutačne sankcije."
+    },
+    {
+      "lemma": "stanziamento",
+      "italian": "lo stanziamento",
+      "english": "dodjela sredstava, proračunsko izdvajanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Uobičajen termin u javnim financijama i izvješćima o proračunu.",
+      "exampleItalian": "Lo stanziamento dei fondi europei è previsto per il prossimo trimestre.",
+      "exampleEnglish": "Izdvajanje europskih sredstava predviđeno je za sljedeće tromjesečje."
+    },
+    {
+      "lemma": "adempimento",
+      "italian": "l'adempimento",
+      "english": "ispunjenje obveze, obavljanje formalnosti",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u množini (gli adempimenti) za birokratske i ugovorne obveze.",
+      "exampleItalian": "Tutti gli adempimenti fiscali vanno assolti entro fine mese.",
+      "exampleEnglish": "Sve porezne obveze moraju se podmiriti do kraja mjeseca."
+    },
+    {
+      "lemma": "revoca",
+      "italian": "la revoca",
+      "english": "opoziv, ukidanje (odluke, licence)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Imenica nastala od glagola revocare; česta u upravnom pravu.",
+      "exampleItalian": "L'autorità ha disposto la revoca dell'autorizzazione.",
+      "exampleEnglish": "Nadležno tijelo naložilo je opoziv odobrenja."
+    },
+    {
+      "lemma": "proroga",
+      "italian": "la proroga",
+      "english": "produljenje roka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Formalniji i precizniji izbor od estensione kad se radi o rokovima i ugovorima.",
+      "exampleItalian": "È stata concessa una proroga di trenta giorni per la consegna.",
+      "exampleEnglish": "Odobreno je produljenje roka od trideset dana za isporuku."
+    },
+    {
+      "lemma": "stipula",
+      "italian": "la stipula",
+      "english": "sklapanje (ugovora)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Sažeta inačica od la stipulazione, standardna u poslovnim i pravnim dopisima.",
+      "exampleItalian": "La stipula dell'accordo quadro avrà luogo presso la sede centrale.",
+      "exampleEnglish": "Sklapanje okvirnog sporazuma održat će se u središnjici."
+    },
+    {
+      "lemma": "rilascio",
+      "italian": "il rilascio",
+      "english": "izdavanje (dokumenta, dozvole)",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "U administrativnom jeziku označava službeno izdavanje certifikata ili vize.",
+      "exampleItalian": "Il rilascio del nullaosta richiede circa due settimane lavorative.",
+      "exampleEnglish": "Izdavanje suglasnosti traje otprilike dva radna tjedna."
+    },
+    {
+      "lemma": "rettifica",
+      "italian": "la rettifica",
+      "english": "ispravak (službene informacije, podatka)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Za razliku od correzione, odnosi se na službene dokumente, izjave i medije.",
+      "exampleItalian": "Il ministero ha diffuso una nota di rettifica nella serata di ieri.",
+      "exampleEnglish": "Ministarstvo je sinoć objavilo priopćenje s ispravkom."
+    },
+    {
+      "lemma": "deroga",
+      "italian": "la deroga",
+      "english": "izuzeće, odstupanje od pravila",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u izrazu in deroga a (iznimno od, odstupajući od).",
+      "exampleItalian": "In deroga alle norme ordinarie, il termine viene anticipato.",
+      "exampleEnglish": "Odstupajući od uobičajenih pravila, rok se pomiče unaprijed."
+    },
+    {
+      "lemma": "ottemperare",
+      "italian": "ottemperare a",
+      "english": "postupati u skladu s, pridržavati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pripada visokom registru; neutralna zamjena u govoru je rispettare.",
+      "exampleItalian": "L'impresa è tenuta a ottemperare alle clausole di riservatezza.",
+      "exampleEnglish": "Poduzeće je dužno pridržavati se klauzula o povjerljivosti."
+    },
+    {
+      "lemma": "dar corso a",
+      "italian": "dar corso a",
+      "english": "pokrenuti, dati u proceduru",
+      "partOfSpeech": "glagolska fraza",
+      "usageNote": "Birokratski izraz koji zamjenjuje avviare ili iniziare u službenim dopisima.",
+      "exampleItalian": "Gli uffici competenti provvederanno a dar corso alla pratica.",
+      "exampleEnglish": "Nadležni uredi pobrinut će se da pokrenu postupak po predmetu."
+    },
+    {
+      "lemma": "far fronte a",
+      "italian": "far fronte a",
+      "english": "suočiti se s, podmiriti (troškove/obveze)",
+      "partOfSpeech": "glagolska fraza",
+      "usageNote": "Vrlo česta kolokacija uz imena poput spese, emergenza, impegni.",
+      "exampleItalian": "Occorrono risorse aggiuntive per far fronte all'aumento dei costi.",
+      "exampleEnglish": "Potrebna su dodatna sredstva za pokrivanje rasta troškova."
+    },
+    {
+      "lemma": "venire meno a",
+      "italian": "venire meno a",
+      "english": "ne ispuniti (obvezu, obećanje)",
+      "partOfSpeech": "glagolska fraza",
+      "usageNote": "Formalniji i precizniji izraz od non rispettare (un impegno / un dovere).",
+      "exampleItalian": "Il contraente non può venire meno agli obblighi pattuiti.",
+      "exampleEnglish": "Ugovorna strana ne smije propustiti ispuniti dogovorene obveze."
+    },
+    {
+      "lemma": "porre in essere",
+      "italian": "porre in essere",
+      "english": "poduzeti, provesti (formalno)",
+      "partOfSpeech": "glagolska fraza",
+      "usageNote": "Upravno-pravni izraz; u neutralnom stilu odgovara glagolima attuare ili realizzare.",
+      "exampleItalian": "Sarà necessario porre in essere misure di controllo adeguate.",
+      "exampleEnglish": "Bit će potrebno provesti odgovarajuće mjere nadzora."
+    },
+    {
+      "lemma": "ciononostante",
+      "italian": "ciononostante",
+      "english": "unatoč tome, ipak",
+      "partOfSpeech": "prilog / diskursni marker",
+      "usageNote": "Visoki pisani registar; snažniji i elegantniji od comunque ili però.",
+      "exampleItalian": "Le trattative sono state complesse; ciononostante, si è giunti a un'intesa.",
+      "exampleEnglish": "Pregovori su bili složeni; unatoč tome, postignut je sporazum."
+    },
+    {
+      "lemma": "bensì",
+      "italian": "bensì",
+      "english": "nego, već (ispravak nakon negacije)",
+      "partOfSpeech": "veznik",
+      "usageNote": "Uvijek slijedi iza negacije non te uvodi suprotnu, točnu tvrdnju umjesto ma.",
+      "exampleItalian": "Non si tratta di una svista, bensì di una scelta deliberata.",
+      "exampleEnglish": "Nije riječ o previdu, već o promišljenoj odluci."
+    },
+    {
+      "lemma": "laddove",
+      "italian": "laddove",
+      "english": "dok, u slučajevima gdje",
+      "partOfSpeech": "veznik",
+      "usageNote": "Formalan veznik koji uvodi suprotnost ili uvjetnu okolnost.",
+      "exampleItalian": "Il testo chiarisce il procedimento laddove sorgano contestazioni.",
+      "exampleEnglish": "Tekst pojašnjava postupak u slučajevima kad nastanu prigovori."
+    },
+    {
+      "lemma": "tutt'al più",
+      "italian": "tutt'al più",
+      "english": "u najboljem slučaju, najviše",
+      "partOfSpeech": "priložni izraz",
+      "usageNote": "Služi za ublažavanje procjene ili navođenje krajnje granice.",
+      "exampleItalian": "Tutt'al più potremo concedere una dilazione di due settimane.",
+      "exampleEnglish": "Najviše što možemo odobriti jest odgoda od dva tjedna."
+    },
+    {
+      "lemma": "qualora",
+      "italian": "qualora",
+      "english": "u slučaju da, ako",
+      "partOfSpeech": "veznik",
+      "usageNote": "Izrazito formalan pogodbeni veznik; obvezno zahtijeva konjunktiv.",
+      "exampleItalian": "Qualora emergano criticità, la direzione verrà informata tempestivamente.",
+      "exampleEnglish": "U slučaju da se pojave poteškoće, uprava će biti pravodobno obaviještena."
+    },
+    {
+      "lemma": "venirne a capo",
+      "italian": "venirne a capo",
+      "english": "izaći na kraj s čime, riješiti zamršen problem",
+      "partOfSpeech": "zamjenički glagol (verbo pronominale)",
+      "usageNote": "Idiomske naravi; koristi se i u obrazovanom poslovnom govoru za složene slučajeve.",
+      "exampleItalian": "Dopo ore di verifiche contabili, siamo finalmente venuti a capo dell'anomalia.",
+      "exampleEnglish": "Nakon sati računovodstvenih provjera napokon smo riješili nepravilnost."
+    },
+    {
+      "lemma": "prendere atto di",
+      "italian": "prendere atto di",
+      "english": "uzeti na znanje, službeno zabilježiti",
+      "partOfSpeech": "glagolska fraza",
+      "usageNote": "Standardna formula u zapisnicima i službenim odlukama.",
+      "exampleItalian": "Il consiglio prende atto della relazione presentata dal revisore.",
+      "exampleEnglish": "Vijeće uzima na znanje izvješće koje je podnio revizor."
+    },
+    {
+      "lemma": "in virtù di",
+      "italian": "in virtù di",
+      "english": "na temelju, temeljem",
+      "partOfSpeech": "prijedložni izraz",
+      "usageNote": "Službeni ekvivalent za grazie a ili secondo kad se poziva na zakon ili ugovor.",
+      "exampleItalian": "In virtù dell'articolo 12, il contratto si rinnova tacitamente.",
+      "exampleEnglish": "Na temelju članka 12., ugovor se prešutno obnavlja."
+    },
+    {
+      "lemma": "a decorrere da",
+      "italian": "a decorrere da",
+      "english": "počevši od",
+      "partOfSpeech": "prijedložni izraz",
+      "usageNote": "Pravno-administrativni izraz za označavanje početka važenja roka ili odluke.",
+      "exampleItalian": "Le nuove tariffe entrano in vigore a decorrere dal primo gennaio.",
+      "exampleEnglish": "Nove tarife stupaju na snagu počevši od prvog siječnja."
+    }
+  ],
+  "dialogue": {
+    "setting": "Službeni radni sastanak u središnjici u Milanu: pravni savjetnik Avv. Ferretti i direktorica projekta Dott.ssa Conti raspravljaju o zakašnjenju u provedbi regionalnog natječaja i tekstu službenog dopisa.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Dott.ssa Conti",
+        "italian": "Avvocato, la ringrazio per la disponibilità. Desidero fare il punto sullo stanziamento regionale e sulla mancata attuazione del secondo lotto.",
+        "english": "Odvjetniče, zahvaljujem Vam na raspoloživosti. Želim razmotriti trenutačno stanje regionalne dodjele sredstava i neprovođenje druge faze.",
+        "note": "Fare il punto je ustaljena poslovna fraza za rezimiranje stanja.",
+        "keyTokens": [
+          {
+            "surface": "stanziamento",
+            "lemma": "stanziamento",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "dodjela sredstava, proračunsko izdvajanje",
+            "grammarNote": "Uobičajen termin u javnim financijama i izvješćima o proračunu."
+          },
+          {
+            "surface": "mancata attuazione",
+            "lemma": "mancata attuazione",
+            "partOfSpeech": "imenska skupina ž. r.",
+            "contextualMeaning": "neprovođenje, izostanak provedbe",
+            "grammarNote": "Nominalizacija negirane rečenice; u novinarstvu i pravu zamjenjuje non attuare."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferretti",
+        "italian": "Buongiorno, dottoressa. Ho esaminato la pratica: il ritardo non è imputabile alla nostra struttura, bensì all'assenza del nullaosta definitivo.",
+        "english": "Dobar dan, gospođo Conti. Proučio sam predmet: kašnjenje se ne može pripisati našoj organizaciji, već izostanku konačne suglasnosti.",
+        "note": "Bensì nakon negacije (non è imputabile..., bensì...) naglašava ispravak tvrdnje.",
+        "keyTokens": [
+          {
+            "surface": "bensì",
+            "lemma": "bensì",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "nego, već (ispravak nakon negacije)",
+            "grammarNote": "Uvijek slijedi iza negacije non te uvodi suprotnu, točnu tvrdnju umjesto ma."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Conti",
+        "italian": "Ciononostante, i vertici regionali temono che si stia venendo meno agli impegni assunti in sede di gara.",
+        "english": "Unatoč tome, regionalno čelništvo strahuje da ne ispunjavamo obveze preuzete na natječaju.",
+        "note": "Venire meno agli impegni znači ne ispuniti preuzete obveze.",
+        "keyTokens": [
+          {
+            "surface": "Ciononostante",
+            "lemma": "ciononostante",
+            "partOfSpeech": "prilog / diskursni marker",
+            "contextualMeaning": "unatoč tome, ipak",
+            "grammarNote": "Visoki pisani registar; snažniji i elegantniji od comunque ili però."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferretti",
+        "italian": "È un rilievo infondato. In virtù dell'articolo sette del capitolato, i termini decorrono soltanto a partire dal rilascio dell'autorizzazione paesaggistica.",
+        "english": "To je neutemeljen prigovor. Na temelju članka sedam natječajne dokumentacije, rokovi teku tek od izdavanja suglasnosti za zaštitu krajolika.",
+        "note": "In virtù di + imenica standardni je uvod u pravno obrazloženje.",
+        "keyTokens": [
+          {
+            "surface": "rilascio",
+            "lemma": "rilascio",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "izdavanje (dokumenta, dozvole)",
+            "grammarNote": "U administrativnom jeziku označava službeno izdavanje certifikata ili vize."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Conti",
+        "italian": "Quindi la stipula dell'atto integrativo viene inevitabilmente rinviata al mese prossimo?",
+        "english": "Dakle, sklapanje dodatka ugovoru neizbježno se odgađa za sljedeći mjesec?",
+        "note": "Dinamički pasiv viene rinviata jasno prikazuje postupak koji se upravo odvija.",
+        "keyTokens": [
+          {
+            "surface": "Quindi",
+            "lemma": "quindi",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "dakle, stoga",
+            "grammarNote": "Povezuje uzrok i posljedicu."
+          },
+          {
+            "surface": "stipula",
+            "lemma": "stipula",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "sklapanje (ugovora)",
+            "grammarNote": "Sažeta inačica od la stipulazione, standardna u poslovnim i pravnim dopisima."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferretti",
+        "italian": "Esattamente. Tutt'al più potremo trasmettere una bozza preliminare entro venerdì, così da dar corso alle verifiche tecniche.",
+        "english": "Upravo tako. Najviše što možemo učiniti jest poslati preliminarni nacrt do petka kako bismo pokrenuli tehničke provjere.",
+        "note": "Dar corso a označava službeno pokretanje procedure.",
+        "keyTokens": [
+          {
+            "surface": "Tutt'al più",
+            "lemma": "tutt'al più",
+            "partOfSpeech": "priložni izraz",
+            "contextualMeaning": "u najboljem slučaju, najviše",
+            "grammarNote": "Služi za ublažavanje procjene ili navođenje krajnje granice."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Conti",
+        "italian": "E per quanto riguarda la proroga del termine di consegna, come va formulata la richiesta affinché venga accolta senza riserve?",
+        "english": "A što se tiče produljenja roka isporuke, kako treba sročiti zahtjev da bude prihvaćen bez zadrški?",
+        "note": "Va formulata je deontički pasiv (\"mora biti sročena\").",
+        "keyTokens": [
+          {
+            "surface": "proroga",
+            "lemma": "proroga",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "produljenje roka",
+            "grammarNote": "Formalniji i precizniji izbor od estensione kad se radi o rokovima i ugovorima."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferretti",
+        "italian": "La nota va indirizzata congiuntamente al responsabile del procedimento e all'ufficio legale, chiedendo una deroga motivata.",
+        "english": "Dopis se mora zajednički uputiti voditelju postupka i pravnoj službi, uz zahtjev za obrazloženim izuzećem.",
+        "note": "Chiedendo + deroga motivata sažima uvjet i sadržaj zahtjeva.",
+        "keyTokens": [
+          {
+            "surface": "deroga",
+            "lemma": "deroga",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "izuzeće, odstupanje od pravila",
+            "grammarNote": "Često u izrazu in deroga a (iznimno od, odstupajući od)."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Conti",
+        "italian": "Qualora l'amministrazione disponesse comunque la revoca del contributo, avremmo margini per un ricorso?",
+        "english": "U slučaju da uprava ipak naloži ukidanje potpore, bismo li imali prostora za žalbu?",
+        "note": "Qualora uvodi konjunktiv imperfekta disponesse, što je tipično za hipotetsku formalnu situaciju.",
+        "keyTokens": [
+          {
+            "surface": "Qualora",
+            "lemma": "qualora",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "u slučaju da, ako",
+            "grammarNote": "Izrazito formalan pogodbeni veznik; obvezno zahtijeva konjunktiv."
+          },
+          {
+            "surface": "comunque",
+            "lemma": "comunque",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "u svakom slučaju, ipak",
+            "grammarNote": "Prijelazna riječ u govornom talijanskom."
+          },
+          {
+            "surface": "revoca",
+            "lemma": "revoca",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "opoziv, ukidanje (odluke, licence)",
+            "grammarNote": "Imenica nastala od glagola revocare; česta u upravnom pravu."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferretti",
+        "italian": "Senza dubbio, laddove venisse dimostrata la nostra piena ottemperanza alle prescrizioni contrattuali.",
+        "english": "Bez ikakve sumnje, ako se dokaže naše potpuno poštivanje ugovornih odredbi.",
+        "note": "Laddove + konjunktiv pasiva s venire (venisse dimostrata).",
+        "keyTokens": [
+          {
+            "surface": "laddove",
+            "lemma": "laddove",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "dok, u slučajevima gdje",
+            "grammarNote": "Formalan veznik koji uvodi suprotnost ili uvjetnu okolnost."
+          },
+          {
+            "surface": "ottemperanza",
+            "lemma": "ottemperanza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "poštivanje, postupanje u skladu s propisom",
+            "grammarNote": "Izrazito formalan pravni i institucionalni registar; često u frazi in ottemperanza a."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Conti",
+        "italian": "Ottimo. Procediamo subito alla rettifica dell'allegato finanziario e prendiamo atto delle sue indicazioni.",
+        "english": "Izvrsno. Odmah pristupimo ispravku financijskog priloga i uzmimo na znanje Vaše upute.",
+        "note": "Nominalizacija alla rettifica zamjenjuje rečenicu \"per rettificare\".",
+        "keyTokens": [
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava trenutnu radnju."
+          },
+          {
+            "surface": "rettifica",
+            "lemma": "rettifica",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "ispravak (službene informacije, podatka)",
+            "grammarNote": "Za razliku od correzione, odnosi se na službene dokumente, izjave i medije."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferretti",
+        "italian": "D'accordo. Le invio il testo definitivo entro sera; vedrà che riusciremo a venirne a capo prima della scadenza.",
+        "english": "Dogovoreno. Poslat ću Vam konačni tekst do večeri; vidjet ćete da ćemo s tim izaći na kraj prije roka.",
+        "note": "Venirne a capo unosi dozu smirene samouvjerenosti na kraju formalnog sastanka.",
+        "keyTokens": [
+          {
+            "surface": "venirne a capo",
+            "lemma": "venirne a capo",
+            "partOfSpeech": "zamjenički glagol (verbo pronominale)",
+            "contextualMeaning": "izaći na kraj s čime, riješiti zamršen problem",
+            "grammarNote": "Idiomske naravi; koristi se i u obrazovanom poslovnom govoru za složene slučajeve."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "clz-c104-1",
+      "sentenceWithBlank": "___ dell'articolo 5 del regolamento, il comitato può sospendere la seduta in qualsiasi momento.",
+      "answer": "In virtù",
+      "distractors": [
+        "A scapito",
+        "Ad opera",
+        "In preda"
+      ],
+      "englishTranslation": "Na temelju članka 5. pravilnika, odbor može prekinuti sjednicu u bilo kojem trenutku.",
+      "grammarTag": "institutional_italian",
+      "explanationEnglish": "Prijedložni izraz in virtù di označava pravni temelj ili ovlast.",
+      "whyExplanation": "U hrvatskom kažemo \"na temelju\", što bi učenici mogli doslovno prevesti kao sulla base; u pravnom talijanskom in virtù di je najpreciznija i najautentičnija formula za pozivanje na članak ili zakon."
+    },
+    {
+      "id": "clz-c104-2",
+      "sentenceWithBlank": "La procedura di rimborso non è stata bloccata per errore, ___ per la mancanza della documentazione firmata.",
+      "answer": "bensì",
+      "distractors": [
+        "ciononostante",
+        "laddove",
+        "qualora"
+      ],
+      "englishTranslation": "Postupak povrata sredstava nije zaustavljen pogreškom, već zbog nedostatka potpisane dokumentacije.",
+      "grammarTag": "formal_business_style",
+      "explanationEnglish": "Veznik bensì nakon negacije non uvodi ispravno objašnjenje.",
+      "whyExplanation": "Dok se u svakodnevnom govoru često koristi ma, obrazovani talijanski registar nakon negacije redovito bira bensì (hrv. \"već/nego\") kako bi jasno suprotstavio točan razlog pogrešnom."
+    },
+    {
+      "id": "clz-c104-3",
+      "sentenceWithBlank": "Le nuove disposizioni entreranno in vigore ___ dal primo gennaio del prossimo anno.",
+      "answer": "a decorrere",
+      "distractors": [
+        "in ottemperanza",
+        "a carico",
+        "in deroga"
+      ],
+      "englishTranslation": "Nove odredbe stupit će na snagu počevši od prvog siječnja sljedeće godine.",
+      "grammarTag": "institutional_italian",
+      "explanationEnglish": "A decorrere da je ustaljena formula za početak važenja pravnog roka.",
+      "whyExplanation": "Umjesto neutralnog a partire da, administrativni talijanski dosljedno rabi a decorrere da kako bi naglasio formalno računanje pravnih rokova."
+    },
+    {
+      "id": "clz-c104-4",
+      "sentenceWithBlank": "La relazione presentava alcune lacune; ___, il consiglio ha deciso di approvarla con riserva.",
+      "answer": "ciononostante",
+      "distractors": [
+        "bensì",
+        "tutt'al più",
+        "qualora"
+      ],
+      "englishTranslation": "Izvješće je imalo određene praznine; unatoč tome, vijeće je odlučilo odobriti ga sa zadrškom.",
+      "grammarTag": "formal_business_style",
+      "explanationEnglish": "Prilog ciononostante uvodi suprotan zaključak s visokim stupnjem formalnosti.",
+      "whyExplanation": "Umjesto razgovornijeg però ili comunque, pisani poslovni stil koristi ciononostante jer precizno povezuje dopusnu premisu i odluku."
+    },
+    {
+      "id": "clz-c104-5",
+      "sentenceWithBlank": "In seguito alla ___ attuazione delle misure di sicurezza, l'ente ha subito una sanzione.",
+      "answer": "mancata",
+      "distractors": [
+        "assunta",
+        "prevista",
+        "avvenuta"
+      ],
+      "englishTranslation": "Uslijed neprovođenja sigurnosnih mjera, tijelo je pretrpjelo sankciju.",
+      "grammarTag": "nominalization",
+      "explanationEnglish": "Pridjev mancato/-a pretvara negirani glagol u zgusnutu imensku skupinu.",
+      "whyExplanation": "Talijanski rijetko kaže \"per la non attuazione\" – prirodna i službena nominalizacija negacije postiže se oblikom la mancata + apstraktna imenica."
+    },
+    {
+      "id": "clz-c104-6",
+      "sentenceWithBlank": "Il documento verrà esaminato in via d'urgenza, ___ emergano dubbi sulla sua autenticità.",
+      "answer": "qualora",
+      "distractors": [
+        "bensì",
+        "ciononostante",
+        "tutt'al più"
+      ],
+      "englishTranslation": "Dokument će biti hitno razmotren u slučaju da se pojave sumnje u njegovu vjerodostojnost.",
+      "grammarTag": "formal_business_style",
+      "explanationEnglish": "Veznik qualora uvodi pogodbenu klauzulu u formalnom registru i traži konjunktiv (emergano).",
+      "whyExplanation": "U hrvatskom ćemo reći \"ako\" ili \"u slučaju da\" s indikativom, dok u talijanskom izraz qualora signalizira visok registar i obvezno zahtijeva konjunktiv."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "vrb-c104-1",
+      "infinitive": "venire",
+      "tense": "presente indicativo (pasiv)",
+      "person": "3. persona singolare",
+      "contextSentenceWithBlank": "Il nuovo regolamento ___ pubblicato sulla Gazzetta Ufficiale entro fine settimana.",
+      "conjugatedAnswer": "viene",
+      "distractors": [
+        "è",
+        "va",
+        "venne"
+      ],
+      "englishTranslation": "Novi pravilnik bit će objavljen / objavljuje se u Službenom listu do kraja tjedna.",
+      "explanationEnglish": "Pasiv s venire naglašava sam postupak objave kao radnju, a ne već postojeće stanje.",
+      "whyExplanation": "Hrvatski često koristi nesvršeni prezent (\"objavljuje se\"), a u talijanskom bi è pubblicato moglo zvučati kao opis gotovog stanja. Venire jednoznačno izražava dinamičnu proceduru."
+    },
+    {
+      "id": "vrb-c104-2",
+      "infinitive": "andare",
+      "tense": "presente indicativo (deontički pasiv)",
+      "person": "3. persona plurale",
+      "contextSentenceWithBlank": "Tutte le fatture elettroniche ___ conservate per almeno dieci anni.",
+      "conjugatedAnswer": "vanno",
+      "distractors": [
+        "vengono",
+        "sono",
+        "andavano"
+      ],
+      "englishTranslation": "Svi elektronički računi moraju se čuvati najmanje deset godina.",
+      "explanationEnglish": "Andare + particip prošli u prezentu izražava opću obvezu ili pravilo.",
+      "whyExplanation": "Umjesto doslovnog prijevoda hrvatskog \"moraju se\" pomoću devono essere, talijanski propisi biraju sažetiji deontički pasiv vanno conservate."
+    },
+    {
+      "id": "vrb-c104-3",
+      "infinitive": "ottemperare",
+      "tense": "congiuntivo presente",
+      "person": "3. persona singolare",
+      "contextSentenceWithBlank": "Qualora il concessionario non ___ alle norme ambientali, la licenza sarà revocata.",
+      "conjugatedAnswer": "ottemperi",
+      "distractors": [
+        "ottempera",
+        "ottempererà",
+        "ottemperava"
+      ],
+      "englishTranslation": "U slučaju da koncesionar ne poštuje ekološke norme, dozvola će biti opozvana.",
+      "explanationEnglish": "Nakon formalnog veznika qualora nužan je konjunktiv.",
+      "whyExplanation": "Dok hrvatski nakon \"u slučaju da\" koristi indikativ, talijanski visoki stil bez iznimke traži konjunktiv (ottemperi) uz qualora."
+    },
+    {
+      "id": "vrb-c104-4",
+      "infinitive": "venire",
+      "tense": "congiuntivo imperfetto (pasiv)",
+      "person": "3. persona singolare",
+      "contextSentenceWithBlank": "Se la proroga ___ approvata, potremmo completare i lavori senza penali.",
+      "conjugatedAnswer": "venisse",
+      "distractors": [
+        "fosse",
+        "venga",
+        "veniva"
+      ],
+      "englishTranslation": "Kad bi produljenje roka bilo odobreno, mogli bismo dovršiti radove bez penala.",
+      "explanationEnglish": "U pogodbenoj rečenici drugog tipa (periodo ipotetico della possibilità) koristi se konjunktiv imperfekta glagola venire.",
+      "whyExplanation": "Kombinacija venisse approvata istodobno čuva hipotetski ton (konjunktiv imperfekta) i fokusira se na administrativnu radnju odobravanja."
+    },
+    {
+      "id": "vrb-c104-5",
+      "infinitive": "andare",
+      "tense": "futuro semplice (deontički pasiv)",
+      "person": "3. persona singolare",
+      "contextSentenceWithBlank": "Il modulo integrativo ___ inoltrato esclusivamente tramite posta certificata.",
+      "conjugatedAnswer": "andrà",
+      "distractors": [
+        "verrà",
+        "sarà",
+        "vada"
+      ],
+      "englishTranslation": "Dopunski obrazac morat će se poslati isključivo putem ovjerene elektroničke pošte.",
+      "explanationEnglish": "Futur glagola andare + particip prošli označava buduću obvezu u uputama i natječajima.",
+      "whyExplanation": "Za razliku od verrà inoltrato (neutralno \"bit će poslano\"), oblik andrà inoltrato prenosi normativnu snagu: \"mora se poslati\"."
+    },
+    {
+      "id": "vrb-c104-6",
+      "infinitive": "disporre",
+      "tense": "congiuntivo imperfetto",
+      "person": "3. persona singolare",
+      "contextSentenceWithBlank": "Qualora il tribunale ___ il sequestro dei beni, l'attività verrebbe bloccata.",
+      "conjugatedAnswer": "disponesse",
+      "distractors": [
+        "disponga",
+        "disponeva",
+        "dispone"
+      ],
+      "englishTranslation": "U slučaju da sud naloži zapljenu imovine, poslovanje bi bilo blokirano.",
+      "explanationEnglish": "Glavna rečenica u prezentu kondicionala (verrebbe bloccata) traži konjunktiv imperfekta u zavisnoj klauzuli.",
+      "whyExplanation": "Usklađivanje glagolskih vremena traži disponesse (a ne disponga) jer je posljedica izražena kondicionalom, a ne futurom."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "ar-c104-1",
+      "englishCue": "Zbog neprovođenja direktive, postupak se obustavlja.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "A causa della mancata attuazione della direttiva, la procedura viene sospesa.",
+      "acceptableVariants": [
+        "In seguito alla mancata attuazione della direttiva, la procedura viene sospesa."
+      ],
+      "keyGrammarPoint": "Nominalizacija negacije (mancata attuazione) + dinamički pasiv (viene sospesa)."
+    },
+    {
+      "id": "ar-c104-2",
+      "englishCue": "Sve porezne obveze moraju se ispuniti do kraja mjeseca.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Tutti gli adempimenti fiscali vanno assolti entro la fine del mese.",
+      "acceptableVariants": [
+        "Tutti gli adempimenti fiscali vanno portati a termine entro fine mese."
+      ],
+      "keyGrammarPoint": "Deontički pasiv s andare (vanno assolti) za izražavanje obveze."
+    },
+    {
+      "id": "ar-c104-3",
+      "englishCue": "Na temelju ovog članka, sklapanje ugovora se odgađa.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "In virtù del presente articolo, la stipula del contratto viene rinviata.",
+      "acceptableVariants": [
+        "In virtù di questo articolo, la stipula del contratto viene rinviata."
+      ],
+      "keyGrammarPoint": "Prijedložni izraz in virtù di + nominalizacija la stipula."
+    },
+    {
+      "id": "ar-c104-4",
+      "englishCue": "Nije riječ o pogrešci, već o promišljenoj odluci.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non si tratta di un errore, bensì di una scelta deliberata.",
+      "acceptableVariants": [
+        "Non si tratta di uno sbaglio, bensì di una decisione ponderata."
+      ],
+      "keyGrammarPoint": "Bezlična formula non si tratta di + visoki veznik bensì."
+    },
+    {
+      "id": "ar-c104-5",
+      "englishCue": "U slučaju da ne poštujete rok, odobrenje će biti opozvano.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Qualora non rispettiate la scadenza, l'autorizzazione verrà revocata.",
+      "acceptableVariants": [
+        "Qualora non ottemperiate alla scadenza, la licenza sarà revocata."
+      ],
+      "keyGrammarPoint": "Formalni veznik qualora + obvezni konjunktiv prezenta."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "l'ottemperanza",
+      "croatian": "poštivanje, postupanje u skladu s propisom"
+    },
+    {
+      "italian": "la mancata attuazione",
+      "croatian": "neprovođenje, izostanak provedbe"
+    },
+    {
+      "italian": "lo stanziamento",
+      "croatian": "dodjela sredstava, proračunsko izdvajanje"
+    },
+    {
+      "italian": "l'adempimento",
+      "croatian": "ispunjenje obveze, obavljanje formalnosti"
+    },
+    {
+      "italian": "la revoca",
+      "croatian": "opoziv, ukidanje (odluke, licence)"
+    },
+    {
+      "italian": "la proroga",
+      "croatian": "produljenje roka"
+    },
+    {
+      "italian": "la stipula",
+      "croatian": "sklapanje (ugovora)"
+    },
+    {
+      "italian": "il rilascio",
+      "croatian": "izdavanje (dokumenta, dozvole)"
+    },
+    {
+      "italian": "la rettifica",
+      "croatian": "ispravak (službene informacije, podatka)"
+    },
+    {
+      "italian": "la deroga",
+      "croatian": "izuzeće, odstupanje od pravila"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Službeno najavite da se dopunski dokument mora poslati prije petka.",
+      "targetItalian": "La documentazione integrativa va inoltrata entro venerdì.",
+      "acceptableVariants": [
+        "Il documento integrativo va trasmesso prima di venerdì."
+      ],
+      "whyExplanation": "Koristite va + particip prošli umjesto deve essere kako biste zvučali poput izvornog govornika u poslovnom okruženju."
+    },
+    {
+      "cueCroatian": "Recite da je vijeće uzelo na znanje izvješće, ali ipak traži ispravak podataka.",
+      "targetItalian": "Il consiglio prende atto della relazione; ciononostante, richiede la rettifica dei dati.",
+      "acceptableVariants": [
+        "Il consiglio ha preso atto della relazione; ciononostante, chiede la rettifica dei dati."
+      ],
+      "whyExplanation": "Spoj fraze prendere atto di i markera ciononostante odmah podiže rečenicu na C1 institucionalnu razinu."
+    },
+    {
+      "cueCroatian": "Izrazite uvjerenje da ćete ipak uspjeti riješiti složeni problem prije roka.",
+      "targetItalian": "Sono certo che riusciremo a venirne a capo prima della scadenza.",
+      "acceptableVariants": [
+        "Credo che riusciremo a venirne a capo entro la scadenza."
+      ],
+      "whyExplanation": "Zamjenički glagol venirne a capo sažeto i prirodno izražava rješavanje zamršenog slučaja."
+    }
+  ]
+}

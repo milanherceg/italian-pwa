@@ -1,0 +1,581 @@
+{
+  "meta": {
+    "lessonId": "B2.02.L3",
+    "moduleId": "B2.02",
+    "cefrLevel": "B2",
+    "orderIndex": 3,
+    "title": "Vježba: Integrirana praksa pogodbenih rečenica i strateških odluka",
+    "objective": "Ovladati suptilnim nijansama sve tri vrste pogodbenih rečenica u složenim scenarijima donošenja odluka i rizika.",
+    "estimatedMinutes": 19,
+    "grammarTags": [
+      "periodo_ipotetico_1",
+      "periodo_ipotetico_2",
+      "periodo_ipotetico_3"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Sveobuhvatni pregled pogodbenih rečenica (Periodo ipotetico)",
+    "conciseRule": "Talijanski jezik strogo razlikuje tri tipa pogodbenih rečenica ovisno o stupnju vjerojatnosti: stvarnost (indikativ), mogućnost (konjunktiv imperfekt + kondizional prezent) i nestvarnost (konjunktiv pluskvamperfekt + kondizional perfekt). Hrvatski jezik često koristi 'ako' i prezent ili kondizional na fleksibilniji način, dok talijanski zahtijeva besprijekornu usklađenost vremena i načina.",
+    "quickHook": "U čemu je fora? Kod drugog i trećeg tipa talijanski nikada ne dopušta kondizional odmah iza veznika 'se'! Kondizional uvijek ide u glavnoj rečenici.",
+    "patternFormula": "Se + [Indikativ / Congiuntivo Imperfetto / Congiuntivo Trapassato] ---> [Indikativ / Condizionale Presente / Condizionale Passato]",
+    "patternTable": [
+      {
+        "cue": "1. Tip: Stvarnost / Izvijesnost",
+        "form": "Se + prez./futur, prez./futur",
+        "example": "Se ho tempo, vengo volentieri."
+      },
+      {
+        "cue": "2. Tip: Mogućnost / Hipoteza",
+        "form": "Se + cong. imperfetto, cond. presente",
+        "example": "Se avessi tempo, verrei volentieri."
+      },
+      {
+        "cue": "3. Tip: Nestvarnost / Prošlost",
+        "form": "Se + cong. trapassato, cond. passato",
+        "example": "Se avessi avuto tempo, sarei venuto."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Uporaba kondizionala uz veznik 'ako' / 'se'",
+        "croatianLogic": "U hrvatskom jeziku ponekad možemo reći 'Kad bih imao...' ili čak 'Da imam...', no pravopisno se i stilski strukture razlikuju.",
+        "italianLogic": "Talijanski gramatički zakonik zabranjuje kondizional iza riječi 'se'. Uvjet je uvijek u konjunktivu (imperfekt ili pluskvamperfekt).",
+        "takeaway": "Nikada ne spajajte 'se' i 'avrei/sarei' u istoj rečenici!"
+      }
+    ],
+    "commonTraps": [
+      "Korištenje kondizionala iza veznika 'se'.",
+      "Miješanje vremena drugog i trećeg tipa pogodbene rečenice."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Se avrei soldi, comprerei una casa.",
+        "right": "Se avessi soldi, comprerei una casa.",
+        "explanation": "Nakon 'se' u hipotetskim rečenicama nikada ne ide kondizional, već konjunktiv imperfekt (avessi)."
+      },
+      {
+        "wrong": "Se ho studiato, avrei superato l'esame.",
+        "right": "Se avessi studiato, avrei superato l'esame.",
+        "explanation": "Za radnju u prošlosti koja se nije dogodila nužan je konjunktiv pluskvamperfekt (avessi studiato)."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Se accettassimo questa offerta di lavoro, cambieremmo totalmente vita.",
+        "english": "Kada bismo prihvatili ovu ponudu za posao, potpuno bismo promijenili život.",
+        "highlight": "Se accettassimo... cambieremmo"
+      },
+      {
+        "italian": "Se tu fossi stato più prudente, non avremmo corso questo rischio enorme.",
+        "english": "Da si bio oprezniji, ne bismo bili izloženi ovom ogromnom riziku.",
+        "highlight": "Se fossi stato... non avremmo corso"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "svolta",
+      "italian": "la svolta",
+      "english": "prekretnica",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u kontekstu karijere ili života.",
+      "exampleItalian": "Questa decisione rappresenta una svolta decisiva per la nostra azienda.",
+      "exampleEnglish": "Ova odluka predstavlja odlučujuću prekretnicu za našu tvrtku."
+    },
+    {
+      "lemma": "azzardare",
+      "italian": "azzardare",
+      "english": "riskirati, odvažiti se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za hrabre poteze i kalkulirane rizike.",
+      "exampleItalian": "Non dovresti azzardare una mossa così rischiosa senza un piano.",
+      "exampleEnglish": "Ne bi trebao riskirati tako rizičan potez bez plana."
+    },
+    {
+      "lemma": "subito",
+      "italian": "subito",
+      "english": "pretrpljen, podnijet",
+      "partOfSpeech": "pridjev / particip",
+      "usageNote": "Dolazi od glagola subire (trpjeti).",
+      "exampleItalian": "Dobbiamo analizzare i danni subiti prima di agire.",
+      "exampleEnglish": "Moramo analizirati pretrpljenu štetu prije nego što djelujemo."
+    },
+    {
+      "lemma": "vantaggio",
+      "italian": "il vantaggio",
+      "english": "prednost",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Neutralna i vrlo česta riječ u poslovnom i svakodnevnom registru.",
+      "exampleItalian": "Questo accordo ci offre un notevole vantaggio competitivo.",
+      "exampleEnglish": "Ovaj nam dogovor pruža značajnu konkurentsku prednost."
+    },
+    {
+      "lemma": "valutare",
+      "italian": "valutare",
+      "english": "procjenjivati, vrednovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Osnovni glagol za strateško razmišljanje.",
+      "exampleItalian": "Dobbiamo valutare attentamente tutte le opzioni possibili.",
+      "exampleEnglish": "Moramo pažljivo procijeniti sve moguće opcije."
+    },
+    {
+      "lemma": "inevitabile",
+      "italian": "inevitabile",
+      "english": "neizbježan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Koristi se za logične ili sudbinske posljedice.",
+      "exampleItalian": "Un tale cambiamento era assolutamente inevitabile.",
+      "exampleEnglish": "Takva promjena bila je apsolutno neizbježna."
+    },
+    {
+      "lemma": "strategia",
+      "italian": "la strategia",
+      "english": "strategija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u planiranju i poslovanju.",
+      "exampleItalian": "La nostra strategia a lungo termine richiede molta pazienza.",
+      "exampleEnglish": "Naša dugoročna strategija zahtijeva puno strpljenja."
+    },
+    {
+      "lemma": "fallimento",
+      "italian": "il fallimento",
+      "english": "neuspjeh, propast",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava potpuni neuspjeh projekta ili pothvata.",
+      "exampleItalian": "Quel progetto si è concluso con un fallimento totale.",
+      "exampleEnglish": "Taj projekt završio je potpunim neuspjehom."
+    },
+    {
+      "lemma": "prevenire",
+      "italian": "prevenire",
+      "english": "spriječiti, prevenirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (poput venire).",
+      "exampleItalian": "È meglio prevenire i problemi che risolverli dopo.",
+      "exampleEnglish": "Bolje je spriječiti probleme nego ih rješavati kasnije."
+    },
+    {
+      "lemma": "conseguenza",
+      "italian": "la conseguenza",
+      "english": "posljedica",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u frazi di conseguenza (stoga, posljedično).",
+      "exampleItalian": "Ogni azione ha una conseguenza precisa.",
+      "exampleEnglish": "Svaka akcija ima preciznu posljedicu."
+    },
+    {
+      "lemma": "esitare",
+      "italian": "esitare",
+      "english": "oklijevati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražava unutarnju nesigurnost pri odlučivanju.",
+      "exampleItalian": "Non ho esitato un attimo a firmare il contratto.",
+      "exampleEnglish": "Nisam oklijevao ni trenutka potpisati ugovor."
+    },
+    {
+      "lemma": "opportunità",
+      "italian": "l'opportunità",
+      "english": "prilika",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Nepromjenjiva imenica u množini.",
+      "exampleItalian": "Questa è un'opportunità che capita una sola volta nella vita.",
+      "exampleEnglish": "Ovo je prilika koja se pruža samo jednom u životu."
+    },
+    {
+      "lemma": "rimpianto",
+      "italian": "il rimpianto",
+      "english": "žaljenje, kajanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Vezano uz propuštene prilike iz prošlosti.",
+      "exampleItalian": "Preferisco rischiare piuttosto che vivere con i rimpianti.",
+      "exampleEnglish": "Radije bih riskirao nego živio s kajanjem."
+    },
+    {
+      "lemma": "dubbio",
+      "italian": "il dubbio",
+      "english": "sumnja",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "U frazi senza dubbio (bez sumnje).",
+      "exampleItalian": "Ho seri dubbi sulla riuscita di questo piano.",
+      "exampleEnglish": "Imam ozbiljne sumnje u uspjeh ovog plana."
+    },
+    {
+      "lemma": "soluzione",
+      "italian": "la soluzione",
+      "english": "rješenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se pri rješavanju problema ili dilema.",
+      "exampleItalian": "Abbiamo trovato una soluzione ottimale per entrambi.",
+      "exampleEnglish": "Pronašli smo optimalno rješenje za oboje."
+    },
+    {
+      "lemma": "condizionare",
+      "italian": "condizionare",
+      "english": "uvjetovati, utjecati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Može značiti i klimatizirati, ali u prenesenom značenju utjecati.",
+      "exampleItalian": "Non lasciare che la paura condizioni le tue scelte.",
+      "exampleEnglish": "Ne dopusti da strah uvjetuje tvoje odbore."
+    },
+    {
+      "lemma": "previsione",
+      "italian": "la previsione",
+      "english": "predviđanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Vezano uz analizu budućih trendova.",
+      "exampleItalian": "Le nostre previsioni economiche erano troppo ottimistiche.",
+      "exampleEnglish": "Naše ekonomske prognoze bile su previše optimistične."
+    },
+    {
+      "lemma": "alternativa",
+      "italian": "l'alternativa",
+      "english": "alternativa",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava izbor između dvije ili više mogućnosti.",
+      "exampleItalian": "Non abbiamo un'alternativa valida a questo piano d'azione.",
+      "exampleEnglish": "Nemamo valjanu alternativu ovom akcijskom planu."
+    }
+  ],
+  "dialogue": {
+    "setting": "Dva poslovna partnera u uredu u Milanu raspravljaju o rizičnoj ponudi za preuzimanje i vagaju moguće scenarije.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Se accettassimo la proposta di acquisizione, perderemmo la nostra indipendenza strategica.",
+        "english": "Kada bismo prihvatili prijedlog preuzimanja, izgubili bismo našu stratešku neovisnost.",
+        "note": "Drugi tip pogodbene rečenice (hipoteza u sadašnjosti).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "È vero, ma se avessimo rifiutato l'anno scorso, ci troveremmo in una situazione finanziaria ben peggiore.",
+        "english": "Istina je, ali da smo lani odbili, našli bismo se u puno goroj financijskoj situaciji.",
+        "note": "Miješani tip: prošla pretpostavka utječe na sadašnjost.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Comunque, se tu fossi stata più cauta nelle trattative, non ci troveremmo ora sotto pressione.",
+        "english": "Ipak, da si bila opreznija u pregovorima, sada ne bismo bili pod pritiskom.",
+        "note": "Još jedan primjer miješanog tipa (prošla radnja, sadašnja posljedica).",
+        "keyTokens": [
+          {
+            "surface": "Comunque",
+            "lemma": "comunque",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "u svakom slučaju, ipak",
+            "grammarNote": "Prijelazna riječ u govornom talijanskom."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Se avessi saputo che il mercato sarebbe crollato, avrei agito diversamente.",
+        "english": "Da sam znala da će tržište propasti, postupila bih drugačije.",
+        "note": "Treći tip pogodbene rečenice (potpuna nestvarnost u prošlosti).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Esatto. Se non rischiamo nulla, non otterremo mai un vantaggio competitivo reale.",
+        "english": "Tako je. Ako ništa ne rizikiramo, nikada nećemo steći stvarnu konkurentsku prednost.",
+        "note": "Prvi tip pogodbene rečenice (stvarnost).",
+        "keyTokens": [
+          {
+            "surface": "vantaggio",
+            "lemma": "vantaggio",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "prednost",
+            "grammarNote": "Neutralna i vrlo česta riječ u poslovnom i svakodnevnom registru."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Dunque, se tu fossi al mio posto, firmeresti questo contratto oggi stesso?",
+        "english": "Dakle, da si na mom mjestu, bi li potpisao ovaj ugovor još danas?",
+        "note": "Klasičan primjer drugog tipa (stanje u sadašnjosti).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Se avessi avuto più tempo per riflettere, ti avrei dato una risposta certa ieri.",
+        "english": "Da sam imao više vremena za razmišljanje, dao bih ti siguran odgovor jučer.",
+        "note": "Treći tip: prošlost koja se nije mogla promijeniti.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Ma il tempo stringe. Se non decidiamo adesso, perderemo l'opportunità della vita.",
+        "english": "Ali vrijeme curi. Ako se ne odlučimo sada, propustit ćemo priliku života.",
+        "note": "Prvi tip: neposredna budućnost i posljedica.",
+        "keyTokens": [
+          {
+            "surface": "adesso",
+            "lemma": "adesso",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "sada",
+            "grammarNote": "Vremenski prilog u svakodnevnom govoru."
+          },
+          {
+            "surface": "opportunità",
+            "lemma": "opportunità",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "prilika",
+            "grammarNote": "Nepromjenjiva imenica u množini."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Va bene. Se proprio insisti, firmiamo e affrontiamo le conseguenze insieme.",
+        "english": "U redu. Ako baš inzistiraš, potpišimo i suočimo se s posljedicama zajedno.",
+        "note": "Imperativ u glavnoj rečenici prvog tipa.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze-1",
+      "sentenceWithBlank": "Se tu ___ più attenzione ai dettagli, non avremmo fatto questo errore.",
+      "answer": "fossi to",
+      "distractors": [
+        "sei",
+        "fossi",
+        "fossi stato"
+      ],
+      "englishTranslation": "Da si obratio više pozornosti na detalje, ne bismo napravili ovu pogrešku.",
+      "grammarTag": "periodo_ipotetico_2",
+      "explanationEnglish": "Treba nam konjunktiv imperfekt (fossi stato) jer je u glavnoj rečenici kondizional perfekt (avremmo fatto).",
+      "whyExplanation": "Glavna rečenica je u prošlom kondizionalu, stoga u zavisnoj rečenici s 'se' mora stajati konjunktiv pluskvamperfekt."
+    },
+    {
+      "id": "cloze-2",
+      "sentenceWithBlank": "Se domani il tempo ___, faremo una gita fuori porta.",
+      "answer": "migliorerà",
+      "distractors": [
+        "migliori",
+        "migliorasse",
+        "migliorerebbe"
+      ],
+      "englishTranslation": "Ako se sutra vrijeme poboljša, otići ćemo na izlet izvan grada.",
+      "grammarTag": "periodo_ipotetico_1",
+      "explanationEnglish": "Prvi tip pogodbene rečenice koristi indikativ futura u zavisnoj rečenici.",
+      "whyExplanation": "Izražavamo realnu mogućnost u budućnosti pa koristimo futur prvi (migliorerà)."
+    },
+    {
+      "id": "cloze-3",
+      "sentenceWithBlank": "Se voi mi ___, vi spiegherei la mia strategia.",
+      "answer": "ascoltaste",
+      "distractors": [
+        "ascoltate",
+        "ascoltereste",
+        "aveste ascoltato"
+      ],
+      "englishTranslation": "Kad biste me poslušali, objasnio bih vam svoju strategiju.",
+      "grammarTag": "periodo_ipotetico_2",
+      "explanationEnglish": "Drugi tip traži konjunktiv imperfekt (ascoltaste) uz kondizional prezent u glavnoj rečenici.",
+      "whyExplanation": "Hipotetska situacija u sadašnjosti zahtijeva imperfekt konjunktiva."
+    },
+    {
+      "id": "cloze-4",
+      "sentenceWithBlank": "Se loro avvero voluto, ___ firmare il contratto ieri.",
+      "answer": "avrebbero potuto",
+      "distractors": [
+        "potrebbero",
+        "potettero",
+        "possono"
+      ],
+      "englishTranslation": "Da su htjeli, mogli su potpisati ugovor jučer.",
+      "grammarTag": "periodo_ipotetico_3",
+      "explanationEnglish": "U trećem tipu glavna rečenica sadrži kondizional perfekt modalnog glagola.",
+      "whyExplanation": "Radnja se odvija u prošlosti i potpuno je irealna."
+    },
+    {
+      "id": "cloze-5",
+      "sentenceWithBlank": "Se tu studiassi di più, ___ esami brillantemente.",
+      "answer": "supereresti",
+      "distractors": [
+        "superi",
+        "supererai"
+      ],
+      "englishTranslation": "Kad bi više učio, briljantno bi položio ispite.",
+      "grammarTag": "periodo_ipotetico_2",
+      "explanationEnglish": "Drugi tip: congiuntivo imperfetto (studiassi) + condizionale presente (supereresti).",
+      "whyExplanation": "Sadašnja hipoteza traži kondizional prezent u glavnoj rečenici."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb-1",
+      "infinitive": "essere",
+      "tense": "Congiuntivo imperfetto",
+      "person": "tu",
+      "contextSentenceWithBlank": "Se tu ___ al mio posto, cosa faresti?",
+      "conjugatedAnswer": "fossi",
+      "distractors": [
+        "sei",
+        "sia",
+        "fossi stato"
+      ],
+      "englishTranslation": "Da si na mom mjestu, što bi učinio?",
+      "explanationEnglish": "Za drugo lice jednine glagola essere u konjunktivu imperfekta oblik je fossi."
+    },
+    {
+      "id": "verb-2",
+      "infinitive": "avere",
+      "tense": "Congiuntivo trapassato",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se noi ___ previsto questo rischio, non avremmo perso denaro.",
+      "conjugatedAnswer": "avessimo",
+      "distractors": [
+        "avevamo",
+        "avremmo",
+        "avessimo avuto"
+      ],
+      "englishTranslation": "Da smo predvidjeli ovaj rizik, ne bismo izgubili novac.",
+      "explanationEnglish": "Pomoćni glagol avere u konjunktivu pluskvamperfektu za prvo lice množine glasi avessimo."
+    },
+    {
+      "id": "verb-3",
+      "infinitive": "fare",
+      "tense": "Condizionale presente",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Se avesse tempo, lo ___ volentieri.",
+      "conjugatedAnswer": "farebbe",
+      "distractors": [
+        "faceva",
+        "farà"
+      ],
+      "englishTranslation": "Kad bi imao vremena, učinio bi to rado.",
+      "explanationEnglish": "Nepravilan glagol fare u kondizionalu prezentu za treće lice glasi farebbe."
+    },
+    {
+      "id": "verb-4",
+      "infinitive": "venire",
+      "tense": "Congiuntivo imperfetto",
+      "person": "loro",
+      "contextSentenceWithBlank": "Se loro ___ con noi, si divertirebbero molto.",
+      "conjugatedAnswer": "venissero",
+      "distractors": [
+        "vengono",
+        "verrebbero",
+        "venivano"
+      ],
+      "englishTranslation": "Kad bi oni došli s nama, jako bi se zabavili.",
+      "explanationEnglish": "Za treće lice množine glagola venire u konjunktivu imperfekta oblik je venissero."
+    },
+    {
+      "id": "verb-5",
+      "infinitive": "sapere",
+      "tense": "Congiuntivo trapassato",
+      "person": "io",
+      "contextSentenceWithBlank": "Se lo ___, ti avviserei prima.",
+      "conjugatedAnswer": "avessi saputo",
+      "distractors": [
+        "sapevi",
+        "avrei saputo",
+        "sapessi"
+      ],
+      "englishTranslation": "Da sam to znao, upozorio bih te ranije.",
+      "explanationEnglish": "Prvo lice jednine pluskvamperfekta konjunktiva glagola sapere je avessi saputo."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall-1",
+      "englishCue": "Da imam više novca, kupio bih novi automobil.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Se avessi più soldi, comprerei una nuova macchina.",
+      "acceptableVariants": [
+        "Se avessi più denaro, comprerei una nuova automobile."
+      ],
+      "keyGrammarPoint": "Drugi tip pogodbene rečenice: se + congiuntivo imperfetto + condizionale presente."
+    },
+    {
+      "id": "recall-2",
+      "englishCue": "Da smo ranije krenuli, stigli bismo na vrijeme.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Se fossimo partiti prima, saremmo arrivati in orario.",
+      "acceptableVariants": [
+        "Se fossimo partiti prima, saremmo arrivati puntuali."
+      ],
+      "keyGrammarPoint": "Treći tip pogodbene rečenice: se + congiuntivo trapassato + condizionale passato."
+    },
+    {
+      "id": "recall-3",
+      "englishCue": "Ako imaš vremena, pomozi mi s ovim izvještajem.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Se hai tempo, aiutami con questo report.",
+      "acceptableVariants": [
+        "Se hai tempo, mi aiuti con questo rapporto."
+      ],
+      "keyGrammarPoint": "Prvi tip pogodbene rečenice: se + presente indicativo + imperativo ili prezent."
+    },
+    {
+      "id": "recall-4",
+      "englishCue": "Da sam te poslušao, ne bih pogriješio.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Se ti avessi ascoltato, non avrei fatto un errore.",
+      "acceptableVariants": [
+        "Se ti avessi ascoltato, non avrei sbagliato."
+      ],
+      "keyGrammarPoint": "Treći tip pogodbene rečenice za radnju u prošlosti koja se nije dogodila."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "la svolta",
+      "croatian": "prekretnica"
+    },
+    {
+      "italian": "azzardare",
+      "croatian": "riskirati, odvažiti se"
+    },
+    {
+      "italian": "subito",
+      "croatian": "pretrpljen, podnijet"
+    },
+    {
+      "italian": "il vantaggio",
+      "croatian": "prednost"
+    },
+    {
+      "italian": "valutare",
+      "croatian": "procjenjivati, vrednovati"
+    },
+    {
+      "italian": "inevitabile",
+      "croatian": "neizbježan"
+    },
+    {
+      "italian": "la strategia",
+      "croatian": "strategija"
+    },
+    {
+      "italian": "il fallimento",
+      "croatian": "neuspjeh, propast"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Reci svom kolegi na talijanskom što bi učinio da si direktor te tvrtke.",
+      "targetItalian": "Se fossi il direttore di questa azienda, cambierei completamente la nostra strategia commerciale.",
+      "acceptableVariants": [
+        "Se fossi direttore, investirei di più in innovazione."
+      ],
+      "whyExplanation": "Koristite drugi tip pogodbene rečenice za izražavanje hipotetske situacije u sadašnjosti."
+    },
+    {
+      "cueCroatian": "Opiši kako bi tvoj život izgledao da si prije pet godina odabrao drugačiji put.",
+      "targetItalian": "Se avessi scelto un'altra strada cinque anni fa, oggi vivrei all'estero.",
+      "acceptableVariants": [
+        "Se avessi preso una decisione diversa, la mia vita sarebbe completamente diversa."
+      ],
+      "whyExplanation": "Ovo je miješani tip pogodbene rečenice: prošla pretpostavka s utjecajem na sadašnjost."
+    }
+  ]
+}

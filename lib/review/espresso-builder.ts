@@ -3,6 +3,7 @@ import {
   type DailyPhraseItem,
 } from "@/lib/curriculum/daily-phrases";
 import { MINI_DIALOGUES } from "@/lib/curriculum/mini-dialogues";
+import { extractSingleSentencePair } from "@/lib/lesson/sentence-pair";
 import type { CefrLevel } from "@/lib/types";
 import {
   generateVerbDrillSession,
@@ -242,10 +243,17 @@ function buildFinalItem(params: {
       italian: p.italian,
       croatian: p.croatian,
     })),
-  ]).filter((c) => {
-    const tokens = tokenizeItalianSentence(c.italian);
-    return tokens.length >= 3 && tokens.length <= 7;
-  });
+  ])
+    .map((c) => {
+      const pair = extractSingleSentencePair(c.italian, c.croatian);
+      if (!pair) return null;
+      return { id: c.id, italian: pair.italian, croatian: pair.croatian };
+    })
+    .filter((c): c is { id: string; italian: string; croatian: string } => {
+      if (!c) return false;
+      const tokens = tokenizeItalianSentence(c.italian);
+      return tokens.length >= 3 && tokens.length <= 7;
+    });
 
   const chosen = candidates[0] ?? {
     id: "fallback-build",

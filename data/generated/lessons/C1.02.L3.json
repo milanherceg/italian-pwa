@@ -1,0 +1,875 @@
+{
+  "meta": {
+    "lessonId": "C1.02.L3",
+    "moduleId": "C1.02",
+    "cefrLevel": "C1",
+    "orderIndex": 3,
+    "title": "Vježba: Mješoviti pogodbeni oblici i retrospektivna analiza",
+    "objective": "Integrirati konjunktiv pluskvamperfekta (congiuntivo trapassato), mješovite pogodbene rečenice (periodo ipotetico misto), inverziju bez 'se' te C1 diskursne oznake i pronominalne glagole u zahtjevnoj poslovnoj retrospektivi.",
+    "estimatedMinutes": 21,
+    "grammarTags": [
+      "congiuntivo_trapassato",
+      "periodo_ipotetico_misto",
+      "hypothetical_nuance"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Mješoviti pogodbeni oblici, izostavljanje veznika 'se' i nijanse naknadne procjene",
+    "conciseRule": "Mješoviti pogodbeni oblici (periodo ipotetico misto) spajaju prošli uvjet sa sadašnjom posljedicom (congiuntivo trapassato + condizionale presente) ili trajnu sadašnju osobinu s prošlim ishodom (congiuntivo imperfetto + condizionale passato). Na razini C1 veznik 'se' često se izostavlja pomoću inverzije pomoćnog glagola na početak rečenice (Avessimo negoziato...) ili hipotetičkog gerundija (Avendo trascurato...), čime iskaz dobiva sažet, analitički ton.",
+    "quickHook": "U čemu je fora? Talijanski ne trpi hrvatski univerzalni kondicional 'da smo / da jesmo... onda bismo' u objema surečenicama. Umjesto toga precizno razdvaja vrijeme uzroka (konjunktiv) od vremena posljedice (kondicional), a izostavljanjem 'se' zvučite kao vrhunski komentator ili menadžer.",
+    "patternFormula": "[Se + congiuntivo trapassato] -> [condizionale presente] | [Se + congiuntivo imperfetto] -> [condizionale passato] | [Ausiliare + participio (senza 'se')] -> [condizionale]",
+    "patternTable": [
+      {
+        "cue": "Prošli uzrok -> sadašnja posljedica",
+        "form": "se + congiuntivo trapassato + condizionale presente",
+        "example": "Se avessimo diversificato, oggi non staremmo qui."
+      },
+      {
+        "cue": "Trajna osobina -> prošli ishod",
+        "form": "se + congiuntivo imperfetto + condizionale passato",
+        "example": "Se non fossimo ambiziosi, ieri non avremmo osato."
+      },
+      {
+        "cue": "Formalna inverzija bez 'se'",
+        "form": "avessimo / fossimo + participio passato",
+        "example": "Avessimo rinegoziato, ora godremmo di un altro margine."
+      },
+      {
+        "cue": "Hipotetički veznik 'qualora'",
+        "form": "qualora + congiuntivo trapassato",
+        "example": "Qualora il comitato avesse accolto la stima, non saremmo bloccati."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Vremensko razdvajanje uvjeta i posljedice",
+        "croatianLogic": "Hrvatski često koristi isti oblik (da smo... ne bismo) za prošlost i sadašnjost te se oslanja na priloge poput 'danas' ili 'sada'.",
+        "italianLogic": "Talijanski obvezno mijenja glagolsko vrijeme u svakoj surečenici ovisno o stvarnom vremenu uzroka i posljedice.",
+        "takeaway": "Uvijek prvo odredite pripada li uzrok prošlosti ili trajnom stanju, a tek onda birajte kondicional posljedice."
+      },
+      {
+        "aspect": "Izostavljanje veznika 'se' (inverzija)",
+        "croatianLogic": "Hrvatski rijetko izostavlja 'da' u pogodbenim rečenicama o prošlosti, osim u iznimno arhaičnim ili pjesničkim konstrukcijama.",
+        "italianLogic": "U pisanom i obrazovanom govornom talijanskom inverzija 'Avessimo saputo...' posve je prirodna i stilski poželjna.",
+        "takeaway": "Koristite inverziju u poslovnim analizama i argumentaciji, ali nikad u jednostavnom kolokvijalnom čavrljanju."
+      }
+    ],
+    "commonTraps": [
+      "Upotreba kondicionala u pogodbenoj surečenici iza 'se' ili 'qualora' (nikad 'se avremmo' ili 'qualora avrebbe').",
+      "Stavljanje složenog kondicionala (condizionale passato) za posljedicu koja očito traje u sadašnjosti uz priloge 'oggi', 'ora', 'adesso'.",
+      "Miješanje značenja pronominalnih glagola u retrospektivnom kontekstu (npr. 'farcela' nasuprot 'cavarsela' i 'venirne a capo')."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Se avremmo diversificato in primavera, oggi saremmo tranquilli.",
+        "right": "Se avessimo diversificato in primavera, oggi saremmo tranquilli.",
+        "explanation": "Iza veznika 'se' u irealnim pogodbenim rečenicama obvezan je konjunktiv, a nikad kondicional."
+      },
+      {
+        "wrong": "Qualora il comitato avrebbe accolto la proposta, ora avremmo vinto.",
+        "right": "Qualora il comitato avesse accolto la proposta, ora avremmo un altro margine.",
+        "explanation": "Formalni veznik 'qualora' uvijek traži konjunktiv, dok sadašnja posljedica zahtijeva jednostavni kondicional."
+      },
+      {
+        "wrong": "Non ti prendere con te stessa per questo esito.",
+        "right": "Non prendertela con te stessa per questo esito.",
+        "explanation": "Idiomske zamjeničke čestice kod pronominalnog glagola 'prendersela' ne smiju se izostavljati."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Se avessimo agito per tempo, ora non ci troveremmo in questo vicolo cieco.",
+        "english": "Da smo djelovali na vrijeme, sada se ne bismo našli u ovoj slijepoj ulici.",
+        "highlight": "avessimo agito ... ci troveremmo"
+      },
+      {
+        "italian": "Avessimo rinegoziato quella clausola, oggi godremmo di ben altra stabilità.",
+        "english": "Da smo ponovno pregovarali o toj klauzuli, danas bismo uživali posve drukčiju stabilnost.",
+        "highlight": "Avessimo rinegoziato ... godremmo"
+      },
+      {
+        "italian": "Se non fossimo così prudenti, ieri avremmo firmato senza riserve.",
+        "english": "Da nismo toliko oprezni, jučer bismo potpisali bez zadrške.",
+        "highlight": "fossimo ... avremmo firmato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "col senno di poi",
+      "italian": "col senno di poi",
+      "english": "naknadnom pameću",
+      "partOfSpeech": "priložni izraz",
+      "usageNote": "Uobičajen u analizama prošlih odluka s dozom ironije ili realizma.",
+      "exampleItalian": "Col senno di poi, ogni errore appare fin troppo evidente.",
+      "exampleEnglish": "Naknadnom pameću svaka se pogreška čini i previše očitom."
+    },
+    {
+      "lemma": "a bocce ferme",
+      "italian": "a bocce ferme",
+      "english": "hladne glave, kad se strasti smire",
+      "partOfSpeech": "priložni izraz",
+      "usageNote": "Idiomatizam iz boćanja, čest u poslovnom i novinarskom stilu.",
+      "exampleItalian": "Ne riparleremo a bocce ferme, dopo la chiusura del trimestre.",
+      "exampleEnglish": "O tome ćemo ponovno razgovarati hladne glave, nakon zatvaranja tromjesečja."
+    },
+    {
+      "lemma": "venirne a capo",
+      "italian": "venirne a capo",
+      "english": "izaći na kraj s čime, riješiti zapetljan problem",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Čestica 'ne' zamjenjuje problem ili složenu situaciju.",
+      "exampleItalian": "Nonostante le riunioni interminabili, non riusciamo a venirne a capo.",
+      "exampleEnglish": "Unatoč beskrajnim sastancima, ne uspijevamo to riješiti."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "izvući se, snaći se u teškoj situaciji",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Neformalnije od 'riuscire a superare', sugerira snalažljivost.",
+      "exampleItalian": "Anche senza il budget extra, ce la siamo cavata dignitosamente.",
+      "exampleEnglish": "Čak i bez dodatnog proračuna, dostojanstveno smo se snašli."
+    },
+    {
+      "lemma": "farcela",
+      "italian": "farcela",
+      "english": "uspjeti, izdržati do cilja",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Za razliku od 'cavarsela', ističe konačan uspjeh uloženog napora.",
+      "exampleItalian": "Al prossimo bando ce la faremo senza compromessi.",
+      "exampleEnglish": "Na sljedećem natječaju uspjet ćemo bez kompromisa."
+    },
+    {
+      "lemma": "prendersela",
+      "italian": "prendersela",
+      "english": "naljutiti se, uzeti k srcu",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "U kombinaciji s 'con qualcuno' znači biti ljut na koga.",
+      "exampleItalian": "Non prendertela con te stessa per una scelta collegiale.",
+      "exampleEnglish": "Nemoj se ljutiti na samu sebe zbog zajedničke odluke."
+    },
+    {
+      "lemma": "ciononostante",
+      "italian": "ciononostante",
+      "english": "unatoč tome, pa ipak",
+      "partOfSpeech": "veznik / prilog",
+      "usageNote": "Visoki, argumentativni registar; sinonim je 'tuttavia'.",
+      "exampleItalian": "I rischi erano noti; ciononostante, il consiglio ha approvato l'offerta.",
+      "exampleEnglish": "Rizici su bili poznati; unatoč tome, uprava je odobrila ponudu."
+    },
+    {
+      "lemma": "bensì",
+      "italian": "bensì",
+      "english": "već, nego naprotiv",
+      "partOfSpeech": "suprotni veznik",
+      "usageNote": "Uvijek dolazi nakon negacije ('non X, bensì Y') i zvuči precizno i učeno.",
+      "exampleItalian": "Non è stata sfortuna, bensì mancanza di preparazione.",
+      "exampleEnglish": "Nije to bila nesreća, nego manjak pripreme."
+    },
+    {
+      "lemma": "tutt'al più",
+      "italian": "tutt'al più",
+      "english": "u najboljem/najgorem slučaju, najviše",
+      "partOfSpeech": "priložni izraz",
+      "usageNote": "Umanjuje opseg prethodne tvrdnje.",
+      "exampleItalian": "Tutt'al più avremmo potuto rinviare la firma di due settimane.",
+      "exampleEnglish": "U najboljem slučaju mogli smo odgoditi potpis za dva tjedna."
+    },
+    {
+      "lemma": "laddove",
+      "italian": "laddove",
+      "english": "ondje gdje, dok s druge strane",
+      "partOfSpeech": "veznik",
+      "usageNote": "U suvremenom C1 stilu često uvodi uvjetnu ili suprotnu nijansu.",
+      "exampleItalian": "Laddove manchino garanzie chiare, conviene attendere.",
+      "exampleEnglish": "Ondje gdje nedostaju jasna jamstva, bolje je pričekati."
+    },
+    {
+      "lemma": "qualora",
+      "italian": "qualora",
+      "english": "u slučaju da, kad bi",
+      "partOfSpeech": "pogodbeni veznik",
+      "usageNote": "Formalan sinonim za 'se' koji strogo zahtijeva konjunktiv.",
+      "exampleItalian": "Qualora sorgessero intoppi, attiveremo il piano di riserva.",
+      "exampleEnglish": "U slučaju da iskrsnu poteškoće, aktivirat ćemo pričuvni plan."
+    },
+    {
+      "lemma": "sbilanciarsi",
+      "italian": "sbilanciarsi",
+      "english": "izjasniti se previše otvoreno, preuzeti prevelik rizik",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Čest u pregovorima i diplomaciji.",
+      "exampleItalian": "Nessuno ha voluto sbilanciarsi prima dei risultati ufficiali.",
+      "exampleEnglish": "Nitko se nije htio istrčavati prije službenih rezultata."
+    },
+    {
+      "lemma": "tirare i remi in barca",
+      "italian": "tirare i remi in barca",
+      "english": "odustati, povući se iz utrke",
+      "partOfSpeech": "idiomatski izraz",
+      "usageNote": "Slikovito opisuje prerano povlačenje pred poteškoćom.",
+      "exampleItalian": "Abbiamo tirato i remi in barca al primo segnale di attrito.",
+      "exampleEnglish": "Odustali smo na prvi znak neslaganja."
+    },
+    {
+      "lemma": "fare tesoro di",
+      "italian": "fare tesoro di",
+      "english": "iskoristiti pouku, izvući vrijednost iz nečega",
+      "partOfSpeech": "frazeološki glagol",
+      "usageNote": "Formalan i konstruktivan izraz za učenje iz pogrešaka.",
+      "exampleItalian": "Dobbiamo fare tesoro di questa esperienza negativa.",
+      "exampleEnglish": "Moramo izvući pouku iz ovog negativnog iskustva."
+    },
+    {
+      "lemma": "vicolo cieco",
+      "italian": "il vicolo cieco",
+      "english": "slijepa ulica, bezizlazna situacija",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "U prenesenom značenju opisuje blokirane pregovore ili strategiju.",
+      "exampleItalian": "La trattativa è finita in un vicolo cieco.",
+      "exampleEnglish": "Pregovori su zapali u slijepu ulicu."
+    },
+    {
+      "lemma": "azzardo",
+      "italian": "l'azzardo",
+      "english": "nepromišljen rizik, kockanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Negativnije obojen od neutralnog 'rischio'.",
+      "exampleItalian": "Investire senza verifiche sarebbe un puro azzardo.",
+      "exampleEnglish": "Ulagati bez provjera bio bi čisti hazard."
+    },
+    {
+      "lemma": "clausola",
+      "italian": "la clausola",
+      "english": "ugovorna odredba, klauzula",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključan pravno-poslovni termin.",
+      "exampleItalian": "La clausola penale ha bloccato il consenso finale.",
+      "exampleEnglish": "Kaznena klauzula blokirala je konačnu suglasnost."
+    },
+    {
+      "lemma": "controparte",
+      "italian": "la controparte",
+      "english": "druga strana u pregovorima",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Neutralan i profesionalan termin u poslovnim razgovorima.",
+      "exampleItalian": "La controparte si è mostrata irremovibile sui prezzi.",
+      "exampleEnglish": "Druga strana pokazala se neumoljivom u vezi s cijenama."
+    },
+    {
+      "lemma": "bando",
+      "italian": "il bando",
+      "english": "natječaj, javni poziv",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Skraćeni oblik za 'bando di gara' ili 'bando pubblico'.",
+      "exampleItalian": "Il bando scade entro la fine del prossimo mese.",
+      "exampleEnglish": "Natječaj istječe do kraja sljedećeg mjeseca."
+    },
+    {
+      "lemma": "condiscendente",
+      "italian": "condiscendente",
+      "english": "popustljiv, previše susretljiv",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Često nosi blagu kritiku na račun prevelike popustljivosti.",
+      "exampleItalian": "Sono stato troppo condiscendente durante la revisione.",
+      "exampleEnglish": "Bio sam previše popustljiv tijekom revizije."
+    },
+    {
+      "lemma": "dopotutto",
+      "italian": "dopotutto",
+      "english": "na kraju krajeva, naposljetku",
+      "partOfSpeech": "prilog",
+      "usageNote": "Služi za ublažavanje kritike ili uvođenje olakotne okolnosti.",
+      "exampleItalian": "Dopotutto, non avevamo alternative praticabili.",
+      "exampleEnglish": "Na kraju krajeva, nismo imali izvedivih alternativa."
+    },
+    {
+      "lemma": "margine operativo",
+      "italian": "il margine operativo",
+      "english": "operativna marža, prostor za manevar",
+      "partOfSpeech": "imenička sintagma",
+      "usageNote": "Koristi se i financijski i preneseno za taktičku slobodu.",
+      "exampleItalian": "Avremmo un margine operativo molto più ampio.",
+      "exampleEnglish": "Imali bismo znatno širi manevarski prostor."
+    },
+    {
+      "lemma": "recriminare",
+      "italian": "recriminare",
+      "english": "prigovarati unatrag, jadati se zbog prošlosti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Visoki registar; često uz 'sul passato'.",
+      "exampleItalian": "È inutile continuare a recriminare sulle scelte passate.",
+      "exampleEnglish": "Beskorisno je nastaviti prigovarati zbog prošlih izbora."
+    },
+    {
+      "lemma": "darci un taglio",
+      "italian": "darci un taglio",
+      "english": "presjeći, prestati s nečim (usp. formalno: porre fine a)",
+      "partOfSpeech": "idiomatski izraz",
+      "usageNote": "Oštriji, kolokvijalno-poslovni par formalnom 'porre fine a'.",
+      "exampleItalian": "Diamoci un taglio con le scuse e prepariamo il nuovo piano.",
+      "exampleEnglish": "Prekinimo s isprikama i pripremimo novi plan."
+    }
+  ],
+  "dialogue": {
+    "setting": "Nakon izgubljenog međunarodnog natječaja, partnerica Ferraro i direktor strategije Conti u milanskom uredu vode oštru retrospektivu o propuštenim odlukama.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Dott.ssa Ferraro",
+        "italian": "A bocce ferme, la gara si è decisa sulla clausola finanziaria. Se avessimo diversificato i fornitori in primavera, oggi non saremmo scoperti.",
+        "english": "Hladne glave, natječaj je odlučen na financijskoj klauzuli. Da smo u proljeće diversificirali dobavljače, danas ne bismo bili nezaštićeni.",
+        "note": "Mješoviti pogodbeni oblik: prošli uzrok (avessimo diversificato) + sadašnja posljedica (non saremmo).",
+        "keyTokens": [
+          {
+            "surface": "A bocce ferme",
+            "lemma": "a bocce ferme",
+            "partOfSpeech": "priložni izraz",
+            "contextualMeaning": "hladne glave, kad se strasti smire",
+            "grammarNote": "Idiomatizam iz boćanja, čest u poslovnom i novinarskom stilu."
+          },
+          {
+            "surface": "clausola",
+            "lemma": "clausola",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "ugovorna odredba, klauzula",
+            "grammarNote": "Ključan pravno-poslovni termin."
+          }
+        ]
+      },
+      {
+        "speaker": "Ing. Conti",
+        "italian": "Col senno di poi tutto è limpido. Tuttavia, laddove non avessimo avuto garanzie scritte, esporci sarebbe stato un azzardo imperdonabile.",
+        "english": "Naknadnom pameću sve je jasno. Međutim, ondje gdje nismo imali pisana jamstva, izložiti se bio bi neoprostiv rizik.",
+        "note": "Veznik 'laddove' uvodi analitičku nijansu uvjeta.",
+        "keyTokens": [
+          {
+            "surface": "Col senno di poi",
+            "lemma": "col senno di poi",
+            "partOfSpeech": "priložni izraz",
+            "contextualMeaning": "naknadnom pameću",
+            "grammarNote": "Uobičajen u analizama prošlih odluka s dozom ironije ili realizma."
+          },
+          {
+            "surface": "laddove",
+            "lemma": "laddove",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "ondje gdje, dok s druge strane",
+            "grammarNote": "U suvremenom C1 stilu često uvodi uvjetnu ili suprotnu nijansu."
+          },
+          {
+            "surface": "azzardo",
+            "lemma": "azzardo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "nepromišljen rizik, kockanje",
+            "grammarNote": "Negativnije obojen od neutralnog 'rischio'."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Ferraro",
+        "italian": "Non venirne a capo ci è costato il cliente. Avessimo rinegoziato le scadenze, ora godremmo di un margine operativo diverso.",
+        "english": "To što to nismo riješili stajalo nas je klijenta. Da smo ponovno pregovarali o rokovima, sada bismo imali drukčiji manevarski prostor.",
+        "note": "Inverzija bez 'se': 'Avessimo rinegoziato' zamjenjuje 'Se avessimo rinegoziato'.",
+        "keyTokens": [
+          {
+            "surface": "venirne a capo",
+            "lemma": "venirne a capo",
+            "partOfSpeech": "pronominalni glagol",
+            "contextualMeaning": "izaći na kraj s čime, riješiti zapetljan problem",
+            "grammarNote": "Čestica 'ne' zamjenjuje problem ili složenu situaciju."
+          },
+          {
+            "surface": "margine operativo",
+            "lemma": "margine operativo",
+            "partOfSpeech": "imenička sintagma",
+            "contextualMeaning": "operativna marža, prostor za manevar",
+            "grammarNote": "Koristi se i financijski i preneseno za taktičku slobodu."
+          }
+        ]
+      },
+      {
+        "speaker": "Ing. Conti",
+        "italian": "Qualora il comitato avesse accolto la nostra stima iniziale, probabilmente non ci troveremmo in questo vicolo cieco.",
+        "english": "Da je odbor prihvatio našu početnu procjenu, vjerojatno se ne bismo našli u ovoj slijepoj ulici.",
+        "note": "Formalni veznik 'qualora' s konjunktivom pluskvamperfekta.",
+        "keyTokens": [
+          {
+            "surface": "Qualora",
+            "lemma": "qualora",
+            "partOfSpeech": "pogodbeni veznik",
+            "contextualMeaning": "u slučaju da, kad bi",
+            "grammarNote": "Formalan sinonim za 'se' koji strogo zahtijeva konjunktiv."
+          },
+          {
+            "surface": "vicolo cieco",
+            "lemma": "vicolo cieco",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "slijepa ulica, bezizlazna situacija",
+            "grammarNote": "U prenesenom značenju opisuje blokirane pregovore ili strategiju."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Ferraro",
+        "italian": "Conoscendo la rigidità della controparte, avremmo dovuto cavarcela con un piano alternativo. Invece abbiamo tirato i remi in barca troppo presto.",
+        "english": "Poznavajući krutost druge strane, trebali smo se snaći s pričuvnim planom. Umjesto toga prerano smo odustali.",
+        "note": "Idiom 'tirare i remi in barca' znači prerano povlačenje.",
+        "keyTokens": [
+          {
+            "surface": "controparte",
+            "lemma": "controparte",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "druga strana u pregovorima",
+            "grammarNote": "Neutralan i profesionalan termin u poslovnim razgovorima."
+          },
+          {
+            "surface": "Invece",
+            "lemma": "invece",
+            "partOfSpeech": "prilog / veznik",
+            "contextualMeaning": "umjesto toga, naprotiv",
+            "grammarNote": "Ističe kontrast između dviju radnji."
+          },
+          {
+            "surface": "troppo",
+            "lemma": "troppo",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "previše",
+            "grammarNote": "Ispred pridjeva nepromjenjiv, ispred imenice se slaže u rodu i broju."
+          }
+        ]
+      },
+      {
+        "speaker": "Ing. Conti",
+        "italian": "Io ho sollevato il problema in giugno; ciononostante, la direzione ha preferito attendere i dati prima di sbilanciarsi.",
+        "english": "Ja sam taj problem iznio u lipnju; unatoč tome, uprava je radije pričekala podatke prije nego što se izjasni.",
+        "note": "Visoki diskursni konektor 'ciononostante' pojačava kontrast.",
+        "keyTokens": [
+          {
+            "surface": "ciononostante",
+            "lemma": "ciononostante",
+            "partOfSpeech": "veznik / prilog",
+            "contextualMeaning": "unatoč tome, pa ipak",
+            "grammarNote": "Visoki, argumentativni registar; sinonim je 'tuttavia'."
+          },
+          {
+            "surface": "sbilanciarsi",
+            "lemma": "sbilanciarsi",
+            "partOfSpeech": "povratni glagol",
+            "contextualMeaning": "izjasniti se previše otvoreno, preuzeti prevelik rizik",
+            "grammarNote": "Čest u pregovorima i diplomaciji."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Ferraro",
+        "italian": "Tutt'al più avrebbero potuto congelare la spesa accessoria. Se fossi stata meno condiscendente, a quest'ora il contratto sarebbe firmato.",
+        "english": "Najviše su mogli zamrznuti dodatne troškove. Da sam bila manje popustljiva, do sada bi ugovor bio potpisan.",
+        "note": "Mješoviti tip: prošli stav/osobina u toj fazi + sadašnje stanje ugovora.",
+        "keyTokens": [
+          {
+            "surface": "Tutt'al più",
+            "lemma": "tutt'al più",
+            "partOfSpeech": "priložni izraz",
+            "contextualMeaning": "u najboljem/najgorem slučaju, najviše",
+            "grammarNote": "Umanjuje opseg prethodne tvrdnje."
+          },
+          {
+            "surface": "condiscendente",
+            "lemma": "condiscendente",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "popustljiv, previše susretljiv",
+            "grammarNote": "Često nosi blagu kritiku na račun prevelike popustljivosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Ing. Conti",
+        "italian": "Non prendertela oltre misura. Dopotutto, fossi tu una macchina, non ti lasceresti sfuggire alcun imprevisto; ma questo mercato è volatile.",
+        "english": "Nemoj to previše uzimati k srcu. Naposljetku, da si stroj, ne bi ti promakla nijedna nepredviđena okolnost; no ovo je tržište nestabilno.",
+        "note": "Inverzija 'fossi tu' u 2. licu jednine bez veznika 'se'.",
+        "keyTokens": [
+          {
+            "surface": "Dopotutto",
+            "lemma": "dopotutto",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "na kraju krajeva, naposljetku",
+            "grammarNote": "Služi za ublažavanje kritike ili uvođenje olakotne okolnosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Ferraro",
+        "italian": "Non è questione di perfezione, bensì di lucidità. Avendo trascurato i segnali d'allarme, siamo risultati fuori mercato.",
+        "english": "Nije stvar u savršenstvu, već u bistrini prosudbe. Budući da smo zanemarili signale upozorenja, ispali smo izvan tržišta.",
+        "note": "Suprotni par 'non... bensì' i uzročno-hipotetički gerundij 'Avendo trascurato'.",
+        "keyTokens": [
+          {
+            "surface": "bensì",
+            "lemma": "bensì",
+            "partOfSpeech": "suprotni veznik",
+            "contextualMeaning": "već, nego naprotiv",
+            "grammarNote": "Uvijek dolazi nakon negacije ('non X, bensì Y') i zvuči precizno i učeno."
+          }
+        ]
+      },
+      {
+        "speaker": "Ing. Conti",
+        "italian": "Diamoci un taglio con i rimpianti sterili. Se volessimo fare tesoro di questa lezione, dovremmo rivedere subito i rischi.",
+        "english": "Prekinimo s jalovim žaljenjima. Kad bismo zaista htjeli izvući pouku iz ove lekcije, trebali bismo odmah revidirati rizike.",
+        "note": "Oštriji kolokvijalno-poslovni idiom 'darci un taglio'.",
+        "keyTokens": [
+          {
+            "surface": "fare tesoro di",
+            "lemma": "fare tesoro di",
+            "partOfSpeech": "frazeološki glagol",
+            "contextualMeaning": "iskoristiti pouku, izvući vrijednost iz nečega",
+            "grammarNote": "Formalan i konstruktivan izraz za učenje iz pogrešaka."
+          },
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava trenutnu radnju."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Ferraro",
+        "italian": "Concordo. Del resto, se non fossimo ambiziosi, ieri non avremmo nemmeno osato competere contro un gruppo così grande.",
+        "english": "Slažem se. Uostalom, da nismo ambiciozni, jučer se ne bismo ni usudili natjecati protiv tako velike skupine.",
+        "note": "Drugi mješoviti smjer: trajna sadašnja osobina (fossimo) + prošli ishod (non avremmo osato).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Ing. Conti",
+        "italian": "Esatto. Al prossimo bando ce la faremo senza dover recriminare sul passato.",
+        "english": "Točno. Na sljedećem natječaju uspjet ćemo bez potrebe da prigovaramo zbog prošlosti.",
+        "note": "Pronominalni glagol 'farcela' u budućem vremenu.",
+        "keyTokens": [
+          {
+            "surface": "bando",
+            "lemma": "bando",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "natječaj, javni poziv",
+            "grammarNote": "Skraćeni oblik za 'bando di gara' ili 'bando pubblico'."
+          },
+          {
+            "surface": "recriminare",
+            "lemma": "recriminare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "prigovarati unatrag, jadati se zbog prošlosti",
+            "grammarNote": "Visoki registar; često uz 'sul passato'."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "C1.02.L3.C1",
+      "sentenceWithBlank": "___ rinegoziato le scadenze in primavera, oggi non ci troveremmo in questo vicolo cieco.",
+      "answer": "Avessimo",
+      "distractors": [
+        "Avremmo",
+        "Abbiamo",
+        "Fossimo"
+      ],
+      "englishTranslation": "Da smo u proljeće ponovno pregovarali o rokovima, danas se ne bismo našli u ovoj slijepoj ulici.",
+      "grammarTag": "congiuntivo_trapassato",
+      "explanationEnglish": "Inverzija bez 'se' zahtijeva konjunktiv pluskvamperfekta pomoćnog glagola 'avere'.",
+      "whyExplanation": "Zašto 'Avessimo', a ne 'Avremmo' ili 'Fossimo'? Glagol 'rinegoziare' traži pomoćni glagol 'avere', a izostavljanje veznika 'se' ne mijenja obvezu konjunktiva u uvjetnoj surečenici; hrvatsko 'da smo' ovdje nikada ne dopušta kondicional."
+    },
+    {
+      "id": "C1.02.L3.C2",
+      "sentenceWithBlank": "Non si è trattato di sfortuna, ___ di un'analisi superficiale dei rischi di mercato.",
+      "answer": "bensì",
+      "distractors": [
+        "ciononostante",
+        "qualora",
+        "laddove"
+      ],
+      "englishTranslation": "Nije se radilo o nesreći, već o površnoj analizi tržišnih rizika.",
+      "grammarTag": "hypothetical_nuance",
+      "explanationEnglish": "Suprotni veznik 'bensì' slijedi iza negacije i ispravlja prethodnu tvrdnju.",
+      "whyExplanation": "Zašto 'bensì'? Talijanski precizno razlikuje ispravak nakon negacije ('non X, bensì Y') od dopusnog kontrasta ('ciononostante'); izvorni govornik ovdje bira 'bensì' umjesto neutralnog 'ma' kako bi naglasio oštru analitičku distinkciju."
+    },
+    {
+      "id": "C1.02.L3.C3",
+      "sentenceWithBlank": "___ il comitato avesse accolto la nostra stima, il margine operativo sarebbe oggi più ampio.",
+      "answer": "Qualora",
+      "distractors": [
+        "Tutt'al più",
+        "Dopotutto",
+        "Ciononostante"
+      ],
+      "englishTranslation": "U slučaju da je odbor prihvatio našu procjenu, operativna bi marža danas bila veća.",
+      "grammarTag": "periodo_ipotetico_misto",
+      "explanationEnglish": "Formalni veznik 'qualora' uvodi irealnu pogodbenu surečenicu s konjunktivom.",
+      "whyExplanation": "Zašto 'Qualora'? U službenim dopisima i strateškim raspravama 'qualora' zamjenjuje svakodnevno 'se' i automatski signalizira viši registar uz obvezan konjunktiv; ostale opcije ne mogu gramatički uvesti tu surečenicu."
+    },
+    {
+      "id": "C1.02.L3.C4",
+      "sentenceWithBlank": "Abbiamo lavorato tutta la notte, ma non siamo ancora riusciti a ___ di questa clausola ambigua.",
+      "answer": "venirne a capo",
+      "distractors": [
+        "prenderla alla leggera",
+        "darcene un taglio",
+        "tirare i remi in barca"
+      ],
+      "englishTranslation": "Radili smo cijelu noć, ali još nismo uspjeli riješiti ovu dvosmislenu klauzulu.",
+      "grammarTag": "hypothetical_nuance",
+      "explanationEnglish": "Pronominalni glagol 'venirne a capo' znači razmrsiti i riješiti složen problem.",
+      "whyExplanation": "Zašto 'venirne a capo'? Čestica 'ne' prirodno upućuje na 'la clausola ambigua', dok 'riusciti a' traži glagol koji označava postizanje rješenja, a ne odustajanje ili ravnodušnost."
+    },
+    {
+      "id": "C1.02.L3.C5",
+      "sentenceWithBlank": "I rischi erano evidenti a tutti; ___, la direzione ha preferito non sbilanciarsi.",
+      "answer": "ciononostante",
+      "distractors": [
+        "bensì",
+        "qualora",
+        "col senno di poi"
+      ],
+      "englishTranslation": "Rizici su bili očiti svima; unatoč tome, uprava se radije nije htjela izjašnjavati.",
+      "grammarTag": "hypothetical_nuance",
+      "explanationEnglish": "Veznik 'ciononostante' izražava suprotnost između očekivane i stvarne odluke.",
+      "whyExplanation": "Zašto 'ciononostante'? Za razliku od hrvatskog 'ali', koji zvuči previše općenito, obrazovani talijanski koristi 'ciononostante' kako bi naglasio nelogičan ili iznenađujući ishod unatoč jasnim činjenicama."
+    },
+    {
+      "id": "C1.02.L3.C6",
+      "sentenceWithBlank": "Se non fossi una persona così prudente, ieri ___ firmato quell'accordo senza riserve.",
+      "answer": "avresti",
+      "distractors": [
+        "avessi",
+        "saresti",
+        "firma"
+      ],
+      "englishTranslation": "Da nisi toliko oprezna osoba, jučer bi potpisala taj ugovor bez zadrške.",
+      "grammarTag": "periodo_ipotetico_misto",
+      "explanationEnglish": "Trajna osobina u sadašnjosti i prošli ishod traže složeni kondicional (condizionale passato).",
+      "whyExplanation": "Zašto 'avresti'? Ovo je obrnuti mješoviti tip: 'ieri' zahtijeva prošli kondicional 'avresti firmato', dok hrvatski koristi isti oblik 'potpisala bi' za oba vremena pa govornici često zabunom stave jednostavni kondicional."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "C1.02.L3.V1",
+      "infinitive": "diversificare",
+      "tense": "congiuntivo trapassato",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se noi ___ i fornitori in tempo, oggi non dipenderemmo da un solo gruppo.",
+      "conjugatedAnswer": "avessimo diversificato",
+      "distractors": [
+        "avremmo diversificato",
+        "diversificassimo",
+        "fossimo diversificati"
+      ],
+      "englishTranslation": "Da smo na vrijeme diversificirali dobavljače, danas ne bismo ovisili o jednoj skupini.",
+      "explanationEnglish": "Prošli uzrok u mješovitom tipu zahtijeva congiuntivo trapassato.",
+      "whyExplanation": "Zašto 'avessimo diversificato'? Radnja se odnosi na dovršeni propust u prošlosti, pa nesvršeni konjunktiv 'diversificassimo' ne bi pravilno izrazio tu vremensku distancu."
+    },
+    {
+      "id": "C1.02.L3.V2",
+      "infinitive": "trovarsi",
+      "tense": "condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Qualora il consiglio avesse letto il rapporto, ora noi non ___ in questo vicolo cieco.",
+      "conjugatedAnswer": "ci troveremmo",
+      "distractors": [
+        "ci saremmo trovati",
+        "ci trovassimo",
+        "ci troviamo"
+      ],
+      "englishTranslation": "Da je uprava pročitala izvješće, sada se ne bismo našli u ovoj slijepoj ulici.",
+      "explanationEnglish": "Prilog 'ora' označava sadašnju posljedicu pa traži jednostavni kondicional.",
+      "whyExplanation": "Zašto 'ci troveremmo'? Hrvatski ne razlikuje lako je li posljedica prošla ili sadašnja, ali talijanski uz 'ora' obvezno prekida niz prošlih vremena i prelazi u condizionale presente."
+    },
+    {
+      "id": "C1.02.L3.V3",
+      "infinitive": "essere",
+      "tense": "congiuntivo imperfetto",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se noi non ___ così ambiziosi, l'anno scorso avremmo rinunciato al bando.",
+      "conjugatedAnswer": "fossimo",
+      "distractors": [
+        "fossimo stati",
+        "saremmo",
+        "siamo"
+      ],
+      "englishTranslation": "Da nismo toliko ambiciozni, prošle godine odustali bismo od natječaja.",
+      "explanationEnglish": "Trajna karakterna osobina izražava se nesvršenim konjunktivom (congiuntivo imperfetto).",
+      "whyExplanation": "Zašto 'fossimo', a ne 'fossimo stati'? Ambicioznost je ovdje prikazana kao stalna crta tima koja traje i danas, a ne kao jednokratna prošla epizoda."
+    },
+    {
+      "id": "C1.02.L3.V4",
+      "infinitive": "godere",
+      "tense": "condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Avessimo rinegoziato quella clausola, adesso noi ___ di un margine operativo più ampio.",
+      "conjugatedAnswer": "godremmo",
+      "distractors": [
+        "avremmo goduto",
+        "godessimo",
+        "goderemo"
+      ],
+      "englishTranslation": "Da smo ponovno pregovarali o toj klauzuli, sada bismo uživali širi operativni prostor.",
+      "explanationEnglish": "Glagol 'godere' u kondicionalu gubi tematsko -e- i dobiva nepravilnu osnovu 'godr-'.",
+      "whyExplanation": "Zašto 'godremmo'? Uz vremenski orijentir 'adesso' posljedica pripada sadašnjosti, a pravilna sinkopirana osnova pokazuje napredno vladanje talijanskom morfologijom."
+    },
+    {
+      "id": "C1.02.L3.V5",
+      "infinitive": "prendersela",
+      "tense": "imperativo negativo",
+      "person": "tu",
+      "contextSentenceWithBlank": "Non ___ oltre misura con te stessa: la decisione è stata presa collegialmente.",
+      "conjugatedAnswer": "prendertela",
+      "distractors": [
+        "te la prendere",
+        "prenditela",
+        "non prenderla"
+      ],
+      "englishTranslation": "Nemoj to previše uzimati k srcu: odluka je donesena zajednički.",
+      "explanationEnglish": "Niječni imperativ za 'tu' tvori se pomoću 'non' i infinitiva sa spojenim zamjenicama.",
+      "whyExplanation": "Zašto 'prendertela'? U obrazovanom, ali izravnom dijalogu spojeni oblik na kraju infinitiva zvuči najprirodnije i najritmičnije, uz obvezno zadržavanje obje čestice 'te' i 'la'."
+    },
+    {
+      "id": "C1.02.L3.V6",
+      "infinitive": "osare",
+      "tense": "condizionale passato",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se non avessimo fiducia nel team, ieri non ___ competere contro quel colosso.",
+      "conjugatedAnswer": "avremmo osato",
+      "distractors": [
+        "oseremmo",
+        "avessimo osato",
+        "fossimo osati"
+      ],
+      "englishTranslation": "Da nemamo povjerenja u tim, jučer se ne bismo usudili natjecati protiv tog diva.",
+      "explanationEnglish": "Prošli ishod uz 'ieri' zahtijeva složeni kondicional s pomoćnim glagolom 'avere'.",
+      "whyExplanation": "Zašto 'avremmo osato'? Iako je glagol u hrvatskom povratan ('usuditi se'), talijansko 'osare' je nepovratno i traži 'avere', pa bi oblik s 'essere' bio doslovan kalk."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "C1.02.L3.R1",
+      "englishCue": "Da smo u proljeće diversificirali dobavljače, danas ne bismo bili u ovoj slijepoj ulici.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Se avessimo diversificato i fornitori in primavera, oggi non ci troveremmo in questo vicolo cieco.",
+      "acceptableVariants": [
+        "Avessimo diversificato i fornitori in primavera, oggi non ci troveremmo in questo vicolo cieco."
+      ],
+      "keyGrammarPoint": "Mješoviti tip: prošli uzrok + sadašnja posljedica."
+    },
+    {
+      "id": "C1.02.L3.R2",
+      "englishCue": "Da smo ponovno pregovarali o klauzuli, sada bismo imali veći manevarski prostor.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avessimo rinegoziato la clausola, ora godremmo di un margine operativo più ampio.",
+      "acceptableVariants": [
+        "Se avessimo rinegoziato la clausola, adesso avremmo un margine operativo più ampio."
+      ],
+      "keyGrammarPoint": "Inverzija bez 'se' i nepravilni kondicional 'godremmo'."
+    },
+    {
+      "id": "C1.02.L3.R3",
+      "englishCue": "Nije stvar u sreći, nego u jasnoj strategiji; unatoč tome, nismo htjeli odustati.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non è questione di fortuna, bensì di strategia chiara; ciononostante, non abbiamo voluto tirare i remi in barca.",
+      "acceptableVariants": [
+        "Non si tratta di fortuna, bensì di una chiara strategia; ciononostante, non abbiamo rinunciato."
+      ],
+      "keyGrammarPoint": "Diskursni konektori 'bensì' i 'ciononostante'."
+    },
+    {
+      "id": "C1.02.L3.R4",
+      "englishCue": "Da nisi toliko oprezan, jučer bi se previše izložio bez pisanih jamstava.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Se non fossi così prudente, ieri ti saresti sbilanciato troppo senza garanzie scritte.",
+      "acceptableVariants": [
+        "Non fossi così prudente, ieri ti saresti esposto troppo senza garanzie scritte."
+      ],
+      "keyGrammarPoint": "Obrnuti mješoviti tip: trajna osobina + prošli ishod."
+    },
+    {
+      "id": "C1.02.L3.R5",
+      "englishCue": "Prekinimo s jalovim prigovaranjem: moramo izvući pouku iz ove pogreške.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Diamoci un taglio con le recriminazioni sterili: dobbiamo fare tesoro di questo errore.",
+      "acceptableVariants": [
+        "Poniamo fine alle recriminazioni inutili: bisogna fare tesoro di questo sbaglio."
+      ],
+      "keyGrammarPoint": "Idiomi 'darci un taglio' i 'fare tesoro di'."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "col senno di poi",
+      "croatian": "naknadnom pameću"
+    },
+    {
+      "italian": "a bocce ferme",
+      "croatian": "hladne glave, kad se strasti smire"
+    },
+    {
+      "italian": "venirne a capo",
+      "croatian": "izaći na kraj s čime, riješiti zapetljan problem"
+    },
+    {
+      "italian": "cavarsela",
+      "croatian": "izvući se, snaći se u teškoj situaciji"
+    },
+    {
+      "italian": "farcela",
+      "croatian": "uspjeti, izdržati do cilja"
+    },
+    {
+      "italian": "prendersela",
+      "croatian": "naljutiti se, uzeti k srcu"
+    },
+    {
+      "italian": "ciononostante",
+      "croatian": "unatoč tome, pa ipak"
+    },
+    {
+      "italian": "bensì",
+      "croatian": "već, nego naprotiv"
+    },
+    {
+      "italian": "tutt'al più",
+      "croatian": "u najboljem/najgorem slučaju, najviše"
+    },
+    {
+      "italian": "laddove",
+      "croatian": "ondje gdje, dok s druge strane"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Sažeto procijenite jednu prošlu odluku: recite što bi danas bilo drukčije da ste tada postupili hrabrije.",
+      "targetItalian": "A bocce ferme, se allora avessi osato di più, oggi godrei di una posizione ben diversa.",
+      "acceptableVariants": [
+        "Col senno di poi, avessi osato di più, oggi mi troverei in una situazione migliore."
+      ],
+      "whyExplanation": "Spojite uvodni izraz 'a bocce ferme' s mješovitim pogodbenim oblikom za uvjerljiv C1 ton."
+    },
+    {
+      "cueCroatian": "Obranite opreznu odluku svojeg tima koristeći 'qualora' ili 'laddove'.",
+      "targetItalian": "Laddove manchino garanzie concrete, esporsi rimane un azzardo; ciononostante, al prossimo bando ce la faremo.",
+      "acceptableVariants": [
+        "Qualora non ci siano garanzie scritte, conviene attendere prima di sbilanciarsi."
+      ],
+      "whyExplanation": "Formalni veznik i pronominalni glagol 'farcela' stvaraju snažan balans između opreza i ambicije."
+    },
+    {
+      "cueCroatian": "Utješite kolegu koji si predbacuje zbog propuštenog posla.",
+      "targetItalian": "Non prendertela oltre misura: dopotutto, abbiamo dovuto cavarcela in un mercato altamente volatile.",
+      "acceptableVariants": [
+        "Diamoci un taglio con i rimpianti: non prendertela con te stesso per una scelta comune."
+      ],
+      "whyExplanation": "Niječni imperativ 'non prendertela' i prilog 'dopotutto' zvuče prirodno i podržavajuće."
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "lessonId": "C1.02.L4",
+    "moduleId": "C1.02",
+    "cefrLevel": "C1",
+    "orderIndex": 4,
+    "title": "Razgovor: Naknadna analiza projekta i mješoviti pogodbeni oblici",
+    "objective": "Ovladati pragmatikom diplomatske kritike, naknadne procjene i izricanja žaljenja u poslovnom i stručnom razgovoru koristeći congiuntivo trapassato, mješovite pogodbene rečenice i implicitne pogodbene konstrukcije bez veznika 'se'.",
+    "estimatedMinutes": 22,
+    "grammarTags": [
+      "congiuntivo_trapassato",
+      "periodo_ipotetico_misto",
+      "hypothetical_nuance"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Pragmatika protučinjeničnih izjava: kako ublažiti kritiku i ubrzati razgovor",
+    "conciseRule": "U živom talijanskom razgovoru na razini C1 govornici rijetko rečenicu započinju teškim i školskim 'Se avessi avuto...'. Umjesto toga često izostavljaju 'se' uz inverziju (fossi stato io, avessimo agito prima) ili uzimaju gerundio (non avendo previsto), čime iskaz zvuči sažetije i analitičnije. Za povezivanje prošle pogreške sa sadašnjim stanjem koristi se mješovita pogodbena rečenica (se + congiuntivo trapassato + condizionale presente), dok se sadašnje osobine povezane s prošlim propustom izražavaju spojem congiuntivo imperfetto + condizionale passato. Diskursni označitelji poput 'a dirla tutta', 'col senno di poi' i 'ciononostante' služe kao pragmatični amortizeri prije izravnog prigovora.",
+    "quickHook": "U čemu je fora? Talijani u napetim raspravama izostavljaju 'se' i stavljaju glagol na prvo mjesto ('fossi stato io...') ili biraju 'laddove' i 'dovesse' kako bi zvučali promišljeno, a ne optužujuće. Također, glagolsko vrijeme u glavnoj rečenici jasno odvaja ono što je danas posljedica (sadašnji kondicional) od onoga što je već propušteno u prošlosti (prošli kondicional).",
+    "patternFormula": "[Diskursni amortizer] + (Se) Congiuntivo trapassato / imperfetto -> Condizionale presente / passato | Implicitno: Gerundio / Inversione",
+    "patternTable": [
+      {
+        "cue": "Prošli uzrok -> sadašnja posljedica",
+        "form": "se + congiuntivo trapassato -> condizionale presente",
+        "example": "Se avessimo ascoltato i tecnici, oggi non saremmo nei guai."
+      },
+      {
+        "cue": "Trajna osobina -> prošla posljedica",
+        "form": "se + congiuntivo imperfetto -> condizionale passato",
+        "example": "Se non fossimo così cauti, ci saremmo fatti sentire prima."
+      },
+      {
+        "cue": "Izostavljanje 'se' (inverzija)",
+        "form": "Congiuntivo trapassato / imperfetto na početku",
+        "example": "Fossi stato io in direzione, avrei rimandato il lancio."
+      },
+      {
+        "cue": "Implicitni uzrok / uvjet (gerundij)",
+        "form": "Gerundio passato / presente",
+        "example": "Non avendo previsto un piano B, ora dobbiamo improvvisare."
+      },
+      {
+        "cue": "Diplomatski budući rizik",
+        "form": "dovesse + infinito -> futuro / presente",
+        "example": "Dovesse sorgere un imprevisto, andrà segnalato subito."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Vremenska razlika u pogodbenim rečenicama",
+        "croatianLogic": "Hrvatski često koristi isti oblik kondicionala 'bismo' za sadašnju i prošlu radnju ('Da smo ih poslušali, ne bismo sada bili u problemu' i '...ne bismo tada bili').",
+        "italianLogic": "Talijanski strogo razdvaja prošli rezultat (condizionale passato: non saremmo stati) od sadašnjeg rezultata (condizionale presente: oggi non saremmo).",
+        "takeaway": "Uvijek provjerite odnosi li se posljedica na današnji trenutak ili na završenu prošlost."
+      },
+      {
+        "aspect": "Izravnost prigovora i ublaživači",
+        "croatianLogic": "U hrvatskom poslovnom razgovoru izravnije kažemo 'Trebali ste to ranije reći' ili 'Da ste barem...'.",
+        "italianLogic": "Talijanski govornici radije koriste uokvirivanje poput 'a dirla tutta', 'mettiamola così' i inverziju 'fossi stato io' kako bi sačuvali dobar odnos u timu.",
+        "takeaway": "Otvorite kritičku repliku ublaživačem i zatvorite je pragmatičnim prijedlogom."
+      }
+    ],
+    "commonTraps": [
+      "Doslovno prevođenje hrvatskog 'Da sam ja na vašem mjestu' uz kondicional u zavisnoj rečenici (*se sarei stato io*) umjesto congiuntivo (*se fossi stato io* ili *fossi stato io*).",
+      "Miješanje sadašnjeg i prošlog kondicionala u mješovitim pogodbenim rečenicama kada vremenski prilog ('oggi', 'adesso', 'a quest'ora') jasno traži sadašnje stanje.",
+      "Prečesto ponavljanje veznika 'se' na početku svake replike umjesto prirodnijih stilskih zamjena poput inverzije, gerundija ili 'laddove'."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Se sarei stato al posto tuo, non avrei accettato.",
+        "right": "Fossi stato al posto tuo, non avrei accettato.",
+        "explanation": "U talijanskoj zavisnoj pogodbenoj rečenici nikada ne stoji kondicional, nego congiuntivo, a bez 'se' zvuči još prirodnije."
+      },
+      {
+        "wrong": "Se avessimo agito a maggio, oggi non saremmo stati qui.",
+        "right": "Se avessimo agito a maggio, oggi non saremmo qui.",
+        "explanation": "Prilog 'oggi' zahtijeva sadašnji kondicional jer opisuje trenutnu posljedicu prošle pogreške."
+      },
+      {
+        "wrong": "Se nel futuro sorgerà un problema, fatemelo sapere.",
+        "right": "Dovesse sorgere un problema, fatemelo sapere.",
+        "explanation": "U uljudnom i ekonomičnom registru C1 konstrukcija 'dovesse + infinitiv' zvuči puno uglađenije od doslovnog 'se nel futuro'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "A dirla tutta, avessimo dato retta al team tecnico, oggi saremmo già alla fase successiva.",
+        "english": "Iskreno govoreći, da smo poslušali tehnički tim, danas bismo već bili u sljedećoj fazi.",
+        "highlight": "avessimo dato retta"
+      },
+      {
+        "italian": "Non fosse stato per il ritardo nella consegna, il cliente non si sarebbe mai irritato.",
+        "english": "Da nije bilo kašnjenja s isporukom, klijent se nikada ne bi uzrujao.",
+        "highlight": "Non fosse stato per"
+      },
+      {
+        "italian": "Dovesse ripresentarsi una criticità analoga, dovremo agire con maggiore trasparenza.",
+        "english": "U slučaju da se ponovi sličan kritičan problem, morat ćemo djelovati transparentnije.",
+        "highlight": "Dovesse ripresentarsi"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "a dirla tutta",
+      "italian": "a dirla tutta",
+      "english": "iskreno govoreći, da budem posve otvoren",
+      "partOfSpeech": "diskursna fraza",
+      "usageNote": "Uvodna fraza za ublažavanje neugodne istine ili iskrenog komentara u razgovoru.",
+      "exampleItalian": "A dirla tutta, la presentazione non era affatto pronta.",
+      "exampleEnglish": "Iskreno govoreći, prezentacija uopće nije bila spremna."
+    },
+    {
+      "lemma": "col senno di poi",
+      "italian": "col senno di poi",
+      "english": "naknadnom pameću, kad je sve prošlo",
+      "partOfSpeech": "priložna fraza",
+      "usageNote": "Često se rabi uz retrospektivnu analizu kad se nešto lako kritizira nakon ishoda.",
+      "exampleItalian": "Col senno di poi, è semplicissimo individuare l'errore.",
+      "exampleEnglish": "Naknadnom pameću vrlo je jednostavno uočiti pogrešku."
+    },
+    {
+      "lemma": "metterla così",
+      "italian": "mettiamola così",
+      "english": "postavimo to ovako, gledajmo to s ove strane",
+      "partOfSpeech": "pragmatični izraz",
+      "usageNote": "Služi za preoblikovanje rasprave na smireniji ili pragmatičniji ton.",
+      "exampleItalian": "Mettiamola così: abbiamo imparato una lezione preziosa.",
+      "exampleEnglish": "Postavimo to ovako: naučili smo vrijednu lekciju."
+    },
+    {
+      "lemma": "avallare",
+      "italian": "avallare",
+      "english": "odobriti, dati zeleno svjetlo, pokriti odlukom",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalniji poslovni i pravni glagol; jači od neutralnog 'approvare'.",
+      "exampleItalian": "La direzione non avrebbe mai dovuto avallare quella stima.",
+      "exampleEnglish": "Uprava nikada nije smjela odobriti tu procjenu."
+    },
+    {
+      "lemma": "ciononostante",
+      "italian": "ciononostante",
+      "english": "unatoč tome, bez obzira na to",
+      "partOfSpeech": "diskursni veznik",
+      "usageNote": "Viši registar za 'nonostante ciò'; vrlo čest u obrazovanoj raspravi.",
+      "exampleItalian": "I tempi erano stretti; ciononostante, siamo riusciti a consegnare.",
+      "exampleEnglish": "Rokovi su bili kratki; unatoč tome uspjeli smo isporučiti."
+    },
+    {
+      "lemma": "tutt'al più",
+      "italian": "tutt'al più",
+      "english": "u najboljem slučaju, najviše što se može",
+      "partOfSpeech": "priložna fraza",
+      "usageNote": "Umanjuje doseg tvrdnje u usporedbi s neformalnijim 'al massimo'.",
+      "exampleItalian": "Tutt'al più possiamo chiedere una breve proroga.",
+      "exampleEnglish": "Najviše što možemo jest zatražiti kratku odgodu."
+    },
+    {
+      "lemma": "sentirsela",
+      "italian": "sentirsela (di + inf.)",
+      "english": "imati hrabrosti ili snage za nešto",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Verbo pronominale; iznimno čest u govornom talijanskom jeziku.",
+      "exampleItalian": "Nessuno se la sentiva di contraddire il responsabile.",
+      "exampleEnglish": "Nitko se nije usuđivao proturječiti voditelju."
+    },
+    {
+      "lemma": "venirne a capo",
+      "italian": "venirne a capo",
+      "english": "izaći na kraj s nečim, razriješiti problem",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Idiomatizirani izraz za rješavanje složenih ili zapletenih situacija.",
+      "exampleItalian": "Dobbiamo venirne a capo entro venerdì mattina.",
+      "exampleEnglish": "Moramo to razriješiti do petka ujutro."
+    },
+    {
+      "lemma": "prendersela",
+      "italian": "prendersela (per qc.)",
+      "english": "uvrijediti se, uzeti nešto previše k srcu",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "U svakodnevnom govoru puno prirodniji od formalnog 'offendersi'.",
+      "exampleItalian": "Non prendertela per un commento espresso a caldo.",
+      "exampleEnglish": "Nemoj se uzrujavati zbog komentara izrečenog u afektu."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "izvući se, snaći se (čak i u teškoj situaciji)",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Neutralno-neformalni glagol širokog značenja za uspješno snalaženje.",
+      "exampleItalian": "Nonostante gli imprevisti, ce la siamo cavata dignitosamente.",
+      "exampleEnglish": "Unatoč nepredviđenim okolnostima, dostojanstveno smo se izvukli."
+    },
+    {
+      "lemma": "farcela",
+      "italian": "farcela",
+      "english": "uspjeti, izdržati, stići obaviti",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Služi za naglašavanje napora potrebnog za postizanje cilja.",
+      "exampleItalian": "Se lavoriamo in modo coordinato, possiamo ancora farcela.",
+      "exampleEnglish": "Ako radimo usklađeno, još uvijek možemo uspjeti."
+    },
+    {
+      "lemma": "stanziare",
+      "italian": "stanziare (un budget)",
+      "english": "osigurati, dodijeliti (sredstva)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Tipična poslovna i javnoupravna kolokacija uz 'fondi' ili 'risorse'.",
+      "exampleItalian": "Avrebbero dovuto stanziare risorse aggiuntive già a marzo.",
+      "exampleEnglish": "Trebali su osigurati dodatna sredstva još u ožujku."
+    },
+    {
+      "lemma": "tappare una falla",
+      "italian": "tappare una falla",
+      "english": "krpati rupu, hitno sanirati propust",
+      "partOfSpeech": "kolokacija",
+      "usageNote": "Metaforički izraz iz pomorstva; živopisniji od neutralnog 'risolvere un problema'.",
+      "exampleItalian": "Passiamo le serate a tappare falle invece di innovare.",
+      "exampleEnglish": "Večeri provodimo krpajući propuste umjesto da uvodimo novosti."
+    },
+    {
+      "lemma": "azzardare",
+      "italian": "azzardare",
+      "english": "riskirati, odvažiti se na nepromišljen potez",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često nosi prizvuk prevelikog ili nedovoljno promišljenog rizika.",
+      "exampleItalian": "Non conviene azzardare un lancio senza verifiche finali.",
+      "exampleEnglish": "Ne isplati se riskirati lansiranje bez završnih provjera."
+    },
+    {
+      "lemma": "giovare",
+      "italian": "giovare (a qc.)",
+      "english": "koristiti, donijeti dobrobit",
+      "partOfSpeech": "glagol",
+      "usageNote": "Elegantniji sinonim za 'servire' ili 'essere utile' u formalnijem govoru.",
+      "exampleItalian": "Continuare a recriminare non giova a nessuno.",
+      "exampleEnglish": "Daljnje međusobno optuživanje nikome ne koristi."
+    },
+    {
+      "lemma": "laddove",
+      "italian": "laddove",
+      "english": "tamo gdje; u slučaju da; dok (suprotno)",
+      "partOfSpeech": "veznik",
+      "usageNote": "Vrlo profinjen veznik koji u pogodbama zamjenjuje 'qualora' ili 'se'.",
+      "exampleItalian": "Laddove avessimo avvisato in anticipo, ci avrebbero capiti.",
+      "exampleEnglish": "U slučaju da smo unaprijed obavijestili, razumjeli bi nas."
+    },
+    {
+      "lemma": "la proroga",
+      "italian": "la proroga",
+      "english": "odgoda roka, produljenje roka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Službeni poslovni termin; formalniji par uz općenito 'il rinvio'.",
+      "exampleItalian": "Il cliente ci ha concesso una proroga di due settimane.",
+      "exampleEnglish": "Klijent nam je odobrio produljenje roka za dva tjedna."
+    },
+    {
+      "lemma": "senza mezzi termini",
+      "italian": "senza mezzi termini",
+      "english": "bez okolišanja, otvoreno i izravno",
+      "partOfSpeech": "priložna fraza",
+      "usageNote": "Česta u najavi iskrenog mišljenja ili neugodne povratne informacije.",
+      "exampleItalian": "Preferisco dirtelo senza mezzi termini: serve un cambio di rotta.",
+      "exampleEnglish": "Radije ću ti to reći bez okolišanja: potreban je zaokret."
+    },
+    {
+      "lemma": "cogliere alla sprovvista",
+      "italian": "cogliere alla sprovvista",
+      "english": "zateći nespremnim, iznenaditi",
+      "partOfSpeech": "kolokacija",
+      "usageNote": "Vrlo raširen idiom u novinarskom i poslovnom talijanskom jeziku.",
+      "exampleItalian": "Il calo improvviso ci ha colti alla sprovvista.",
+      "exampleEnglish": "Nagao pad zatekao nas je nespremnima."
+    },
+    {
+      "lemma": "il rilascio",
+      "italian": "il rilascio",
+      "english": "puštanje u rad, objava verzije (softvera/proizvoda)",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "U poslovnom i tehničkom okruženju standardni ekvivalent za 'lancio operativo'.",
+      "exampleItalian": "Il rilascio della nuova piattaforma è slittato di un mese.",
+      "exampleEnglish": "Puštanje u rad nove platforme pomaknuto je za mjesec dana."
+    },
+    {
+      "lemma": "precipitoso",
+      "italian": "precipitoso",
+      "english": "ishitren, prenagljen",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Precizniji i formalniji pridjev od svakodnevnog 'frettoloso'.",
+      "exampleItalian": "Una decisione precipitosa comporta quasi sempre errori evitabili.",
+      "exampleEnglish": "Ishitrena odluka gotovo uvijek nosi pogreške koje se mogu izbjeći."
+    },
+    {
+      "lemma": "pur di",
+      "italian": "pur di (+ infinito)",
+      "english": "samo da bi, po cijenu toga da",
+      "partOfSpeech": "veznik",
+      "usageNote": "Naglašava spremnost na žrtvu ili rizik radi postizanja cilja.",
+      "exampleItalian": "Hanno tagliato i tempi di verifica pur di rispettare la data.",
+      "exampleEnglish": "Skratili su vrijeme provjere samo da bi ispoštovali datum."
+    },
+    {
+      "lemma": "tirare le somme",
+      "italian": "tirare le somme",
+      "english": "podvući crtu, sažeti zaključke",
+      "partOfSpeech": "kolokacija",
+      "usageNote": "Idealan izraz za zaključivanje sastanka ili retrospektivne rasprave.",
+      "exampleItalian": "Prima di chiudere, proviamo a tirare le somme dell'incontro.",
+      "exampleEnglish": "Prije nego što završimo, pokušajmo podvući crtu pod sastanak."
+    },
+    {
+      "lemma": "a patto che",
+      "italian": "a patto che (+ congiuntivo)",
+      "english": "pod uvjetom da",
+      "partOfSpeech": "veznik",
+      "usageNote": "Obavezno traži konjunktiv; u govoru zvuči odlučnije od 'se'.",
+      "exampleItalian": "Accetto la proposta, a patto che tutto sia messo per iscritto.",
+      "exampleEnglish": "Prihvaćam prijedlog pod uvjetom da se sve stavi na papir."
+    }
+  ],
+  "dialogue": {
+    "setting": "Nakon problematičnog lansiranja nove digitalne platforme, voditeljica projekta Chiara i strateg Lorenzo u uredu u Milanu otvoreno analiziraju propuste i dogovaraju sljedeći korak.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Chiara",
+        "italian": "A dirla tutta, col senno di poi è facile distribuire colpe; ma se avessimo ascoltato il team tecnico a maggio, oggi non saremmo qui a inseguire le scadenze.",
+        "english": "Iskreno govoreći, naknadnom pameću lako je raspodjeljivati krivnju; ali da smo poslušali tehnički tim u svibnju, danas ne bismo bili ovdje i lovili rokove.",
+        "note": "Mješoviti pogodbeni oblik: prošli uzrok (se avessimo ascoltato) i sadašnja posljedica (oggi non saremmo).",
+        "keyTokens": [
+          {
+            "surface": "A dirla tutta",
+            "lemma": "a dirla tutta",
+            "partOfSpeech": "diskursna fraza",
+            "contextualMeaning": "iskreno govoreći, da budem posve otvoren",
+            "grammarNote": "Uvodna fraza za ublažavanje neugodne istine ili iskrenog komentara u razgovoru."
+          },
+          {
+            "surface": "col senno di poi",
+            "lemma": "col senno di poi",
+            "partOfSpeech": "priložna fraza",
+            "contextualMeaning": "naknadnom pameću, kad je sve prošlo",
+            "grammarNote": "Često se rabi uz retrospektivnu analizu kad se nešto lako kritizira nakon ishoda."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Vero, ma mettiamola così: fossi stato io in direzione, non avrei mai avallato un rilascio così precipitoso senza prima completare i test.",
+        "english": "Točno, ali postavimo to ovako: da sam ja bio u upravi, nikada ne bih odobrio tako ishitreno puštanje u rad bez prethodnog dovršetka testiranja.",
+        "note": "Inverzija 'fossi stato io' zamjenjuje 'se fossi stato io' i zvuči vrlo prirodno.",
+        "keyTokens": [
+          {
+            "surface": "mettiamola così",
+            "lemma": "metterla così",
+            "partOfSpeech": "pragmatični izraz",
+            "contextualMeaning": "postavimo to ovako, gledajmo to s ove strane",
+            "grammarNote": "Služi za preoblikovanje rasprave na smireniji ili pragmatičniji ton."
+          },
+          {
+            "surface": "rilascio",
+            "lemma": "il rilascio",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "puštanje u rad, objava verzije (softvera/proizvoda)",
+            "grammarNote": "U poslovnom i tehničkom okruženju standardni ekvivalent za 'lancio operativo'."
+          },
+          {
+            "surface": "precipitoso",
+            "lemma": "precipitoso",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "ishitren, prenagljen",
+            "grammarNote": "Precizniji i formalniji pridjev od svakodnevnog 'frettoloso'."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Ciononostante, avremmo potuto insistere di più. Se non fossimo così cauti coi vertici, forse ci saremmo già fatti sentire mesi fa.",
+        "english": "Unatoč tome, mogli smo više ustrajati. Da nismo tako oprezni s upravom, možda bismo se već prije nekoliko mjeseci oglasili.",
+        "note": "Obrnuti mješoviti oblik: trajna osobina (se non fossimo) uz prošlu posljedicu (ci saremmo fatti sentire).",
+        "keyTokens": [
+          {
+            "surface": "Ciononostante",
+            "lemma": "ciononostante",
+            "partOfSpeech": "diskursni veznik",
+            "contextualMeaning": "unatoč tome, bez obzira na to",
+            "grammarNote": "Viši registar za 'nonostante ciò'; vrlo čest u obrazovanoj raspravi."
+          },
+          {
+            "surface": "forse",
+            "lemma": "forse",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "možda",
+            "grammarNote": "Izražava nesigurnost ili pretpostavku."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Sai com'è: quando l'aria si fa tesa, nessuno se la sente di esporsi. Tutt'al più qualcuno solleva un dubbio cauto in riunione.",
+        "english": "Znaš kako je: kad atmosfera postane napeta, nitko nema hrabrosti izložiti se. U najboljem slučaju netko iznese opreznu sumnju na sastanku.",
+        "note": "Zabilježite zamjenički glagol 'sentirsela' i diskursnu frazu 'tutt'al più'.",
+        "keyTokens": [
+          {
+            "surface": "Tutt'al più",
+            "lemma": "tutt'al più",
+            "partOfSpeech": "priložna fraza",
+            "contextualMeaning": "u najboljem slučaju, najviše što se može",
+            "grammarNote": "Umanjuje doseg tvrdnje u usporedbi s neformalnijim 'al massimo'."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Infatti guarda il risultato. Non avendo previsto un piano di riserva, adesso tocca a noi venirne a capo prima che il cliente perda la pazienza.",
+        "english": "Doista, pogledaj rezultat. Budući da nismo predvidjeli rezervni plan, sada je na nama da izađemo na kraj s time prije nego što klijent izgubi strpljenje.",
+        "note": "Prošli gerundij 'Non avendo previsto' zamjenjuje dužu uzročno-pogodbenu rečenicu.",
+        "keyTokens": [
+          {
+            "surface": "adesso",
+            "lemma": "adesso",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "sada",
+            "grammarNote": "Vremenski prilog u svakodnevnom govoru."
+          },
+          {
+            "surface": "venirne a capo",
+            "lemma": "venirne a capo",
+            "partOfSpeech": "zamjenički glagol",
+            "contextualMeaning": "izaći na kraj s nečim, razriješiti problem",
+            "grammarNote": "Idiomatizirani izraz za rješavanje složenih ili zapletenih situacija."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Non prendertela troppo. Se solo avessero stanziato un budget adeguato, a quest'ora staremmo festeggiando invece di tappare falle fino a sera.",
+        "english": "Nemoj to previše uzimati k srcu. Samo da su osigurali primjeren proračun, u ovo bismo vrijeme slavili umjesto da do večeri krpamo propuste.",
+        "note": "Spoj 'se solo avessero stanziato' i sadašnjeg kondicionala trajanja 'staremmo festeggiando'.",
+        "keyTokens": [
+          {
+            "surface": "troppo",
+            "lemma": "troppo",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "previše",
+            "grammarNote": "Ispred pridjeva nepromjenjiv, ispred imenice se slaže u rodu i broju."
+          },
+          {
+            "surface": "invece",
+            "lemma": "invece",
+            "partOfSpeech": "prilog / veznik",
+            "contextualMeaning": "umjesto toga, naprotiv",
+            "grammarNote": "Ističe kontrast između dviju radnji."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Non è per gli straordinari; mi pesa che, potendo evitare il disastro, abbiamo preferito azzardare pur di non rimandare la presentazione.",
+        "english": "Nije zbog prekovremenih; teško mi pada što smo, iako smo mogli izbjeći katastrofu, radije riskirali samo da ne odgodimo prezentaciju.",
+        "note": "Gerundij 'potendo' nosi dopusno-pogodbenu nijansu, a 'pur di' izražava cilj pod svaku cijenu.",
+        "keyTokens": [
+          {
+            "surface": "azzardare",
+            "lemma": "azzardare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "riskirati, odvažiti se na nepromišljen potez",
+            "grammarNote": "Često nosi prizvuk prevelikog ili nedovoljno promišljenog rizika."
+          },
+          {
+            "surface": "pur di",
+            "lemma": "pur di",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "samo da bi, po cijenu toga da",
+            "grammarNote": "Naglašava spremnost na žrtvu ili rizik radi postizanja cilja."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Capisco, però a questo punto lamentarsi non giova. A essere pragmatici, fossimo più compatti tra noi, ne caveremmo ancora qualcosa di buono.",
+        "english": "Razumijem, ali u ovom trenutku žaliti se ne koristi. Ako ćemo biti pragmatični, kad bismo bili složniji među sobom, još bismo iz toga izvukli nešto dobro.",
+        "note": "Ponovna upotreba inverzije 'fossimo più compatti' daje ritam i sažetost prijedlogu.",
+        "keyTokens": [
+          {
+            "surface": "però",
+            "lemma": "però",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "ali, međutim",
+            "grammarNote": "Suprotni veznik, često u govornom jeziku."
+          },
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Dici? Laddove avessimo comunicato subito i ritardi con trasparenza, il cliente ci avrebbe concesso almeno una proroga ragionevole.",
+        "english": "Misliš? U slučaju da smo odmah transparentno javili za kašnjenja, klijent bi nam odobrio barem razumnu odgodu.",
+        "note": "'Laddove' uvodi uglađenu pogodbenu hipotezu u prošlosti.",
+        "keyTokens": [
+          {
+            "surface": "Laddove",
+            "lemma": "laddove",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "tamo gdje; u slučaju da; dok (suprotno)",
+            "grammarNote": "Vrlo profinjen veznik koji u pogodbama zamjenjuje 'qualora' ili 'se'."
+          },
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava trenutnu radnju."
+          },
+          {
+            "surface": "proroga",
+            "lemma": "la proroga",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "odgoda roka, produljenje roka",
+            "grammarNote": "Službeni poslovni termin; formalniji par uz općenito 'il rinvio'."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Proponiamo un incontro chiaro domani: se non fossi convinto che possiamo farcela, te lo direi senza mezzi termini.",
+        "english": "Predložimo jasan sastanak sutra: da nisam uvjeren da možemo uspjeti, rekao bih ti to bez okolišanja.",
+        "note": "Izraz 'senza mezzi termini' signalizira potpunu iskrenost među kolegama.",
+        "keyTokens": [
+          {
+            "surface": "farcela",
+            "lemma": "farcela",
+            "partOfSpeech": "zamjenički glagol",
+            "contextualMeaning": "uspjeti, izdržati, stići obaviti",
+            "grammarNote": "Služi za naglašavanje napora potrebnog za postizanje cilja."
+          },
+          {
+            "surface": "senza mezzi termini",
+            "lemma": "senza mezzi termini",
+            "partOfSpeech": "priložna fraza",
+            "contextualMeaning": "bez okolišanja, otvoreno i izravno",
+            "grammarNote": "Česta u najavi iskrenog mišljenja ili neugodne povratne informacije."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Va bene, ci sto, a patto di non lasciare ambiguità: dovesse sorgere un imprevisto durante la demo, andrà segnalato subito.",
+        "english": "U redu, pristajem, pod uvjetom da ne ostavljamo dvosmislenosti: pojavi li se nepredviđena okolnost tijekom prezentacije, morat će se odmah prijaviti.",
+        "note": "'Dovesse sorgere' izražava buduću mogućnost na elegantan i sažet način.",
+        "keyTokens": [
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava trenutnu radnju."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "D'accordo. Preparo un riepilogo onesto dei punti critici: dovesse ripresentarsi una crisi simile, non ci faremo cogliere di nuovo alla sprovvista.",
+        "english": "Dogovoreno. Pripremit ću iskren sažetak kritičnih točaka: ponovi li se slična kriza, nećemo se ponovno dati zateći nespremnima.",
+        "note": "Frazem 'cogliere alla sprovvista' vrlo je čest u poslovnom rezimeu.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cl1",
+      "sentenceWithBlank": "___, col senno di poi sarebbe stato molto più prudente rinviare il lancio.",
+      "answer": "A dirla tutta",
+      "distractors": [
+        "A patto che",
+        "Tutt'al più",
+        "Senza mezzi"
+      ],
+      "englishTranslation": "Iskreno govoreći, naknadnom pameću bilo bi mnogo mudrije odgoditi lansiranje.",
+      "grammarTag": "pragmatic_markers",
+      "explanationEnglish": "Fraza 'A dirla tutta' služi kao uvodni amortizer prije izravne ocjene.",
+      "whyExplanation": "Talijanski govornik otvara kritičku rečenicu ublaživačem 'A dirla tutta' kako bi stvorio osjećaj iskrenog povjerenja umjesto oštrog prijekora."
+    },
+    {
+      "id": "cl2",
+      "sentenceWithBlank": "___ avessimo avvisato il cliente per tempo, avremmo evitato inutili tensioni.",
+      "answer": "Laddove",
+      "distractors": [
+        "Ciononostante",
+        "Pur di",
+        "Tutt'al più"
+      ],
+      "englishTranslation": "U slučaju da smo na vrijeme obavijestili klijenta, izbjegli bismo nepotrebne napetosti.",
+      "grammarTag": "congiuntivo_trapassato",
+      "explanationEnglish": "Veznik 'laddove' profinjeno zamjenjuje 'se' uz congiuntivo trapassato.",
+      "whyExplanation": "Na razini C1 bira se 'laddove' umjesto neutralnog 'se' jer preciznije naglašava hipotetski scenarij u stručnoj ili poslovnoj raspravi."
+    },
+    {
+      "id": "cl3",
+      "sentenceWithBlank": "La scadenza era strettissima; ___, siamo riusciti a salvare il rapporto col cliente.",
+      "answer": "ciononostante",
+      "distractors": [
+        "laddove",
+        "a patto che",
+        "senza mezzi termini"
+      ],
+      "englishTranslation": "Rok je bio iznimno kratak; unatoč tome uspjeli smo spasiti odnos s klijentom.",
+      "grammarTag": "discourse_markers",
+      "explanationEnglish": "'Ciononostante' uvodi neočekivani kontrast nakon prethodne tvrdnje.",
+      "whyExplanation": "Umjesto osnovnog 'ma', izvorni govornik u analitičkom sažetku bira 'ciononostante' kako bi naglasio težinu postignutog unatoč prepreci."
+    },
+    {
+      "id": "cl4",
+      "sentenceWithBlank": "Nessuno ___ è sentita di sollevare obiezioni davanti alla direzione generale.",
+      "answer": "se la",
+      "distractors": [
+        "ce la",
+        "ne la",
+        "la si"
+      ],
+      "englishTranslation": "Nitko se nije usudio iznijeti prigovore pred glavnom upravom.",
+      "grammarTag": "verbi_pronominali",
+      "explanationEnglish": "Glagol 'sentirsela' u složenom vremenu traži redoslijed zamjenica 'se la'.",
+      "whyExplanation": "U talijanskom se za nedostatak hrabrosti prirodno kaže 'non sentirsela', pri čemu 'la' ostaje nepromjenjivo kao trag apstraktnog objekta."
+    },
+    {
+      "id": "cl5",
+      "sentenceWithBlank": "Hanno ridotto al minimo i controlli ___ consegnare entro fine mese.",
+      "answer": "pur di",
+      "distractors": [
+        "a patto di",
+        "col senno di",
+        "tutt'al più"
+      ],
+      "englishTranslation": "Sveli su provjere na minimum samo da bi isporučili do kraja mjeseca.",
+      "grammarTag": "hypothetical_nuance",
+      "explanationEnglish": "'Pur di' uz infinitiv izražava spremnost na rizik ili žrtvu radi cilja.",
+      "whyExplanation": "Za razliku od hrvatskog 'samo da', talijanski ekonomično koristi 'pur di + infinitiv' kad je subjekt obje radnje isti."
+    },
+    {
+      "id": "cl6",
+      "sentenceWithBlank": "È inutile recriminare: dobbiamo ___ prima che il problema peggiori.",
+      "answer": "venirne a capo",
+      "distractors": [
+        "tirare le somme",
+        "cogliere alla sprovvista",
+        "prendersela"
+      ],
+      "englishTranslation": "Beskorisno je predbacivati: moramo izaći na kraj s time prije nego što se problem pogorša.",
+      "grammarTag": "collocations",
+      "explanationEnglish": "Izraz 'venirne a capo' znači razriješiti zamršenu situaciju.",
+      "whyExplanation": "Zamjenica 'ne' ugrađena u 'venirne' izravno upućuje na već spomenutu krizu, što rečenici daje kompaktnost izvornog govora."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "vb1",
+      "infinitive": "ascoltare",
+      "tense": "Congiuntivo trapassato",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se ___ i dubbi del team tecnico a maggio, oggi non saremmo in ritardo.",
+      "conjugatedAnswer": "avessimo ascoltato",
+      "distractors": [
+        "avremmo ascoltato",
+        "ascoltassimo",
+        "abbiamo ascoltato"
+      ],
+      "englishTranslation": "Da smo poslušali sumnje tehničkog tima u svibnju, danas ne bismo kasnili.",
+      "explanationEnglish": "Prošli neostvareni uvjet u protazi traži congiuntivo trapassato.",
+      "whyExplanation": "Iako hrvatski koristi isti kondicional 'bismo' u oba dijela rečenice, talijanski strogo traži congiuntivo trapassato iza 'se' za radnju u svibnju."
+    },
+    {
+      "id": "vb2",
+      "infinitive": "essere",
+      "tense": "Condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se avessimo preparato un piano di riserva, adesso non ___ in difficoltà.",
+      "conjugatedAnswer": "saremmo",
+      "distractors": [
+        "saremmo stati",
+        "fossimo",
+        "eravamo"
+      ],
+      "englishTranslation": "Da smo pripremili rezervni plan, sada ne bismo bili u teškoćama.",
+      "explanationEnglish": "Vremenski prilog 'adesso' zahtijeva sadašnji kondicional u glavnoj rečenici.",
+      "whyExplanation": "U mješovitom pogodbenom obliku izvorni govornik bira 'saremmo' umjesto 'saremmo stati' jer je posljedica aktualna upravo sada."
+    },
+    {
+      "id": "vb3",
+      "infinitive": "essere",
+      "tense": "Congiuntivo trapassato",
+      "person": "io",
+      "contextSentenceWithBlank": "___ io al posto della direzione, avrei rimandato il rilascio di due settimane.",
+      "conjugatedAnswer": "Fossi stato",
+      "distractors": [
+        "Sarei stato",
+        "Ero stato",
+        "Sia stato"
+      ],
+      "englishTranslation": "Da sam ja bio na mjestu uprave, odgodio bih puštanje u rad za dva tjedna.",
+      "explanationEnglish": "Inverzija bez 'se' na početku rečenice i dalje zahtijeva konjunktiv.",
+      "whyExplanation": "U govornom stilu C1 izostavljanje 'se' i stavljanje 'Fossi stato' na početak zvuči odlučnije i manje školski od 'Se io fossi stato'."
+    },
+    {
+      "id": "vb4",
+      "infinitive": "farsi",
+      "tense": "Condizionale passato",
+      "person": "noi",
+      "contextSentenceWithBlank": "Se non fossimo così cauti coi vertici, ci ___ già sentire mesi fa.",
+      "conjugatedAnswer": "saremmo fatti",
+      "distractors": [
+        "faremmo",
+        "fossimo fatti",
+        "avremmo fatti"
+      ],
+      "englishTranslation": "Da nismo tako oprezni s upravom, već bismo se prije nekoliko mjeseci oglasili.",
+      "explanationEnglish": "Prošla posljedica uz trajnu sadašnju osobinu traži condizionale passato i pomoćni 'essere' zbog povratne zamjenice.",
+      "whyExplanation": "Talijanski odvaja sadašnju narav tima ('se non fossimo cauti') od konkretne propuštene reakcije u prošlosti ('ci saremmo fatti sentire')."
+    },
+    {
+      "id": "vb5",
+      "infinitive": "dovere",
+      "tense": "Congiuntivo imperfetto",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "___ sorgere un imprevisto durante la riunione, segnalatelo immediatamente.",
+      "conjugatedAnswer": "Dovesse",
+      "distractors": [
+        "Dovrebbe",
+        "Deve",
+        "Avesse dovuto"
+      ],
+      "englishTranslation": "Pojavi li se nepredviđena okolnost tijekom sastanka, odmah je prijavite.",
+      "explanationEnglish": "Konstrukcija 'dovesse + infinitiv' elegantno izražava buduću mogućnost.",
+      "whyExplanation": "Umjesto teže fraze 'nel caso in cui sorga', govornik na razini C1 poseže za inverzijom 'Dovesse sorgere' koja zvuči profesionalno i sažeto."
+    },
+    {
+      "id": "vb6",
+      "infinitive": "prevedere",
+      "tense": "Gerundio passato",
+      "person": "impersonale",
+      "contextSentenceWithBlank": "Non ___ un budget adeguato, ora dobbiamo ricorrere agli straordinari.",
+      "conjugatedAnswer": "avendo previsto",
+      "distractors": [
+        "prevedendo",
+        "avendo preveduto",
+        "essendo previsto"
+      ],
+      "englishTranslation": "Budući da nismo predvidjeli primjeren proračun, sada moramo posegnuti za prekovremenima.",
+      "explanationEnglish": "Prošli gerundij glagola 'prevedere' tvori se s pravilnijim participom 'previsto'.",
+      "whyExplanation": "Implicitna rečenica s gerundijem 'Non avendo previsto' daje analitički ritam tipičan za obrazovanu poslovnu raspravu."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "ar1",
+      "englishCue": "Iskreno govoreći, da smo ih poslušali ranije, danas ne bismo bili ovdje.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "A dirla tutta, se li avessimo ascoltati prima, oggi non saremmo qui.",
+      "acceptableVariants": [
+        "A dirla tutta, li avessimo ascoltati prima, oggi non saremmo qui.",
+        "Onestamente, se li avessimo ascoltati prima, oggi non saremmo qui."
+      ],
+      "keyGrammarPoint": "Diskursni uvod + mješovita pogodba (trapassato -> condizionale presente)."
+    },
+    {
+      "id": "ar2",
+      "englishCue": "Da sam ja bio na tvom mjestu, ne bih odobrio tako ishitrenu odluku.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Fossi stato al posto tuo, non avrei avallato una decisione così precipitosa.",
+      "acceptableVariants": [
+        "Se fossi stato al posto tuo, non avrei avallato una decisione così precipitosa.",
+        "Fossi stata al posto tuo, non avrei approvato una decisione così precipitosa."
+      ],
+      "keyGrammarPoint": "Inverzija bez 'se' + formalniji glagol 'avallare'."
+    },
+    {
+      "id": "ar3",
+      "englishCue": "Da nismo tako oprezni, već bismo se oglasili prije nekoliko mjeseci.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Se non fossimo così cauti, ci saremmo già fatti sentire mesi fa.",
+      "acceptableVariants": [
+        "Non fossimo così cauti, ci saremmo già fatti sentire qualche mese fa."
+      ],
+      "keyGrammarPoint": "Mješovita pogodba: sadašnja osobina -> prošla posljedica."
+    },
+    {
+      "id": "ar4",
+      "englishCue": "Nemoj to previše uzimati k srcu: još uvijek možemo izaći na kraj s time.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non prendertela troppo: possiamo ancora venirne a capo.",
+      "acceptableVariants": [
+        "Non prendertela troppo: ce la possiamo ancora fare.",
+        "Non te la prendere troppo: riusciremo ancora a venirne a capo."
+      ],
+      "keyGrammarPoint": "Zamjenički glagoli 'prendersela' i 'venirne a capo'."
+    },
+    {
+      "id": "ar5",
+      "englishCue": "Pojavi li se sličan problem u budućnosti, neće nas zateći nespremnima.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Dovesse ripresentarsi un problema simile, non ci coglierà alla sprovvista.",
+      "acceptableVariants": [
+        "Dovesse sorgere un problema simile, non ci faremo cogliere alla sprovvista.",
+        "Laddove si ripresentasse un problema simile, non ci coglierà alla sprovvista."
+      ],
+      "keyGrammarPoint": "Elegantna pogodba 'dovesse + infinitiv' + frazem 'cogliere alla sprovvista'."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "a dirla tutta",
+      "croatian": "iskreno govoreći, da budem posve otvoren"
+    },
+    {
+      "italian": "col senno di poi",
+      "croatian": "naknadnom pameću, kad je sve prošlo"
+    },
+    {
+      "italian": "mettiamola così",
+      "croatian": "postavimo to ovako, gledajmo to s ove strane"
+    },
+    {
+      "italian": "avallare",
+      "croatian": "odobriti, dati zeleno svjetlo, pokriti odlukom"
+    },
+    {
+      "italian": "ciononostante",
+      "croatian": "unatoč tome, bez obzira na to"
+    },
+    {
+      "italian": "tutt'al più",
+      "croatian": "u najboljem slučaju, najviše što se može"
+    },
+    {
+      "italian": "sentirsela (di + inf.)",
+      "croatian": "imati hrabrosti ili snage za nešto"
+    },
+    {
+      "italian": "venirne a capo",
+      "croatian": "izaći na kraj s nečim, razriješiti problem"
+    },
+    {
+      "italian": "prendersela (per qc.)",
+      "croatian": "uvrijediti se, uzeti nešto previše k srcu"
+    },
+    {
+      "italian": "cavarsela",
+      "croatian": "izvući se, snaći se (čak i u teškoj situaciji)"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Kolega kaže da se ništa nije moglo učiniti bolje. Odgovori diplomatski naknadnom analizom i jednim mješovitim pogodbenim oblikom.",
+      "targetItalian": "A dirla tutta, col senno di poi non voglio dare colpe a nessuno; però se avessimo coinvolto i tecnici fin dall'inizio, oggi non saremmo qui a tappare falle.",
+      "acceptableVariants": [
+        "Mettiamola così: nessuno poteva prevedere tutto, ma avessimo testato meglio il sistema a maggio, ora avremmo molto meno stress.",
+        "Non è per recriminare, ma se avessimo avuto più tempo per le verifiche, oggi la situazione sarebbe decisamente più serena."
+      ],
+      "whyExplanation": "Kombinacija ublaživača 'A dirla tutta' i mješovite pogodbe jasno odvaja analizu od osobnog napada."
+    },
+    {
+      "cueCroatian": "Predloži smiren sljedeći korak na sutrašnjem sastanku uz jedan izraz s 'dovesse' ili 'a patto che'.",
+      "targetItalian": "Proponiamo un incontro trasparente domani: io ci sto, a patto che tutto sia chiaro e che, dovesse sorgere un altro intoppo, venga segnalato subito.",
+      "acceptableVariants": [
+        "Per tirare le somme, conviene parlare senza mezzi termini domani: dovesse emergere una nuova criticità, agiremo immediatamente."
+      ],
+      "whyExplanation": "Korištenje 'a patto che' i 'dovesse' pretvara pasivno žaljenje u jasan, profesionalan dogovor."
+    },
+    {
+      "cueCroatian": "Ohrabri kolegicu koja se previše uzrujava zbog propuštenog roka, koristeći barem dva zamjenička glagola.",
+      "targetItalian": "Dai, non prendertela troppo. È vero che nessuno se la sentiva di esporsi prima, ma lavorando insieme ce la possiamo ancora fare.",
+      "acceptableVariants": [
+        "Non prendertela: anche se la situazione è tesa, troveremo il modo di venirne a capo e di cavarcela senza troppi danni."
+      ],
+      "whyExplanation": "Zamjenički glagoli 'prendersela', 'sentirsela' i 'farcela' čine reakciju toplom, prirodnom i autentično talijanskom."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { splitItalianSentences } from "@/lib/audio/italian-tts";
 import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
 import {
   getDialogueLineHr,
@@ -13,6 +14,7 @@ import {
   expandTargetVariants,
   gradeItalianAnswer,
 } from "@/lib/italian/answer-grader";
+import { extractSingleSentencePair } from "@/lib/lesson/sentence-pair";
 import type { Lesson } from "@/lib/schemas/lesson";
 
 export type ExerciseType =
@@ -380,11 +382,30 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
 
   // 3. WORD BANK (from activeRecallDrills + vocabulary examples)
   const recallItems = lesson.activeRecallDrills ?? [];
-  for (const rc of recallItems.slice(0, 2)) {
+  let recallWbCount = 0;
+  for (const rc of recallItems) {
+    if (recallWbCount >= 2) break;
     const expanded = expandTargetVariants(rc.targetItalian);
-    const primaryTarget = expanded[0] ?? cleanTargetForDisplay(rc.targetItalian);
-    const tokens = tokenizeItalianSentence(primaryTarget);
+    const rawPrimary = expanded[0] ?? cleanTargetForDisplay(rc.targetItalian);
+    const rawCue = getRecallCueHr(rc);
+    const pair = extractSingleSentencePair(rawPrimary, rawCue);
+    if (!pair) continue;
+
+    const tokens = tokenizeItalianSentence(pair.italian);
     if (tokens.length < 2) continue;
+
+    const wasReduced = pair.italian !== rawPrimary.trim();
+    const variants = wasReduced
+      ? expandTargetVariants(pair.italian)
+      : Array.from(
+          new Set([
+            ...expanded,
+            ...(rc.acceptableVariants ?? []).filter(
+              (v) => splitItalianSentences(v).length <= 1
+            ),
+          ])
+        );
+
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
       vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
@@ -394,26 +415,28 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       id: `${lesson.meta.lessonId}-wb-${rc.id}`,
       type: "word_bank",
       prompt: "Složi rečenicu na talijanskom",
-      cueCroatian: getRecallCueHr(rc),
-      targetItalian: primaryTarget,
-      acceptableVariants: Array.from(
-        new Set([...expanded, ...(rc.acceptableVariants ?? [])])
-      ),
+      cueCroatian: pair.croatian,
+      targetItalian: pair.italian,
+      acceptableVariants: variants,
       targetTokens: tokens,
       bankTokens: deterministicShuffle([...tokens, ...distractors], rng),
       whyExplanation: rc.keyGrammarPoint || fallbackWhy,
     });
+    recallWbCount += 1;
   }
 
   // Add one extra word_bank from vocabulary example if needed
-  const vocabEx = lesson.vocabulary.find(
-    (v) => tokenizeItalianSentence(cleanTargetForDisplay(v.exampleItalian)).length >= 3
-  );
-  if (vocabEx) {
-    const cleanVocabTarget =
-      expandTargetVariants(vocabEx.exampleItalian)[0] ??
-      cleanTargetForDisplay(vocabEx.exampleItalian);
-    const tokens = tokenizeItalianSentence(cleanVocabTarget);
+  for (const v of lesson.vocabulary) {
+    const rawTarget =
+      expandTargetVariants(v.exampleItalian)[0] ??
+      cleanTargetForDisplay(v.exampleItalian);
+    const rawCue = getVocabExampleHr(v);
+    const pair = extractSingleSentencePair(rawTarget, rawCue);
+    if (!pair) continue;
+
+    const tokens = tokenizeItalianSentence(pair.italian);
+    if (tokens.length < 3) continue;
+
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
       vocabTokens.filter((w) => !lowerSet.has(w.toLowerCase())),
@@ -423,13 +446,14 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       id: `${lesson.meta.lessonId}-wb-voc`,
       type: "word_bank",
       prompt: "Složi rečenicu na talijanskom",
-      cueCroatian: getVocabExampleHr(vocabEx),
-      targetItalian: vocabEx.exampleItalian,
-      acceptableVariants: [],
+      cueCroatian: pair.croatian,
+      targetItalian: pair.italian,
+      acceptableVariants: expandTargetVariants(pair.italian),
       targetTokens: tokens,
       bankTokens: deterministicShuffle([...tokens, ...distractors], rng),
-      whyExplanation: vocabEx.usageNote || fallbackWhy,
+      whyExplanation: v.usageNote || fallbackWhy,
     });
+    break;
   }
 
   // 4. LISTEN & SELECT (from dialogue lines)
@@ -509,7 +533,10 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
 
   for (const spk of speakSource) {
     const expandedSpk = expandTargetVariants(spk.target);
-    const cleanSpkTarget = expandedSpk[0] ?? cleanTargetForDisplay(spk.target);
+    const rawSpkTarget = expandedSpk[0] ?? cleanTargetForDisplay(spk.target);
+    const pair = extractSingleSentencePair(rawSpkTarget, spk.cue);
+    const cleanSpkTarget = pair ? pair.italian : rawSpkTarget;
+    const cleanSpkCue = pair ? pair.croatian : spk.cue;
     const tokens = tokenizeItalianSentence(cleanSpkTarget);
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
@@ -517,15 +544,18 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       rng
     ).slice(0, 3);
 
+    const wasReduced = pair !== null && pair.italian !== rawSpkTarget.trim();
+    const variants = wasReduced
+      ? expandTargetVariants(cleanSpkTarget)
+      : Array.from(new Set([...expandedSpk, ...spk.variants]));
+
     buckets.get("speak_mic")!.push({
       id: `${lesson.meta.lessonId}-${spk.id}`,
       type: "speak_mic",
       prompt: "Izgovori na talijanskom",
-      cueCroatian: spk.cue,
+      cueCroatian: cleanSpkCue,
       targetItalian: cleanSpkTarget,
-      acceptableVariants: Array.from(
-        new Set([...expandedSpk, ...spk.variants])
-      ),
+      acceptableVariants: variants,
       fallbackTokens: tokens,
       fallbackBankTokens: deterministicShuffle([...tokens, ...distractors], rng),
       whyExplanation: spk.why,

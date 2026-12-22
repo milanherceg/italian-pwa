@@ -1,3 +1,4 @@
+import { expandTargetVariants } from "@/lib/italian/answer-grader";
 import type {
   LessonExercise,
   ListenSelectExercise,
@@ -5,40 +6,122 @@ import type {
   SpeakMicExercise,
   WordBankExercise,
 } from "@/lib/lesson/buildExerciseQueue";
+import { extractSingleSentencePair } from "@/lib/lesson/sentence-pair";
 
 export interface ExerciseFallbackOptions {
   noMicMode: boolean;
   noAudioMode: boolean;
+  /** Optional lesson-contextual Croatian translations used when falling back to 4-option multiple choice. */
+  distractorPool?: readonly string[];
+}
+
+const DEFAULT_CROATIAN_DISTRACTORS = [
+  "Oprostite, možete li to ponoviti?",
+  "Gdje se nalazi najbliža stanica?",
+  "Jedan espresso za šankom, molim.",
+  "Koliko košta ova karta?",
+  "Vidimo se sutra ujutro.",
+  "Hvala vam puno na pomoći.",
+];
+
+function tokenizeItalian(sentence: string): string[] {
+  return sentence
+    .replace(/[.,!?;:"«»()]/g, "")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+function deterministicShuffleBySeed<T>(items: readonly T[], seed: string): T[] {
+  const arr = [...items];
+  let h = 2166136261;
+  for (let i = 0; i < seed.length; i++) {
+    h ^= seed.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  for (let i = arr.length - 1; i > 0; i--) {
+    h = (Math.imul(h, 1664525) + 1013904223) | 0;
+    const j = Math.abs(h) % (i + 1);
+    [arr[i], arr[j]] = [arr[j]!, arr[i]!];
+  }
+  return arr;
 }
 
 /**
- * Converts a `speak_mic` exercise into a silent `word_bank` exercise
- * in-place, preserving id, target Italian, Croatian cue, explanation, and full XP.
+ * Converts a `speak_mic` exercise into a silent single-sentence `word_bank`
+ * exercise in-place. If the source prompt has 2+ sentences that cannot be
+ * cleanly reduced to 1 matched sentence, converts it into a visual 4-option
+ * multiple choice (`read_select`) instead of a multi-sentence word bank.
  */
 export function convertSpeakMicToWordBank(
-  exercise: SpeakMicExercise
-): WordBankExercise {
-  const targetTokens =
-    exercise.fallbackTokens.length > 0
-      ? exercise.fallbackTokens
-      : exercise.targetItalian
-          .replace(/[.,!?;:"«»()]/g, "")
-          .trim()
-          .split(/\s+/)
-          .filter(Boolean);
+  exercise: SpeakMicExercise,
+  distractorPool: readonly string[] = []
+): WordBankExercise | ReadSelectExercise {
+  const pair = extractSingleSentencePair(
+    exercise.targetItalian,
+    exercise.cueCroatian
+  );
 
-  const bankTokens =
-    exercise.fallbackBankTokens.length > 0
-      ? exercise.fallbackBankTokens
-      : targetTokens;
+  if (!pair) {
+    const targetHr = exercise.cueCroatian.trim();
+    const seen = new Set<string>([targetHr.toLowerCase()]);
+    const distractors: string[] = [];
+
+    for (const candidate of [...distractorPool, ...DEFAULT_CROATIAN_DISTRACTORS]) {
+      const trimmed = candidate.trim();
+      if (!trimmed) continue;
+      const key = trimmed.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      distractors.push(trimmed);
+      if (distractors.length >= 3) break;
+    }
+
+    return {
+      id: exercise.id,
+      type: "read_select",
+      prompt: "Odaberi točan prijevod",
+      italianText: exercise.targetItalian,
+      answerCroatian: exercise.cueCroatian,
+      options: deterministicShuffleBySeed(
+        [exercise.cueCroatian, ...distractors],
+        `${exercise.id}-mc`
+      ),
+      whyExplanation: exercise.whyExplanation,
+    };
+  }
+
+  const wasReduced = pair.italian !== exercise.targetItalian.trim();
+  const targetTokens =
+    !wasReduced && exercise.fallbackTokens.length > 0
+      ? exercise.fallbackTokens
+      : tokenizeItalian(pair.italian);
+
+  let bankTokens: string[];
+  if (!wasReduced && exercise.fallbackBankTokens.length > 0) {
+    bankTokens = exercise.fallbackBankTokens;
+  } else {
+    const fullLower = new Set(
+      tokenizeItalian(exercise.targetItalian).map((t) => t.toLowerCase())
+    );
+    const extraDistractors = exercise.fallbackBankTokens
+      .filter((t) => !fullLower.has(t.toLowerCase()))
+      .slice(0, 3);
+    bankTokens = deterministicShuffleBySeed(
+      [...targetTokens, ...extraDistractors],
+      `${exercise.id}-wb`
+    );
+  }
 
   return {
     id: exercise.id,
     type: "word_bank",
     prompt: "Složi talijansku rečenicu",
-    cueCroatian: exercise.cueCroatian,
-    targetItalian: exercise.targetItalian,
-    acceptableVariants: exercise.acceptableVariants,
+    cueCroatian: pair.croatian,
+    targetItalian: pair.italian,
+    acceptableVariants: wasReduced
+      ? expandTargetVariants(pair.italian)
+      : exercise.acceptableVariants,
     targetTokens,
     bankTokens,
     whyExplanation: exercise.whyExplanation,
@@ -72,7 +155,7 @@ export function convertExerciseFallback(
   options: ExerciseFallbackOptions
 ): LessonExercise {
   if (exercise.type === "speak_mic" && options.noMicMode) {
-    return convertSpeakMicToWordBank(exercise);
+    return convertSpeakMicToWordBank(exercise, options.distractorPool);
   }
   if (exercise.type === "listen_select" && options.noAudioMode) {
     return convertListenSelectToReadSelect(exercise);

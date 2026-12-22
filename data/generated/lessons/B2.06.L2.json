@@ -1,0 +1,653 @@
+{
+  "meta": {
+    "lessonId": "B2.06.L2",
+    "moduleId": "B2.06",
+    "cefrLevel": "B2",
+    "orderIndex": 2,
+    "title": "Rječnik: Poslovna korespondencija i pregovaračke kolokacije",
+    "objective": "Usvojiti napredne talijanske poslovne termine, kolokacije za ugovore i rokove te izraze za diplomatsko neslaganje u korporativnom okruženju.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "futuro_anteriore",
+      "epistemic_future",
+      "business_hedging"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Kolokacije i diplomatsko ublažavanje u poslovnom talijanskom",
+    "conciseRule": "U naprednoj poslovnoj komunikaciji na talijanskom jeziku izbjegavaju se grube izjave. Umjesto toga koriste se ustaljene kolokacije s glagolima poput 'stipulare', 'definire' i 'deliberare', te se ublažavanje postiže kondicionalom i epistemičkim futuro anteriore obliku.",
+    "quickHook": "U čemu je fora? Talijanski poslovni jezik voli eleganciju i neizravnost. Umjesto 'Ne slažem se', reći ćete 'Non posso che dissentire parzialmente', zvučeći kao iskusni diplomat.",
+    "patternFormula": "Glagol (npr. stipulare / definire) + Poslovna imenica (npr. contratto / accordo) + Okvirni prijedlog",
+    "patternTable": [
+      {
+        "cue": "Sklapanje ugovora",
+        "form": "Stipulare un contratto",
+        "example": "Entro domani stipuleremo il contratto."
+      },
+      {
+        "cue": "Definiranje rokova",
+        "form": "Fissare una scadenza",
+        "example": "Dobbiamo fissare una scadenza inderogabile."
+      },
+      {
+        "cue": "Podnošenje prijedloga",
+        "form": "Avanzare una proposta",
+        "example": "Vorremmo avanzare una controproposta."
+      },
+      {
+        "cue": "Prihvaćanje uvjeta",
+        "form": "Accettare le condizioni",
+        "example": "Accettiamo le vostre condizioni a patto che..."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje neslaganja",
+        "croatianLogic": "Hrvati često izravno kažu 'Smatram da to nije dobro' ili 'Ne slažem se s vama'.",
+        "italianLogic": "Talijani koriste diplomatske formule omekšavanja poput 'Comprendo il vostro punto di vista, tuttavia nutro qualche dubbio'.",
+        "takeaway": "Uvijek ublažite kritiku s pohvalom ili razumijevanjem prije nego iznesete protuprijedlog."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola 'firmare' za sve vrste dogovora (formalno je 'stipulare' za ugovore).",
+      "Miješanje riječi 'fatturato' (promet) i 'fattura' (račun)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Abbiamo firmato il contratto commerciale l'anno scorso.",
+        "right": "Abbiamo stipulato il contratto commerciale l'anno scorso.",
+        "explanation": "Za formalno sklapanje i potpisivanje velikih ugovora u poslovnom registru koristi se glagol stipulare."
+      },
+      {
+        "wrong": "Il nostro fattura è aumentato del venti per cento.",
+        "right": "Il nostro fatturato è aumentato del venti per cento.",
+        "explanation": "Poslovni promet ili prihod je 'fatturato', dok je 'fattura' običan račun."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Entro la fine della settimana avremo definito tutti i dettagli del contratto.",
+        "english": "Do kraja tjedna definirat ćemo sve detalje ugovora.",
+        "highlight": "avremo definito"
+      },
+      {
+        "italian": "Potremmo forse riconsiderare i termini di pagamento previsti?",
+        "english": "Bismo li možda mogli ponovno razmotriti predviđene uvjete plaćanja?",
+        "highlight": "Potremmo forse riconsiderare"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "stipulare",
+      "italian": "stipulare un contratto",
+      "english": "sklopiti ugovor",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Koristi se isključivo u formalnim i pravnim poslovnim kontekstima.",
+      "exampleItalian": "La nostra azienda ha stipulato un accordo importante.",
+      "exampleEnglish": "Naša je tvrtka sklopila važan sporazum."
+    },
+    {
+      "lemma": "fatturato",
+      "italian": "il fatturato",
+      "english": "poslovni promet, prihod",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Ne miješati s riječju 'fattura' što znači račun.",
+      "exampleItalian": "Quest'anno il nostro fatturato è cresciuto notevolmente.",
+      "exampleEnglish": "Ove je godine naš promet znatno porastao."
+    },
+    {
+      "lemma": "scadenza",
+      "italian": "la scadenza inderogabile",
+      "english": "nepromjenjiv / strogi rok",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se kada se rok nikako ne može produžiti.",
+      "exampleItalian": "Questa è una scadenza inderogabile per il progetto.",
+      "exampleEnglish": "Ovo je nepromjenjiv rok za projekt."
+    },
+    {
+      "lemma": "delibera",
+      "italian": "la delibera",
+      "english": "odluka, zaključak (uprave)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Tipično za korporativne i upravne odbore.",
+      "exampleItalian": "Attendiamo la delibera ufficiale del consiglio.",
+      "exampleEnglish": "Čekamo službenu odluku odbora."
+    },
+    {
+      "lemma": "avanzare",
+      "italian": "avanzare una proposta",
+      "english": "iznijeti / predložiti prijedlog",
+      "partOfSpeech": "glagolski izraz",
+      "usageNote": "Vrlo elegantna zamjena za običan glagol 'proporre'.",
+      "exampleItalian": "Vorremmo avanzare una nuova proposta commerciale.",
+      "exampleEnglish": "Htjeli bismo iznijeti novi komercijalni prijedlog."
+    },
+    {
+      "lemma": "subappalto",
+      "italian": "il subappalto",
+      "english": "podugovor, podizvođenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u građevinskom i velikom uslužnom sektoru.",
+      "exampleItalian": "Il lavoro è stato affidato in subappalto.",
+      "exampleEnglish": "Posao je dan u podugovor."
+    },
+    {
+      "lemma": "clausola",
+      "italian": "la clausola rescissoria",
+      "english": "raskidna klauzula",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključan pravni termin u ugovorima o radu i suradnji.",
+      "exampleItalian": "Dobbiamo esaminare attentamente la clausola rescissoria.",
+      "exampleEnglish": "Moramo pažljivo proučiti raskidnu klauzulu."
+    },
+    {
+      "lemma": "controproposta",
+      "italian": "la controproposta",
+      "english": "protuprijedlog",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se u pregovorima kada odbijate početne uvjete.",
+      "exampleItalian": "Vi invieremo una controproposta entro domani.",
+      "exampleEnglish": "Poslat ćemo vam protuprijedlog do sutra."
+    },
+    {
+      "lemma": "insolvenza",
+      "italian": "il rischio d'insolvenza",
+      "english": "rizik od nesolventnosti",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Financijski termin za procjenu rizika naplate.",
+      "exampleItalian": "Dobbiamo valutare il rischio d'insolvenza del cliente.",
+      "exampleEnglish": "Moramo procijeniti rizik od nesolventnosti klijenta."
+    },
+    {
+      "lemma": "omologazione",
+      "italian": "l'omologazione",
+      "english": "homologacija, usklađivanje s normama",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključno u tehničkoj proizvodnji i izvozu.",
+      "exampleItalian": "Il prodotto richiede l'omologazione europea.",
+      "exampleEnglish": "Proizvod zahtijeva europsku homologaciju."
+    },
+    {
+      "lemma": "verifica",
+      "italian": "la verifica contabile",
+      "english": "računovodstvena provjera",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Revizijski i financijski rječnik.",
+      "exampleItalian": "La verifica contabile ha confermato i dati.",
+      "exampleEnglish": "Računovodstvena provjera potvrdila je podatke."
+    },
+    {
+      "lemma": "negoziato",
+      "italian": "il negoziato",
+      "english": "pregovori",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi u pluralu 'i negoziati'.",
+      "exampleItalian": "I negoziati sono ripresi questa mattina.",
+      "exampleEnglish": "Pregovori su nastavljeni jutros."
+    },
+    {
+      "lemma": "portata",
+      "italian": "la portata economica",
+      "english": "ekonomski opseg / težina",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava financijski značaj nekog projekta.",
+      "exampleItalian": "Non sottovalutate la portata economica di questo accordo.",
+      "exampleEnglish": "Nemojte podcijeniti ekonomski opseg ovog sporazuma."
+    },
+    {
+      "lemma": "dirigere",
+      "italian": "dirigere i lavori",
+      "english": "voditi radove / sjednicu",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalni izraz za upravljanje procesom.",
+      "exampleItalian": "L'architetto dirigerà i lavori di ristrutturazione.",
+      "exampleEnglish": "Arhitekt će voditi radove na renoviranju."
+    },
+    {
+      "lemma": "indennizzo",
+      "italian": "l'indennizzo",
+      "english": "odšteta, obeštećenje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Pravni termin za naknadu štete.",
+      "exampleItalian": "Richiediamo un indennizzo per il ritardo.",
+      "exampleEnglish": "Zahtijevamo odštetu za kašnjenje."
+    },
+    {
+      "lemma": "proroga",
+      "italian": "la proroga",
+      "english": "produženje roka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Traženje dodatnog vremena za izvršenje obveza.",
+      "exampleItalian": "Abbiamo chiesto una proroga di due settimane.",
+      "exampleEnglish": "Zatražili smo produženje roka od dva tjedna."
+    },
+    {
+      "lemma": "transazione",
+      "italian": "la transazione finanziaria",
+      "english": "financijska transakcija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U bankarskom i korporativnom poslovanju.",
+      "exampleItalian": "Ogni transazione finanziaria viene registrata.",
+      "exampleEnglish": "Svaka se financijska transakcija bilježi."
+    },
+    {
+      "lemma": "sollecito",
+      "italian": "il sollecito",
+      "english": "opomena, požurivanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Službeni dopis za kašnjenje plaćanja ili isporuke.",
+      "exampleItalian": "Abbiamo inviato un sollecito di pagamento.",
+      "exampleEnglish": "Poslali smo opomenu za plaćanje."
+    },
+    {
+      "lemma": "controversia",
+      "italian": "la controversia",
+      "english": "spor, kontroverza",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Pravni i poslovni sukob interesa.",
+      "exampleItalian": "Dobbiamo risolvere questa controversia amichevolmente.",
+      "exampleEnglish": "Moramo riješiti ovaj spor prijateljski."
+    },
+    {
+      "lemma": "esubero",
+      "italian": "il personale in esubero",
+      "english": "višak zaposlenih",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Korporativni izraz za restrukturiranje radne snage.",
+      "exampleItalian": "L'azienda gestirà il personale in esubero con attenzione.",
+      "exampleEnglish": "Tvrtka će pažljivo upravljati viškom zaposlenih."
+    }
+  ],
+  "dialogue": {
+    "setting": "Sastanak u uredu direktora korporacije između glavnog menadžera i predstavnika dobavljača o sklapanju novog ugovora.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Direttore",
+        "italian": "Buongiorno, signor Moretti. Direi che possiamo iniziare i negoziati per il nuovo contratto.",
+        "english": "Dobar dan, gospodine Moretti. Rekao bih da možemo započeti pregovore za novi ugovor.",
+        "note": "Uobičajeni diplomatski početak sastanka.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Moretti",
+        "italian": "Buongiorno. Certamente. Siamo pronti ad avanzare una proposta concreta.",
+        "english": "Dobar dan. Svakako. Spremni smo iznijeti konkretan prijedlog.",
+        "note": "Korištenje kolokacije 'avanzare una proposta'.",
+        "keyTokens": [
+          {
+            "surface": "avanzare una proposta",
+            "lemma": "avanzare",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "iznijeti / predložiti prijedlog",
+            "grammarNote": "Vrlo elegantna zamjena za običan glagol 'proporre'."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Ottimo. Abbiamo esaminato il vostro bilancio e notiamo che il fatturato è cresciuto.",
+        "english": "Odlično. Proučili vaše izvješće i primjećujemo da je promet porastao.",
+        "note": "Isticanje pozitivnih poslovnih pokazatelja.",
+        "keyTokens": [
+          {
+            "surface": "fatturato",
+            "lemma": "fatturato",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "poslovni promet, prihod",
+            "grammarNote": "Ne miješati s riječju 'fattura' što znači račun."
+          }
+        ]
+      },
+      {
+        "speaker": "Moretti",
+        "italian": "Sì, la crescita è notevole, ma dobbiamo discutere la scadenza inderogabile per la consegna.",
+        "english": "Da, rast je značajan, ali moramo raspraviti nepromjenjivi rok za isporuku.",
+        "note": "Uvođenje ključnog uvjeta ugovora.",
+        "keyTokens": [
+          {
+            "surface": "scadenza inderogabile",
+            "lemma": "scadenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "nepromjenjiv / strogi rok",
+            "grammarNote": "Koristi se kada se rok nikako ne može produžiti."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Comprendo la vostra posizione, tuttavia nutro qualche dubbio sulla clausola rescissoria.",
+        "english": "Razumijem vaše stajalište, međutim gajim neke sumnje u vezi s raskidnom klauzulom.",
+        "note": "Tipično diplomatsko ublažavanje prigovora.",
+        "keyTokens": [
+          {
+            "surface": "clausola rescissoria",
+            "lemma": "clausola",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "raskidna klauzula",
+            "grammarNote": "Ključan pravni termin u ugovorima o radu i suradnji."
+          }
+        ]
+      },
+      {
+        "speaker": "Moretti",
+        "italian": "Se lo ritenete opportuno, possiamo redigere una controproposta entro domani.",
+        "english": "Ako smatrate prikladnim, možemo sastaviti protuprijedlog do sutra.",
+        "note": "Konstruktivan prijedlog rješenja.",
+        "keyTokens": [
+          {
+            "surface": "controproposta",
+            "lemma": "controproposta",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "protuprijedlog",
+            "grammarNote": "Koristi se u pregovorima kada odbijate početne uvjete."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Perfetto. Entro la fine della settimana avremo definito tutti i dettagli finanziari.",
+        "english": "Savršeno. Do kraja tjedna definirat ćemo sve financijske detalje.",
+        "note": "Korištenje futuro anteriore za buduću dovršenu radnju.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Moretti",
+        "italian": "Siamo d'accordo. Eviteremo così qualsiasi rischio d'insolvenza o controversia futura.",
+        "english": "Slažemo se. Time ćemo izbjeći bilo kakav rizik od nesolventnosti ili budućeg spora.",
+        "note": "Zajedničko zaključivanje prednosti.",
+        "keyTokens": [
+          {
+            "surface": "rischio d'insolvenza",
+            "lemma": "insolvenza",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "rizik od nesolventnosti",
+            "grammarNote": "Financijski termin za procjenu rizika naplate."
+          },
+          {
+            "surface": "controversia",
+            "lemma": "controversia",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "spor, kontroverza",
+            "grammarNote": "Pravni i poslovni sukob interesa."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Molto bene. Allora procederemo a stipulare l'accordo ufficiale la settimana prossima.",
+        "english": "Vrlo dobro. Pristupit ćemo sklapanju službenog sporazuma idući tjedan.",
+        "note": "Službena potvrda završetka pregovora.",
+        "keyTokens": [
+          {
+            "surface": "Molto",
+            "lemma": "molto",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "jako, mnogo",
+            "grammarNote": "Ispred pridjeva i priloga ne mijenja oblik."
+          },
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "onda, dakle",
+            "grammarNote": "Čest diskursni marker u razgovoru."
+          },
+          {
+            "surface": "stipulare",
+            "lemma": "stipulare",
+            "partOfSpeech": "glagolski izraz",
+            "contextualMeaning": "sklopiti ugovor",
+            "grammarNote": "Koristi se isključivo u formalnim i pravnim poslovnim kontekstima."
+          }
+        ]
+      },
+      {
+        "speaker": "Moretti",
+        "italian": "Eccellente. Vi ringrazio per la disponibilità e la professionalità.",
+        "english": "Izvrsno. Zahvaljujem vam na susretljivosti i profesionalnosti.",
+        "note": "Kurtoazni završetak poslovnog razgovora.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_01",
+      "sentenceWithBlank": "La nostra azienda ha deciso di ___ un contratto molto importante.",
+      "answer": "stipulare",
+      "distractors": [
+        "firmare",
+        "scrivere",
+        "chiudere"
+      ],
+      "englishTranslation": "Naša je tvrtka odlučila sklopiti vrlo važan ugovor.",
+      "grammarTag": "collocation",
+      "explanationEnglish": "Glavna kolokacija za sklapanje ugovora je 'stipulare un contratto'."
+    },
+    {
+      "id": "cloze_02",
+      "sentenceWithBlank": "Quest'anno il nostro ___ è aumentato del quindici per cento.",
+      "answer": "fatturato",
+      "distractors": [
+        "fattura",
+        "guadagno",
+        "stipendio"
+      ],
+      "englishTranslation": "Ove se godine naš promet povećao za petnaest posto.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Za poslovni promet ili prihod koristi se imenica 'fatturato'."
+    },
+    {
+      "id": "cloze_03",
+      "sentenceWithBlank": "Dobbiamo assolutamente rispettare questa scadenza ___.",
+      "answer": "inderogabile",
+      "distractors": [
+        "veloce",
+        "lunga",
+        "piccola"
+      ],
+      "englishTranslation": "Apsolutno moramo poštovati ovaj nepromjenjivi rok.",
+      "grammarTag": "collocation",
+      "explanationEnglish": "Kolokacija za strog rok koji se ne mijenja je 'scadenza inderogabile'."
+    },
+    {
+      "id": "cloze_04",
+      "sentenceWithBlank": "Il comitato direttivo ha approvato ieri la nuova ___.",
+      "answer": "delibera",
+      "distractors": [
+        "lettera",
+        "parola",
+        "domanda"
+      ],
+      "englishTranslation": "Upravni odbor jučer je odobrio novu odluku.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Službena odluka ili zaključak uprave naziva se 'delibera'."
+    },
+    {
+      "id": "cloze_05",
+      "sentenceWithBlank": "Prima di firmare, esaminiamo attentamente la clausola ___.",
+      "answer": "rescissoria",
+      "distractors": [
+        "finale",
+        "iniziale",
+        "esterna"
+      ],
+      "englishTranslation": "Prije potpisivanja pažljivo proučimo raskidnu klauzulu.",
+      "grammarTag": "vocabulary",
+      "explanationEnglish": "Pravni izraz za klauzulu o raskidu ugovora je 'clausola rescissoria'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb_01",
+      "infinitive": "definire",
+      "tense": "futuro anteriore",
+      "person": "noi",
+      "contextSentenceWithBlank": "Entro domani ___ tutti i dettagli del contratto.",
+      "conjugatedAnswer": "avremo definito",
+      "distractors": [
+        "aremo definito",
+        "avremmo definito",
+        "definiamo"
+      ],
+      "englishTranslation": "Do sutra ćemo definirati sve detalje ugovora.",
+      "explanationEnglish": "Futuro anteriore glagola definire za prvo lice množine (noi) glasi 'avremo definito'."
+    },
+    {
+      "id": "verb_02",
+      "infinitive": "stipulare",
+      "tense": "passato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Ieri le due società ___ un accordo commerciale.",
+      "conjugatedAnswer": "hanno stipulato",
+      "distractors": [
+        "sono stipulate",
+        "hanno stipulatono",
+        "stipulavano"
+      ],
+      "englishTranslation": "Jučer su dvije tvrtke sklopile komercijalni sporazum.",
+      "explanationEnglish": "Pomoćni glagol za stipulare je avere, pa je particip 'hanno stipulato'."
+    },
+    {
+      "id": "verb_03",
+      "infinitive": "avanzare",
+      "tense": "condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "Noi ___ una controproposta se fosse necessario.",
+      "conjugatedAnswer": "avanzremmo",
+      "distractors": [
+        "avanzeremo",
+        "avanzammo",
+        "avanziamo"
+      ],
+      "englishTranslation": "Iznijeli bismo protuprijedlog ako bi bilo potrebno.",
+      "explanationEnglish": "Kondicional sadašnji glagola avanzare za noi je 'avanzremmo'."
+    },
+    {
+      "id": "verb_04",
+      "infinitive": "deliberare",
+      "tense": "futuro semplice",
+      "person": "il consiglio",
+      "contextSentenceWithBlank": "Il consiglio ___ la nuova strategia la settimana prossima.",
+      "conjugatedAnswer": "delibererà",
+      "distractors": [
+        "delibereràbbe",
+        "delibera",
+        "deliberò"
+      ],
+      "englishTranslation": "Odbor će donijeti odluku o novoj strategiji idući tjedan.",
+      "explanationEnglish": "Buduće vrijeme (futuro semplice) za treće lice jednine glasi 'delibererà'."
+    },
+    {
+      "id": "verb_05",
+      "infinitive": "valutare",
+      "tense": "congiuntivo presente",
+      "person": "che tu",
+      "contextSentenceWithBlank": "È importante che tu ___ il rischio d'insolvenza.",
+      "conjugatedAnswer": "valuti",
+      "distractors": [
+        "valuterai",
+        "valuteresti"
+      ],
+      "englishTranslation": "Važno je da procjeniš rizik od nesolventnosti.",
+      "explanationEnglish": "Konjunktiv prezenta za drugo lice jednine (tu) glasi 'valuti'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall_01",
+      "englishCue": "Recite: 'Do kraja tjedna sklopit ćemo ugovor.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Entro la fine della settimana stipuleremo il contratto.",
+      "acceptableVariants": [
+        "Entro fine settimana stipuleremo il contratto."
+      ],
+      "keyGrammarPoint": "Uporaba izraza 'stipulare un contratto' i 'entro la fine'."
+    },
+    {
+      "id": "recall_02",
+      "englishCue": "Recite: 'Željeli bismo iznijeti novi poslovni prijedlog.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Vorremmo avanzare una nuova proposta commerciale.",
+      "acceptableVariants": [
+        "Vorremmo presentare una nuova proposta commerciale."
+      ],
+      "keyGrammarPoint": "Ublažavanje s 'vorremmo' i kolokacija 'avanzare una proposta'."
+    },
+    {
+      "id": "recall_03",
+      "englishCue": "Recite: 'Ovo je nepromjenjivi rok za naš projekt.'",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Questa è una scadenza inderogabile per il nostro progetto.",
+      "acceptableVariants": [
+        "Questa è una scadenza inderogabile per il progetto."
+      ],
+      "keyGrammarPoint": "Pridjev 'inderogabile' za stroge poslovne rokove."
+    },
+    {
+      "id": "recall_04",
+      "englishCue": "Recite: 'Do sutra ćemo definirati sve financijske detalje.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Entro domani avremo definito tutti i dettagli finanziari.",
+      "acceptableVariants": [
+        "Entro domani avremo stabilito tutti i dettagli finanziari."
+      ],
+      "keyGrammarPoint": "Uporaba futura anteriore 'avremo definito' za dovršenu radnju u budućnosti."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "stipulare un contratto",
+      "croatian": "sklopiti ugovor"
+    },
+    {
+      "italian": "il fatturato",
+      "croatian": "poslovni promet, prihod"
+    },
+    {
+      "italian": "la scadenza inderogabile",
+      "croatian": "nepromjenjiv / strogi rok"
+    },
+    {
+      "italian": "la delibera",
+      "croatian": "odluka, zaključak (uprave)"
+    },
+    {
+      "italian": "avanzare una proposta",
+      "croatian": "iznijeti / predložiti prijedlog"
+    },
+    {
+      "italian": "il subappalto",
+      "croatian": "podugovor, podizvođenje"
+    },
+    {
+      "italian": "la clausola rescissoria",
+      "croatian": "raskidna klauzula"
+    },
+    {
+      "italian": "la controproposta",
+      "croatian": "protuprijedlog"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazite diplomatsku sumnju u vezi s uvjetima ugovora na talijanskom.",
+      "targetItalian": "Comprendo la vostra posizione, tuttavia nutro qualche dubbio sui termini contrattuali.",
+      "acceptableVariants": [
+        "Capisco il vostro punto di vista, ma ho qualche dubbio sulle condizioni del contratto."
+      ],
+      "whyExplanation": "Diplomatska formula s 'tuttavia' zvuči iznimno profesionalno i smanjuje napetost u pregovorima."
+    },
+    {
+      "cueCroatian": "Predložite slanje protuprijedloga do kraja tjedna na talijanskom.",
+      "targetItalian": "Se siete d'accordo, vi invieremo una controproposta entro la fine della settimana.",
+      "acceptableVariants": [
+        "Se lo ritenete opportuno, vi manderemo una controproposta entro venerdì."
+      ],
+      "whyExplanation": "Konstruktivno nuđenje rješenja pokazuje poslovnu fleksibilnost i proaktivnost."
+    }
+  ]
+}

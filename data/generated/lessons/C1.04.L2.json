@@ -1,0 +1,864 @@
+{
+  "meta": {
+    "lessonId": "C1.04.L2",
+    "moduleId": "C1.04",
+    "cefrLevel": "C1",
+    "orderIndex": 2,
+    "title": "Rječnik: Ugovorne kolokacije, službeni dopisi i institucionalni registar",
+    "objective": "Usvojiti napredne poslovne i pravno-administrativne kolokacije, nominalizirane sklopove, diskurzivne markere te pronominalne glagole u pregovaračkom i institucionalnom kontekstu.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "nominalization",
+      "formal_business_style",
+      "institutional_italian"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Kolokacijska preciznost i prijelaz iz razgovornog u institucionalni stil",
+    "conciseRule": "Na razini C1 talijanski poslovni i javni diskurs rijetko se oslanja na opće glagole poput fare ili dare; umjesto toga biraju se fiksne kolokacije (stipulare un contratto, ottemperare a un obbligo, avanzare una riserva) i nominalizirani oblici. Ključna je i dosljednost registra: pronominalni glagoli poput venirne a capo ili cavarsela prirodni su u usmenim pregovorima, dok se u pisanom priopćenju zamjenjuju neutralnim i pravno preciznim sinonimima.",
+    "quickHook": "U čemu je fora? U talijanskom se poslovnom stilu jedna hrvatska imenica ili glagolski izraz gotovo nikad ne prevodi doslovno: ugovor se ne 'radi', nego se 'stipula'; obveza se ne 'ispunjava' s *fare*, nego se 'ottempera a'. Ako pogodite pravi glagol uz imenicu, zvučite kao izvorni pravnik ili direktor.",
+    "patternFormula": "Verbo specifico + complemento / preposizione fissa | Locuzione formale ↔ registro colloquiale",
+    "patternTable": [
+      {
+        "cue": "Sklapanje ugovora / sporazuma",
+        "form": "stipulare un contratto / siglare un accordo",
+        "example": "Le parti intendono stipulare un contratto di fornitura."
+      },
+      {
+        "cue": "Poštovanje norme ili obveze",
+        "form": "ottemperare a + nom. / adempiere a + nom.",
+        "example": "La società deve ottemperare agli obblighi fiscali."
+      },
+      {
+        "cue": "Stupanje na snagu",
+        "form": "entrare in vigore (formal) ↔ valere da (informal)",
+        "example": "La nuova normativa entrerà in vigore il primo luglio."
+      },
+      {
+        "cue": "Odbaciti ili opovrgnuti tvrdnju",
+        "form": "smentire ufficialmente / respingere un addebito",
+        "example": "Il portavoce ha smentito le indiscrezioni di stampa."
+      },
+      {
+        "cue": "Rješavanje zastoja (usmeno vs. pisano)",
+        "form": "venirne a capo ↔ trovare una soluzione definitiva",
+        "example": "Non riusciamo a venirne a capo senza una perizia."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Kolokacije s 'ispuniti obvezu'",
+        "croatianLogic": "U hrvatskom kažemo 'ispuniti obvezu' ili 'poštovati odredbu' s akuzativom bez prijedloga.",
+        "italianLogic": "U talijanskom službeni glagol 'ottemperare' obavezno traži prijedlog 'a', dok 'adempiere' najčešće traži 'a' u administrativnom stilu.",
+        "takeaway": "Uz ottemperare uvijek vežite prijedlog 'a' (ottemperare alla clausola), nikad izravan objekt."
+      },
+      {
+        "aspect": "Lažni prijatelji u poslovnom tekstu",
+        "croatianLogic": "Riječi 'eventuale', 'attuale' i 'pretendere' u hrvatskom prizivaju 'eventualno', 'aktualan' i 'pretendirati'.",
+        "italianLogic": "U talijanskom 'eventuale' znači 'mogući/eventualni u slučaju da dođe do nečega', 'attuale' znači 'trenutačni', a 'pretendere' znači 'zahtijevati/inzistirati'.",
+        "takeaway": "Pri čitanju ugovora budite oprezni: 'eventuali ritardi' nisu 'povremena kašnjenja', nego 'moguća kašnjenja'."
+      },
+      {
+        "aspect": "Prijelazni veznici i naglasak kontrasta",
+        "croatianLogic": "U hrvatskom se često ponavljaju veznici 'ali', 'nego' i 'ipak' čak i u formalnijim dopisima.",
+        "italianLogic": "Talijanski C1 stil diferencira 'bensì' (nego, nakon negacije), 'ciononostante' (unatoč tomu) i 'laddove' (tamo gdje / u slučajevima kada).",
+        "takeaway": "Zamjenom općeg 'ma' preciznim veznikom tekst odmah dobiva uredničku i pravnu težinu."
+      }
+    ],
+    "commonTraps": [
+      "Doslovno prevođenje 'potpisati ugovor' kao *fare un contratto u službenim dopisima umjesto stipulare ili sottoscrivere un contratto.",
+      "Izostavljanje prijedloga 'a' iza glagola ottemperare ili zamjena značenja glagola pretendere ('zahtijevati') s 'pretvarati se' (fingere).",
+      "Miješanje registra: upotreba izraza prendersela ili cavarsela unutar teksta ugovora ili službenog priopćenja za javnost."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Dobbiamo fare un nuovo contratto e rispettare la scadenza con ottemperare la clausola.",
+        "right": "Dobbiamo stipulare un nuovo contratto e ottemperare alla clausola nei termini previsti.",
+        "explanation": "Službeni stil zahtijeva stipulare umjesto općeg fare, a ottemperare obavezno traži prijedlog a."
+      },
+      {
+        "wrong": "Il fornitore non pretende di consegnare la merce in tempo.",
+        "right": "Il cliente pretende la consegna della merce nei termini pattuiti.",
+        "explanation": "Glagol pretendere znači 'izričito zahtijevati', a ne 'pretvarati se' niti 'namjeravati'."
+      },
+      {
+        "wrong": "Non abbiamo ancora firmato, ma la delibera non ha preso forza.",
+        "right": "Non abbiamo ancora firmato, pertanto la delibera non è ancora entrata in vigore.",
+        "explanation": "Za zakone, uredbe i ugovore koristi se ustaljena kolokacija entrare in vigore, a ne doslovni kalk."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "L'amministrazione ha diramato un comunicato stampa per smentire le voci infondate.",
+        "english": "Uprava je izdala priopćenje za javnost kako bi opovrgnula neutemeljene glasine.",
+        "highlight": "diramato un comunicato stampa"
+      },
+      {
+        "italian": "Non si tratta di un ritardo marginale, bensì di una violazione sostanziale della clausola.",
+        "english": "Ne radi se o marginalnom kašnjenju, nego o bitnom kršenju odredbe.",
+        "highlight": "bensì"
+      },
+      {
+        "italian": "Ciononostante, riteniamo di poter venirne a capo prima della chiusura del trimestre.",
+        "english": "Unatoč tomu, smatramo da bismo mogli izaći na kraj s tim prije kraja tromjesečja.",
+        "highlight": "Ciononostante"
+      },
+      {
+        "italian": "Laddove persistano irregolarità, verrà disposta la sospensione cautelativa.",
+        "english": "Ondje gdje nepravilnosti potraju, naložit će se preventivna suspenzija.",
+        "highlight": "Laddove"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "stipulare un contratto",
+      "italian": "stipulare un contratto",
+      "english": "sklopiti ugovor",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Standardan pravni i poslovni izraz; viši registar od općeg fare un contratto.",
+      "exampleItalian": "Le società hanno stipulato un contratto di consulenza triennale.",
+      "exampleEnglish": "Društva su sklopila trogodišnji ugovor o savjetovanju."
+    },
+    {
+      "lemma": "ottemperare",
+      "italian": "ottemperare a",
+      "english": "poštovati, ispuniti (obvezu, nalog, propis)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izrazito formalan, administrativni glagol; obavezno se veže s prijedlogom a.",
+      "exampleItalian": "L'ente deve ottemperare alle disposizioni dell'autorità garante.",
+      "exampleEnglish": "Ustanova mora ispuniti odredbe nadzornog tijela."
+    },
+    {
+      "lemma": "entrare in vigore",
+      "italian": "entrare in vigore",
+      "english": "stupiti na snagu",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Ustaljena formula za zakone, pravilnike i ugovorne izmjene.",
+      "exampleItalian": "Il nuovo regolamento entrerà in vigore a decorrere dal primo ottobre.",
+      "exampleEnglish": "Novi pravilnik stupit će na snagu počevši od prvoga listopada."
+    },
+    {
+      "lemma": "diramare un comunicato",
+      "italian": "diramare un comunicato",
+      "english": "izdati / odaslati službeno priopćenje",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Često u novinarstvu i odnosima s javnošću.",
+      "exampleItalian": "Il ministero ha diramato un comunicato congiunto al termine dell'incontro.",
+      "exampleEnglish": "Ministarstvo je po završetku sastanka izdalo zajedničko priopćenje."
+    },
+    {
+      "lemma": "clausola",
+      "italian": "la clausola",
+      "english": "ugovorna odredba, klauzula",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Česte kolokacije: clausola di riservatezza, clausola risolutiva, derogare a una clausola.",
+      "exampleItalian": "La clausola di riservatezza resta valida anche dopo la cessazione del rapporto.",
+      "exampleEnglish": "Klauzula o povjerljivosti ostaje na snazi i nakon prestanka ugovornog odnosa."
+    },
+    {
+      "lemma": "inadempienza",
+      "italian": "l'inadempienza",
+      "english": "neispunjenje obveze, povreda ugovora",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Nominalizirani pravno-poslovni pojam vezan uz glagol adempiere.",
+      "exampleItalian": "In caso di grave inadempienza, il committente può recedere dal contratto.",
+      "exampleEnglish": "U slučaju teškog neispunjenja obveze, naručitelj može raskinuti ugovor."
+    },
+    {
+      "lemma": "recedere",
+      "italian": "recedere da",
+      "english": "odstupiti od, raskinuti (ugovor)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravni termin; obavezno s prijedlogom da (recedere dal contratto).",
+      "exampleItalian": "La società ha diritto di recedere con un preavviso di trenta giorni.",
+      "exampleEnglish": "Društvo ima pravo odstupiti od ugovora uz otkazni rok od trideset dana."
+    },
+    {
+      "lemma": "preavviso",
+      "italian": "il preavviso",
+      "english": "prethodna najava, otkazni rok",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u sintagmi senza preavviso ili con congruo preavviso.",
+      "exampleItalian": "Qualsiasi modifica va comunicata per iscritto con congruo preavviso.",
+      "exampleEnglish": "Svaka izmjena mora se priopćiti pismenim putem uz primjerenu prethodnu najavu."
+    },
+    {
+      "lemma": "avanzare una riserva",
+      "italian": "avanzare una riserva",
+      "english": "izraziti ogradu / rezervu",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Diplomatski i poslovni način da se izrazi sumnja bez otvorenog sukoba.",
+      "exampleItalian": "L'ufficio legale ha avanzato una riserva sull'articolo sette.",
+      "exampleEnglish": "Pravna služba izrazila je rezervu u vezi sa sedmim člankom."
+    },
+    {
+      "lemma": "smentire",
+      "italian": "smentire",
+      "english": "demantirati, službeno opovrgnuti",
+      "partOfSpeech": "glagol",
+      "usageNote": "U novinskom i institucionalnom stilu precizniji od općeg negare.",
+      "exampleItalian": "L'azienda ha smentito categoricamente le notizie su presunti tagli.",
+      "exampleEnglish": "Tvrtka je kategorički opovrgnula vijesti o navodnim rezovima."
+    },
+    {
+      "lemma": "indiscrezione",
+      "italian": "l'indiscrezione",
+      "english": "neslužbena informacija, curenje informacija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u množini (le indiscrezioni) u tisku i politici.",
+      "exampleItalian": "Secondo alcune indiscrezioni, l'accordo verrà siglato venerdì.",
+      "exampleEnglish": "Prema neslužbenim informacijama, sporazum će biti potpisan u petak."
+    },
+    {
+      "lemma": "vertenza",
+      "italian": "la vertenza",
+      "english": "spor, pravni ili radni prijepor",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za složenije institucionalne ili sindikalne sporove.",
+      "exampleItalian": "La vertenza sindacale si è conclusa con un'intesa condivisa.",
+      "exampleEnglish": "Sindikalni spor završio je zajednički prihvaćenim sporazumom."
+    },
+    {
+      "lemma": "intesa",
+      "italian": "l'intesa",
+      "english": "dogovor, sporazum, usuglašenost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Viši registar od accordo u izrazima poput raggiungere un'intesa ili d'intesa con.",
+      "exampleItalian": "Le delegazioni lavorano per raggiungere un'intesa entro sera.",
+      "exampleEnglish": "Izaslanstva rade na tome da postignu dogovor do večeri."
+    },
+    {
+      "lemma": "deroga",
+      "italian": "la deroga",
+      "english": "odstupanje od pravila, izuzeće",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Česta u pravnom izrazu in deroga a (iznimno od).",
+      "exampleItalian": "In deroga al regolamento generale, la scadenza viene prorogata.",
+      "exampleEnglish": "Iznimno od općeg pravilnika, rok se produljuje."
+    },
+    {
+      "lemma": "prorogare",
+      "italian": "prorogare",
+      "english": "produljiti (rok, valjanost, mandat)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Službeni sinonim za rimandare la scadenza; imenica je la proroga.",
+      "exampleItalian": "Il consiglio ha deliberato di prorogare il termine di presentazione.",
+      "exampleEnglish": "Vijeće je odlučilo produljiti rok za predaju."
+    },
+    {
+      "lemma": "delibera",
+      "italian": "la delibera",
+      "english": "službena odluka, zaključak (odbora, vijeća)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Standardni institucionalni termin uz glagol adottare ili approvare.",
+      "exampleItalian": "La delibera del consiglio di amministrazione è immediatamente esecutiva.",
+      "exampleEnglish": "Odluka upravnog odbora odmah je izvršna."
+    },
+    {
+      "lemma": "ciononostante",
+      "italian": "ciononostante",
+      "english": "unatoč tomu, bez obzira na to",
+      "partOfSpeech": "prilog / konektor",
+      "usageNote": "Visoki pisani registar; može se pisati i odvojeno ciò nonostante.",
+      "exampleItalian": "Il margine di errore è minimo; ciononostante, serve un secondo controllo.",
+      "exampleEnglish": "Margina pogreške je minimalna; unatoč tomu, potrebna je druga provjera."
+    },
+    {
+      "lemma": "bensì",
+      "italian": "bensì",
+      "english": "nego, već (nakon negacije)",
+      "partOfSpeech": "veznik",
+      "usageNote": "Ispravlja prethodnu zanijekanost; elegantniji od općeg ma u pisanom stilu.",
+      "exampleItalian": "Non chiediamo un rinvio, bensì una definizione chiara dei ruoli.",
+      "exampleEnglish": "Ne tražimo odgodu, nego jasno definiranje uloga."
+    },
+    {
+      "lemma": "laddove",
+      "italian": "laddove",
+      "english": "tamo gdje, u slučajevima kada, dok s druge strane",
+      "partOfSpeech": "veznik",
+      "usageNote": "Čest u pravnim, ugovornim i uredničkim tekstovima.",
+      "exampleItalian": "Laddove emergano criticità, occorre informare subito la direzione.",
+      "exampleEnglish": "Ondje gdje se pojave kritične točke, potrebno je odmah obavijestiti upravu."
+    },
+    {
+      "lemma": "tutt'al più",
+      "italian": "tutt'al più",
+      "english": "u najboljem/najgorem slučaju, najviše",
+      "partOfSpeech": "priložna oznaka",
+      "usageNote": "Ograničava tvrdnju ili očekivanje na krajnju mjeru.",
+      "exampleItalian": "Tutt'al più possiamo concedere una proroga tecnica di quarantotto ore.",
+      "exampleEnglish": "Najviše što možemo dopustiti jest tehničko produljenje od četrdeset osam sati."
+    },
+    {
+      "lemma": "venirne a capo",
+      "italian": "venirne a capo",
+      "english": "izaći na kraj s čime, riješiti zapetljan problem",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Prirodan u usmenim pregovorima; u službenom dopisu biramo risolvere definitivamente.",
+      "exampleItalian": "Dopo tre ore di confronto tecnico, siamo riusciti a venirne a capo.",
+      "exampleEnglish": "Nakon tri sata tehničke rasprave uspjeli smo riješiti problem."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "snaći se, izvući se bez većih posljedica",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Kolokvijalno-neutralan izraz za govor, neprikladan za sam tekst ugovora.",
+      "exampleItalian": "Senza un parere legale scritto, difficilmente ce la caveremo in sede di audit.",
+      "exampleEnglish": "Bez pisanog pravnog mišljenja teško ćemo se izvući tijekom revizije."
+    },
+    {
+      "lemma": "prendersela",
+      "italian": "prendersela",
+      "english": "naljutiti se, uzeti k srcu",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Često s prijedlogom con (s osobom) ili per (zbog čega) u neformalnijem govoru.",
+      "exampleItalian": "Non se la prenda per la formulazione rigorosa: è la prassi dell'ufficio.",
+      "exampleEnglish": "Nemojte zamjeriti na strogoj formulaciji: takva je praksa ureda."
+    },
+    {
+      "lemma": "pretendere",
+      "italian": "pretendere",
+      "english": "izričito zahtijevati, polagati pravo na",
+      "partOfSpeech": "glagol",
+      "usageNote": "Lažni prijatelj: ne znači 'pretvarati se' (fingere) niti 'pretendirati' u blagom smislu.",
+      "exampleItalian": "Il committente pretende la piena tracciabilità di ogni operazione.",
+      "exampleEnglish": "Naručitelj izričito zahtijeva potpunu sljedivost svake operacije."
+    }
+  ],
+  "dialogue": {
+    "setting": "Sastanak pravne i financijske službe jedne talijanske tvrtke prije slanja dopisa dobavljaču i objave službenog priopćenja za javnost.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Direttrice Conti",
+        "italian": "Dottor Ferri, siamo riusciti a venirne a capo con la bozza del contratto di fornitura?",
+        "english": "Doktore Ferri, jesmo li uspjeli riješiti nacrt ugovora o opskrbi?",
+        "note": "U usmenom razgovoru nadređena koristi pronominalni glagol venirne a capo umjesto suhog risolvere.",
+        "keyTokens": [
+          {
+            "surface": "venirne a capo",
+            "lemma": "venirne a capo",
+            "partOfSpeech": "pronominalni glagol",
+            "contextualMeaning": "izaći na kraj s čime, riješiti zapetljan problem",
+            "grammarNote": "Prirodan u usmenim pregovorima; u službenom dopisu biramo risolvere definitivamente."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferri",
+        "italian": "Quasi, direttrice. Tuttavia, l'ufficio legale ha avanzato una riserva sulla clausola di riservatezza e sui termini di recesso.",
+        "english": "Gotovo jesmo, direktorice. Međutim, pravna služba izrazila je rezervu u vezi s klauzulom o povjerljivosti i uvjetima raskida.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "clausola",
+            "lemma": "clausola",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "ugovorna odredba, klauzula",
+            "grammarNote": "Česte kolokacije: clausola di riservatezza, clausola risolutiva, derogare a una clausola."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttrice Conti",
+        "italian": "Non si tratta di un dettaglio formale, bensì di un punto centrale per la nostra tutela. Qual è la loro obiezione esatta?",
+        "english": "Ne radi se o formalnom detalju, nego o središnjoj točki za našu zaštitu. Koji je točno njihov prigovor?",
+        "note": "Bensì precizno zamjenjuje opći veznik ma nakon zanijekane rečenice.",
+        "keyTokens": [
+          {
+            "surface": "bensì",
+            "lemma": "bensì",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "nego, već (nakon negacije)",
+            "grammarNote": "Ispravlja prethodnu zanijekanost; elegantniji od općeg ma u pisanom stilu."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferri",
+        "italian": "Sostengono che, in caso di inadempienza parziale, il fornitore debba poter beneficiare di una proroga automatica senza preavviso.",
+        "english": "Tvrde da bi, u slučaju djelomičnog neispunjenja obveze, dobavljač trebao imati pravo na automatsko produljenje bez prethodne najave.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "inadempienza",
+            "lemma": "inadempienza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "neispunjenje obveze, povreda ugovora",
+            "grammarNote": "Nominalizirani pravno-poslovni pojam vezan uz glagol adempiere."
+          },
+          {
+            "surface": "preavviso",
+            "lemma": "preavviso",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "prethodna najava, otkazni rok",
+            "grammarNote": "Često u sintagmi senza preavviso ili con congruo preavviso."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttrice Conti",
+        "italian": "È inaccettabile. Non possiamo permettere una deroga così ampia. Pretendiamo che ogni parte ottemperi agli obblighi nei tempi concordati.",
+        "english": "To je neprihvatljivo. Ne možemo dopustiti tako široko odstupanje. Zahtijevamo da svaka strana ispuni obveze u dogovorenim rokovima.",
+        "note": "Pretendere ovdje znači 'izričito zahtijevati', a ottemperare traži prijedlog a.",
+        "keyTokens": [
+          {
+            "surface": "deroga",
+            "lemma": "deroga",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "odstupanje od pravila, izuzeće",
+            "grammarNote": "Česta u pravnom izrazu in deroga a (iznimno od)."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Moretti",
+        "italian": "Ciononostante, dobbiamo evitare che la trattativa si trasformi in una vertenza aperta prima ancora di stipulare il contratto.",
+        "english": "Unatoč tomu, moramo spriječiti da se pregovori pretvore u otvoren spor prije nego što uopće sklopimo ugovor.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "Ciononostante",
+            "lemma": "ciononostante",
+            "partOfSpeech": "prilog / konektor",
+            "contextualMeaning": "unatoč tomu, bez obzira na to",
+            "grammarNote": "Visoki pisani registar; može se pisati i odvojeno ciò nonostante."
+          },
+          {
+            "surface": "vertenza",
+            "lemma": "vertenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "spor, pravni ili radni prijepor",
+            "grammarNote": "Koristi se za složenije institucionalne ili sindikalne sporove."
+          },
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttrice Conti",
+        "italian": "Sono d'accordo. Tutt'al più possiamo concedere un margine tecnico di cinque giorni lavorativi, ma solo d'intesa con la direzione.",
+        "english": "Slažem se. Najviše što možemo dopustiti jest tehnički rok od pet radnih dana, ali samo u dogovoru s upravom.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "Tutt'al più",
+            "lemma": "tutt'al più",
+            "partOfSpeech": "priložna oznaka",
+            "contextualMeaning": "u najboljem/najgorem slučaju, najviše",
+            "grammarNote": "Ograničava tvrdnju ili očekivanje na krajnju mjeru."
+          },
+          {
+            "surface": "intesa",
+            "lemma": "intesa",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "dogovor, sporazum, usuglašenost",
+            "grammarNote": "Viši registar od accordo u izrazima poput raggiungere un'intesa ili d'intesa con."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferri",
+        "italian": "Perfetto. Laddove persista il ritardo oltre tale soglia, potremo recedere dal contratto senza ulteriori penali a nostro carico.",
+        "english": "Izvrsno. Ako kašnjenje potraje i nakon tog praga, moći ćemo raskinuti ugovor bez dodatnih penala na naš teret.",
+        "note": "Laddove je tipičan pravno-ugovorni konektor koji uvodi uvjetno-prostornu okolnost.",
+        "keyTokens": [
+          {
+            "surface": "Laddove",
+            "lemma": "laddove",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "tamo gdje, u slučajevima kada, dok s druge strane",
+            "grammarNote": "Čest u pravnim, ugovornim i uredničkim tekstovima."
+          },
+          {
+            "surface": "recedere",
+            "lemma": "recedere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "odstupiti od, raskinuti (ugovor)",
+            "grammarNote": "Pravni termin; obavezno s prijedlogom da (recedere dal contratto)."
+          }
+        ]
+      },
+      {
+        "speaker": "Dott.ssa Moretti",
+        "italian": "Un'ultima questione: stamattina sono circolate alcune indiscrezioni sulla delibera di ristrutturazione. Non se la prenda se insisto, ma va chiarita subito.",
+        "english": "Posljednje pitanje: jutros su kružile neslužbene informacije o odluci o restrukturiranju. Nemojte zamjeriti što inzistiram, ali to treba odmah razjasniti.",
+        "note": "Non se la prenda ublažava inzistiranje koristeći pronominalni oblik u persiranju.",
+        "keyTokens": [
+          {
+            "surface": "delibera",
+            "lemma": "delibera",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "službena odluka, zaključak (odbora, vijeća)",
+            "grammarNote": "Standardni institucionalni termin uz glagol adottare ili approvare."
+          },
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava trenutnu radnju."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttrice Conti",
+        "italian": "Anzi, fa bene a segnalarlo. Prepariamo una nota per diramare un comunicato ufficiale e smentire ogni ricostruzione priva di fondamento.",
+        "english": "Dapače, dobro činite što na to upozoravate. Pripremimo dopis kako bismo izdali službeno priopćenje i opovrgnuli svaku neutemeljenu interpretaciju.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "diramare un comunicato",
+            "lemma": "diramare un comunicato",
+            "partOfSpeech": "glagolska kolokacija",
+            "contextualMeaning": "izdati / odaslati službeno priopćenje",
+            "grammarNote": "Često u novinarstvu i odnosima s javnošću."
+          },
+          {
+            "surface": "smentire",
+            "lemma": "smentire",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "demantirati, službeno opovrgnuti",
+            "grammarNote": "U novinskom i institucionalnom stilu precizniji od općeg negare."
+          }
+        ]
+      },
+      {
+        "speaker": "Avv. Ferri",
+        "italian": "Inserirò anche che la nuova procedura entrerà in vigore solo dopo l'approvazione definitiva del consiglio. Così ce la caveremo senza attriti con le rappresentanze.",
+        "english": "Ubacit ću i da će novi postupak stupiti na snagu tek nakon konačnog odobrenja vijeća. Tako ćemo se izvući bez trvenja s predstavništvima.",
+        "note": "Prijelaz između visoke pravne formulacije (entrerà in vigore) i govornog komentara (ce la caveremo).",
+        "keyTokens": [
+          {
+            "surface": "anche",
+            "lemma": "anche",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "također, i",
+            "grammarNote": "Stoji ispred riječi koju ističe."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttrice Conti",
+        "italian": "Ottimo lavoro. Mi trasmetta il testo definitivo entro le diciotto, così potremo procedere con la firma in totale serenità.",
+        "english": "Odličan posao. Proslijedite mi konačan tekst do osamnaest sati kako bismo mogli pristupiti potpisivanju u potpunom miru.",
+        "note": "",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "C1.04.L2.cloze.1",
+      "sentenceWithBlank": "Prima di ___ il contratto di appalto, è opportuno sottoporre la bozza al controllo della direzione legale.",
+      "answer": "stipulare",
+      "distractors": [
+        "diramare",
+        "prorogare",
+        "smentire"
+      ],
+      "englishTranslation": "Prije sklapanja ugovora o izvođenju radova, uputno je dostaviti nacrt na provjeru pravnoj službi.",
+      "grammarTag": "formal_business_style",
+      "explanationEnglish": "Uz imenicu contratto u službenom stilu veže se glagol stipulare.",
+      "whyExplanation": "Za razliku od hrvatskog 'napraviti ugovor' ili neformalnog talijanskog fare, izvorni govornik u pravnom kontekstu bira kolokaciju stipulare un contratto."
+    },
+    {
+      "id": "C1.04.L2.cloze.2",
+      "sentenceWithBlank": "La società è tenuta a ___ alle prescrizioni contenute nella circolare ministeriale entro il trenta giugno.",
+      "answer": "ottemperare",
+      "distractors": [
+        "recedere",
+        "avanzare",
+        "pretendere"
+      ],
+      "englishTranslation": "Društvo je dužno ispuniti odredbe sadržane u ministarskoj okružnici do tridesetoga lipnja.",
+      "grammarTag": "institutional_italian",
+      "explanationEnglish": "Glagol ottemperare obavezno traži prijedlog a i znači 'ispuniti/poštovati propis'.",
+      "whyExplanation": "Recedere traži prijedlog da, dok ottemperare točno odgovara administrativnom registru kad se radi o obvezi prema propisu ili nalogu."
+    },
+    {
+      "id": "C1.04.L2.cloze.3",
+      "sentenceWithBlank": "Non si tratta di un semplice malinteso, ___ di una violazione esplicita dell'accordo quadro.",
+      "answer": "bensì",
+      "distractors": [
+        "laddove",
+        "ciononostante",
+        "tutt'al più"
+      ],
+      "englishTranslation": "Ne radi se o običnom nesporazumu, nego o izričitom kršenju okvirnog sporazuma.",
+      "grammarTag": "formal_business_style",
+      "explanationEnglish": "Nakon zanijekane tvrdnje (Non si tratta di...) za ispravak se rabi bensì.",
+      "whyExplanation": "Talijanski C1 tekst izbjegava ponavljanje veznika ma i koristi bensì kako bi jasno suprotstavio točnu definiciju prethodno odbačenoj."
+    },
+    {
+      "id": "C1.04.L2.cloze.4",
+      "sentenceWithBlank": "In seguito alle voci apparse sui giornali, l'azienda ha deciso di ___ un comunicato stampa.",
+      "answer": "diramare",
+      "distractors": [
+        "derogare",
+        "prendersela",
+        "recedere"
+      ],
+      "englishTranslation": "Slijedom glasina koje su se pojavile u novinama, tvrtka je odlučila izdati priopćenje za javnost.",
+      "grammarTag": "institutional_italian",
+      "explanationEnglish": "Ustaljena novinarsko-institucionalna kolokacija glasi diramare un comunicato.",
+      "whyExplanation": "Dok se u razgovoru može reći mandare un messaggio, za službeno obraćanje medijima i institucijama bira se precizan glagol diramare."
+    },
+    {
+      "id": "C1.04.L2.cloze.5",
+      "sentenceWithBlank": "___ emergano irregolarità documentali, la procedura di selezione verrà immediatamente sospesa.",
+      "answer": "Laddove",
+      "distractors": [
+        "Bensì",
+        "Tutt'al più",
+        "Preavviso"
+      ],
+      "englishTranslation": "Ondje gdje se pojave nepravilnosti u dokumentaciji, postupak odabira bit će odmah obustavljen.",
+      "grammarTag": "nominalization",
+      "explanationEnglish": "Veznik laddove uvodi uvjetnu rečenicu u visokom pravnom stilu i traži konjunktiv (emergano).",
+      "whyExplanation": "Umjesto jednostavnog se s indikativom, službeni propisi i ugovori preferiraju laddove + congiuntivo kako bi naglasili hipotetsku okolnost."
+    },
+    {
+      "id": "C1.04.L2.cloze.6",
+      "sentenceWithBlank": "La nuova normativa sulla trasparenza amministrativa è ___ la scorsa settimana.",
+      "answer": "entrata in vigore",
+      "distractors": [
+        "venuta a capo",
+        "avanzata una riserva",
+        "prorogata da"
+      ],
+      "englishTranslation": "Novi propis o administrativnoj transparentnosti stupio je na snagu prošloga tjedna.",
+      "grammarTag": "institutional_italian",
+      "explanationEnglish": "Fiksna kolokacija za početak primjene zakona ili pravilnika jest entrare in vigore.",
+      "whyExplanation": "Pomoćni glagol essere slaže particip entrata sa ženskim rodom imenice normativa, izbjegavajući doslovni kalk iz hrvatskog."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "C1.04.L2.verb.1",
+      "infinitive": "ottemperare",
+      "tense": "congiuntivo presente",
+      "person": "3a singolare (il fornitore)",
+      "contextSentenceWithBlank": "La direzione pretende che il fornitore ___ integralmente alle clausole di sicurezza.",
+      "conjugatedAnswer": "ottemperi",
+      "distractors": [
+        "ottempera",
+        "ottemperava",
+        "ottempererà"
+      ],
+      "englishTranslation": "Uprava izričito zahtijeva da dobavljač u cijelosti poštuje sigurnosne klauzule.",
+      "explanationEnglish": "Glagol pretendere u glavnoj rečenici traži konjunktiv u zavisnoj rečenici (ottemperi).",
+      "whyExplanation": "U talijanskom se iza glagola volje i zahtjeva (pretendere che) ne koristi indikativ kao u hrvatskom 'zahtijeva da poštuje', nego obavezno congiuntivo."
+    },
+    {
+      "id": "C1.04.L2.verb.2",
+      "infinitive": "recedere",
+      "tense": "futuro semplice",
+      "person": "1a plurale (noi)",
+      "contextSentenceWithBlank": "In assenza di garanzie scritte, ___ dal contratto secondo i termini di legge.",
+      "conjugatedAnswer": "recederemo",
+      "distractors": [
+        "recediamo",
+        "recedevamo",
+        "recedessimo"
+      ],
+      "englishTranslation": "U nedostatku pisanih jamstava, raskinut ćemo ugovor u skladu sa zakonskim rokovima.",
+      "explanationEnglish": "Pravilni futur glagola druge konjugacije recedere u 1. licu množine glasi recederemo.",
+      "whyExplanation": "Futuro semplice izražava čvrstu poslovnu namjeru i pravnu posljedicu uvjeta navedenog imenskom skupinom In assenza di..."
+    },
+    {
+      "id": "C1.04.L2.verb.3",
+      "infinitive": "smentire",
+      "tense": "passato prossimo",
+      "person": "3a singolare (il portavoce)",
+      "contextSentenceWithBlank": "Questa mattina il portavoce ___ categoricamente le indiscrezioni diffuse dalla stampa.",
+      "conjugatedAnswer": "ha smentito",
+      "distractors": [
+        "smentiva",
+        "è smentito",
+        "aveva smentito"
+      ],
+      "englishTranslation": "Jutros je glasnogovornik kategorički opovrgnuo neslužbene informacije koje je proširio tisak.",
+      "explanationEnglish": "Prijelazni glagol smentire tvori složeno vrijeme s pomoćnim glagolom avere (ha smentito).",
+      "whyExplanation": "Vremenska oznaka questa mattina i jednokratan službeni čin traže passato prossimo, a ne imperfekt."
+    },
+    {
+      "id": "C1.04.L2.verb.4",
+      "infinitive": "prorogare",
+      "tense": "passato prossimo",
+      "person": "3a singolare (il consiglio)",
+      "contextSentenceWithBlank": "A causa dei ritardi tecnici, il consiglio ___ il termine per la consegna delle offerte.",
+      "conjugatedAnswer": "ha prorogato",
+      "distractors": [
+        "è prorogato",
+        "prorogava",
+        "proroghi"
+      ],
+      "englishTranslation": "Zbog tehničkih kašnjenja, vijeće je produljilo rok za predaju ponuda.",
+      "explanationEnglish": "Glagol prorogare je prijelazni glagol i zahtijeva pomoćni glagol avere.",
+      "whyExplanation": "Zbog uzročne imenske skupine (a causa dei ritardi) i dovršene odluke tijela bira se passato prossimo umjesto prezentskog konjunktiva."
+    },
+    {
+      "id": "C1.04.L2.verb.5",
+      "infinitive": "venirne a capo",
+      "tense": "presente indicativo",
+      "person": "1a plurale (noi)",
+      "contextSentenceWithBlank": "Il fascicolo è troppo complesso: temo che senza il parere di un perito non ___.",
+      "conjugatedAnswer": "ne veniamo a capo",
+      "distractors": [
+        "vi veniamo a capo",
+        "lo veniamo a capo",
+        "veniamo a capo"
+      ],
+      "englishTranslation": "Spis je previše složen: bojim se da bez mišljenja vještaka nećemo uspjeti riješiti stvar.",
+      "explanationEnglish": "Pronominalni glagol venirne a capo obavezno zadržava česticu ne ispred glagola veniamo.",
+      "whyExplanation": "Čestica ne zamjenjuje prethodno spomenuti problem (il fascicolo); bez nje izraz gubi svoju autentičnu talijansku strukturu."
+    },
+    {
+      "id": "C1.04.L2.verb.6",
+      "infinitive": "cavarsela",
+      "tense": "futuro semplice",
+      "person": "1a plurale (noi)",
+      "contextSentenceWithBlank": "Con una documentazione così accurata, ___ agevolmente anche in sede di controllo.",
+      "conjugatedAnswer": "ce la caveremo",
+      "distractors": [
+        "se la caveremo",
+        "ci caveremo",
+        "lo caveremo"
+      ],
+      "englishTranslation": "S ovako preciznom dokumentacijom, lako ćemo se snaći i tijekom nadzora.",
+      "explanationEnglish": "Za prvo lice množine pronominalna skupina ci + la prelazi u ce la ispred glagola caveremo.",
+      "whyExplanation": "U talijanskom se ci mijenja u ce kad stoji ispred zamjenica lo, la, li, le ili ne; to je nužno za prirodan izgovor i točnost oblika."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "C1.04.L2.ar.1",
+      "englishCue": "Tvrtka mora ispuniti obveze predviđene sedmom klauzulom.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "La società deve ottemperare agli obblighi previsti dalla settima clausola.",
+      "acceptableVariants": [
+        "L'azienda deve ottemperare agli obblighi previsti dalla clausola sette.",
+        "La società deve adempiere agli obblighi previsti dalla settima clausola."
+      ],
+      "keyGrammarPoint": "Kolokacija ottemperare a + padežna prilagodba prijedloga (agli)."
+    },
+    {
+      "id": "C1.04.L2.ar.2",
+      "englishCue": "Ne tražimo odgodu, nego jasno produljenje roka.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Non chiediamo un rinvio, bensì una chiara proroga del termine.",
+      "acceptableVariants": [
+        "Non chiediamo un rinvio, bensì una proroga chiara della scadenza."
+      ],
+      "keyGrammarPoint": "Kontrastni veznik bensì nakon negacije i službena imenica proroga."
+    },
+    {
+      "id": "C1.04.L2.ar.3",
+      "englishCue": "Unatoč tomu, pravna služba izrazila je rezervu o nacrtu.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Ciononostante, l'ufficio legale ha avanzato una riserva sulla bozza.",
+      "acceptableVariants": [
+        "Ciò nonostante, l'ufficio legale ha avanzato una riserva sulla bozza."
+      ],
+      "keyGrammarPoint": "Konektor ciononostante i poslovna kolokacija avanzare una riserva."
+    },
+    {
+      "id": "C1.04.L2.ar.4",
+      "englishCue": "Novi pravilnik stupit će na snagu nakon službene objave.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Il nuovo regolamento entrerà in vigore dopo la pubblicazione ufficiale.",
+      "acceptableVariants": [
+        "La nuova normativa entrerà in vigore a seguito della pubblicazione ufficiale."
+      ],
+      "keyGrammarPoint": "Institucionalna formula entrare in vigore u budućem vremenu."
+    },
+    {
+      "id": "C1.04.L2.ar.5",
+      "englishCue": "Glasnogovornik je izdao priopćenje kako bi opovrgnuo glasine.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Il portavoce ha diramato un comunicato per smentire le indiscrezioni.",
+      "acceptableVariants": [
+        "Il portavoce ha diramato un comunicato stampa per smentire le voci."
+      ],
+      "keyGrammarPoint": "Kolokacijski par diramare un comunicato + smentire."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "stipulare un contratto",
+      "croatian": "sklopiti ugovor"
+    },
+    {
+      "italian": "ottemperare a",
+      "croatian": "poštovati, ispuniti (obvezu, nalog, propis)"
+    },
+    {
+      "italian": "entrare in vigore",
+      "croatian": "stupiti na snagu"
+    },
+    {
+      "italian": "diramare un comunicato",
+      "croatian": "izdati / odaslati službeno priopćenje"
+    },
+    {
+      "italian": "la clausola",
+      "croatian": "ugovorna odredba, klauzula"
+    },
+    {
+      "italian": "l'inadempienza",
+      "croatian": "neispunjenje obveze, povreda ugovora"
+    },
+    {
+      "italian": "recedere da",
+      "croatian": "odstupiti od, raskinuti (ugovor)"
+    },
+    {
+      "italian": "il preavviso",
+      "croatian": "prethodna najava, otkazni rok"
+    },
+    {
+      "italian": "avanzare una riserva",
+      "croatian": "izraziti ogradu / rezervu"
+    },
+    {
+      "italian": "smentire",
+      "croatian": "demantirati, službeno opovrgnuti"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite na poslovnom sastanku da ne možete prihvatiti odstupanje bez prethodne najave.",
+      "targetItalian": "Non possiamo accettare alcuna deroga senza un congruo preavviso scritto.",
+      "acceptableVariants": [
+        "Non siamo in grado di accettare deroghe senza preavviso."
+      ],
+      "whyExplanation": "Dodatak alcuna i congruo preavviso scritto diže rečenicu na uvjerljivu C1 pregovaračku razinu."
+    },
+    {
+      "cueCroatian": "Ljubazno zamolite kolegu da ne uzme k srcu strogu formulaciju pravne službe.",
+      "targetItalian": "Non se la prenda per il tono rigoroso della nota: è la prassi dell'ufficio legale.",
+      "acceptableVariants": [
+        "Non prendersela per la formulazione: è la normale prassi."
+      ],
+      "whyExplanation": "Pronominalni glagol prendersela u persiranju ublažava napetost bez gubitka profesionalne distance."
+    },
+    {
+      "cueCroatian": "Objasnite da ste napokon uspjeli riješiti zapleteni problem s ugovorom.",
+      "targetItalian": "Dopo un lungo confronto, siamo finalmente riusciti a venirne a capo.",
+      "acceptableVariants": [
+        "Alla fine ne siamo venuti a capo."
+      ],
+      "whyExplanation": "Venirne a capo je najprirodniji talijanski izraz za uspješno razrješenje zastoja u usmenom izlaganju."
+    }
+  ]
+}

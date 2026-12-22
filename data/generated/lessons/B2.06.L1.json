@@ -1,0 +1,646 @@
+{
+  "meta": {
+    "lessonId": "B2.06.L1",
+    "moduleId": "B2.06",
+    "cefrLevel": "B2",
+    "orderIndex": 1,
+    "title": "Gramatika: Futuro anteriore i poslovne pretpostavke",
+    "objective": "Ovladati uporabom futura anteriorea za izražavanje radnji koje će biti završene prije neke druge buduće radnje te za epistemičke pretpostavke o prošlim događajima.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "futuro_anteriore",
+      "epistemic_future",
+      "business_hedging"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Izražavanje buduće prethodnosti i epistemičkih pretpostavki",
+    "conciseRule": "Futuro anteriore gradi se od futura jednostavnog pomoćnog glagola (avere ili essere) i glagolskog pridjeva radnog (particip prošli). Koristi se za radnju koja će se dogoditi prije druge buduće radnje, ili za izražavanje pretpostavke o nečemu što se moglo dogoditi u prošlosti.",
+    "quickHook": "U čemu je fora? Talijanski koristi futuro anteriore (npr. 'kad budemo završili') tamo gdje hrvatski često koristi svršeni prezent ili perfekt, a služi nam i kao diplomatski alat kad nismo sigurni u nečiju prošlu aktivnost.",
+    "patternFormula": "Futur jednostavan (avere/essere) + Particip prošli",
+    "patternTable": [
+      {
+        "cue": "ja (govoriti)",
+        "form": "avrò parlato",
+        "example": "Appena avrò parlato con il direttore, ti farò sapere."
+      },
+      {
+        "cue": "ti (otići)",
+        "form": "sarai partito/a",
+        "example": "Quando arriverai, lui sarà già partito."
+      },
+      {
+        "cue": "on / ona (potpisati)",
+        "form": "avrà firmato",
+        "example": "Entro domani avrà firmato il contratto."
+      },
+      {
+        "cue": "mi (završiti)",
+        "form": "avremo concluso",
+        "example": "Se tutto va bene, avremo concluso l'affare."
+      },
+      {
+        "cue": "vi (stići)",
+        "form": "sarete arrivati/e",
+        "example": "Alle dieci sarete già arrivati in ufficio."
+      },
+      {
+        "cue": "oni / one (odobriti)",
+        "form": "avranno approvato",
+        "example": "Immagino che avranno già approvato il budget."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje buduće prethodnosti",
+        "croatianLogic": "Hrvatski često koristi svršeni prezent nakon veznika 'kad' (npr. 'Kad riješimo problem...').",
+        "italianLogic": "Talijanski striktno traži futuro anteriore u zavisnoj rečenici za izražavanje prethodnosti (npr. 'Quando avremo risolto il problema...').",
+        "takeaway": "Nakon 'quando', 'dopo che', 'appena' u budućnosti uvijek ide futuro anteriore, a ne samo običan prezent."
+      },
+      {
+        "aspect": "Epistemička pretpostavka",
+        "croatianLogic": "Hrvatski koristi modalne glagole s perfektom (npr. 'Vjerojatno su zaboravili').",
+        "italianLogic": "Talijanski koristi futuro anteriore samostalno za nagađanje o prošlosti (npr. 'Avranno dimenticato').",
+        "takeaway": "Futuro anteriore funkcionira kao filtar uljudnosti i nagađanja u poslovnoj korespodenciji."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje futura semplice umjesto futura anteriorea u vremenskim rečenicama.",
+      "Pogrešan odabir pomoćnog glagola (avere umjesto essere za glagole kretanja)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Quando finiremo il progetto, festeggeremo.",
+        "right": "Quando avremo finito il progetto, festeggeremo.",
+        "explanation": "Prva radnja (završetak) mora biti u futuru anterioreu jer prethodi drugoj budućoj radnji."
+      },
+      {
+        "wrong": "A quest'ora avranno arrivati.",
+        "right": "A quest'ora saranno arrivati.",
+        "explanation": "Glagol arrivare traži pomoćni glagol essere u složenim vremenima, stoga i u futuru anterioreu."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Non appena avrò esaminato il bilancio, ti invierò le mie osservazioni.",
+        "english": "Čim proučim bilancu, poslat ću ti svoje primjedbe.",
+        "highlight": "avrò esaminato"
+      },
+      {
+        "italian": "Marco non risponde al telefono; sarà uscito per una riunione urgente.",
+        "english": "Marco se ne javlja na telefon; vjerojatno je izašao na hitan sastanak.",
+        "highlight": "sarà uscito"
+      },
+      {
+        "italian": "Entro la fine del trimestre, avremo raggiunto tutti gli obiettivi prefissati.",
+        "english": "Do kraja tromjesečja ostvarit ćemo sve zacrtane ciljeve.",
+        "highlight": "avremo raggiunto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il bilancio",
+      "italian": "il bilancio",
+      "english": "bilanca, financijsko izvješće",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi u kontekstu revizije i poslovnih rezultata.",
+      "exampleItalian": "Dobbiamo analizzare il bilancio prima dell'assemblea.",
+      "exampleEnglish": "Moramo analizirati bilancu prije skupštine."
+    },
+    {
+      "lemma": "il preventivo",
+      "italian": "il preventivo",
+      "english": "ponuda, troškovnik",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se pri slanju financijskih ponuda klijentima.",
+      "exampleItalian": "Vi invierò il preventivo dettagliato entro domani.",
+      "exampleEnglish": "Poslat ću vam detaljan troškovnik do sutra."
+    },
+    {
+      "lemma": "concludere",
+      "italian": "concludere",
+      "english": "zaključiti, sklopiti (posao)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan particip: concluso.",
+      "exampleItalian": "Speriamo di concludere l'accordo entro la settimana.",
+      "exampleEnglish": "Nadamo se da ćemo sklopiti dogovor unutar tjedna."
+    },
+    {
+      "lemma": "la scadenza",
+      "italian": "la scadenza",
+      "english": "rok, dospijeće",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključna riječ za upravljanje projektima i rokovima.",
+      "exampleItalian": "La scadenza per la consegna è fissata per venerdì.",
+      "exampleEnglish": "Rok za predaju određen je za petak."
+    },
+    {
+      "lemma": "prorogare",
+      "italian": "prorogare",
+      "english": "produžiti rok, odgoditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se u formalnom poslovnom jeziku.",
+      "exampleItalian": "Possiamo prorogare il termine di pagamento di una settimana?",
+      "exampleEnglish": "Možemo li produžiti rok plaćanja za tjedan dana?"
+    },
+    {
+      "lemma": "la trattativa",
+      "italian": "la trattativa",
+      "english": "pregovori",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u množini: le trattative.",
+      "exampleItalian": "Le trattative con i partner esteri sono molto complesse.",
+      "exampleEnglish": "Pregovori s inozemnim partnerima vrlo su složeni."
+    },
+    {
+      "lemma": "firmare",
+      "italian": "firmare",
+      "english": "potpisati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Redovan glagol prve konjugacije.",
+      "exampleItalian": "Il direttore firmerà il contratto non appena arriverà.",
+      "exampleEnglish": "Direktor će potpisati ugovor čim stigne."
+    },
+    {
+      "lemma": "la clausola",
+      "italian": "la clausola",
+      "english": "klauzula, odredba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se pri analizi ugovornih obveza.",
+      "exampleItalian": "Dobbiamo rivedere questa clausola del contratto.",
+      "exampleEnglish": "Moramo pregledati ovu ugovornu odredbu."
+    },
+    {
+      "lemma": "subentrare",
+      "italian": "subentrare",
+      "english": "preuzeti (dužnost), stupiti na mjesto",
+      "partOfSpeech": "glagol",
+      "usageNote": "Treba pomoćni glagol essere.",
+      "exampleItalian": "Un nuovo amministratore subentrerà dal primo gennaio.",
+      "exampleEnglish": "Novi će upravitelj preuzeti dužnost od prvog siječnja."
+    },
+    {
+      "lemma": "il fornitore",
+      "italian": "il fornitore",
+      "english": "dobavljač",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Važan pojam u nabavi i logistici.",
+      "exampleItalian": "Il nostro fornitore principale ha aumentato i prezzi.",
+      "exampleEnglish": "Naš glavni dobavljač povisio je cijene."
+    },
+    {
+      "lemma": "addebitare",
+      "italian": "addebitare",
+      "english": "teretiti račun, naplatiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se u bankarskom i računovodstvenom kontekstu.",
+      "exampleItalian": "Vi addebiteremo i costi di spedizione.",
+      "exampleEnglish": "Naplatit ćemo vam troškove dostave."
+    },
+    {
+      "lemma": "sollecitare",
+      "italian": "sollecitare",
+      "english": "urgirati, požuriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Korisno za podsjetnike o kašnjenju plaćanja.",
+      "exampleItalian": "È necessario sollecitare il pagamento della fattura.",
+      "exampleEnglish": "Nužno je urgirati naplatu računa."
+    },
+    {
+      "lemma": "il fatturato",
+      "italian": "il fatturato",
+      "english": "promet, prihod",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Pokazatelj poslovnog uspjeha tvrtke.",
+      "exampleItalian": "Quest'anno il fatturato è cresciuto del quindici per cento.",
+      "exampleEnglish": "Ove godine promet je porastao za petnaest posto."
+    },
+    {
+      "lemma": "deliberare",
+      "italian": "deliberare",
+      "english": "donijeti odluku, izglasati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Službeni izraz koji koriste uprave i odbori.",
+      "exampleItalian": "Il consiglio di amministrazione ha deliberato l'investimento.",
+      "exampleEnglish": "Upravni odbor izglasao je investiciju."
+    },
+    {
+      "lemma": "il vincolo",
+      "italian": "il vincolo",
+      "english": "obveza, ograničenje, spona",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često u kontekstu pravnih ili financijskih ograničenja.",
+      "exampleItalian": "Questo accordo non prevede particolari vincoli finanziari.",
+      "exampleEnglish": "Ovaj dogovor ne predviđa posebne financijske obveze."
+    },
+    {
+      "lemma": "ratificare",
+      "italian": "ratificatore / ratificare",
+      "english": "ratificirati, službeno potvrditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se kod formalnih sporazuma.",
+      "exampleItalian": "I soci dovranno ratificare la decisione assembleare.",
+      "exampleEnglish": "Partneri će morati ratificirati odluku skupštine."
+    },
+    {
+      "lemma": "stimare",
+      "italian": "stimare",
+      "english": "procijeniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u kontekstu izrade troškovnika.",
+      "exampleItalian": "Stimiamo di completare i lavori entro l'autunno.",
+      "exampleEnglish": "Procjenjujemo da ćemo završiti radove do jeseni."
+    },
+    {
+      "lemma": "l'esito",
+      "italian": "l'esito",
+      "english": "ishod, rezultat",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Čeka se ishod pregovora ili natječaja.",
+      "exampleItalian": "Siamo in attesa dell'esito della gara d'appalto.",
+      "exampleEnglish": "Čekamo ishod natječaja."
+    },
+    {
+      "lemma": "rinegoziare",
+      "italian": "rinegoziare",
+      "english": "ponovno pregovarati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Vrlo česta poslovna aktivnost kod izmjene uvjeta.",
+      "exampleItalian": "Dovremo rinegoziare i termini di consegna con il fornitore.",
+      "exampleEnglish": "Morat ćemo ponovno pregovarati o uvjetima isporuke s dobavljačem."
+    },
+    {
+      "lemma": "la deroga",
+      "italian": "la deroga",
+      "english": "iznimka od pravila",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se kada se traži odobrenje mimo standardne procedure.",
+      "exampleItalian": "Non possiamo concedere alcuna deroga a questa regola.",
+      "exampleEnglish": "Ne možemo odobriti nikakvu iznimku od ovog pravila."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu direktora, gđa. Moretti i g. Rossi razgovaraju o završnim pripremama za potpisivanje važnog ugovora s međunarodnim partnerima i provjeravaju status zadataka.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Direttrice Moretti",
+        "italian": "Buongiorno signor Rossi. A che punto siamo con la revisione del contratto?",
+        "english": "Dobar dan, gospodine Rossi. Dokle smo stigli s revizijom ugovora?",
+        "note": "Standardni formalni poslovni pozdrav.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Buongiorno direttrice. Credo che entro stasera avremo completato tutte le verifiche legali.",
+        "english": "Dobar dan, direktorice. Vjerujem da ćemo do večeras završiti sve pravne provjere.",
+        "note": "Uporaba futura anteriorea (avremo completato) za buduću prethodnost.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Direttrice Moretti",
+        "italian": "Ottimo. Non appena avrete ricevuto l'approvazione dal reparto finanziario, fatemi sapere.",
+        "english": "Odlično. Čim primite odobrenje od financijskog odjela, javite mi.",
+        "note": "Vremenska rečenica s futurumom anterioreom (avrete ricevuto).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Certamente. Penso che i colleghi abbiano già inviato i documenti; saranno arrivati alla loro attenzione proprio stamattina.",
+        "english": "Svakako. Mislim da su kolege već poslale dokumente; vjerojatno su stigli na njihovu adresu upravo jutros.",
+        "note": "Epistemička pretpostavka u prošlosti (saranno arrivati).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Direttrice Moretti",
+        "italian": "Speriamo bene. E per quanto riguarda il preventivo del nuovo fornitore?",
+        "english": "Nadajmo se najboljem. A što je s ponudom novog dobavljača?",
+        "note": "Prijelaz na novu temu sastanka.",
+        "keyTokens": [
+          {
+            "surface": "preventivo",
+            "lemma": "il preventivo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "ponuda, troškovnik",
+            "grammarNote": "Koristi se pri slanju financijskih ponuda klijentima."
+          },
+          {
+            "surface": "fornitore",
+            "lemma": "il fornitore",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "dobavljač",
+            "grammarNote": "Važan pojam u nabavi i logistici."
+          }
+        ]
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Il comitato direttivo lo avrà sicuramente esaminato durante la riunione di ieri.",
+        "english": "Upravni odbor ga je sigurno pregledao tijekom jučerašnjeg sastanka.",
+        "note": "Izražavanje pretpostavke o prošlom događaju (avrà esaminato).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Direttrice Moretti",
+        "italian": "Potrebbe darsi, ma vorrei avere la certezza prima di procedere con la firma definitiva.",
+        "english": "Možemo to tako reći, ali bih željela imati potvrdu prije nego što pristupimo konačnom potpisu.",
+        "note": "Ublažavanje tvrdnje pomoću 'potrebbe darsi'.",
+        "keyTokens": [
+          {
+            "surface": "vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "glagol (kondicional)",
+            "contextualMeaning": "želio/željela bih",
+            "grammarNote": "Pristojan oblik za narudžbu ili molbu."
+          }
+        ]
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Capisco perfettamente. Una volta che avrò ottenuto il riscontro ufficiale, le manderò un report dettagliato.",
+        "english": "Potpuno razumijem. Jednom kada dobijem službenu povratnu informaciju, poslat ću vam detaljan izvještaj.",
+        "note": "Još jedan primjer futura anteriorea (avrò ottenuto).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Direttrice Moretti",
+        "italian": "La ringrazio, signor Rossi. Domani mattina definiremo gli ultimi dettagli della trattativa.",
+        "english": "Zahvaljujem vam, gospodine Rossi. Sutra ujutro definirat ćemo posljednje detalje pregovora.",
+        "note": "Završetak poslovnog razgovora.",
+        "keyTokens": [
+          {
+            "surface": "trattativa",
+            "lemma": "la trattativa",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "pregovori",
+            "grammarNote": "Često u množini: le trattative."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cd1",
+      "sentenceWithBlank": "Non appena ___ l'analisi dei costi, convocherò la riunione.",
+      "answer": "avrò terminato",
+      "distractors": [
+        "avrò terminati",
+        "avrei terminato",
+        "ho terminato"
+      ],
+      "englishTranslation": "Čim završim analizu troškova, sazvat ću sastanak.",
+      "grammarTag": "futuro_anteriore",
+      "explanationEnglish": "Nakon veznika 'non appena' u budućnosti koristimo futuro anteriore.",
+      "whyExplanation": "Radnja završetka analize prethodi sazivanju sastanka u budućnosti."
+    },
+    {
+      "id": "cd2",
+      "sentenceWithBlank": "Quando i clienti ___ il contratto, potremo festeggiare.",
+      "answer": "avranno firmato",
+      "distractors": [
+        "firmeranno",
+        "avranno firmati",
+        "hanno firmato"
+      ],
+      "englishTranslation": "Kad klijenti potpišu ugovor, moći ćemo slaviti.",
+      "grammarTag": "futuro_anteriore",
+      "explanationEnglish": "Glavni glagol 'firmare' traži pomoćni glagol 'avere' u složenom obliku.",
+      "whyExplanation": "Potpisivanje mora prethoditi slavlju."
+    },
+    {
+      "id": "cd3",
+      "sentenceWithBlank": "A quest'ora il direttore ___ già in ufficio.",
+      "answer": "sarà arrivato",
+      "distractors": [
+        "avrà arrivato",
+        "è arrivato",
+        "sarà arrivati"
+      ],
+      "englishTranslation": "U ovo doba direktor je vjerojatno već stigao u ured.",
+      "grammarTag": "epistemic_future",
+      "explanationEnglish": "Glagol 'arrivare' uzima pomoćni glagol 'essere' i radi se o pretpostavci o prošlosti.",
+      "whyExplanation": "Izražavamo nagađanje o prošlom događaju s glagolom kretanja."
+    },
+    {
+      "id": "cd4",
+      "sentenceWithBlank": "Dopo che noi ___ il bilancio, presenteremo le nuove strategie.",
+      "answer": "avremo approvato",
+      "distractors": [
+        "approveremo",
+        "saremo approvati",
+        "avremo approvata"
+      ],
+      "englishTranslation": "Nakon što odobrimo bilancu, predstavit ćemo nove strategije.",
+      "grammarTag": "futuro_anteriore",
+      "explanationEnglish": "Izraz 'dopo che' zahtijeva futuro anteriore prije glavne rečenice u futuru.",
+      "whyExplanation": "Odobrenje bilance vremenski prethodi prezentaciji."
+    },
+    {
+      "id": "cd5",
+      "sentenceWithBlank": "Immagino che Maria ___ il messaggio perché non risponde.",
+      "answer": "avrà letto",
+      "distractors": [
+        "leggerà",
+        "sarà letto",
+        "ha letto"
+      ],
+      "englishTranslation": "Pretpostavljam da je Marija pročitala poruku jer ne odgovara.",
+      "grammarTag": "epistemic_future",
+      "explanationEnglish": "Epistemički futur izražava vjerojatnost o radnji koja se dogodila u prošlosti.",
+      "whyExplanation": "Nagađamo o prošlom činu čitanja."
+    },
+    {
+      "id": "cd6",
+      "sentenceWithBlank": "Se tutto andrà bene, entro dicembre ___ tutti i debiti.",
+      "answer": "avremo saldato",
+      "distractors": [
+        "saremo saldati",
+        "saldassimo",
+        "avremo saldata"
+      ],
+      "englishTranslation": "Ako sve bude u redu, do prosinca ćemo podmiriti sve dugove.",
+      "grammarTag": "futuro_anteriore",
+      "explanationEnglish": "Ograničenje 'entro dicembre' uz radnju u budućnosti traži futuro anteriore.",
+      "whyExplanation": "Dugovi će biti podmireni prije zadanog roka."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "vd1",
+      "infinitive": "concludere",
+      "tense": "futuro anteriore",
+      "person": "io",
+      "contextSentenceWithBlank": "Quando ___ la trattativa, vi invierò il verbale.",
+      "conjugatedAnswer": "avrò concluso",
+      "distractors": [
+        "avrò concluduto",
+        "sarò concluso",
+        "avrei concluso"
+      ],
+      "englishTranslation": "Kad zaključim pregovore, poslat ću vam zapisnik.",
+      "explanationEnglish": "Pravilna konjugacija glagola concludere u futuru anterioreu za prvo lice jednine.",
+      "whyExplanation": "Pomoćni glagol avere + nepravilan particip concluso."
+    },
+    {
+      "id": "vd2",
+      "infinitive": "partire",
+      "tense": "futuro anteriore",
+      "person": "lui / lei",
+      "contextSentenceWithBlank": "Non appena il direttore ___, analizzeremo la sua proposta.",
+      "conjugatedAnswer": "sarà partito",
+      "distractors": [
+        "avrà partito",
+        "sarà partita",
+        "è partito"
+      ],
+      "englishTranslation": "Čim direktor otputuje, analizirat ćemo njegov prijedlog.",
+      "explanationEnglish": "Glagol partire traži pomoćni glagol essere.",
+      "whyExplanation": "Glagol kretanja zahtijeva essere u složenim vremenima."
+    },
+    {
+      "id": "vd3",
+      "infinitive": "leggere",
+      "tense": "futuro anteriore",
+      "person": "noi",
+      "contextSentenceWithBlank": "Prima di firmare, ___ attentamente tutte le clausole.",
+      "conjugatedAnswer": "avremo letto",
+      "distractors": [
+        "saremo letti",
+        "avremo leggendo",
+        "leggeremo"
+      ],
+      "englishTranslation": "Prije potpisivanja pažljivo ćemo pročitati sve klauzule.",
+      "explanationEnglish": "Particip glagola leggere je letto, a pomoćni glagol je avere.",
+      "whyExplanation": "Radnja čitanja mora prethoditi potpisu."
+    },
+    {
+      "id": "vd4",
+      "infinitive": "ricevere",
+      "tense": "futuro anteriore",
+      "person": "voi",
+      "contextSentenceWithBlank": "Quando voi ___ l'acconto, potrete spedire la merce.",
+      "conjugatedAnswer": "avrete ricevuto",
+      "distractors": [
+        "sarete ricevuti",
+        "avrete ricevuti",
+        "riceverete"
+      ],
+      "englishTranslation": "Kad primite predujam, moći ćete poslati robu.",
+      "explanationEnglish": "Drugo lice množine glagola avere u futuru + particip passato.",
+      "whyExplanation": "Primanje predujma je preduvjet za slanje."
+    },
+    {
+      "id": "vd5",
+      "infinitive": "iscriversi",
+      "tense": "futuro anteriore",
+      "person": "loro",
+      "contextSentenceWithBlank": "Suppongo che loro ___ già al seminario aziendale.",
+      "conjugatedAnswer": "si saranno iscritti",
+      "distractors": [
+        "avranno iscritto",
+        "saranno iscritte",
+        "si avranno iscritto"
+      ],
+      "englishTranslation": "Pretpostavljam da su se već prijavili na poslovni seminar.",
+      "explanationEnglish": "Povratni glagol u futuru anterioreu uzima pomoćni glagol essere.",
+      "whyExplanation": "Povratni glagol zahtijeva povratnu zamjenicu i essere."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "ard1",
+      "englishCue": "Čim pošaljem ponudu, javit ću vam se.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non appena avrò inviato il preventivo, vi contatterò.",
+      "acceptableVariants": [
+        "Non appena avrò mandato il preventivo, vi farò sapere."
+      ],
+      "keyGrammarPoint": "Uporaba futura anteriorea nakon 'non appena'."
+    },
+    {
+      "id": "ard2",
+      "englishCue": "Vjerojatno su zaboravili na rok.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avranno dimenticato la scadenza.",
+      "acceptableVariants": [
+        "Si saranno dimenticati della scadenza."
+      ],
+      "keyGrammarPoint": "Epistemički futur za izražavanje pretpostavke o prošlosti."
+    },
+    {
+      "id": "ard3",
+      "englishCue": "Kad riješimo problem, potpisat ćemo ugovor.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "Quando avremo risolto il problema, firmeremo il contratto.",
+      "acceptableVariants": [
+        "Appena avremo risolto il problema, firmeremo il contratto."
+      ],
+      "keyGrammarPoint": "Složenica futura anteriorea u vremenskoj rečenici."
+    },
+    {
+      "id": "ard4",
+      "englishCue": "Sigurno su već potpisali sporazum.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Avranno già firmato l'accordo.",
+      "acceptableVariants": [
+        "Saranno già arrivati a firmare l'accordo."
+      ],
+      "keyGrammarPoint": "Izražavanje pretpostavke pomoću futura anteriorea glagola avere."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il bilancio",
+      "croatian": "bilanca, financijsko izvješće"
+    },
+    {
+      "italian": "il preventivo",
+      "croatian": "ponuda, troškovnik"
+    },
+    {
+      "italian": "concludere",
+      "croatian": "zaključiti, sklopiti (posao)"
+    },
+    {
+      "italian": "la scadenza",
+      "croatian": "rok, dospijeće"
+    },
+    {
+      "italian": "prorogare",
+      "croatian": "produžiti rok, odgoditi"
+    },
+    {
+      "italian": "la trattativa",
+      "croatian": "pregovori"
+    },
+    {
+      "italian": "firmare",
+      "croatian": "potpisati"
+    },
+    {
+      "italian": "la clausola",
+      "croatian": "klauzula, odredba"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Recite kolegi da ćete ga nazvati čim proučite priloženi bilancu.",
+      "targetItalian": "Ti chiamerò non appena avrò esaminato il bilancio allegato.",
+      "acceptableVariants": [
+        "Ti contatterò appena avrò letto il bilancio."
+      ],
+      "whyExplanation": "Upotrijebite futuro anteriore za prvu radnju."
+    },
+    {
+      "cueCroatian": "Izrazite pretpostavku da je šef vjerojatno izašao na sastanak s klijentima.",
+      "targetItalian": "Il direttore sarà uscito per una riunione con i clienti.",
+      "acceptableVariants": [
+        "Il capo sarà andato a una riunione con i clienti."
+      ],
+      "whyExplanation": "Epistemički futur služi za elegantno nagađanje o prošlim radnjama."
+    }
+  ]
+}

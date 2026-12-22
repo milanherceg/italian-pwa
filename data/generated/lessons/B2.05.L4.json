@@ -1,0 +1,644 @@
+{
+  "meta": {
+    "lessonId": "B2.05.L4",
+    "moduleId": "B2.05",
+    "cefrLevel": "B2",
+    "orderIndex": 4,
+    "title": "Razgovor: Rasprava o književnim klasicima i pripovijedanju prošlosti",
+    "objective": "Usvojiti pragmatične izraze za raspravu o književnim djelima, usporediti passato remoto s passato prossimo u pripovijedanju te vježbati prirodne govorne obrte i diskursne markere na razini B2.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "passato_remoto",
+      "irregular_passato_remoto",
+      "literary_narrative"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Književna naracija: Passato remoto u živom razgovoru i diskursu",
+    "conciseRule": "Passato remoto koristi se u pripovijedanju povijesnih i književnih događaja koji nemaju nikakve veze sa sadašnjošću. Za razliku od hrvatskog, gdje se svršen aorist ili perfekt koriste ovisno o stilu, talijanski govornici koriste passato remoto u pisanom jeziku, biografijama te u južnim talijanskim regijama čak i u svakodnevnom govoru.",
+    "quickHook": "U čemu je fora? Kada čitate talijanske romane ili biografije slavnih ličnosti, passato remoto iskače iz svake rečenice. Ako ste navikli samo na passato prossimo, ovi oblici poput 'fu', 'ebbe' ili 'fece' mogu vas iznenaditi.",
+    "patternFormula": "Osoba + nepravilni oblik passato remoto (es. nacque, scrisse, visse) + vremenska odrednica",
+    "patternTable": [
+      {
+        "cue": "essere (on/ona)",
+        "form": "fu",
+        "example": "Dante fu un poeta straordinario."
+      },
+      {
+        "cue": "avere (on/ona)",
+        "form": "ebbe",
+        "example": "Ebbe una vita molto complessa."
+      },
+      {
+        "cue": "fare (on/ona)",
+        "form": "fece",
+        "example": "Fece grandi viaggi in gioventù."
+      },
+      {
+        "cue": "dire (on/ona)",
+        "form": "disse",
+        "example": "Disse che la letteratura è specchio dell'anima."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje daleke prošlosti",
+        "croatianLogic": "Hrvatski koristi perfekt za radnju u prošlosti bez obzira na njezinu povezanost sa sadašnjošću, dok aorist koristimo uglavnom u književnosti.",
+        "italianLogic": "Talijanski oštro odvaja passato prossimo (radnje povezane sa sadašnjošću) i passato remoto (radnje u završenom, vremenski odmaknutom razdoblju).",
+        "takeaway": "U pasivnoj recepciji književnosti morate prepoznati oblike passato remoto, čak i ako u svakodnevnom razgovoru češće koristite passato prossimo."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje oblika passato remoto s oblicima imperfetta ili passato prossimo.",
+      "Doslovno prevođenje hrvatskog aorista u talijanski passato remoto u situacijama kada govornik zapravo prepričava osobno iskustvo iz jučerašnjeg dana."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ieri ho fu a Roma.",
+        "right": "Ieri fui a Roma (ili češće: Ieri sono stato a Roma).",
+        "explanation": "Fui se koristi za povijesnu ili daleku prošlost, dok se za jučer u razgovornom jeziku koristi passato prossimo."
+      },
+      {
+        "wrong": "Dante ha scritto la Commedia nel Trecento.",
+        "right": "Dante scrisse la Commedia nel Trecento.",
+        "explanation": "Za povijesne događaje s točno određenom i davno završenom vremenskom distancom standardni odabir je passato remoto."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Dante nacque a Firenze nel 1265 e visse un periodo di grandi conflitti politici.",
+        "english": "Dante se rodio u Firenci 1265. godine i živio u razdoblju velikih političkih sukoba.",
+        "highlight": "nacque ... visse"
+      },
+      {
+        "italian": "Manzoni scrisse 'I promessi sposi' ponajviše da istakne providnost u povijesti.",
+        "english": "Manzoni je napisao 'Zaručnike' ponajviše kako bi istaknuo providnost u povijesti.",
+        "highlight": "scrisse"
+      },
+      {
+        "italian": "Quando Leopardi vide il paesaggio di Recanati, compose i suoi versi immortali.",
+        "english": "Kada je Leopardi ugledao krajolik Recanatija, sastavio je svoje besmrtne stihove.",
+        "highlight": "vide ... compose"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il capolavoro",
+      "italian": "il capolavoro",
+      "english": "remek-djelo",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se za vrhunska umjetnička ili književna ostvarenja.",
+      "exampleItalian": "Questo romanzo è considerato un vero capolavoro della letteratura moderna.",
+      "exampleEnglish": "Ovaj roman se smatra pravim remek-djelom moderne književnosti."
+    },
+    {
+      "lemma": "la narrazione",
+      "italian": "la narrazione",
+      "english": "pripovijedanje, naracija",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često se koristi u književnoj kritici i teoriji medija.",
+      "exampleItalian": "La narrazione fluida cattura l'attenzione del lettore fin dalle prime pagine.",
+      "exampleEnglish": "Tečno pripovijedanje privlači čitateljsku pažnju od samih prvih stranica."
+    },
+    {
+      "lemma": "lo scrittore",
+      "italian": "lo scrittore",
+      "english": "književnik, pisac",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava profesionalnog autora pisanih djela.",
+      "exampleItalian": "Molti scrittori contemporanei sperimentano nuove forme di scrittura.",
+      "exampleEnglish": "Mnogi suvremeni pisci eksperimentiraju s novim oblicima pisanja."
+    },
+    {
+      "lemma": "la trama",
+      "italian": "la trama",
+      "english": "radnja (književnog djela), zaplet",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ključan pojam pri raspravi o filmovima, dramama i knjigama.",
+      "exampleItalian": "La trama di questo libro è ricca di colpi di scena inaspettati.",
+      "exampleEnglish": "Radnja ove knjige puna je neočekivanih obrata."
+    },
+    {
+      "lemma": "il personaggio",
+      "italian": "il personaggio",
+      "english": "lik (u knjizi ili filmu)",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava izmišljenu ili povijesnu osobu u umjetničkom djelu.",
+      "exampleItalian": "Il protagonista è un personaggio tormentato da dubbi esistenziali.",
+      "exampleEnglish": "Glavni junak je lik mučen egzistencijalnim sumnjama."
+    },
+    {
+      "lemma": "commuovere",
+      "italian": "commuovere",
+      "english": "dirnuti, ganuti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (particip: commosso), izražava snažne emocije.",
+      "exampleItalian": "La fine di questa storia riesce sempre a commuovere i lettori.",
+      "exampleEnglish": "Kraj ove priče uvijek uspijeva dirnuti čitatelje."
+    },
+    {
+      "lemma": "la corrente letteraria",
+      "italian": "la corrente letteraria",
+      "english": "književni pravac",
+      "partOfSpeech": "fraza",
+      "usageNote": "Koristi se pri povijesno-književnoj analizi (npr. romantizam, realizam).",
+      "exampleItalian": "Il verismo fu una importante corrente letteraria italiana dell'Ottocento.",
+      "exampleEnglish": "Verizam je bio važan talijanski književni pravac 19. stoljeća."
+    },
+    {
+      "lemma": "il contesto storico",
+      "italian": "il contesto storico",
+      "english": "povijesni kontekst",
+      "partOfSpeech": "fraza",
+      "usageNote": "Neophodan pojam pri interpretaciji klasičnih djela.",
+      "exampleItalian": "Per capire quest'opera bisogna analizzare il contesto storico dell'epoca.",
+      "exampleEnglish": "Kako bismo razumjeli ovo djelo, moramo analizirati povijesni kontekst tog doba."
+    },
+    {
+      "lemma": "inevitabile",
+      "italian": "inevitabile",
+      "english": "neizbježan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Koristi se za situacije koje se ne mogu spriječiti.",
+      "exampleItalian": "Il conflitto tra i due protagonisti era ormai inevitabile.",
+      "exampleEnglish": "Sukob između dvaju protagonista bio je u tom trenutku neizbježan."
+    },
+    {
+      "lemma": "dunque",
+      "italian": "dunque",
+      "english": "dakle",
+      "partOfSpeech": "veznik / prilog",
+      "usageNote": "Diskursni marker za uvođenje zaključka ili logičkog slijeda misli.",
+      "exampleItalian": "Dunque, possiamo affermare che l'autore critica la società borghese.",
+      "exampleEnglish": "Dakle, možemo ustvrditi da autor kritizira građansko društvo."
+    },
+    {
+      "lemma": "insomma",
+      "italian": "insomma",
+      "english": "ukupno uzeto, uglavnom, ukratko",
+      "partOfSpeech": "prilog",
+      "usageNote": "Izvrstan govorni marker za sažimanje rasprave ili prelazak na zaključak.",
+      "exampleItalian": "Insomma, si tratta di un libro che fa molto riflettere.",
+      "exampleEnglish": "Ukratko, radi se o knjizi koja tjera na duboko razmišljanje."
+    },
+    {
+      "lemma": "fondamentale",
+      "italian": "fondamentale",
+      "english": "temeljan, ključan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Označava nešto od najveće važnosti.",
+      "exampleItalian": "Il contributo di Leopardi alla poesia italiana è fondamentale.",
+      "exampleEnglish": "Leopardijev doprinos talijanskoj poeziji je temeljan."
+    },
+    {
+      "lemma": "la citazione",
+      "italian": "la citazione",
+      "english": "citat",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se pri navođenju tuđih riječi ili ulomaka iz djela.",
+      "exampleItalian": "Questa citazione riassume perfettamente il pensiero del filosofo.",
+      "exampleEnglish": "Ovaj citat savršeno sažima misao filozofa."
+    },
+    {
+      "lemma": "rappresentare",
+      "italian": "rappresentare",
+      "english": "predstavljati, prikazivati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Čest u akademskom i književnom diskursu.",
+      "exampleItalian": "Il romanzo rappresenta la crisi dei valori tradizionali.",
+      "exampleEnglish": "Roman predstavlja krizu tradicionalnih vrijednosti."
+    },
+    {
+      "lemma": "la lettura",
+      "italian": "la lettura",
+      "english": "čitanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Može označavati čin čitanja ili samo štivo.",
+      "exampleItalian": "La lettura di questo saggio richiede molta concentrazione.",
+      "exampleEnglish": "Čitanje ovog esejističkog djela zahtijeva puno koncentracije."
+    },
+    {
+      "lemma": "trasmettere",
+      "italian": "trasmettere",
+      "english": "prenositi (poruku, emociju)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Nepravilan glagol (kao mettere), koristi se za prenošenje vrijednosti.",
+      "exampleItalian": "L'arte ha il potere di trasmettere emozioni universali.",
+      "exampleEnglish": "Umjetnost ima moć prenošenja univerzalnih emocija."
+    },
+    {
+      "lemma": "affascinante",
+      "italian": "affascinante",
+      "english": "fascinantan, očaravajući",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Odličan pridjev za opisivanje zanimljivih knjiga ili likova.",
+      "exampleItalian": "La figura di Dante Alighieri rimane una delle più affascinanti della storia.",
+      "exampleEnglish": "Lik Dantea Alighierija ostaje jednim od najfascinantnijih u povijesti."
+    },
+    {
+      "lemma": "la prospettiva",
+      "italian": "la prospettiva",
+      "english": "perspektiva, vidik",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se za interpretativni kut gledanja na književnost.",
+      "exampleItalian": "Dobbiamo esaminare il testo da una prospettiva critica moderna.",
+      "exampleEnglish": "Moramo razmotriti tekst iz moderne kritičke perspektive."
+    }
+  ],
+  "dialogue": {
+    "setting": "Dvoje prijatelja i ljubitelja književnosti razgovaraju u knjižnici o utjecaju klasičnih talijanskih pisaca i specifičnostima književnog narativa.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Elena",
+        "italian": "Hai letto l'ultimo saggio sulla vita di Manzoni e sul romanticismo italiano?",
+        "english": "Jesi li pročitao posljednji esej o Manzonijevom životu i talijanskom romantizmu?",
+        "note": "Uobičajeno pitanje u književnoj raspravi.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Sì, l'ho trovato estremamente stimolante. Soprattutto la parte in cui l'autore analizza come Manzoni scrisse i Promessi sposi.",
+        "english": "Da, našao sam ga izrazito poticajnim. Ponajviše dio u kojem autor analizira kako je Manzoni napisao Zaručnike.",
+        "note": "Korištenje passato remoto 'scrisse' u književnom kontekstu.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Esatto! È affascinante vedere come quel contesto storico influenzò profondamente le sue scelte artistiche.",
+        "english": "Tako je! Fascinantno je vidjeti kako je taj povijesni kontekst duboko utjecao na njegove umjetničke odabire.",
+        "note": "Upotreba passato remoto 'influenzò'.",
+        "keyTokens": [
+          {
+            "surface": "affascinante",
+            "lemma": "affascinante",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "fascinantan, očaravajući",
+            "grammarNote": "Odličan pridjev za opisivanje zanimljivih knjiga ili likova."
+          },
+          {
+            "surface": "contesto storico",
+            "lemma": "il contesto storico",
+            "partOfSpeech": "fraza",
+            "contextualMeaning": "povijesni kontekst",
+            "grammarNote": "Neophodan pojam pri interpretaciji klasičnih djela."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Dunque, insomma, possiamo dire che ogni grande capolavoro nasce sempre da una profonda esigenza interiore.",
+        "english": "Dakle, ukratko, možemo reći da svako veliko remek-djelo uvijek nastaje iz duboke unutarnje potrebe.",
+        "note": "Kombinacija diskursnih markera 'dunque' i 'insomma'.",
+        "keyTokens": [
+          {
+            "surface": "Dunque",
+            "lemma": "dunque",
+            "partOfSpeech": "veznik / prilog",
+            "contextualMeaning": "dakle",
+            "grammarNote": "Diskursni marker za uvođenje zaključka ili logičkog slijeda misli."
+          },
+          {
+            "surface": "insomma",
+            "lemma": "insomma",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "ukupno uzeto, uglavnom, ukratko",
+            "grammarNote": "Izvrstan govorni marker za sažimanje rasprave ili prelazak na zaključak."
+          },
+          {
+            "surface": "capolavoro",
+            "lemma": "il capolavoro",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "remek-djelo",
+            "grammarNote": "Koristi se za vrhunska umjetnička ili književna ostvarenja."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Concordo pienamente. Quando Dante nacque a Firenze, nessuno poteva immaginare che la sua opera avrebbe cambiato la lingua italiana per sempre.",
+        "english": "Slažem se u potpunosti. Kada se Dante rodio u Firenci, nitko nije mogao zamisliti da će njegovo djelo zauvijek promijeniti talijanski jezik.",
+        "note": "Klasičan primjer upotrebe 'nacque'.",
+        "keyTokens": [
+          {
+            "surface": "sempre",
+            "lemma": "sempre",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "uvijek",
+            "grammarNote": "Prilog učestalosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "E pensa a come Leopardi compose i suoi canti: la sua sofferenza personale si trasformò in poesia universale.",
+        "english": "I pomisli na to kako je Leopardi sastavio svoje pjesme: njegova osobna patnja pretvorila se u univerzalnu poeziju.",
+        "note": "Primjer glagola 'compose' i 'trasformò'.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Proprio così. Insomma, la letteratura classica non è mai solo passato, ma una chiave fondamentale per comprendere il presente.",
+        "english": "Baš tako. Ukratko, klasična književnost nikada nije samo prošlost, već ključan ključ za razumijevanje sadašnjosti.",
+        "note": "Naglašavanje pragmatične vrijednosti književnosti.",
+        "keyTokens": [
+          {
+            "surface": "Insomma",
+            "lemma": "insomma",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "ukupno uzeto, uglavnom, ukratko",
+            "grammarNote": "Izvrstan govorni marker za sažimanje rasprave ili prelazak na zaključak."
+          },
+          {
+            "surface": "fondamentale",
+            "lemma": "fondamentale",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "temeljan, ključan",
+            "grammarNote": "Označava nešto od najveće važnosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai ragione da vendere. Leggere i classici ci trasmette valori che sfidano lo scorrere del tempo.",
+        "english": "Potpuno si u pravu. Čitanje klasika prenosi nam vrijednosti koje prkose protoku vremena.",
+        "note": "Izraz 'hai ragione da vendere' (imaš pravo napretek).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Allora ti va di approfondire questo argomento la settimana prossima con un piccolo gruppo di lettura?",
+        "english": "Onda, želiš li idući tjedan produbiti ovu temu s malom čitateljskom grupom?",
+        "note": "Prijedlog za daljnju interakciju.",
+        "keyTokens": [
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "onda, dakle",
+            "grammarNote": "Čest diskursni marker u razgovoru."
+          },
+          {
+            "surface": "lettura",
+            "lemma": "la lettura",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "čitanje",
+            "grammarNote": "Može označavati čin čitanja ili samo štivo."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Volentieri! Non vedo l'ora di scambiare opinioni su questi grandi autori.",
+        "english": "Rado! Jedva čekam razmijeniti mišljenja o tim velikim autorima.",
+        "note": "Odličan iskaz entuzijazma 'non vedo l'ora'.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_1",
+      "sentenceWithBlank": "Dante Alighieri ___ a Firenze nel milletrecentosessantacinque.",
+      "answer": "nacque",
+      "distractors": [
+        "nasce",
+        "è nato",
+        "nasceva"
+      ],
+      "englishTranslation": "Dante Alighieri se rodio u Firenci 1265. godine.",
+      "grammarTag": "passato_remoto",
+      "explanationEnglish": "Za povijesni događaj rođenja u dalekoj prošlosti koristi se nepravilni passato remoto 'nacque'.",
+      "whyExplanation": "Hrvatski koristi perfekt (rodio se), ali u talijanskom pripovijedanju povijesnih činjenica obavezan je passato remoto."
+    },
+    {
+      "id": "cloze_2",
+      "sentenceWithBlank": "Il famoso scrittore ___ un romanzo che ha commosso milioni di lettori.",
+      "answer": "scrisse",
+      "distractors": [
+        "scriveva",
+        "ha scritto",
+        "scrive"
+      ],
+      "englishTranslation": "Slavni je pisac napisao roman koji je ganuo milijune čitatelja.",
+      "grammarTag": "passato_remoto",
+      "explanationEnglish": "Radnja pisanja u specifičnom završenom književnom kontekstu zahtijeva oblik passato remoto 'scrisse'.",
+      "whyExplanation": "Hrvatski aorist ili perfekt odgovaraju talijanskom passato remoto u narativnom stilu."
+    },
+    {
+      "id": "cloze_3",
+      "sentenceWithBlank": "___, insomma, possiamo concludere che la trama è ricca di significato.",
+      "answer": "Dunque",
+      "distractors": [
+        "Perciò",
+        "Ma",
+        "Sebbene"
+      ],
+      "englishTranslation": "Dakle, ukratko, možemo zaključiti da je radnja puna značenja.",
+      "grammarTag": "discourse_marker",
+      "explanationEnglish": "Diskursni marker 'dunque' koristi se za uvođenje logičkog zaključka u raspravi.",
+      "whyExplanation": "Hrvatska riječ 'dakle' izravno odgovara talijanskom vezniku 'dunque'."
+    },
+    {
+      "id": "cloze_4",
+      "sentenceWithBlank": "Quel grande poeta ___ una vita difficile ma ricca di ispirazione.",
+      "answer": "ebbe",
+      "distractors": [
+        "ha avuto",
+        "aveva",
+        "ha"
+      ],
+      "englishTranslation": "Taj je veliki pjesnik imao težak život, ali bogat inspiracijom.",
+      "grammarTag": "passato_remoto",
+      "explanationEnglish": "Nepravilni glagol 'avere' u passato remoto glasi 'ebbe' za treće lice jednine.",
+      "whyExplanation": "Hrvatski glagol 'imati' u prošlom vremenu prevodi se s 'ebbe' kada opisujemo zaokruženo životno razdoblje."
+    },
+    {
+      "id": "cloze_5",
+      "sentenceWithBlank": "Quando Leopardi ___ quel paesaggio solitario, compose i suoi versi.",
+      "answer": "vide",
+      "distractors": [
+        "vedeva",
+        "ha visto",
+        "vede"
+      ],
+      "englishTranslation": "Kada je Leopardi ugledao taj osamljeni krajolik, sastavio je svoje stihove.",
+      "grammarTag": "passato_remoto",
+      "explanationEnglish": "Nepravilni oblik passato remoto glagola vedere za treće lice jednine jest 'vide'.",
+      "whyExplanation": "Hrvatski svršeni glagol 'ugleda' ili 'vidje' odgovara talijanskom obliku 'vide'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb_1",
+      "infinitive": "essere",
+      "tense": "passato remoto",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Dante ___ uno dei poeti più importanti della storia universale.",
+      "conjugatedAnswer": "fu",
+      "distractors": [
+        "è stato",
+        "era",
+        "sia"
+      ],
+      "englishTranslation": "Dante je bio jedan od najvažnijih pjesnika opće povijesti.",
+      "explanationEnglish": "Oblik glagola essere u passato remoto za treće lice jednine jest 'fu'."
+    },
+    {
+      "id": "verb_2",
+      "infinitive": "fare",
+      "tense": "passato remoto",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Petrarca ___ molti viaggi attraverso l'Europa del suo tempo.",
+      "conjugatedAnswer": "fece",
+      "distractors": [
+        "ha fatto",
+        "faceva",
+        "face"
+      ],
+      "englishTranslation": "Petrarca je napravio mnoga putovanja diljem Europe svoga vremena.",
+      "explanationEnglish": "Nepravilni glagol fare u passato remoto glasi 'fece' za treće lice jednine."
+    },
+    {
+      "id": "verb_3",
+      "infinitive": "dire",
+      "tense": "passato remoto",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Nel suo discorso, l'autore ___ che la cultura salverà il mondo.",
+      "conjugatedAnswer": "disse",
+      "distractors": [
+        "diceva",
+        "ha detto",
+        "dice"
+      ],
+      "englishTranslation": "U svom govoru autor je rekao da će kultura spasiti svijet.",
+      "explanationEnglish": "Glagol dire u passato remoto za treće lice jednine glasi 'disse'."
+    },
+    {
+      "id": "verb_4",
+      "infinitive": "venire",
+      "tense": "passato remoto",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Quel celebre manoscritto ___ scoperto in una vecchia biblioteca.",
+      "conjugatedAnswer": "venne",
+      "distractors": [
+        "è venuto",
+        "veniva",
+        "viene"
+      ],
+      "englishTranslation": "Taj slavni rukopis otkriven je u jednoj staroj knjižnici.",
+      "explanationEnglish": "Glagol venire u pasivnoj konstrukciji passato remoto glasi 'venne'."
+    },
+    {
+      "id": "verb_5",
+      "infinitive": "prendere",
+      "tense": "passato remoto",
+      "person": "lui/lei",
+      "contextSentenceWithBlank": "Il protagonista ___ una decisione molto difficile per il suo futuro.",
+      "conjugatedAnswer": "prese",
+      "distractors": [
+        "ha preso",
+        "prendeva",
+        "prende"
+      ],
+      "englishTranslation": "Glavni junak donio je vrlo tešku odluku za svoju budućnost.",
+      "explanationEnglish": "Nepravilni glagol prendere u passato remoto glasi 'prese' za treće lice jednine."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall_1",
+      "englishCue": "Recite: Dante se rodio u Firenci 1265. godine.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Dante nacque a Firenze nel milletrecentosessantacinque.",
+      "acceptableVariants": [
+        "Dante nacque a Firenze nel 1265."
+      ],
+      "keyGrammarPoint": "Koristite nepravilni oblik passato remoto 'nacque'."
+    },
+    {
+      "id": "recall_2",
+      "englishCue": "Recite: Dakle, ukratko, ovo remek-djelo duboko nas dira.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Dunque, insomma, questo capolavoro ci commuove profondamente.",
+      "acceptableVariants": [
+        "Insomma, dunque, questo capolavoro ci commuove profondamente."
+      ],
+      "keyGrammarPoint": "Kombinirajte diskursne markere 'dunque' i 'insomma'."
+    },
+    {
+      "id": "recall_3",
+      "englishCue": "Recite: Manzoni je napisao Zaručnike u devetnaestom stoljeću.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Manzoni scrisse I promessi sposi nel diciannovesimo secolo.",
+      "acceptableVariants": [
+        "Manzoni scrisse i Promessi sposi nell'Ottocento."
+      ],
+      "keyGrammarPoint": "Upotrijebite passato remoto 'scrisse'."
+    },
+    {
+      "id": "recall_4",
+      "englishCue": "Recite: Taj pjesnik je imao vrlo težak, ali fascinantan život.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Quel poeta ebbe una vita molto difficile ma affascinante.",
+      "acceptableVariants": [
+        "Quell'autore ebbe una vita assai difficile ma affascinante."
+      ],
+      "keyGrammarPoint": "Koristite oblik 'ebbe' za glagol avere u passato remoto."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il capolavoro",
+      "croatian": "remek-djelo"
+    },
+    {
+      "italian": "la narrazione",
+      "croatian": "pripovijedanje, naracija"
+    },
+    {
+      "italian": "lo scrittore",
+      "croatian": "književnik, pisac"
+    },
+    {
+      "italian": "la trama",
+      "croatian": "radnja (književnog djela), zaplet"
+    },
+    {
+      "italian": "il personaggio",
+      "croatian": "lik (u knjizi ili filmu)"
+    },
+    {
+      "italian": "commuovere",
+      "croatian": "dirnuti, ganuti"
+    },
+    {
+      "italian": "la corrente letteraria",
+      "croatian": "književni pravac"
+    },
+    {
+      "italian": "il contesto storico",
+      "croatian": "povijesni kontekst"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opišite u jednoj rečenici zašto su klasični književni autori važni za naše razumijevanje prošlosti i sadašnjosti.",
+      "targetItalian": "I grandi classici della letteratura ci trasmettono valori fondamentali che ci aiutano a comprendere sia il passato che il presente.",
+      "acceptableVariants": [
+        "Gli scrittori classici rappresentano una chiave di lettura fondamentale per capire la nostra storia e la società attuale."
+      ],
+      "whyExplanation": "Koristite bogat vokabular (valori fondamentali, chiave di lettura) primjeren razini B2."
+    },
+    {
+      "cueCroatian": "Izrazite svoje mišljenje o tome kako se radnja (trama) i likovi u suvremenim romanima razlikuju od onih u klasičnim romanima.",
+      "targetItalian": "Spesso i romanzi contemporanei presentano trame più dinamiche, mentre i classici si concentrano sull'analisi psicologica dei personaggi.",
+      "acceptableVariants": [
+        "Mentre la trama nei libri moderni è molto complessa, nei classici troviamo una riflessione profonda sul contesto storico."
+      ],
+      "whyExplanation": "Upotrijebite kontrastne izraze poput 'mentre' (dok) za usporedbu."
+    }
+  ]
+}

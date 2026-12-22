@@ -1,0 +1,656 @@
+{
+  "meta": {
+    "lessonId": "B2.04.L1",
+    "moduleId": "B2.04",
+    "cefrLevel": "B2",
+    "orderIndex": 1,
+    "title": "Gramatika: Pasiv i konstrukcija sa 'si' u formalnom registru",
+    "objective": "Ovladati naprednim oblicima pasiva s glagolima essere, venire i andare te pasivnim i bezličnim strukturama s 'si' u novinarskom i institucionalnom talijanskom.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "passive_essere_venire_andare",
+      "si_passivante",
+      "formal_register"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Izražavanje pasiva i bezličnih radnji na višoj razini (B2)",
+    "conciseRule": "U talijanskom jeziku pasiv se osim s 'essere' često tvori s 'venire' za dinamične, trenutne radnje te s 'andare' koji unosi nijansu nužnosti ili obveze. Osim toga, pasivni i bezlični 'si' iznimno su česti u novinarskom stilu za izbjegavanje navođenja vršioca radnje.",
+    "quickHook": "Zašto u vijestima nikad ne pišu tko je što učinio? Talijani obožavaju 'si passivante' i glagol 'venire' jer zvuče profesionalno, odmjereno i elegantno!",
+    "patternFormula": "Subjekt + venire / andare / essere + particip prošli  ILI  Si + glagol u 3. licu",
+    "patternTable": [
+      {
+        "cue": "Dinamični pasiv (sadašnjost)",
+        "form": "viene + particip prošli",
+        "example": "La legge viene approvata oggi."
+      },
+      {
+        "cue": "Pasiv nužnosti (mora biti)",
+        "form": "va + particip prošli",
+        "example": "Il modulo va compilato attentamente."
+      },
+      {
+        "cue": "Pasivno 'si' (jednina/množina)",
+        "form": "si + glagol (3. l. jd./mn.)",
+        "example": "Si discutono nuove riforme."
+      },
+      {
+        "cue": "Bezlično 'si' (s prijelaznim glagolima)",
+        "form": "si + glagol (3. l. jd. + objekt)",
+        "example": "In Italia si mangia molto bene."
+      },
+      {
+        "cue": "Stativo pasiv (stanje)",
+        "form": "è + particip prošli",
+        "example": "La porta è chiusa a chiave."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje nužnosti u pasivu",
+        "croatianLogic": "Hrvatski koristi glagol 'trebati' ili pasiv s povratnom rječju (npr. 'Dokument se mora potpisati').",
+        "italianLogic": "Talijanski koristi specifičnu konstrukciju s glagolom andare i participom (npr. 'Il documento va firmato').",
+        "takeaway": "Upotrijebite 'andare' + particip umjesto 'dovere essere' kada želite naglasiti da nešto neizbježno treba biti učinjeno."
+      },
+      {
+        "aspect": "Pasivno 'si' vs. hrvatski se",
+        "croatianLogic": "Hrvatski koristi povratnu konstrukciju 'se' koja se slaže s objektom ili stoji bezlično.",
+        "italianLogic": "Talijanski 'si passivante' zahtijeva strogo slaganje glagola u broju s imenicom koja slijedi.",
+        "takeaway": "Pazite na množinu: 'Si vendono case' (Prodaju se kuće), a ne 'Si vende case'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje glagola 'venire' u složenim vremenima s pomoćnim glagolom 'avere' umjesto 'essere'.",
+      "Nepravilno slaganje glagola s pasivnim 'si' kada je objekt u množini.",
+      "Miješanje značenja glagola 'andare' u pasivu s običnim kretanjem."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Il bando è venuto pubblicato ieri.",
+        "right": "Il bando è stato pubblicato ieri / Il bando venne pubblicato ieri.",
+        "explanation": "Glagol 'venire' u pasivu u složenim vremenima traži pomoćni glagol 'essere', a ne 'avere'."
+      },
+      {
+        "wrong": "Si vende appartamenti nuovi.",
+        "right": "Si vendono appartamenti nuovi.",
+        "explanation": "Kod pasivnog 'si', ako je stvarni objekt u množini, glagol MORA biti u 3. licu množine."
+      },
+      {
+        "wrong": "Questo problema va risolve subito.",
+        "right": "Questo problema va risolto subito.",
+        "explanation": "Nakon glagola 'andare' u funkciji pasiva obavezno slijedi particip prošli, a ne infinitiv."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Il decreto legge viene esaminato dal Parlamento in queste ore.",
+        "english": "Vladina uredba se razmatra u Saboru/Parlamentu ovih sati.",
+        "highlight": "viene esaminato"
+      },
+      {
+        "italian": "Queste norme vanno rispettate rigorosamente da tutti i cittadini.",
+        "english": "Ove propise strogo moraju poštovati svi građani.",
+        "highlight": "vanno rispettate"
+      },
+      {
+        "italian": "Nel comunicato stampa si annunciano importanti tagli fiscali.",
+        "english": "U priopćenju za javnost najavljuju se značajna porezna smanjenja.",
+        "highlight": "si annunciano"
+      },
+      {
+        "italian": "Durante la conferenza si è parlato a lungo della crisi energetica.",
+        "english": "Tijekom konferencije dugo se govorilo o energetskoj krizi.",
+        "highlight": "si è parlato"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "approvare",
+      "italian": "approvare (v.)",
+      "english": "odobriti, usvojiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u kontekstu zakona, proračuna i službenih odluka.",
+      "exampleItalian": "La proposta di legge è stata approvata all'unanimità.",
+      "exampleEnglish": "Prijedlog zakona usvojen je jednoglasno."
+    },
+    {
+      "lemma": "il bando",
+      "italian": "il bando",
+      "english": "javni natječaj",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Standardni izraz u administrativnom i poslovnom kontekstu.",
+      "exampleItalian": "Il nuovo bando per i fondi europei verrà pubblicato lunedì.",
+      "exampleEnglish": "Novi natječaj za europska sredstva bit će objavljen u ponedjeljak."
+    },
+    {
+      "lemma": "compilare",
+      "italian": "compilare (v.)",
+      "english": "ispuniti, popuniti (obrazac)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za obrasce, formulare i službene dokumente.",
+      "exampleItalian": "Il modulo va compilato in ogni sua parte.",
+      "exampleEnglish": "Obrazac se mora ispuniti u svakom svom dijelu."
+    },
+    {
+      "lemma": "il decreto",
+      "italian": "il decreto",
+      "english": "dekretim, uredba",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Izuzetno česta riječ u političkim vijestima.",
+      "exampleItalian": "Il governo ha varato un decreto urgente.",
+      "exampleEnglish": "Vlada je donijela hitnu uredbu."
+    },
+    {
+      "lemma": "discutere",
+      "italian": "discutere (v.)",
+      "english": "raspravljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Može imati prijelazno i neprijelazno značenje ovisno o kontekstu.",
+      "exampleItalian": "In Consiglio si discute la riforma sanitaria.",
+      "exampleEnglish": "U Vijeću se raspravlja o zdravstvenoj reformi."
+    },
+    {
+      "lemma": "l'emendamento",
+      "italian": "l'emendamento (m.)",
+      "english": "amandman, izmjena i dopuna",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u zakonodavnom postupku.",
+      "exampleItalian": "Molti emendamenti sono stati respinti dall'opposizione.",
+      "exampleEnglish": "Mnoge amandmane odbacila je oporba."
+    },
+    {
+      "lemma": "esaminare",
+      "italian": "esaminare (v.)",
+      "english": "ispitati, razmotriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Označava detaljnu analizu dokumenta ili stanja.",
+      "exampleItalian": "La questione viene esaminata dagli esperti.",
+      "exampleEnglish": "Pitanje razmatraju stručnjaci."
+    },
+    {
+      "lemma": "la normativa",
+      "italian": "la normativa",
+      "english": "propisi, zakonodavstvo",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Skup zakona koji uređuju neko područje.",
+      "exampleItalian": "La nuova normativa sulla privacy va recepita entro maggio.",
+      "exampleEnglish": "Nova uredba o privatnosti mora se usvojiti do svibnja."
+    },
+    {
+      "lemma": "l'obbligo",
+      "italian": "l'obbligo (m.)",
+      "english": "obveza, dužnost",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Označava zakonsku ili moralnu prisilu.",
+      "exampleItalian": "C'è l'obbligo di indossare i dispositivi di sicurezza.",
+      "exampleEnglish": "Postoji obveza nošenja zaštitne opreme."
+    },
+    {
+      "lemma": "il provvedimento",
+      "italian": "il provvedimento",
+      "english": "mjera, propis, odluka",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Službena mjera vlasti.",
+      "exampleItalian": "Il provvedimento entrerà in vigore la settimana prossima.",
+      "exampleEnglish": "Mjera će stupiti na snagu sljedeći tjedan."
+    },
+    {
+      "lemma": "la riga",
+      "italian": "la riga",
+      "english": "redak",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Koristi se i u frazama poput 'tra le righe' (između redaka).",
+      "exampleItalian": "Leggendo tra le righe, si capisce la vera intenzione.",
+      "exampleEnglish": "Čitajući između redaka, shvaća se prava namjera."
+    },
+    {
+      "lemma": "la riforma",
+      "italian": "la riforma",
+      "english": "reforma",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Temeljna promjena sustava.",
+      "exampleItalian": "Le riforme strutturali vengono attuate lentamente.",
+      "exampleEnglish": "Strukturne reforme se provode sporo."
+    },
+    {
+      "lemma": "rigoroso",
+      "italian": "rigoroso (agg.)",
+      "english": "strog, pomno uređen",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje postupke ili pravila koja ne dopuštaju iznimke.",
+      "exampleItalian": "Si richiede un controllo rigoroso dei bilanci.",
+      "exampleEnglish": "Zahtijeva se stroga kontrola proračuna."
+    },
+    {
+      "lemma": "rispettare",
+      "italian": "rispettare (v.)",
+      "english": "poštovati, pridržavati se",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za zakone, rokove i dogovore.",
+      "exampleItalian": "I termini di consegna vanno rispettati tassativamente.",
+      "exampleEnglish": "Rokovi isporuke moraju se bezuvjetno poštovati."
+    },
+    {
+      "lemma": "la scadenza",
+      "italian": "la scadenza",
+      "english": "rok, dospijeće",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Krajnji datum za izvršenje nečega.",
+      "exampleItalian": "La scadenza per la presentazione delle domande è fissata a venerdì.",
+      "exampleEnglish": "Rok za podnošenje prijava određen je za petak."
+    },
+    {
+      "lemma": "la trattativa",
+      "italian": "la trattativa",
+      "english": "pregovori",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u množini (le trattative) za političke ili poslovne pregovore.",
+      "exampleItalian": "Le trattative sindacali vengono riaperte oggi pomeriggio.",
+      "exampleEnglish": "Sindikalni pregovori ponovno se otvaraju danas poslijepodne."
+    },
+    {
+      "lemma": "valido",
+      "italian": "valido (agg.)",
+      "english": "valjan, važeći, vrijedan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Za dokumente, argumente ili ponude.",
+      "exampleItalian": "Questo passaporto non è più valido.",
+      "exampleEnglish": "Ova putovnica više nije važeća."
+    },
+    {
+      "lemma": "verificare",
+      "italian": "verificare (v.)",
+      "english": "provjeriti, utvrditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Potvrditi istinitost ili ispravnost nečega.",
+      "exampleItalian": "I dati forniti vengono verificati dall'agenzia.",
+      "exampleEnglish": "Pružene podatke provjerava agencija."
+    },
+    {
+      "lemma": "la violazione",
+      "italian": "la violazione",
+      "english": "kršenje, povreda (zakona)",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Nepoštovanje propisa ili prava.",
+      "exampleItalian": "In caso di violazione delle norme, si applicano sanzioni severe.",
+      "exampleEnglish": "U slučaju kršenja propisa primjenjuju se stroge kazne."
+    },
+    {
+      "lemma": "la votazione",
+      "italian": "la votazione",
+      "english": "glasovanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Čin izjašnjavanja glasovima u tijelima vlasti.",
+      "exampleItalian": "La votazione sul decreto si terrà domani mattina.",
+      "exampleEnglish": "Glasovanje o uredbi održat će se sutra ujutro."
+    }
+  ],
+  "dialogue": {
+    "setting": "Novinar Lorenzo i saborska zastupnica Elena razgovaraju u hodniku parlamenta o novom zakonskom prijedlogu i primjeni strogih reformskih mjera.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Lorenzo",
+        "italian": "Buongiorno, onorevole. Si parla insistentemente di un nuovo pacchetto di riforme economiche.",
+        "english": "Dobar dan, poštovana zastupnice. Ustrajno se govori o novom paketu gospodarskih reformi.",
+        "note": "Bezlično 'si parla' koristi se za prenošenje glasina ili općeg diskursa.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Buongiorno, Lorenzo. Confermo: il testo viene esaminato dalla commissione bilancio proprio in queste ore.",
+        "english": "Dobar dan, Lorenzo. Potvrđujem: tekst upravo ovih sati razmatra proračunski odbor.",
+        "note": "Glagol 'viene esaminato' naglašava dinamičan proces koji se odvija upravo sada.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Nel bando pubblicato ieri si menzionano criteri molto rigidi per l'accesso ai fondi.",
+        "english": "U jučerašnjem objavljenom natječaju spominju se vrlo strogi kriteriji za pristup fondovima.",
+        "note": "'Si menzionano' je pasivno 'si' jer se slaže s množinom 'criteri'.",
+        "keyTokens": [
+          {
+            "surface": "bando",
+            "lemma": "il bando",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "javni natječaj",
+            "grammarNote": "Standardni izraz u administrativnom i poslovnom kontekstu."
+          },
+          {
+            "surface": "molto",
+            "lemma": "molto",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "jako, mnogo",
+            "grammarNote": "Ispred pridjeva i priloga ne mijenja oblik."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Esatto. Quelle regole vanno applicate senza eccezioni se vogliamo rispettare i parametri europei.",
+        "english": "Tako je. Ta se pravila moraju primjenjivati bez iznimaka ako želimo poštovati europske parametre.",
+        "note": "'Vanno applicate' izražava nužnost pasivne radnje (ekvivalent 'devono essere applicate').",
+        "keyTokens": [
+          {
+            "surface": "rispettare",
+            "lemma": "rispettare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "poštovati, pridržavati se",
+            "grammarNote": "Koristi se za zakone, rokove i dogovore."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Tuttavia, tra i sindacati si teme che alcune categorie vengano penalizzate dai nuovi tagli.",
+        "english": "Ipak, među sindikatima se strahuje da će nove rezove kazniti određene kategorije.",
+        "note": "Upotreba pasiva s 'vengono penalizzate' u subordiniranoj rečenici.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Capisco le preoccupazioni, ma va ricordato che le trattative non sono ancora concluse.",
+        "english": "Razumijem zabrinutost, ali valja podsjetiti da pregovori još nisu završeni.",
+        "note": "'Va ricordato' je bezlična konstrukcija nužnosti.",
+        "keyTokens": [
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          }
+        ]
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Ci saranno modifiche? Si prevedono emendamenti durante la votazione in aula?",
+        "english": "Hoće li biti izmjena? Predviđaju li se amandmani tijekom glasovanja u sabornici?",
+        "note": "'Si prevedono' (predviđaju se) izražava pasivno 'si'.",
+        "keyTokens": [
+          {
+            "surface": "votazione",
+            "lemma": "la votazione",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "glasovanje",
+            "grammarNote": "Čin izjašnjavanja glasovima u tijelima vlasti."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Certamente. Diversi emendamenti vengono valutati con attenzione dai tecnici ministeriali.",
+        "english": "Svakako. Ministarski tehničari pomno razmatraju nekoliko amandmana.",
+        "note": "Dinamični pasiv s 'vengono valutati'.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Lorenzo",
+        "italian": "Quando si saprà la data ufficiale per l'approvazione definitiva?",
+        "english": "Kada će se saznati službeni datum konačnog usvajanja?",
+        "note": "Refleksivno-pasivna konstrukcija s 'si saprà'.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Se tutto procede secondo la tabella di marcia, il decreto verrà convertito in legge entro la fine del mese.",
+        "english": "Ako sve bude išlo po planu, uredba će se pretvoriti u zakon do kraja mjeseca.",
+        "note": "Budući pasiv s 'verrà convertito'.",
+        "keyTokens": [
+          {
+            "surface": "decreto",
+            "lemma": "il decreto",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "dekretim, uredba",
+            "grammarNote": "Izuzetno česta riječ u političkim vijestima."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_01",
+      "sentenceWithBlank": "Il decreto legge ___ esaminato dal Senato la settimana scorsa.",
+      "answer": "è stato",
+      "distractors": [
+        "ha stato",
+        "viene",
+        "è venuto"
+      ],
+      "englishTranslation": "Vladinu uredbu razmotrio je Senat prošli tjedan.",
+      "grammarTag": "passive_essere",
+      "explanationEnglish": "Za dovršenu radnju u prošlosti koristi se pasiv s glagolom 'essere' u perfektu (è stato).",
+      "whyExplanation": "U talijanskom se perfekt pasiva tvori s pomoćnim glagolom 'essere' u odgovarajućem licu i participom prošlim."
+    },
+    {
+      "id": "cloze_02",
+      "sentenceWithBlank": "Questi moduli ___ compilati prima di accedere alla sala conferenze.",
+      "answer": "vanno",
+      "distractors": [
+        "fanno",
+        "vengono",
+        "devono"
+      ],
+      "englishTranslation": "Ove obrasce treba ispuniti prije ulaska u dvoranu za konferencije.",
+      "grammarTag": "passive_andare",
+      "explanationEnglish": "Glagol 'andare' u funkciji pasiva označava strogu nužnost, ekvivalentno 'devono essere'.",
+      "whyExplanation": "Oblik 'vanno' slaže se s množinom 'moduli' i mijenja glagol 'dovere' u pasivnoj rečenici."
+    },
+    {
+      "id": "cloze_03",
+      "sentenceWithBlank": "In Italia si ___ molte tasse sui carburanti.",
+      "answer": "pagano",
+      "distractors": [
+        "paga",
+        "pagate",
+        "pagano si"
+      ],
+      "englishTranslation": "U Italiji se plaća mnogo poreza na goriva.",
+      "grammarTag": "si_passivante",
+      "explanationEnglish": "Budući da je stvarni objekt 'molte tasse' u množini, glagol mora biti u 3. licu množine (pagano).",
+      "whyExplanation": "Pasivno 'si' slaže se u broju s imenicom koja slijedi iza njega."
+    },
+    {
+      "id": "cloze_04",
+      "sentenceWithBlank": "La nuova riforma ___ approvata dal Parlamento nei prossimi giorni.",
+      "answer": "verrà",
+      "distractors": [
+        "sarà venuta",
+        "va",
+        "avviene"
+      ],
+      "englishTranslation": "Novu reformu odobrit će Parlament u idućim danima.",
+      "grammarTag": "passive_venire",
+      "explanationEnglish": "Za buduću radnju u pasivu često se koristi glagol 'venire' u futuru (verrà).",
+      "whyExplanation": "Futur glagola 'venire' praćen participom izražava nadolazeću dinamičnu pasivnu radnju."
+    },
+    {
+      "id": "cloze_05",
+      "sentenceWithBlank": "Durante la riunione si ___ a lungo dei problemi economici.",
+      "answer": "parlato",
+      "distractors": [
+        "parlana",
+        "parla",
+        "parlavano"
+      ],
+      "englishTranslation": "Tijekom sastanka dugo se govorilo o gospodarskim problemima.",
+      "grammarTag": "impersonal_si",
+      "explanationEnglish": "Kod bezličnog 'si' s neprijelaznim glagolima u složenim vremenima, pomoćni glagol je uvijek u 3. licu jednine (si è parlato).",
+      "whyExplanation": "Bezlična konstrukcija u prošlom vremenu zahtijeva oblik 'si è' + particip u muškom rodu jednine."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb_01",
+      "infinitive": "approvare",
+      "tense": "Presente",
+      "person": "3a persona pl. (passivo)",
+      "contextSentenceWithBlank": "Le leggi dello Stato ___ dal Parlamento.",
+      "conjugatedAnswer": ", sono approvate",
+      "distractors": [
+        "vengono approvate",
+        "è approvata",
+        "approvano"
+      ],
+      "englishTranslation": "Zakonodavne akte odobrava Parlament.",
+      "explanationEnglish": "Množina ženskog roda traži oblik 'sono approvate'."
+    },
+    {
+      "id": "verb_02",
+      "infinitive": "pubblicare",
+      "tense": "Futuro semplice",
+      "person": "3a persona sg. (passivo)",
+      "contextSentenceWithBlank": "Il bando ufficiale ___ domani mattina.",
+      "conjugatedAnswer": "verrà pubblicato",
+      "distractors": [
+        "è pubblicato",
+        "andrà pubblicato",
+        "pubblicherà"
+      ],
+      "englishTranslation": "Službeni natječaj bit će objavljen sutra ujutro.",
+      "explanationEnglish": "Buduća pasivna radnja tvori se s futurom glagola venire i participom."
+    },
+    {
+      "id": "verb_03",
+      "infinitive": "discutere",
+      "tense": "Presente",
+      "person": "Si passivante (pl.)",
+      "contextSentenceWithBlank": "In Consiglio comunale si ___ nuove proposte.",
+      "conjugatedAnswer": "discutono",
+      "distractors": [
+        "discute",
+        "discutono si",
+        "è discusso"
+      ],
+      "englishTranslation": "U općinskom vijeću raspravlja se o novim prijedlozima.",
+      "explanationEnglish": "Imenica 'nuove proposte' je u množini, stoga glagol mora biti 'discutono'."
+    },
+    {
+      "id": "verb_04",
+      "infinitive": "firmare",
+      "tense": "Passato prossimo",
+      "person": "3a persona sg. (passivo)",
+      "contextSentenceWithBlank": "Il contratto ___ dal direttore ieri.",
+      "conjugatedAnswer": "è stato firmato",
+      "distractors": [
+        "ha firmato",
+        "venne firmato",
+        "fu stato firmato"
+      ],
+      "englishTranslation": "Ugovor je jučer potpisao direktor.",
+      "explanationEnglish": "Perfekt pasiva glasi 'è stato firmato'."
+    },
+    {
+      "id": "verb_05",
+      "infinitive": "rispettare",
+      "tense": "Presente (passivo di necessità)",
+      "person": "3a persona pl.",
+      "contextSentenceWithBlank": "Questi termini rigorosi ___ tassativamente.",
+      "conjugatedAnswer": "vanno rispettati",
+      "distractors": [
+        "vengono rispettano",
+        "devono rispettati",
+        "vanno rispettate"
+      ],
+      "englishTranslation": "Ove stroge rokove treba bezuvjetno poštovati.",
+      "explanationEnglish": "Množina muškog roda ('termini') traži 'vanno rispettati'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall_01",
+      "englishCue": "Recite na talijanskom: 'Novi zakon odobrila je vlada prošlog tjedna.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "La nuova legge è stata approvata dal governo la settimana scorsa.",
+      "acceptableVariants": [
+        "La nuova legge fu approvata dal governo la settimana scorsa."
+      ],
+      "keyGrammarPoint": "Uporaba perfekta pasiva s 'essere' i prijedloga 'da' za vršioca radnje."
+    },
+    {
+      "id": "recall_02",
+      "englishCue": "Recite na talijanskom: 'Ovaj obrazac se mora ispuniti pažljivo.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Questo modulo va compilato attentamente.",
+      "acceptableVariants": [
+        "Questo modulo deve essere compilato attentamente."
+      ],
+      "keyGrammarPoint": "Izražavanje pasivne nužnosti s glagolom 'andare' i participom."
+    },
+    {
+      "id": "recall_03",
+      "englishCue": "Recite na talijanskom: 'U novinama se objavljuju važne vijesti.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Nel giornale si pubblicano notizie importanti.",
+      "acceptableVariants": [
+        "Sui giornali si pubblicano notizie importanti."
+      ],
+      "keyGrammarPoint": "Pasivno 'si' koje se slaže s množinom 'notizie importanti'."
+    },
+    {
+      "id": "recall_04",
+      "englishCue": "Recite na talijanskom: 'O ovom se problemu raspravlja na sastanku.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Di questo problema si discute durante la riunione.",
+      "acceptableVariants": [
+        "Di questo problema si discute nella riunione."
+      ],
+      "keyGrammarPoint": "Bezlična konstrukcija 'si discute' s prijedložnim objektom."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "approvare (v.)",
+      "croatian": "odobriti, usvojiti"
+    },
+    {
+      "italian": "il bando",
+      "croatian": "javni natječaj"
+    },
+    {
+      "italian": "compilare (v.)",
+      "croatian": "ispuniti, popuniti (obrazac)"
+    },
+    {
+      "italian": "il decreto",
+      "croatian": "dekretim, uredba"
+    },
+    {
+      "italian": "discutere (v.)",
+      "croatian": "raspravljati"
+    },
+    {
+      "italian": "l'emendamento (m.)",
+      "croatian": "amandman, izmjena i dopuna"
+    },
+    {
+      "italian": "esaminare (v.)",
+      "croatian": "ispitati, razmotriti"
+    },
+    {
+      "italian": "la normativa",
+      "croatian": "propisi, zakonodavstvo"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opišite u jednoj rečenici kako se u vašoj zemlji odobravaju novi zakoni, koristeći pasivno 'si'.",
+      "targetItalian": "Nel mio paese si approvano le leggi dopo un lungo dibattito parlamentare.",
+      "acceptableVariants": [
+        "Le leggi vengono approvate dal parlamento nel mio paese."
+      ],
+      "whyExplanation": "Iskoristite 'si passivante' u množini jer su 'le leggi' u množini."
+    },
+    {
+      "cueCroatian": "Izrazite obvezu da se administrativni dokumenti moraju predati na vrijeme koristeći glagol 'andare'.",
+      "targetItalian": "Tutti i documenti amministrativi vanno presentati entro la scadenza stabilita.",
+      "acceptableVariants": [
+        "I documenti vanno consegnati puntualmente."
+      ],
+      "whyExplanation": "Konstrukcija s 'andare' + particip zvuči izuzetno profesionalno i prirodno u formalnom registru."
+    }
+  ]
+}

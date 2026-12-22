@@ -1,0 +1,859 @@
+{
+  "meta": {
+    "lessonId": "C1.03.L2",
+    "moduleId": "C1.03",
+    "cefrLevel": "C1",
+    "orderIndex": 2,
+    "title": "Rječnik: Sažeto izražavanje i prijelazi u argumentaciji",
+    "objective": "Usvojiti visokoobrazovani urednički i poslovni vokabular, kolokacije, zamjeničke glagole i diskursne oznake koje se prirodno kombiniraju s implicitnim rečenicama na razini C1.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "implicit_clauses_c1",
+      "gerundio_composto",
+      "participio_assoluto"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Kolokacije, diskursne oznake i lažni prijatelji uz sažete rečenice",
+    "conciseRule": "Na razini C1 stilska zrelost ne ovisi samo o pravilnoj tvorbi gerundija ili participa, nego o izboru preciznih glagolsko-imenskih kolokacija i konektora koji nose logički prijelaz bez suvišnog gomilanja veznika. Talijanski urednički i poslovni jezik rado spaja sažete implicitne konstrukcije s ekonomičnim konektorima poput laddove, bensì ili ciononostante. Također treba paziti na formalno-neformalne parove i lažne prijatelje koji u hrvatskom zvuče slično, ali imaju posve drukčije značenje ili kolokacijsko okruženje.",
+    "quickHook": "U čemu je fora? U hrvatskom često nizamo duge rečenice s 'iako', 'budući da' i 'nakon što', a u talijanskom jedna precizna kolokacija uz pur + gerundio ili participio assoluto zamjenjuje čitavu zavisnu rečenicu. Kad usvojite prave konektore i zamjeničke glagole, vaš govor zvuči oštro, sažeto i autentično kao kod izvornog govornika.",
+    "patternFormula": "[Implicitna konstrukcija] + [precizna kolokacija] + [konektor prijelaza] -> sažeta i argumentirana tvrdnja",
+    "patternTable": [
+      {
+        "cue": "Suprotnost / ispravka (formalno vs. neutralno)",
+        "form": "non ... bensì / non ... ma piuttosto",
+        "example": "Il problema non riguarda i costi, bensì la mancanza di coordinamento."
+      },
+      {
+        "cue": "Dopusni prijelaz uz implicitni glagol",
+        "form": "pur + gerundio / ciononostante",
+        "example": "Pur avendo ridotto il testo all'osso, la tesi resta chiara; ciononostante va verificata una fonte."
+      },
+      {
+        "cue": "Kontrast okolnosti (formalno)",
+        "form": "laddove + indikativ / mentre invece",
+        "example": "La bozza attuale privilegia i dati, laddove la versione precedente insisteva sul tono emotivo."
+      },
+      {
+        "cue": "Urednička ekonomija (kolokacija + imenica)",
+        "form": "ridurre all'osso / prendere atto di / fare leva su",
+        "example": "Preso atto delle osservazioni legali, abbiamo fatto leva sui documenti ufficiali."
+      },
+      {
+        "cue": "Zamjenički glagoli (neutralni / govorni par)",
+        "form": "venirne a capo / cavarsela / farcela",
+        "example": "Pur non avendo molto tempo, siamo riusciti a venirne a capo prima della stampa."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Lažni prijatelji i doslovno preslikavanje kolokacija",
+        "croatianLogic": "U hrvatskom kažemo 'uzeti u obzir činjenicu' ili 'riješiti problem do kraja', a riječi sličnog podrijetla poput 'evidentno' ili 'iludirati' lako nas navedu na krivi talijanski ekvivalent.",
+        "italianLogic": "Talijanski koristi čvrste sveze poput prendere atto di (primiti na znanje), evincere (zaključiti iz teksta) i eludere (zaobići, izbjeći), dok lažni prijatelj pretendere znači zahtijevati, a ne praviti se.",
+        "takeaway": "Umjesto doslovnog prevođenja pojedinačnih riječi, učite cijelu glagolsku svezu zajedno s prijedlogom."
+      },
+      {
+        "aspect": "Registar diskursnih oznaka",
+        "croatianLogic": "Hrvatski često koristi isti skup veznika (međutim, štoviše, dok) i u razgovoru i u pisanom komentaru.",
+        "italianLogic": "Talijanski jasno odvaja govorni registar (ma, però, comunque) od visokoobrazovanog i uredničkog (ciononostante, altresì, laddove, bensì, tutt'al più).",
+        "takeaway": "Koristite formalne konektore u pisanju i stručnim raspravama, a u opuštenom razgovoru birajte prirodnije zamjene."
+      }
+    ],
+    "commonTraps": [
+      "Glagol 'pretendere' ne znači 'pretvarati se' (to je 'fingere'), nego 'zahtijevati' ili 'očekivati nešto s pravom'.",
+      "Veznik 'bensì' koristi se isključivo nakon negacije (non X, bensì Y) i ne može stajati samostalno na početku rečenice poput 'ma' ili 'però'.",
+      "Frazu 'ridurre all'osso' ne treba shvaćati doslovno nego kao metaforu za radikalno skraćivanje teksta ili troškova na samu bit."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ha preteso di non conoscere il documento.",
+        "right": "Ha finto di non conoscere il documento.",
+        "explanation": "Glagol 'pretendere' znači zahtijevati, a za 'praviti se / glumiti' u talijanskom se koristi 'fingere'."
+      },
+      {
+        "wrong": "La legge è chiara. Bensì molti la ignorano.",
+        "right": "La legge è chiara; ciononostante molti la ignorano.",
+        "explanation": "'Bensì' se koristi samo iza negacije radi izravne ispravke ('ne A, nego B'), dok se za suprotnost nakon potvrdne rečenice rabi 'ciononostante' ili 'nondimeno'."
+      },
+      {
+        "wrong": "Non riesco a fare la testa di questa bozza.",
+        "right": "Non riesco a venirne a capo con questa bozza.",
+        "explanation": "Doslovno prevođenje hrvatskih idioma ne funkcionira; za 'izaći na kraj s nečim / dokučiti rješenje' talijanski koristi zamjenički izraz 'venirne a capo'."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Preso atto del ritardo, abbiamo dovuto ridimensionare l'inchiesta, riducendola all'osso.",
+        "english": "Primivši na znanje kašnjenje, morali smo smanjiti opseg istrage, svedući je na samu bit.",
+        "highlight": "Preso atto del ritardo"
+      },
+      {
+        "italian": "L'articolo non intende eludere le responsabilità aziendali, bensì metterle in luce con rigore.",
+        "english": "Članak ne namjerava zaobići odgovornost poduzeća, nego je precizno osvijetliti.",
+        "highlight": "non intende eludere"
+      },
+      {
+        "italian": "I dati ufficiali smentiscono questa ipotesi; ciononostante, conviene ribadire il contesto storico.",
+        "english": "Službeni podaci pobijaju tu pretpostavku; unatoč tomu, valja ponovno istaknuti povijesni kontekst.",
+        "highlight": "ciononostante"
+      },
+      {
+        "italian": "La riforma accelera le pratiche amministrative, laddove il sistema precedente le rallentava sensibilmente.",
+        "english": "Reforma ubrzava upravne postupke, dok ih je prijašnji sustav osjetno usporavao.",
+        "highlight": "laddove"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "ciononostante",
+      "italian": "ciononostante",
+      "english": "unatoč tomu, bez obzira na to",
+      "partOfSpeech": "prilog / konektor",
+      "usageNote": "Formalan i urednički registar; u govoru ga češće zamjenjuju 'eppure' ili 'nonostante ciò'.",
+      "exampleItalian": "Il margine di errore è minimo; ciononostante, occorre un'ultima verifica.",
+      "exampleEnglish": "Margina pogreške je minimalna; unatoč tomu, potrebna je posljednja provjera."
+    },
+    {
+      "lemma": "bensì",
+      "italian": "bensì",
+      "english": "nego, štoviše (ispravka iza negacije)",
+      "partOfSpeech": "veznik",
+      "usageNote": "Dolazi isključivo u strukturi 'non X, bensì Y'. Zvuči precizno i akademski.",
+      "exampleItalian": "Non cerchiamo un capro espiatorio, bensì una soluzione strutturale.",
+      "exampleEnglish": "Ne tražimo žrtveno janje, nego strukturno rješenje."
+    },
+    {
+      "lemma": "tutt'al più",
+      "italian": "tutt'al più",
+      "english": "u najboljem slučaju, najviše",
+      "partOfSpeech": "priložna oznaka",
+      "usageNote": "Služi za ublažavanje procjene ili navođenje gornje granice očekivanja.",
+      "exampleItalian": "Tutt'al più riusciremo a pubblicare una breve nota entro stasera.",
+      "exampleEnglish": "Najviše ćemo uspjeti objaviti kratku bilješku do večeras."
+    },
+    {
+      "lemma": "laddove",
+      "italian": "laddove",
+      "english": "dok (suprotno), ondje gdje",
+      "partOfSpeech": "veznik",
+      "usageNote": "Vrlo čest u novinskim komentarima i stručnim analizama za isticanje kontrasta.",
+      "exampleItalian": "Il primo capitolo convince, laddove il finale appare sbrigativo.",
+      "exampleEnglish": "Prvo poglavlje uvjerava, dok završetak djeluje zbrzano."
+    },
+    {
+      "lemma": "altresì",
+      "italian": "altresì",
+      "english": "također, isto tako",
+      "partOfSpeech": "prilog",
+      "usageNote": "Izrazito formalan i pravno-administrativan ili akademski stil; ne koristiti u opuštenom govoru.",
+      "exampleItalian": "Si precisa altresì che i dati restano riservati fino alla pubblicazione.",
+      "exampleEnglish": "Također se napominje da podaci ostaju povjerljivi do objave."
+    },
+    {
+      "lemma": "pertanto",
+      "italian": "pertanto",
+      "english": "stoga, zbog toga",
+      "partOfSpeech": "veznik / prilog",
+      "usageNote": "Formalniji sinonim za 'quindi' i 'perciò' u zaključivanju argumenta.",
+      "exampleItalian": "La fonte non è verificabile; pertanto il paragrafo va rimosso.",
+      "exampleEnglish": "Izvor nije provjerljiv; stoga taj odlomak treba ukloniti."
+    },
+    {
+      "lemma": "nondimeno",
+      "italian": "nondimeno",
+      "english": "svejedno, ipak, unatoč svemu",
+      "partOfSpeech": "prilog",
+      "usageNote": "Birani stilski ekvivalent za 'tuttavia'; često se rabi u eseju i uredničkom komentaru.",
+      "exampleItalian": "La proposta presenta dei limiti; nondimeno merita di essere discussa.",
+      "exampleEnglish": "Prijedlog ima ograničenja; ipak zaslužuje raspravu."
+    },
+    {
+      "lemma": "trarre spunto da",
+      "italian": "trarre spunto da",
+      "english": "crpiti poticaj iz, nadahnuti se čime",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Nepravilni glagol 'trarre' (passato prossimo: ho tratto, participio: tratto).",
+      "exampleItalian": "L'editoriale trae spunto da un rapporto pubblicato la scorsa settimana.",
+      "exampleEnglish": "Uvodnik crpi poticaj iz izvješća objavljenog prošlog tjedna."
+    },
+    {
+      "lemma": "fare leva su",
+      "italian": "fare leva su",
+      "english": "osloniti se na, iskoristiti kao polugu",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "U pregovaranju i argumentaciji označava iskorištavanje neke prednosti ili argumenta.",
+      "exampleItalian": "Per convincere il consiglio, faremo leva sui risultati del trimestre.",
+      "exampleEnglish": "Kako bismo uvjerili upravu, oslonit ćemo se na rezultate tromjesečja."
+    },
+    {
+      "lemma": "prendere atto di",
+      "italian": "prendere atto di",
+      "english": "primiti na znanje, službeno uvažiti",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Često otvara rečenicu u obliku apsolutnog participa: 'Preso atto di...'.",
+      "exampleItalian": "Preso atto delle dimissioni, la redazione ha avviato la ricerca di un sostituto.",
+      "exampleEnglish": "Primivši na znanje ostavku, redakcija je pokrenula potragu za zamjenom."
+    },
+    {
+      "lemma": "ridurre all'osso",
+      "italian": "ridurre all'osso",
+      "english": "svesti na samu bit, drastično skratiti",
+      "partOfSpeech": "idiom / kolokacija",
+      "usageNote": "Urednički i poslovni žargon za uklanjanje suvišnih riječi ili troškova.",
+      "exampleItalian": "Dobbiamo ridurre la presentazione all'osso per restare nei dieci minuti.",
+      "exampleEnglish": "Moramo svesti prezentaciju na samu bit kako bismo ostali unutar deset minuta."
+    },
+    {
+      "lemma": "dare adito a",
+      "italian": "dare adito a",
+      "english": "dati povoda za, izazvati (sumnje, tumačenja)",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Uglavnom uz apstraktne imenice poput 'dubbi', 'equivoci', 'polemiche'.",
+      "exampleItalian": "Un titolo ambiguo darebbe adito a inutili polemiche.",
+      "exampleEnglish": "Dvosmislen naslov dao bi povoda nepotrebnim polemikama."
+    },
+    {
+      "lemma": "venire meno a",
+      "italian": "venire meno a",
+      "english": "ne ispuniti (obvezu), prekršiti, zakazati",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Pomoćni glagol je 'essere' (è venuto meno agli accordi).",
+      "exampleItalian": "Il fornitore è venuto meno agli impegni assunti nel contratto.",
+      "exampleEnglish": "Dobavljač nije ispunio obveze preuzete ugovorom."
+    },
+    {
+      "lemma": "mettere in luce",
+      "italian": "mettere in luce",
+      "english": "osvijetliti, istaknuti, jasno prikazati",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Prirodan sinonim za 'evidenziare' u novinarstvu i akademskom pisanju.",
+      "exampleItalian": "L'inchiesta mette in luce gravi lacune nei controlli interni.",
+      "exampleEnglish": "Istraga osvjetljava ozbiljne praznine u unutarnjoj kontroli."
+    },
+    {
+      "lemma": "porre l'accento su",
+      "italian": "porre l'accento su",
+      "english": "staviti naglasak na, podcrtati",
+      "partOfSpeech": "glagolska kolokacija",
+      "usageNote": "Formalniji oblik od 'sottolineare'; particip glagola porre je 'posto'.",
+      "exampleItalian": "La direttrice ha posto l'accento sulla necessità di verificare ogni cifra.",
+      "exampleEnglish": "Direktorica je stavila naglasak na potrebu provjere svake brojke."
+    },
+    {
+      "lemma": "venirne a capo",
+      "italian": "venirne a capo",
+      "english": "izaći na kraj s čim, razmrsiti, dokučiti rješenje",
+      "partOfSpeech": "zamjenički glagolski izraz",
+      "usageNote": "Zamjenica 'ne' odnosi se na spomenuti problem ili složenu situaciju.",
+      "exampleItalian": "Dopo ore di riunione, siamo finalmente riusciti a venirne a capo.",
+      "exampleEnglish": "Nakon sati sastanka, napokon smo uspjeli izaći na kraj s time."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "snaći se, izvući se bez većih poteškoća",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Neutralno-govorni izraz; u formalnom tekstu zamjenjuje se s 'superare la difficoltà'.",
+      "exampleItalian": "Pur avendo poco preavviso, la relatrice se l'è cavata egregiamente.",
+      "exampleEnglish": "Iako je imala malo vremena za pripremu, predavačica se izvrsno snašla."
+    },
+    {
+      "lemma": "farcela",
+      "italian": "farcela",
+      "english": "uspjeti, izdržati, stići",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Svakodnevan i poslovno prihvatljiv u govoru; pazi na slaganje u složenom vremenu (ce l'ha fatta).",
+      "exampleItalian": "Se tagliamo le ridondanze, ce la facciamo a consegnare entro mezzogiorno.",
+      "exampleEnglish": "Ako odrežemo suvišnosti, stignemo predati do podneva."
+    },
+    {
+      "lemma": "prendersela",
+      "italian": "prendersela",
+      "english": "uvrijediti se, primiti k srcu, zamjeriti",
+      "partOfSpeech": "zamjenički glagol",
+      "usageNote": "Često s prijedlogom 'con' (prendersela con qualcuno = ljutiti se na koga).",
+      "exampleItalian": "Non prendertela se ho tagliato il secondo paragrafo: era troppo dispersivo.",
+      "exampleEnglish": "Nemoj se uvrijediti što sam skratio drugi odlomak: bio je previše raspršen."
+    },
+    {
+      "lemma": "eludere",
+      "italian": "eludere",
+      "english": "zaobići, izbjeći (pitanje, obvezu, kontrolu)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Precizniji i formalniji od 'evitare'; česta kolokacija: 'eludere la questione'.",
+      "exampleItalian": "L'intervistato ha tentato di eludere la domanda sui fondi pubblici.",
+      "exampleEnglish": "Sugovornik je pokušao zaobići pitanje o javnim sredstvima."
+    },
+    {
+      "lemma": "evincere",
+      "italian": "evincere",
+      "english": "zaključiti, razabrati (iz teksta ili dokaza)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Gotovo uvijek povratno: 'si evince che' ili 'da ciò si evince'. Particip: 'evinto'.",
+      "exampleItalian": "Dagli atti allegati si evince chiaramente la buona fede della società.",
+      "exampleEnglish": "Iz priloženih spisa jasno proizlazi dobra vjera društva."
+    },
+    {
+      "lemma": "ribadire",
+      "italian": "ribadire",
+      "english": "ponovno istaknuti, odlučno potvrditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Konjugira se s nastavkom -isc- (io ribadisco). Učestao u novinarskim izvještajima.",
+      "exampleItalian": "Il ministro ha ribadito la propria posizione senza concedere spazio a dubbi.",
+      "exampleEnglish": "Ministar je ponovno potvrdio svoj stav ne ostavljajući prostora sumnji."
+    },
+    {
+      "lemma": "vanificare",
+      "italian": "vanificare",
+      "english": "poništiti, obezvrijediti, učiniti uzaludnim",
+      "partOfSpeech": "glagol",
+      "usageNote": "Vrlo koristan u poslovnim i političkim analizama (vanificare gli sforzi).",
+      "exampleItalian": "Una stesura imprecisa rischia di vanificare settimane di lavoro d'archivio.",
+      "exampleEnglish": "Neprecizan nacrt riskira obezvrijediti tjedne arhivskog rada."
+    },
+    {
+      "lemma": "la bozza",
+      "italian": "la bozza",
+      "english": "nacrt, radna verzija teksta",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U množini 'le bozze' označava probni otisak teksta prije tiska ('correggere le bozze').",
+      "exampleItalian": "Avendo rivisto la bozza definitiva, possiamo inviarla al legale.",
+      "exampleEnglish": "Nakon što smo pregledali konačni nacrt, možemo ga poslati pravniku."
+    }
+  ],
+  "dialogue": {
+    "setting": "Sastanak u uredništvu tjednika u Milanu. Glavna urednica Chiara i zamjenik Marco završavaju nacrt istraživačkog članka nekoliko sati prije zaključenja broja.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Chiara",
+        "italian": "Marco, avendo letto l'ultima bozza, devo dirti con franchezza che il pezzo va ancora ridotto all'osso.",
+        "english": "Marco, pročitavši posljednji nacrt, moram ti iskreno reći da tekst još treba svesti na samu bit.",
+        "note": "Gerundio composto 'avendo letto' sažima vremensko-uzročnu rečenicu 'nakon što sam pročitala / budući da sam pročitala'.",
+        "keyTokens": [
+          {
+            "surface": "bozza",
+            "lemma": "la bozza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "nacrt, radna verzija teksta",
+            "grammarNote": "U množini 'le bozze' označava probni otisak teksta prije tiska ('correggere le bozze')."
+          },
+          {
+            "surface": "ancora",
+            "lemma": "ancora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "još, ponovno",
+            "grammarNote": "Ovisno o kontekstu znači 'još uvijek' ili 'opet'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Non prendertela per la mia difesa del testo, ma tagliando la parte storica rischiamo di vanificare mesi di ricerca.",
+        "english": "Nemoj se ljutiti što branim tekst, ali skraćivanjem povijesnog dijela riskiramo obezvrijediti mjesece istraživanja.",
+        "note": "Primijetite zamjenički glagol 'prendersela' i gerundio 'tagliando' s pogodbenom nijansom.",
+        "keyTokens": [
+          {
+            "surface": "vanificare",
+            "lemma": "vanificare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "poništiti, obezvrijediti, učiniti uzaludnim",
+            "grammarNote": "Vrlo koristan u poslovnim i političkim analizama (vanificare gli sforzi)."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Non voglio certo eludere il contesto storico, bensì mettere in luce subito il nodo centrale dell'inchiesta.",
+        "english": "Svakako ne želim zaobići povijesni kontekst, nego odmah osvijetliti središnje čvorište istrage.",
+        "note": "Formalna suprotnost 'non ... bensì' oštro suprotstavlja dvije radnje.",
+        "keyTokens": [
+          {
+            "surface": "eludere",
+            "lemma": "eludere",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "zaobići, izbjeći (pitanje, obvezu, kontrolu)",
+            "grammarNote": "Precizniji i formalniji od 'evitare'; česta kolokacija: 'eludere la questione'."
+          },
+          {
+            "surface": "bensì",
+            "lemma": "bensì",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "nego, štoviše (ispravka iza negacije)",
+            "grammarNote": "Dolazi isključivo u strukturi 'non X, bensì Y'. Zvuči precizno i akademski."
+          },
+          {
+            "surface": "mettere in luce",
+            "lemma": "mettere in luce",
+            "partOfSpeech": "glagolska kolokacija",
+            "contextualMeaning": "osvijetliti, istaknuti, jasno prikazati",
+            "grammarNote": "Prirodan sinonim za 'evidenziare' u novinarstvu i akademskom pisanju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Capisco il punto: la prima versione insisteva sui retroscena, laddove i lettori cercano risposte immediate.",
+        "english": "Razumijem poantu: prva je verzija inzistirala na pozadini, dok čitatelji traže brze odgovore.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "laddove",
+            "lemma": "laddove",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "dok (suprotno), ondje gdje",
+            "grammarNote": "Vrlo čest u novinskim komentarima i stručnim analizama za isticanje kontrasta."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Esattamente. Preso atto delle osservazioni dell'ufficio legale, non possiamo dare adito a interpretazioni ambigue.",
+        "english": "Upravo tako. Primivši na znanje primjedbe pravnog odjela, ne smijemo dati povoda dvosmislenim tumačenjima.",
+        "note": "Apsolutni particip 'Preso atto delle osservazioni' uobičajena je urednička formula.",
+        "keyTokens": [
+          {
+            "surface": "dare adito a",
+            "lemma": "dare adito a",
+            "partOfSpeech": "glagolska kolokacija",
+            "contextualMeaning": "dati povoda za, izazvati (sumnje, tumačenja)",
+            "grammarNote": "Uglavnom uz apstraktne imenice poput 'dubbi', 'equivoci', 'polemiche'."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Allora farò leva sui documenti firmati, dai quali si evince con chiarezza chi sia venuto meno agli accordi.",
+        "english": "Onda ću se osloniti na potpisane dokumente iz kojih se jasno razabire tko nije ispunio dogovore.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "Allora",
+            "lemma": "allora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "onda, dakle",
+            "grammarNote": "Čest diskursni marker u razgovoru."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Ottima scelta. Traendo spunto dall'allegato tre, potresti anche ribadire la nostra posizione sulla trasparenza.",
+        "english": "Odličan izbor. Crpeći poticaj iz trećeg priloga, mogao bi ponovno istaknuti i naš stav o transparentnosti.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "anche",
+            "lemma": "anche",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "također, i",
+            "grammarNote": "Stoji ispred riječi koju ističe."
+          },
+          {
+            "surface": "ribadire",
+            "lemma": "ribadire",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "ponovno istaknuti, odlučno potvrditi",
+            "grammarNote": "Konjugira se s nastavkom -isc- (io ribadisco). Učestao u novinarskim izvještajima."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Conviene inserire quel passaggio nel titolo? Tutt'al più lo richiamo nel sommario per non appesantire l'apertura.",
+        "english": "Isplati li se taj dio ubaciti u naslov? Najviše ću ga spomenuti u nadnaslovu/sažetku da ne opteretim uvod.",
+        "note": "'Tutt'al più' ograničava prijedlog na najskromniju varijantu.",
+        "keyTokens": [
+          {
+            "surface": "Tutt'al più",
+            "lemma": "tutt'al più",
+            "partOfSpeech": "priložna oznaka",
+            "contextualMeaning": "u najboljem slučaju, najviše",
+            "grammarNote": "Služi za ublažavanje procjene ili navođenje gornje granice očekivanja."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Sì, così resta incisivo. I tempi sono strettissimi; ciononostante, confido che riusciremo a venirne a capo prima delle cinque.",
+        "english": "Da, tako ostaje upečatljiv. Rokovi su izrazito tijesni; unatoč tomu, uvjerena sam da ćemo uspjeti izaći na kraj s tim prije pet.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "ciononostante",
+            "lemma": "ciononostante",
+            "partOfSpeech": "prilog / konektor",
+            "contextualMeaning": "unatoč tomu, bez obzira na to",
+            "grammarNote": "Formalan i urednički registar; u govoru ga češće zamjenjuju 'eppure' ili 'nonostante ciò'."
+          },
+          {
+            "surface": "venirne a capo",
+            "lemma": "venirne a capo",
+            "partOfSpeech": "zamjenički glagolski izraz",
+            "contextualMeaning": "izaći na kraj s čim, razmrsiti, dokučiti rješenje",
+            "grammarNote": "Zamjenica 'ne' odnosi se na spomenuti problem ili složenu situaciju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Pur non avendo l'intero team a disposizione, ce la facciamo di sicuro. Ti chiedo altresì di approvare la grafica.",
+        "english": "Iako nemamo cijeli tim na raspolaganju, sigurno ćemo uspjeti. Također te molim da odobriš grafiku.",
+        "note": "Kombinacija 'pur + gerundio' s formalnim konektorom 'altresì'.",
+        "keyTokens": [
+          {
+            "surface": "altresì",
+            "lemma": "altresì",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "također, isto tako",
+            "grammarNote": "Izrazito formalan i pravno-administrativan ili akademski stil; ne koristiti u opuštenom govoru."
+          }
+        ]
+      },
+      {
+        "speaker": "Chiara",
+        "italian": "Me ne occupo io subito. Non avendo ulteriori dubbi sui dati, puoi inviare la bozza riveduta alla stampa entro un'ora.",
+        "english": "Odmah ću se ja pobrinuti za to. Budući da više nemaš nedoumica oko podataka, možeš poslati revidirani nacrt u tisak za sat vremena.",
+        "note": "",
+        "keyTokens": [
+          {
+            "surface": "subito",
+            "lemma": "subito",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "odmah",
+            "grammarNote": "Označava trenutnu radnju."
+          },
+          {
+            "surface": "bozza",
+            "lemma": "la bozza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "nacrt, radna verzija teksta",
+            "grammarNote": "U množini 'le bozze' označava probni otisak teksta prije tiska ('correggere le bozze')."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Perfetto; nondimeno ti manderò il PDF finale per un ultimo sguardo, così ce la caviamo senza sorprese.",
+        "english": "Savršeno; ipak ću ti poslati konačni PDF na posljednji pogled, pa ćemo se izvući bez iznenađenja.",
+        "note": "Suptilan prijelaz iz formalnijeg 'nondimeno' u življi poslovni govor 'ce la caviamo'.",
+        "keyTokens": [
+          {
+            "surface": "nondimeno",
+            "lemma": "nondimeno",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "svejedno, ipak, unatoč svemu",
+            "grammarNote": "Birani stilski ekvivalent za 'tuttavia'; često se rabi u eseju i uredničkom komentaru."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "C1.03.L2.cl1",
+      "sentenceWithBlank": "Il documento non intende screditare il progetto, ___ individuarne i punti deboli prima del lancio.",
+      "answer": "bensì",
+      "distractors": [
+        "altresì",
+        "tutt'al più",
+        "pertanto"
+      ],
+      "englishTranslation": "Dokument ne namjerava diskreditirati projekt, nego prepoznati njegove slabe točke prije pokretanja.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Iza negacije 'non intende...' za izravnu ispravku koristi se veznik 'bensì'.",
+      "whyExplanation": "U hrvatskom kažemo 'ne ... nego ...', a u formalnom talijanskom 'bensì' precizno ispravlja prethodnu negaciju; ostale opcije nemaju tu funkciju (altresì = također, pertanto = stoga)."
+    },
+    {
+      "id": "C1.03.L2.cl2",
+      "sentenceWithBlank": "La prima parte della relazione è molto solida, ___ la sezione finanziaria manca di dati aggiornati.",
+      "answer": "laddove",
+      "distractors": [
+        "bensì",
+        "ciononostante",
+        "pertanto"
+      ],
+      "englishTranslation": "Prvi dio izvješća vrlo je čvrst, dok financijskom odjeljku nedostaju ažurirani podaci.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Za suprotstavljanje dvaju stanja u uredničkom stilu rabi se veznik 'laddove'.",
+      "whyExplanation": "Kad uspoređujete dva suprotna dijela teksta, talijanski publicistički stil bira 'laddove' umjesto neutralnog 'mentre', jer naglašava oštar kontrast bez potrebe za dodatnim riječima."
+    },
+    {
+      "id": "C1.03.L2.cl3",
+      "sentenceWithBlank": "I margini di manovra sono ridotti; ___, dobbiamo chiudere la trattativa entro venerdì.",
+      "answer": "ciononostante",
+      "distractors": [
+        "bensì",
+        "laddove",
+        "altresì"
+      ],
+      "englishTranslation": "Manervarski prostor je ograničen; unatoč tomu, moramo zaključiti pregovore do petka.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "'Ciononostante' uvodi dopusni zaključak nakon točke-zareza ili točke.",
+      "whyExplanation": "Za razliku od 'bensì' (koji traži negaciju), 'ciononostante' stoji iza potvrdne tvrdnje i odgovara hrvatskom 'unatoč tomu', čuvajući visoki poslovni registar."
+    },
+    {
+      "id": "C1.03.L2.cl4",
+      "sentenceWithBlank": "Dobbiamo evitare frasi vaghe che potrebbero dare ___ a polemiche inutili con la stampa.",
+      "answer": "adito",
+      "distractors": [
+        "spunto",
+        "leva",
+        "atto"
+      ],
+      "englishTranslation": "Moramo izbjegavati nejasne rečenice koje bi mogle dati povoda nepotrebnim polemikama s medijima.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Ustaljena kolokacija za 'dati povoda nečemu' glasi 'dare adito a'.",
+      "whyExplanation": "Iako 'spunto', 'leva' i 'atto' također dolaze u čestim kolokacijama, svaka traži svoj glagol (trarre spunto, fare leva, prendere atto); samo 'dare adito a' znači otvoriti prostor sumnjama ili polemikama."
+    },
+    {
+      "id": "C1.03.L2.cl5",
+      "sentenceWithBlank": "Non possiamo promettere una riforma completa; ___ riusciremo a modificare il regolamento interno.",
+      "answer": "tutt'al più",
+      "distractors": [
+        "pertanto",
+        "altresì",
+        "laddove"
+      ],
+      "englishTranslation": "Ne možemo obećati potpunu reformu; najviše ćemo uspjeti izmijeniti unutarnji pravilnik.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "'Tutt'al più' izražava ograničenje očekivanja na gornju granicu ('najviše / u najboljem slučaju').",
+      "whyExplanation": "Hrvatsko 'u najboljem slučaju' ili 'najviše' ovdje se ne prevodi doslovno s 'al massimo' ako želimo finiji, odmjereniji urednički ton – 'tutt'al più' zvuči profinjenije."
+    },
+    {
+      "id": "C1.03.L2.cl6",
+      "sentenceWithBlank": "Una modifica frettolosa all'ultimo minuto rischia di ___ il lavoro di verifica svolto per settimane.",
+      "answer": "vanificare",
+      "distractors": [
+        "ribadire",
+        "evincere",
+        "eludere"
+      ],
+      "englishTranslation": "Brzopleta izmjena u posljednji trenutak riskira obezvrijediti tjedne provjere.",
+      "grammarTag": "implicit_clauses_c1",
+      "explanationEnglish": "Glagol 'vanificare' znači učiniti uzaludnim ili poništiti uloženi trud.",
+      "whyExplanation": "Umjesto opisne fraze 'rendere inutile', obrazovani talijanski govornik bira precizan glagol 'vanificare' koji jednim potezom izražava propadanje prethodnog truda."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "C1.03.L2.vb1",
+      "infinitive": "prendere",
+      "tense": "participio passato assoluto",
+      "person": "impersonale / slaganje s atto",
+      "contextSentenceWithBlank": "___ atto delle critiche ricevute, la direzione ha deciso di rivedere il piano editoriale.",
+      "conjugatedAnswer": "Preso",
+      "distractors": [
+        "Prendendo",
+        "Prendere",
+        "Presa"
+      ],
+      "englishTranslation": "Primivši na znanje zaprimljene kritike, uprava je odlučila preispitati urednički plan.",
+      "explanationEnglish": "Apsolutni particip glagola 'prendere' slaže se s imenicom muškog roda jednine 'atto' (preso atto).",
+      "whyExplanation": "Na početku formalnih priopćenja talijanski radije koristi sažeti oblik 'Preso atto...' nego dužu rečenicu s 'Dopo aver preso atto...', a slaganje u rodu ide s imenicom 'atto' (m. r.), ne s 'critiche'."
+    },
+    {
+      "id": "C1.03.L2.vb2",
+      "infinitive": "trarre",
+      "tense": "gerundio presente",
+      "person": "impersonale",
+      "contextSentenceWithBlank": "___ spunto dall'indagine europea, il nostro rapporto propone tre misure concrete.",
+      "conjugatedAnswer": "Traendo",
+      "distractors": [
+        "Trando",
+        "Tratto",
+        "Trarre"
+      ],
+      "englishTranslation": "Crpeći poticaj iz europske istrage, naše izvješće predlaže tri konkretne mjere.",
+      "explanationEnglish": "Nepravilni gerundij glagola 'trarre' tvori se od latinske osnove 'trae-': traendo.",
+      "whyExplanation": "Učenici često pogrešno tvore '*trando' po analogiji s pravilnim glagolima; gerundio glagola 'trarre' (kao i 'dire' -> dicendo, 'fare' -> facendo) zadržava proširenu osnovu 'traendo'."
+    },
+    {
+      "id": "C1.03.L2.vb3",
+      "infinitive": "evincere",
+      "tense": "presente indicativo (si impersonale)",
+      "person": "3ª persona singolare",
+      "contextSentenceWithBlank": "Dalla corrispondenza ufficiale si ___ che l'accordo era già stato firmato ad aprile.",
+      "conjugatedAnswer": "evince",
+      "distractors": [
+        "evinca",
+        "evinse",
+        "evincere"
+      ],
+      "englishTranslation": "Iz službene prepiske razabire se da je dogovor već bio potpisan u travnju.",
+      "explanationEnglish": "U impersonalnoj konstrukciji 'si + 3. lice jednine' glagol 'evincere' u prezentu glasi 'si evince'.",
+      "whyExplanation": "Budući da se govori o činjenici koja jasno proizlazi iz dokumenata, koristi se indikativ prezenta 'si evince che', a ne konjunktiv 'evinca'."
+    },
+    {
+      "id": "C1.03.L2.vb4",
+      "infinitive": "venire",
+      "tense": "passato prossimo",
+      "person": "3ª persona singolare",
+      "contextSentenceWithBlank": "Il consulente ___ meno agli impegni presi, causando un ritardo nella consegna.",
+      "conjugatedAnswer": "è venuto",
+      "distractors": [
+        "ha venuto",
+        "venne",
+        "è venuta"
+      ],
+      "englishTranslation": "Savjetnik nije ispunio preuzete obveze, uzrokujući kašnjenje u isporuci.",
+      "explanationEnglish": "Glagol 'venire' u složenom vremenu uvijek zahtijeva pomoćni glagol 'essere' i slaganje s podmetom 'il consulente'.",
+      "whyExplanation": "Izraz 'venire meno a' ponaša se kao prijelazna fraza po značenju ('prekršiti'), ali gramatički zadržava pomoćni glagol 'essere' svojstven glagolu 'venire'."
+    },
+    {
+      "id": "C1.03.L2.vb5",
+      "infinitive": "ribadire",
+      "tense": "infinito passato",
+      "person": "impersonale",
+      "contextSentenceWithBlank": "Dopo ___ la validità dei dati, la direttrice ha chiuso l'incontro.",
+      "conjugatedAnswer": "aver ribadito",
+      "distractors": [
+        "aver ribadire",
+        "avendo ribadito",
+        "ribadendo"
+      ],
+      "englishTranslation": "Nakon što je ponovno potvrdila valjanost podataka, direktorica je zaključila sastanak.",
+      "explanationEnglish": "Prijedlog 'dopo' u talijanskom uvijek zahtijeva prošli infinitiv (infinito passato: aver ribadito).",
+      "whyExplanation": "Dok hrvatski traži cijelu zavisnu rečenicu ('nakon što je potvrdila'), talijanski elegantno koristi 'dopo + infinito passato' kad je subjekt isti u obje rečenice."
+    },
+    {
+      "id": "C1.03.L2.vb6",
+      "infinitive": "cavarsela",
+      "tense": "passato prossimo",
+      "person": "3ª persona singolare (f.)",
+      "contextSentenceWithBlank": "Pur avendo poche ore per preparare l'intervento, Elena ___ senza esitazioni.",
+      "conjugatedAnswer": "se l'è cavata",
+      "distractors": [
+        "se la è cavato",
+        "si è cavata",
+        "ci l'ha cavata"
+      ],
+      "englishTranslation": "Iako je imala samo nekoliko sati za pripremu izlaganja, Elena se snašla bez oklijevanja.",
+      "explanationEnglish": "Kod zamjeničkog glagola 'cavarsela' u passato prossimo pomoćni glagol je 'essere', a particip se slaže sa zamjenicom 'la' (cavata).",
+      "whyExplanation": "Kod ovakvih zamjeničkih glagola redoslijed zamjenica ostaje fiksan ('se la'), 'la' se elidira ispred 'è' u 'se l'è', a particip je uvijek ženskog roda jednine ('cavata')."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "C1.03.L2.ar1",
+      "englishCue": "Primivši na znanje kašnjenje, morali smo svesti izvješće na samu bit.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Preso atto del ritardo, abbiamo dovuto ridurre la relazione all'osso.",
+      "acceptableVariants": [
+        "Avendo preso atto del ritardo, abbiamo dovuto ridurre il rapporto all'osso.",
+        "Preso atto del ritardo, abbiamo dovuto ridurre il testo all'osso."
+      ],
+      "keyGrammarPoint": "participio passato assoluto + kolokacija ridurre all'osso"
+    },
+    {
+      "id": "C1.03.L2.ar2",
+      "englishCue": "Ne želimo zaobići problem, nego osvijetliti njegove stvarne uzroke.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non vogliamo eludere il problema, bensì metterne in luce le vere cause.",
+      "acceptableVariants": [
+        "Non intendiamo eludere il problema, bensì mettere in luce le cause reali."
+      ],
+      "keyGrammarPoint": "formalna suprotnost 'non ... bensì' + eludere / mettere in luce"
+    },
+    {
+      "id": "C1.03.L2.ar3",
+      "englishCue": "Rok je izrazito tijesan; unatoč tomu, uvjeren sam da ćemo uspjeti izaći na kraj s tim.",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "La scadenza è strettissima; ciononostante, sono convinto che riusciremo a venirne a capo.",
+      "acceptableVariants": [
+        "Il termine è molto stretto; ciononostante, confido che ne verremo a capo."
+      ],
+      "keyGrammarPoint": "konektor ciononostante + zamjenički izraz venirne a capo"
+    },
+    {
+      "id": "C1.03.L2.ar4",
+      "englishCue": "Nemoj se uvrijediti ako ponovno istaknem da moramo provjeriti svaku brojku.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non prendertela se ribadisco che dobbiamo verificare ogni cifra.",
+      "acceptableVariants": [
+        "Non te la prendere se ribadisco che occorre controllare ogni numero."
+      ],
+      "keyGrammarPoint": "zamjenički glagol prendersela + glagol ribadire"
+    },
+    {
+      "id": "C1.03.L2.ar5",
+      "englishCue": "U najboljem slučaju uspjet ćemo poslati revidirani nacrt do večeras.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Tutt'al più riusciremo a inviare la bozza riveduta entro stasera.",
+      "acceptableVariants": [
+        "Tutt'al più ce la faremo a mandare la bozza rivista entro questa sera."
+      ],
+      "keyGrammarPoint": "priložna oznaka tutt'al più + kolokacija la bozza riveduta"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "ciononostante",
+      "croatian": "unatoč tomu, bez obzira na to"
+    },
+    {
+      "italian": "bensì",
+      "croatian": "nego, štoviše (ispravka iza negacije)"
+    },
+    {
+      "italian": "tutt'al più",
+      "croatian": "u najboljem slučaju, najviše"
+    },
+    {
+      "italian": "laddove",
+      "croatian": "dok (suprotno), ondje gdje"
+    },
+    {
+      "italian": "altresì",
+      "croatian": "također, isto tako"
+    },
+    {
+      "italian": "pertanto",
+      "croatian": "stoga, zbog toga"
+    },
+    {
+      "italian": "nondimeno",
+      "croatian": "svejedno, ipak, unatoč svemu"
+    },
+    {
+      "italian": "trarre spunto da",
+      "croatian": "crpiti poticaj iz, nadahnuti se čime"
+    },
+    {
+      "italian": "fare leva su",
+      "croatian": "osloniti se na, iskoristiti kao polugu"
+    },
+    {
+      "italian": "prendere atto di",
+      "croatian": "primiti na znanje, službeno uvažiti"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Kolegi na sastanku sažeto recite da niste izbjegli kritike, nego ste se oslonili na službene podatke.",
+      "targetItalian": "Non abbiamo eluso le critiche, bensì fatto leva sui dati ufficiali.",
+      "acceptableVariants": [
+        "Non ho eluso le critiche, bensì ho fatto leva sui documenti ufficiali."
+      ],
+      "whyExplanation": "Spoj 'non ... bensì' s kolokacijom 'fare leva su' zvuči odlučno, profesionalno i bez nepotrebnog okolišanja."
+    },
+    {
+      "cueCroatian": "Priznajte da je tekst predug i predložite da ga skratite na samu bit prije slanja pravniku.",
+      "targetItalian": "La bozza è troppo lunga: conviene ridurla all'osso prima di inviarla al legale.",
+      "acceptableVariants": [
+        "Il testo è dispersivo; riduciamolo all'osso prima di mandarlo all'ufficio legale."
+      ],
+      "whyExplanation": "Kolokacija 'ridurre all'osso' u paru s imenicom 'bozza' prirodan je urednički izraz koji odmah prenosi ideju sažimanja."
+    },
+    {
+      "cueCroatian": "Umirite kolegu da ćete, unatoč kratkom roku, sigurno uspjeti dovršiti izvješće bez iznenađenja.",
+      "targetItalian": "Pur avendo poco tempo, ce la faremo senz'altro a chiudere la relazione senza sorprese.",
+      "acceptableVariants": [
+        "I tempi sono stretti; ciononostante, ce la caveremo senza sorprese."
+      ],
+      "whyExplanation": "Dopusni 'pur + gerundio' u kombinaciji s 'farcela' stvara prirodan, uvjerljiv ton u poslovnom razgovoru."
+    }
+  ]
+}

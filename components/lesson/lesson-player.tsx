@@ -41,6 +41,7 @@ import {
   type LessonExercise,
 } from "@/lib/lesson/buildExerciseQueue";
 import {
+  getDialogueLineHr,
   getVocabExampleHr,
   getVocabMeaningHr,
 } from "@/lib/lesson/croatian-fields";
@@ -208,13 +209,25 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
     };
   }, [audioPopoverOpen]);
 
+  const fallbackDistractorPool = React.useMemo(
+    () => [
+      ...lesson.dialogue.lines.map((l) => getDialogueLineHr(l)),
+      ...lesson.vocabulary.map((v) => getVocabExampleHr(v) || getVocabMeaningHr(v)),
+    ].filter(Boolean),
+    [lesson]
+  );
+
   const rawExercise = queue[currentIndex];
   const currentExercise = React.useMemo(
     () =>
       rawExercise
-        ? convertExerciseFallback(rawExercise, { noMicMode, noAudioMode })
+        ? convertExerciseFallback(rawExercise, {
+            noMicMode,
+            noAudioMode,
+            distractorPool: fallbackDistractorPool,
+          })
         : undefined,
-    [rawExercise, noMicMode, noAudioMode]
+    [rawExercise, noMicMode, noAudioMode, fallbackDistractorPool]
   );
   const isReviewRound =
     currentExercise !== undefined && requeuedIds.has(currentExercise.id);

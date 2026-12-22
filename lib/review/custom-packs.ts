@@ -2,6 +2,7 @@ import {
   cleanTargetForDisplay,
   expandTargetVariants,
 } from "@/lib/italian/answer-grader";
+import { extractSingleSentencePair } from "@/lib/lesson/sentence-pair";
 import type {
   FillBlankExercise,
   LessonExercise,
@@ -149,9 +150,15 @@ export function buildCustomPackExercises(pack: CustomPack): LessonExercise[] {
     exercises.push(fillEx);
   });
 
-  // 3. Word bank from 2 medium-length phrases
+  // 3. Word bank from 2 medium-length single-sentence phrases
   const wordBankCandidates = pack.phrases
-    .filter((p) => {
+    .map((p) => {
+      const pair = extractSingleSentencePair(p.italian, p.croatian);
+      if (!pair) return null;
+      return { ...p, italian: pair.italian, croatian: pair.croatian };
+    })
+    .filter((p): p is NonNullable<typeof p> => {
+      if (!p) return false;
       const words = p.italian.trim().split(/\s+/);
       return words.length >= 3 && words.length <= 8;
     })

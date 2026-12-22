@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   BookOpen,
   Check,
@@ -41,6 +42,60 @@ interface ExerciseRendererProps {
   onSwitchNoAudio: () => void;
 }
 
+interface PairTheme {
+  card: string;
+  cardHighlighted: string;
+  dot: string;
+  stroke: string;
+}
+
+const MATCH_PAIR_THEMES: readonly PairTheme[] = [
+  {
+    card: "border-emerald-500/55 bg-emerald-500/12 text-emerald-800 dark:border-emerald-400/50 dark:bg-emerald-500/15 dark:text-emerald-200",
+    cardHighlighted:
+      "border-emerald-500 bg-emerald-500/20 text-emerald-900 ring-2 ring-emerald-500/35 shadow-sm dark:border-emerald-400 dark:bg-emerald-500/25 dark:text-emerald-100 dark:ring-emerald-400/35",
+    dot: "bg-emerald-500 dark:bg-emerald-400",
+    stroke: "stroke-emerald-500 dark:stroke-emerald-400",
+  },
+  {
+    card: "border-amber-500/55 bg-amber-500/12 text-amber-900 dark:border-amber-400/50 dark:bg-amber-500/15 dark:text-amber-200",
+    cardHighlighted:
+      "border-amber-500 bg-amber-500/20 text-amber-950 ring-2 ring-amber-500/35 shadow-sm dark:border-amber-400 dark:bg-amber-500/25 dark:text-amber-100 dark:ring-amber-400/35",
+    dot: "bg-amber-500 dark:bg-amber-400",
+    stroke: "stroke-amber-500 dark:stroke-amber-400",
+  },
+  {
+    card: "border-sky-500/55 bg-sky-500/12 text-sky-900 dark:border-sky-400/50 dark:bg-sky-500/15 dark:text-sky-200",
+    cardHighlighted:
+      "border-sky-500 bg-sky-500/20 text-sky-950 ring-2 ring-sky-500/35 shadow-sm dark:border-sky-400 dark:bg-sky-500/25 dark:text-sky-100 dark:ring-sky-400/35",
+    dot: "bg-sky-500 dark:bg-sky-400",
+    stroke: "stroke-sky-500 dark:stroke-sky-400",
+  },
+  {
+    card: "border-violet-500/55 bg-violet-500/12 text-violet-900 dark:border-violet-400/50 dark:bg-violet-500/15 dark:text-violet-200",
+    cardHighlighted:
+      "border-violet-500 bg-violet-500/20 text-violet-950 ring-2 ring-violet-500/35 shadow-sm dark:border-violet-400 dark:bg-violet-500/25 dark:text-violet-100 dark:ring-violet-400/35",
+    dot: "bg-violet-500 dark:bg-violet-400",
+    stroke: "stroke-violet-500 dark:stroke-violet-400",
+  },
+  {
+    card: "border-rose-500/55 bg-rose-500/12 text-rose-900 dark:border-rose-400/50 dark:bg-rose-500/15 dark:text-rose-200",
+    cardHighlighted:
+      "border-rose-500 bg-rose-500/20 text-rose-950 ring-2 ring-rose-500/35 shadow-sm dark:border-rose-400 dark:bg-rose-500/25 dark:text-rose-100 dark:ring-rose-400/35",
+    dot: "bg-rose-500 dark:bg-rose-400",
+    stroke: "stroke-rose-500 dark:stroke-rose-400",
+  },
+];
+
+interface ConnectorLine {
+  id: string;
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  themeIndex: number;
+}
+
 function MatchPairsCard({
   exercise,
   disabled,
@@ -52,14 +107,35 @@ function MatchPairsCard({
   noAudioMode: boolean;
   onComplete: (mistakes: number) => void;
 }) {
+  const shouldReduceMotion = useReducedMotion();
   const [selectedIt, setSelectedIt] = React.useState<string | null>(null);
   const [selectedHr, setSelectedHr] = React.useState<string | null>(null);
   const [matchedIds, setMatchedIds] = React.useState<string[]>([]);
+  const [recentMatchId, setRecentMatchId] = React.useState<string | null>(null);
+  const [highlightedPairId, setHighlightedPairId] = React.useState<string | null>(
+    null
+  );
+  const [hoveredPairId, setHoveredPairId] = React.useState<string | null>(null);
   const [wrongPair, setWrongPair] = React.useState<{
     it: string;
     hr: string;
   } | null>(null);
   const [mistakes, setMistakes] = React.useState(0);
+  const [connectors, setConnectors] = React.useState<ConnectorLine[]>([]);
+
+  const wrapperRef = React.useRef<HTMLDivElement | null>(null);
+  const leftRefs = React.useRef<Map<string, HTMLButtonElement | null>>(
+    new Map()
+  );
+  const rightRefs = React.useRef<Map<string, HTMLButtonElement | null>>(
+    new Map()
+  );
+  const recentTimerRef = React.useRef<ReturnType<typeof setTimeout> | null>(
+    null
+  );
+  const highlightTimerRef = React.useRef<ReturnType<typeof setTimeout> | null>(
+    null
+  );
 
   // Deterministically order right column differently from left column
   const shuffledRight = React.useMemo(() => {
@@ -70,13 +146,107 @@ function MatchPairsCard({
     return arr.reverse();
   }, [exercise.pairs]);
 
+  const italianById = React.useMemo(() => {
+    const map = new Map<string, string>();
+    for (const p of exercise.pairs) {
+      map.set(p.id, p.italian);
+    }
+    return map;
+  }, [exercise.pairs]);
+
   React.useEffect(() => {
     setSelectedIt(null);
     setSelectedHr(null);
     setMatchedIds([]);
+    setRecentMatchId(null);
+    setHighlightedPairId(null);
+    setHoveredPairId(null);
     setWrongPair(null);
     setMistakes(0);
+    setConnectors([]);
+    if (recentTimerRef.current) clearTimeout(recentTimerRef.current);
+    if (highlightTimerRef.current) clearTimeout(highlightTimerRef.current);
   }, [exercise.id]);
+
+  React.useEffect(() => {
+    return () => {
+      if (recentTimerRef.current) clearTimeout(recentTimerRef.current);
+      if (highlightTimerRef.current) clearTimeout(highlightTimerRef.current);
+    };
+  }, []);
+
+  const measureConnectors = React.useCallback(() => {
+    const wrapper = wrapperRef.current;
+    if (!wrapper || matchedIds.length === 0) {
+      setConnectors([]);
+      return;
+    }
+
+    const wrapRect = wrapper.getBoundingClientRect();
+    const next: ConnectorLine[] = [];
+
+    matchedIds.forEach((id, idx) => {
+      const leftEl = leftRefs.current.get(id);
+      const rightEl = rightRefs.current.get(id);
+      if (!leftEl || !rightEl) return;
+
+      const lRect = leftEl.getBoundingClientRect();
+      const rRect = rightEl.getBoundingClientRect();
+
+      next.push({
+        id,
+        x1: lRect.right - wrapRect.left,
+        y1: lRect.top + lRect.height / 2 - wrapRect.top,
+        x2: rRect.left - wrapRect.left,
+        y2: rRect.top + rRect.height / 2 - wrapRect.top,
+        themeIndex: idx % MATCH_PAIR_THEMES.length,
+      });
+    });
+
+    setConnectors(next);
+  }, [matchedIds]);
+
+  React.useLayoutEffect(() => {
+    measureConnectors();
+  }, [measureConnectors, exercise.id, shuffledRight]);
+
+  React.useEffect(() => {
+    const wrapper = wrapperRef.current;
+    if (!wrapper) return;
+
+    const handleResize = () => measureConnectors();
+    window.addEventListener("resize", handleResize);
+
+    let observer: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== "undefined") {
+      observer = new ResizeObserver(() => measureConnectors());
+      observer.observe(wrapper);
+      leftRefs.current.forEach((el) => {
+        if (el) observer?.observe(el);
+      });
+      rightRefs.current.forEach((el) => {
+        if (el) observer?.observe(el);
+      });
+    }
+
+    return () => {
+      window.removeEventListener("resize", handleResize);
+      observer?.disconnect();
+    };
+  }, [measureConnectors, exercise.id, shuffledRight]);
+
+  const highlightMatchedPair = (id: string) => {
+    setHighlightedPairId(id);
+    if (highlightTimerRef.current) clearTimeout(highlightTimerRef.current);
+    highlightTimerRef.current = setTimeout(() => {
+      setHighlightedPairId((curr) => (curr === id ? null : curr));
+    }, 1500);
+
+    const italian = italianById.get(id);
+    if (!noAudioMode && italian) {
+      speakItalian(italian, { rate: 1.0 });
+    }
+  };
 
   const checkPair = (itId: string, hrId: string) => {
     if (itId === hrId) {
@@ -84,6 +254,11 @@ function MatchPairsCard({
       triggerHaptic("tap");
       const nextMatched = [...matchedIds, itId];
       setMatchedIds(nextMatched);
+      setRecentMatchId(itId);
+      if (recentTimerRef.current) clearTimeout(recentTimerRef.current);
+      recentTimerRef.current = setTimeout(() => {
+        setRecentMatchId((curr) => (curr === itId ? null : curr));
+      }, 900);
       setSelectedIt(null);
       setSelectedHr(null);
       if (nextMatched.length === exercise.pairs.length) {
@@ -103,7 +278,11 @@ function MatchPairsCard({
   };
 
   const handleTapItalian = (id: string, italian: string) => {
-    if (disabled || matchedIds.includes(id) || wrongPair) return;
+    if (disabled || wrongPair) return;
+    if (matchedIds.includes(id)) {
+      highlightMatchedPair(id);
+      return;
+    }
     if (!noAudioMode) {
       speakItalian(italian, { rate: 1.0 });
     }
@@ -117,7 +296,11 @@ function MatchPairsCard({
   };
 
   const handleTapCroatian = (id: string) => {
-    if (disabled || matchedIds.includes(id) || wrongPair) return;
+    if (disabled || wrongPair) return;
+    if (matchedIds.includes(id)) {
+      highlightMatchedPair(id);
+      return;
+    }
     if (selectedIt) {
       checkPair(selectedIt, id);
     } else {
@@ -129,73 +312,188 @@ function MatchPairsCard({
 
   return (
     <div className="space-y-4">
-      <div className="grid grid-cols-2 gap-3">
-        <div className="space-y-2.5">
-          {exercise.pairs.map((pair) => {
-            const isMatched = matchedIds.includes(pair.id);
-            const isSelected = selectedIt === pair.id;
-            const isWrong = wrongPair?.it === pair.id;
-            return (
-              <button
-                key={`it-${pair.id}`}
-                type="button"
-                disabled={disabled || isMatched}
-                onClick={() => handleTapItalian(pair.id, pair.italian)}
-                lang="it"
-                className={cn(
-                  "flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl border border-b-4 px-3.5 py-2.5 text-left text-sm font-semibold transition-all",
-                  isMatched
-                    ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 opacity-70 dark:text-emerald-300"
-                    : isWrong
-                      ? "animate-tactile-shake border-rose-500 bg-rose-500/15 text-rose-700 dark:text-rose-300"
-                      : isSelected
-                        ? "border-primary bg-accent text-primary shadow-xs"
-                        : "border-border bg-card text-foreground hover:border-primary/40 active:translate-y-0.5"
-                )}
-              >
-                <span className="min-w-0 flex-1 break-words">{pair.italian}</span>
-                {isMatched ? (
-                  <Check aria-hidden="true" className="size-4 shrink-0" />
-                ) : (
-                  <Volume2
-                    aria-hidden="true"
-                    className="size-4 shrink-0 text-muted-foreground"
-                  />
-                )}
-              </button>
-            );
-          })}
-        </div>
+      <div ref={wrapperRef} className="relative">
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-10 h-full w-full overflow-visible"
+        >
+          {connectors.map((line) => {
+            const theme =
+              MATCH_PAIR_THEMES[line.themeIndex] ?? MATCH_PAIR_THEMES[0]!;
+            const cx = (line.x1 + line.x2) / 2;
+            const d = `M ${line.x1} ${line.y1} C ${cx} ${line.y1}, ${cx} ${line.y2}, ${line.x2} ${line.y2}`;
+            const isHighlighted =
+              highlightedPairId === line.id || hoveredPairId === line.id;
+            const isRecent = recentMatchId === line.id;
 
-        <div className="space-y-2.5">
-          {shuffledRight.map((pair) => {
-            const isMatched = matchedIds.includes(pair.id);
-            const isSelected = selectedHr === pair.id;
-            const isWrong = wrongPair?.hr === pair.id;
             return (
-              <button
-                key={`hr-${pair.id}`}
-                type="button"
-                disabled={disabled || isMatched}
-                onClick={() => handleTapCroatian(pair.id)}
-                className={cn(
-                  "flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl border border-b-4 px-3.5 py-2.5 text-left text-sm font-medium transition-all",
-                  isMatched
-                    ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 opacity-70 dark:text-emerald-300"
-                    : isWrong
-                      ? "animate-tactile-shake border-rose-500 bg-rose-500/15 text-rose-700 dark:text-rose-300"
-                      : isSelected
-                        ? "border-primary bg-accent text-primary shadow-xs"
-                        : "border-border bg-card text-foreground hover:border-primary/40 active:translate-y-0.5"
-                )}
-              >
-                <span className="min-w-0 flex-1 break-words">{pair.croatian}</span>
-                {isMatched && (
-                  <Check aria-hidden="true" className="size-4 shrink-0" />
-                )}
-              </button>
+              <motion.path
+                key={line.id}
+                d={d}
+                fill="none"
+                strokeLinecap="round"
+                className={theme.stroke}
+                initial={{ pathLength: shouldReduceMotion ? 1 : 0 }}
+                animate={{
+                  pathLength: 1,
+                  strokeOpacity: isHighlighted ? 1 : isRecent ? 0.95 : 0.5,
+                  strokeWidth: isHighlighted ? 2.75 : isRecent ? 2.5 : 2,
+                }}
+                transition={{
+                  pathLength: {
+                    duration: shouldReduceMotion ? 0 : 0.26,
+                    ease: "easeOut",
+                  },
+                  strokeOpacity: {
+                    duration: shouldReduceMotion ? 0 : 0.25,
+                  },
+                  strokeWidth: {
+                    duration: shouldReduceMotion ? 0 : 0.2,
+                  },
+                }}
+              />
             );
           })}
+        </svg>
+
+        <div className="grid grid-cols-2 gap-6 sm:gap-8">
+          <div className="space-y-2.5">
+            {exercise.pairs.map((pair) => {
+              const matchIdx = matchedIds.indexOf(pair.id);
+              const isMatched = matchIdx !== -1;
+              const theme = isMatched
+                ? MATCH_PAIR_THEMES[matchIdx % MATCH_PAIR_THEMES.length]!
+                : null;
+              const isHighlighted =
+                isMatched &&
+                (highlightedPairId === pair.id || hoveredPairId === pair.id);
+              const isSelected = selectedIt === pair.id;
+              const isWrong = wrongPair?.it === pair.id;
+
+              return (
+                <button
+                  key={`it-${pair.id}`}
+                  ref={(el) => {
+                    leftRefs.current.set(pair.id, el);
+                  }}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => handleTapItalian(pair.id, pair.italian)}
+                  onMouseEnter={() => {
+                    if (isMatched) setHoveredPairId(pair.id);
+                  }}
+                  onMouseLeave={() => {
+                    if (isMatched) {
+                      setHoveredPairId((curr) =>
+                        curr === pair.id ? null : curr
+                      );
+                    }
+                  }}
+                  lang="it"
+                  className={cn(
+                    "relative flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl border border-b-4 px-3 py-2.5 text-left text-sm font-semibold transition-all sm:px-3.5",
+                    isMatched && theme
+                      ? isHighlighted
+                        ? cn(theme.cardHighlighted, "opacity-100")
+                        : cn(theme.card, "opacity-85 hover:opacity-100")
+                      : isWrong
+                        ? "animate-tactile-shake border-rose-500 bg-rose-500/15 text-rose-700 dark:text-rose-300"
+                        : isSelected
+                          ? "border-primary bg-accent text-primary shadow-xs"
+                          : "border-border bg-card text-foreground hover:border-primary/40 active:translate-y-0.5"
+                  )}
+                >
+                  <span className="min-w-0 flex-1 break-words">
+                    {pair.italian}
+                  </span>
+                  {isMatched ? (
+                    <Check aria-hidden="true" className="size-4 shrink-0" />
+                  ) : (
+                    <Volume2
+                      aria-hidden="true"
+                      className="size-4 shrink-0 text-muted-foreground"
+                    />
+                  )}
+                  {isMatched && theme && (
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "pointer-events-none absolute top-1/2 right-0 z-20 size-[7px] translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-background transition-transform duration-200",
+                        theme.dot,
+                        isHighlighted && "scale-125"
+                      )}
+                    />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="space-y-2.5">
+            {shuffledRight.map((pair) => {
+              const matchIdx = matchedIds.indexOf(pair.id);
+              const isMatched = matchIdx !== -1;
+              const theme = isMatched
+                ? MATCH_PAIR_THEMES[matchIdx % MATCH_PAIR_THEMES.length]!
+                : null;
+              const isHighlighted =
+                isMatched &&
+                (highlightedPairId === pair.id || hoveredPairId === pair.id);
+              const isSelected = selectedHr === pair.id;
+              const isWrong = wrongPair?.hr === pair.id;
+
+              return (
+                <button
+                  key={`hr-${pair.id}`}
+                  ref={(el) => {
+                    rightRefs.current.set(pair.id, el);
+                  }}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => handleTapCroatian(pair.id)}
+                  onMouseEnter={() => {
+                    if (isMatched) setHoveredPairId(pair.id);
+                  }}
+                  onMouseLeave={() => {
+                    if (isMatched) {
+                      setHoveredPairId((curr) =>
+                        curr === pair.id ? null : curr
+                      );
+                    }
+                  }}
+                  className={cn(
+                    "relative flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl border border-b-4 px-3 py-2.5 text-left text-sm font-medium transition-all sm:px-3.5",
+                    isMatched && theme
+                      ? isHighlighted
+                        ? cn(theme.cardHighlighted, "opacity-100")
+                        : cn(theme.card, "opacity-85 hover:opacity-100")
+                      : isWrong
+                        ? "animate-tactile-shake border-rose-500 bg-rose-500/15 text-rose-700 dark:text-rose-300"
+                        : isSelected
+                          ? "border-primary bg-accent text-primary shadow-xs"
+                          : "border-border bg-card text-foreground hover:border-primary/40 active:translate-y-0.5"
+                  )}
+                >
+                  {isMatched && theme && (
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "pointer-events-none absolute top-1/2 left-0 z-20 size-[7px] -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-background transition-transform duration-200",
+                        theme.dot,
+                        isHighlighted && "scale-125"
+                      )}
+                    />
+                  )}
+                  <span className="min-w-0 flex-1 break-words">
+                    {pair.croatian}
+                  </span>
+                  {isMatched && (
+                    <Check aria-hidden="true" className="size-4 shrink-0" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
         </div>
       </div>
     </div>

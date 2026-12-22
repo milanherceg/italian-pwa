@@ -1,0 +1,627 @@
+{
+  "meta": {
+    "lessonId": "B2.10.L4",
+    "moduleId": "B2.10",
+    "cefrLevel": "B2",
+    "orderIndex": 4,
+    "title": "Razgovor: Medijska analiza i suptilno neslaganje",
+    "objective": "Ovladati strukturama neupravnog govora u prošlosti te koristiti pragmatične čestice i izraze za suptilno neslaganje u živoj raspravi.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "reported_speech_past",
+      "pragmatic_particles",
+      "register_nuance"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Neupravni govor u prošlosti i pragmatične čestice",
+    "conciseRule": "Kada prepričavamo tuđe riječi u prošlosti (neupravni govor), moramo pomicati vremena (imperfekt ili passé composé) te prilagođavati deiktike poput 'oggi' u 'quel giorno' i 'qui' u 'lì'. Pragmatika talijanskoga koristi čestice poput 'mica', 'pure', 'magari' i 'appunto' za nijansiranje stava, pojačavanje ironije ili ublažavanje neslaganja.",
+    "quickHook": "U čemu je fora? Talijanski neupravni govor doslovno 'gura' glagole u prošlost, a čestice poput 'mica' daju rečenici onaj urođeni autohtoni štih koji vas odmah izdvaja iz prosječnog papagajskog govorenja jezika.",
+    "patternFormula": "Glavni glagol u prošlosti (es. ha detto che) + imperfekt/kondicional + prilagođeni deiktici + pragmatična čestica",
+    "patternTable": [
+      {
+        "cue": "Izravni govor (Oggi)",
+        "form": "Neupravni govor (Quel giorno)",
+        "example": "Ha detto che quel giorno non poteva venire."
+      },
+      {
+        "cue": "Izravni govor (Qui)",
+        "form": "Neupravni govor (Lì)",
+        "example": "Sosteneva che lì la situazione fosse critica."
+      },
+      {
+        "cue": "Negacija s mica",
+        "form": "Pojačana negacija bez 'non'",
+        "example": "Non è mica facile!"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Prevođenje 'mica'",
+        "croatianLogic": "Hrvatski koristi riječi poput 'baš', 'nipošto' ili 'nije baš da'.",
+        "italianLogic": "Talijanski koristi isključivo česticu 'mica' koja omekšava ili pojačava negaciju.",
+        "takeaway": "Nemojte prevoditi 'mica' doslovno; shvatite je kao leksički alat za ironiju."
+      },
+      {
+        "aspect": "Pomak vremena",
+        "croatianLogic": "Hrvatski često zadržava prezent u neupravnom govoru kada se prepričava općenita istina.",
+        "italianLogic": "Talijanski striktno slijedi slaganje vremena (konkordanciju) u zavisnim rečenicama.",
+        "takeaway": "Pazite na slaganje vremena: ako je glavni glagol u prošlosti, podređeni glagol ide u imperfekt ili subjunktiv prošli."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje prezenta u neupravnom govoru kada je uvodni glagol u prošlom vremenu.",
+      "Doslovno prevođenje hrvatskog 'baš' u 'proprio' umjesto korištenja 'mica' za negaciju.",
+      "Zaboravljanje promjene prostornih priloga (qui u lì)."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ha detto che oggi sono occupato.",
+        "right": "Ha detto che quel giorno era occupato.",
+        "explanation": "U neupravnom govoru u prošlosti 'oggi' prelazi u 'quel giorno', a prezent u imperfekt."
+      },
+      {
+        "wrong": "Non capisco mica niente.",
+        "right": "Non capisco mica niente (ali pazite: 'Non capisco mica' već ima negaciju, dodatni 'non' ispred glagola je obavezan).",
+        "explanation": "Čestica 'mica' ide uz obaveznu niječnu česticu 'non' na početku glagolske skupine."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Mi ha confidato che non sapeva cosa fare lì.",
+        "english": "Povjerio mi je da nije znao što mu je činiti ondje.",
+        "highlight": "non sapeva cosa fare lì"
+      },
+      {
+        "italian": "Ma guarda che la situazione non è mica semplice!",
+        "english": "Ma gle, situacija uopće nije jednostavna!",
+        "highlight": "non è mica semplice"
+      },
+      {
+        "italian": "Appunto! È esattamente quello che stavo dicendo io.",
+        "english": "Upravo tako! Točno to sam i ja govorio.",
+        "highlight": "Appunto"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "mica",
+      "italian": "mica",
+      "english": "nipošto, uopće (jača negaciju)",
+      "partOfSpeech": "prilog",
+      "usageNote": "Često u razgovornom jeziku s blagom dozom ironije.",
+      "exampleItalian": "Non è mica colpa mia se siamo in ritardo.",
+      "exampleEnglish": "Nije uopće moja krivica što kasnimo."
+    },
+    {
+      "lemma": "appunto",
+      "italian": "appunto",
+      "english": "upravo tako, baš to",
+      "partOfSpeech": "prilog",
+      "usageNote": "Koristi se za potpuno slaganje s nečijom tvrdnjom.",
+      "exampleItalian": "Appunto, è proprio quello che intendevo.",
+      "exampleEnglish": "Upravo tako, točno to sam mislio."
+    },
+    {
+      "lemma": "magari",
+      "italian": "magari",
+      "english": "kamo sreće, kad bi bar, možda",
+      "partOfSpeech": "prilog",
+      "usageNote": "Izražava snažnu želju ili uvjetnu mogućnost.",
+      "exampleItalian": "Magari potessi viaggiare di più!",
+      "exampleEnglish": "Kamo sreće da mogu više putovati!"
+    },
+    {
+      "lemma": "cioè",
+      "italian": "cioè",
+      "english": "odnosno, to jest, mislim",
+      "partOfSpeech": "uzvik",
+      "usageNote": "Izuzetno česta poštapalica za pojašnjavanje misli.",
+      "exampleItalian": "Ha detto che non verrà, cioè ha cambiato idea.",
+      "exampleEnglish": "Rekao je da neće doći, to jest promijenio je mišljenje."
+    },
+    {
+      "lemma": "pure",
+      "italian": "pure",
+      "english": "samo dajte, ionako, također",
+      "partOfSpeech": "prilog",
+      "usageNote": "Daje dopuštanje ili pojačava tvrdnju.",
+      "exampleItalian": "Dillo pure apertamente, non mi offendo.",
+      "exampleEnglish": "Reci to slobodno otvoreno, neću se uvrijediti."
+    },
+    {
+      "lemma": "sostenere",
+      "italian": "sostenere",
+      "english": "tvrditi, zastupati stav",
+      "partOfSpeech": "glagol",
+      "usageNote": "Čest u medijskim i političkim raspravama.",
+      "exampleItalian": "Il giornalista sosteneva che i dati fossero falsati.",
+      "exampleEnglish": "Novinar je tvrdio da su podaci bili krivotvoreni."
+    },
+    {
+      "lemma": "rivelare",
+      "italian": "rivelare",
+      "english": "otkriti, obznaniti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za iznošenje povjerljivih informacija.",
+      "exampleItalian": "Mi ha rivelato che avrebbe cambiato lavoro.",
+      "exampleEnglish": "Otkrio mi je da će promijeniti posao."
+    },
+    {
+      "lemma": "ribadire",
+      "italian": "ribadire",
+      "english": "ponovno naglasiti, potvrditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Kada sugovornik želi ponoviti svoj glavni argument.",
+      "exampleItalian": "Ha ribadito che le regole andavano rispettate.",
+      "exampleEnglish": "Ponovno je naglasio da se pravila moraju poštivati."
+    },
+    {
+      "lemma": "ipotizzare",
+      "italian": "ipotizzare",
+      "english": "pretpostavljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Izražavanje hipoteza u analizi.",
+      "exampleItalian": "Gli esperti ipotizzavano che la crisi sarebbe durata.",
+      "exampleEnglish": "Stručnjaci su pretpostavljali da će kriza potrajati."
+    },
+    {
+      "lemma": "riferire",
+      "italian": "riferire",
+      "english": "prenijeti vijest, izvijestiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Ključan glagol za neupravni govor.",
+      "exampleItalian": "Mi ha riferito che la riunione era stata annullata.",
+      "exampleEnglish": "Izvijestio me da je sastanak bio otkazan."
+    },
+    {
+      "lemma": "affermare",
+      "italian": "affermare",
+      "english": "ustvrditi",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalniji izraz za 'reći'.",
+      "exampleItalian": "Il direttore ha affermato che i risultati erano ottimi.",
+      "exampleEnglish": "Direktor je ustvrdio da su rezultati bili odlični."
+    },
+    {
+      "lemma": "contestare",
+      "italian": "contestare",
+      "english": "osporavati, protestirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Kada se otvoreno ne slažemo s nečijom tvrdnjom.",
+      "exampleItalian": "Molti lettori hanno contestato quell'articolo.",
+      "exampleEnglish": "Mnogi čitatelji su osporavali taj članak."
+    },
+    {
+      "lemma": "dubitare",
+      "italian": "dubitare",
+      "english": "sumnjati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Zahtijeva subjunktiv u zavisnoj rečenici.",
+      "exampleItalian": "Dubitavo che dicessero la verità.",
+      "exampleEnglish": "Sumnjao sam da govore istinu."
+    },
+    {
+      "lemma": "persuadere",
+      "italian": "persuadere",
+      "english": "uvjeriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često u povratnom obliku 'persuadersi'.",
+      "exampleItalian": "Non riuscivo a persuaderlo che si sbagliava.",
+      "exampleEnglish": "Nisam ga uspijevao uvjeriti da griješi."
+    },
+    {
+      "lemma": "alludere",
+      "italian": "alludere",
+      "english": "aludirati, namigivati na nešto",
+      "partOfSpeech": "glagol",
+      "usageNote": "Kada se govori neizravno.",
+      "exampleItalian": "A cosa alludevi quando hai detto quella frase?",
+      "exampleEnglish": "Na što si aludirao kad si izrekao tu rečenicu?"
+    },
+    {
+      "lemma": "promuovere",
+      "italian": "promuovere",
+      "english": "promovirati, unaprijediti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Može značiti i poticati neku inicijativu.",
+      "exampleItalian": "Hanno promosso una nuova campagna mediatica.",
+      "exampleEnglish": "Pokrenuli su novu medijsku kampanju."
+    },
+    {
+      "lemma": "travisare",
+      "italian": "travisare",
+      "english": "iskriviti, pogrešno protumačiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Kada netko namjerno ili nenamjerno krivo prenese riječi.",
+      "exampleItalian": "I media hanno travisato le sue dichiarazioni.",
+      "exampleEnglish": "Mediji su iskrivili njegove izjave."
+    },
+    {
+      "lemma": "oggettivo",
+      "italian": "oggettivo",
+      "english": "objektivan",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Za analizu bez emocija.",
+      "exampleItalian": "Cerchiamo di mantenere un punto di vista oggettivo.",
+      "exampleEnglish": "Pokušajmo zadržati objektivno gledište."
+    },
+    {
+      "lemma": "ambiguo",
+      "italian": "ambiguo",
+      "english": "nejasan, dvosmislen",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Kada situacija ili izjava ima više tumačenja.",
+      "exampleItalian": "Quel comunicato stampa era piuttosto ambiguo.",
+      "exampleEnglish": "To priopćenje za javnost bilo je prilično dvosmisleno."
+    }
+  ],
+  "dialogue": {
+    "setting": "U televizijskom studiju nakon debate o medijskom utjecaju, dvoje novinara raspravlja o tome što je gost zapravo izjavio u emisiji.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Hai sentito cosa ha dichiarato il ministro nell'intervista di ieri?",
+        "english": "Jesi li čuo što je ministar izjavio u jučerašnjem intervjuu?",
+        "note": "Uvod u temu s vremenskim okvirom.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Sì, ma secondo me i giornalisti hanno travisato completamente le sue parole.",
+        "english": "Jesam, ali po mom mišljenju novinari su u potpunosti iskrivili njegove riječi.",
+        "note": "Izražavanje osobnog stava uz neslaganje.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Ma insomma, ha sostenuto apertamente che lì la situazione economica non era affatto stabile.",
+        "english": "Ma dajte, otvoreno je tvrdio da ondje ekonomska situacija uopće nije bila stabilna.",
+        "note": "Primjer neupravnog govora s promjenom prostornog priloga (qui → lì).",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Non è mica vero! Ha detto che quel giorno la situazione presentava alcune criticità temporanee, cioè ben diverse da come le descrivono.",
+        "english": "Nije uopće istina! Rekao je da je tog dana situacija predstavljala neke privremene kritičnosti, to jest posve drugačije nego kako ih opisuju.",
+        "note": "Upotreba čestice 'mica' i 'cioè' za ispravljanje sugovornika.",
+        "keyTokens": [
+          {
+            "surface": "mica",
+            "lemma": "mica",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "nipošto, uopće (jača negaciju)",
+            "grammarNote": "Često u razgovornom jeziku s blagom dozom ironije."
+          },
+          {
+            "surface": "cioè",
+            "lemma": "cioè",
+            "partOfSpeech": "uzvik",
+            "contextualMeaning": "odnosno, to jest, mislim",
+            "grammarNote": "Izuzetno česta poštapalica za pojašnjavanje misli."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Appunto! È proprio quello che intendevo io quando ho affermato che i dati erano preoccupanti.",
+        "english": "Upravo tako! Točno to sam i ja mislio kad sam ustvrdio da su podaci bili zabrinjavajući.",
+        "note": "Korištenje čestice 'appunto' za slaganje.",
+        "keyTokens": [
+          {
+            "surface": "Appunto",
+            "lemma": "appunto",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "upravo tako, baš to",
+            "grammarNote": "Koristi se za potpuno slaganje s nečijom tvrdnjom."
+          }
+        ]
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Magari la situazione fosse così semplice! La realtà è che nessuno vuole rivelare la vera causa del problema.",
+        "english": "Kamo sreće da je situacija tako jednostavna! Realnost je da nitko ne želi otkriti pravi uzrok problema.",
+        "note": "Upotreba 'magari' s imperfektom subjunktiva za izražavanje snažne želje.",
+        "keyTokens": [
+          {
+            "surface": "Magari",
+            "lemma": "magari",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "kamo sreće, kad bi bar, možda",
+            "grammarNote": "Izražava snažnu želju ili uvjetnu mogućnost."
+          },
+          {
+            "surface": "rivelare",
+            "lemma": "rivelare",
+            "partOfSpeech": "glagol",
+            "contextualMeaning": "otkriti, obznaniti",
+            "grammarNote": "Koristi se za iznošenje povjerljivih informacija."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Mi ha riferito una fonte riservata che avrebbero presto cambiato strategia.",
+        "english": "Povjerljivi izvor mi je prenio da će uskoro promijeniti strategiju.",
+        "note": "Klasičan neupravni govor s pomakom u kondicional prošli.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Elena",
+        "italian": "Dillo pure apertamente se hai prove concrete, altrimenti sono solo ipotesi.",
+        "english": "Reci to slobodno otvoreno ako imaš čvrste dokaze, u suprotnom su to samo pretpostavke.",
+        "note": "Upotreba 'pure' za ohrabrenje/izazov.",
+        "keyTokens": [
+          {
+            "surface": "pure",
+            "lemma": "pure",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "samo dajte, ionako, također",
+            "grammarNote": "Daje dopuštanje ili pojačava tvrdnju."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Hai ragione, forse sto esagerando un poco.",
+        "english": "U pravu si, možda malo pretjerujem.",
+        "note": "Popuštanje u raspravi.",
+        "keyTokens": [
+          {
+            "surface": "forse",
+            "lemma": "forse",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "možda",
+            "grammarNote": "Izražava nesigurnost ili pretpostavku."
+          }
+        ]
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_1",
+      "sentenceWithBlank": "Ha confermato che ___ la situazione era molto tesa.",
+      "answer": "lì",
+      "distractors": [
+        "qui",
+        "qua",
+        "ora"
+      ],
+      "englishTranslation": "Potvrdio je da je ondje situacija bila vrlo napeta.",
+      "grammarTag": "reported_speech_past",
+      "explanationEnglish": "U neupravnom govoru u prošlosti 'qui' se mijenja u 'lì'.",
+      "whyExplanation": "Zato što se promjenom točke gledišta u prošlost lokalni prilog 'ovdje' pretvara u 'ondje'."
+    },
+    {
+      "id": "cloze_2",
+      "sentenceWithBlank": "Non è ___ facile come sembra dai giornali.",
+      "answer": "mica",
+      "distractors": [
+        "pure",
+        "magari",
+        "appunto"
+      ],
+      "englishTranslation": "Nije uopće tako lako kako se čini iz novina.",
+      "grammarTag": "pragmatic_particles",
+      "explanationEnglish": "Čestica 'mica' pojačava niječni oblik i daje razgovornu nijansu.",
+      "whyExplanation": "Zato što se 'mica' koristi unutar niječne strukture za izražavanje neslaganja."
+    },
+    {
+      "id": "cloze_3",
+      "sentenceWithBlank": "— È un problema complesso. — ___! Proprio quello che pensavo.",
+      "answer": "Appunto",
+      "distractors": [
+        "Mica",
+        "Magari",
+        "Forse"
+      ],
+      "englishTranslation": "— To je složen problem. — Upravo tako! Baš ono što sam mislio.",
+      "grammarTag": "pragmatic_particles",
+      "explanationEnglish": "'Appunto' potvrđuje da se u potpunosti slažemo sa sugovornikom.",
+      "whyExplanation": "Zato što znači 'upravo tako' i služi kao potvrda nečije izjave."
+    },
+    {
+      "id": "cloze_4",
+      "sentenceWithBlank": "Ci ha rivelato che ___ il giorno dopo.",
+      "answer": "sarebbero partiti",
+      "distractors": [
+        "partono",
+        "partiranno",
+        "partivano"
+      ],
+      "englishTranslation": "Otkrio nam je da će otputovati sljedeći dan.",
+      "grammarTag": "reported_speech_past",
+      "explanationEnglish": "Budućnost u neupravnom govoru u prošlosti postaje kondicional prošli (futuro nel passato).",
+      "whyExplanation": "Zato što se radnja koja se u prošlosti gledala kao buduća izražava pomoću 'sarebbero partiti'."
+    },
+    {
+      "id": "cloze_5",
+      "sentenceWithBlank": "___ potessi avere la tua stessa tranquillità!",
+      "answer": "Magari",
+      "distractors": [
+        "Mica",
+        "Appunto",
+        "Cioè"
+      ],
+      "englishTranslation": "Kamo sreće da imam tvoju smirenost!",
+      "grammarTag": "pragmatic_particles",
+      "explanationEnglish": "'Magari' u ovoj strukturi izražava iznimno snažnu želju.",
+      "whyExplanation": "Zato što se koristi s konjunktivom za izražavanje neostvarive ili željene nade."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb_1",
+      "infinitive": "sostenere",
+      "tense": "imperfetto",
+      "person": "lui",
+      "contextSentenceWithBlank": "Il direttore ___ che la notizia fosse vera.",
+      "conjugatedAnswer": "sosteneva",
+      "distractors": [
+        "sostiene",
+        "sosterrà",
+        "sostenne"
+      ],
+      "englishTranslation": "Direktor je tvrdio da je vijest bila istinita.",
+      "explanationEnglish": "Imperfekt glagola sostenere za treću osobu jednine u pripovijedanju."
+    },
+    {
+      "id": "verb_2",
+      "infinitive": "riferire",
+      "tense": "passato prossimo",
+      "person": "io",
+      "contextSentenceWithBlank": "Ti ___ che la riunione era stata rimandata.",
+      "conjugatedAnswer": "ho riferito",
+      "distractors": [
+        "riferisco",
+        "riferirò",
+        "riferivo"
+      ],
+      "englishTranslation": "Izvijestio sam te da je sastanak bio odgođen.",
+      "explanationEnglish": "Passato prossimo za radnju izvršenu u nedavnoj prošlosti."
+    },
+    {
+      "id": "verb_3",
+      "infinitive": "rivelare",
+      "tense": "trapassato prossimo",
+      "person": "lui",
+      "contextSentenceWithBlank": "Ci aveva già ___ quali fossero i suoi piani.",
+      "conjugatedAnswer": "rivelato",
+      "distractors": [
+        "rivela",
+        "rivelerà",
+        "rivelava"
+      ],
+      "englishTranslation": "Već nam je bio otkrio koji su bili njegovi planovi.",
+      "explanationEnglish": "Participle passato uz pomoćni glagol u imperfektu za trapassato prossimo."
+    },
+    {
+      "id": "verb_4",
+      "infinitive": "ipotizzare",
+      "tense": "condizionale passato",
+      "person": "loro",
+      "contextSentenceWithBlank": "Gli esperti ___ che la crisi potesse aggravarsi.",
+      "conjugatedAnswer": "avrebbero ipotizzato",
+      "distractors": [
+        "ipotizzavano",
+        "ipotizzeranno",
+        "ipotizzassero"
+      ],
+      "englishTranslation": "Stručnjaci bi bili pretpostavili da bi se kriza mogla pogoršati.",
+      "explanationEnglish": "Kondicional prošli za neostvarene hipoteze u prošlosti."
+    },
+    {
+      "id": "verb_5",
+      "infinitive": "travisare",
+      "tense": "passato remoto",
+      "person": "loro",
+      "contextSentenceWithBlank": "I media ___ completamente il senso del suo discorso.",
+      "conjugatedAnswer": "travisero",
+      "distractors": [
+        "travisavano",
+        "traviseranno",
+        "travisano"
+      ],
+      "englishTranslation": "Mediji su potpuno iskrivili smisao njegovog govora.",
+      "explanationEnglish": "Passato remoto za povijesne ili narativne radnje s naglaskom na dovršenost."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall_1",
+      "englishCue": "Prevezi na talijanski: Rekao je da ondje ne može ostati.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Ha detto che lì non poteva rimanere.",
+      "acceptableVariants": [
+        "Ha detto che lì non poteva restare"
+      ],
+      "keyGrammarPoint": "Upotreba neupravnog govora s promjenom qui -> lì i imperfektom."
+    },
+    {
+      "id": "recall_2",
+      "englishCue": "Prevezi na talijanski: Ma gle, situacija uopće nije jednostavna!",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Ma guarda che la situazione non è mica semplice!",
+      "acceptableVariants": [
+        "Ma guarda che la situazione non è mica facile!"
+      ],
+      "keyGrammarPoint": "Uporaba čestice 'mica' za pojačavanje negacije i govornog stila."
+    },
+    {
+      "id": "recall_3",
+      "englishCue": "Prevezi na talijanski: Upravo tako! Točno to sam i ja tvrdio.",
+      "spokenPauseSeconds": 4,
+      "targetItalian": "Appunto! È esattamente quello che sostenevo io.",
+      "acceptableVariants": [
+        "Appunto! Proprio quello che sostenevo io."
+      ],
+      "keyGrammarPoint": "Uporaba riječi 'appunto' za potpuno slaganje."
+    },
+    {
+      "id": "recall_4",
+      "englishCue": "Prevezi na talijanski: Kamo sreće da znam istinu!",
+      "spokenPauseSeconds": 4,
+      "targetItalian": "Magari sapessi la verità!",
+      "acceptableVariants": [
+        "Magari conoscessi la verità!"
+      ],
+      "keyGrammarPoint": "Upotreba 'magari' s imperfektom subjunktiva za izražavanje želje."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "mica",
+      "croatian": "nipošto, uopće (jača negaciju)"
+    },
+    {
+      "italian": "appunto",
+      "croatian": "upravo tako, baš to"
+    },
+    {
+      "italian": "magari",
+      "croatian": "kamo sreće, kad bi bar, možda"
+    },
+    {
+      "italian": "cioè",
+      "croatian": "odnosno, to jest, mislim"
+    },
+    {
+      "italian": "pure",
+      "croatian": "samo dajte, ionako, također"
+    },
+    {
+      "italian": "sostenere",
+      "croatian": "tvrditi, zastupati stav"
+    },
+    {
+      "italian": "rivelare",
+      "croatian": "otkriti, obznaniti"
+    },
+    {
+      "italian": "ribadire",
+      "croatian": "ponovno naglasiti, potvrditi"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Komentiraj medijsku vijest i izrazi neslaganje koristeći česticu 'mica' te neupravni govor u prošlosti.",
+      "targetItalian": "Non è mica vero che il giornalista ha detto quello; ha sostenuto che la situazione era complessa.",
+      "acceptableVariants": [
+        "Non è mica vero che il giornalista ha detto ciò, ha sostenuto che la situazione fosse complessa."
+      ],
+      "whyExplanation": "Kombinirajte 'mica' za negaciju i pravilno posložite neupravni govor s imperfektom."
+    },
+    {
+      "cueCroatian": "Složi se s nečijom tvrdnjom u debati koristeći 'appunto' i objasni što je sugovornik tvrdio jučer.",
+      "targetItalian": "Appunto! Ieri hai ribadito che quel progetto non avrebbe funzionato.",
+      "acceptableVariants": [
+        "Appunto! Ieri hai sostenuto che quel progetto non avrebbe funzionato."
+      ],
+      "whyExplanation": "Počnite s 'appunto' za slaganje, a zatim upotrijebite futur u prošlosti (avrebbe funzionato) za neupravni govor."
+    }
+  ]
+}

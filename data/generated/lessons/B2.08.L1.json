@@ -1,0 +1,674 @@
+{
+  "meta": {
+    "lessonId": "B2.08.L1",
+    "moduleId": "B2.08",
+    "cefrLevel": "B2",
+    "orderIndex": 1,
+    "title": "Gramatika: Složeni pronominalni glagoli (farcela, cavarsela, fregarsene)",
+    "objective": "Savladati naprednu upotrebu i slaganje višestrukih zamjeničkih čestica u složenim pronominalnim glagolima na razini B2.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "pronominal_verbs",
+      "verbi_procomplementari",
+      "idiomatic_clitics"
+    ],
+    "register": "informal"
+  },
+  "grammarNote": {
+    "headline": "Anatomija složenih pronominalnih glagola s česticama -cela, -sela, -ne",
+    "conciseRule": "Talijanski jezik obiluje glagolima koji spajaju povratnu zamjenicu i druge enklitičke čestice (ci, vi, ne, la) mijenjajući osnovno značenje glagola u idiomatizirane izraze. Pri tvorbi složenih vremena uvijek koriste pomoćni glagol 'essere', a prošli particip se slaže u rodu i broju s izravnim objektom koji je unutra zamaskiran.",
+    "quickHook": "U čemu je fora? Dok Hrvati koriste izraze poput 'snaći se' ili 'baš me briga', Talijani u istoj situaciji slažu prave matematičke formule od dviju ili tri slijepljene zamjenice! Pogledajmo kako se te čestice ponašaju u perfektu.",
+    "patternFormula": "[Osobna zamjenica] + [ci/vi/ne] + [la/le] + [pomoćni glagol ESSERE] + [particip složenog glagola u rodu i broju]",
+    "patternTable": [
+      {
+        "cue": "Farcela (uspjeti, izgurati do kraja)",
+        "form": "ce + la + fare",
+        "example": "Ce l'ho fatta!"
+      },
+      {
+        "cue": "Cavarsela (izvući se, snaći se)",
+        "form": "me + la + cavare",
+        "example": "Me la sono cavata benissimo."
+      },
+      {
+        "cue": "Fregarsene (mariti za nešto / ne mariti)",
+        "form": "me + ne + fregare",
+        "example": "Me ne frego totalmente."
+      },
+      {
+        "cue": "Andarsene (otići, pobjeći)",
+        "form": "me + ne + andare",
+        "example": "Se ne sono andati via."
+      },
+      {
+        "cue": "Prendersela (uvrijediti se, uzeti k srcu)",
+        "form": "te + la + prendere",
+        "example": "Te la sei presa troppo."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Slaganje participa u prošlom vremenu",
+        "croatianLogic": "Hrvatski glagoli u perfektu mijenjaju rod i broj samo prema subjektu (on je otišao, ona je otišla).",
+        "italianLogic": "Kod pronominalnih glagola poput 'farcela', particip se povlači za skrivenim ženskim objektom 'la', pa uvijek glasi 'fatta', bez obzira na subjekt.",
+        "takeaway": "Upamti: rečenica 'Non ce l'ho fatta' ima oblik participa u ženskom rodu jednine zbog enklitike 'la'."
+      }
+    ],
+    "commonTraps": [
+      "Korištenje pomoćnog glagola 'avere' umjesto obveznog 'essere'.",
+      "Nepravilno slaganje participa u rodu kada se koristi zamjenica 'la'.",
+      "Pogrešan redoslijed zamjeničkih čestica (npr. 'la ce' umjesto 'ce la')."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Ho celo fatto.",
+        "right": "Ce l'ho fatta.",
+        "explanation": "Složeni pronominalni glagoli uvijek traže pomoćni glagol 'essere' i particip ženskog roda 'fatta'."
+      },
+      {
+        "wrong": "Me sono andato via senza salutare.",
+        "right": "Me ne sono andato via senza salutare.",
+        "explanation": "Glagol 'andarsene' obavezno sadrži i česticu 'ne' uz povratnu zamjenicu."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Non preoccuparti, ce la faremo entro stasera.",
+        "english": "Ne brini se, uspjet ćemo do večeras.",
+        "highlight": "ce la faremo"
+      },
+      {
+        "italian": "Alla fine me la sono cavata con un ottimo voto.",
+        "english": "Na kraju sam se izvukao s odličnom ocjenom.",
+        "highlight": "me la sono cavata"
+      },
+      {
+        "italian": "Marco se ne infischia completamente dei consigli.",
+        "english": "Marco potpuno mari/ne mari za savjete.",
+        "highlight": "se ne infischia"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "farcela",
+      "italian": "farcela",
+      "english": "uspjeti, izdržati, moći to učiniti",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Izuzetno čisto u svakodnevnom govornom jeziku.",
+      "exampleItalian": "Tranquillo, ce la faremo insieme.",
+      "exampleEnglish": "Mirno, uspjeli bismo zajedno."
+    },
+    {
+      "lemma": "cavarsela",
+      "italian": "cavarsela",
+      "english": "izvući se, snalažljivo prebroditi situaciju",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Koristi se kada se netko dobro snađe bez tuđe pomoći.",
+      "exampleItalian": "Con l'inglese me la cavo abbastanza bene.",
+      "exampleEnglish": "S engleskim se snalazim sasvim dobro."
+    },
+    {
+      "lemma": "fregarsene",
+      "italian": "fregarsene",
+      "english": "baš me briga, ne mariti uopće",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Neformalno, kolokvijalno; može imati i grublji ton ovisno o kontekstu.",
+      "exampleItalian": "Me ne frego di quello che dicono gli altri.",
+      "exampleEnglish": "Baš me briga za ono što drugi govore."
+    },
+    {
+      "lemma": "andarsene",
+      "italian": "andarsene",
+      "english": "otići, pobjeći, napustiti mjesto",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Naglašava konačan odlazak s nekog mjesta.",
+      "exampleItalian": "È tardi, è meglio che ce ne andiamo.",
+      "exampleEnglish": "Kasno je, bolje je da odemo."
+    },
+    {
+      "lemma": "prendersela",
+      "italian": "prendersela",
+      "english": "uvrijediti se, uzeti si k srcu",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Često se koristi u niječnom obliku: 'Non te la prendere!'.",
+      "exampleItalian": "Non te la prendere per una battuta così sciocca.",
+      "exampleEnglish": "Nemoj to uzimati k srcu zbog tako glupe šale."
+    },
+    {
+      "lemma": "starci",
+      "italian": "starci",
+      "english": "pristati na nešto, sudjelovati u dogovoru",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Kratko i udarno kod prihvaćanja ponude.",
+      "exampleItalian": "Organizziamo una festa? Io ci sto!",
+      "exampleEnglish": "Organiziramo li tulum? Ja pristajem!"
+    },
+    {
+      "lemma": "filare",
+      "italian": "filare",
+      "english": "bježati, hitro se udaljiti",
+      "partOfSpeech": "glagol",
+      "usageNote": "U kombinaciji sa se: filarsene.",
+      "exampleItalian": "Appena ha visto il capo, se l'è svignata.",
+      "exampleEnglish": "Čim je vidio šefa, pobjegao je glavom bez obzira."
+    },
+    {
+      "lemma": "approfittarsene",
+      "italian": "approfittarsene",
+      "english": "iskoristiti nečiju dobrotu / situaciju",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Često ima negativnu konotaciju parazitiranja.",
+      "exampleItalian": "Lui è gentile e tu te ne approfitti sempre.",
+      "exampleEnglish": "On je ljubazan, a ti to uvijek iskorištavaš."
+    },
+    {
+      "lemma": "godersela",
+      "italian": "godersela",
+      "english": "uživati u životu, provoditi se",
+      "partOfSpeech": "pronominalni glagol",
+      "usageNote": "Tipično za opuštene trenutke i odmor.",
+      "exampleItalian": "Finalmente in ferie! Me la godo al mare.",
+      "exampleEnglish": "Konačno na godišnjem! Uživam na moru."
+    },
+    {
+      "lemma": "passarla",
+      "italian": "passarla liscia",
+      "english": "proći nekžnjeno, izvući se bez posljedica",
+      "partOfSpeech": "frazem",
+      "usageNote": "Koristi se kada netko izbjegne kaznu za prekršaj.",
+      "exampleItalian": "Pensi di passarla liscia dopo quello che hai fatto?",
+      "exampleEnglish": "Misliš li proći nekžnjeno nakon onoga što si učinio?"
+    },
+    {
+      "lemma": "botta",
+      "italian": "la botta",
+      "english": "udarac, šok, iznenadni trošak",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Često u idiomima poput 'che botta!'.",
+      "exampleItalian": "Che botta psicologica questo esame.",
+      "exampleEnglish": "Kakav psihički šok ovaj ispit."
+    },
+    {
+      "lemma": "spigliato",
+      "italian": "spigliato",
+      "english": "snalažljiv, okretan, promućuran",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje osobu koja se dobro snalazi u društvu.",
+      "exampleItalian": "È un ragazzo molto spigliato e sicuro di sé.",
+      "exampleEnglish": "On je vrlo snalažljiv i samouvjeren dečko."
+    },
+    {
+      "lemma": "impiccio",
+      "italian": "l'impiccio",
+      "english": "zapetljancija, gnjavaža, problem",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Neformalna riječ za kompliciranu situaciju.",
+      "exampleItalian": "Mi sono cacciato in un bel impiccio.",
+      "exampleEnglish": "Uvalio sam se u lijepu gnjavažu."
+    },
+    {
+      "lemma": "sbirciare",
+      "italian": "sbirciare",
+      "english": "baciti pogled, viriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Gledanje krajičkom oka.",
+      "exampleItalian": "Non sbirciare nel mio foglio!",
+      "exampleEnglish": "Nemoj viriti u moj papir!"
+    },
+    {
+      "lemma": "arrangiarsi",
+      "italian": "arrangiarsi",
+      "english": "snaći se, pobrinuti se sam za sebe",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Sinonim za snalažljivost u nedostatku sredstava.",
+      "exampleItalian": "Dobbiamo arrangiarci con quello che abbiamo.",
+      "exampleEnglish": "Moramo se snaći s onim što imamo."
+    },
+    {
+      "lemma": "disinvolto",
+      "italian": "disinvolto",
+      "english": "opušten, slobodan u ponašanju",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Pozitivna osobina u komunikaciji.",
+      "exampleItalian": "Ha risposto alle domande in modo molto disinvolto.",
+      "exampleEnglish": "Odgovorio je na pitanja vrlo opušteno."
+    },
+    {
+      "lemma": "impicciarsi",
+      "italian": "impicciarsi",
+      "english": "miješati se u tuđa posla",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Gotovo uvijek u negativnom kontekstu.",
+      "exampleItalian": "Non ti impicciare dei fatti miei!",
+      "exampleEnglish": "Ne miješaj se u moje stvari!"
+    },
+    {
+      "lemma": "stufarsi",
+      "italian": "stufarsi",
+      "english": "dosaditi mu, zasititi se nečega",
+      "partOfSpeech": "povratni glagol",
+      "usageNote": "Vrlo čest sinonim za 'annoiarsi' ili 'irritarsi'.",
+      "exampleItalian": "Mi sono stufato di aspettare.",
+      "exampleEnglish": "Dosta mi je čekanja / dosadilo mi je čekati."
+    },
+    {
+      "lemma": "piantarla",
+      "italian": "piantarla",
+      "english": "prestati s nečim, prekinuti gnjaviti",
+      "partOfSpeech": "frazem",
+      "usageNote": "Gotovo isključivo u imperativu: 'Piantala!'.",
+      "exampleItalian": "Piantala di fare il bambino!",
+      "exampleEnglish": "Prestani se ponašati kao dijete!"
+    },
+    {
+      "lemma": "balla",
+      "italian": "la balla",
+      "english": "laž, izmišljotina, glupost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "U kolokvijalnom govoru: 'raccontare balle'.",
+      "exampleItalian": "Non mi raccontare le solite balle.",
+      "exampleEnglish": "Nemoj mi pričati uobičajene laži."
+    }
+  ],
+  "dialogue": {
+    "setting": "Dva kolege u uredu raspravljaju o teškom projektu i pritiscima nadređenih.",
+    "register": "informal",
+    "lines": [
+      {
+        "speaker": "Matteo",
+        "italian": "Che giornata pesante! Sinceramente non so se ce la faremo a finire il report in tempo.",
+        "english": "Kakav težak dan! Iskreno ne znam hoćemo li uspjeti završiti izvještaj na vrijeme.",
+        "note": "Uporaba složenog glagola 'farcela' u budućem vremenu.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Ma dai, non ti abbattere! Te la cavi sempre benissimo con queste scadenze.",
+        "english": "Ma dajte, nemoj se obeshrabrivati! Uvijek se odlično snađeš s ovim rokovima.",
+        "note": "Izraz 'te la cavi' za iskazivanje snalažljivosti.",
+        "keyTokens": [
+          {
+            "surface": "sempre",
+            "lemma": "sempre",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "uvijek",
+            "grammarNote": "Prilog učestalosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Lo spero, ma il capo se l'è presa davvero molto per l'errore di ieri.",
+        "english": "Nadamo se, ali šef se jako uvrijedio zbog jučerašnje pogreške.",
+        "note": "Glagol 'prendersela' s povratnim značenjem.",
+        "keyTokens": [
+          {
+            "surface": "davvero",
+            "lemma": "davvero",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "zaista, stvarno",
+            "grammarNote": "Izražava potvrdu ili iznenađenje."
+          },
+          {
+            "surface": "molto",
+            "lemma": "molto",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "jako, mnogo",
+            "grammarNote": "Ispred pridjeva i priloga ne mijenja oblik."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "E tu fregatene! Se continua così, me ne vado in ferie anticipate.",
+        "english": "A ti se ne obaziri! Ako ovako nastavi, odoh ja na prijevremeni godišnji.",
+        "note": "Kombinacija 'fregatene' i 'andarsene'.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Facile a dirsi. Sai che lui se ne approfitta sempre della nostra disponibilità.",
+        "english": "Lako je to reći. Znaš da on uvijek iskorištava našu susretljivost.",
+        "note": "Glagol 'approfittarsene'.",
+        "keyTokens": [
+          {
+            "surface": "sempre",
+            "lemma": "sempre",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "uvijek",
+            "grammarNote": "Prilog učestalosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Hai ragione, però stavolta io ci sto a protestare insieme agli altri.",
+        "english": "Imaš pravo, ali ovaj put ja pristajem protestirati zajedno s ostalima.",
+        "note": "Izraz 'ci stare' znači pristati na plan.",
+        "keyTokens": [
+          {
+            "surface": "però",
+            "lemma": "però",
+            "partOfSpeech": "veznik",
+            "contextualMeaning": "ali, međutim",
+            "grammarNote": "Suprotni veznik, često u govornom jeziku."
+          }
+        ]
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Sul serio? Pensavo volessi passarla liscia senza esporti troppo.",
+        "english": "Ozbiljno? Mislio sam da se želiš izvući bez preuzimanja rizika.",
+        "note": "Frazem 'passarla liscia'.",
+        "keyTokens": [
+          {
+            "surface": "passarla liscia",
+            "lemma": "passarla",
+            "partOfSpeech": "frazem",
+            "contextualMeaning": "proći nekžnjeno, izvući se bez posljedica",
+            "grammarNote": "Koristi se kada netko izbjegne kaznu za prekršaj."
+          },
+          {
+            "surface": "troppo",
+            "lemma": "troppo",
+            "partOfSpeech": "prilog / pridjev",
+            "contextualMeaning": "previše",
+            "grammarNote": "Ispred pridjeva nepromjenjiv, ispred imenice se slaže u rodu i broju."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Ma no! Mi sono stufato di fare sempre la figura dello scemo.",
+        "english": "Ma ne! Dosta mi je toga da uvijek ispadam glup.",
+        "note": "Glagol 'stufarsi'.",
+        "keyTokens": [
+          {
+            "surface": "sempre",
+            "lemma": "sempre",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "uvijek",
+            "grammarNote": "Prilog učestalosti."
+          }
+        ]
+      },
+      {
+        "speaker": "Matteo",
+        "italian": "Va bene, allora ce la giocheremo fino in fondo.",
+        "english": "U redu, onda ćemo se boriti do samog kraja.",
+        "note": "Idiomatski izraz za borbu.",
+        "keyTokens": [
+          {
+            "surface": "allora",
+            "lemma": "allora",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "onda, dakle",
+            "grammarNote": "Čest diskursni marker u razgovoru."
+          }
+        ]
+      },
+      {
+        "speaker": "Luca",
+        "italian": "Esatto! Piantala di lamentarti e mettiamoci al lavoro.",
+        "english": "Tako je! Prestani se žaliti i primimo se posla.",
+        "note": "Imperativ 'piantala'.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_01",
+      "sentenceWithBlank": "Sono esausto, ma alla fine ___ l'ho fatta.",
+      "answer": "ce",
+      "distractors": [
+        "me",
+        "te",
+        "se"
+      ],
+      "englishTranslation": "Isrpljen sam, ali na kraju sam uspio.",
+      "grammarTag": "pronominal_verbs",
+      "explanationEnglish": "Dio izraza 'farcela' u prvoj osobi jednine jest čestica 'ce'.",
+      "whyExplanation": "Glagol zahtijeva strukturu 'ce la fare' pa nam treba 'ce' ispred objektnog 'l'."
+    },
+    {
+      "id": "cloze_02",
+      "sentenceWithBlank": "Se continui così con la lingua tedesca, ___ la caverai benissimo.",
+      "answer": "ti",
+      "distractors": [
+        "ci",
+        "ne",
+        "vi"
+      ],
+      "englishTranslation": "Ako tako nastaviš s njemačkim jezikom, snaći ćeš se odlično.",
+      "grammarTag": "pronominal_verbs",
+      "explanationEnglish": "U drugoj osobi jednine izraz 'cavarsela' koristi zamjenicu 'ti'.",
+      "whyExplanation": "Povratna čestica za 'tu' u sklopu glagola cavarsela je 'ti'."
+    },
+    {
+      "id": "cloze_03",
+      "sentenceWithBlank": "Non ___ frega niente di quello che dicono.",
+      "answer": "me",
+      "distractors": [
+        "ce",
+        "te",
+        "ve"
+      ],
+      "englishTranslation": "Baš me briga za ono što govore.",
+      "grammarTag": "pronominal_verbs",
+      "explanationEnglish": "Za prvo lice jednine kod 'fregarsene' koristimo 'me ne'.",
+      "whyExplanation": "Povratni dio glagola za 'io' glasi 'me', a slijedi ga 'ne'."
+    },
+    {
+      "id": "cloze_04",
+      "sentenceWithBlank": "È tardi, è meglio che ce ___ andiamo.",
+      "answer": "ne",
+      "distractors": [
+        "la",
+        "ci",
+        "vi"
+      ],
+      "englishTranslation": "Kasno je, bolje je da odemo.",
+      "grammarTag": "pronominal_verbs",
+      "explanationEnglish": "Glagol 'andarsene' uvijek sadrži česticu 'ne'.",
+      "whyExplanation": "Mada već imamo 'ce', obavezna komponenta za odlazak je 'ne'."
+    },
+    {
+      "id": "cloze_05",
+      "sentenceWithBlank": "Non ___ la prendere così sul personale!",
+      "answer": "te",
+      "distractors": [
+        "me",
+        "ce",
+        "si"
+      ],
+      "englishTranslation": "Nemoj to shvaćati tako osobno!",
+      "grammarTag": "pronominal_verbs",
+      "explanationEnglish": "U neformalnom imperativu za 'tu' (negativnom) koristimo 'te la'.",
+      "whyExplanation": "Zabrana za drugo lice jednine glasi 'non te la prendere'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb_01",
+      "infinitive": "farcela",
+      "tense": "passato prossimo",
+      "person": "io (m.)",
+      "contextSentenceWithBlank": "Alla fine ___ tutta la notte a studiare.",
+      "conjugatedAnswer": "ce l'ho fatta",
+      "distractors": [
+        "ce l'ho fatto",
+        "me la sono fatto",
+        "ce l'ho farsi"
+      ],
+      "englishTranslation": "Na kraju sam uspio probigati cijelu noć u učenju.",
+      "explanationEnglish": "Particip glagola 'farcela' slaže se sa ženskim rodom zamjenice 'la', pa glasi 'fatta'.",
+      "whyExplanation": "Bez obzira na rod subjekta, prisutnost objekta 'la' diktira oblik 'fatta'."
+    },
+    {
+      "id": "verb_02",
+      "infinitive": "cavarsela",
+      "tense": "passato prossimo",
+      "person": "noi",
+      "contextSentenceWithBlank": "Nonostante la crisi, ___ brillantemente.",
+      "conjugatedAnswer": "me la sono cavata",
+      "distractors": [
+        "ce la siamo cavati",
+        "te la sei cavata",
+        "ce la siamo cavata"
+      ],
+      "englishTranslation": "Unatoč krizi, izvukli smo se sjajno.",
+      "explanationEnglish": "Za prvo lice množine s glagolom 'cavarsela' koristimo 'ce la siamo cavata'.",
+      "whyExplanation": "Pomoćni glagol je 'essere', a povratna zamjenica za 'noi' je 'ci' koja ispred 'la' prelazi u 'ce'."
+    },
+    {
+      "id": "verb_03",
+      "infinitive": "andarsene",
+      "tense": "passato prossimo",
+      "person": "loro",
+      "contextSentenceWithBlank": "Subito dopo la riunione, ___ senza salutare.",
+      "conjugatedAnswer": "se ne sono andati",
+      "distractors": [
+        "si ne hanno andati",
+        "se ne sono andata",
+        "ci ne siamo andati"
+      ],
+      "englishTranslation": "Odmah nakon sastanka, otišli su bez pozdrava.",
+      "explanationEnglish": "Subjekt u množini ('loro') zahtijeva muški rod množine participa 'andati' s glagolom 'essere'.",
+      "whyExplanation": "Kod andarsene particip se slaže sa subjektom (za razliku od farcela gdje se slaže s la)."
+    },
+    {
+      "id": "verb_04",
+      "infinitive": "prendersela",
+      "tense": "passato prossimo",
+      "person": "tu (f.)",
+      "contextSentenceWithBlank": "Perché ___ per una sciocchezza?",
+      "conjugatedAnswer": "te la sei presa",
+      "distractors": [
+        "ti sei preso la",
+        "te la hai presa",
+        "ti la sei preso"
+      ],
+      "englishTranslation": "Zašto si se uvrijedila zbog sitnice?",
+      "explanationEnglish": "Drugo lice jednine za 'prendersela' u perfektu glasi 'te la sei presa'.",
+      "whyExplanation": "Povratna čestica 'ti' prelazi u 'te' ispred 'la', a pomoćni glagol je 'essere'."
+    },
+    {
+      "id": "verb_05",
+      "infinitive": "fregarsene",
+      "tense": "presente",
+      "person": "loro",
+      "contextSentenceWithBlank": "A loro non importa niente, ___ altamente.",
+      "conjugatedAnswer": "se ne fregano",
+      "distractors": [
+        "si ne fregano",
+        "ne se fregano",
+        "fregarsene loro"
+      ],
+      "englishTranslation": "Njima nije stalo ni do čega, potpuno ih briga.",
+      "explanationEnglish": "Treće lice množine prezenta glagola 'fregarsene' glasi 'se ne fregano'.",
+      "whyExplanation": "Redoslijed je uvijek povratna zamjenica pa 'ne', a zatim konjugirani glagol."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall_01",
+      "englishCue": "Reci na talijanskom: 'Uspio sam!' (muški rod)",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Ce l'ho fatta!",
+      "acceptableVariants": [
+        "Ce l'ho fatta",
+        "Ce l'ho fatta davvero!"
+      ],
+      "keyGrammarPoint": "Oblik glagola 'farcela' u 1. osobi jednine perfekta uvijek zahtijeva 'fatta'."
+    },
+    {
+      "id": "recall_02",
+      "englishCue": "Reci na talijanskom: 'Baš me briga za to.'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Me ne frego.",
+      "acceptableVariants": [
+        "Me ne frego",
+        "Me ne frego di questo."
+      ],
+      "keyGrammarPoint": "Struktura za 'mariti/ne mariti' koristi kombinaciju 'me ne'."
+    },
+    {
+      "id": "recall_03",
+      "englishCue": "Reci na talijanskom: 'Nemoj se (ti) uvrijediti!'",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Non te la prendere!",
+      "acceptableVariants": [
+        "Non te la prendere",
+        "Non te la prendere, eh!"
+      ],
+      "keyGrammarPoint": "Negativni imperativ glagola 'prendersela' za drugo lice jednine."
+    },
+    {
+      "id": "recall_04",
+      "englishCue": "Reci na talijanskom: 'Bolje je da odemo.'",
+      "spokenPauseSeconds": 7,
+      "targetItalian": "È meglio che ce ne andiamo.",
+      "acceptableVariants": [
+        "È meglio che ce ne andiamo",
+        "È meglio andarsene."
+      ],
+      "keyGrammarPoint": "Kombinacija konjunktiva prezenta s glagolom 'andarsene'."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "farcela",
+      "croatian": "uspjeti, izdržati, moći to učiniti"
+    },
+    {
+      "italian": "cavarsela",
+      "croatian": "izvući se, snalažljivo prebroditi situaciju"
+    },
+    {
+      "italian": "fregarsene",
+      "croatian": "baš me briga, ne mariti uopće"
+    },
+    {
+      "italian": "andarsene",
+      "croatian": "otići, pobjeći, napustiti mjesto"
+    },
+    {
+      "italian": "prendersela",
+      "croatian": "uvrijediti se, uzeti si k srcu"
+    },
+    {
+      "italian": "starci",
+      "croatian": "pristati na nešto, sudjelovati u dogovoru"
+    },
+    {
+      "italian": "filare",
+      "croatian": "bježati, hitro se udaljiti"
+    },
+    {
+      "italian": "approfittarsene",
+      "croatian": "iskoristiti nečiju dobrotu / situaciju"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Opiši kako se obično snalaziš u teškim situacijama na poslu koristeći izraz 'cavarsela'.",
+      "targetItalian": "Di solito me la cavo molto bene grazie alla mia esperienza e alla calma.",
+      "acceptableVariants": [
+        "Di solito me la cavo bene.",
+        "Me la cavo sempre con un po' di astuzia."
+      ],
+      "whyExplanation": "Koristite 'cavarsela' s odgovarajućom zamjenicom za prvo lice."
+    },
+    {
+      "cueCroatian": "Reci svom prijatelju da ti je dosta čekanja i da želiš otići.",
+      "targetItalian": "Mi sono stufato di aspettare, adesso me ne vado.",
+      "acceptableVariants": [
+        "Mi sono stufato, ce ne andiamo?",
+        "Basta, me ne vado via."
+      ],
+      "whyExplanation": "Spojite povratni glagol 'stufarsi' i 'andarsene'."
+    }
+  ]
+}

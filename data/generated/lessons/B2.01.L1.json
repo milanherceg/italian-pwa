@@ -1,0 +1,618 @@
+{
+  "meta": {
+    "lessonId": "B2.01.L1",
+    "moduleId": "B2.01",
+    "cefrLevel": "B2",
+    "orderIndex": 1,
+    "title": "Gramatika: Imperfekt i pluskvamperfekt subjunktiva u pogodbene rečenice",
+    "objective": "Usvajanje građe i uporabe congiuntivo imperfetta i trapassata za izražavanje prošlih želja, žaljenja i hipotetskih uvjeta.",
+    "estimatedMinutes": 18,
+    "grammarTags": [
+      "congiuntivo_imperfetto",
+      "congiuntivo_trapassato",
+      "magari_wishes"
+    ],
+    "register": "neutral"
+  },
+  "grammarNote": {
+    "headline": "Izražavanje hipotetskih stanja i prošlih želja",
+    "conciseRule": "Congiuntivo imperfetto rabi se u zavisnim rečenicama iza glagola u prošlom ili kondicionalnom vremenu kada izražavamo subjektivno stajalište ili uvjet (se fossi ricco...). Congiuntivo trapassato (pomoćni glagol u imperfektu subjunktiva + particip) rabi se za neostvarene radnje u prošlosti, često uz 'magari' za izražavanje kasnog žaljenja.",
+    "quickHook": "U čemu je fora? Talijanski koristi prošla vremena subjunktiva za situacije koje se nisu dogodile ili su čista fikcija. Ako mi u hrvatskom kažemo 'Da sam barem znao', Talijani pale tešku artiljeriju: 'Magari avessi saputo!'",
+    "patternFormula": "Se + Congiuntivo Imperfetto/Trapassato + Condizionale Presente/Passato",
+    "patternTable": [
+      {
+        "cue": "io (essere) - imperfetto",
+        "form": "fossi",
+        "example": "Se io fossi in te, accetterei."
+      },
+      {
+        "cue": "tu (avere) - imperfetto",
+        "form": "avessi",
+        "example": "Se tu avessi più tempo..."
+      },
+      {
+        "cue": "lui/lei (parlare) - imperfetto",
+        "form": "parlasse",
+        "example": "Vorrebbe che lui parlasse chiaro."
+      },
+      {
+        "cue": "noi (fare) - imperfetto",
+        "form": "facessimo",
+        "example": "Se facessimo un viaggio..."
+      },
+      {
+        "cue": "voi (avere) - trapassato",
+        "form": "aveste avuto",
+        "example": "Se voi aveste saputo la verità..."
+      },
+      {
+        "cue": "loro (essere) - trapassato",
+        "form": "fossero andati",
+        "example": "Magari fossero partiti prima!"
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Izražavanje uvjeta (If-clauses)",
+        "croatianLogic": "Hrvatski koristi veznik 'da' + prezent/imperfekt (da imam, da sam imao) ili samo imperfekt u složenim rečenicama.",
+        "italianLogic": "Talijanski striktno spaja veznik 'se' s congiuntivo imperfetto ili trapassato u zavisnoj klauzuli.",
+        "takeaway": "Nakon 'se' u hipotetskim rečenicama nikada ne dolazi indikativ u ovim strukturama."
+      },
+      {
+        "aspect": "Žaljenje za prošlošću (Magari)",
+        "croatianLogic": "Hrvatski koristi 'Da mi je bar' ili 'Samo kad bih' uz odgovarajući glagolski oblik.",
+        "italianLogic": "Talijanski koristi riječ 'magari' praćenu isključivo s congiuntivo imperfetto (za sadašnjost) ili trapassato (za prošlost).",
+        "takeaway": "Magari + subjunktiv je ključan idiomatski izraz za žaljenje."
+      }
+    ],
+    "commonTraps": [
+      "Miješanje kondizionala i subjunktiva unutar iste rečenice nakon veznika 'se'.",
+      "Korištenje indikativa umjesto congiuntiva trapassato uz izraz 'magari'."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Se avrei soldi, comprerei una macchina.",
+        "right": "Se avessi soldi, comprerei una macchina.",
+        "explanation": "Nakon veznika 'se' u hipotetskim rečenicama nikada ne ide kondizional (avrei), već congiuntivo imperfetto (avessi)."
+      },
+      {
+        "wrong": "Magari ho studiato di più!",
+        "right": "Magari avessi studiato di più!",
+        "explanation": "Uz 'magari' za neostvarenu želju u prošlosti obavezno se koristi congiuntivo trapassato."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Se tu fossi arrivato in orario, non avremmo perso il treno.",
+        "english": "Da si stigao na vrijeme, ne bismo propustili vlak.",
+        "highlight": "fossi arrivato"
+      },
+      {
+        "italian": "Magari avessi accettato quell'offerta di lavoro l'anno scorso!",
+        "english": "Da sam bar prihvatio tu ponudu za posao prošle godine!",
+        "highlight": "avessi accettato"
+      },
+      {
+        "italian": "Dubitavo che loro capissero la gravità della situazione.",
+        "english": "Sumnjao sam da oni shvaćaju ozbiljnost situacije.",
+        "highlight": "capissero"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "magari",
+      "italian": "magari",
+      "english": "kamo sreće, da barem, možda",
+      "partOfSpeech": "prilog",
+      "usageNote": "Često se koristi za izražavanje snažne želje u kombinaciji sa subjunktivom.",
+      "exampleItalian": "Magari potessi tornare indietro nel tempo.",
+      "exampleEnglish": "Kamo sreće da mogu vratiti vrijeme natrag."
+    },
+    {
+      "lemma": "dubitare",
+      "italian": "dubitare (di)",
+      "english": "sumnjati (u)",
+      "partOfSpeech": "glagol",
+      "usageNote": "Zahtijeva congiuntivo u zavisnoj rečenici kada postoji promjena subjekta.",
+      "exampleItalian": "Dubito che lui sappia la verità.",
+      "exampleEnglish": "Sumnjam da on zna istinu."
+    },
+    {
+      "lemma": "rimpianto",
+      "italian": "il rimpianto",
+      "english": "žaljenje, kajanje",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Ozbiljna riječ za duboko unutarnje žaljenje za propuštenim prilikama.",
+      "exampleItalian": "Ho molti rimpianti riguardo al passato.",
+      "exampleEnglish": "Imam mnoga žaljenja u vezi s prošlošću."
+    },
+    {
+      "lemma": "ipotetico",
+      "italian": "ipotetico, ipotetica",
+      "english": "hipotetski, pretpostavljen",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Koristi se u opisivanju nerealnih uvjeta.",
+      "exampleItalian": "Facciamo un discorso puramente ipotetico.",
+      "exampleEnglish": "Vodimo čisto hipotetski razgovor."
+    },
+    {
+      "lemma": "rimediare",
+      "italian": "rimediare",
+      "english": "ispraviti, nadoknaditi, popraviti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često u kontekstu ispravljanja grešaka ili štete.",
+      "exampleItalian": "Ormai è tardi per rimediare all'errore.",
+      "exampleEnglish": "Sada je kasno ispraviti pogrešku."
+    },
+    {
+      "lemma": "fallimento",
+      "italian": "il fallimento",
+      "english": "neuspjeh, propast",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Može se odnositi na poslovni ili osobni krah.",
+      "exampleItalian": "Il progetto si è concluso con un fallimento totale.",
+      "exampleEnglish": "Projekt je završio potpunim neuspjehom."
+    },
+    {
+      "lemma": "condizione",
+      "italian": "la condizione",
+      "english": "uvjet, stanje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Temeljna riječ za sklapanje pogodbi i postavljanje uvjeta.",
+      "exampleItalian": "Accetto la proposta a una sola condizione.",
+      "exampleEnglish": "Prihvaćam prijedlog pod samo jednim uvjetom."
+    },
+    {
+      "lemma": "speranza",
+      "italian": "la speranza",
+      "english": "nada",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Glagol sperare obično traži congiuntivo presente, ali u prošlim kontekstima traži imperfetto.",
+      "exampleItalian": "Nutrivo la speranza che tu capissi.",
+      "exampleEnglish": "Gajio sam nadu da ćeš shvatiti."
+    },
+    {
+      "lemma": "delusione",
+      "italian": "la delusione",
+      "english": "razočaranje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Čest emocionalni ishod neispunjenih očekivanja.",
+      "exampleItalian": "La sua reazione è stata una grande delusione.",
+      "exampleEnglish": "Njegova reakcija bila je veliko razočaranje."
+    },
+    {
+      "lemma": "presupposto",
+      "italian": "il presupposto",
+      "english": "pretpostavka, polazna točka",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u formalnoj raspravi i analizi.",
+      "exampleItalian": "Partiamo da un presupposto errato.",
+      "exampleEnglish": "Polazimo od pogrešne pretpostavke."
+    },
+    {
+      "lemma": "ipotizzare",
+      "italian": "ipotizzare",
+      "english": "pretpostavljati, nagađati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Glagol koji uvodi teorije i moguće scenarije.",
+      "exampleItalian": "È difficile ipotizzare cosa accadrà domani.",
+      "exampleEnglish": "Teško je pretpostaviti što će se dogoditi sutra."
+    },
+    {
+      "lemma": "smentire",
+      "italian": "smentire",
+      "english": "opovrgnuti, demantirati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često se koristi u medijima i službenoj komunikaciji.",
+      "exampleItalian": "Il ministro ha voluto smentire le voci.",
+      "exampleEnglish": "Ministar je želio opovrgnuti glasine."
+    },
+    {
+      "lemma": "prevenire",
+      "italian": "prevenire",
+      "english": "spriječiti, preduhitriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Poznata izreka: meglio prevenire che curare (bolje spriječiti nego liječiti).",
+      "exampleItalian": "Bisogna prevenire simili incidenti.",
+      "exampleEnglish": "Treba spriječiti slične incidente."
+    },
+    {
+      "lemma": "valutare",
+      "italian": "valutare",
+      "english": "procijeniti, vrednovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se pri donošenju promišljenih odluka.",
+      "exampleItalian": "Vorrei valutare tutte le opzioni prima di decidere.",
+      "exampleEnglish": "Volio bih procijeniti sve opcije prije nego što odlučim."
+    },
+    {
+      "lemma": "scelta",
+      "italian": "la scelta",
+      "english": "izbor, odluka",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Temeljni pojam pri razmatranju prošlih odluka i posljedica.",
+      "exampleItalian": "Ogni scelta comporta delle conseguenze.",
+      "exampleEnglish": "Svaki izbor nosi određene posljedice."
+    },
+    {
+      "lemma": "incertezza",
+      "italian": "l'incertezza",
+      "english": "nesigurnost, neizvjesnost",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Stanje uma koje često potiče uporabu subjunktiva.",
+      "exampleItalian": "Viviamo in un periodo di grande incertezza.",
+      "exampleEnglish": "Živimo u razdoblju velike neizvjesnosti."
+    },
+    {
+      "lemma": "soluzione",
+      "italian": "la soluzione",
+      "english": "rješenje",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ishod rješavanja problema ili dileme.",
+      "exampleItalian": "Dobbiamo trovare una soluzione condivisa.",
+      "exampleEnglish": "Moramo pronaći zajedničko rješenje."
+    },
+    {
+      "lemma": "immaginare",
+      "italian": "immaginare",
+      "english": "zamišljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Često uvodi hipotetske svjetove i maštanja.",
+      "exampleItalian": "Immagina se tu fossi al mio posto.",
+      "exampleEnglish": "Zamisli da si ti na mom mjestu."
+    },
+    {
+      "lemma": "deludere",
+      "italian": "deludere",
+      "english": "razočarati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Povratni oblik deludersi znači razočarati se.",
+      "exampleItalian": "Non volevo deludere le tue aspettative.",
+      "exampleEnglish": "Nisam htio razočarati tvoja očekivanja."
+    },
+    {
+      "lemma": "conseguenza",
+      "italian": "la conseguenza",
+      "english": "posljedica",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Ishod neke radnje ili odluke.",
+      "exampleItalian": "Queste sono le conseguenze delle nostre azioni.",
+      "exampleEnglish": "Ovo su posljedice naših postupaka."
+    }
+  ],
+  "dialogue": {
+    "setting": "Dva prijatelja u kafiću analiziraju prošle poslovne odluke i razgovaraju o tome što bi bilo kad bi bilo.",
+    "register": "neutral",
+    "lines": [
+      {
+        "speaker": "Marco",
+        "italian": "Se avessimo accettato quella proposta l'anno scorso, adesso la nostra azienda sarebbe milionaria.",
+        "english": "Da smo prihvatili tu ponudu prošle godine, naša bi tvrtka sada bila milijunska.",
+        "note": "Klasična pogodbena rečenica trećeg tipa s miješanim vremenima.",
+        "keyTokens": [
+          {
+            "surface": "adesso",
+            "lemma": "adesso",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "sada",
+            "grammarNote": "Vremenski prilog u svakodnevnom govoru."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ma per favore, Marco! Magari fosse così semplice.",
+        "english": "Daj molim te, Marco! Kamo sreće da je to tako jednostavno.",
+        "note": "Uporaba riječi 'magari' s imperfektom subjunktiva za trenutnu želju.",
+        "keyTokens": [
+          {
+            "surface": "Magari",
+            "lemma": "magari",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "kamo sreće, da barem, možda",
+            "grammarNote": "Često se koristi za izražavanje snažne želje u kombinaciji sa subjunktivom."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Dici sul serio? Io dubito che noi avremmo potuto trovare un socio migliore di lui.",
+        "english": "Govoriš li ozbiljno? Sumnjam da smo mogli naći boljeg partnera od njega.",
+        "note": "Glagol dubitare traži congiuntivo u zavisnoj rečenici.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Io invece temevo che quell'accordo ci portasse dritto al fallimento.",
+        "english": "Ja sam se pak bojala da bi nas taj dogovor odveo ravno u propast.",
+        "note": "Glavni glagol u imperfektu (temevo) otvara vrata congiuntivu imperfettu (portasse).",
+        "keyTokens": [
+          {
+            "surface": "invece",
+            "lemma": "invece",
+            "partOfSpeech": "prilog / veznik",
+            "contextualMeaning": "umjesto toga, naprotiv",
+            "grammarNote": "Ističe kontrast između dviju radnji."
+          },
+          {
+            "surface": "fallimento",
+            "lemma": "fallimento",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "neuspjeh, propast",
+            "grammarNote": "Može se odnositi na poslovni ili osobni krah."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Se tu fossi stata un po' più coraggiosa, le cose sarebbero andate diversamente.",
+        "english": "Da si bila malo hrabrija, stvari bi išle drugačije.",
+        "note": "Još jedan primjer hipotetskog uvjeta u prošlosti.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Magari avessi ascoltato il mio istinto invece di dare retta a te!",
+        "english": "Da sam bar poslušala svoj instinkt umjesto što sam slušala tebe!",
+        "note": "Magari + trapassato subjunktiva izražava duboko žaljenje za prošlosti.",
+        "keyTokens": [
+          {
+            "surface": "Magari",
+            "lemma": "magari",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "kamo sreće, da barem, možda",
+            "grammarNote": "Često se koristi za izražavanje snažne želje u kombinaciji sa subjunktivom."
+          },
+          {
+            "surface": "invece",
+            "lemma": "invece",
+            "partOfSpeech": "prilog / veznik",
+            "contextualMeaning": "umjesto toga, naprotiv",
+            "grammarNote": "Ističe kontrast između dviju radnji."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Adesso è facile parlare. Se potessi tornare indietro, farei esattamente la stessa scelta.",
+        "english": "Sada je lako pričati. Kad bih mogao vratiti vrijeme, učinio bih potpuno isti izbor.",
+        "note": "Prebacivanje s prošlosti na sadašnju hipotetsku situaciju.",
+        "keyTokens": [
+          {
+            "surface": "Adesso",
+            "lemma": "adesso",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "sada",
+            "grammarNote": "Vremenski prilog u svakodnevnom govoru."
+          },
+          {
+            "surface": "scelta",
+            "lemma": "scelta",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "izbor, odluka",
+            "grammarNote": "Temeljni pojam pri razmatranju prošlih odluka i posljedica."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Non ne sono così sicura. Vorrei che tu ammettessi almeno una volta di aver sbagliato.",
+        "english": "Nisam u to tako sigurna. Voljela bih da barem jednom priznaš da si pogriješio.",
+        "note": "Vorrei che + congiuntivo imperfetto za izražavanje želje.",
+        "keyTokens": [
+          {
+            "surface": "Vorrei",
+            "lemma": "volere",
+            "partOfSpeech": "glagol (kondicional)",
+            "contextualMeaning": "želio/željela bih",
+            "grammarNote": "Pristojan oblik za narudžbu ili molbu."
+          }
+        ]
+      },
+      {
+        "speaker": "Marco",
+        "italian": "Va bene, ammetto che se le cose fossero andate diversamente, forse avremmo avuto più margini.",
+        "english": "U redu, priznajem da su stvari išle drugačije, možda bismo imali više prostora.",
+        "note": "Fossero andate predstavlja congiuntivo trapassato.",
+        "keyTokens": [
+          {
+            "surface": "forse",
+            "lemma": "forse",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "možda",
+            "grammarNote": "Izražava nesigurnost ili pretpostavku."
+          }
+        ]
+      },
+      {
+        "speaker": "Giulia",
+        "italian": "Ecco, vedi? Non era poi così difficile ammetterlo.",
+        "english": "Eto vidiš? Nije bilo tako teško to priznati.",
+        "note": "Završni pomirljivi ton.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_01",
+      "sentenceWithBlank": "Se tu ___ in mio possesso tutte le informazioni necessarie, avresti agito diversamente.",
+      "answer": "avessi avuto",
+      "distractors": [
+        "avresti avuto",
+        "avessi",
+        "avrai avuto"
+      ],
+      "englishTranslation": "Da si imao sve potrebne informacije u svom posjedu, postupio bi drugačije.",
+      "grammarTag": "congiuntivo_trapassato",
+      "explanationEnglish": "Uvjetni dio rečenice u prošlosti traži congiuntivo trapassato (avessi avuto).",
+      "whyExplanation": "Jer se radnja odvija u pretprošlosti kao preduvjet za prošli kondicional u glavnoj rečenici."
+    },
+    {
+      "id": "cloze_02",
+      "sentenceWithBlank": "Magari noi ___ un'altra occasione per dimostrare il nostro valore!",
+      "answer": "avessimo",
+      "distractors": [
+        "abbiamo",
+        "avremmo",
+        "avevamo"
+      ],
+      "englishTranslation": "Da nam je barem nova prilika da dokažemo svoju vrijednost!",
+      "grammarTag": "congiuntivo_imperfetto",
+      "explanationEnglish": "Uz riječ 'magari' za izražavanje sadašnje želje koristi se congiuntivo imperfetto (avessimo).",
+      "whyExplanation": "Jer izražavamo neostvarivu želju u sadašnjosti."
+    },
+    {
+      "id": "cloze_03",
+      "sentenceWithBlank": "Dubitavo che loro mi ___ la verità durante la riunione.",
+      "answer": "dissero",
+      "distractors": [
+        "dicono",
+        "dicessero",
+        "diranno"
+      ],
+      "englishTranslation": "Sumnjao sam da su mi rekli istinu tijekom sastanka.",
+      "grammarTag": "congiuntivo_imperfetto",
+      "explanationEnglish": "Glavni glagol u prošlom vremenu (dubitavo) zahtijeva congiuntivo imperfetto u zavisnoj rečenici za istovremenu radnju.",
+      "whyExplanation": "Jer sumnja i govorenje se odvijaju u istoj prošloj vremenskoj ravnini."
+    },
+    {
+      "id": "cloze_04",
+      "sentenceWithBlank": "Se lei ___ prima con il direttore, avrebbe evitato questo malinteso.",
+      "answer": "avesse parlato",
+      "distractors": [
+        "parlasse",
+        "parlerebbe",
+        "ha parlato"
+      ],
+      "englishTranslation": "Da je ona razgovarala s ravnateljem ranije, izbjegla bi ovaj nesporazum.",
+      "grammarTag": "congiuntivo_trapassato",
+      "explanationEnglish": "Uvjetna klauzula za prošlost zahtijeva pomoćni glagol u imperfektu subjunktiva + particip (avesse parlato).",
+      "whyExplanation": "Jer je uvjet nerealiziran u prošlosti."
+    },
+    {
+      "id": "cloze_05",
+      "sentenceWithBlank": "Vorrei tanto che tu mi ___ di più quando parlo di questi problemi.",
+      "answer": "ascoltassi",
+      "distractors": [
+        "ascolti",
+        "ascolteresti",
+        "ascoltava"
+      ],
+      "englishTranslation": "Jako bih volio da me više slušaš kada govorim o tim problemima.",
+      "grammarTag": "congiuntivo_imperfetto",
+      "explanationEnglish": "Nakon izraza želje 'vorrei che' slijedi congiuntivo imperfetto (ascoltassi).",
+      "whyExplanation": "Jer izražavamo trenutnu subjektivnu želju prema drugoj osobi."
+    },
+    {
+      "id": "cloze_06",
+      "sentenceWithBlank": "Magari tu ___ fatto quella scelta azzardata l'anno scorso!",
+      "answer": "non avessi",
+      "distractors": [
+        "non hai",
+        "non avresti",
+        "non fossi"
+      ],
+      "englishTranslation": "Da bar nisi donio tu rizičnu odluku prošle godine!",
+      "grammarTag": "congiuntivo_trapassato",
+      "explanationEnglish": "Izraz žaljenja za prošlosti uz 'magari' traži trapassato subjunktiva (non avessi fatto).",
+      "whyExplanation": "Jer se žalimo na konkretan događaj u prošlosti koji se već dogodio."
+    }
+  ],
+  "verbDrills": [],
+  "activeRecallDrills": [
+    {
+      "id": "recall_01",
+      "englishCue": "Da sam barem znao istinu na vrijeme!",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Magari avessi saputo la verità in tempo!",
+      "acceptableVariants": [
+        "Magari avessi saputo la verità per tempo!"
+      ],
+      "keyGrammarPoint": "Uporaba riječi 'magari' s congiuntivo trapassato za izražavanje prošlog žaljenja."
+    },
+    {
+      "id": "recall_02",
+      "englishCue": "Da si bio na mom mjestu, razumio bi me.",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Se tu fossi stato al mio posto, mi avresti capito.",
+      "acceptableVariants": [
+        "Se fossi stato al mio posto, mi avresti capito."
+      ],
+      "keyGrammarPoint": "Pogodbena rečenica s congiuntivo trapassato i passato condizionale."
+    },
+    {
+      "id": "recall_03",
+      "englishCue": "Sumnjao sam da je on shvatio ozbiljnost situacije.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Dubitavo che lui avesse capito la gravità della situazione.",
+      "acceptableVariants": [
+        "Dubitavo che avesse capito la gravità della situazione."
+      ],
+      "keyGrammarPoint": "Glavni glagol u prošlosti + congiuntivo trapassato za prethodnu radnju."
+    },
+    {
+      "id": "recall_04",
+      "englishCue": "Kamo sreće da smo mogli promijeniti odluku!",
+      "spokenPauseSeconds": 6,
+      "targetItalian": "Magari avessimo potuto cambiare la decisione!",
+      "acceptableVariants": [
+        "Magari avessimo potuto modificare la decisione!"
+      ],
+      "keyGrammarPoint": "Magari + trapassato subjunktiva modalnog glagola potere."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "magari",
+      "croatian": "kamo sreće, da barem, možda"
+    },
+    {
+      "italian": "dubitare (di)",
+      "croatian": "sumnjati (u)"
+    },
+    {
+      "italian": "il rimpianto",
+      "croatian": "žaljenje, kajanje"
+    },
+    {
+      "italian": "ipotetico, ipotetica",
+      "croatian": "hipotetski, pretpostavljen"
+    },
+    {
+      "italian": "rimediare",
+      "croatian": "ispraviti, nadoknaditi, popraviti"
+    },
+    {
+      "italian": "il fallimento",
+      "croatian": "neuspjeh, propast"
+    },
+    {
+      "italian": "la condizione",
+      "croatian": "uvjet, stanje"
+    },
+    {
+      "italian": "la speranza",
+      "croatian": "nada"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Izrazi žaljenje za nekom odlukom koju si donio prošle godine koristeći 'magari'.",
+      "targetItalian": "Magari avessi scelto un'altra università l'anno scorso!",
+      "acceptableVariants": [
+        "Magari avessi cambiato lavoro l'anno scorso!"
+      ],
+      "whyExplanation": "Iskoristi 'magari' praćen s congiuntivo trapassato za uvjerljivo izražavanje prošlog žaljenja."
+    },
+    {
+      "cueCroatian": "Opiši hipotetsku situaciju: da imaš više slobodnog vremena, što bi učinio?",
+      "targetItalian": "Se avessi più tempo libero, viaggerei molto di più in tutto il mondo.",
+      "acceptableVariants": [
+        "Se avessi più tempo, leggerei molti più libri."
+      ],
+      "whyExplanation": "Kombiniraj congiuntivo imperfetto u uvjetnom dijelu i kondicional u glavnoj rečenici."
+    }
+  ]
+}

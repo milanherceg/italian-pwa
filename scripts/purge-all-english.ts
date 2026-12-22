@@ -427,13 +427,16 @@ async function processSlots(
   for (const slot of slots) {
     const current = slot.get();
     if (!current) continue;
-    const prepass = applyLocalEnglishPrepass(current);
-    if (prepass && prepass !== current) {
-      slot.set(prepass);
+    let next = applyLocalEnglishPrepass(current) ?? current;
+    if (/\bcroissant\b/i.test(next)) {
+      next = next.replace(/\bcroissant\b/gi, "kroasan");
+    }
+    if (next !== current) {
+      slot.set(next);
       diffs.push({
         path: slot.path,
         oldVal: current,
-        newVal: prepass,
+        newVal: next,
         source: "local-prepass",
       });
     }
@@ -463,6 +466,69 @@ async function processSlots(
       console.error(
         `[warn] Gemini Stage 2 failed for ${label} (${err instanceof Error ? err.message : String(err)}) — continuing.`
       );
+    }
+  }
+
+  // Stage 3: Targeted mandatory repair for anything still flagged by detectLeakedEnglish
+  if (ai && slots.length > 0) {
+    const stillFlagged = slots
+      .map((slot, index) => ({ slot, index, text: slot.get() ?? "" }))
+      .filter((item) => Boolean(detectLeakedEnglish(item.text)));
+
+    if (stillFlagged.length > 0) {
+      try {
+        const targetedPayload = stillFlagged.map((item) => ({
+          index: item.index,
+          italian: item.slot.italianSource,
+          text: item.text,
+        }));
+        const targetedPrompt = `Sljedeće stavke (${label}) još uvijek sadrže engleski jezik, engleske fraze u zagradama ili ćirilicu.
+Prevedi i ispravi SVAKU stavku iz ovog popisa na 100% prirodan, standardni hrvatski jezik (latinica, bez engleskih riječi i bez ćirilice).
+Zadrži citirane talijanske primjere u navodnicima (npr. 'Cornetto vuoto', 'dovrebbe').
+Vrati JSON { "fixes": [ { "index": <broj>, "replacementHr": "<ispravljen hrvatski tekst>" } ] } za SVAKI index iz popisa.
+
+Stavke:
+${JSON.stringify(targetedPayload)}`;
+
+        for (const modelId of FALLBACK_MODELS) {
+          try {
+            const response = await ai.models.generateContent({
+              model: modelId,
+              contents: [{ role: "user", parts: [{ text: targetedPrompt }] }],
+              config: {
+                responseMimeType: "application/json",
+                responseJsonSchema: z.toJSONSchema(GeminiFixResponseSchema),
+                temperature: 0.1,
+              },
+            });
+            const rawText = response.text?.trim() ?? '{"fixes":[]}';
+            const parsed = GeminiFixResponseSchema.parse(JSON.parse(rawText));
+            for (const fix of parsed.fixes) {
+              const slot = slots[fix.index];
+              if (!slot) continue;
+              const current = slot.get() ?? "";
+              const next = fix.replacementHr.trim();
+              if (next && next !== current) {
+                slot.set(next);
+                diffs.push({
+                  path: slot.path,
+                  oldVal: current,
+                  newVal: next,
+                  source: "gemini",
+                });
+              }
+            }
+            break;
+          } catch (err) {
+            if (!isRetryableError(err)) throw err;
+          }
+        }
+        await sleep(REQUEST_DELAY_MS);
+      } catch (err) {
+        console.error(
+          `[warn] Gemini Stage 3 targeted repair failed for ${label} (${err instanceof Error ? err.message : String(err)}) — continuing.`
+        );
+      }
     }
   }
 

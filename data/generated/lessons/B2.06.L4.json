@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "lessonId": "B2.06.L4",
+    "moduleId": "B2.06",
+    "cefrLevel": "B2",
+    "orderIndex": 4,
+    "title": "Razgovor: Pregovori oko ugovora i poslovnih rokova",
+    "objective": "Ovladati strukturama za diplomatsko izražavanje, ublažavanje neslaganja i korištenje futuro anteriore u poslovnim pregovorima.",
+    "estimatedMinutes": 20,
+    "grammarTags": [
+      "futuro_anteriore",
+      "epistemic_future",
+      "business_hedging"
+    ],
+    "register": "formal"
+  },
+  "grammarNote": {
+    "headline": "Diplomatsko izražavanje i pretpostavke u poslovnom talijanskom",
+    "conciseRule": "Futuro anteriore se koristi ne samo za radnje koje će biti dovršene prije neke druge buduće radnje, već i kao epistemički alat za izražavanje vjerojatnih pretpostavki o prošlim događajima. U poslovnom diskursu kombiniramo ga s ublaživačima poput 'vorrei', 'ritengo' i 'sarà' kako bismo zvučali profesionalno i diplomatski suzdržano.",
+    "quickHook": "U čemu je fora? Talijani u pregovorima nikad ne govore 'to je pogrešno'. Oni kažu 'Možda nismo dobro razumjeli' ili 'Vjerojatno je došlo do nesporazuma', koristeći futuro anteriore za elegantno ublažavanje konflikta.",
+    "patternFormula": "Ausilijarno (Essere/Avere u futuru simple) + Particip prošli",
+    "patternTable": [
+      {
+        "cue": "Dovršena buduća radnja",
+        "form": "Avremo concluso l'accordo",
+        "example": "Entro domani avremo concluso l'accordo."
+      },
+      {
+        "cue": "Epistemička pretpostavka (prošlost)",
+        "form": "Sarà successo qualcosa",
+        "example": "Non rispondono, sarà successo qualcosa."
+      },
+      {
+        "cue": "Diplomatsko ublažavanje",
+        "form": "Avremmo dovuto valutare",
+        "example": "Avremmo dovuto valutare meglio i rischi."
+      }
+    ],
+    "croatianComparison": [
+      {
+        "aspect": "Pretpostavka o prošlosti",
+        "croatianLogic": "Hrvatski koristi prošlo vrijeme uz priloge poput 'vjerojatno' ili 'sigurno' (npr. 'Vjerojatno su zaboravili').",
+        "italianLogic": "Talijanski koristi futuro anteriore kao samostalni modalni iskaz (npr. 'Avranno dimenticato').",
+        "takeaway": "Kad niste sigurni što se dogodilo u prošlosti, upotrijebite futuro anteriore umjesto običnog prošlog vremena."
+      }
+    ],
+    "commonTraps": [
+      "Doslovno prevođenje hrvatskog kondicionala u situacijama gdje talijanski traži konjunktiv ili futuro anteriore.",
+      "Korištenje prezenta umjesto futuro anteriore za radnje koje će se sigurno završiti do određenog trenutka u budućnosti."
+    ],
+    "commonTrapCards": [
+      {
+        "wrong": "Domani finiremo il progetto.",
+        "right": "Entro domani avremo finito il progetto.",
+        "explanation": "Za naglašavanje dovršetka radnje do određenog trenutka u budućnosti obavezan je futuro anteriore."
+      },
+      {
+        "wrong": "Hanno dimenticato la scadenza.",
+        "right": "Avranno dimenticato la scadenza.",
+        "explanation": "Kada izražavamo pretpostavku o nečemu što se moglo dogoditi u prošlosti, koristimo futuro anteriore."
+      }
+    ],
+    "examples": [
+      {
+        "italian": "Entro venerdì avremo esaminato tutte le clausole del contratto.",
+        "english": "Do petka ćemo pregledati sve klauzule ugovora.",
+        "highlight": "avremo esaminato"
+      },
+      {
+        "italian": "Non trovo il dossier, lo avrò lasciato sulla scrivania in ufficio.",
+        "english": "Ne nalazim dosje, vjerojatno sam ga ostavio na radnom stolu u uredu.",
+        "highlight": "avrò lasciato"
+      },
+      {
+        "italian": "Saranno sorti dei problemi imprevisti con i fornitori.",
+        "english": "Vjerojatno su iskrsli nepredviđeni problemi s dobavljačima.",
+        "highlight": "Saranno sorti"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "lemma": "il preavviso",
+      "italian": "il preavviso",
+      "english": "otkazni rok / prethodna obavijest",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Često se koristi u kontekstu raskida ugovora ili rokova.",
+      "exampleItalian": "Dobbiamo rispettare il termine di preavviso.",
+      "exampleEnglish": "Moramo poštovati rok otkaznog roka."
+    },
+    {
+      "lemma": "la scadenza",
+      "italian": "la scadenza",
+      "english": "rok / dospijeće",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Temeljna riječ u poslovnom pregovaranju za rokove.",
+      "exampleItalian": "La scadenza del contratto è fissata per il mese prossimo.",
+      "exampleEnglish": "Rok ugovora je utvrđen za sljedeći mjesec."
+    },
+    {
+      "lemma": "rinegoziare",
+      "italian": "rinegoziare",
+      "english": "ponovno pregovarati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Pravilan prijelazni glagol.",
+      "exampleItalian": "Vorremmo rinegoziare alcune condizioni economiche.",
+      "exampleEnglish": "Htjeli bismo ponovno pregovarati neke ekonomske uvjete."
+    },
+    {
+      "lemma": "la clausola",
+      "italian": "la clausola",
+      "english": "klauzula / odredba",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Označava specifičan članak u ugovoru.",
+      "exampleItalian": "Questa clausola protegge i nostri interessi.",
+      "exampleEnglish": "Ova klauzula štiti naše interese."
+    },
+    {
+      "lemma": "il compromesso",
+      "italian": "il compromesso",
+      "english": "kompromis",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u frazi 'raggiungere un compromesso'.",
+      "exampleItalian": "Dobbiamo trovare un compromesso accettabile per entrambi.",
+      "exampleEnglish": "Moramo pronaći kompromis prihvatljiv za oboje."
+    },
+    {
+      "lemma": "agevolare",
+      "italian": "agevolare",
+      "english": "olakšati / pogodovati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Formalni izraz za olakšavanje poslovnih procesa.",
+      "exampleItalian": "Questo sconto agevolerà la nostra collaborazione futura.",
+      "exampleEnglish": "Ovaj popust olakšat će našu buduću suradnju."
+    },
+    {
+      "lemma": "il contenzioso",
+      "italian": "il contenzioso",
+      "english": "pravni spor / nesporazum",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Koristi se u formalnim pravnim i poslovnim situacijama.",
+      "exampleItalian": "Vogliamo evitare qualsiasi contenzioso legale.",
+      "exampleEnglish": "Želimo izbjeći bilo kakav pravni spor."
+    },
+    {
+      "lemma": "trattare",
+      "italian": "trattare",
+      "english": "pregovarati / raspravljati",
+      "partOfSpeech": "glagol",
+      "usageNote": "Sinonim za pregovaranje u poslovnom okruženju.",
+      "exampleItalian": "Siamo pronti a trattare sui prezzi.",
+      "exampleEnglish": "Spremni smo pregovarati o cijenama."
+    },
+    {
+      "lemma": "la penale",
+      "italian": "la penale",
+      "english": "ugovorna kazna / penali",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Vezano uz kršenje ugovornih rokova.",
+      "exampleItalian": "In caso di ritardo, si applica una penale.",
+      "exampleEnglish": "U slučaju kašnjenja primjenjuje se ugovorna kazna."
+    },
+    {
+      "lemma": "il preventivo",
+      "italian": "il preventivo",
+      "english": "predračun / ponuda",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Standardni poslovni termin za financijsku ponudu.",
+      "exampleItalian": "Vi invieremo il preventivo aggiornato entro stasera.",
+      "exampleEnglish": "Poslat ćemo vam ažurirani predračun do večeras."
+    },
+    {
+      "lemma": "sollecitare",
+      "italian": "sollecitare",
+      "english": "požuriti / potaknuti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za požurivanje plaćanja ili isporuke.",
+      "exampleItalian": "Abbiamo dovuto sollecitare il pagamento della fattura.",
+      "exampleEnglish": "Morali smo požuriti plaćanje računa."
+    },
+    {
+      "lemma": "l'adempimento",
+      "italian": "l'adempimento",
+      "english": "ispunjenje / izvršenje obveze",
+      "partOfSpeech": "imenica m. r.",
+      "usageNote": "Visoko formalan izraz u ugovorima.",
+      "exampleItalian": "L'adempimento delle condizioni è obbligatorio.",
+      "exampleEnglish": "Ispunjenje uvjeta je obavezno."
+    },
+    {
+      "lemma": "tuttavia",
+      "italian": "tuttavia",
+      "english": "međutim / ipak",
+      "partOfSpeech": "prilog",
+      "usageNote": "Ključni veznik za diplomatsko protivljenje.",
+      "exampleItalian": "Comprendo la vostra posizione, tuttavia restano alcune perplessità.",
+      "exampleEnglish": "Razumijem vaš položaj, međutim ostaju neke nedoumice."
+    },
+    {
+      "lemma": "relativamente a",
+      "italian": "relativamente a",
+      "english": "u vezi s / s obzirom na",
+      "partOfSpeech": "prijedložni izraz",
+      "usageNote": "Izvrsno za uvođenje nove teme u pregovorima.",
+      "exampleItalian": "Relativamente ai termini di consegna, vorremmo proporre una modifica.",
+      "exampleEnglish": "U vezi s rokovima isporuke, htjeli bismo predložiti izmjenu."
+    },
+    {
+      "lemma": "concordare",
+      "italian": "concordare",
+      "english": "usuglasiti se / dogovoriti",
+      "partOfSpeech": "glagol",
+      "usageNote": "Koristi se za postizanje zajedničkog stava.",
+      "exampleItalian": "Abbiamo concordato le nuove scadenze.",
+      "exampleEnglish": "Dogovorili smo nove rokove."
+    },
+    {
+      "lemma": "la proroga",
+      "italian": "la proroga",
+      "english": "produženje / odgoda rokova",
+      "partOfSpeech": "imenica ž. r.",
+      "usageNote": "Vrlo česta pri pregovorima o rokovima.",
+      "exampleItalian": "Chiediamo una proroga di due settimane.",
+      "exampleEnglish": "Tražimo produženje od dva tjedna."
+    },
+    {
+      "lemma": "vantaggioso",
+      "italian": "vantaggioso",
+      "english": "povoljan / isplativ",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Opisuje uvjete koji donose korist.",
+      "exampleItalian": "Questa offerta è molto vantaggiosa per entrambi.",
+      "exampleEnglish": "Ova ponuda je vrlo povoljna za oboje."
+    },
+    {
+      "lemma": "vincolante",
+      "italian": "vincolante",
+      "english": "obvezujući",
+      "partOfSpeech": "pridjev",
+      "usageNote": "Koristi se za ugovore i ponude koje obvezuju stranke.",
+      "exampleItalian": "Questo documento non è ancora vincolante.",
+      "exampleEnglish": "Ovaj dokument još nije obvezujući."
+    }
+  ],
+  "dialogue": {
+    "setting": "U uredu direktora tvrtke u Milanu, predstavnici dviju tvrtki raspravljaju o konačnim uvjetima ugovora i rokovima isporuke.",
+    "register": "formal",
+    "lines": [
+      {
+        "speaker": "Direttore",
+        "italian": "Buongiorno, signor Rossi. Direi di iniziare esaminando la bozza del contratto.",
+        "english": "Dobar dan, gospodine Rossi. Predlažem da počnemo s pregledom nacrta ugovora.",
+        "note": "Tipičan formalni uvodni oblik u poslovnim pregovorima.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Buongiorno. Certamente. Relativamente all'articolo quattro, avremmo alcune osservazioni.",
+        "english": "Dobar dan. Svakako. Vezano uz četvrti članak, imali bismo neke primjedbe.",
+        "note": "Korištenje kondicionala 'avremmo' ublažava kritiku.",
+        "keyTokens": []
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "La ascolto. Immagino che il punto critico riguardi i termini di scadenza.",
+        "english": "Slušam vas. Pretpostavljam da se kritična točka odnosi na rokove dospijeća.",
+        "note": "Upotreba glagola 'immaginare' za uljudnu pretpostavku.",
+        "keyTokens": [
+          {
+            "surface": "scadenza",
+            "lemma": "la scadenza",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "rok / dospijeće",
+            "grammarNote": "Temeljna riječ u poslovnom pregovaranju za rokove."
+          }
+        ]
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Esatto. Entro la fine del mese avremo completato la prima fase, ma ci serve una proroga per la seconda.",
+        "english": "Tako je. Do kraja mjeseca završit ćemo prvu fazu, ali nam treba produženje za drugu.",
+        "note": "Upotreba futuro anteriore 'avremo completato' za buduću prekretnicu.",
+        "keyTokens": [
+          {
+            "surface": "proroga",
+            "lemma": "la proroga",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "produženje / odgoda rokova",
+            "grammarNote": "Vrlo česta pri pregovorima o rokovima."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Capisco la vostra posizione. Tuttavia, ritardi del genere potrebbero attivare le penali.",
+        "english": "Razumijem vaš položaj. Međutim, takva bi kašnjenja mogla aktivirati penale.",
+        "note": "Diplomatsko izražavanje potencijalnih problema bez izravne prijetnje.",
+        "keyTokens": [
+          {
+            "surface": "Tuttavia",
+            "lemma": "tuttavia",
+            "partOfSpeech": "prilog",
+            "contextualMeaning": "međutim / ipak",
+            "grammarNote": "Ključni veznik za diplomatsko protivljenje."
+          }
+        ]
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Comprendo. Ma se rinegoziamo la clausola sulla penale, eviteremo qualsiasi contenzioso.",
+        "english": "Razumijem. Ali ako ponovno pregovaramo o klauzuli o penalu, izbjeći ćemo bilo kakav spor.",
+        "note": "Konstrukcija s pogodbom za nalaženje zajedničkog rješenja.",
+        "keyTokens": [
+          {
+            "surface": "clausola",
+            "lemma": "la clausola",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "klauzula / odredba",
+            "grammarNote": "Označava specifičan članak u ugovoru."
+          },
+          {
+            "surface": "penale",
+            "lemma": "la penale",
+            "partOfSpeech": "imenica ž. r.",
+            "contextualMeaning": "ugovorna kazna / penali",
+            "grammarNote": "Vezano uz kršenje ugovornih rokova."
+          },
+          {
+            "surface": "contenzioso",
+            "lemma": "il contenzioso",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "pravni spor / nesporazum",
+            "grammarNote": "Koristi se u formalnim pravnim i poslovnim situacijama."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Potrebbe essere un compromesso accettabile. Voi cosa proponete esattamente?",
+        "english": "To bi mogao biti prihvatljiv kompromis. Što vi točno predlažete?",
+        "note": "Otvoreno pitanje usmjereno prema suradnji.",
+        "keyTokens": [
+          {
+            "surface": "compromesso",
+            "lemma": "il compromesso",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "kompromis",
+            "grammarNote": "Koristi se u frazi 'raggiungere un compromesso'."
+          }
+        ]
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Proponiamo di estendere il preavviso di dieci giorni e di rivedere il preventivo.",
+        "english": "Predlažemo da produžimo otkazni rok za deset dana i da revidiramo predračun.",
+        "note": "Izravan, ali uljudan prijedlog.",
+        "keyTokens": [
+          {
+            "surface": "preavviso",
+            "lemma": "il preavviso",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "otkazni rok / prethodna obavijest",
+            "grammarNote": "Često se koristi u kontekstu raskida ugovora ili rokova."
+          },
+          {
+            "surface": "preventivo",
+            "lemma": "il preventivo",
+            "partOfSpeech": "imenica m. r.",
+            "contextualMeaning": "predračun / ponuda",
+            "grammarNote": "Standardni poslovni termin za financijsku ponudu."
+          }
+        ]
+      },
+      {
+        "speaker": "Direttore",
+        "italian": "Mi sembra ragionevole. Entro domani avremo preparato un addendum vincolante.",
+        "english": "Čini mi se razumno. Do sutra ćemo pripremiti obvezujući dodatak.",
+        "note": "Korištenje futuro anteriore za označavanje brze akcije.",
+        "keyTokens": [
+          {
+            "surface": "vincolante",
+            "lemma": "vincolante",
+            "partOfSpeech": "pridjev",
+            "contextualMeaning": "obvezujući",
+            "grammarNote": "Koristi se za ugovore i ponude koje obvezuju stranke."
+          }
+        ]
+      },
+      {
+        "speaker": "Rossi",
+        "italian": "Perfetto. Vi ringrazio per la disponibilità e la collaborazione.",
+        "english": "Savršeno. Zahvaljujem vam na susretljivosti i suradnji.",
+        "note": "Profesionalni završetak pregovora.",
+        "keyTokens": []
+      }
+    ]
+  },
+  "clozeDrills": [
+    {
+      "id": "cloze_01",
+      "sentenceWithBlank": "Entro venerdì prossimo, noi ___ firmato tutti i contratti.",
+      "answer": "avremo",
+      "distractors": [
+        "abbiamo",
+        "avremmo",
+        "avessimo"
+      ],
+      "englishTranslation": "Do sljedećeg petka potpisat ćemo sve ugovore.",
+      "grammarTag": "futuro_anteriore",
+      "explanationEnglish": "Za radnju koja će biti dovršena do određenog trenutka u budućnosti koristi se futuro anteriore (avremo firmato).",
+      "whyExplanation": "Glavni pomoćni glagol 'avere' u futuru (avremo) spaja se s participom 'firmato'."
+    },
+    {
+      "id": "cloze_02",
+      "sentenceWithBlank": "Non rispondono alle chiamate; ___ dimenticato la riunione.",
+      "answer": "avranno",
+      "distractors": [
+        "hanno",
+        "avrebbero",
+        "ebbero"
+      ],
+      "englishTranslation": "Ne odgovaraju na pozive; vjerojatno su zaboravili sastanak.",
+      "grammarTag": "epistemic_future",
+      "explanationEnglish": "Epistemički futuro anteriore izražava vjerojatnu pretpostavku o prošlom događaju.",
+      "whyExplanation": "Oblik 'avranno' označava pretpostavku u prošlosti."
+    },
+    {
+      "id": "cloze_03",
+      "sentenceWithBlank": "Relativamente alla scadenza, vorremmo chiedere una ___ di dieci giorni.",
+      "answer": "proroga",
+      "distractors": [
+        "penale",
+        "clausola",
+        "contenzioso"
+      ],
+      "englishTranslation": "S obzirom na rok, htjeli bismo zatražiti produženje od deset dana.",
+      "grammarTag": "business_lexicon",
+      "explanationEnglish": "Riječ 'proroga' u poslovnom kontekstu označava produženje rokova.",
+      "whyExplanation": "Kada se traži odgoda roka, koristi se imenica 'proroga'."
+    },
+    {
+      "id": "cloze_04",
+      "sentenceWithBlank": "Se accettate queste condizioni, eviteremo qualsiasi ___ legale.",
+      "answer": "contenzioso",
+      "distractors": [
+        "preventivo",
+        "preavviso",
+        "adempimento"
+      ],
+      "englishTranslation": "Ako prihvatite ove uvjete, izbjeći ćemo bilo kakav pravni spor.",
+      "grammarTag": "business_hedging",
+      "explanationEnglish": "Termin 'contenzioso legale' označava pravni spor.",
+      "whyExplanation": "U kontekstu izbjegavanja sudskih postupaka koristi se riječ 'contenzioso'."
+    },
+    {
+      "id": "cloze_05",
+      "sentenceWithBlank": "Questo nuovo accordo sarà molto ___ per la crescita della nostra azienda.",
+      "answer": "vantaggioso",
+      "distractors": [
+        "vincolante",
+        "precedente",
+        "urgente"
+      ],
+      "englishTranslation": "Ovaj novi sporazum bit će vrlo povoljan za rast naše tvrtke.",
+      "grammarTag": "business_lexicon",
+      "explanationEnglish": "Pridjev 'vantaggioso' opisuje unosne i korisne poslovne uvjete.",
+      "whyExplanation": "Kada je nešto povoljno za poslovanje, koristimo 'vantaggioso'."
+    }
+  ],
+  "verbDrills": [
+    {
+      "id": "verb_01",
+      "infinitive": "concludere",
+      "tense": "futuro anteriore",
+      "person": "noi",
+      "contextSentenceWithBlank": "Entro domani ___ l'accordo definitivo.",
+      "conjugatedAnswer": "avremo concluso",
+      "distractors": [
+        "avevamo concluso",
+        "avremmo concluso",
+        "avremo concludere"
+      ],
+      "englishTranslation": "Do sutra ćemo zaključiti konačni sporazum.",
+      "explanationEnglish": "Prvo lice množine glagola concludere u futuru anteriore glasi 'avremo concluso'."
+    },
+    {
+      "id": "verb_02",
+      "infinitive": "firmare",
+      "tense": "futuro anteriore",
+      "person": "voi",
+      "contextSentenceWithBlank": "Quando ___ il contratto, potremo procedere.",
+      "conjugatedAnswer": "avrete firmato",
+      "distractors": [
+        "avete firmato",
+        "avreste firmato",
+        "avevate firmato"
+      ],
+      "englishTranslation": "Kada potpišete ugovor, moći ćemo nastaviti.",
+      "explanationEnglish": "Drugo lice množine glagola firmare u futuru anteriore glasi 'avrete firmato'."
+    },
+    {
+      "id": "verb_03",
+      "infinitive": "essere",
+      "tense": "futuro anteriore",
+      "person": "loro",
+      "contextSentenceWithBlank": "I clienti non rispondono, ___ partiti per le ferie.",
+      "conjugatedAnswer": "saranno",
+      "distractors": [
+        "sono",
+        "sara'",
+        "sarrebbero"
+      ],
+      "englishTranslation": "Klijenti ne odgovaraju, vjerojatno su otputovali na godišnji odmor.",
+      "explanationEnglish": "Epistemički oblik za treće lice množine pomoćnog glagola essere glasi 'saranno partiti'."
+    },
+    {
+      "id": "verb_04",
+      "infinitive": "rinegoziare",
+      "tense": "condizionale presente",
+      "person": "noi",
+      "contextSentenceWithBlank": "___ volentieri questi termini economici.",
+      "conjugatedAnswer": "rinegozieremmo",
+      "distractors": [
+        "rinegoziamo",
+        "rinegozieremo",
+        "rinegoziverassimo"
+      ],
+      "englishTranslation": "Rado bismo ponovno pregovarali o ovim ekonomskim uvjetima.",
+      "explanationEnglish": "Kondicional prezent glagola rinegoziare za prvo lice množine je 'rinegozieremmo'."
+    },
+    {
+      "id": "verb_05",
+      "infinitive": "ricevere",
+      "tense": "futuro anteriore",
+      "person": "tu",
+      "contextSentenceWithBlank": "Entro stasera ___ il nostro preventivo aggiornato.",
+      "conjugatedAnswer": "avrai ricevuto",
+      "distractors": [
+        "hai ricevuto",
+        "avesti ricevuto",
+        "avrai ricevere"
+      ],
+      "englishTranslation": "Do večeras ćeš primiti naš ažurirani predračun.",
+      "explanationEnglish": "Drugo lice jednine glagola ricevere u futuru anteriore je 'avrai ricevuto'."
+    }
+  ],
+  "activeRecallDrills": [
+    {
+      "id": "recall_01",
+      "englishCue": "Recite: Do petka ćemo pregledati sve ugovore.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Entro venerdì avremo esaminato tutti i contratti.",
+      "acceptableVariants": [
+        "Entro venerdì avremo esaminato tutti i contratti",
+        "Entro venerdì avremo controllato tutti i contratti"
+      ],
+      "keyGrammarPoint": "Upotrijebite futuro anteriore (avremo esaminato) za dovršenu buduću radnju."
+    },
+    {
+      "id": "recall_02",
+      "englishCue": "Recite: Vjerojatno su zaboravili na rok isporuke.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Avranno dimenticato la scadenza della consegna.",
+      "acceptableVariants": [
+        "Avranno dimenticato la scadenza della consegna",
+        "Si saranno dimenticati della scadenza"
+      ],
+      "keyGrammarPoint": "Epistemički futuro anteriore (avranno dimenticato) izražava pretpostavku o prošlosti."
+    },
+    {
+      "id": "recall_03",
+      "englishCue": "Recite: Htjeli bismo ponovno pregovarati ove uvjete.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": " Vorremmo rinegoziare queste condizioni.",
+      "acceptableVariants": [
+        "Vorremmo rinegoziare queste condizioni",
+        "Ci piacerebbe rinegoziare queste condizioni"
+      ],
+      "keyGrammarPoint": "Kombinirajte 'vorremmo' s infinitivom za diplomatsko ublažavanje."
+    },
+    {
+      "id": "recall_04",
+      "englishCue": "Recite: S obzirom na kašnjenje, tražimo produženje roka.",
+      "spokenPauseSeconds": 5,
+      "targetItalian": "Relativamente al ritardo, chiediamo una proroga.",
+      "acceptableVariants": [
+        "Relativamente al ritardo, chiediamo una proroga",
+        "A causa del ritardo, chiediamo una proroga"
+      ],
+      "keyGrammarPoint": "Koristite 'relativamente a' za formalno uvođenje teme."
+    }
+  ],
+  "matchingPairs": [
+    {
+      "italian": "il preavviso",
+      "croatian": "otkazni rok / prethodna obavijest"
+    },
+    {
+      "italian": "la scadenza",
+      "croatian": "rok / dospijeće"
+    },
+    {
+      "italian": "rinegoziare",
+      "croatian": "ponovno pregovarati"
+    },
+    {
+      "italian": "la clausola",
+      "croatian": "klauzula / odredba"
+    },
+    {
+      "italian": "il compromesso",
+      "croatian": "kompromis"
+    },
+    {
+      "italian": "agevolare",
+      "croatian": "olakšati / pogodovati"
+    },
+    {
+      "italian": "il contenzioso",
+      "croatian": "pravni spor / nesporazum"
+    },
+    {
+      "italian": "trattare",
+      "croatian": "pregovarati / raspravljati"
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "cueCroatian": "Kao direktor, diplomatski primijetite da su rokovi probijeni i pitajte drugu stranu što predlažu.",
+      "targetItalian": "Comprendo la vostra situazione, tuttavia i ritardi potrebbero creare problemi. Voi cosa proponete?",
+      "acceptableVariants": [
+        "Comprendo la vostra situazione, tuttavia i ritardi potrebbero creare problemi. Voi cosa proponete?",
+        "Capisco il vostro punto di vista, ma i ritardi rischiano di attivare le penali. Cosa suggerite?"
+      ],
+      "whyExplanation": "Kombinirajte razumijevanje s 'tuttavia' i otvorenim pitanjem za održavanje poslovnog bon-tona."
+    },
+    {
+      "cueCroatian": "Predložite kompromis: odobrit ćete produženje ako se revidira ugovorna klauzula o penorima.",
+      "targetItalian": "Possiamo accettare una proroga a condizione che si riveda la clausola della penale.",
+      "acceptableVariants": [
+        "Possiamo accettare una proroga a condizione che si riveda la clausola della penale.",
+        "Siamo disposti a concedere una proroga se rinegoziamo la penale."
+      ],
+      "whyExplanation": "Uporaba izraza 'a conditione che' uz konjunktiv pokazuje vrhunsku poslovnu diplomaciju."
+    }
+  ]
+}

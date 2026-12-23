@@ -25,6 +25,11 @@ import {
   CHAPTER_POSTER_THEMES,
   ChapterPosterArt,
 } from "@/components/path/ChapterPosterArt";
+import {
+  ITALIAN_MOTIF_CYCLE,
+  PathBackgroundPattern,
+  PathItalianMotif,
+} from "@/components/path/PathItalianMotifs";
 import { StoryUnitIcon } from "@/components/path/StoryUnitIcon";
 import { useSettings } from "@/components/providers/SettingsProvider";
 
@@ -950,7 +955,9 @@ export function CurriculumPathClient({
                       {t.path.noLessonsInModule}
                     </p>
                   ) : (
-                    <div className="relative mx-auto flex w-full max-w-sm flex-col items-center py-2">
+                    <div className="relative mx-auto flex w-full max-w-md flex-col items-center overflow-hidden rounded-3xl px-2 py-5">
+                      <PathBackgroundPattern />
+
                       {mod.lessons.map((lesson, idx) => {
                         const offsetX =
                           S_CURVE_OFFSETS_PX[idx % S_CURVE_OFFSETS_PX.length];
@@ -966,11 +973,35 @@ export function CurriculumPathClient({
                         const typeInfo = getLessonTypeInfo(lesson);
                         const LessonIcon = typeInfo.icon;
 
+                        // Pick 1 of 8 Italian motifs and place it on the opposite side of the S-curve
+                        const motifKind =
+                          ITALIAN_MOTIF_CYCLE[
+                            (mod.orderIndex * 3 + idx) %
+                              ITALIAN_MOTIF_CYCLE.length
+                          ];
+                        const placeOnLeft =
+                          offsetX > 0 || (offsetX === 0 && idx % 2 === 1);
+
                         return (
                           <div
                             key={lesson.id}
                             className="relative flex w-full flex-col items-center"
                           >
+                            {/* Decorative Italian Travel-Poster Motif in Margin */}
+                            <div
+                              aria-hidden="true"
+                              className={cn(
+                                "pointer-events-none absolute top-2 z-0 flex size-14 items-center justify-center rounded-2xl border-[1.5px] border-parla-ink/25 bg-card/75 p-1.5 opacity-85 shadow-2xs select-none sm:size-16 dark:border-parla-ink/40 dark:bg-card/55 dark:opacity-80",
+                                placeOnLeft
+                                  ? "left-1 -rotate-6 sm:left-4"
+                                  : "right-1 rotate-6 sm:right-4"
+                              )}
+                            >
+                              <PathItalianMotif
+                                kind={motifKind}
+                                className="size-full"
+                              />
+                            </div>
                             {/* Connector SVG Curve to Next Node */}
                             {nextOffsetX !== null && (
                               <svg

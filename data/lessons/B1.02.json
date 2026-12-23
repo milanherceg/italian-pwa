@@ -1,0 +1,1993 @@
+{
+  "moduleId": "B1.02",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.02.L1",
+        "moduleId": "B1.02",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Kondicional prošlosti (condizionale passato)",
+        "objectiveHr": "Naučiti tvorbu kondicionala prošlosti s pomoćnim glagolima avere i essere te ga koristiti za izražavanje neostvarenih prošlih namjera i žaljenja na kolodvoru Milano Centrale.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "condizionale_passato",
+          "regrets",
+          "modal_conditional"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kondicional prošlosti: avrei / sarei + particip prošli",
+        "conciseRuleHr": "Talijanski kondicional prošlosti (condizionale passato) tvori se od kondicionala prezenta pomoćnog glagola ('avrei', 'sarei'...) i participa prošlog glavnog glagola ('partito', 'preso', 'fatto'). Pravila za izbor između 'avere' i 'essere' ista su kao u 'passato prossimo': glagoli kretanja, stanja i povratni glagoli idu s 'essere', pri čemu se particip slaže u rodu i broju sa subjektom. Koristi se za radnje koje su se mogle ili trebale dogoditi u prošlosti, ali nisu.",
+        "quickHookHr": "Ako već znaš 'passato prossimo' i kondicional prezenta, ovu gramatiku već napola znaš. Samo spojiš 'avrei' ili 'sarei' s participom: 'sono partito' postaje 'sarei partito', a 'ho preso' postaje 'avrei preso'.",
+        "patternFormula": "avrei / avresti / avrebbe / avremmo / avreste / avrebbero  ILI  sarei / saresti / sarebbe / saremmo / sareste / sarebbero + particip prošli",
+        "patternTable": [
+          {
+            "cue": "io (avere)",
+            "form": "avrei + particip",
+            "example": "Avrei preso il treno delle otto."
+          },
+          {
+            "cue": "tu (essere, ž. r.)",
+            "form": "saresti + -a",
+            "example": "Saresti arrivata in orario."
+          },
+          {
+            "cue": "lui / lei (avere)",
+            "form": "avrebbe + particip",
+            "example": "Avrebbe dovuto chiamare prima."
+          },
+          {
+            "cue": "noi (essere, m. mn.)",
+            "form": "saremmo + -i",
+            "example": "Saremmo partiti volentieri."
+          },
+          {
+            "cue": "voi (avere)",
+            "form": "avreste + particip",
+            "example": "Avreste preferito aspettare?"
+          },
+          {
+            "cue": "loro (povratni)",
+            "form": "si sarebbero + -i/-e",
+            "example": "Si sarebbero fermati a Milano."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Razlika između sadašnjeg i prošlog kondicionala",
+            "croatianLogicHr": "U hrvatskom jeziku u govoru često koristimo isti kondicional ('uzeo bih vlak') i za sadašnjost i za prošlost, ili rijetki prošli kondicional ('bio bih uzeo').",
+            "italianLogicHr": "Talijanski strogo razdvaja: 'prenderei il treno' odnosi se na sadašnjost ili budućnost, dok 'avrei preso il treno' znači da je prilika već prošla i vlak je otišao.",
+            "takeawayHr": "Čim govoriš o propuštenoj prošloj prilici, obavezno posegni za složenim oblikom 'avrei/sarei + particip'."
+          },
+          {
+            "aspectHr": "Modalni glagoli u prošlom kondicionalu",
+            "croatianLogicHr": "Hrvatski kaže 'trebao sam krenuti' ili 'mogao si mi reći', često bez kondicionala.",
+            "italianLogicHr": "Talijanski redovito spaja modalne glagole u prošlom kondicionalu: 'avrei dovuto partire' (trebao sam / bio bih trebao krenuti) i 'avresti potuto dirmelo' (mogao si mi reći).",
+            "takeawayHr": "Za naknadnu kritiku ili žaljenje zbog tuđe ili vlastite odluke koristi 'avrei dovuto' i 'avresti potuto'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Kod glagola s 'essere' particip se mora slagati u rodu i broju sa subjektom: žena kaže 'sarei partita', a ne 'sarei partito'.",
+          "Uz modalne glagole ('dovere', 'potere', 'volere') u pravilu se koristi pomoćni glagol glavnog infinitiva: 'sarei dovuto andare', ali 'avrei dovuto prendere'.",
+          "Povratni glagoli uvijek traže 'essere' i zamjenicu ispred pomoćnog glagola: 'mi sarei svegliato presto', nikad 'avrei svegliato'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Ieri prenderei il treno delle nove, ma era tardi.",
+            "right": "Ieri avrei preso il treno delle nove, ma era tardi.",
+            "explanationHr": "Za prošlu neostvarenu radnju mora se upotrijebiti kondicional prošlosti, a ne kondicional prezenta."
+          },
+          {
+            "wrong": "Maria sarebbe partito alle sette.",
+            "right": "Maria sarebbe partita alle sette.",
+            "explanationHr": "S pomoćnim glagolom 'essere' particip se mora složiti u ženskom rodu jednine."
+          },
+          {
+            "wrong": "Avrei svegliato prima se avessi sentito la sveglia.",
+            "right": "Mi sarei svegliato prima se avessi sentito la sveglia.",
+            "explanationHr": "Povratni glagol 'svegliarsi' uvijek traži zamjenicu i pomoćni glagol 'essere'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Avrei voluto prendere il Frecciarossa delle nove.",
+            "translationHr": "Htjela sam uhvatiti Frecciarossu u devet sati.",
+            "highlight": "Avrei voluto"
+          },
+          {
+            "italian": "Saremmo arrivati a Torino prima di mezzogiorno.",
+            "translationHr": "Bili bismo stigli u Torino prije podneva.",
+            "highlight": "Saremmo arrivati"
+          },
+          {
+            "italian": "Avresti dovuto controllare il binario sullo schermo.",
+            "translationHr": "Trebao si provjeriti peron na zaslonu.",
+            "highlight": "Avresti dovuto"
+          },
+          {
+            "italian": "Al posto tuo, non avrei cambiato il biglietto.",
+            "translationHr": "Na tvom mjestu, ne bih mijenjao kartu.",
+            "highlight": "avrei cambiato"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il binario",
+          "italian": "il binario",
+          "meaningHr": "peron, kolosijek",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Na talijanskim kolodvorima označava točan kolosijek s kojeg polazi vlak.",
+          "exampleItalian": "Il treno per Bologna parte dal binario dodici.",
+          "exampleHr": "Vlak za Bolognu polazi s dvanaestog perona."
+        },
+        {
+          "lemma": "perdere il treno",
+          "italian": "perdere il treno",
+          "meaningHr": "propustiti vlak",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Particip je nepravilan: 'perso' ('ho perso il treno').",
+          "exampleItalian": "Per colpa del traffico ho perso il treno delle otto.",
+          "exampleHr": "Zbog gužve sam propustio vlak u osam sati."
+        },
+        {
+          "lemma": "la coincidenza",
+          "italian": "la coincidenza",
+          "meaningHr": "presjedanje, veza (vlaka/leta)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U prometu znači vezani vlak ili let; u općem govoru znači i 'slučajnost'.",
+          "exampleItalian": "Con questo ritardo perderemo sicuramente la coincidenza.",
+          "exampleHr": "S ovim kašnjenjem sigurno ćemo propustiti vezu."
+        },
+        {
+          "lemma": "la biglietteria",
+          "italian": "la biglietteria",
+          "meaningHr": "blagajna za karte",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Mjesto na kolodvoru ili u kazalištu gdje se kupuju ili mijenjaju karte.",
+          "exampleItalian": "Dobbiamo andare subito in biglietteria per cambiare l'orario.",
+          "exampleHr": "Moramo odmah otići na blagajnu promijeniti termin."
+        },
+        {
+          "lemma": "il tabellone",
+          "italian": "il tabellone",
+          "meaningHr": "informativna ploča (odlazaka/dolazaka)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Veliki zaslon u glavnoj dvorani kolodvora.",
+          "exampleItalian": "Sul tabellone delle partenze il nostro treno non c'è più.",
+          "exampleHr": "Na ploči odlazaka našeg vlaka više nema."
+        },
+        {
+          "lemma": "soppressione",
+          "italian": "la soppressione",
+          "meaningHr": "otkazivanje, ukidanje (linije)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Službeni izraz na željeznici kad je vlak otkazan ('treno soppresso').",
+          "exampleItalian": "La soppressione del treno ha creato molta confusione.",
+          "exampleHr": "Otkazivanje vlaka stvorilo je veliku zbrku."
+        },
+        {
+          "lemma": "lo sciopero",
+          "italian": "lo sciopero",
+          "meaningHr": "štrajk",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ispred 'sc-' koristi se član 'lo' ('lo sciopero dei trasporti').",
+          "exampleItalian": "Oggi c'è uno sciopero nazionale dei treni regionali.",
+          "exampleHr": "Danas je nacionalni štrajk regionalnih vlakova."
+        },
+        {
+          "lemma": "avvertire",
+          "italian": "avvertire",
+          "meaningHr": "upozoriti, obavijestiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pravilan glagol na '-ire'; u prošlom kondicionalu glasi 'avrei avvertito'.",
+          "exampleItalian": "Avresti potuto avvertirmi almeno con un messaggio.",
+          "exampleHr": "Mogao si me upozoriti barem porukom."
+        },
+        {
+          "lemma": "rimborsare",
+          "italian": "rimborsare",
+          "meaningHr": "vratiti novac, nadoknaditi trošak",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Imenica je 'il rimborso' (povrat novca).",
+          "exampleItalian": "La compagnia dovrebbe rimborsare almeno metà del biglietto.",
+          "exampleHr": "Prijevoznik bi trebao vratiti barem pola cijene karte."
+        },
+        {
+          "lemma": "in anticipo",
+          "italian": "in anticipo",
+          "meaningHr": "unaprijed, ranije",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Suprotno od 'in ritardo' (u zakašnjenju).",
+          "exampleItalian": "Saremmo dovuti uscire di casa con mezz'ora di anticipo.",
+          "exampleHr": "Trebali smo izaći iz kuće pola sata ranije."
+        },
+        {
+          "lemma": "per colpa di",
+          "italian": "per colpa di",
+          "meaningHr": "zbog (krivnjom nekoga ili nečega)",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Uvijek se odnosi na negativan uzrok, za razliku od 'grazie a'.",
+          "exampleItalian": "Per colpa della pioggia siamo rimasti bloccati in stazione.",
+          "exampleHr": "Zbog kiše smo ostali zaglavljeni na kolodvoru."
+        },
+        {
+          "lemma": "peccato",
+          "italian": "che peccato",
+          "meaningHr": "kakva šteta",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Vrlo čest izraz žaljenja u svakodnevnom govoru.",
+          "exampleItalian": "Che peccato non aver trovato posti vicini.",
+          "exampleHr": "Kakva šteta što nismo našli susjedna mjesta."
+        },
+        {
+          "lemma": "convalidare",
+          "italian": "convalidare",
+          "meaningHr": "poništiti, ovjeriti (kartu)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Obavezno za papirnate regionalne karte na zelenim ili žutim automatima.",
+          "exampleItalian": "Avresti dovuto convalidare il biglietto prima di salire.",
+          "exampleHr": "Trebao si poništiti kartu prije ulaska."
+        },
+        {
+          "lemma": "riuscire",
+          "italian": "riuscire a",
+          "meaningHr": "uspjeti (nešto učiniti)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Ide s pomoćnim glagolom 'essere' i prijedlogom 'a' ispred infinitiva.",
+          "exampleItalian": "Sarei riuscita a salire se le porte non si fossero chiuse.",
+          "exampleHr": "Uspjela bih ući da se vrata nisu zatvorila."
+        },
+        {
+          "lemma": "il cambio",
+          "italian": "il cambio",
+          "meaningHr": "promjena, zamjena; presjedanje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U kontekstu karata znači izmjenu termina ili rute.",
+          "exampleItalian": "Con questa tariffa il cambio di orario non è gratuito.",
+          "exampleHr": "Uz ovu tarifu promjena termina nije besplatna."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Marko stoje ispred velikog zaslona na kolodvoru Milano Centrale. Upravo su stigli prekasno i gledaju kako im je brzi vlak za Torino upravo otišao.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Ana",
+            "italian": "No, guarda il tabellone! Il Frecciarossa per Torino è già partito dal binario otto.",
+            "translationHr": "Ne, pogledaj ploču! Frecciarossa za Torino već je krenula s osmog perona.",
+            "noteHr": "'Frecciarossa' je talijanski brzi vlak visoke klase."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Che peccato! Saremmo dovuti uscire di casa almeno venti minuti prima.",
+            "translationHr": "Kakva šteta! Trebali smo izaći iz kuće barem dvadeset minuta ranije.",
+            "noteHr": "'Saremmo dovuti uscire' koristi 'essere' jer je glavni glagol 'uscire' glagol kretanja."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Hai ragione, per colpa del traffico sulla circonvallazione abbiamo perso la coincidenza. Io avrei preso la metropolitana invece del taxi!",
+            "translationHr": "U pravu si, zbog gužve na obilaznici propustili smo vezu. Ja bih bila uzela podzemnu umjesto taksija!",
+            "noteHr": "'Avrei preso' izražava što bi Ana bila učinila drugačije u prošlosti."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Col senno di poi è facile parlare... Però avresti potuto dirmelo mentre eravamo ancora in albergo.",
+            "translationHr": "Lako je biti pametan poslije... Ali mogla si mi to reći dok smo još bili u hotelu.",
+            "noteHr": "'Avresti potuto dirmelo' čest je prigovor u kondicionalu prošlosti."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Scusa, non pensavo che ci fosse uno sciopero dei mezzi di superficie. Andiamo in biglietteria a vedere se ci fanno il cambio.",
+            "translationHr": "Oprosti, nisam mislila da je štrajk površinskog prijevoza. Idemo na blagajnu vidjeti hoće li nam napraviti zamjenu.",
+            "noteHr": "'Mezzi di superficie' označavaju tramvaje i autobuse (za razliku od metroa)."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Sì, andiamo subito. Con la tariffa Economy però temo che non avremmo diritto al rimborso.",
+            "translationHr": "Da, idemo odmah. S tarifom Economy ipak se bojim da ne bismo imali pravo na povrat novca.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Almeno potremmo chiedere se il prossimo treno ha posti liberi. Sarei voluta arrivare a Torino prima di pranzo.",
+            "translationHr": "Barem bismo mogli pitati ima li sljedeći vlak slobodnih mjesta. Htjela sam stići u Torino prije ručka.",
+            "noteHr": "'Sarei voluta arrivare' slaže particip 'voluta' u ženskom rodu s Anom."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Guarda, c'è un regionale veloce tra mezz'ora. Non sarà rapido come il Frecciarossa, ma almeno non dovremo pagare un supplemento esagerato.",
+            "translationHr": "Gle, ima jedan brzi regionalni vlak za pola sata. Neće biti brz kao Frecciarossa, ali barem nećemo morati platiti pretjeranu doplatu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ottima idea! Ricordiamoci solo di convalidare il biglietto prima di salire, altrimenti prendiamo la multa.",
+            "translationHr": "Odlična ideja! Samo se sjetimo poništiti kartu prije ulaska, inače ćemo dobiti kaznu.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Ieri ___ preso il treno delle sette, ma non ho sentito la sveglia.",
+          "answer": "avrei",
+          "distractors": [
+            "sarei",
+            "avrò",
+            "avevo"
+          ],
+          "translationHr": "Jučer bih bio uzeo vlak u sedam, ali nisam čuo budilicu.",
+          "grammarTag": "condizionale_passato",
+          "explanationHr": "Glagol 'prendere' je prijelazan i uvijek traži pomoćni glagol 'avere'.",
+          "whyExplanationHr": "Za neostvarenu prošlu namjeru treba 'avrei preso', a ne 'sarei' ni futur 'avrò'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Giulia, ___ dovuta partire con il treno precedente.",
+          "answer": "saresti",
+          "distractors": [
+            "avresti",
+            "sarai",
+            "sei"
+          ],
+          "translationHr": "Giulia, trebala si krenuti prethodnim vlakom.",
+          "grammarTag": "condizionale_passato",
+          "explanationHr": "Glagol 'partire' ide s 'essere', pa uz modalni glagol koristimo 'saresti dovuta'.",
+          "whyExplanationHr": "Particip 'dovuta' u ženskom rodu jasno pokazuje da je pomoćni glagol 'essere'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Per colpa dello sciopero abbiamo ___ la coincidenza per Bologna.",
+          "answer": "perso",
+          "distractors": [
+            "perdato",
+            "perduto",
+            "partito"
+          ],
+          "translationHr": "Zbog štrajka smo propustili vezu za Bolognu.",
+          "grammarTag": "regrets",
+          "explanationHr": "Nepravilni particip glagola 'perdere' u svakodnevnom govoru je 'perso'.",
+          "whyExplanationHr": "'Perdere il treno / la coincidenza' stalna je kolokacija s participom 'perso'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Avresti ___ avvertirmi che il binario era cambiato!",
+          "answer": "potuto",
+          "distractors": [
+            "potere",
+            "puoi",
+            "potresti"
+          ],
+          "translationHr": "Mogao si me upozoriti da se peron promijenio!",
+          "grammarTag": "condizionale_passato",
+          "explanationHr": "Iza pomoćnog glagola 'avresti' dolazi particip prošli 'potuto'.",
+          "whyExplanationHr": "Prigovor za nešto što je netko propustio učiniti u prošlosti tvori se sa 'avresti potuto' + infinitiv."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Noi ___ volentieri a Milano un altro giorno, ma dobbiamo lavorare.",
+          "answer": "saremmo rimasti",
+          "distractors": [
+            "avremmo rimasti",
+            "siamo rimasti",
+            "rimarremmo"
+          ],
+          "translationHr": "Mi bismo rado ostali u Milanu još jedan dan, ali moramo raditi.",
+          "grammarTag": "condizionale_passato",
+          "explanationHr": "Glagol 'rimanere' ide s 'essere' i ima nepravilni particip 'rimasto/rimasti'.",
+          "whyExplanationHr": "Množina muškog roda 'noi' zahtijeva nastavak '-i' na participu: 'saremmo rimasti'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "uscire",
+          "tense": "condizionale passato",
+          "person": "noi (m. mn.)",
+          "contextSentenceWithBlank": "Se avessimo guardato l'orologio, ___ prima.",
+          "conjugatedAnswer": "saremmo usciti",
+          "distractors": [
+            "avremmo usciti",
+            "saremmo uscito",
+            "usciremmo"
+          ],
+          "translationHr": "Da smo pogledali na sat, izašli bismo ranije.",
+          "explanationHr": "'Uscire' je glagol kretanja i traži 'essere' te slaganje u množini ('usciti').",
+          "whyExplanationHr": "Nakon pogodbene rečenice u prošlosti ('se avessimo guardato') u glavnoj rečenici ide kondicional prošlosti."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dovere",
+          "tense": "condizionale passato",
+          "person": "tu",
+          "contextSentenceWithBlank": "___ convalidare il biglietto alla macchinetta verde.",
+          "conjugatedAnswer": "Avresti dovuto",
+          "distractors": [
+            "Saresti dovuto",
+            "Dovresti",
+            "Avrai dovuto"
+          ],
+          "translationHr": "Trebao si poništiti kartu na zelenom automatu.",
+          "explanationHr": "'Convalidare' ide s 'avere', pa i modalni glagol preuzima 'avresti'.",
+          "whyExplanationHr": "Naknadna opomena za propuštenu obvezu u prošlosti uvijek koristi 'avresti dovuto'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "arrivare",
+          "tense": "condizionale passato",
+          "person": "lei (ž. r.)",
+          "contextSentenceWithBlank": "Senza quel ritardo, Laura ___ puntuale alla riunione.",
+          "conjugatedAnswer": "sarebbe arrivata",
+          "distractors": [
+            "avrebbe arrivata",
+            "sarebbe arrivato",
+            "arriverebbe"
+          ],
+          "translationHr": "Bez tog kašnjenja, Laura bi stigla na vrijeme na sastanak.",
+          "explanationHr": "Laura je ženskog roda, a 'arrivare' ide s 'essere', pa particip završava na '-a'.",
+          "whyExplanationHr": "U prošlom kontekstu ('senza quel ritardo' za jučerašnji događaj) moramo koristiti prošli kondicional."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "svegliarsi",
+          "tense": "condizionale passato",
+          "person": "io (m. r.)",
+          "contextSentenceWithBlank": "Non ___ così tardi se avessi puntato due sveglie.",
+          "conjugatedAnswer": "mi sarei svegliato",
+          "distractors": [
+            "avrei svegliato",
+            "mi avrei svegliato",
+            "mi sveglierei"
+          ],
+          "translationHr": "Ne bih se probudio tako kasno da sam navio dvije budilice.",
+          "explanationHr": "Povratni glagoli uvijek uzimaju zamjenicu ispred pomoćnog glagola 'essere'.",
+          "whyExplanationHr": "Zamjenica 'mi' stoji prije 'sarei', a 'avrei' je s povratnim glagolima neispravno."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Trebali smo izaći iz kuće ranije.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Saremmo dovuti uscire di casa prima.",
+          "acceptableVariants": [
+            "Avremmo dovuto uscire di casa prima."
+          ],
+          "keyGrammarPointHr": "Glagol kretanja 'uscire' povlači 'essere' i slaganje participa."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Mogao si me upozoriti porukom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Avresti potuto avvertirmi con un messaggio.",
+          "acceptableVariants": [
+            "Mi avresti potuto avvertire con un messaggio."
+          ],
+          "keyGrammarPointHr": "Prošli prigovor: 'avresti potuto' + infinitiv."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Uzeo bih podzemnu umjesto taksija.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Avrei preso la metropolitana invece del taxi.",
+          "acceptableVariants": [
+            "Avrei preso la metro al posto del taxi."
+          ],
+          "keyGrammarPointHr": "Kondicional prošlosti za prošlu odluku."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Zbog gužve smo propustili vezu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Per colpa del traffico abbiamo perso la coincidenza.",
+          "acceptableVariants": [
+            "A causa del traffico abbiamo perso la coincidenza."
+          ],
+          "keyGrammarPointHr": "'Per colpa di' za negativan uzrok + 'perdere la coincidenza'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da ste trebali provjeriti ploču odlazaka prije kave.",
+          "targetItalian": "Avremmo dovuto controllare il tabellone prima del caffè.",
+          "acceptableVariants": [
+            "Sarebbe stato meglio controllare il tabellone prima."
+          ],
+          "whyExplanationHr": "'Avremmo dovuto' zvuči prirodno kad dijelimo odgovornost za propust.",
+          "sampleAnswerHr": "Trebali smo provjeriti ploču s polascima prije kave."
+        },
+        {
+          "cueHr": "Izrazi žaljenje što nisi uhvatila brzi vlak.",
+          "targetItalian": "Che peccato, avrei voluto prendere il Frecciarossa.",
+          "acceptableVariants": [
+            "Peccato, sarei voluta salire sul Frecciarossa."
+          ],
+          "whyExplanationHr": "'Che peccato' je najbrži prirodan uvod prije kondicionala prošlosti.",
+          "sampleAnswerHr": "Kakva šteta, htio bih da sam uzeo Frecciarossu."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.02.L2",
+        "moduleId": "B1.02",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Naknadna pamet, žaljenja i propušteni letovi",
+        "objectiveHr": "Proširiti rječnik vezan uz kašnjenja, žaljenja i neostvarene planove na putovanju te uvježbati kolokacije za naknadnu pamet.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "regrets",
+          "condizionale_passato",
+          "travel_disruptions"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Izrazi naknadne pameti: 'col senno di poi', 'al posto tuo', 'magari'",
+        "conciseRuleHr": "Kad govore o propuštenim prilikama, Talijani uz kondicional prošlosti rado koriste ustaljene okvire: 'col senno di poi' (naknadnom pameću), 'a saperlo prima' (da sam to znao ranije) i 'al posto tuo, avrei...' (na tvom mjestu, ja bih bio...). Izraz 'meno male' (srećom, dobro je što) ublažava lošu situaciju, dok 'purtroppo' uvodi prepreku.",
+        "quickHookHr": "Ne moraš uvijek graditi teške pogodbene rečenice sa 'se avessi saputo'! Kratki uvod 'A saperlo prima, sarei partito ieri' zvuči sto posto talijanski i puno je lakši za izgovor.",
+        "patternFormula": "A saperlo prima / Col senno di poi / Al posto tuo + condizionale passato",
+        "patternTable": [
+          {
+            "cue": "naknadna pamet",
+            "form": "col senno di poi",
+            "example": "Col senno di poi avrei prenotato prima."
+          },
+          {
+            "cue": "da sam znao ranije",
+            "form": "a saperlo prima",
+            "example": "A saperlo prima, non sarei venuto in auto."
+          },
+          {
+            "cue": "savjet unatrag",
+            "form": "al posto tuo + avrei/sarei",
+            "example": "Al posto tuo avrei chiesto il rimborso."
+          },
+          {
+            "cue": "olaksanje",
+            "form": "meno male che...",
+            "example": "Meno male che avevamo il biglietto flessibile."
+          },
+          {
+            "cue": "šteta / žaljenje",
+            "form": "peccato che / che sfortuna",
+            "example": "Che sfortuna perdere il volo per dieci minuti!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "'Da sam znao ranije'",
+            "croatianLogicHr": "Hrvatski uvijek koristi zavisnu rečenicu s glagolom u prošlom vremenu ('da sam znao ranije').",
+            "italianLogicHr": "Talijanski ima vrlo kratku infinitivnu kraticu: 'a saperlo prima' (doslovno: 'znajući to prije').",
+            "takeawayHr": "Zapamti frazu 'a saperlo prima' kao gotov blok prije kondicionala prošlosti."
+          },
+          {
+            "aspectHr": "Razlika 'rimpiangere' i 'pentirsi'",
+            "croatianLogicHr": "U hrvatskom kažemo 'žalim zbog...' za obje situacije.",
+            "italianLogicHr": "Talijanski razlikuje 'rimpiangere qualcosa' (žaliti za propuštenim) i 'pentirsi di aver fatto qualcosa' (kajati se zbog učinjene pogreške).",
+            "takeawayHr": "Ako si pogriješio, koristi 'mi sono pentito di'; ako ti nedostaje propuštena prilika, koristi 'rimpiango'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Imenica 'l'occasione' je ženskog roda ('un'occasione persa'), a ne muškog kao hrvatski 'slučaj'.",
+          "Uz 'pentirsi' uvijek dolazi prijedlog 'di': 'mi sono pentito di aver comprato questo biglietto'.",
+          "Ne brkajte 'perdere' (propustiti vlak, izgubiti stvar) i 'mancare' (nedostajati nekome ili promašiti cilj)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mi sono pentito per non essere partito prima.",
+            "right": "Mi sono pentito di non essere partito prima.",
+            "explanationHr": "Povratni glagol 'pentirsi' veže se prijedlogom 'di', a ne 'per'."
+          },
+          {
+            "wrong": "Ho mancato l'aereo per cinque minuti.",
+            "right": "Ho perso l'aereo per cinque minuti.",
+            "explanationHr": "Za vlak, autobus i avion u talijanskom se uvijek koristi glagol 'perdere'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "A saperlo prima, avrei prenotato il volo diretto.",
+            "translationHr": "Da sam to znao ranije, rezervirao bih izravni let.",
+            "highlight": "A saperlo prima"
+          },
+          {
+            "italian": "Mi sono pentito di aver scelto la tariffa non rimborsabile.",
+            "translationHr": "Pokajao sam se što sam odabrao nepovratnu tarifu.",
+            "highlight": "pentito di"
+          },
+          {
+            "italian": "Col senno di poi sarebbe stato meglio partire venerdì.",
+            "translationHr": "Naknadnom pameću, bilo bi bolje da smo krenuli u petak.",
+            "highlight": "Col senno di poi"
+          },
+          {
+            "italian": "Meno male che la compagnia ci ha riprotetto sul volo successivo.",
+            "translationHr": "Srećom, zrakoplovna tvrtka nas je prebacila na sljedeći let.",
+            "highlight": "Meno male"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il senno di poi",
+          "italian": "col senno di poi",
+          "meaningHr": "naknadnom pameću",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Idiomatski izraz koji se govori kad je sve već prošlo.",
+          "exampleItalian": "Col senno di poi avrei fatto l'assicurazione di viaggio.",
+          "exampleHr": "Naknadnom pameću, uzeo bih putno osiguranje."
+        },
+        {
+          "lemma": "a saperlo prima",
+          "italian": "a saperlo prima",
+          "meaningHr": "da sam to znao ranije",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Vrlo česta govorna kratica umjesto duge pogodbene rečenice.",
+          "exampleItalian": "A saperlo prima, sarei rimasta a dormire vicino all'aeroporto.",
+          "exampleHr": "Da sam to znala ranije, ostala bih spavati blizu zračne luke."
+        },
+        {
+          "lemma": "pentirsi",
+          "italian": "pentirsi di",
+          "meaningHr": "pokajati se zbog, požaliti što",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Traži 'essere' u složenim vremenima i prijedlog 'di'.",
+          "exampleItalian": "Si è pentito di non aver accettato l'offerta.",
+          "exampleHr": "Pokajao se što nije prihvatio ponudu."
+        },
+        {
+          "lemma": "rimpiangere",
+          "italian": "rimpiangere",
+          "meaningHr": "žaliti za (nečim propuštenim)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip je nepravilan: 'rimpianto'.",
+          "exampleItalian": "Non voglio rimpiangere questa occasione tra qualche anno.",
+          "exampleHr": "Ne želim žaliti za ovom prilikom za nekoliko godina."
+        },
+        {
+          "lemma": "l'occasione",
+          "italian": "l'occasione",
+          "meaningHr": "prilika, šansa",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Česte kolokacije: 'cogliere l'occasione' (iskoristiti priliku) i 'perdere l'occasione'.",
+          "exampleItalian": "È stata un'occasione persa per colpa della fretta.",
+          "exampleHr": "To je bila propuštena prilika zbog žurbe."
+        },
+        {
+          "lemma": "l'imprevisto",
+          "italian": "l'imprevisto",
+          "meaningHr": "nepredviđena okolnost, iznenađenje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u množini 'gli imprevisti' na putovanjima.",
+          "exampleItalian": "In viaggio bisogna sempre mettere in conto qualche imprevisto.",
+          "exampleHr": "Na putovanju uvijek treba računati na poneku nepredviđenu okolnost."
+        },
+        {
+          "lemma": "il bagaglio a mano",
+          "italian": "il bagaglio a mano",
+          "meaningHr": "ručna prtljaga",
+          "partOfSpeechHr": "imenica m. r. (izraz)",
+          "usageNoteHr": "Za razliku od predane prtljage ('il bagaglio da stiva').",
+          "exampleItalian": "Con il solo bagaglio a mano avremmo risparmiato mezz'ora.",
+          "exampleHr": "Samo s ručnom prtljagom uštedjeli bismo pola sata."
+        },
+        {
+          "lemma": "l'imbarco",
+          "italian": "l'imbarco",
+          "meaningHr": "ukrcaj (na avion ili brod)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Kartica za ukrcaj je 'la carta d'imbarco'.",
+          "exampleItalian": "L'imbarco si è chiuso cinque minuti fa.",
+          "exampleHr": "Ukrcaj je završio prije pet minuta."
+        },
+        {
+          "lemma": "la sfortuna",
+          "italian": "che sfortuna",
+          "meaningHr": "kakav peh, kakva nesreća",
+          "partOfSpeechHr": "imenica ž. r. (uzvik)",
+          "usageNoteHr": "Suprotno od 'fortuna'; blag, svakodnevan uzvik.",
+          "exampleItalian": "Che sfortuna trovare il traffico bloccato proprio oggi!",
+          "exampleHr": "Kakav peh naići na blokiran promet baš danas!"
+        },
+        {
+          "lemma": "meno male",
+          "italian": "meno male",
+          "meaningHr": "srećom, hvala Bogu",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Izražava olakšanje kad situacija ipak nije najgora moguća.",
+          "exampleItalian": "Meno male che abbiamo fatto il check-in online ieri sera.",
+          "exampleHr": "Srećom što smo sinoć obavili online prijavu."
+        },
+        {
+          "lemma": "farsi prendere dal panico",
+          "italian": "farsi prendere dal panico",
+          "meaningHr": "uspaničiti se, prepustiti se panici",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Vrlo prirodan izraz u stresnim situacijama na putovanju.",
+          "exampleItalian": "Non bisogna farsi prendere dal panico in aeroporto.",
+          "exampleHr": "Ne treba se uspaničiti u zračnoj luci."
+        },
+        {
+          "lemma": "sprecare",
+          "italian": "sprecare",
+          "meaningHr": "potratiti, prokockati (vrijeme, novac, priliku)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Usklađeno s imenicom 'lo spreco' iz prethodnog modula.",
+          "exampleItalian": "Abbiamo sprecato un'ora al banco sbagliato.",
+          "exampleHr": "Potratili smo sat vremena na pogrešnom šalteru."
+        },
+        {
+          "lemma": "riproteggere",
+          "italian": "riproteggere",
+          "meaningHr": "prebaciti putnika na drugi let/vlak",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Tehnički termin zrakoplovnih tvrtki; particip je 'riprotetto'.",
+          "exampleItalian": "La compagnia ci ha riprotetto sul volo del pomeriggio.",
+          "exampleHr": "Tvrtka nas je prebacila na poslijepodnevni let."
+        },
+        {
+          "lemma": "la fretta",
+          "italian": "la fretta",
+          "meaningHr": "žurba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kaže se 'avere fretta' (žuriti se) i 'andare di fretta'.",
+          "exampleItalian": "La fretta ci ha fatto dimenticare i documenti sul tavolo.",
+          "exampleHr": "Zbog žurbe smo zaboravili dokumente na stolu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na zračnoj luci Malpensa, Matteo i Giulia sjede u kafiću nakon što im je zatvoren izlaz za let prema Napulju. Pokušavaju shvatiti gdje su pogriješili.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Non ci posso credere: l'imbarco si è chiuso proprio davanti ai nostri occhi!",
+            "translationHr": "Ne mogu vjerovati: ukrcaj se zatvorio doslovno pred našim očima!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Che sfortuna! A saperlo prima, saremmo partiti con il treno delle sei invece che in macchina.",
+            "translationHr": "Kakav peh! Da smo znali ranije, krenuli bismo vlakom u šest umjesto autom.",
+            "noteHr": "'A saperlo prima' štedi cijelu zavisnu rečenicu."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "E io mi sono pentita di non aver viaggiato solo con il bagaglio a mano. La coda per consegnare la valigia ci ha fatto sprecare quaranta minuti!",
+            "translationHr": "A ja sam se pokajala što nisam putovala samo s ručnom prtljagom. Red za predaju kovčega koštao nas je četrdeset minuta!",
+            "noteHr": "'Pentirsi di' traži 'essere' u prošlom vremenu ('mi sono pentita')."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "È vero, ma non facciamoci prendere dal panico. Al banco assistenza ci hanno detto che forse possono riproteggerci sul volo delle quattro.",
+            "translationHr": "Istina je, ali nemojmo paničariti. Na šalteru za pomoć rekli su nam da nas možda mogu prebaciti na let u četiri.",
+            "noteHr": "'Non facciamoci prendere dal panico' je poticajni imperativ za 'noi'."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Meno male! Col senno di poi, avrei dovuto ascoltarti quando hai proposto di fare l'assicurazione.",
+            "translationHr": "Srećom! Naknadnom pameću, trebala sam te poslušati kad si predložio da uzmemo osiguranje.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Dai, capita a tutti qualche imprevisto. Non ha senso rimpiangere una mattina persa.",
+            "translationHr": "Hajde, svakome se dogodi poneki nepredviđeni problem. Nema smisla žaliti za jednim izgubljenim jutrom.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Hai ragione. Avrei preferito essere già sul lungomare a mangiare una pizza, però almeno abbiamo ancora tutto il weekend davanti.",
+            "translationHr": "U pravu si. Radije bih već bila na šetnici uz more i jela pizzu, ali barem imamo još cijeli vikend pred sobom.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Esatto! Intanto prendiamo due caffè e aspettiamo la conferma del nuovo gate.",
+            "translationHr": "Točno! Dotad uzmimo dvije kave i pričekajmo potvrdu novog izlaza.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "A ___ prima, non avrei mai prenotato quel volo così presto.",
+          "answer": "saperlo",
+          "distractors": [
+            "saputo",
+            "sapendo",
+            "sapere"
+          ],
+          "translationHr": "Da sam to znao ranije, nikad ne bih rezervirao taj let tako rano.",
+          "grammarTag": "regrets",
+          "explanationHr": "Ustaljeni izraz glasi 'a saperlo prima', s priloženom zamjenicom 'lo'.",
+          "whyExplanationHr": "Ova kratica zamjenjuje pogodbenu rečenicu 'se l'avessi saputo prima'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Mi sono pentita ___ non aver portato solo il bagaglio a mano.",
+          "answer": "di",
+          "distractors": [
+            "per",
+            "a",
+            "da"
+          ],
+          "translationHr": "Pokajala sam se što nisam ponijela samo ručnu prtljagu.",
+          "grammarTag": "regrets",
+          "explanationHr": "Glagol 'pentirsi' uvijek zahtijeva prijedlog 'di'.",
+          "whyExplanationHr": "Hrvatski prijedlog 'zbog' ili veznik 'što' ovdje se u talijanskom prenosi isključivo s 'di'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Col ___ di poi, sarebbe stato meglio prendere il treno.",
+          "answer": "senno",
+          "distractors": [
+            "senso",
+            "sonno",
+            "segno"
+          ],
+          "translationHr": "Naknadnom pameću, bilo bi bolje da smo uzeli vlak.",
+          "grammarTag": "regrets",
+          "explanationHr": "Idiom glasi 'col senno di poi', gdje 'senno' znači razum ili pamet.",
+          "whyExplanationHr": "'Senso' znači smisao, a 'sonno' san; jedino 'senno' pripada ovom izrazu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___ male che la compagnia ci ha messo sul volo successivo!",
+          "answer": "Meno",
+          "distractors": [
+            "Più",
+            "Poco",
+            "Molto"
+          ],
+          "translationHr": "Srećom što nas je tvrtka stavila na sljedeći let!",
+          "grammarTag": "travel_disruptions",
+          "explanationHr": "Izraz olakšanja uvijek glasi 'meno male'.",
+          "whyExplanationHr": "Doslovno znači 'manje zla', a u hrvatskom mu najbolje odgovara 'srećom'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Per colpa della ___ ho dimenticato il passaporto sul tavolo.",
+          "answer": "fretta",
+          "distractors": [
+            "fama",
+            "festa",
+            "fermata"
+          ],
+          "translationHr": "Zbog žurbe sam zaboravio putovnicu na stolu.",
+          "grammarTag": "travel_disruptions",
+          "explanationHr": "Žurba se na talijanskom kaže 'la fretta'.",
+          "whyExplanationHr": "Napomena: ovdje su svi distraktori pažljivo odabrani kako bi se provjerilo značenje imenice."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "pentirsi",
+          "tense": "passato prossimo",
+          "person": "io (ž. r.)",
+          "contextSentenceWithBlank": "___ di aver scelto il posto vicino al finestrino.",
+          "conjugatedAnswer": "Mi sono pentita",
+          "distractors": [
+            "Ho pentita",
+            "Mi ho pentita",
+            "Mi sono pentito"
+          ],
+          "translationHr": "Pokajala sam se što sam odabrala mjesto kraj prozora.",
+          "explanationHr": "Povratni glagol uz ženskog govornika traži 'mi sono pentita'.",
+          "whyExplanationHr": "U prvom licu jednine pomoćni glagol je 'sono', a particip se slaže sa subjektom."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "preferire",
+          "tense": "condizionale passato",
+          "person": "io",
+          "contextSentenceWithBlank": "___ partire ieri sera, ma lavoravo fino a tardi.",
+          "conjugatedAnswer": "Avrei preferito",
+          "distractors": [
+            "Sarei preferito",
+            "Preferirei",
+            "Ho preferito"
+          ],
+          "translationHr": "Radije bih bio krenuo sinoć, ali radio sam do kasno.",
+          "explanationHr": "'Preferire' ide s 'avere', pa prošli kondicional glasi 'avrei preferito'.",
+          "whyExplanationHr": "Sinoćnja neostvarena želja traži složeni kondicional, a ne prezent."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "sprecare",
+          "tense": "condizionale passato",
+          "person": "noi",
+          "contextSentenceWithBlank": "Con il bagaglio a mano non ___ tutto questo tempo.",
+          "conjugatedAnswer": "avremmo sprecato",
+          "distractors": [
+            "saremmo sprecato",
+            "avremo sprecato",
+            "sprecheremmo"
+          ],
+          "translationHr": "S ručnom prtljagom ne bismo potratili sve ovo vrijeme.",
+          "explanationHr": "'Sprecare' je prijelazan glagol i tvori kondicional prošlosti s 'avremmo'.",
+          "whyExplanationHr": "Pazi na dvostruko 'mm' u 'avremmo' kako ga ne bi pomiješao s futurom."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "riuscire",
+          "tense": "condizionale passato",
+          "person": "tu (m. r.)",
+          "contextSentenceWithBlank": "Senza quella coda, ___ a prendere l'imbarco.",
+          "conjugatedAnswer": "saresti riuscito",
+          "distractors": [
+            "avresti riuscito",
+            "saresti riuscita",
+            "riusciresti"
+          ],
+          "translationHr": "Bez tog reda, uspio bi stići na ukrcaj.",
+          "explanationHr": "'Riuscire' uvijek uzima pomoćni glagol 'essere'.",
+          "whyExplanationHr": "Kad govorimo o već propuštenom ukrcaju, potreban je prošli kondicional."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Da sam to znao ranije, krenuo bih vlakom.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "A saperlo prima, sarei partito in treno.",
+          "acceptableVariants": [
+            "Se l'avessi saputo prima, sarei partito in treno."
+          ],
+          "keyGrammarPointHr": "'A saperlo prima' + kondicional prošlosti s 'essere'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Pokajala sam se što nisam uzela osiguranje.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi sono pentita di non aver fatto l'assicurazione.",
+          "acceptableVariants": [
+            "Mi sono pentita di non aver preso l'assicurazione."
+          ],
+          "keyGrammarPointHr": "'Pentirsi di' + 'non aver' + particip."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Naknadnom pameću, bilo bi bolje čekati.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Col senno di poi sarebbe stato meglio aspettare.",
+          "acceptableVariants": [
+            "Col senno di poi era meglio aspettare."
+          ],
+          "keyGrammarPointHr": "'Col senno di poi' + bezlični kondicional prošlosti."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Srećom, prebacili su nas na sljedeći let.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Meno male che ci hanno riprotetto sul volo successivo.",
+          "acceptableVariants": [
+            "Per fortuna ci hanno spostato sul volo successivo."
+          ],
+          "keyGrammarPointHr": "'Meno male che' + prošlo vrijeme."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Izrazi žaljenje što ste potratili sat vremena na krivom šalteru.",
+          "targetItalian": "Che peccato, abbiamo sprecato un'ora al banco sbagliato.",
+          "acceptableVariants": [
+            "Peccato aver sprecato un'ora al banco sbagliato."
+          ],
+          "whyExplanationHr": "Kratak uzvik žaljenja na početku zvuči vrlo spontano.",
+          "sampleAnswerHr": "Kakva šteta, potratili smo sat vremena na krivom šalteru."
+        },
+        {
+          "cueHr": "Reci prijatelju da na njegovom mjestu ne bi mijenjao kartu.",
+          "targetItalian": "Al posto tuo non avrei cambiato il biglietto.",
+          "acceptableVariants": [
+            "Io al tuo posto non avrei cambiato il biglietto."
+          ],
+          "whyExplanationHr": "Kombinacija 'al posto tuo' i kondicionala prošlosti najjasniji je savjet unatrag.",
+          "sampleAnswerHr": "Na tvom mjestu ne bih mijenjao kartu."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.02.L3",
+        "moduleId": "B1.02",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Budućnost u prošlosti (futuro nel passato)",
+        "objectiveHr": "Savladati prenošenje prošlih obećanja, planova i očekivanja pomoću kondicionala prošlosti ('ha detto che sarebbe venuto').",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "future_in_the_past",
+          "condizionale_passato",
+          "reported_speech"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Budućnost u prošlosti: ha detto che sarebbe venuto",
+        "conciseRuleHr": "Kad u talijanskom prenosite nečiju prošlu izjavu, obećanje ili očekivanje o nečemu što je tek trebalo uslijediti (tzv. budućnost u prošlosti), ne smijete koristiti jednostavni futur kao u hrvatskom. Umjesto futura, obavezno se koristi kondicional prošlosti! Tako rečenica 'Verrò alle otto' u prenesenom govoru postaje 'Ha detto che sarebbe venuto alle otto'. Ovo pravilo vrijedi bez obzira na to je li se obećanje na kraju ispunilo ili ne.",
+        "quickHookHr": "Ovo je jedna od najvećih razlika između hrvatskog i talijanskog. Hrvat kaže: 'Rekao je da će doći.' Talijan kaže doslovno: 'Rekao je da bi bio došao.' Zapamti: kad je glavni glagol u prošlosti ('ha detto', 'pensavo', 'promesso'), futur se pretvara u prošli kondicional!",
+        "patternFormula": "Glagol u prošlosti (ha detto, pensavo, sapevo, ha promesso) + che + condizionale passato",
+        "patternTable": [
+          {
+            "cue": "izravno (obećanje)",
+            "form": "futuro semplice",
+            "example": "Marco dice: «Arriverò in orario.»"
+          },
+          {
+            "cue": "preneseno (u prošlosti)",
+            "form": "condizionale passato",
+            "example": "Marco ha detto che sarebbe arrivato in orario."
+          },
+          {
+            "cue": "izravno (misao)",
+            "form": "futuro semplice",
+            "example": "Penso: «Il treno partirà subito.»"
+          },
+          {
+            "cue": "preneseno (u prošlosti)",
+            "form": "condizionale passato",
+            "example": "Pensavo che il treno sarebbe partito subito."
+          },
+          {
+            "cue": "očekivanje s 'essere'",
+            "form": "sarebbe stato / stata",
+            "example": "Sapevamo che sarebbe stato difficile."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Preneseni futur",
+            "croatianLogicHr": "Hrvatski u zavisnoj rečenici zadržava futur prvi: 'Obećala je da će nazvati.'",
+            "italianLogicHr": "Talijanski ne dopušta 'che chiamerà' nakon prošlog glavnog glagola ako je radnja bila buduća u odnosu na taj prošli trenutak: traži 'che avrebbe chiamato'.",
+            "takeawayHr": "Čim čuješ 'ha detto che', 'credevo che' ili 'ha promesso che', ugasi futur i upali kondicional prošlosti."
+          },
+          {
+            "aspectHr": "Kondicional prezenta nije dovoljan",
+            "croatianLogicHr": "Neki učenici pokušavaju upotrijebiti kondicional prezenta ('ha detto che verrebbe').",
+            "italianLogicHr": "U standardnom talijanskom za budućnost u prošlosti koristi se isključivo složeni oblik ('sarebbe venuto').",
+            "takeawayHr": "Uvijek biraj složeni oblik s 'avrebbe' ili 'sarebbe' + particip."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne prevodite doslovno hrvatsko 'rekao je da će doći' s 'ha detto che verrà' — u standardu je to pogreška.",
+          "Ne zaboravite slaganje participa s 'essere': 'Elena ha promesso che sarebbe venuta', a ne 'venuto'.",
+          "I kad se obećanje ostvarilo, pravilo ostaje isto: 'Avevo ragione, sapevo che ce l'avresti fatta!'"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Luca ha detto che arriverà alle dieci.",
+            "right": "Luca ha detto che sarebbe arrivato alle dieci.",
+            "explanationHr": "Kad je uvodni glagol u prošlom vremenu ('ha detto'), buduća radnja iz te perspektive mora biti u kondicionalu prošlosti."
+          },
+          {
+            "wrong": "Credevo che la valigia sarebbe stata più leggera.",
+            "right": "Credevo che la valigia sarebbe stata più leggera.",
+            "explanationHr": "Primjer ispravnog slaganja: ženski rod 'valigia' traži 'sarebbe stata'."
+          },
+          {
+            "wrong": "Anna ha promesso che verrebbe alla festa.",
+            "right": "Anna ha promesso che sarebbe venuta alla festa.",
+            "explanationHr": "U talijanskom se za budućnost u prošlosti ne koristi kondicional prezenta, nego prošli kondicional."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Il controllore aveva assicurato che il treno sarebbe arrivato in orario.",
+            "translationHr": "Kondukter je bio uvjeravao da će vlak stići na vrijeme.",
+            "highlight": "sarebbe arrivato"
+          },
+          {
+            "italian": "Giulia mi aveva promesso che mi avrebbe aspettato al bar.",
+            "translationHr": "Giulia mi je bila obećala da će me čekati u kafiću.",
+            "highlight": "avrebbe aspettato"
+          },
+          {
+            "italian": "Non pensavo che questo viaggio sarebbe costato così tanto.",
+            "translationHr": "Nisam mislio da će ovo putovanje toliko koštati.",
+            "highlight": "sarebbe costato"
+          },
+          {
+            "italian": "Sapevo che alla fine ce l'avresti fatta!",
+            "translationHr": "Znao sam da ćeš na kraju uspjeti!",
+            "highlight": "avresti fatta"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "promettere",
+          "italian": "promettere di / che",
+          "meaningHr": "obećati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip je nepravilan: 'promesso'.",
+          "exampleItalian": "Aveva promesso che avrebbe telefonato appena arrivato.",
+          "exampleHr": "Bio je obećao da će nazvati čim stigne."
+        },
+        {
+          "lemma": "assicurare",
+          "italian": "assicurare che",
+          "meaningHr": "uvjeravati, jamčiti da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Čest glagol u uslužnim i službenim obavijestima.",
+          "exampleItalian": "L'impiegato ci ha assicurato che il treno non avrebbe fatto ritardo.",
+          "exampleHr": "Službenik nas je uvjeravao da vlak neće kasniti."
+        },
+        {
+          "lemma": "immaginare",
+          "italian": "immaginare che",
+          "meaningHr": "zamišljati, pretpostavljati da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U prošlosti ('immaginavo che') često uvodi budućnost u prošlosti.",
+          "exampleItalian": "Non immaginavo che sarebbe stato così difficile trovare un taxi.",
+          "exampleHr": "Nisam zamišljao da će biti tako teško naći taksi."
+        },
+        {
+          "lemma": "aspettarsi",
+          "italian": "aspettarsi che",
+          "meaningHr": "očekivati da",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Razlikujte od 'aspettare qualcuno' (čekati nekoga).",
+          "exampleItalian": "Mi aspettavo che l'albergo sarebbe stato più vicino alla stazione.",
+          "exampleHr": "Očekivao sam da će hotel biti bliže kolodvoru."
+        },
+        {
+          "lemma": "giurare",
+          "italian": "giurare che",
+          "meaningHr": "zaklinjati se, tvrditi da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U govoru pojačava prošlo obećanje: 'Aveva giurato che...'.",
+          "exampleItalian": "Aveva giurato che non sarebbe mai più arrivato tardi.",
+          "exampleHr": "Bio se zakleo da više nikad neće zakasniti."
+        },
+        {
+          "lemma": "la promessa",
+          "italian": "la promessa",
+          "meaningHr": "obećanje",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kolokacija: 'mantenere una promessa' (održati obećanje).",
+          "exampleItalian": "Purtroppo non ha mantenuto la sua promessa.",
+          "exampleHr": "Nažalost, nije održao svoje obećanje."
+        },
+        {
+          "lemma": "avere ragione",
+          "italian": "avere ragione",
+          "meaningHr": "biti u pravu",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Suprotno je 'avere torto' (biti u krivu).",
+          "exampleItalian": "Avevi ragione tu sul traffico di questa mattina.",
+          "exampleHr": "Ti si bio u pravu u vezi s jutrošnjom gužvom."
+        },
+        {
+          "lemma": "alla fine",
+          "italian": "alla fine",
+          "meaningHr": "na kraju, naposljetku",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Zaokružuje priču o tome kako je sve ispalo.",
+          "exampleItalian": "Alla fine siamo riusciti a partire con due ore di ritardo.",
+          "exampleHr": "Na kraju smo uspjeli krenuti s dva sata zakašnjenja."
+        },
+        {
+          "lemma": "l'annuncio",
+          "italian": "l'annuncio",
+          "meaningHr": "obavijest, razglas",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Na kolodvoru ili u zračnoj luci odnosi se na zvučnu obavijest.",
+          "exampleItalian": "Non abbiamo sentito l'annuncio del cambio di binario.",
+          "exampleHr": "Nismo čuli obavijest o promjeni perona."
+        },
+        {
+          "lemma": "il controllore",
+          "italian": "il controllore",
+          "meaningHr": "kondukter, kontrolor",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ženski oblik je 'la controllora'.",
+          "exampleItalian": "Il controllore passa sempre dopo la prima fermata.",
+          "exampleHr": "Kondukter uvijek prolazi nakon prve stanice."
+        },
+        {
+          "lemma": "farcela",
+          "italian": "farcela",
+          "meaningHr": "uspjeti, snaći se",
+          "partOfSpeechHr": "pronominalni glagol",
+          "usageNoteHr": "U prošlosti se ženska zamjenica 'la' slaže s participom: 'ce l'ho fatta'.",
+          "exampleItalian": "Sapevo che ce l'avresti fatta a prendere il treno!",
+          "exampleHr": "Znao sam da ćeš uspjeti uhvatiti vlak!"
+        },
+        {
+          "lemma": "appena",
+          "italian": "appena",
+          "meaningHr": "čim; tek što",
+          "partOfSpeechHr": "veznik / prilog",
+          "usageNoteHr": "Kao veznik uvodi radnju koja slijedi odmah nakon druge.",
+          "exampleItalian": "Ha detto che avrebbe scritto appena arrivata a casa.",
+          "exampleHr": "Rekla je da će se javiti čim stigne kući."
+        },
+        {
+          "lemma": "puntuale",
+          "italian": "puntuale",
+          "meaningHr": "točan (vremenski)",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Koristi se i za osobe i za prijevozna sredstva.",
+          "exampleItalian": "Credevo che il treno sarebbe stato puntuale.",
+          "exampleHr": "Mislila sam da će vlak biti točan."
+        },
+        {
+          "lemma": "l'appuntamento",
+          "italian": "l'appuntamento",
+          "meaningHr": "dogovor, sastanak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Kolokacije: 'fissare un appuntamento' i 'disdire un appuntamento'.",
+          "exampleItalian": "Avevamo un appuntamento alle dieci davanti all'uscita.",
+          "exampleHr": "Imali smo dogovor u deset ispred izlaza."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Marko konačno sjede u vlaku prema Torinu i prepričavaju kako su prošli događaji od prethodne večeri doveli do jutrošnje zbrke.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Marco",
+            "italian": "Meno male che almeno su questo regionale ci sono posti liberi.",
+            "translationHr": "Srećom što barem u ovom regionalnom vlaku ima slobodnih mjesta.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, davvero. Però ieri il receptionist aveva assicurato che il taxi ci avrebbe messo solo quindici minuti!",
+            "translationHr": "Da, stvarno. Ali jučer je recepcionar uvjeravao da će taksiju trebati samo petnaest minuta!",
+            "noteHr": "'Che ci avrebbe messo' je budućnost u prošlosti nakon 'aveva assicurato'."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "E io che pensavo che la domenica mattina le strade sarebbero state vuote...",
+            "translationHr": "A ja koji sam mislio da će nedjeljom ujutro ulice biti prazne...",
+            "noteHr": "Slaganje participa u ženskom rodu množine: 'le strade sarebbero state vuote'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Anche Elena aveva promesso che ci avrebbe aspettato al bar della stazione, invece è dovuta correre in ufficio.",
+            "translationHr": "I Elena je bila obećala da će nas čekati u kolodvorskom kafiću, a umjesto toga morala je otrčati u ured.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Aveva giurato che questa domenica non avrebbe lavorato!",
+            "translationHr": "Bila se zaklela da ove nedjelje neće raditi!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Lo so, ma le è arrivato un messaggio urgente. Comunque mi ha scritto che ci avrebbe raggiunto per cena.",
+            "translationHr": "Znam, ali stigla joj je hitna poruka. U svakom slučaju, napisala mi je da će nam se pridružiti za večeru.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Almeno una buona notizia! Alla fine non immaginavo che saremmo riusciti a partire comunque entro mezzogiorno.",
+            "translationHr": "Barem jedna dobra vijest! Na kraju nisam ni zamišljao da ćemo ipak uspjeti krenuti do podneva.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, alla fine ce l'abbiamo fatta. La prossima volta però prendiamo la metro e partiamo con un'ora di anticipo!",
+            "translationHr": "Da, na kraju smo uspjeli. Sljedeći put ipak uzimamo podzemnu i krećemo sat vremena ranije!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Luca ha detto che ___ a trovarci nel pomeriggio.",
+          "answer": "sarebbe venuto",
+          "distractors": [
+            "verrà",
+            "verrebbe",
+            "è venuto"
+          ],
+          "translationHr": "Luca je rekao da će nas doći posjetiti poslijepodne.",
+          "grammarTag": "future_in_the_past",
+          "explanationHr": "Nakon prošlog glagola 'ha detto' buduća radnja stoji u kondicionalu prošlosti.",
+          "whyExplanationHr": "Hrvatski ovdje koristi futur ('će doći'), ali talijanski obavezno traži 'sarebbe venuto'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non immaginavo che il viaggio ___ così lungo.",
+          "answer": "sarebbe stato",
+          "distractors": [
+            "sarà",
+            "sarebbe",
+            "è stato"
+          ],
+          "translationHr": "Nisam zamišljao da će putovanje biti tako dugo.",
+          "grammarTag": "future_in_the_past",
+          "explanationHr": "'Non immaginavo' je u prošlosti (imperfekt), pa traži složeni kondicional.",
+          "whyExplanationHr": "I za opis stanja u budućnosti iz prošle perspektive vrijedi isto pravilo slaganja."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Elena ha promesso che ci ___ appena arrivata a casa.",
+          "answer": "avrebbe chiamato",
+          "distractors": [
+            "chiamerà",
+            "chiamerebbe",
+            "ha chiamato"
+          ],
+          "translationHr": "Elena je obećala da će nas nazvati čim stigne kući.",
+          "grammarTag": "future_in_the_past",
+          "explanationHr": "Glagol 'chiamare' ide s 'avere', a izravni objekt 'ci' stoji ispred pomoćnog glagola.",
+          "whyExplanationHr": "Obećanje dano u prošlosti uvijek se prenosi kondicionalom prošlosti."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Sapevo che le valigie ___ troppo pesanti per le scale.",
+          "answer": "sarebbero state",
+          "distractors": [
+            "saranno",
+            "sarebbero stati",
+            "avrebbero state"
+          ],
+          "translationHr": "Znao sam da će kovčezi biti preteški za stube.",
+          "grammarTag": "future_in_the_past",
+          "explanationHr": "Imenica 'valigie' je ženskog roda množine, pa particip glasi 'state'.",
+          "whyExplanationHr": "Pazi na slaganje roda i broja kad je pomoćni glagol 'essere'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Il controllore ha assicurato che alla ___ saremmo arrivati in tempo.",
+          "answer": "fine",
+          "distractors": [
+            "festa",
+            "fretta",
+            "frase"
+          ],
+          "translationHr": "Kondukter je uvjeravao da ćemo na kraju stići na vrijeme.",
+          "grammarTag": "reported_speech",
+          "explanationHr": "Priložni izraz za 'na kraju' glasi 'alla fine'.",
+          "whyExplanationHr": "Ova fraza prirodno zaključuje priču o nekom zakašnjenju."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "partire",
+          "tense": "condizionale passato",
+          "person": "loro (m. mn.)",
+          "contextSentenceWithBlank": "I miei amici avevano detto che ___ alle sette in punto.",
+          "conjugatedAnswer": "sarebbero partiti",
+          "distractors": [
+            "partiranno",
+            "partirebbero",
+            "avrebbero partiti"
+          ],
+          "translationHr": "Moji prijatelji su bili rekli da će krenuti u sedam točno.",
+          "explanationHr": "'Partire' uzima 'essere', pa particip u množini glasi 'partiti'.",
+          "whyExplanationHr": "Budućnost u prošlosti zahtijeva 'sarebbero partiti', nikad futur."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "aspettare",
+          "tense": "condizionale passato",
+          "person": "lei",
+          "contextSentenceWithBlank": "Giulia mi aveva promesso che mi ___ davanti al binario.",
+          "conjugatedAnswer": "avrebbe aspettato",
+          "distractors": [
+            "aspetterà",
+            "aspetterebbe",
+            "sarebbe aspettato"
+          ],
+          "translationHr": "Giulia mi je bila obećala da će me čekati ispred perona.",
+          "explanationHr": "'Aspettare' je prijelazan glagol i tvori složeni kondicional s 'avrebbe'.",
+          "whyExplanationHr": "Particip uz 'avere' ostaje u nepromijenjenom obliku na '-o'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "riuscire",
+          "tense": "condizionale passato",
+          "person": "noi (m. mn.)",
+          "contextSentenceWithBlank": "Non pensavo che ___ a trovare ancora due biglietti.",
+          "conjugatedAnswer": "saremmo riusciti",
+          "distractors": [
+            "riusciremo",
+            "avremmo riusciti",
+            "riusciremmo"
+          ],
+          "translationHr": "Nisam mislio da ćemo uspjeti naći još dvije karte.",
+          "explanationHr": "'Riuscire' uvijek ide s 'essere', pa se particip slaže s 'noi'.",
+          "whyExplanationHr": "Nakon glagola mišljenja u prošlosti ('non pensavo') dolazi kondicional prošlosti."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "costare",
+          "tense": "condizionale passato",
+          "person": "3. l. jd.",
+          "contextSentenceWithBlank": "Nessuno immaginava che il cambio ___ cinquanta euro.",
+          "conjugatedAnswer": "sarebbe costato",
+          "distractors": [
+            "costerà",
+            "costerebbe",
+            "avrebbe costato"
+          ],
+          "translationHr": "Nitko nije zamišljao da će zamjena koštati pedeset eura.",
+          "explanationHr": "Glagol 'costare' u složenim vremenima najčešće koristi 'essere'.",
+          "whyExplanationHr": "Subjekt 'il cambio' je muškog roda jednine, pa particip završava na '-o'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Rekao je da će stići na vrijeme.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ha detto che sarebbe arrivato in orario.",
+          "acceptableVariants": [
+            "Ha detto che sarebbe arrivato puntuale."
+          ],
+          "keyGrammarPointHr": "Budućnost u prošlosti: 'ha detto che' + kondicional prošlosti."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Obećala mi je da će nazvati čim stigne.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi ha promesso che avrebbe chiamato appena arrivata.",
+          "acceptableVariants": [
+            "Aveva promesso che mi avrebbe chiamato appena arrivata."
+          ],
+          "keyGrammarPointHr": "Prošlo obećanje zahtijeva 'avrebbe chiamato', nikako futur."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Nisam mislio da će putovanje biti tako skupo.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Non pensavo che il viaggio sarebbe stato così caro.",
+          "acceptableVariants": [
+            "Non pensavo che il viaggio sarebbe costato così tanto."
+          ],
+          "keyGrammarPointHr": "'Non pensavo che' + 'sarebbe stato'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Znao sam da ćeš na kraju uspjeti!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Sapevo che alla fine ce l'avresti fatta!",
+          "acceptableVariants": [
+            "Sapevo che ci saresti riuscito alla fine!"
+          ],
+          "keyGrammarPointHr": "'Sapevo che' + 'ce l'avresti fatta'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prenesi prijatelju što je kondukter jučer obećao o vlaku.",
+          "targetItalian": "Il controllore aveva assicurato che il treno sarebbe stato puntuale.",
+          "acceptableVariants": [
+            "Il controllore ha detto che il treno sarebbe arrivato in orario."
+          ],
+          "whyExplanationHr": "Ne zaboravi prebaciti hrvatski futur u talijanski kondicional prošlosti.",
+          "sampleAnswerHr": "Kondukter je uvjeravao da će vlak biti točan."
+        },
+        {
+          "cueHr": "Reci da nisi očekivala da će hotel biti tako daleko.",
+          "targetItalian": "Non mi aspettavo che l'hotel sarebbe stato così lontano.",
+          "acceptableVariants": [
+            "Pensavo che l'hotel sarebbe stato più vicino."
+          ],
+          "whyExplanationHr": "Uz 'non mi aspettavo che' koristiš složeni kondicional za iznenađenje.",
+          "sampleAnswerHr": "Nisam očekivao da će hotel biti tako daleko."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.02.L4",
+        "moduleId": "B1.02",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Na šalteru za korisnike na kolodvoru Milano Centrale",
+        "objectiveHr": "Integrirati kondicional prošlosti i prezenta u stvarnom razgovoru na kolodvorskom šalteru pri traženju povrata novca i zamjenske karte.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "condizionale_passato",
+          "future_in_the_past",
+          "polite_softening"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Dva kondicionala u istom razgovoru: prošlost za objašnjenje, prezent za molbu",
+        "conciseRuleHr": "U stvarnoj situaciji reklamacije na kolodvoru ili u zračnoj luci često spajate oba kondicionala. Kondicional prošlosti služi da objasnite što se dogodilo ili što vam je bilo obećano ('ci avevano detto che il treno sarebbe partito'), dok kondicional prezenta koristite za trenutačnu uljudnu molbu prema službeniku ('potrebbe verificare?', 'vorremmo un rimborso'). Takva kombinacija zvuči smireno, jasno i uvjerljivo.",
+        "quickHookHr": "Zapamti zlatnu podjelu za šalter: kad gledaš unatrag ('trebali ste najaviti', 'rekla je da će stići'), koristiš prošli kondicional; kad tražiš rješenje sada ('biste li provjerili'), koristiš sadašnji kondicional.",
+        "patternFormula": "Prošlo objašnjenje (avreste dovuto / sarebbe dovuto)  +  Sadašnja molba (potrebbe / vorrei)",
+        "patternTable": [
+          {
+            "cue": "prošla namjera",
+            "form": "condizionale passato",
+            "example": "Avremmo voluto prendere il diretto."
+          },
+          {
+            "cue": "preneseno obećanje",
+            "form": "future in the past",
+            "example": "L'app segnava che sarebbe arrivato in orario."
+          },
+          {
+            "cue": "kritika propusta",
+            "form": "avreste dovuto + inf.",
+            "example": "Avreste dovuto avvisare i passeggeri."
+          },
+          {
+            "cue": "sadašnja molba",
+            "form": "condizionale presente",
+            "example": "Potrebbe controllare se c'è un altro treno?"
+          },
+          {
+            "cue": "traženje prava",
+            "form": "vorrei / avrei diritto a",
+            "example": "Vorrei chiedere il rimborso parziale."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Smirena reklamacija s 'Lei'",
+            "croatianLogicHr": "U hrvatskom reklamacije lako zvuče oštro u prezentu ('Morate mi vratiti novac').",
+            "italianLogicHr": "U Italiji se najbolji rezultat na šalteru postiže formalnim 'Lei' i ublaženim zahtjevima ('Avrei diritto a...', 'Sarebbe possibile...?').",
+            "takeawayHr": "Čak i kad si u pravu, zadrži uljudan kondicional jer službenik tada radije izlazi u susret."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne miješajte 'vorrei chiedere' (sadašnja molba) i 'avrei voluto chiedere' (prošla neostvarena želja).",
+          "Uz formalno obraćanje službeniku ('Lei') prošli kondicional glasi 'avrebbe dovuto' ili 'sarebbe dovuto', a ne 'avreste'.",
+          "Izraz 'avere diritto' veže se prijedlogom 'a': 'avrei diritto al rimborso'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Signore, avreste dovuto avvisarci prima.",
+            "right": "Signore, avrebbero dovuto avvisarci prima.",
+            "explanationHr": "Kad govorite općenito o željeznici ili kompaniji u trećem licu množine, koristite 'avrebbero dovuto'."
+          },
+          {
+            "wrong": "Avrei diritto per il rimborso.",
+            "right": "Avrei diritto al rimborso.",
+            "explanationHr": "Imenica 'diritto' (pravo na nešto) traži prijedlog 'a', a ne 'per'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Sul sito era scritto che il treno sarebbe partito dal binario quattro.",
+            "translationHr": "Na stranici je pisalo da će vlak krenuti s četvrtog perona.",
+            "highlight": "sarebbe partito"
+          },
+          {
+            "italian": "Potrebbe verificare se abbiamo diritto a un rimborso?",
+            "translationHr": "Biste li mogli provjeriti imamo li pravo na povrat novca?",
+            "highlight": "Potrebbe"
+          },
+          {
+            "italian": "Avremmo dovuto ricevere una notifica via email.",
+            "translationHr": "Trebali smo primiti obavijest e-poštom.",
+            "highlight": "Avremmo dovuto"
+          },
+          {
+            "italian": "Al Suo posto, compilerei subito il modulo per l'indennizzo.",
+            "translationHr": "Na Vašem mjestu, odmah bih ispunila obrazac za odštetu.",
+            "highlight": "compilerei"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "l'assistenza clienti",
+          "italian": "l'assistenza clienti",
+          "meaningHr": "služba za korisnike",
+          "partOfSpeechHr": "imenica ž. r. (izraz)",
+          "usageNoteHr": "Šalter ili odjel za pomoć putnicima na većim kolodvorima.",
+          "exampleItalian": "Per i reclami bisogna rivolgersi all'assistenza clienti.",
+          "exampleHr": "Za pritužbe se treba obratiti službi za korisnike."
+        },
+        {
+          "lemma": "il modulo",
+          "italian": "il modulo",
+          "meaningHr": "obrazac, formular",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Kolokacija: 'compilare il modulo' (ispuniti obrazac).",
+          "exampleItalian": "Deve compilare questo modulo con i dati del biglietto.",
+          "exampleHr": "Morate ispuniti ovaj obrazac s podacima s karte."
+        },
+        {
+          "lemma": "l'indennizzo",
+          "italian": "l'indennizzo",
+          "meaningHr": "odšteta, naknada za kašnjenje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Službeni termin za naknadu kad vlak kasni više od određenog vremena.",
+          "exampleItalian": "Per un ritardo superiore a un'ora spetta un indennizzo.",
+          "exampleHr": "Za kašnjenje dulje od sat vremena pripada odšteta."
+        },
+        {
+          "lemma": "il codice di prenotazione",
+          "italian": "il codice di prenotazione",
+          "meaningHr": "šifra rezervacije",
+          "partOfSpeechHr": "imenica m. r. (izraz)",
+          "usageNoteHr": "Šestoznamenkasta oznaka potrebna za svaku izmjenu karte.",
+          "exampleItalian": "Mi potrebbe dare il codice di prenotazione, per favore?",
+          "exampleHr": "Biste li mi mogli dati šifru rezervacije, molim Vas?"
+        },
+        {
+          "lemma": "avere diritto a",
+          "italian": "avere diritto a",
+          "meaningHr": "imati pravo na",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Uvijek traži prijedlog 'a' ispred imenice.",
+          "exampleItalian": "I passeggeri hanno diritto a un rimborso del cinquanta per cento.",
+          "exampleHr": "Putnici imaju pravo na povrat od pedeset posto."
+        },
+        {
+          "lemma": "compilare",
+          "italian": "compilare",
+          "meaningHr": "ispuniti (obrazac)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Ne miješati s 'riempire' (napuniti čašu ili torbu).",
+          "exampleItalian": "Avrei dovuto compilare la richiesta già ieri.",
+          "exampleHr": "Trebao sam ispuniti zahtjev već jučer."
+        },
+        {
+          "lemma": "segnalare",
+          "italian": "segnalare",
+          "meaningHr": "prijaviti, ukazati na",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uljudan glagol za upozoravanje na grešku ili problem.",
+          "exampleItalian": "Vorrei segnalare che non abbiamo ricevuto alcun avviso.",
+          "exampleHr": "Željela bih prijaviti da nismo primili nikakvu obavijest."
+        },
+        {
+          "lemma": "la notifica",
+          "italian": "la notifica",
+          "meaningHr": "obavijest (na mobitelu ili e-poštom)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Množina je 'le notifiche'.",
+          "exampleItalian": "Sarebbe arrivata una notifica se il sistema avesse funzionato.",
+          "exampleHr": "Stigla bi obavijest da je sustav radio."
+        },
+        {
+          "lemma": "sottoporre",
+          "italian": "sottoporre",
+          "meaningHr": "podnijeti, priložiti (zahtjev)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Formalniji glagol u administraciji.",
+          "exampleItalian": "Può sottoporre il reclamo direttamente online.",
+          "exampleHr": "Možete podnijeti pritužbu izravno putem interneta."
+        },
+        {
+          "lemma": "il passeggero",
+          "italian": "il passeggero",
+          "meaningHr": "putnik",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je 'i passeggeri'.",
+          "exampleItalian": "Tutti i passeggeri hanno ricevuto un buono pasto.",
+          "exampleHr": "Svi putnici su dobili bon za obrok."
+        },
+        {
+          "lemma": "il buono",
+          "italian": "il buono",
+          "meaningHr": "bon, vaučer",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U prometu 'un buono viaggio' (vaučer za buduće putovanje).",
+          "exampleItalian": "Preferirei un rimborso in denaro invece di un buono.",
+          "exampleHr": "Radije bih povrat u novcu umjesto bona."
+        },
+        {
+          "lemma": "valido",
+          "italian": "valido",
+          "meaningHr": "važeći, valjan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Za kartu ili dokument koji još vrijedi.",
+          "exampleItalian": "Questo biglietto sarebbe stato valido solo fino a mezzanotte.",
+          "exampleHr": "Ova karta bi bila vrijedila samo do ponoći."
+        },
+        {
+          "lemma": "verificare",
+          "italian": "verificare",
+          "meaningHr": "provjeriti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Službeniji sinonim za 'controllare'.",
+          "exampleItalian": "Potrebbe verificare sul Suo schermo l'orario di partenza?",
+          "exampleHr": "Biste li mogli provjeriti na svom zaslonu vrijeme polaska?"
+        },
+        {
+          "lemma": "purtroppo",
+          "italian": "purtroppo",
+          "meaningHr": "nažalost",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Ublažava negativnu informaciju u formalnom i neformalnom govoru.",
+          "exampleItalian": "Purtroppo il treno successivo è già al completo.",
+          "exampleHr": "Nažalost, sljedeći vlak je već potpuno popunjen."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na šalteru službe za korisnike u Milanu, putnik Luca razgovara sa službenicom o otkazanom večernjem vlaku i traži naknadu ili zamjenu.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Impiegata",
+            "italian": "Buonasera, prego, mi dica.",
+            "translationHr": "Dobra večer, izvolite, recite.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Buonasera. Vorrei segnalare un problema con il treno per Venezia delle diciannove e dieci. Sull'app era scritto che sarebbe partito regolarmente, invece è stato soppresso.",
+            "translationHr": "Dobra večer. Želio bih prijaviti problem s vlakom za Veneciju u devetnaest i deset. U aplikaciji je pisalo da će krenuti redovito, a umjesto toga je otkazan.",
+            "noteHr": "Kombinacija kondicionala prezenta ('vorrei') i budućnosti u prošlosti ('sarebbe partito')."
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Capisco perfettamente il disagio. Mi potrebbe dare il codice di prenotazione?",
+            "translationHr": "Potpuno razumijem neugodnost. Biste li mi mogli dati šifru rezervacije?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Ecco qui, è sul telefono. Non abbiamo ricevuto nessuna notifica; avrebbero dovuto avvisare i passeggeri almeno un'ora prima.",
+            "translationHr": "Evo ovdje, na mobitelu je. Nismo primili nikakvu obavijest; trebali su obavijestiti putnike barem sat vremena ranije.",
+            "noteHr": "'Avrebbero dovuto avvisare' odnosi se na željeznicu u trećem licu množine."
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Ha ragione, avrebbe dovuto arrivare un'email automatica, ma c'è stato un guasto al sistema. Adesso controllo subito le alternative.",
+            "translationHr": "U pravu ste, trebala je stići automatska e-poruka, ali dogodio se kvar u sustavu. Odmah ću provjeriti alternative.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Grazie. Avrei dovuto essere a Venezia prima delle dieci per una cena di lavoro, ormai non ce la faccio più.",
+            "translationHr": "Hvala. Trebao sam biti u Veneciji prije deset zbog poslovne večere, sada više nikako ne stižem.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Purtroppo il prossimo treno arriva alle undici e mezza. Se vuole, posso cambiarLe il biglietto gratuitamente, oppure avrebbe diritto al rimborso totale.",
+            "translationHr": "Nažalost, sljedeći vlak stiže u jedanaest i pol. Ako želite, mogu Vam besplatno zamijeniti kartu, ili biste imali pravo na potpuni povrat novca.",
+            "noteHr": "'Avrebbe diritto al' koristi formalno treće lice za putnika."
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Preferirei comunque partire stasera, ma potrei chiedere anche l'indennizzo per il ritardo?",
+            "translationHr": "Ipak bih radije krenuo večeras, ali bih li mogao zatražiti i odštetu za kašnjenje?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Certamente. Al Suo posto, compilerei questo modulo già stasera e lo allegherei alla richiesta online.",
+            "translationHr": "Svakako. Na Vašem mjestu, ispunila bih ovaj obrazac već večeras i priložila ga zahtjevu putem interneta.",
+            "noteHr": "'Al Suo posto' je formalna inačica od 'al posto tuo'."
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Perfetto, è stata gentilissima. Le auguro una buona serata!",
+            "translationHr": "Savršeno, bili ste iznimno ljubazni. Želim Vam ugodnu večer!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "I passeggeri hanno ___ a un rimborso in caso di soppressione.",
+          "answer": "diritto",
+          "distractors": [
+            "dritto",
+            "dovere",
+            "dubbio"
+          ],
+          "translationHr": "Putnici imaju pravo na povrat novca u slučaju otkazivanja.",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Izraz za 'imati pravo na' glasi 'avere diritto a'.",
+          "whyExplanationHr": "'Dritto' znači ravan ili uspravan, dok je 'diritto' imenica za pravo."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Deve ___ questo modulo con i Suoi dati personali.",
+          "answer": "compilare",
+          "distractors": [
+            "riempire",
+            "comprare",
+            "comunicare"
+          ],
+          "translationHr": "Morate ispuniti ovaj obrazac svojim osobnim podacima.",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Za obrasce i upitnike u talijanskom se uvijek koristi glagol 'compilare'.",
+          "whyExplanationHr": "Hrvatsko 'ispuniti' ovdje ne prevodimo s 'riempire', koje se odnosi na fizičko punjenje."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "L'app segnava che il treno ___ partito dal binario cinque.",
+          "answer": "sarebbe",
+          "distractors": [
+            "sarà",
+            "avrebbe",
+            "era"
+          ],
+          "translationHr": "Aplikacija je prikazivala da će vlak krenuti s petog perona.",
+          "grammarTag": "future_in_the_past",
+          "explanationHr": "Budućnost u prošlosti s glagolom 'partire' traži 'sarebbe partito'.",
+          "whyExplanationHr": "Glavni glagol 'segnava' je u prošlosti, pa buduća radnja ide u prošli kondicional."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Preferirei un rimborso in denaro invece di un ___ viaggio.",
+          "answer": "buono",
+          "distractors": [
+            "bene",
+            "biglietto",
+            "banco"
+          ],
+          "translationHr": "Radije bih povrat u novcu umjesto vaučera za putovanje.",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Imenica 'il buono' označava bon ili vaučer.",
+          "whyExplanationHr": "Ne treba je miješati s prilogom 'bene' (dobro)."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "___ dovuto avvisare i passeggeri prima della partenza.",
+          "answer": "Avrebbero",
+          "distractors": [
+            "Sarebbero",
+            "Avranno",
+            "Avrebbero avuto"
+          ],
+          "translationHr": "Trebali su obavijestiti putnike prije polaska.",
+          "grammarTag": "condizionale_passato",
+          "explanationHr": "Glagol 'avvisare' ide s 'avere', a za treće lice množine oblik je 'avrebbero'.",
+          "whyExplanationHr": "Ovdje kritiziramo prošli propust kompanije, pa trebamo kondicional prošlosti."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "dovere",
+          "tense": "condizionale passato",
+          "person": "3. l. jd. (e-mail)",
+          "contextSentenceWithBlank": "___ arrivare una notifica automatica, ma c'è stato un guasto.",
+          "conjugatedAnswer": "Sarebbe dovuta",
+          "distractors": [
+            "Avrebbe dovuta",
+            "Sarebbe dovuto",
+            "Dovrebbe"
+          ],
+          "translationHr": "Trebala je stići automatska obavijest, ali dogodio se kvar.",
+          "explanationHr": "'Arrivare' uzima 'essere', a 'notifica' je ženskog roda jednine ('dovuta').",
+          "whyExplanationHr": "Slaganje roda obavezno je kad modalni glagol preuzme 'essere' od infinitiva 'arrivare'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "verificare",
+          "tense": "condizionale presente",
+          "person": "Lei (formalno)",
+          "contextSentenceWithBlank": "Scusi, ___ se c'è un posto sul prossimo Frecciarossa?",
+          "conjugatedAnswer": "verificherebbe",
+          "distractors": [
+            "verificerebbe",
+            "verificheresti",
+            "avrebbe verificato"
+          ],
+          "translationHr": "Oprostite, biste li provjerili ima li mjesta u sljedećoj Frecciarossi?",
+          "explanationHr": "Glagoli na '-care' dodaju 'h' ispred '-erebbe', a za 'Lei' koristimo sadašnji kondicional.",
+          "whyExplanationHr": "Sadašnja molba službeniku uvijek je u kondicionalu prezenta."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "compilare",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Al Suo posto, ___ subito la richiesta di indennizzo.",
+          "conjugatedAnswer": "compilerei",
+          "distractors": [
+            "compilarei",
+            "avrei compilato",
+            "compilassi"
+          ],
+          "translationHr": "Na Vašem mjestu, odmah bih ispunila zahtjev za odštetu.",
+          "explanationHr": "Savjet za sadašnjost ili budućnost nakon 'al Suo posto' koristi 'compilerei'.",
+          "whyExplanationHr": "Glagol na '-are' u kondicionalu mijenja '-a-' u '-e-'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "arrivare",
+          "tense": "condizionale passato",
+          "person": "io (m. r.)",
+          "contextSentenceWithBlank": "Senza questo imprevisto, ___ a Venezia prima delle dieci.",
+          "conjugatedAnswer": "sarei arrivato",
+          "distractors": [
+            "avrei arrivato",
+            "arriverei",
+            "sarei arrivata"
+          ],
+          "translationHr": "Bez ove nepredviđene okolnosti, stigao bih u Veneciju prije deset.",
+          "explanationHr": "Muški govornik s glagolom 'arrivare' kaže 'sarei arrivato'.",
+          "whyExplanationHr": "Kontekst jasno opisuje propušteni prošli termin, pa treba kondicional prošlosti."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Trebali su obavijestiti putnike prije polaska.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Avrebbero dovuto avvisare i passeggeri prima della partenza.",
+          "acceptableVariants": [
+            "Avrebbero dovuto avvertire i passeggeri prima della partenza."
+          ],
+          "keyGrammarPointHr": "Prošli prigovor: 'avrebbero dovuto' + infinitiv."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Biste li mogli provjeriti imamo li pravo na povrat novca?",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Potrebbe verificare se abbiamo diritto al rimborso?",
+          "acceptableVariants": [
+            "Potrebbe controllare se abbiamo diritto a un rimborso?"
+          ],
+          "keyGrammarPointHr": "Uljudna sadašnja molba s 'Potrebbe' + 'avere diritto a'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "U aplikaciji je pisalo da će vlak krenuti s osmog perona.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Sull'app era scritto che il treno sarebbe partito dal binario otto.",
+          "acceptableVariants": [
+            "Sull'applicazione c'era scritto che il treno sarebbe partito dal binario otto."
+          ],
+          "keyGrammarPointHr": "Budućnost u prošlosti: 'sarebbe partito'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Radije bih krenuo večeras nego čekao do sutra.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Preferirei partire stasera invece di aspettare fino a domani.",
+          "acceptableVariants": [
+            "Preferirei partire stasera anziché aspettare domani."
+          ],
+          "keyGrammarPointHr": "Sadašnja preferencija s 'preferirei'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prijavi službenici da je vlak otkazan bez obavijesti.",
+          "targetItalian": "Vorrei segnalare che il treno è stato soppresso senza preavviso.",
+          "acceptableVariants": [
+            "Vorrei segnalare che il treno è stato cancellato senza alcuna notifica."
+          ],
+          "whyExplanationHr": "'Vorrei segnalare' drži ton smirenim i profesionalnim.",
+          "sampleAnswerHr": "Želio bih prijaviti da je vlak otkazan bez najave."
+        },
+        {
+          "cueHr": "Pitaj možeš li dobiti odštetu za kašnjenje.",
+          "targetItalian": "Potrei chiedere l'indennizzo per il ritardo?",
+          "acceptableVariants": [
+            "Avrei diritto a un indennizzo per questo ritardo?"
+          ],
+          "whyExplanationHr": "Kondicional prezenta idealan je za traženje informacije na šalteru.",
+          "sampleAnswerHr": "Bih li mogao zatražiti naknadu za kašnjenje?"
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratku reklamaciju korisničkoj službi talijanskih željeznica zbog propuštenog presjedanja u Milanu. Objasni što se dogodilo (koristi budućnost u prošlosti), što si očekivao ili što su trebali učiniti (kondicional prošlosti) i što sada uljudno tražiš (kondicional prezenta).",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "budućnost u prošlosti (npr. avevano assicurato che il treno sarebbe arrivato)",
+          "kondicional prošlosti za žaljenje ili propust (npr. avrebbero dovuto avvisare / avrei voluto)",
+          "kondicional prezenta za sadašnji zahtjev (npr. vorrei chiedere / potrebbe verificare)",
+          "izraz 'avere diritto a' ili 'il rimborso / l'indennizzo'"
+        ],
+        "modelResponseItalian": "Gentile assistenza clienti, ieri il mio treno da Milano è arrivato con un'ora di ritardo e ho perso la coincidenza. Sul tabellone era indicato che il treno sarebbe arrivato in orario, ma non abbiamo ricevuto alcuna notifica. Avrebbero dovuto avvisare i passeggeri prima della partenza per permetterci di cambiare biglietto. Vorrei quindi verificare se avrei diritto a un rimborso parziale o a un indennizzo.",
+        "modelResponseHr": "Poštovana službo za korisnike, jučer je moj vlak iz Milana stigao sa satom zakašnjenja i propustio sam presjedanje. Na ploči je pisalo da će vlak stići na vrijeme, ali nismo primili nikakvu obavijest. Trebali su obavijestiti putnike prije polaska kako bismo mogli promijeniti kartu. Stoga bih želio provjeriti imam li pravo na djelomičan povrat novca ili odštetu."
+      }
+    }
+  ]
+}

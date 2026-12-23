@@ -21,7 +21,10 @@ import {
   Zap,
 } from "lucide-react";
 import dynamic from "next/dynamic";
-import { ChapterSilhouette } from "@/components/path/ChapterSilhouette";
+import {
+  CHAPTER_POSTER_THEMES,
+  ChapterPosterArt,
+} from "@/components/path/ChapterPosterArt";
 import { StoryUnitIcon } from "@/components/path/StoryUnitIcon";
 import { useSettings } from "@/components/providers/SettingsProvider";
 
@@ -590,12 +593,12 @@ export function CurriculumPathClient({
         </div>
       )}
 
-      {/* Sticky Glassmorphic 4-option CEFR Segmented Control */}
-      <div className="sticky top-[calc(3.5rem+env(safe-area-inset-top,0px)+0.5rem)] z-20 rounded-2xl border border-black/5 bg-[#F8F7F4]/85 p-1.5 shadow-sm backdrop-blur-xl backdrop-saturate-150 lg:top-3 dark:border-white/10 dark:bg-[#1C1B1A]/85">
+      {/* Sticky Tactile CEFR Chapter Switcher Pills */}
+      <div className="parla-card sticky top-[calc(3.5rem+env(safe-area-inset-top,0px)+0.5rem)] z-20 rounded-2xl bg-card p-1.5 lg:top-3">
         <div
           role="group"
           aria-label={t.path.filterAria}
-          className="grid grid-cols-4 gap-1"
+          className="grid grid-cols-5 gap-1"
         >
           {CEFR_LEVELS.map((level) => {
             const isSelected = selectedLevel === level;
@@ -616,28 +619,28 @@ export function CurriculumPathClient({
                   setSelectedLesson(null);
                 }}
                 className={cn(
-                  "flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2 text-sm transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  "flex min-h-10 items-center justify-center gap-1 rounded-xl px-1.5 text-xs transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:text-sm",
                   isSelected
-                    ? "bg-card font-semibold text-primary shadow-xs"
+                    ? "parla-pill bg-poster-ochre font-bold text-[#1C1917]"
                     : unlocked
-                      ? "font-medium text-muted-foreground hover:bg-card/50 hover:text-foreground"
-                      : "font-medium text-muted-foreground/75 hover:bg-card/40 hover:text-muted-foreground"
+                      ? "font-semibold text-muted-foreground hover:bg-secondary hover:text-foreground"
+                      : "font-medium text-muted-foreground/70 hover:bg-secondary/60"
                 )}
               >
                 {!unlocked && (
                   <Lock
                     aria-hidden="true"
-                    className="size-3.5 shrink-0 text-muted-foreground"
+                    className="size-3 shrink-0 text-muted-foreground"
                   />
                 )}
                 <span>{level}</span>
                 {moduleCount > 0 && unlocked && (
                   <span
                     className={cn(
-                      "rounded-full px-1.5 py-0.5 text-[10px] leading-none",
+                      "hidden rounded-full px-1.5 py-0.5 text-[10px] leading-none sm:inline-block",
                       isSelected
-                        ? "bg-accent text-primary"
-                        : "bg-background/80 text-muted-foreground"
+                        ? "bg-[#1C1917]/15 text-[#1C1917]"
+                        : "bg-secondary text-muted-foreground"
                     )}
                   >
                     {moduleCount}
@@ -725,68 +728,73 @@ export function CurriculumPathClient({
         </Card>
       ) : (
         <div className="mx-auto flex w-full max-w-2xl flex-col gap-8">
-          {/* Chapter Hero Banner */}
+          {/* Compact Travel-Poster Chapter Banner */}
           <section
             aria-label={chapterMeta.chapterTitle}
-            className={cn(
-              "relative overflow-hidden rounded-3xl border bg-gradient-to-br p-5 shadow-xs sm:p-6",
-              chapterMeta.gradientClass
-            )}
+            className="parla-card overflow-hidden rounded-3xl bg-card"
           >
-            <ChapterSilhouette
-              level={selectedLevel}
-              className="absolute -bottom-2 -right-4 h-36 w-72 opacity-90 sm:h-44 sm:w-88"
-            />
+            <div className="grid grid-cols-[1fr_120px] items-stretch sm:grid-cols-[1fr_180px]">
+              <div
+                className={cn(
+                  "flex flex-col justify-between gap-3 p-4 sm:p-5",
+                  CHAPTER_POSTER_THEMES[selectedLevel].blockBgClass
+                )}
+              >
+                <div>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="inline-flex items-center gap-1 rounded-full border-[1.5px] border-[#1C1917] bg-[#FDF8EE] px-2.5 py-0.5 text-[11px] font-bold text-[#1C1917]">
+                      <MapPin aria-hidden="true" className="size-3" />
+                      <span>{chapterMeta.destination}</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1 rounded-full border-[1.5px] border-[#1C1917] bg-poster-ochre px-2.5 py-0.5 text-[11px] font-bold text-[#1C1917]">
+                      <Zap aria-hidden="true" className="size-3" />
+                      <span>{levelXp} XP</span>
+                    </span>
+                  </div>
 
-            <div className="relative z-10">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span
-                  className={cn(
-                    "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold",
-                    chapterMeta.accentBadgeClass
-                  )}
-                >
-                  <MapPin aria-hidden="true" className="size-3.5" />
-                  <span>{chapterMeta.destination}</span>
-                </span>
-
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-card/90 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-300">
-                  <Zap aria-hidden="true" className="size-3.5 text-amber-500" />
-                  <span>{levelXp} XP</span>
-                </span>
-              </div>
-
-              <h2 className="mt-3 font-serif text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-                {chapterMeta.chapterTitle}
-              </h2>
-              <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-muted-foreground">
-                {chapterMeta.subtitle}
-              </p>
-
-              <div className="mt-4 rounded-2xl border border-border/70 bg-card/85 p-3.5">
-                <div className="mb-1.5 flex items-center justify-between text-xs font-semibold">
-                  <span className="text-foreground">Napredak poglavlja</span>
-                  <span className="font-mono tabular-nums text-primary">
-                    {levelStats.completed} / {levelStats.total} lekcija (
-                    {levelPercent}%)
-                  </span>
+                  <h2 className="mt-2.5 font-brand-serif text-xl font-bold tracking-tight text-[#FAF5EB] sm:text-2xl">
+                    {chapterMeta.chapterTitle}
+                  </h2>
+                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[#FAF5EB]/85 sm:text-sm">
+                    {chapterMeta.subtitle}
+                  </p>
                 </div>
-                <Progress value={levelPercent} label="Napredak poglavlja" />
+
+                <div className="flex flex-col gap-1.5">
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-[#FAF5EB]/90">
+                    <span>Napredak poglavlja</span>
+                    <span className="font-mono tabular-nums">
+                      {levelStats.completed}/{levelStats.total} ({levelPercent}%)
+                    </span>
+                  </div>
+                  <div className="h-2 w-full overflow-hidden rounded-full border border-[#1C1917] bg-black/25">
+                    <div
+                      className="h-full bg-poster-ochre transition-all duration-300"
+                      style={{ width: `${Math.min(100, Math.max(0, levelPercent))}%` }}
+                    />
+                  </div>
+                </div>
               </div>
 
-              {/* Compact Chapter Badges Strip */}
-              <div className="mt-3 rounded-2xl border border-border/70 bg-card/80 p-3">
+              <div className="relative min-h-[168px] border-l-[1.5px] border-parla-ink bg-[#FDF8EE]">
+                <ChapterPosterArt
+                  level={selectedLevel}
+                  className="absolute inset-0 h-full w-full"
+                />
+              </div>
+            </div>
+
+            {/* Compact Badges & Primary CTA Footer */}
+            <div className="flex flex-col gap-3 border-t-[1.5px] border-parla-ink bg-card p-3.5 sm:p-4">
+              <div className="rounded-xl border border-border bg-secondary/45 px-3 py-2">
                 <button
                   type="button"
                   onClick={() => setBadgesExpanded((prev) => !prev)}
                   aria-expanded={badgesExpanded}
-                  className="flex w-full items-center justify-between gap-2 text-left text-xs font-semibold text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="flex w-full items-center justify-between gap-2 text-left text-xs font-bold text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <span className="inline-flex items-center gap-2">
-                    <Award
-                      aria-hidden="true"
-                      className="size-4 text-primary"
-                    />
+                    <Award aria-hidden="true" className="size-4 text-primary" />
                     <span>
                       Osvojene značke:{" "}
                       <span className="font-mono tabular-nums text-primary">
@@ -794,7 +802,7 @@ export function CurriculumPathClient({
                       </span>
                     </span>
                   </span>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-medium text-muted-foreground">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted-foreground">
                     <span>{badgesExpanded ? "Sakrij" : "Prikaži"}</span>
                     <ChevronDown
                       aria-hidden="true"
@@ -807,32 +815,29 @@ export function CurriculumPathClient({
                 </button>
 
                 {badgesExpanded && (
-                  <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+                  <div className="mt-2.5 flex gap-2 overflow-x-auto pb-1">
                     {chapterBadges.badges.map((badge) => (
                       <div
                         key={badge.moduleId}
                         className={cn(
-                          "flex min-w-[132px] shrink-0 items-center gap-2.5 rounded-xl border px-2.5 py-2 text-left transition-colors",
+                          "flex min-w-[132px] shrink-0 items-center gap-2.5 rounded-xl border-[1.5px] px-2.5 py-2 text-left transition-colors",
                           badge.earned
-                            ? "border-emerald-600/30 bg-emerald-500/10 text-foreground dark:border-emerald-400/30 dark:bg-emerald-500/15"
-                            : "border-border/65 bg-background/60 text-muted-foreground opacity-75"
+                            ? "border-parla-ink bg-poster-sage-tint text-foreground"
+                            : "border-border bg-card text-muted-foreground opacity-75"
                         )}
                       >
                         <span
                           className={cn(
-                            "flex size-8 shrink-0 items-center justify-center rounded-lg border",
+                            "flex size-8 shrink-0 items-center justify-center rounded-lg border-[1.5px] border-parla-ink",
                             badge.earned
-                              ? "border-emerald-600/30 bg-emerald-600 text-white dark:bg-emerald-500 dark:text-emerald-950"
-                              : "border-border bg-secondary text-muted-foreground"
+                              ? "bg-poster-emerald text-[#FAF5EB]"
+                              : "bg-secondary text-muted-foreground"
                           )}
                         >
-                          <StoryUnitIcon
-                            icon={badge.icon}
-                            className="size-4"
-                          />
+                          <StoryUnitIcon icon={badge.icon} className="size-4" />
                         </span>
                         <div className="min-w-0 flex-1">
-                          <p className="truncate text-[11px] font-semibold">
+                          <p className="truncate text-[11px] font-bold">
                             Cjelina {badge.unitNumber}
                           </p>
                           <p className="truncate text-[10px] text-muted-foreground">
@@ -848,22 +853,17 @@ export function CurriculumPathClient({
               </div>
 
               {activeLesson && (
-                <div className="mt-4">
-                  <Link
-                    href={`/lesson/${encodeURIComponent(activeLesson.id)}`}
-                    className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-950/40 bg-primary px-5 text-sm font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:w-auto"
-                  >
-                    <Play
-                      aria-hidden="true"
-                      className="size-4 shrink-0 fill-current"
-                    />
-                    <span className="truncate">
-                      {activeLesson.status === "in_progress"
-                        ? `Nastavi: ${activeLesson.title}`
-                        : `Započni lekciju: ${activeLesson.title}`}
-                    </span>
-                  </Link>
-                </div>
+                <Link
+                  href={`/lesson/${encodeURIComponent(activeLesson.id)}`}
+                  className="parla-btn parla-cta-ochre inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-2xl px-5 text-sm font-bold text-[#1C1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <Play aria-hidden="true" className="size-4 shrink-0 fill-current" />
+                  <span className="truncate">
+                    {activeLesson.status === "in_progress"
+                      ? `Nastavi: ${activeLesson.title}`
+                      : `Započni: ${activeLesson.title}`}
+                  </span>
+                </Link>
               )}
             </div>
           </section>
@@ -884,53 +884,50 @@ export function CurriculumPathClient({
 
               return (
                 <section key={mod.id} className="flex flex-col gap-6">
-                  {/* Unit Story Banner */}
+                  {/* Unit Header Strip */}
                   <div
                     className={cn(
-                      "rounded-3xl border bg-card p-5 shadow-xs transition-colors",
+                      "parla-card rounded-2xl p-4 sm:p-5",
                       isUnitCompleted
-                        ? "border-emerald-600/35 dark:border-emerald-500/30"
-                        : "border-border"
+                        ? "bg-poster-sage-tint"
+                        : "bg-secondary/65"
                     )}
                   >
-                    <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-                      <div className="flex min-w-0 items-start gap-3.5">
-                        <div className="relative flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-xs">
+                    <div className="flex flex-col justify-between gap-3.5 sm:flex-row sm:items-center">
+                      <div className="flex min-w-0 items-start gap-3">
+                        <div className="parla-pill relative flex size-11 shrink-0 items-center justify-center rounded-xl bg-poster-emerald text-[#FAF5EB]">
                           <StoryUnitIcon
                             icon={episode.icon}
-                            className="size-6"
+                            className="size-5"
                           />
                           {isUnitCompleted && (
                             <span
                               aria-hidden="true"
-                              className="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full border-2 border-card bg-emerald-600 text-white dark:bg-emerald-500"
+                              className="absolute -bottom-1 -right-1 flex size-4.5 items-center justify-center rounded-full border-[1.5px] border-parla-ink bg-poster-ochre text-[#1C1917]"
                             >
-                              <Check className="size-3 stroke-[3]" />
+                              <Check className="size-2.5 stroke-[3]" />
                             </span>
                           )}
                         </div>
                         <div className="min-w-0 flex-1">
-                          <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary">
+                          <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-foreground">
                             <span>
                               Cjelina {episode.unitNumber} · {episode.location}
                             </span>
-                            <span className="rounded-full bg-accent px-2 py-0.5 text-[10px] text-accent-foreground">
+                            <span className="rounded-full border border-parla-ink bg-card px-2 py-0.5 text-[10px] font-bold text-foreground">
                               {completedInUnit}/{mod.lessons.length}
                             </span>
                             {isUnitCompleted && (
-                              <span className="inline-flex items-center gap-1 rounded-full border border-emerald-600/30 bg-emerald-500/12 px-2.5 py-0.5 text-[10px] font-bold normal-case tracking-normal text-emerald-700 dark:border-emerald-400/30 dark:bg-emerald-500/15 dark:text-emerald-300">
-                                <Award
-                                  aria-hidden="true"
-                                  className="size-3"
-                                />
-                                <span>Završena cjelina ✓</span>
+                              <span className="inline-flex items-center gap-1 rounded-full border border-parla-ink bg-poster-emerald px-2 py-0.5 text-[10px] font-bold normal-case tracking-normal text-[#FAF5EB]">
+                                <Award aria-hidden="true" className="size-3" />
+                                <span>Završeno ✓</span>
                               </span>
                             )}
                           </div>
-                          <h3 className="mt-1 font-serif text-xl font-semibold tracking-tight text-foreground">
+                          <h3 className="mt-1 font-brand-serif text-lg font-bold tracking-tight text-foreground sm:text-xl">
                             {mod.title}
                           </h3>
-                          <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                          <p className="mt-0.5 text-xs leading-relaxed text-muted-foreground">
                             {episode.tagline}
                           </p>
                         </div>
@@ -939,10 +936,10 @@ export function CurriculumPathClient({
                       <button
                         type="button"
                         onClick={() => setGuideModuleId(mod.id)}
-                        className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-2xl border border-primary/30 border-b-4 bg-accent/60 px-4 text-xs font-bold text-primary transition-all hover:bg-accent active:translate-y-0.5"
+                        className="parla-btn inline-flex min-h-10 shrink-0 items-center justify-center gap-2 rounded-xl bg-card px-3.5 text-xs font-bold text-foreground hover:bg-poster-ochre-tint"
                       >
                         <BookOpen aria-hidden="true" className="size-4" />
-                        <span>Gramatički vodič</span>
+                        <span>Vodič</span>
                       </button>
                     </div>
                   </div>
@@ -991,8 +988,8 @@ export function CurriculumPathClient({
                                   }
                                   className={
                                     isCompleted
-                                      ? "text-emerald-500/50"
-                                      : "text-border"
+                                      ? "text-poster-emerald dark:text-[#40916C]"
+                                      : "text-parla-ink/35"
                                   }
                                 />
                               </svg>
@@ -1004,13 +1001,13 @@ export function CurriculumPathClient({
                                 transform: `translateX(${offsetX}px)`,
                               }}
                             >
-                              {/* Floating KRENI pill on active node */}
+                              {/* Floating terracotta KRENI pill on active node */}
                               {isActive && (
                                 <button
                                   type="button"
                                   onClick={() => setSelectedLesson(lesson)}
                                   aria-label={`Kreni: ${lesson.title}`}
-                                  className="mb-2 inline-flex min-h-8 items-center justify-center animate-bounce rounded-full border border-primary/30 bg-card px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-primary shadow-md transition-transform hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                                  className="parla-pill mb-2 inline-flex min-h-7 items-center justify-center animate-bounce rounded-full bg-poster-terracotta px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-white transition-transform hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                                 >
                                   KRENI
                                 </button>
@@ -1023,18 +1020,18 @@ export function CurriculumPathClient({
                                 onClick={() => setSelectedLesson(lesson)}
                                 aria-label={`${lesson.title} (${typeInfo.label})`}
                                 className={cn(
-                                  "relative flex h-[72px] w-[72px] scroll-mt-28 scroll-mb-32 items-center justify-center rounded-full border-b-4 transition-all active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                                  "parla-btn relative flex h-[72px] w-[72px] scroll-mt-28 scroll-mb-32 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                                   isCompleted
-                                    ? "border-emerald-800/50 bg-emerald-600 text-white shadow-md hover:brightness-110"
+                                    ? "bg-poster-emerald text-[#FAF5EB]"
                                     : isActive
-                                      ? "border-emerald-900/50 bg-primary text-primary-foreground shadow-lg ring-4 ring-primary/25 hover:brightness-110"
-                                      : "border-border bg-card text-foreground shadow-sm hover:border-primary/40 hover:bg-accent/50"
+                                      ? "bg-poster-ochre text-[#1C1917]"
+                                      : "bg-card text-foreground hover:bg-secondary"
                                 )}
                               >
                                 {isActive && (
                                   <span
                                     aria-hidden="true"
-                                    className="absolute -inset-2 animate-pulse rounded-full border-2 border-primary/40"
+                                    className="absolute -inset-2 animate-pulse rounded-full border-2 border-poster-terracotta/55"
                                   />
                                 )}
                                 {isCompleted ? (
@@ -1050,7 +1047,7 @@ export function CurriculumPathClient({
                                 )}
                               </button>
 
-                              <span className="mt-1.5 max-w-[130px] text-center text-xs font-semibold leading-tight text-foreground">
+                              <span className="mt-1.5 max-w-[130px] text-center text-xs font-bold leading-tight text-foreground">
                                 {typeInfo.label}
                               </span>
                             </div>
@@ -1064,11 +1061,11 @@ export function CurriculumPathClient({
                             type="button"
                             onClick={() => setSelectedMission(unitMission)}
                             aria-label={`Glasovna misija: ${unitMission.title}`}
-                            className="group relative flex h-[72px] w-[72px] items-center justify-center rounded-full border-b-4 border-amber-800/45 bg-gradient-to-br from-amber-500 to-orange-600 text-white shadow-md transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                            className="parla-btn group relative flex h-[72px] w-[72px] items-center justify-center rounded-full bg-poster-terracotta text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                           >
                             <Mic aria-hidden="true" className="size-7" />
                           </button>
-                          <span className="mt-1.5 max-w-[160px] text-center text-xs font-semibold leading-tight text-amber-800 dark:text-amber-300">
+                          <span className="mt-1.5 max-w-[160px] text-center text-xs font-bold leading-tight text-poster-terracotta">
                             {unitMission.title}
                           </span>
                         </div>
@@ -1085,18 +1082,18 @@ export function CurriculumPathClient({
             <Link
               href={`/exam/${selectedLevel}`}
               className={cn(
-                "group flex flex-col items-center gap-3 rounded-3xl border p-6 text-center shadow-sm transition-all hover:border-primary/50 hover:shadow-md",
+                "parla-card parla-btn group flex flex-col items-center gap-3 rounded-3xl p-6 text-center",
                 isSelectedPassed
-                  ? "border-emerald-500/40 bg-emerald-500/10"
-                  : "border-primary/25 bg-accent/30"
+                  ? "bg-poster-sage-tint"
+                  : "bg-poster-ochre-tint"
               )}
             >
               <div
                 className={cn(
-                  "flex size-20 items-center justify-center rounded-full border-b-4 shadow-md transition-transform group-hover:scale-105",
+                  "parla-pill flex size-20 items-center justify-center rounded-full transition-transform group-hover:scale-105",
                   isSelectedPassed
-                    ? "border-emerald-800/50 bg-emerald-600 text-white"
-                    : "border-amber-700/40 bg-amber-500 text-white"
+                    ? "bg-poster-emerald text-[#FAF5EB]"
+                    : "bg-poster-ochre text-[#1C1917]"
                 )}
               >
                 <Trophy aria-hidden="true" className="size-9" />
@@ -1147,7 +1144,7 @@ export function CurriculumPathClient({
             />
 
             {/* Sheet / Modal Card */}
-            <div className="relative z-10 w-full max-w-lg rounded-t-3xl border border-border bg-card px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] text-card-foreground shadow-2xl md:rounded-3xl md:p-6">
+            <div className="parla-card relative z-10 w-full max-w-lg rounded-t-3xl bg-card px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] text-card-foreground md:rounded-3xl md:p-6">
               {/* Mobile drag handle */}
               <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-border md:hidden" />
 
@@ -1191,7 +1188,7 @@ export function CurriculumPathClient({
                     setSelectedLesson(null);
                     router.push(`/lesson/${encodeURIComponent(targetId)}`);
                   }}
-                  className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-950/40 bg-primary px-5 text-base font-bold text-primary-foreground shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="parla-btn parla-cta-ochre inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl px-5 text-base font-bold text-[#1C1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <Play aria-hidden="true" className="size-4 fill-current" />
                   <span>Započni lekciju</span>
@@ -1204,7 +1201,7 @@ export function CurriculumPathClient({
                     setSelectedLesson(null);
                     setGuideModuleId(modId);
                   }}
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-2xl border border-border bg-secondary/70 px-4 text-sm font-bold text-foreground transition-colors hover:bg-accent hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="parla-btn inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-2xl bg-secondary px-4 text-sm font-bold text-foreground hover:bg-poster-sage-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <BookOpen aria-hidden="true" className="size-4" />
                   <span>Gramatički vodič</span>
@@ -1231,7 +1228,7 @@ export function CurriculumPathClient({
               className="fixed inset-0 bg-black/50 backdrop-blur-[2px]"
             />
 
-            <div className="relative z-10 w-full max-w-lg rounded-t-3xl border border-border bg-card px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] text-card-foreground shadow-2xl md:rounded-3xl md:p-6">
+            <div className="parla-card relative z-10 w-full max-w-lg rounded-t-3xl bg-card px-5 pt-3 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] text-card-foreground md:rounded-3xl md:p-6">
               <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-border md:hidden" />
 
               <div className="flex items-start justify-between gap-3">
@@ -1284,7 +1281,7 @@ export function CurriculumPathClient({
                     setSelectedMission(null);
                     router.push(`/review/missions/${encodeURIComponent(targetId)}`);
                   }}
-                  className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-amber-800/45 bg-gradient-to-r from-amber-500 to-orange-600 px-5 text-base font-bold text-white shadow-sm transition-all hover:brightness-110 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="parla-btn inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl bg-poster-terracotta px-5 text-base font-bold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <Mic aria-hidden="true" className="size-4" />
                   <span>Započni razgovor</span>

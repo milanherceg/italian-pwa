@@ -271,7 +271,7 @@ export function SpeakMicCard({
             </span>
           </div>
           <p className="mt-3 text-lg font-semibold leading-snug text-foreground">
-            {exercise.cueCroatian}
+            {exercise.sampleAnswerHr || exercise.cueCroatian}
           </p>
         </div>
 

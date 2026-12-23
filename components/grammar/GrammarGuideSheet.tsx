@@ -252,7 +252,7 @@ export function GrammarGuideSheet({
       />
 
       {/* Sheet (Mobile) / Right Drawer (Desktop) */}
-      <div className="fixed inset-x-0 bottom-0 z-10 flex h-[90dvh] max-h-[90dvh] w-full flex-col overflow-hidden rounded-t-3xl border-t border-border bg-card text-card-foreground shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:h-[100dvh] md:max-h-[100dvh] md:max-w-xl md:rounded-l-3xl md:rounded-tr-none md:border-l md:border-t-0">
+      <div className="fixed inset-x-0 bottom-0 z-10 flex h-[90dvh] max-h-[90dvh] w-full flex-col overflow-hidden rounded-t-3xl border-t-[1.5px] border-x-[1.5px] border-parla-ink bg-card text-card-foreground shadow-2xl md:inset-y-0 md:left-auto md:right-0 md:h-[100dvh] md:max-h-[100dvh] md:max-w-xl md:rounded-l-3xl md:rounded-tr-none md:border-l-[1.5px] md:border-t-0 md:border-r-0">
         {/* 1. Header (shrink-0) */}
         <div className="shrink-0 border-b border-border/80">
           {/* Subtle top drag bar (mobile) */}

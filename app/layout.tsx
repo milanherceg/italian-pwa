@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Inter, Newsreader } from "next/font/google";
+import { Fraunces, Inter, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
 import { QuickLookupLauncher } from "@/components/features/reference/QuickLookupLauncher";
 import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { SettingsProvider } from "@/components/providers/SettingsProvider";
@@ -8,6 +8,12 @@ import { OfflinePwaManager } from "@/components/pwa/OfflinePwaManager";
 import { WinterAtmosphere } from "@/components/ui/WinterAtmosphere";
 import { WordInspectorProvider } from "@/components/word-inspector/GlobalWordInspector";
 import "./globals.css";
+
+const plusJakarta = Plus_Jakarta_Sans({
+  variable: "--font-plus-jakarta",
+  subsets: ["latin"],
+  display: "swap",
+});
 
 const inter = Inter({
   variable: "--font-inter",
@@ -25,7 +31,7 @@ const newsreader = Newsreader({
 const fraunces = Fraunces({
   variable: "--font-brand-serif",
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600", "700"],
   display: "swap",
 });
 
@@ -35,7 +41,7 @@ export const metadata: Metadata = {
     template: "%s · Parla",
   },
   description:
-    "Pričaj talijanski od prvog dana. Interaktivni tečaj talijanskog jezika za govornike hrvatskog (CEFR A1–B2) uz priče, pametno ponavljanje i vježbe.",
+    "Pričaj talijanski od prvog dana. Interaktivni tečaj talijanskog jezika za govornike hrvatskog (CEFR A1–C1) uz priče, pametno ponavljanje i vježbe.",
   applicationName: "Parla",
   appleWebApp: {
     capable: true,
@@ -61,8 +67,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FAF9F6" },
-    { media: "(prefers-color-scheme: dark)", color: "#0B1210" },
+    { media: "(prefers-color-scheme: light)", color: "#FDF8EE" },
+    { media: "(prefers-color-scheme: dark)", color: "#141210" },
   ],
 };
 
@@ -77,7 +83,7 @@ export default function RootLayout({
     <html
       lang="hr"
       suppressHydrationWarning
-      className={`${inter.variable} ${newsreader.variable} ${fraunces.variable} antialiased`}
+      className={`${plusJakarta.variable} ${inter.variable} ${newsreader.variable} ${fraunces.variable} antialiased`}
     >
       <head>
         <meta name="color-scheme" content="light dark" />
@@ -85,7 +91,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: COLOR_SCHEME_INIT_SCRIPT }}
         />
       </head>
-      <body className="min-h-dvh overflow-x-clip bg-transparent text-foreground selection:bg-accent selection:text-accent-foreground">
+      <body className="min-h-dvh overflow-x-clip bg-transparent text-foreground selection:bg-poster-ochre-tint selection:text-foreground">
         <SettingsProvider>
           <WordInspectorProvider>
             <AmbientBackground />

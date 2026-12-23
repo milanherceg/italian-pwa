@@ -1,0 +1,1564 @@
+{
+  "moduleId": "A1.08",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.08.L1",
+        "moduleId": "A1.08",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Glagol piacere i nepravilni glagoli uscire, bere, dire",
+        "objectiveHr": "Naučiti pravilno koristiti glagol piacere u jednini i množini (mi piace / mi piacciono) te konjugirati učestale nepravilne glagole uscire, bere i dire u prezentu.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "piacere",
+          "irregular_present"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kako radi glagol piacere i zašto su uscire, bere i dire posebni",
+        "conciseRuleHr": "Talijanski glagol 'piacere' (sviđati se) ima obrnutu logiku u odnosu na hrvatsko 'volim': ono što nam se sviđa je subjekt rečenice. Zato uz jedninu i infinitiv koristimo 'piace' (Mi piace la musica; Mi piace leggere), a uz množinu 'piacciono' (Mi piacciono i film italiani). Glagoli 'uscire' (izaći), 'bere' (piti) i 'dire' (reći) vrlo su česti u svakodnevnom govoru, ali imaju nepravilnu osnovu u prezentu koju je najbolje naučiti kao gotove oblike.",
+        "quickHookHr": "U čemu je fora? Ne prevodi 'ja volim kavu' doslovno s 'io piaccio', nego razmišljaj kao u hrvatskom 'meni se sviđa': 'A me piace' ili kraće 'Mi piace'. A kod glagola 'uscire' i 'bere' pazi na korijen: u prezentu postaju 'esco' i 'bevo'!",
+        "patternFormula": "(A me) mi piace + jednina/infinitiv | (A me) mi piacciono + množina | uscire: esco, esci, esce, usciamo, uscite, escono",
+        "patternTable": [
+          {
+            "cue": "piacere + jednina / infinitiv",
+            "form": "mi / ti / gli / le piace",
+            "example": "Mi piace la musica dal vivo."
+          },
+          {
+            "cue": "piacere + množina",
+            "form": "mi / ti / gli / le piacciono",
+            "example": "Ti piacciono i film italiani?"
+          },
+          {
+            "cue": "uscire (izaći)",
+            "form": "esco, esci, esce, usciamo, uscite, escono",
+            "example": "Stasera esco con gli amici a Trastevere."
+          },
+          {
+            "cue": "bere (piti)",
+            "form": "bevo, bevi, beve, beviamo, bevete, bevono",
+            "example": "Di solito bevo un bicchiere di vino rosso."
+          },
+          {
+            "cue": "dire (reći)",
+            "form": "dico, dici, dice, diciamo, dite, dicono",
+            "example": "Tutti dicono che questo posto è bellissimo."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Subjekt uz glagol piacere",
+            "croatianLogicHr": "U hrvatskom najčešće kažemo 'Volim glazbu' ili 'Sviđa mi se glazba', ali učenici često pokušavaju staviti osobu kao subjekt ('Io piaccio').",
+            "italianLogicHr": "Talijanski 'piacere' funkcionira isključivo kao hrvatsko 'sviđati se': osoba je u dativu (mi = meni, ti = tebi), a stvar koja se sviđa određuje broj glagola (piace ili piacciono).",
+            "takeawayHr": "Uvijek provjeri je li stvar koja ti se sviđa u jednini (piace) ili u množini (piacciono)."
+          },
+          {
+            "aspectHr": "Nepravilne osnove kod uscire, bere i dire",
+            "croatianLogicHr": "U hrvatskom glagoli 'izaći', 'piti' i 'reći' mijenjaju osnovu na predvidljiv način unutar svoje vrste.",
+            "italianLogicHr": "Talijanski 'bere' čuva staru latinsku osnovu 'bev-' (bevo), 'dire' osnovu 'dic-' (dico), dok 'uscire' u naglašenim oblicima prelazi iz 'u-' u 'e-' (esco, esci, esce, escono).",
+            "takeawayHr": "Za 'noi' i 'voi' oblici su mirniji: usciamo/uscite, beviamo/bevete, diciamo/dite."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne govori 'Io piaccio la pizza': to znači 'Ja se sviđam pizzi'. Ispravno je 'Mi piace la pizza'.",
+          "Uz imenicu u množini ne zaboravi oblik 'piacciono': kaže se 'Mi piacciono i concerti', a ne 'Mi piace i concerti'.",
+          "Kod glagola 'uscire' oblici za 'noi' i 'voi' vraćaju slovo 'u': 'usciamo' i 'uscite', nikad 'esciamo'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mi piace molto i film romantici.",
+            "right": "Mi piacciono molto i film romantici.",
+            "explanationHr": "Imenica 'i film' je u množini, pa glagol piacere mora biti u 3. licu množine: piacciono."
+          },
+          {
+            "wrong": "Stasera io uscio con Marco.",
+            "right": "Stasera io esco con Marco.",
+            "explanationHr": "Prvo lice jednine glagola uscire glasi 'esco', a ne 'uscio'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Ti piace passeggiare a Trastevere la sera?",
+            "translationHr": "Sviđa li ti se šetati Trastevereom navečer?",
+            "highlight": "Ti piace"
+          },
+          {
+            "italian": "A Marco piacciono molto i concerti all'aperto.",
+            "translationHr": "Marcu se jako sviđaju koncerti na otvorenom.",
+            "highlight": "piacciono"
+          },
+          {
+            "italian": "Non bevo caffè la sera, ma dico sempre sì a una tisana.",
+            "translationHr": "Navečer ne pijem kavu, ali uvijek kažem da biljnom čaju.",
+            "highlight": "bevo ... dico"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "piacere",
+          "italian": "piacere",
+          "meaningHr": "sviđati se",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se uz dativne zamjenice (mi, ti, gli, le) u oblicima piace (jd.) i piacciono (mn.).",
+          "exampleItalian": "Mi piace molto questa canzone italiana.",
+          "exampleHr": "Jako mi se sviđa ova talijanska pjesma."
+        },
+        {
+          "lemma": "uscire",
+          "italian": "uscire",
+          "meaningHr": "izaći, izlaziti",
+          "partOfSpeechHr": "nepravilni glagol",
+          "usageNoteHr": "Za izlazak s prijateljima ili iz stana (esco, esci, esce, usciamo, uscite, escono).",
+          "exampleItalian": "Il venerdì esco sempre con i miei amici.",
+          "exampleHr": "Petkom uvijek izlazim sa svojim prijateljima."
+        },
+        {
+          "lemma": "bere",
+          "italian": "bere",
+          "meaningHr": "piti",
+          "partOfSpeechHr": "nepravilni glagol",
+          "usageNoteHr": "U prezentu koristi osnovu bev- (bevo, bevi, beve, beviamo, bevete, bevono).",
+          "exampleItalian": "La mattina bevo sempre un caffè lungo.",
+          "exampleHr": "Ujutro uvijek pijem dugu kavu."
+        },
+        {
+          "lemma": "dire",
+          "italian": "dire",
+          "meaningHr": "reći, kazati",
+          "partOfSpeechHr": "nepravilni glagol",
+          "usageNoteHr": "U prezentu ima osnovu dic- (dico, dici, dice, diciamo, dite, dicono).",
+          "exampleItalian": "Diciamo sempre la verità ai nostri amici.",
+          "exampleHr": "Uvijek govorimo istinu svojim prijateljima."
+        },
+        {
+          "lemma": "la musica",
+          "italian": "la musica",
+          "meaningHr": "glazba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Najčešće u jednini uz glagole ascoltare (slušati) i piacere.",
+          "exampleItalian": "Ascolto la musica mentre cucino la cena.",
+          "exampleHr": "Slušam glazbu dok kuham večeru."
+        },
+        {
+          "lemma": "il film",
+          "italian": "il film",
+          "meaningHr": "film",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Nepromjenjiva imenica u množini: il film -> i film.",
+          "exampleItalian": "Stasera guardiamo un bel film al cinema.",
+          "exampleHr": "Večeras gledamo jedan lijep film u kinu."
+        },
+        {
+          "lemma": "il concerto",
+          "italian": "il concerto",
+          "meaningHr": "koncert",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je i concerti.",
+          "exampleItalian": "Sabato andiamo a un concerto in piazza.",
+          "exampleHr": "U subotu idemo na koncert na trgu."
+        },
+        {
+          "lemma": "il bicchiere",
+          "italian": "il bicchiere",
+          "meaningHr": "čaša",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu un bicchiere di vino / d'acqua.",
+          "exampleItalian": "Bevo un bicchiere d'acqua fresca dopo la corsa.",
+          "exampleHr": "Pijem čašu svježe vode nakon trčanja."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Marco sjede na terasi u rimskom kvartu Trastevere i razgovaraju o tome što vole raditi navečer.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Marco",
+            "italian": "Ana, ti piace questo quartiere la sera?",
+            "translationHr": "Ana, sviđa li ti se ovaj kvart navečer?",
+            "noteHr": "Neformalno obraćanje prijateljici: ti piace."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, moltissimo! Mi piacciono le strade piccole e la musica dal vivo.",
+            "translationHr": "Da, jako! Sviđaju mi se male ulice i glazba uživo.",
+            "noteHr": "Glagol je u množini (piacciono) zbog 'le strade piccole'."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Che cosa bevi di solito quando esci con gli amici?",
+            "translationHr": "Što obično piješ kad izlaziš s prijateljima?",
+            "noteHr": "Nepravilni oblici: bevi (bere) i esci (uscire)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Di solito bevo un bicchiere di vino bianco o una spremuta d'arancia.",
+            "translationHr": "Obično pijem čašu bijelog vina ili svježe cijeđeni sok od naranče.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marco",
+            "italian": "E ti piacciono i film italiani? Tutti dicono che il cinema qui vicino è ottimo.",
+            "translationHr": "A sviđaju li ti se talijanski filmovi? Svi kažu da je kino ovdje blizu odlično.",
+            "noteHr": "Tutti dicono = svi kažu (3. l. mn. od dire)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, mi piace molto il cinema! Usciamo spesso il venerdì sera?",
+            "translationHr": "Da, jako volim kino! Izlazimo li često petkom navečer?",
+            "noteHr": "Usciamo vraća 'u' u 1. licu množine."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "A Giulia ___ molto ascoltare la musica italiana.",
+          "answer": "piace",
+          "distractors": [
+            "piacciono",
+            "piaccio",
+            "piaci"
+          ],
+          "translationHr": "Giuliji se jako sviđa slušati talijansku glazbu.",
+          "grammarTag": "piacere",
+          "explanationHr": "Uz infinitiv (ascoltare) glagol piacere uvijek stoji u 3. licu jednine: piace.",
+          "whyExplanationHr": "Kada se sviđa neka radnja izražena infinitivom, ona je u jednini pa glagol mora biti 'piace', nikad 'piacciono'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Mi ___ molto i film comici e le serie storiche.",
+          "answer": "piacciono",
+          "distractors": [
+            "piace",
+            "piacciamo",
+            "piaccio"
+          ],
+          "translationHr": "Jako mi se sviđaju komedije i povijesne serije.",
+          "grammarTag": "piacere",
+          "explanationHr": "Subjekt je u množini (i film comici), pa koristimo oblik 'piacciono'.",
+          "whyExplanationHr": "Glagol piacere slaže se sa stvarima koje se sviđaju, a ovdje su one u množini."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Stasera non ___ di casa perché sono molto stanco.",
+          "answer": "esco",
+          "distractors": [
+            "uscio",
+            "esce",
+            "usciamo"
+          ],
+          "translationHr": "Večeras ne izlazim iz kuće jer sam jako umoran.",
+          "grammarTag": "irregular_present",
+          "explanationHr": "Prvo lice jednine glagola uscire glasi 'esco'.",
+          "whyExplanationHr": "Glagol uscire u jednini i 3. licu množine mijenja početno 'u' u 'e' (esco, esci, esce, escono)."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La sera i ragazzi ___ sempre qualcosa insieme al bar.",
+          "answer": "bevono",
+          "distractors": [
+            "berono",
+            "bevano",
+            "beve"
+          ],
+          "translationHr": "Navečer mladići uvijek piju nešto zajedno u kafiću.",
+          "grammarTag": "irregular_present",
+          "explanationHr": "Treće lice množine glagola bere glasi 'bevono'.",
+          "whyExplanationHr": "Glagol bere u prezentu koristi osnovu bev- i nastavke za -ere glagole, pa za loro dobivamo 'bevono'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "uscire",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Ogni sabato sera ___ con gli amici in centro.",
+          "conjugatedAnswer": "usciamo",
+          "distractors": [
+            "esciamo",
+            "uscimo",
+            "escono"
+          ],
+          "translationHr": "Svake subote navečer izlazimo s prijateljima u centar.",
+          "explanationHr": "U 1. licu množine glagol uscire čuva osnovu u-: usciamo.",
+          "whyExplanationHr": "Oblici za 'noi' i 'voi' ne mijenjaju 'u' u 'e' jer naglasak pada na nastavak (-iamo, -ite)."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "bere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Non ___ mai il caffè dopo le sei di sera.",
+          "conjugatedAnswer": "bevo",
+          "distractors": [
+            "bero",
+            "bevi",
+            "beve"
+          ],
+          "translationHr": "Nikad ne pijem kavu poslije šest sati navečer.",
+          "explanationHr": "Prvo lice jednine glagola bere je 'bevo'.",
+          "whyExplanationHr": "Skraćeni infinitiv 'bere' vraća osnovu 'bev-' u svim licima prezenta."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "dire",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Tu ___ sempre che Roma è la città più bella.",
+          "conjugatedAnswer": "dici",
+          "distractors": [
+            "diri",
+            "dice",
+            "dico"
+          ],
+          "translationHr": "Ti uvijek kažeš da je Rim najljepši grad.",
+          "explanationHr": "Drugo lice jednine glagola dire glasi 'dici'.",
+          "whyExplanationHr": "Glagol dire koristi osnovu dic- u prezentu, pa za 'tu' dobiva nastavak -i (dici)."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "piacere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "A Luca non ___ i locali troppo rumorosi.",
+          "conjugatedAnswer": "piacciono",
+          "distractors": [
+            "piace",
+            "piaciono",
+            "piacciamo"
+          ],
+          "translationHr": "Luci se ne sviđaju previše bučni lokali.",
+          "explanationHr": "Uz množinu 'i locali' koristimo oblik 'piacciono' s udvojenim cc.",
+          "whyExplanationHr": "Treće lice množine glagola piacere piše se s dva 'c' (piacciono) i slaže se s imenicom 'i locali'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Jako mi se sviđa talijanska glazba.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mi piace molto la musica italiana.",
+          "acceptableVariants": [
+            "A me piace molto la musica italiana."
+          ],
+          "keyGrammarPointHr": "Jednina 'la musica' traži 'mi piace'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Sviđaju li ti se talijanski filmovi?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ti piacciono i film italiani?",
+          "acceptableVariants": [
+            "A te piacciono i film italiani?"
+          ],
+          "keyGrammarPointHr": "Množina 'i film' traži 'ti piacciono'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Večeras izlazim s prijateljima i pijem čašu vina.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Stasera esco con gli amici e bevo un bicchiere di vino.",
+          "acceptableVariants": [
+            "Stasera io esco con gli amici e bevo un bicchiere di vino."
+          ],
+          "keyGrammarPointHr": "Nepravilni oblici 'esco' (uscire) i 'bevo' (bere)."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da ti se sviđaju koncerti na otvorenom i da često izlaziš petkom.",
+          "targetItalian": "Mi piacciono i concerti all'aperto ed esco spesso il venerdì.",
+          "acceptableVariants": [
+            "Mi piacciono molto i concerti all'aperto e il venerdì esco spesso."
+          ],
+          "whyExplanationHr": "Poveži 'mi piacciono' s množinom 'i concerti' i koristi oblik 'esco' za 1. lice jednine.",
+          "sampleAnswerHr": "Sviđaju mi se koncerti na otvorenom i često izlazim petkom."
+        },
+        {
+          "cueHr": "Pitaj kolegicu što obično pije kad izlazi navečer.",
+          "targetItalian": "Che cosa bevi di solito quando esci la sera?",
+          "acceptableVariants": [
+            "Cosa bevi di solito quando esci la sera?"
+          ],
+          "whyExplanationHr": "Koristi neformalan oblik za 'tu': bevi i esci.",
+          "sampleAnswerHr": "Što obično piješ kad izlaziš navečer?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.08.L2",
+        "moduleId": "A1.08",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Hobiji, sport, kultura i prilozi učestalosti",
+        "objectiveHr": "Usvojiti ključni vokabular za slobodno vrijeme, hobije i sport te naučiti pravilno smještati priloge učestalosti u talijanskoj rečenici.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "adverbs_frequency",
+          "piacere"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Prilozi učestalosti i kolokacije za slobodno vrijeme",
+        "conciseRuleHr": "Prilozi učestalosti pokazuju koliko često nešto radimo: sempre (uvijek), spesso (često), qualche volta (ponekad), raramente (rijetko) i non ... mai (nikad). Kratki prilozi poput 'sempre' i 'spesso' obično stoje odmah iza glagola (Esco spesso), dok 'qualche volta' rado stoji na početku ili na kraju rečenice. Zapamti da talijanski uz 'mai' zahtijeva dvostruku negaciju s 'non' ispred glagola (Non vado mai al cinema).",
+        "quickHookHr": "U čemu je fora? U hrvatskom kažemo 'Nikad ne idem', a u talijanskom 'non' stoji ispred glagola i 'mai' iza njega: 'Non vado mai'. Također, 'svirati instrument' je 'suonare', a ne 'giocare'!",
+        "patternFormula": "Glagol + sempre/spesso/raramente | Non + glagol + mai | Qualche volta + rečenica",
+        "patternTable": [
+          {
+            "cue": "100% (uvijek)",
+            "form": "sempre",
+            "example": "Ascolto sempre la radio in macchina."
+          },
+          {
+            "cue": "70% (često)",
+            "form": "spesso",
+            "example": "Andiamo spesso al cinema il sabato."
+          },
+          {
+            "cue": "40% (ponekad)",
+            "form": "qualche volta",
+            "example": "Qualche volta gioco a tennis con Marco."
+          },
+          {
+            "cue": "15% (rijetko)",
+            "form": "raramente",
+            "example": "Guardo raramente la televisione."
+          },
+          {
+            "cue": "0% (nikad)",
+            "form": "non ... mai",
+            "example": "Non esco mai tardi durante la settimana."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Svirati instrument vs. igrati sport",
+            "croatianLogicHr": "U hrvatskom jasno razlikujemo 'svirati gitaru' i 'igrati tenis'.",
+            "italianLogicHr": "Talijanski koristi 'suonare' za glazbene instrumente (suonare la chitarra, il pianoforte), a 'giocare a' za sportove i igre (giocare a calcio, a tennis).",
+            "takeawayHr": "Instrument = suonare (+ određeni član); sport s loptom ili igra = giocare a."
+          },
+          {
+            "aspectHr": "Dvostruka negacija uz 'mai'",
+            "croatianLogicHr": "Kažemo 'Nikad ne čitam' s obje negacije ispred glagola.",
+            "italianLogicHr": "U talijanskom 'non' ide ispred glagola, a 'mai' odmah iza glagola: 'Non leggo mai'.",
+            "takeawayHr": "Kad koristiš 'mai' uz glagol, nikad ne zaboravi 'non' ispred glagola."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne reci 'Non mai vado': 'mai' u ovakvoj rečenici stoji iza glagola ('Non vado mai').",
+          "Uz 'suonare' (svirati) obično ide određeni član (suonare la chitarra), dok uz 'giocare' ide prijedlog 'a' bez člana (giocare a calcio)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Io mai bevo la birra.",
+            "right": "Io non bevo mai la birra.",
+            "explanationHr": "Riječ 'mai' traži 'non' ispred glagola i sama dolazi iza glagola."
+          },
+          {
+            "wrong": "Mio fratello gioca la chitarra.",
+            "right": "Mio fratello suona la chitarra.",
+            "explanationHr": "Za sviranje glazbenog instrumenta koristi se glagol 'suonare', a ne 'giocare'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Nel tempo libero leggo spesso un romanzo giallo.",
+            "translationHr": "U slobodno vrijeme često čitam kriminalistički roman.",
+            "highlight": "spesso"
+          },
+          {
+            "italian": "Qualche volta suono la chitarra sul balcone.",
+            "translationHr": "Ponekad sviram gitaru na balkonu.",
+            "highlight": "Qualche volta"
+          },
+          {
+            "italian": "Non gioco mai a calcio, ma corro volentieri al parco.",
+            "translationHr": "Nikad ne igram nogomet, ali rado trčim u parku.",
+            "highlight": "Non ... mai"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il tempo libero",
+          "italian": "il tempo libero",
+          "meaningHr": "slobodno vrijeme",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Najčešće u izrazu 'nel tempo libero' (u slobodno vrijeme).",
+          "exampleItalian": "Nel tempo libero preferisco stare all'aria aperta.",
+          "exampleHr": "U slobodno vrijeme radije boravim na svježem zraku."
+        },
+        {
+          "lemma": "sempre",
+          "italian": "sempre",
+          "meaningHr": "uvijek",
+          "partOfSpeechHr": "prilog učestalosti",
+          "usageNoteHr": "U jednostavnim vremenima stoji odmah iza glagola.",
+          "exampleItalian": "La domenica faccio sempre una lunga passeggiata.",
+          "exampleHr": "Nedjeljom uvijek idem u dugu šetnju."
+        },
+        {
+          "lemma": "spesso",
+          "italian": "spesso",
+          "meaningHr": "često",
+          "partOfSpeechHr": "prilog učestalosti",
+          "usageNoteHr": "Obično stoji iza glagola ili na kraju kraće rečenice.",
+          "exampleItalian": "Andiamo spesso a teatro nel fine settimana.",
+          "exampleHr": "Vikendom često idemo u kazalište."
+        },
+        {
+          "lemma": "qualche volta",
+          "italian": "qualche volta",
+          "meaningHr": "ponekad",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Riječ 'volta' ovdje uvijek ostaje u jednini, nikad 'qualche volte'.",
+          "exampleItalian": "Qualche volta cucino la pizza in casa con gli amici.",
+          "exampleHr": "Ponekad pečem pizzu kod kuće s prijateljima."
+        },
+        {
+          "lemma": "non ... mai",
+          "italian": "non ... mai",
+          "meaningHr": "nikad",
+          "partOfSpeechHr": "niječni prilog",
+          "usageNoteHr": "Obavezna dvostruka negacija kada stoji uz glagol.",
+          "exampleItalian": "Non guardo mai la televisione la mattina.",
+          "exampleHr": "Ujutro nikad ne gledam televiziju."
+        },
+        {
+          "lemma": "suonare",
+          "italian": "suonare",
+          "meaningHr": "svirati (instrument)",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Slijedi određeni član + naziv instrumenta (suonare il pianoforte).",
+          "exampleItalian": "Mia sorella suona il pianoforte da dieci anni.",
+          "exampleHr": "Moja sestra svira klavir već deset godina."
+        },
+        {
+          "lemma": "giocare",
+          "italian": "giocare (a)",
+          "meaningHr": "igrati (sport ili igru)",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Ispred naziva sporta ili igre dolazi prijedlog 'a' (giocare a tennis, a carte).",
+          "exampleItalian": "Ogni giovedì gioco a tennis con mio cugino.",
+          "exampleHr": "Svakog četvrtka igram tenis sa svojim bratićem."
+        },
+        {
+          "lemma": "la passeggiata",
+          "italian": "la passeggiata",
+          "meaningHr": "šetnja",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Česta kolokacija je 'fare una passeggiata' (prošetati se).",
+          "exampleItalian": "Dopo cena facciamo una passeggiata lungo il fiume.",
+          "exampleHr": "Poslije večere idemo u šetnju uz rijeku."
+        },
+        {
+          "lemma": "il fine settimana",
+          "italian": "il fine settimana",
+          "meaningHr": "vikend",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Nepromjenjiva složenica u jednini i množini; sinonim u razgovoru je 'il weekend', ali je talijanski izraz prirodniji u učenju.",
+          "exampleItalian": "Il fine settimana vado spesso fuori città.",
+          "exampleHr": "Vikendom često idem izvan grada."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i njezina talijanska kolegica Giulia razgovaraju tijekom pauze o svojim hobijima i navikama.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Che cosa fai di solito nel tempo libero, Ana?",
+            "translationHr": "Što obično radiš u slobodno vrijeme, Ana?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Leggo sempre un po' prima di dormire e corro spesso al parco.",
+            "translationHr": "Uvijek malo čitam prije spavanja i često trčim u parku.",
+            "noteHr": "Prilozi 'sempre' i 'spesso' stoje odmah iza glagola."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Che bello! Io invece non corro mai, ma suono la chitarra.",
+            "translationHr": "Kako lijepo! Ja pak nikad ne trčim, ali sviram gitaru.",
+            "noteHr": "Za instrument se koristi suonare + određeni član (la chitarra)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Davvero? Ti piace anche andare ai concerti?",
+            "translationHr": "Stvarno? Voliš li ići i na koncerte?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Sì, molto! Qualche volta andiamo a sentire jazz a Trastevere.",
+            "translationHr": "Da, jako! Ponekad idemo slušati džez u Trastevere.",
+            "noteHr": "Qualche volta obično stoji na početku rečenice."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Anch'io ci vado volentieri nel fine settimana, ma non gioco mai a carte nei bar.",
+            "translationHr": "I ja rado idem onamo vikendom, ali nikad ne kartam u kafićima.",
+            "noteHr": "Giocare a carte = kartati."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Non ___ mai la televisione quando torno tardi dal lavoro.",
+          "answer": "guardo",
+          "distractors": [
+            "vedi",
+            "guardano",
+            "guardiamo"
+          ],
+          "translationHr": "Nikad ne gledam televiziju kad se kasno vratim s posla.",
+          "grammarTag": "adverbs_frequency",
+          "explanationHr": "Uz 'non ... mai' glagol stoji u 1. licu jednine ('guardo').",
+          "whyExplanationHr": "Kontekst ('quando torno') pokazuje da je subjekt 'io', a 'mai' stoji odmah iza glagola."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Nel tempo libero mio fratello ___ il pianoforte.",
+          "answer": "suona",
+          "distractors": [
+            "gioca",
+            "fa",
+            "ascolta"
+          ],
+          "translationHr": "U slobodno vrijeme moj brat svira klavir.",
+          "grammarTag": "adverbs_frequency",
+          "explanationHr": "Uz glazbeni instrument koristi se glagol 'suonare'.",
+          "whyExplanationHr": "Talijanski razlikuje 'suonare' (svirati instrument) od 'giocare' (igrati sport ili igru)."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ vado al cinema da sola, ma preferisco uscire con gli amici.",
+          "answer": "Qualche volta",
+          "distractors": [
+            "Qualche volte",
+            "Mai",
+            "Sempre non"
+          ],
+          "translationHr": "Ponekad idem u kino sama, ali radije izlazim s prijateljima.",
+          "grammarTag": "adverbs_frequency",
+          "explanationHr": "Izraz za 'ponekad' uvijek je u jednini: 'qualche volta'.",
+          "whyExplanationHr": "Poslije riječi 'qualche' imenica je uvijek u jednini, pa oblik 'qualche volte' ne postoji."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La domenica pomeriggio giochiamo ___ carte in terrazza.",
+          "answer": "a",
+          "distractors": [
+            "di",
+            "in",
+            "con"
+          ],
+          "translationHr": "Nedjeljom poslijepodne kartamo na terasi.",
+          "grammarTag": "adverbs_frequency",
+          "explanationHr": "Glagol 'giocare' uz igru ili sport traži prijedlog 'a'.",
+          "whyExplanationHr": "Standardna talijanska kolokacija glasi 'giocare a carte' (ili 'a calcio', 'a tennis')."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "suonare",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Da quanto tempo ___ la chitarra?",
+          "conjugatedAnswer": "suoni",
+          "distractors": [
+            "suona",
+            "suono",
+            "gioci"
+          ],
+          "translationHr": "Koliko dugo već sviraš gitaru?",
+          "explanationHr": "Pravilni glagol na -are u 2. licu jednine dobiva nastavak -i: suoni.",
+          "whyExplanationHr": "Pitanje je upućeno sugovorniku na 'ti' ('tu'), pa je ispravan oblik 'suoni'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "giocare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Ogni mercoledì ___ a pallavolo in palestra.",
+          "conjugatedAnswer": "giochiamo",
+          "distractors": [
+            "giociamo",
+            "giocate",
+            "giocano"
+          ],
+          "translationHr": "Svake srijede igramo odbojku u dvorani.",
+          "explanationHr": "Glagol 'giocare' ispred nastavka -iamo umeće slovo 'h' kako bi sačuvao tvrdi glas k.",
+          "whyExplanationHr": "Glagoli na -care u 1. licu množine i 2. licu jednine pišu se s 'ch' (giochi, giochiamo)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "leggere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Prima di dormire ___ sempre qualche pagina.",
+          "conjugatedAnswer": "leggo",
+          "distractors": [
+            "leggi",
+            "legge",
+            "leggiamo"
+          ],
+          "translationHr": "Prije spavanja uvijek pročitam nekoliko stranica.",
+          "explanationHr": "Pravilni glagol na -ere u 1. licu jednine glasi 'leggo'.",
+          "whyExplanationHr": "Osobni oblik za 'io' dobiva nastavak -o bez promjene osnove."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "fare",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Nel fine settimana i miei genitori ___ spesso una passeggiata.",
+          "conjugatedAnswer": "fanno",
+          "distractors": [
+            "fano",
+            "fate",
+            "facciamo"
+          ],
+          "translationHr": "Vikendom moji roditelji često idu u šetnju.",
+          "explanationHr": "Treće lice množine nepravilnog glagola 'fare' glasi 'fanno'.",
+          "whyExplanationHr": "Izraz 'fare una passeggiata' uz subjekt 'i miei genitori' (loro) traži oblik s dva 'n': fanno."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Nikad ne gledam televiziju ujutro.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non guardo mai la televisione la mattina.",
+          "acceptableVariants": [
+            "La mattina non guardo mai la televisione."
+          ],
+          "keyGrammarPointHr": "Dvostruka negacija: non + glagol + mai."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Vikendom često šetamo uz rijeku.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il fine settimana facciamo spesso una passeggiata lungo il fiume.",
+          "acceptableVariants": [
+            "Nel fine settimana facciamo spesso una passeggiata lungo il fiume."
+          ],
+          "keyGrammarPointHr": "Kolokacija 'fare una passeggiata' i prilog 'spesso' iza glagola."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ponekad igram tenis s prijateljem.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Qualche volta gioco a tennis con un amico.",
+          "acceptableVariants": [
+            "Gioco a tennis con un amico qualche volta."
+          ],
+          "keyGrammarPointHr": "Jednina 'qualche volta' i prijedlog 'a' uz sport."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Opiši dvije stvari koje često radiš u slobodno vrijeme i jednu koju nikad ne radiš.",
+          "targetItalian": "Nel tempo libero leggo spesso e ascolto musica, ma non gioco mai a calcio.",
+          "acceptableVariants": [
+            "Nel mio tempo libero leggo spesso e suono la chitarra, ma non guardo mai la TV."
+          ],
+          "whyExplanationHr": "Pripazi na položaj priloga 'spesso' iza glagola i dvostruku negaciju 'non ... mai'.",
+          "sampleAnswerHr": "U slobodno vrijeme često čitam i slušam glazbu, ali nikad ne igram nogomet."
+        },
+        {
+          "cueHr": "Pitaj prijatelja svira li neki instrument ili igra li neki sport.",
+          "targetItalian": "Suoni qualche strumento o giochi a qualche sport?",
+          "acceptableVariants": [
+            "Suoni uno strumento o fai sport nel tempo libero?"
+          ],
+          "whyExplanationHr": "Koristi 'suonare' za instrument i 'giocare a' za sport.",
+          "sampleAnswerHr": "Sviraš li neki instrument ili igraš neki sport?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.08.L3",
+        "moduleId": "A1.08",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Piacere, učestalost i nepravilni glagoli u praksi",
+        "objectiveHr": "Povezati glagol piacere, priloge učestalosti i nepravilne glagole uscire, bere, dire u tečnoj komunikaciji o svakodnevnim navikama.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "piacere",
+          "adverbs_frequency",
+          "irregular_present"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Spajanje ukusa, navika i nepravilnih glagola u jednu rečenicu",
+        "conciseRuleHr": "Kada govorimo o slobodnom vremenu, često u istoj rečenici kombiniramo što nam se sviđa (mi piace / mi piacciono), koliko često to radimo (sempre, spesso, non ... mai) i konkretne radnje s nepravilnim glagolima (esco, bevo, dico). Uz glagol 'piacere' možemo dodati i naglašeni oblik 'a me' ili 'a te' kad želimo usporediti dvije osobe: 'A me piace il jazz, ma a lui piace il rock'. U negaciji koristimo 'Non mi piace' ili 'Non mi piacciono'.",
+        "quickHookHr": "U čemu je fora? Kad se slažeš s nekim tko kaže 'Mi piace la pizza', nemoj reći 'Anche io', nego 'Anche a me!' (I meni!). Ako se ne slažeš, reci 'A me no!' (Meni ne!).",
+        "patternFormula": "A me piace + jd. / inf. | Anche a me! / A me invece no! | Non + glagol + mai",
+        "patternTable": [
+          {
+            "cue": "slaganje uz piacere",
+            "form": "Anche a me!",
+            "example": "Mi piace il cinema. — Anche a me!"
+          },
+          {
+            "cue": "neslaganje uz piacere",
+            "form": "A me (invece) no!",
+            "example": "Mi piace correre. — A me invece no!"
+          },
+          {
+            "cue": "negacija uz non mi piace",
+            "form": "Neanche a me!",
+            "example": "Non mi piace il traffico. — Neanche a me!"
+          },
+          {
+            "cue": "treće lice (Marco / Giulia)",
+            "form": "A Marco / A Giulia piace...",
+            "example": "A Giulia piacciono molto i romanzi storici."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Reakcija 'I meni!' vs. 'I ja!'",
+            "croatianLogicHr": "U hrvatskom kažemo 'I ja!' uz glagol 'volim', a 'I meni!' uz 'sviđa mi se'.",
+            "italianLogicHr": "Budući da se 'piacere' uvijek veže uz dativ (mi = a me), na 'Mi piace...' odgovaramo s 'Anche a me!', a na 'Non mi piace...' s 'Neanche a me!'.",
+            "takeawayHr": "Uz 'piacere' uvijek odgovaraj s 'a me' (Anche a me / Neanche a me), nikad 'anch'io'."
+          },
+          {
+            "aspectHr": "Usporedba ukusa dviju osoba",
+            "croatianLogicHr": "Hrvatski lako mijenja red riječi za isticanje: 'Meni se sviđa čaj, a njemu kava.'",
+            "italianLogicHr": "Talijanski koristi naglašeni prijedlog 'a' ispred imena ili zamjenice: 'A me piace il tè, a lui piace il caffè.'",
+            "takeawayHr": "Kad uspoređuješ ljude, stavi 'A + ime/zamjenica' na početak."
+          }
+        ],
+        "commonTrapsHr": [
+          "Na rečenicu 'Mi piace questo bar' nemoj odgovoriti 'Anch'io', nego 'Anche a me!'.",
+          "Kad spominješ drugu osobu uz piacere, obavezno stavi prijedlog 'a': 'A Marco piace', nikad samo 'Marco piace'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Marco piace molto la musica rock.",
+            "right": "A Marco piace molto la musica rock.",
+            "explanationHr": "Osoba kojoj se nešto sviđa mora imati prijedlog 'a' (Marcu se sviđa)."
+          },
+          {
+            "wrong": "Ti piace il film? — Sì, anch'io!",
+            "right": "Ti piace il film? — Sì, anche a me!",
+            "explanationHr": "Uz glagol piacere slaganje izražavamo oblikom 'anche a me'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "A me piace uscire tardi, ma a Davide piace restare a casa.",
+            "translationHr": "Meni se sviđa izlaziti kasno, ali Davideu se sviđa ostati kod kuće.",
+            "highlight": "A me piace ... a Davide piace"
+          },
+          {
+            "italian": "Non beviamo mai bevande troppo dolci.",
+            "translationHr": "Nikad ne pijemo preslatka pića.",
+            "highlight": "Non beviamo mai"
+          },
+          {
+            "italian": "Tutti dicono che questo gruppo suona benissimo.",
+            "translationHr": "Svi kažu da ovaj bend svira odlično.",
+            "highlight": "dicono"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "anche a me",
+          "italian": "anche a me",
+          "meaningHr": "i meni",
+          "partOfSpeechHr": "frazni izraz",
+          "usageNoteHr": "Odgovor kojim se slažemo s nečijim 'Mi piace...'.",
+          "exampleItalian": "Mi piace molto questo quartiere. — Anche a me!",
+          "exampleHr": "Jako mi se sviđa ovaj kvart. — I meni!"
+        },
+        {
+          "lemma": "neanche a me",
+          "italian": "neanche a me",
+          "meaningHr": "ni meni",
+          "partOfSpeechHr": "frazni izraz",
+          "usageNoteHr": "Odgovor kojim se slažemo s nečijim 'Non mi piace...'.",
+          "exampleItalian": "Non mi piace aspettare al freddo. — Neanche a me!",
+          "exampleHr": "Ne sviđa mi se čekati na hladnoći. — Ni meni!"
+        },
+        {
+          "lemma": "invece",
+          "italian": "invece",
+          "meaningHr": "naprotiv, pak",
+          "partOfSpeechHr": "veznik / prilog",
+          "usageNoteHr": "Vrlo koristan za blago suprotstavljanje ukusa ili navika.",
+          "exampleItalian": "Tu esci sempre, io invece resto a leggere.",
+          "exampleHr": "Ti uvijek izlaziš, a ja pak ostajem čitati."
+        },
+        {
+          "lemma": "restare",
+          "italian": "restare",
+          "meaningHr": "ostati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Čest u izrazu 'restare a casa' (ostati kod kuće).",
+          "exampleItalian": "Quando piove restiamo volentieri a casa.",
+          "exampleHr": "Kad pada kiša rado ostajemo kod kuće."
+        },
+        {
+          "lemma": "preferire",
+          "italian": "preferire (-isc-)",
+          "meaningHr": "radije birati, preferirati",
+          "partOfSpeechHr": "glagol (-ire, -isc-)",
+          "usageNoteHr": "U jednini i 3. l. mn. dobiva umetak -isc- (preferisco, preferisci, preferisce, preferiscono).",
+          "exampleItalian": "La sera preferisco bere una tisana calda.",
+          "exampleHr": "Navečer radije pijem topli biljni čaj."
+        },
+        {
+          "lemma": "rumoroso",
+          "italian": "rumoroso / -a",
+          "meaningHr": "bučan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Suprotnost od 'tranquillo' (miran).",
+          "exampleItalian": "Non andiamo in quel locale perché è troppo rumoroso.",
+          "exampleHr": "Ne idemo u taj lokal jer je previše bučan."
+        },
+        {
+          "lemma": "tranquillo",
+          "italian": "tranquillo / -a",
+          "meaningHr": "miran, tih",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Često opisuje kafić, ulicu ili večer.",
+          "exampleItalian": "Cerchiamo un tavolo tranquillo vicino alla finestra.",
+          "exampleHr": "Tražimo miran stol pokraj prozora."
+        },
+        {
+          "lemma": "la mostra",
+          "italian": "la mostra",
+          "meaningHr": "izložba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se uz 'visitare una mostra' ili 'andare a una mostra'.",
+          "exampleItalian": "Domenica visitiamo una mostra d'arte moderna.",
+          "exampleHr": "U nedjelju posjećujemo izložbu moderne umjetnosti."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Chiara i Davide razgovaraju na ulici u Trastevereu o tome kamo izaći i što vole piti.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Davide",
+            "italian": "Chiara, usciamo venerdì sera o preferisci restare a casa?",
+            "translationHr": "Chiara, izlazimo li u petak navečer ili radije ostaješ kod kuće?",
+            "noteHr": "Preferisci ima umetak -isc-."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Usciamo volentieri! Ma non mi piacciono i locali troppo rumorosi.",
+            "translationHr": "Rado izlazimo! Ali ne sviđaju mi se previše bučni lokali.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Neanche a me! A me piace un piccolo bar tranquillo vicino al fiume.",
+            "translationHr": "Ni meni! Meni se sviđa jedan mali mirni kafić blizu rijeke.",
+            "noteHr": "Neanche a me = ni meni."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Ottima idea! Dicono che lì fanno anche musica acustica.",
+            "translationHr": "Izvrsna ideja! Kažu da tamo imaju i akustičnu glazbu.",
+            "noteHr": "Dicono = kažu (bezlični izraz bez loro)."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Sì, è vero! Tu bevi sempre il vino bianco?",
+            "translationHr": "Da, istina je! Ti uvijek piješ bijelo vino?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Qualche volta sì, ma stasera bevo solo acqua perché domani corro presto.",
+            "translationHr": "Ponekad da, ali večeras pijem samo vodu jer sutra rano trčim.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ Chiara non piacciono i posti troppo affollati.",
+          "answer": "A",
+          "distractors": [
+            "Di",
+            "Per",
+            "Da"
+          ],
+          "translationHr": "Chiari se ne sviđaju mjesta s previše gužve.",
+          "grammarTag": "piacere",
+          "explanationHr": "Ispred imena osobe uz glagol piacere obavezno stoji prijedlog 'a'.",
+          "whyExplanationHr": "Imenica ili ime osobe kojoj se nešto sviđa u talijanskom stoji u dativu s prijedlogom 'a'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non mi piace aspettare in fila! — ___ a me!",
+          "answer": "Neanche",
+          "distractors": [
+            "Anche",
+            "Mai",
+            "Invece"
+          ],
+          "translationHr": "Ne sviđa mi se čekati u redu! — Ni meni!",
+          "grammarTag": "piacere",
+          "explanationHr": "Složiti se s negativnom rečenicom uz piacere znači reći 'Neanche a me!'.",
+          "whyExplanationHr": "'Anche a me' služi za potvrdne izjave, a 'neanche a me' za niječne izjave."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "La sera io ___ sempre un film tranquillo sul divano.",
+          "answer": "preferisco",
+          "distractors": [
+            "prefero",
+            "preferisci",
+            "preferiamo"
+          ],
+          "translationHr": "Navečer uvijek radije biram miran film na kauču.",
+          "grammarTag": "irregular_present",
+          "explanationHr": "Glagol preferire pripada skupini na -ire s umetkom -isc-: preferisco.",
+          "whyExplanationHr": "U 1., 2. i 3. licu jednine te 3. licu množine preferire dobiva -isc- ispred nastavka."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Noi ___ spesso alle nove per andare al cinema.",
+          "answer": "usciamo",
+          "distractors": [
+            "esciamo",
+            "escono",
+            "uscite"
+          ],
+          "translationHr": "Mi često izlazimo u devet kako bismo išli u kino.",
+          "grammarTag": "irregular_present",
+          "explanationHr": "Prvo lice množine glagola uscire je 'usciamo'.",
+          "whyExplanationHr": "Subjekt 'noi' uz glagol uscire zadržava osnovu u-."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "bere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "La mattina ___ sempre un succo d'arancia fresco.",
+          "conjugatedAnswer": "beviamo",
+          "distractors": [
+            "bevemo",
+            "bevete",
+            "bevono"
+          ],
+          "translationHr": "Ujutro uvijek pijemo svježi sok od naranče.",
+          "explanationHr": "Prvo lice množine glagola bere glasi 'beviamo'.",
+          "whyExplanationHr": "Osnova je bev-, a standardni nastavak za 1. lice množine u prezentu je -iamo."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dire",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Che cosa ___ voi di questo nuovo ristorante?",
+          "conjugatedAnswer": "dite",
+          "distractors": [
+            "dicete",
+            "diciamo",
+            "dicono"
+          ],
+          "translationHr": "Što vi kažete o ovom novom restoranu?",
+          "explanationHr": "Drugo lice množine glagola dire ima nepravilni skraćeni oblik 'dite'.",
+          "whyExplanationHr": "Jedini oblik glagola dire u prezentu koji ne koristi osnovu dic- jest upravo 'voi dite'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "uscire",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei amici ___ quasi tutte le sere.",
+          "conjugatedAnswer": "escono",
+          "distractors": [
+            "uscono",
+            "usciamo",
+            "esce"
+          ],
+          "translationHr": "Moji prijatelji izlaze gotovo svake večeri.",
+          "explanationHr": "Treće lice množine glagola uscire glasi 'escono'.",
+          "whyExplanationHr": "U 3. licu množine naglasak je na prvom slogu pa početno 'u' prelazi u 'e'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "preferire",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Luca ___ i concerti piccoli ai grandi stadi.",
+          "conjugatedAnswer": "preferisce",
+          "distractors": [
+            "prefere",
+            "preferisco",
+            "preferiscono"
+          ],
+          "translationHr": "Luca radije bira male koncerte nego velike stadione.",
+          "explanationHr": "Treće lice jednine glagola preferire glasi 'preferisce'.",
+          "whyExplanationHr": "Kao glagol s umetkom -isc-, u 3. licu jednine završava na -isce."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Meni se sviđa miran kafić, a Marcovi se sviđa glazba uživo.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "A me piace un bar tranquillo, mentre a Marco piace la musica dal vivo.",
+          "acceptableVariants": [
+            "A me piace un bar tranquillo e a Marco piace la musica dal vivo."
+          ],
+          "keyGrammarPointHr": "Prijedlog 'a' ispred zamjenice i imena uz piacere."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ni meni se ne sviđaju bučni lokali!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Neanche a me piacciono i locali rumorosi!",
+          "acceptableVariants": [
+            "Neanche a me! Non mi piacciono i locali rumorosi."
+          ],
+          "keyGrammarPointHr": "Izraz 'neanche a me' i množina 'piacciono'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Što vi kažete o ovoj izložbi?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Che cosa dite di questa mostra?",
+          "acceptableVariants": [
+            "Cosa dite di questa mostra?"
+          ],
+          "keyGrammarPointHr": "Nepravilni oblik 'dite' za 2. lice množine."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prijatelj kaže 'Mi piace molto il jazz'. Složi se i dodaj da često izlaziš na koncerte.",
+          "targetItalian": "Anche a me! Esco spesso per andare ai concerti.",
+          "acceptableVariants": [
+            "Anche a me piace il jazz ed esco spesso ai concerti."
+          ],
+          "whyExplanationHr": "Na 'Mi piace' uvijek odgovaraj s 'Anche a me!', a za izlazak koristi 'esco'.",
+          "sampleAnswerHr": "I meni također! Često izlazim da idem na koncerte."
+        },
+        {
+          "cueHr": "Reci da navečer radije ostaješ kod kuće i piješ čaj.",
+          "targetItalian": "La sera preferisco restare a casa e bere un tè.",
+          "acceptableVariants": [
+            "La sera resto a casa e bevo volentieri un tè."
+          ],
+          "whyExplanationHr": "Koristi 'preferisco' s umetkom -isc- i infinitive 'restare' i 'bere'.",
+          "sampleAnswerHr": "Navečer radije ostajem kod kuće i pijem čaj."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.08.L4",
+        "moduleId": "A1.08",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Večer u Trastevereu i dijeljenje interesa",
+        "objectiveHr": "Prirodno razgovarati o slobodnom vremenu, reagirati na tuđe interese talijanskim poštapalicama i voditi kratki neformalni razgovor u društvu.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "piacere",
+          "adverbs_frequency",
+          "irregular_present"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Prirodne reakcije i ritam razgovora u društvu",
+        "conciseRuleHr": "U živom talijanskom razgovoru o interesima važno je brzo reagirati prije nego što nastavite rečenicu. Izrazi poput 'Davvero?' (Stvarno?), 'Che bello!' (Kako lijepo!), 'Anche a me!' (I meni!) i 'Ma dai!' (Ma daj! / Ozbiljno?) daju razgovoru toplinu. Također, kada želite pitati za mišljenje ili potaknuti sugovornika, često se koristi 'E tu invece?' (A ti?) ili 'Che cosa ne pensi?' (Što misliš o tome?).",
+        "quickHookHr": "U čemu je fora? Talijani rijetko samo kimaju glavom: kratak uzvik na početku odgovora ('Che bello!', 'Davvero?') čini da vaš talijanski odmah zvuči prirodno i prijateljski.",
+        "patternFormula": "Reakcija (Davvero? / Che bello!) + Anche a me / A me invece no + pitanje natrag (E tu?)",
+        "patternTable": [
+          {
+            "cue": "oduševljenje",
+            "form": "Che bello! / Fantastico!",
+            "example": "Suono in un piccolo gruppo. — Che bello!"
+          },
+          {
+            "cue": "iznenađenje",
+            "form": "Davvero? / Sul serio?",
+            "example": "Non bevo mai caffè. — Davvero?"
+          },
+          {
+            "cue": "prebacivanje pitanja",
+            "form": "E tu invece?",
+            "example": "Io vado spesso al cinema, e tu invece?"
+          },
+          {
+            "cue": "slaganje / neslaganje",
+            "form": "Anche a me! / A me no!",
+            "example": "Ti piace il teatro? — Sì, molto! E a te?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Povratno pitanje 'E tu?' vs. 'E a te?'",
+            "croatianLogicHr": "U hrvatskom kažemo 'A ti?' kad pitamo za radnju, a 'A tebi?' kad pitamo sviđa li se nekome nešto.",
+            "italianLogicHr": "Isto vrijedi u talijanskom: nakon glagola radnje vraćamo pitanje s 'E tu?', a nakon 'piacere' s 'E a te?'.",
+            "takeawayHr": "Pazi na glagol u pitanju: 'Io esco, e tu?' naspram 'Mi piace, e a te?'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nakon 'Mi piace Roma' ne pitaj 'E tu?', nego 'E a te?' (A tebi?).",
+          "Izraz 'Che bello!' ostaje u muškom rodu kao opći usklik za situaciju, čak i kad odgovaraš ženi ili za imenicu ženskog roda."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mi piacciono i film italiani. E tu?",
+            "right": "Mi piacciono i film italiani. E a te?",
+            "explanationHr": "Uz glagol piacere povratno pitanje glasi 'E a te?' (A tebi?)."
+          },
+          {
+            "wrong": "Non bevo mai vino. — Anche a me!",
+            "right": "Non bevo mai vino. — Neanch'io!",
+            "explanationHr": "Uz običan glagol u negaciji (non bevo) slaganje je 'neanch'io' (ni ja), a ne 'anche a me'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Mi piace molto la fotografia, e a te?",
+            "translationHr": "Jako mi se sviđa fotografija, a tebi?",
+            "highlight": "e a te"
+          },
+          {
+            "italian": "Non guardo mai film horror. — Neanch'io!",
+            "translationHr": "Nikad ne gledam horor-filmove. — Ni ja!",
+            "highlight": "Neanch'io"
+          },
+          {
+            "italian": "Che bello! Usciamo tutti insieme sabato sera.",
+            "translationHr": "Kako lijepo! Izlazimo svi zajedno u subotu navečer.",
+            "highlight": "Che bello"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "davvero",
+          "italian": "davvero?",
+          "meaningHr": "stvarno?, zaista?",
+          "partOfSpeechHr": "prilog / uzvik",
+          "usageNoteHr": "Vrlo čest izraz blagog iznenađenja ili zanimanja u razgovoru.",
+          "exampleItalian": "Corri ogni mattina alle sei? Davvero?",
+          "exampleHr": "Trčiš svako jutro u šest? Stvarno?"
+        },
+        {
+          "lemma": "che bello",
+          "italian": "che bello!",
+          "meaningHr": "kako lijepo!, baš super!",
+          "partOfSpeechHr": "uzvični izraz",
+          "usageNoteHr": "Nepromjenjiva reakcija na dobru vijest ili lijep plan.",
+          "exampleItalian": "Andiamo a un concerto stasera. — Che bello!",
+          "exampleHr": "Večeras idemo na koncert. — Kako lijepo!"
+        },
+        {
+          "lemma": "neanch'io",
+          "italian": "neanch'io",
+          "meaningHr": "ni ja",
+          "partOfSpeechHr": "prilog + zamjenica",
+          "usageNoteHr": "Koristi se uz obične glagole u negaciji (suprotno od 'anch'io').",
+          "exampleItalian": "Non esco stasera perché sono stanca. — Neanch'io.",
+          "exampleHr": "Večeras ne izlazim jer sam umorna. — Ni ja."
+        },
+        {
+          "lemma": "la fotografia",
+          "italian": "la fotografia",
+          "meaningHr": "fotografija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često skraćeno na 'la foto' kad se misli na pojedinačnu sliku.",
+          "exampleItalian": "A Lorenzo piace molto la fotografia di viaggio.",
+          "exampleHr": "Lorenzu se jako sviđa putopisna fotografija."
+        },
+        {
+          "lemma": "scattare",
+          "italian": "scattare (foto)",
+          "meaningHr": "snimiti, fotografirati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Prirodna kolokacija za fotografiranje je 'scattare foto'.",
+          "exampleItalian": "Quando viaggio scatto sempre tante foto.",
+          "exampleHr": "Kad putujem uvijek snimim mnogo fotografija."
+        },
+        {
+          "lemma": "l'aperitivo",
+          "italian": "l'aperitivo",
+          "meaningHr": "aperitiv, piće prije večere",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Važan talijanski društveni ritual između 18 i 20 sati.",
+          "exampleItalian": "Alle sette prendiamo un aperitivo a Trastevere.",
+          "exampleHr": "U sedam uzimamo aperitiv u Trastevereu."
+        },
+        {
+          "lemma": "volontieri",
+          "italian": "volentieri",
+          "meaningHr": "rado",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Čest i ljubazan odgovor kad prihvaćamo poziv ili opisujemo što rado radimo.",
+          "exampleItalian": "Vengo molto volentieri al cinema con voi.",
+          "exampleHr": "Vrlo rado dolazim u kino s vama."
+        },
+        {
+          "lemma": "interessante",
+          "italian": "interessante",
+          "meaningHr": "zanimljiv / zanimljiva",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Pridjev na -e/-i: isti oblik za muški i ženski rod u jednini.",
+          "exampleItalian": "Questo documentario sulla musica è davvero interessante.",
+          "exampleHr": "Ovaj dokumentarac o glazbi je zaista zanimljiv."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana, Marco i Lorenzo druže se na aperitivu u Trastevereu i otkrivaju zajedničke interese.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Lorenzo",
+            "italian": "Ana, che cosa ti piace fare quando hai tempo libero a Roma?",
+            "translationHr": "Ana, što voliš raditi kad imaš slobodnog vremena u Rimu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Mi piace molto la fotografia! Scatto spesso foto nei quartieri vecchi.",
+            "translationHr": "Jako mi se sviđa fotografija! Često fotografiram u starim kvartovima.",
+            "noteHr": "Kolokacija: scattare foto."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Che bello! Anch'io scatto foto qualche volta, soprattutto la sera.",
+            "translationHr": "Kako lijepo! I ja ponekad fotografiram, osobito navečer.",
+            "noteHr": "Uz običan glagol (scatto) koristi se anch'io."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "A me invece piace ascoltare i concerti dal vivo, ma non esco mai tardi la domenica.",
+            "translationHr": "Meni se pak sviđa slušati koncerte uživo, ali nedjeljom nikad ne izlazim kasno.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Neanch'io! E tu, Lorenzo, che cosa bevi per l'aperitivo?",
+            "translationHr": "Ni ja! A ti, Lorenzo, što piješ za aperitiv?",
+            "noteHr": "Neanch'io = ni ja (odgovor na 'non esco mai')."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Di solito bevo un analcolico all'arancia. Dicono che qui lo fanno benissimo!",
+            "translationHr": "Obično pijem bezalkoholni napitak od naranče. Kažu da ga ovdje rade odlično!",
+            "noteHr": "Dicono = kažu."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Mi piace molto questo film, e ___ te?",
+          "answer": "a",
+          "distractors": [
+            "di",
+            "per",
+            "con"
+          ],
+          "translationHr": "Jako mi se sviđa ovaj film, a tebi?",
+          "grammarTag": "piacere",
+          "explanationHr": "Uz glagol piacere povratno pitanje glasi 'e a te?'.",
+          "whyExplanationHr": "Osoba kojoj se nešto sviđa uvijek stoji s prijedlogom 'a'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non vado mai allo stadio. — ___!",
+          "answer": "Neanch'io",
+          "distractors": [
+            "Anch'io",
+            "Anche a me",
+            "Sì, mai"
+          ],
+          "translationHr": "Nikad ne idem na stadion. — Ni ja!",
+          "grammarTag": "adverbs_frequency",
+          "explanationHr": "Kad se slažemo s negativnom rečenicom s običnim glagolom, kažemo 'Neanch'io'.",
+          "whyExplanationHr": "'Neanche a me' koristimo samo uz glagol piacere, a 'neanch'io' uz sve ostale glagole."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Vado molto ___ alla mostra con voi sabato.",
+          "answer": "volentieri",
+          "distractors": [
+            "raramente",
+            "mai",
+            "rumoroso"
+          ],
+          "translationHr": "Vrlo rado idem na izložbu s vama u subotu.",
+          "grammarTag": "adverbs_frequency",
+          "explanationHr": "Prilog 'volentieri' znači 'rado'.",
+          "whyExplanationHr": "U kontekstu prihvaćanja poziva 'molto volentieri' zvuči prirodno i srdačno."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Quando visito una città nuova, ___ sempre tante foto.",
+          "answer": "scatto",
+          "distractors": [
+            "suono",
+            "bevo",
+            "dico"
+          ],
+          "translationHr": "Kad posjećujem novi grad, uvijek snimim mnogo fotografija.",
+          "grammarTag": "irregular_present",
+          "explanationHr": "Uz imenicu 'foto' najprirodniji glagol je 'scattare' (scatto).",
+          "whyExplanationHr": "Talijanska kolokacija za fotografiranje je 'scattare foto'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "uscire",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "A che ora ___ di solito il sabato sera?",
+          "conjugatedAnswer": "esci",
+          "distractors": [
+            "esco",
+            "usci",
+            "esce"
+          ],
+          "translationHr": "U koliko sati obično izlaziš subotom navečer?",
+          "explanationHr": "Drugo lice jednine glagola uscire glasi 'esci'.",
+          "whyExplanationHr": "Naglašeni oblik u prezentu mijenja 'u' u 'e' i dobiva nastavak -i."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "bere",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Per l'aperitivo Lorenzo ___ sempre qualcosa di fresco.",
+          "conjugatedAnswer": "beve",
+          "distractors": [
+            "bere",
+            "bevi",
+            "bevono"
+          ],
+          "translationHr": "Za aperitiv Lorenzo uvijek pije nešto osvježavajuće.",
+          "explanationHr": "Treće lice jednine glagola bere glasi 'beve'.",
+          "whyExplanationHr": "Osnova 'bev-' uz 3. lice jednine dobiva nastavak -e."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "dire",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ sempre che questo bar è il migliore del quartiere.",
+          "conjugatedAnswer": "dico",
+          "distractors": [
+            "diro",
+            "dici",
+            "dice"
+          ],
+          "translationHr": "Ja uvijek kažem da je ovaj kafić najbolji u kvartu.",
+          "explanationHr": "Prvo lice jednine glagola dire je 'dico'.",
+          "whyExplanationHr": "Glagol dire koristi osnovu dic- i u 1. licu jednine završava na -o."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "piacere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "A noi ___ molto le serate tranquille con gli amici.",
+          "conjugatedAnswer": "piacciono",
+          "distractors": [
+            "piace",
+            "piacciamo",
+            "piaciono"
+          ],
+          "translationHr": "Nama se jako sviđaju mirne večeri s prijateljima.",
+          "explanationHr": "Subjekt 'le serate tranquille' je u množini pa glagol glasi 'piacciono'.",
+          "whyExplanationHr": "Bez obzira na to tko voli (a noi), oblik glagola piacere određuje množina 'le serate'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Jako mi se sviđa fotografija, a tebi?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mi piace molto la fotografia, e a te?",
+          "acceptableVariants": [
+            "A me piace molto la fotografia, e a te?"
+          ],
+          "keyGrammarPointHr": "Povratno pitanje uz piacere glasi 'e a te?'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Nikad ne pijem kavu navečer, ali rado izlazim na aperitiv.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Non bevo mai il caffè la sera, ma esco volentieri per l'aperitivo.",
+          "acceptableVariants": [
+            "La sera non bevo mai caffè, ma esco volentieri per l'aperitivo."
+          ],
+          "keyGrammarPointHr": "Dvostruka negacija 'non bevo mai' i prilog 'volentieri'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Kažu da ovdje rade odličan sok.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Dicono che qui fanno un ottimo succo.",
+          "acceptableVariants": [
+            "Tutti dicono che qui fanno un succo buonissimo."
+          ],
+          "keyGrammarPointHr": "Bezlično 'dicono' (kažu) i 'fanno'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Predstavi ukratko svoje hobije: što voliš raditi, koliko često to radiš i što nikad ne radiš.",
+          "targetItalian": "Mi piace molto ascoltare la musica e scattare foto. Esco spesso con gli amici, ma non guardo mai la televisione.",
+          "acceptableVariants": [
+            "Nel tempo libero mi piacciono i concerti e il cinema. Leggo sempre la sera, ma non gioco mai a calcio."
+          ],
+          "whyExplanationHr": "Spoji 'mi piace / mi piacciono', priloge učestalosti i barem jedan nepravilni glagol.",
+          "sampleAnswerHr": "Jako volim slušati glazbu i fotografirati. Često izlazim s prijateljima, ali nikad ne gledam televiziju."
+        },
+        {
+          "cueHr": "Reagiraj oduševljeno na prijateljev plan za subotu i reci da rado dolaziš.",
+          "targetItalian": "Che bello! Vengo molto volentieri sabato sera.",
+          "acceptableVariants": [
+            "Fantastico! Sabato sera esco molto volentieri con voi."
+          ],
+          "whyExplanationHr": "Započni kratkim uzvikom i dodaj 'volentieri'.",
+          "sampleAnswerHr": "Kako lijepo! Vrlo rado dolazim u subotu navečer."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratki dijalog ili poruku prijatelju u kojoj opisuješ kako provodiš slobodno vrijeme u Rimu: spomeni što ti se sviđa, što često ili nikad ne radiš i što obično piješ kad izađeš.",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "mi piace / mi piacciono",
+          "prilog učestalosti (spesso, sempre, qualche volta ili non ... mai)",
+          "barem dva nepravilna glagola (uscire, bere, dire)"
+        ],
+        "modelResponseItalian": "Ciao Marco! Nel tempo libero mi piace molto passeggiare a Trastevere e mi piacciono i concerti dal vivo. Esco spesso il venerdì sera con gli amici e bevo sempre un succo d'arancia o un bicchiere di vino. Non guardo mai la televisione la sera, preferisco leggere un buon libro.",
+        "modelResponseHr": "Bok Marco! U slobodno vrijeme jako volim šetati Trastevereom i sviđaju mi se koncerti uživo. Često izlazim petkom navečer s prijateljima i uvijek pijem sok od naranče ili čašu vina. Navečer nikad ne gledam televiziju, radije čitam dobru knjigu."
+      }
+    }
+  ]
+}

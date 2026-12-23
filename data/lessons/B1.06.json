@@ -1,0 +1,2055 @@
+{
+  "moduleId": "B1.06",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.06.L1",
+        "moduleId": "B1.06",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Uvod u 'congiuntivo presente' — pravilni oblici i okidači mišljenja",
+        "objectiveHr": "Naučiti tvorbu pravilnih oblika konjunktiva prezenta ('congiuntivo presente') za glagole na -are, -ere i -ire te razumjeti kada ga pokreću izrazi osobnog mišljenja poput 'penso che', 'credo che' i 'mi sembra che'.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "congiuntivo_presente",
+          "opinion_triggers",
+          "che_clauses"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "'Congiuntivo presente': kad govorimo o mišljenju, a ne o činjenici",
+        "conciseRuleHr": "U talijanskom se nakon glagola koji izražavaju osobno mišljenje, pretpostavku ili dojam ('penso che', 'credo che', 'mi sembra che', 'immagino che') u zavisnoj rečenici upotrebljava konjunktiv prezenta ('congiuntivo presente'). Pravilni glagoli na '-are' u jednini dobivaju nastavak '-i' (parli, lavori), dok glagoli na '-ere' i '-ire' dobivaju nastavak '-a' (prenda, parta, finisca). U množini su svi nastavci jednaki za sve tri skupine: '-iamo', '-iate', '-ino' (za '-are') ili '-ano' (za '-ere' i '-ire').",
+        "quickHookHr": "U čemu je fora? Hrvatski nakon „mislim da“ koristi običan prezent („mislim da radi“), dok talijanski prebacuje glagol u konjunktiv („penso che lavori“). Trik za pamćenje: u jednini se nastavci „okrenu“ — glagoli na '-are' dobiju '-i', a '-ere' i '-ire' dobiju '-a'!",
+        "patternFormula": "penso / credo / mi sembra + che + subjekt + congiuntivo presente (-i za -are / -a za -ere, -ire)",
+        "patternTable": [
+          {
+            "cue": "parlare (-are)",
+            "form": "io/tu/lui parli · noi parliamo · voi parliate · loro parlino",
+            "example": "Penso che Marco parli benissimo."
+          },
+          {
+            "cue": "prendere (-ere)",
+            "form": "io/tu/lui prenda · noi prendiamo · voi prendiate · loro prendano",
+            "example": "Credo che Giulia prenda il tram."
+          },
+          {
+            "cue": "partire (-ire)",
+            "form": "io/tu/lui parta · noi partiamo · voi partiate · loro partano",
+            "example": "Mi sembra che il treno parta presto."
+          },
+          {
+            "cue": "finire (-isc-)",
+            "form": "io/tu/lui finisca · noi finiamo · voi finiate · loro finiscano",
+            "example": "Immagino che lei finisca alle sei."
+          },
+          {
+            "cue": "isti subjekt (iznimka)",
+            "form": "di + infinitiv (bez 'che')",
+            "example": "Penso di lavorare da casa domani."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Mišljenje i zavisna rečenica",
+            "croatianLogicHr": "Hrvatski upotrebljava isti glagolski oblik za činjenicu i mišljenje: „Znam da radi.“ i „Mislim da radi.“",
+            "italianLogicHr": "Talijanski strogo odvaja sigurnost od mišljenja: „So che lavora.“ (indikativ), ali „Penso che lavori.“ (konjunktiv).",
+            "takeawayHr": "Čim rečenica počinje s 'penso che', 'credo che' ili 'mi sembra che', glagol nakon 'che' ide u konjunktiv."
+          },
+          {
+            "aspectHr": "Jednaka prva tri lica u jednini",
+            "croatianLogicHr": "Hrvatski jasno razlikuje 1., 2. i 3. lice jednine nastavcima.",
+            "italianLogicHr": "U konjunktivu prezenta 'io', 'tu' i 'lui/lei' imaju identičan oblik ('che io parli, che tu parli, che lui parli'), pa se zamjenica češće izgovara radi jasnoće.",
+            "takeawayHr": "Kada nije jasno o komu je riječ, slobodno dodajte 'io', 'tu' ili 'lui/lei' iza 'che'."
+          },
+          {
+            "aspectHr": "Isti subjekt u obje rečenice",
+            "croatianLogicHr": "„Mislim da ću stići na vrijeme.“ — koristimo veznik „da“ i za isti subjekt.",
+            "italianLogicHr": "Ako je subjekt isti, talijanski izbjegava 'che' i koristi 'di' + infinitiv: „Penso di arrivare in tempo.“",
+            "takeawayHr": "Kad vi mislite o sebi („mislim da ću ja…“), recite „penso di“ + infinitiv umjesto „penso che io…“."
+          }
+        ],
+        "commonTrapsHr": [
+          "Korištenje indikativa nakon okidača mišljenja: „Penso che lavora troppo.“ umjesto „Penso che lavori troppo.“",
+          "Pogrešna zamjena nastavaka '-i' i '-a': „Credo che prendi l'autobus.“ (za 3. lice) umjesto „Credo che prenda l'autobus.“",
+          "Upotreba 'che' kad je subjekt isti: „Penso che arrivo presto.“ umjesto „Penso di arrivare presto.“"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Penso che Luca lavora in centro.",
+            "right": "Penso che Luca lavori in centro.",
+            "explanationHr": "Izraz 'penso che' traži konjunktiv prezenta, a za glagole na '-are' 3. lice jednine završava na '-i'."
+          },
+          {
+            "wrong": "Credo che Giulia capisce tutto.",
+            "right": "Credo che Giulia capisca tutto.",
+            "explanationHr": "Glagoli na '-ire' s umetkom '-isc-' u konjunktivu jednine završavaju na '-isca'."
+          },
+          {
+            "wrong": "Penso che finisco alle sette.",
+            "right": "Penso di finire alle sette.",
+            "explanationHr": "Kad je subjekt u obje rečenice isti ('io'), koristi se 'di' + infinitiv umjesto 'che' + konjunktiv."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Penso che questo quartiere offra molte opportunità.",
+            "translationHr": "Mislim da ova četvrt nudi mnogo prilika.",
+            "highlight": "offra"
+          },
+          {
+            "italian": "Credo che i colleghi arrivino tra dieci minuti.",
+            "translationHr": "Vjerujem da kolege stižu za deset minuta.",
+            "highlight": "arrivino"
+          },
+          {
+            "italian": "Mi sembra che tu parli italiano con molta sicurezza.",
+            "translationHr": "Čini mi se da govoriš talijanski s puno samopouzdanja.",
+            "highlight": "parli"
+          },
+          {
+            "italian": "Immagino che voi preferiate un tavolo all'aperto.",
+            "translationHr": "Pretpostavljam da biste radije stol na otvorenom.",
+            "highlight": "preferiate"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "pensare",
+          "italian": "pensare che / di",
+          "meaningHr": "misliti da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Najčešći okidač za konjunktiv kad su subjekti različiti; za isti subjekt ide 'pensare di' + infinitiv.",
+          "exampleItalian": "Penso che Matteo lavori da remoto oggi.",
+          "exampleHr": "Mislim da Matteo danas radi na daljinu."
+        },
+        {
+          "lemma": "credere",
+          "italian": "credere che / di",
+          "meaningHr": "vjerovati da, smatrati da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Izražava osobno uvjerenje ili pretpostavku i uvijek traži konjunktiv u zavisnoj rečenici.",
+          "exampleItalian": "Credo che questo locale chiuda a mezzanotte.",
+          "exampleHr": "Vjerujem da se ovaj lokal zatvara u ponoć."
+        },
+        {
+          "lemma": "sembrare",
+          "italian": "sembrare che",
+          "meaningHr": "činiti se da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Najčešće se koristi u bezličnom obliku 'mi sembra che' ili 'sembra che'.",
+          "exampleItalian": "Mi sembra che il servizio qui funzioni benissimo.",
+          "exampleHr": "Čini mi se da usluga ovdje funkcionira odlično."
+        },
+        {
+          "lemma": "immaginare",
+          "italian": "immaginare che",
+          "meaningHr": "pretpostavljati da, zamišljati da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U razgovoru služi za uljudno nagađanje o tuđim planovima ili osjećajima.",
+          "exampleItalian": "Immagino che tu preferisca uno spritz leggero.",
+          "exampleHr": "Pretpostavljam da više voliš lagani spritz."
+        },
+        {
+          "lemma": "ritenere",
+          "italian": "ritenere che",
+          "meaningHr": "smatrati da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nešto formalniji sinonim za 'pensare che', čest u poslovnim i stručnim raspravama.",
+          "exampleItalian": "Ritengo che questa proposta meriti attenzione.",
+          "exampleHr": "Smatram da ovaj prijedlog zaslužuje pažnju."
+        },
+        {
+          "lemma": "supporre",
+          "italian": "supporre che",
+          "meaningHr": "pretpostavljati da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pokreće konjunktiv jer izražava pretpostavku, a ne provjerenu činjenicu.",
+          "exampleItalian": "Suppongo che la riunione finisca verso le cinque.",
+          "exampleHr": "Pretpostavljam da sastanak završava oko pet."
+        },
+        {
+          "lemma": "aperitivo",
+          "italian": "l'aperitivo",
+          "meaningHr": "aperitiv, večernje druženje uz piće i zalogaje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Milanu je aperitiv društveni ritual nakon posla, posebno u četvrtima poput Brere i Naviglija.",
+          "exampleItalian": "Dopo l'ufficio facciamo un aperitivo a Brera.",
+          "exampleHr": "Poslije ureda idemo na aperitiv u Breru."
+        },
+        {
+          "lemma": "quartiere",
+          "italian": "il quartiere",
+          "meaningHr": "četvrt, kvart",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Brera je poznata po umjetničkim galerijama, uskim ulicama i opuštenim barovima.",
+          "exampleItalian": "Brera è il quartiere più elegante del centro.",
+          "exampleHr": "Brera je najelegantnija četvrt u središtu grada."
+        },
+        {
+          "lemma": "collega",
+          "italian": "il / la collega",
+          "meaningHr": "kolega / kolegica",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "U jednini je oblik isti za oba roda, a u množini glasi 'i colleghi' ili 'le colleghe'.",
+          "exampleItalian": "La mia collega porta sempre buone notizie.",
+          "exampleHr": "Moja kolegica uvijek donosi dobre vijesti."
+        },
+        {
+          "lemma": "stipendio",
+          "italian": "lo stipendio",
+          "meaningHr": "plaća",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za honorar se češće kaže 'compenso', dok je 'stipendio' redovita mjesečna plaća.",
+          "exampleItalian": "Spero che aumentino lo stipendio a fine anno.",
+          "exampleHr": "Nadam se da će povisiti plaću krajem godine."
+        },
+        {
+          "lemma": "affitto",
+          "italian": "l'affitto",
+          "meaningHr": "najamnina, najam",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Česta tema razgovora u Milanu zbog visokih cijena stanovanja.",
+          "exampleItalian": "Credo che l'affitto a Brera costi troppo.",
+          "exampleHr": "Vjerujem da najam u Breri košta previše."
+        },
+        {
+          "lemma": "qualità della vita",
+          "italian": "la qualità della vita",
+          "meaningHr": "kvaliteta života",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Ustaljena fraza u raspravama o životu u velikim gradovima.",
+          "exampleItalian": "Penso che qui la qualità della vita resti alta.",
+          "exampleHr": "Mislim da ovdje kvaliteta života ostaje visoka."
+        },
+        {
+          "lemma": "ambiente",
+          "italian": "l'ambiente",
+          "meaningHr": "okruženje, ugođaj, radna atmosfera",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ovisno o kontekstu znači i okoliš, ali u uredu označava radnu atmosferu.",
+          "exampleItalian": "Mi sembra che in azienda ci sia un buon ambiente.",
+          "exampleHr": "Čini mi se da u tvrtki vlada dobra atmosfera."
+        },
+        {
+          "lemma": "occasione",
+          "italian": "l'occasione",
+          "meaningHr": "prilika, šansa",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često uz glagol 'cogliere' (iskoristiti priliku) ili 'perdere' (propustiti priliku).",
+          "exampleItalian": "Credo che Milano offra ottime occasioni di lavoro.",
+          "exampleHr": "Vjerujem da Milano nudi odlične poslovne prilike."
+        },
+        {
+          "lemma": "equilibrio",
+          "italian": "l'equilibrio",
+          "meaningHr": "ravnoteža",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu 'equilibrio tra lavoro e vita privata'.",
+          "exampleItalian": "Ritengo che trovare un equilibrio conti molto.",
+          "exampleHr": "Smatram da je pronalaženje ravnoteže jako važno."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Predvečerje u četvrti Brera u Milanu. Ana i njezin kolega Lorenzo sjede na terasi bara na aperitivu nakon napornog radnog tjedna.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Lorenzo",
+            "italian": "Finalmente venerdì! Che ne pensi di questo posto, Ana?",
+            "translationHr": "Napokon petak! Što misliš o ovom mjestu, Ana?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Mi piace molto. Penso che Brera offra un'atmosfera speciale rispetto ad altri quartieri.",
+            "translationHr": "Jako mi se sviđa. Mislim da Brera nudi poseban ugođaj u usporedbi s drugim četvrtima.",
+            "noteHr": "„Penso che ... offra“ – 'offrire' (-ire) u konjunktivu prezenta završava na '-a'."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "È vero, però credo che gli affitti qui costino davvero troppo.",
+            "translationHr": "Istina je, ali vjerujem da najamnine ovdje zaista previše koštaju.",
+            "noteHr": "„Credo che ... costino“ – množina glagola na '-are' dobiva nastavak '-ino'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Hai ragione. E sul lavoro come ti trovi adesso? Mi sembra che tu lavori più sereno.",
+            "translationHr": "U pravu si. A kako ti je sada na poslu? Čini mi se da radiš mirnije.",
+            "noteHr": "„Mi sembra che tu lavori“ – zamjenica 'tu' dodana je radi jasnoće jer su oblici jednine isti."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Sì, molto meglio. Penso di cambiare progetto tra un mese, ma aspetto la conferma.",
+            "translationHr": "Da, puno bolje. Mislim promijeniti projekt za mjesec dana, ali čekam potvrdu.",
+            "noteHr": "„Penso di cambiare“ – isti subjekt ('io'), pa umjesto 'che' + konjunktiv dolazi 'di' + infinitiv."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Immagino che tu preferisca un ruolo più creativo, vero?",
+            "translationHr": "Pretpostavljam da ti više odgovara kreativnija uloga, zar ne?",
+            "noteHr": "„Preferisca“ – glagol 'preferire' uzima umetak '-isc-' i u konjunktivu."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Esatto! E poi credo che il nuovo responsabile capisca meglio le nostre esigenze.",
+            "translationHr": "Točno! A osim toga vjerujem da novi voditelj bolje razumije naše potrebe.",
+            "noteHr": "'Capisca' također ima umetak '-isc-'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Speriamo bene. Anche io ritengo che la qualità della vita conti più dello stipendio.",
+            "translationHr": "Nadajmo se najboljem. I ja smatram da se kvaliteta života računa više od plaće.",
+            "noteHr": "„Ritengo che ... conti“ – 'ritenere' je nešto formalniji okidač mišljenja."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Assolutamente. E intanto brindo a un weekend senza email!",
+            "translationHr": "Apsolutno. A u međuvremenu nazdravljam vikendu bez e-pošte!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Penso che Lorenzo ___ troppo durante la settimana.",
+          "answer": "lavori",
+          "distractors": [
+            "lavora",
+            "lavoriamo",
+            "lavorino"
+          ],
+          "translationHr": "Mislim da Lorenzo previše radi tijekom tjedna.",
+          "grammarTag": "congiuntivo_presente",
+          "explanationHr": "Okidač 'penso che' traži konjunktiv, a glagol 'lavorare' (-are) u 3. licu jednine završava na '-i'.",
+          "whyExplanationHr": "Indikativ 'lavora' koristio bi se samo nakon sigurnosti poput 'so che', dok osobno mišljenje 'penso che' traži konjunktiv."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Mi sembra che questo locale ___ un ottimo aperitivo.",
+          "answer": "offra",
+          "distractors": [
+            "offre",
+            "offri",
+            "offrano"
+          ],
+          "translationHr": "Čini mi se da ovaj lokal nudi odličan aperitiv.",
+          "grammarTag": "congiuntivo_presente",
+          "explanationHr": "Glagol 'offrire' (-ire) u konjunktivu 3. lica jednine ima nastavak '-a'.",
+          "whyExplanationHr": "Kod glagola na '-ire' jednina konjunktiva dobiva '-a', suprotno od '-are' glagola koji dobivaju '-i'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Credo che i miei colleghi ___ ancora la presentazione.",
+          "answer": "finiscano",
+          "distractors": [
+            "finiscono",
+            "finisca",
+            "finiscino"
+          ],
+          "translationHr": "Vjerujem da moji kolege još završavaju prezentaciju.",
+          "grammarTag": "congiuntivo_presente",
+          "explanationHr": "Glagol 'finire' (-isc-) u 3. licu množine konjunktiva glasi 'finiscano'.",
+          "whyExplanationHr": "Nastavak '-ino' rezerviran je za glagole na '-are', dok '-ere' i '-ire' u množini završavaju na '-ano'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Penso ___ partire per il mare venerdì pomeriggio.",
+          "answer": "di",
+          "distractors": [
+            "che",
+            "a",
+            "per"
+          ],
+          "translationHr": "Mislim krenuti na more u petak poslijepodne.",
+          "grammarTag": "che_clauses",
+          "explanationHr": "Kad je subjekt isti u obje rečenice ('io'), koristi se 'di' + infinitiv.",
+          "whyExplanationHr": "Talijanski izbjegava 'penso che io parta' kad govorimo o sebi; prirodna konstrukcija je 'penso di' + infinitiv."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Immagino che voi ___ un tavolo fuori al sole.",
+          "answer": "preferiate",
+          "distractors": [
+            "preferite",
+            "preferisca",
+            "preferiscano"
+          ],
+          "translationHr": "Pretpostavljam da vi više volite stol vani na suncu.",
+          "grammarTag": "congiuntivo_presente",
+          "explanationHr": "U 2. licu množine ('voi') konjunktiv prezenta uvijek završava na '-iate'.",
+          "whyExplanationHr": "Oblici 'noi' (-iamo) i 'voi' (-iate) u konjunktivu nikada ne uzimaju umetak '-isc-'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "parlare",
+          "tense": "congiuntivo presente",
+          "person": "lui",
+          "contextSentenceWithBlank": "Credo che Marco ___ molto bene il tedesco.",
+          "conjugatedAnswer": "parli",
+          "distractors": [
+            "parla",
+            "parlino",
+            "parliamo"
+          ],
+          "translationHr": "Vjerujem da Marco jako dobro govori njemački.",
+          "explanationHr": "Glagol na '-are' u konjunktivu jednine završava na '-i'.",
+          "whyExplanationHr": "Iako u indikativu 3. lice jednine glasi 'parla', u konjunktivu se nakon 'credo che' prebacuje na 'parli'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "prendere",
+          "tense": "congiuntivo presente",
+          "person": "lei",
+          "contextSentenceWithBlank": "Mi sembra che Chiara ___ il tram ogni mattina.",
+          "conjugatedAnswer": "prenda",
+          "distractors": [
+            "prende",
+            "prendi",
+            "prendano"
+          ],
+          "translationHr": "Čini mi se da Chiara svako jutro ide tramvajem.",
+          "explanationHr": "Glagol na '-ere' u konjunktivu jednine ima nastavak '-a'.",
+          "whyExplanationHr": "Oblik 'prendi' pripada indikativu 2. lica, dok konjunktiv za 'prendere' u jednini glasi 'prenda'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "capire",
+          "tense": "congiuntivo presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "Spero che i clienti ___ la nostra decisione.",
+          "conjugatedAnswer": "capiscano",
+          "distractors": [
+            "capiscono",
+            "capisca",
+            "capiscino"
+          ],
+          "translationHr": "Nadam se da će klijenti razumjeti našu odluku.",
+          "explanationHr": "Glagol 'capire' (-isc-) u 3. licu množine konjunktiva glasi 'capiscano'.",
+          "whyExplanationHr": "Svi glagoli na '-ire' koji u prezentu uzimaju '-isc-' zadržavaju taj umetak i u jednini te u 3. licu množine konjunktiva."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "arrivare",
+          "tense": "congiuntivo presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "Penso che gli amici ___ alle sette in punto.",
+          "conjugatedAnswer": "arrivino",
+          "distractors": [
+            "arrivano",
+            "arrivi",
+            "arriviamo"
+          ],
+          "translationHr": "Mislim da prijatelji stižu točno u sedam.",
+          "explanationHr": "Glagoli na '-are' u 3. licu množine konjunktiva završavaju na '-ino'.",
+          "whyExplanationHr": "Pazite na suprotnost: 'arrivano' je običan indikativ, a 'arrivino' je konjunktiv nakon 'penso che'."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "tornare",
+          "tense": "congiuntivo presente",
+          "person": "tu",
+          "contextSentenceWithBlank": "Immagino che tu ___ tardi dall'ufficio stasera.",
+          "conjugatedAnswer": "torni",
+          "distractors": [
+            "torna",
+            "tornate",
+            "tornino"
+          ],
+          "translationHr": "Pretpostavljam da se večeras kasno vraćaš iz ureda.",
+          "explanationHr": "Drugo lice jednine glagola 'tornare' u konjunktivu glasi 'torni'.",
+          "whyExplanationHr": "Iako 'torni' izgleda jednako kao indikativ 2. lica, iza 'immagino che' funkcionira kao konjunktiv."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Mislim da Giulia danas radi iz ureda.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Penso che Giulia oggi lavori in ufficio.",
+          "acceptableVariants": [
+            "Penso che oggi Giulia lavori in ufficio.",
+            "Credo che Giulia lavori in ufficio oggi."
+          ],
+          "keyGrammarPointHr": "'Penso che' pokreće konjunktiv 'lavori' (-are → -i)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Čini mi se da ovaj kvart nudi mnogo toga.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi sembra che questo quartiere offra molto.",
+          "acceptableVariants": [
+            "Mi sembra che questo quartiere offra tante cose."
+          ],
+          "keyGrammarPointHr": "Glagol 'offrire' (-ire) u konjunktivu jednine završava na '-a'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Vjerujem da će kolege stići na vrijeme.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Credo che i colleghi arrivino in tempo.",
+          "acceptableVariants": [
+            "Credo che i colleghi arrivino puntuali."
+          ],
+          "keyGrammarPointHr": "Množina glagola na '-are' u konjunktivu dobiva '-ino'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Mislim da ću večeras ostati kod kuće.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Penso di restare a casa stasera.",
+          "acceptableVariants": [
+            "Credo di rimanere a casa stasera.",
+            "Stasera penso di restare a casa."
+          ],
+          "keyGrammarPointHr": "Isti subjekt u obje rečenice traži 'di' + infinitiv umjesto 'che'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju što misliš o novom kafiću u četvrti.",
+          "targetItalian": "Penso che questo bar offra un'ottima atmosfera.",
+          "acceptableVariants": [
+            "Secondo me questo bar è molto accogliente.",
+            "Mi sembra che questo locale funzioni bene."
+          ],
+          "whyExplanationHr": "Kratka rečenica s 'penso che' ili 'mi sembra che' odmah zvuči zrelo i prirodno.",
+          "sampleAnswerHr": "Mislim da ovaj bar nudi odličnu atmosferu."
+        },
+        {
+          "cueHr": "Reci kolegi da misliš da ćeš sutra završiti izvještaj ranije.",
+          "targetItalian": "Penso di finire il rapporto prima domani.",
+          "acceptableVariants": [
+            "Credo di finire la relazione prima domani."
+          ],
+          "whyExplanationHr": "Kad govorite o sebi, izbjegnite 'che' i upotrijebite 'penso di' + infinitiv.",
+          "sampleAnswerHr": "Mislim da ću završiti izvještaj prije sutra."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.06.L2",
+        "moduleId": "B1.06",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Nepravilni konjunktivi i vokabular stavova (essere, avere, fare, andare)",
+        "objectiveHr": "Savladati najvažnije nepravilne oblike konjunktiva prezenta ('sia, abbia, faccia, vada, possa, debba, voglia, sappia') te proširiti rječnik za izražavanje stava, slaganja i uljudnog neslaganja.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "irregular_congiuntivo",
+          "opinion_vocabulary",
+          "agreement_disagreement"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Nepravilni oblici koji se čuju u svakoj raspravi",
+        "conciseRuleHr": "Najkorisniji talijanski glagoli u konjunktivu prezenta imaju posebne osnove koje se ponavljaju u svim licima jednine i u 3. licu množine: 'essere' → 'sia / siano', 'avere' → 'abbia / abbiano', 'fare' → 'faccia / facciano', 'andare' → 'vada / vadano', 'potere' → 'possa / possano', 'dovere' → 'debba / debbano', 'volere' → 'voglia / vogliano', 'sapere' → 'sappia / sappiano'. U 'noi' i 'voi' oblici su uglavnom pravilni ili vrlo bliski prezentu ('siamo, siate', 'abbiamo, abbiate', 'facciamo, facciate').",
+        "quickHookHr": "U čemu je fora? Dobra je vijest da nepravilni konjunktivi imaju istu osnovu za 'io', 'tu', 'lui/lei' i 'loro': ako znate da je 'essere' → 'sia', odmah znate i 'siano'; ako je 'fare' → 'faccia', onda je množina 'facciano'!",
+        "patternFormula": "essere → sia · avere → abbia · fare → faccia · andare → vada · potere → possa · dovere → debba",
+        "patternTable": [
+          {
+            "cue": "essere / avere",
+            "form": "sia, siamo, siate, siano · abbia, abbiamo, abbiate, abbiano",
+            "example": "Penso che Milano sia una città dinamica."
+          },
+          {
+            "cue": "fare / andare",
+            "form": "faccia, facciamo, facciate, facciano · vada, andiamo, andiate, vadano",
+            "example": "Credo che lui faccia bene a cambiare lavoro."
+          },
+          {
+            "cue": "potere / dovere",
+            "form": "possa, possiamo, possiate, possano · debba, dobbiamo, dobbiate, debbano",
+            "example": "Mi sembra che tu debba riposare di più."
+          },
+          {
+            "cue": "volere / sapere",
+            "form": "voglia, vogliamo, vogliate, vogliano · sappia, sappiamo, sappiate, sappiano",
+            "example": "Non credo che lei sappia tutta la verità."
+          },
+          {
+            "cue": "stare / dare",
+            "form": "stia, stiamo, stiate, stiano · dia, diamo, diate, diano",
+            "example": "Spero che tutto vada bene e che tu stia meglio."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Učestalost nepravilnih oblika",
+            "croatianLogicHr": "U hrvatskom su glagoli „biti“, „imati“, „moći“ i „morati“ u zavisnoj rečenici u običnom prezentu.",
+            "italianLogicHr": "U talijanskom se upravo ti glagoli najčešće pojavljuju iza 'penso che' ili 'mi sembra che', pa je 'sia', 'abbia', 'possa' i 'debba' nužno prepoznati i aktivno koristiti.",
+            "takeawayHr": "Prvo automatizirajte 'sia', 'abbia', 'faccia' i 'vada' — oni pokrivaju pola svakodnevnih rečenica sa stavom."
+          },
+          {
+            "aspectHr": "Sumnja i nijekanje mišljenja",
+            "croatianLogicHr": "„Ne mislim da je to točno.“ — opet običan prezent.",
+            "italianLogicHr": "Niječni oblici 'non penso che', 'non credo che' i 'dubito che' još snažnije traže konjunktiv: „Non penso che sia vero.“",
+            "takeawayHr": "Iza 'non penso che' i 'non credo che' gotovo uvijek slijedi 'sia' ili drugi oblik konjunktiva."
+          }
+        ],
+        "commonTrapsHr": [
+          "Korištenje indikativa 'è' umjesto 'sia': „Penso che è giusto.“ umjesto „Penso che sia giusto.“",
+          "Zaboravljanje nepravilnih osnova: „Credo che fa bene.“ umjesto „Credo che faccia bene.“",
+          "Pogrešna množina za 'andare': „Penso che andino.“ umjesto „Penso che vadano.“"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Non credo che è una buona idea.",
+            "right": "Non credo che sia una buona idea.",
+            "explanationHr": "Glagol 'essere' u konjunktivu prezenta za jedninu glasi 'sia', nikad 'è'."
+          },
+          {
+            "wrong": "Mi sembra che lui ha ragione.",
+            "right": "Mi sembra che lui abbia ragione.",
+            "explanationHr": "Glagol 'avere' u konjunktivu jednine glasi 'abbia'."
+          },
+          {
+            "wrong": "Penso che tutti vanno via presto.",
+            "right": "Penso che tutti vadano via presto.",
+            "explanationHr": "Glagol 'andare' u 3. licu množine konjunktiva glasi 'vadano'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Penso che sia fondamentale trovare un buon equilibrio.",
+            "translationHr": "Mislim da je ključno pronaći dobru ravnotežu.",
+            "highlight": "sia"
+          },
+          {
+            "italian": "Non credo che abbiano già deciso la data.",
+            "translationHr": "Ne vjerujem da su već odlučili datum.",
+            "highlight": "abbiano"
+          },
+          {
+            "italian": "Mi sembra che Marco faccia troppi straordinari.",
+            "translationHr": "Čini mi se da Marco radi previše prekovremenih.",
+            "highlight": "faccia"
+          },
+          {
+            "italian": "Ritengo che dobbiamo parlarne con calma domani.",
+            "translationHr": "Smatram da o tome moramo mirno razgovarati sutra.",
+            "highlight": "dobbiamo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "essere (sia)",
+          "italian": "che sia / che siano",
+          "meaningHr": "da je / da su (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Najčešće korišten nepravilan konjunktiv u talijanskom jeziku.",
+          "exampleItalian": "Penso che sia una scelta molto intelligente.",
+          "exampleHr": "Mislim da je to jako pametan izbor."
+        },
+        {
+          "lemma": "avere (abbia)",
+          "italian": "che abbia / che abbiano",
+          "meaningHr": "da ima / da imaju (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se i kao pomoćni glagol za prošli konjunktiv.",
+          "exampleItalian": "Credo che lei abbia molta esperienza nel settore.",
+          "exampleHr": "Vjerujem da ona ima puno iskustva u tom sektoru."
+        },
+        {
+          "lemma": "fare (faccia)",
+          "italian": "che faccia / che facciano",
+          "meaningHr": "da radi / da čini (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nezamjenjiv u izrazima poput 'fare bene' ili 'fare differenza'.",
+          "exampleItalian": "Mi sembra che questo corso faccia la differenza.",
+          "exampleHr": "Čini mi se da ovaj tečaj čini razliku."
+        },
+        {
+          "lemma": "andare (vada)",
+          "italian": "che vada / che vadano",
+          "meaningHr": "da ide / da idu (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U izrazu 'andare bene' služi za procjenu kako se stvari razvijaju.",
+          "exampleItalian": "Spero che tutto vada per il meglio.",
+          "exampleHr": "Nadam se da će sve proći najbolje moguće."
+        },
+        {
+          "lemma": "potere (possa)",
+          "italian": "che possa / che possano",
+          "meaningHr": "da može / da mogu (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Čest u uljudnim prijedlozima i procjenama mogućnosti.",
+          "exampleItalian": "Non credo che lui possa venire all'aperitivo.",
+          "exampleHr": "Ne vjerujem da on može doći na aperitiv."
+        },
+        {
+          "lemma": "dovere (debba)",
+          "italian": "che debba / che debbano",
+          "meaningHr": "da mora / da moraju (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Postoji i rjeđi oblik 'deva', ali 'debba' je standardan i najčešći.",
+          "exampleItalian": "Penso che tu debba chiedere un aumento.",
+          "exampleHr": "Mislim da trebaš tražiti povišicu."
+        },
+        {
+          "lemma": "volere (voglia)",
+          "italian": "che voglia / che vogliano",
+          "meaningHr": "da želi / da žele (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Izražava pretpostavku o tuđim željama i namjerama.",
+          "exampleItalian": "Immagino che vogliano trasferirsi vicino al parco.",
+          "exampleHr": "Pretpostavljam da se žele preseliti blizu parka."
+        },
+        {
+          "lemma": "sapere (sappia)",
+          "italian": "che sappia / che sappiano",
+          "meaningHr": "da zna / da znaju (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Izraz 'che io sappia' znači „koliko ja znam“.",
+          "exampleItalian": "Non penso che Marco sappia del cambiamento.",
+          "exampleHr": "Ne mislim da Marco zna za promjenu."
+        },
+        {
+          "lemma": "punto di vista",
+          "italian": "il punto di vista",
+          "meaningHr": "gledište, stajalište",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u frazi 'dal mio punto di vista' (s mog gledišta).",
+          "exampleItalian": "Dal mio punto di vista la città è troppo frenetica.",
+          "exampleHr": "S mog gledišta grad je previše užurban."
+        },
+        {
+          "lemma": "parere",
+          "italian": "il parere",
+          "meaningHr": "mišljenje, stav",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Sinonim za 'opinione'; 'a mio parere' znači „po mom mišljenju“.",
+          "exampleItalian": "A mio parere questo quartiere resta il più vivo.",
+          "exampleHr": "Po mom mišljenju ova četvrt ostaje najživlja."
+        },
+        {
+          "lemma": "dubitare",
+          "italian": "dubitare che",
+          "meaningHr": "sumnjati da",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Snažan okidač za konjunktiv jer izravno izražava sumnju.",
+          "exampleItalian": "Dubito che il traffico diminuisca quest'anno.",
+          "exampleHr": "Sumnjam da će se promet ove godine smanjiti."
+        },
+        {
+          "lemma": "condividere",
+          "italian": "condividere (un'opinione)",
+          "meaningHr": "dijeliti (mišljenje), slagati se s",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Znači i podijeliti nešto na društvenim mrežama ili dijeliti stan.",
+          "exampleItalian": "Condivido in pieno il tuo punto di vista.",
+          "exampleHr": "U potpunosti dijelim tvoje mišljenje."
+        },
+        {
+          "lemma": "dipendere",
+          "italian": "dipendere da",
+          "meaningHr": "ovisiti o",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U razgovoru je vrlo čest kratki odgovor 'Dipende!' (Ovisi!).",
+          "exampleItalian": "Penso che tutto dipenda dalle tue priorità.",
+          "exampleHr": "Mislim da sve ovisi o tvojim prioritetima."
+        },
+        {
+          "lemma": "straordinari",
+          "italian": "gli straordinari",
+          "meaningHr": "prekovremeni sati",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "U poslovnom kontekstu govori se 'fare gli straordinari'.",
+          "exampleItalian": "Non credo che sia giusto fare sempre straordinari.",
+          "exampleHr": "Ne vjerujem da je pošteno stalno raditi prekovremeno."
+        },
+        {
+          "lemma": "vantaggio",
+          "italian": "il vantaggio",
+          "meaningHr": "prednost",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Suprotnost je 'lo svantaggio' (nedostatak, mana).",
+          "exampleItalian": "Ogni città grande ha vantaggi e svantaggi.",
+          "exampleHr": "Svaki veliki grad ima prednosti i nedostatke."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i njezina prijateljica Elena, arhitektica iz Milana, piju aperitiv u Breri i raspravljaju o prednostima i manama života u užurbanom poslovnom središtu.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Allora, dopo sei mesi qui, pensi che Milano sia davvero la città giusta per te?",
+            "translationHr": "Dakle, nakon šest mjeseci ovdje, misliš li da je Milano zaista pravi grad za tebe?",
+            "noteHr": "„Pensi che ... sia“ – 'essere' u konjunktivu jednine."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Dal mio punto di vista sì, ma non credo che abbia solo vantaggi.",
+            "translationHr": "S mog gledišta da, ali ne vjerujem da ima samo prednosti.",
+            "noteHr": "„Non credo che abbia“ – 'avere' u konjunktivu jednine."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Su questo siamo d'accordo. Mi sembra che la gente qui faccia troppe ore in ufficio.",
+            "translationHr": "Tu se slažemo. Čini mi se da ljudi ovdje provode previše sati u uredu.",
+            "noteHr": "„Faccia“ – 'fare' u konjunktivu, slaže se s 'la gente' (jednina)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Vero, però penso che anche la mentalità stia cambiando lentamente.",
+            "translationHr": "Istina, ali mislim da se i mentalitet polako mijenja.",
+            "noteHr": "„Stia cambiando“ – 'stare' u konjunktivu + gerund."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Lo spero! Anche se dubito che tutte le aziende possano offrire il lavoro ibrido.",
+            "translationHr": "Nadam se! Iako sumnjam da sve tvrtke mogu ponuditi hibridni rad.",
+            "noteHr": "„Dubito che ... possano“ – 'dubitare' pokreće konjunktiv množine."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Dipende dal settore. Ma non pensi che i giovani vogliano più tempo libero?",
+            "translationHr": "Ovisi o sektoru. Ali zar ne misliš da mladi žele više slobodnog vremena?",
+            "noteHr": "„Vogliano“ – 'volere' u 3. licu množine konjunktiva."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Certo, condivido il tuo parere. E credo che i capi debbano ascoltarci di più.",
+            "translationHr": "Naravno, dijelim tvoje mišljenje. I vjerujem da nas šefovi moraju više slušati.",
+            "noteHr": "„Debbano“ – 'dovere' u 3. licu množine konjunktiva."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Comunque, finché ci vediamo per un aperitivo così, penso che tutto vada bene!",
+            "translationHr": "U svakom slučaju, dok se nalazimo na ovakvom aperitivu, mislim da sve ide dobro!",
+            "noteHr": "„Vada“ – 'andare' u konjunktivu jednine."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Non penso che questa proposta ___ davvero conveniente.",
+          "answer": "sia",
+          "distractors": [
+            "è",
+            "siano",
+            "sarà"
+          ],
+          "translationHr": "Ne mislim da je ovaj prijedlog zaista isplativ.",
+          "grammarTag": "irregular_congiuntivo",
+          "explanationHr": "Iza 'non penso che' glagol 'essere' u jednini glasi 'sia'.",
+          "whyExplanationHr": "Nijedno niječno mišljenje ne ostavlja 'è' u standardnom talijanskom; 'sia' je obavezan oblik."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Mi sembra che i nuovi colleghi ___ molto entusiasmo.",
+          "answer": "abbiano",
+          "distractors": [
+            "hanno",
+            "abbia",
+            "avranno"
+          ],
+          "translationHr": "Čini mi se da novi kolege imaju puno entuzijazma.",
+          "grammarTag": "irregular_congiuntivo",
+          "explanationHr": "Glagol 'avere' u 3. licu množine konjunktiva glasi 'abbiano'.",
+          "whyExplanationHr": "Subjekt 'i nuovi colleghi' je u množini, pa jednina 'abbia' ne bi bila točna."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Dubito che Lorenzo ___ finire tutto prima delle sette.",
+          "answer": "possa",
+          "distractors": [
+            "può",
+            "possano",
+            "potrà"
+          ],
+          "translationHr": "Sumnjam da Lorenzo može sve završiti prije sedam.",
+          "grammarTag": "irregular_congiuntivo",
+          "explanationHr": "Glagol 'dubitare che' traži konjunktiv, a 'potere' u jednini glasi 'possa'.",
+          "whyExplanationHr": "Sumnja izravno isključuje sigurnost indikativa 'può'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Credo che tu ___ ragione su questo argomento.",
+          "answer": "abbia",
+          "distractors": [
+            "hai",
+            "avete",
+            "abbiano"
+          ],
+          "translationHr": "Vjerujem da imaš pravo u vezi s ovom temom.",
+          "grammarTag": "irregular_congiuntivo",
+          "explanationHr": "Drugo lice jednine glagola 'avere' u konjunktivu glasi 'abbia'.",
+          "whyExplanationHr": "Prva tri lica jednine konjunktiva uvijek su jednaka, pa je i za 'tu' oblik 'abbia'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Ritengo che noi ___ valutare con attenzione ogni dettaglio.",
+          "answer": "dobbiamo",
+          "distractors": [
+            "debbano",
+            "debba",
+            "dovete"
+          ],
+          "translationHr": "Smatram da moramo pažljivo procijeniti svaki detalj.",
+          "grammarTag": "irregular_congiuntivo",
+          "explanationHr": "Prvo lice množine ('noi') glagola 'dovere' u konjunktivu glasi 'dobbiamo'.",
+          "whyExplanationHr": "Za 'noi' je oblik jednak prezentu indikativa, što olakšava govor u skupini."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "fare",
+          "tense": "congiuntivo presente",
+          "person": "lui",
+          "contextSentenceWithBlank": "Penso che il nostro team ___ un ottimo lavoro.",
+          "conjugatedAnswer": "faccia",
+          "distractors": [
+            "fa",
+            "facciano",
+            "faceva"
+          ],
+          "translationHr": "Mislim da naš tim radi odličan posao.",
+          "explanationHr": "Glagol 'fare' u 3. licu jednine konjunktiva glasi 'faccia'.",
+          "whyExplanationHr": "Imenica 'team' je u jednini, pa se i glagol slaže u jednini."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "andare",
+          "tense": "congiuntivo presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "Non credo che gli amici ___ al cinema stasera.",
+          "conjugatedAnswer": "vadano",
+          "distractors": [
+            "vanno",
+            "vada",
+            "andino"
+          ],
+          "translationHr": "Ne vjerujem da prijatelji večeras idu u kino.",
+          "explanationHr": "Glagol 'andare' u 3. licu množine konjunktiva glasi 'vadano'.",
+          "whyExplanationHr": "Nepravilna osnova 'vad-' prenosi se iz jednine 'vada' u množinu 'vadano'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "sapere",
+          "tense": "congiuntivo presente",
+          "person": "lei",
+          "contextSentenceWithBlank": "Dubito che Giulia ___ già la risposta.",
+          "conjugatedAnswer": "sappia",
+          "distractors": [
+            "sa",
+            "sappiano",
+            "sapeva"
+          ],
+          "translationHr": "Sumnjam da Giulia već zna odgovor.",
+          "explanationHr": "Glagol 'sapere' u konjunktivu jednine glasi 'sappia'.",
+          "whyExplanationHr": "Udvostručeno 'p' karakteristično je za cijeli konjunktiv glagola 'sapere'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "volere",
+          "tense": "congiuntivo presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "Immagino che i clienti ___ una risposta rapida.",
+          "conjugatedAnswer": "vogliano",
+          "distractors": [
+            "vogliono",
+            "voglia",
+            "vorranno"
+          ],
+          "translationHr": "Pretpostavljam da klijenti žele brz odgovor.",
+          "explanationHr": "Glagol 'volere' u 3. licu množine konjunktiva glasi 'vogliano'.",
+          "whyExplanationHr": "Slično kao i kod 'andare', osnova 'vogli-' ostaje u jednini i 3. licu množine."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "stare",
+          "tense": "congiuntivo presente",
+          "person": "tu",
+          "contextSentenceWithBlank": "Mi sembra che tu ___ molto meglio oggi.",
+          "conjugatedAnswer": "stia",
+          "distractors": [
+            "stai",
+            "stiano",
+            "stavi"
+          ],
+          "translationHr": "Čini mi se da si danas puno bolje.",
+          "explanationHr": "Glagol 'stare' u konjunktivu jednine glasi 'stia'.",
+          "whyExplanationHr": "Nakon 'mi sembra che' izraz za stanje 'stare meglio' prelazi u 'stia meglio'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Ne mislim da je to dobra ideja.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non penso che sia una buona idea.",
+          "acceptableVariants": [
+            "Non credo che sia una buona idea.",
+            "Secondo me non è una buona idea."
+          ],
+          "keyGrammarPointHr": "'Non penso che' traži nepravilni konjunktiv 'sia'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Čini mi se da on ima pravo.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mi sembra che lui abbia ragione.",
+          "acceptableVariants": [
+            "Mi sembra che abbia ragione."
+          ],
+          "keyGrammarPointHr": "Glagol 'avere' u konjunktivu glasi 'abbia'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Sumnjam da oni mogu stići prije osam.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Dubito che possano arrivare prima delle otto.",
+          "acceptableVariants": [
+            "Dubito che loro possano arrivare prima delle otto."
+          ],
+          "keyGrammarPointHr": "'Dubitare che' pokreće konjunktiv množine 'possano'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Vjerujem da radiš previše prekovremenih.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Credo che tu faccia troppi straordinari.",
+          "acceptableVariants": [
+            "Penso che tu faccia troppi straordinari."
+          ],
+          "keyGrammarPointHr": "'Fare' u konjunktivu glasi 'faccia', a 'tu' donosi jasnoću."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Izrazi sumnju da će sastanak završiti na vrijeme.",
+          "targetItalian": "Dubito che la riunione finisca in tempo.",
+          "acceptableVariants": [
+            "Non credo che la riunione finisca in tempo."
+          ],
+          "whyExplanationHr": "Glagol 'dubitare che' prirodan je uvod za izražavanje rezerve u uredu.",
+          "sampleAnswerHr": "Sumnjam da će sastanak završiti na vrijeme."
+        },
+        {
+          "cueHr": "Reci da s tvog gledišta novi ured ima puno prednosti.",
+          "targetItalian": "Dal mio punto di vista il nuovo ufficio ha molti vantaggi.",
+          "acceptableVariants": [
+            "A mio parere il nuovo ufficio offre molti vantaggi."
+          ],
+          "whyExplanationHr": "Fraza 'dal mio punto di vista' ne traži 'che' ni konjunktiv, pa je odlična za brzu i jasnu formulaciju.",
+          "sampleAnswerHr": "S mog gledišta novi ured ima mnogo prednosti."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.06.L3",
+        "moduleId": "B1.06",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Konjunktiv vs. indikativ — sigurnost ili osobni stav",
+        "objectiveHr": "Uvježbati razliku između indikativa (činjenice, sigurnost, 'secondo me') i konjunktiva (mišljenje, sumnja, neizvjesnost) u složenim rečenicama o poslu i gradu.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "congiuntivo_vs_indicativo",
+          "secondo_me",
+          "impersonal_opinions"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kada indikativ, a kada konjunktiv? Zlatno pravilo izbora",
+        "conciseRuleHr": "Nije svaka rečenica s mišljenjem u konjunktivu. Kad izgovarate činjenicu ili potpunu sigurnost ('so che', 'è vero che', 'sono sicuro che', 'è chiaro che'), koristite indikativ. Također, fraze bez veznika 'che' poput 'secondo me' ili 'per me' u standardnom govoru gotovo uvijek idu s indikativom („Secondo me è giusto“). Konjunktiv dolazi kad postoji subjektivnost, procjena ili sumnja ('penso che', 'non sono sicuro che', 'è possibile che', 'mi pare che').",
+        "quickHookHr": "U čemu je fora? Zaboravite tražiti „osjećaj“ i gledajte okidač: ako iza njega stoji 'che' i glagol mišljenja ili sumnje — konjunktiv. Ako kaže 'so che', 'è sicuro che' ili 'secondo me' — ostaje običan indikativ!",
+        "patternFormula": "so che / è vero che / secondo me + indikativ · penso che / non sono sicuro che / è possibile che + congiuntivo",
+        "patternTable": [
+          {
+            "cue": "sigurnost (indikativ)",
+            "form": "so che · sono sicuro che · è chiaro che",
+            "example": "Sono sicuro che il treno parte dal binario tre."
+          },
+          {
+            "cue": "mišljenje bez 'che' (indikativ)",
+            "form": "secondo me · per me · a mio parere",
+            "example": "Secondo me questo quartiere è troppo caro."
+          },
+          {
+            "cue": "mišljenje s 'che' (konjunktiv)",
+            "form": "penso che · credo che · mi pare che",
+            "example": "Penso che questo quartiere sia troppo caro."
+          },
+          {
+            "cue": "sumnja / mogućnost (konjunktiv)",
+            "form": "non so se · non sono sicuro che · è possibile che",
+            "example": "Non sono sicuro che lui abbia già risposto."
+          },
+          {
+            "cue": "bezlična procjena (konjunktiv)",
+            "form": "è meglio che · è importante che · vale la pena che",
+            "example": "È meglio che noi partiamo adesso."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "„Po meni“ vs. „Mislim da“",
+            "croatianLogicHr": "U hrvatskom su „Po meni je to dobro“ i „Mislim da je to dobro“ gramatički identični.",
+            "italianLogicHr": "Talijanski pravi jasnu razliku: „Secondo me è giusto“ (indikativ) vs. „Penso che sia giusto“ (konjunktiv).",
+            "takeawayHr": "Ako želite zvučati sigurno i izravno, recite 'secondo me' s indikativom; ako želite diplomatski ton, uzmite 'penso che' s konjunktivom."
+          },
+          {
+            "aspectHr": "Zanijekana sigurnost",
+            "croatianLogicHr": "„Siguran sam da dolazi“ i „Nisam siguran da dolazi“ koriste isti oblik glagola.",
+            "italianLogicHr": "Potvrdno 'sono sicuro che viene' (indikativ) u nijekanju postaje nesigurnost i prelazi u konjunktiv: 'non sono sicuro che venga'.",
+            "takeawayHr": "Čim zaniječete sigurnost ili znanje ('non sono sicuro che', 'non so se'), aktivirajte konjunktiv."
+          }
+        ],
+        "commonTrapsHr": [
+          "Stavljanje konjunktiva nakon 'secondo me': „Secondo me sia tardi.“ umjesto „Secondo me è tardi.“",
+          "Stavljanje indikativa nakon 'è possibile che': „È possibile che piove.“ umjesto „È possibile che piova.“",
+          "Zaboravljanje da zanijekano 'non è vero che' traži konjunktiv, za razliku od potvrdnog 'è vero che'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Secondo me lui abbia ragione.",
+            "right": "Secondo me lui ha ragione.",
+            "explanationHr": "Izraz 'secondo me' ne uvodi zavisnu rečenicu s 'che' i koristi se s indikativom."
+          },
+          {
+            "wrong": "Non sono sicuro che Marco viene stasera.",
+            "right": "Non sono sicuro che Marco venga stasera.",
+            "explanationHr": "Zanijekana sigurnost izražava sumnju i traži konjunktiv ('venga')."
+          },
+          {
+            "wrong": "È possibile che il capo arriva in ritardo.",
+            "right": "È possibile che il capo arrivi in ritardo.",
+            "explanationHr": "Bezlični izraz mogućnosti 'è possibile che' uvijek zahtijeva konjunktiv."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "So che Lorenzo lavora a Brera, ma penso che cerchi casa altrove.",
+            "translationHr": "Znam da Lorenzo radi u Breri, ali mislim da traži stan negdje drugdje.",
+            "highlight": "lavora / cerchi"
+          },
+          {
+            "italian": "Secondo me il nuovo progetto funziona, anche se dubito che porti risultati subito.",
+            "translationHr": "Po meni novi projekt funkcionira, iako sumnjam da odmah donosi rezultate.",
+            "highlight": "funziona / porti"
+          },
+          {
+            "italian": "Non è vero che Milano sia fredda: basta conoscerla.",
+            "translationHr": "Nije istina da je Milano hladan: dovoljno ga je upoznati.",
+            "highlight": "sia"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "secondo me",
+          "italian": "secondo me",
+          "meaningHr": "po meni, po mom mišljenju",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Najčešći uvod u osobno mišljenje u govoru; prati ga indikativ.",
+          "exampleItalian": "Secondo me questo locale ha i prezzi migliori.",
+          "exampleHr": "Po meni ovaj lokal ima najbolje cijene."
+        },
+        {
+          "lemma": "essere sicuro",
+          "italian": "essere sicuro che",
+          "meaningHr": "biti siguran da",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Potvrdan oblik ide s indikativom, a niječni ('non essere sicuro che') s konjunktivom.",
+          "exampleItalian": "Sono sicuro che il bar apre alle sei.",
+          "exampleHr": "Siguran sam da se bar otvara u šest."
+        },
+        {
+          "lemma": "essere possibile",
+          "italian": "è possibile che",
+          "meaningHr": "moguće je da",
+          "partOfSpeechHr": "bezlični izraz",
+          "usageNoteHr": "Uvijek pokreće konjunktiv jer označava vjerojatnost, ne činjenicu.",
+          "exampleItalian": "È possibile che piova nel tardo pomeriggio.",
+          "exampleHr": "Moguće je da će padati kiša kasno poslijepodne."
+        },
+        {
+          "lemma": "essere meglio",
+          "italian": "è meglio che",
+          "meaningHr": "bolje je da",
+          "partOfSpeechHr": "bezlični izraz",
+          "usageNoteHr": "Vrlo koristan za davanje preporuke ili prijedloga u skupini.",
+          "exampleItalian": "È meglio che prenotiamo un tavolo per venerdì.",
+          "exampleHr": "Bolje je da rezerviramo stol za petak."
+        },
+        {
+          "lemma": "essere importante",
+          "italian": "è importante che",
+          "meaningHr": "važno je da",
+          "partOfSpeechHr": "bezlični izraz",
+          "usageNoteHr": "Kad je usmjeren općenito bez subjekta, ide s infinitivom ('è importante parlare'), a sa subjektom traži 'che' + konjunktiv.",
+          "exampleItalian": "È importante che tutti capiscano il piano.",
+          "exampleHr": "Važno je da svi razumiju plan."
+        },
+        {
+          "lemma": "sembrare (parere)",
+          "italian": "mi pare che",
+          "meaningHr": "čini mi se da",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Elegantan sinonim za 'mi sembra che'; jednako traži konjunktiv.",
+          "exampleItalian": "Mi pare che la riunione proceda bene.",
+          "exampleHr": "Čini mi se da sastanak dobro napreduje."
+        },
+        {
+          "lemma": "venire (venga)",
+          "italian": "che venga / che vengano",
+          "meaningHr": "da dođe / da dođu (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nepravilni konjunktiv glagola 'venire', često u dogovorima.",
+          "exampleItalian": "Non sono sicuro che Elena venga con noi.",
+          "exampleHr": "Nisam siguran da Elena ide s nama."
+        },
+        {
+          "lemma": "dire (dica)",
+          "italian": "che dica / che dicano",
+          "meaningHr": "da kaže / da kažu (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nepravilni konjunktiv glagola 'dire', od latinske osnove 'dic-'.",
+          "exampleItalian": "Penso che lui dica la verità.",
+          "exampleHr": "Mislim da on govori istinu."
+        },
+        {
+          "lemma": "scegliere (scelga)",
+          "italian": "che scelga / che scelgano",
+          "meaningHr": "da izabere / da izaberu (konjunktiv)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Prati obrazac glagola s umetkom '-lg-' u 1. licu ('scelgo' → 'scelga').",
+          "exampleItalian": "Credo che Giulia scelga il percorso più rapido.",
+          "exampleHr": "Vjerujem da Giulia bira najbrži put."
+        },
+        {
+          "lemma": "altrove",
+          "italian": "altrove",
+          "meaningHr": "drugdje, na drugom mjestu",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Sažet i prirodan prilog za izbjegavanje ponavljanja 'in un altro posto'.",
+          "exampleItalian": "Qui c'è troppa folla, andiamo altrove.",
+          "exampleHr": "Ovdje je prevelika gužva, idemo drugdje."
+        },
+        {
+          "lemma": "chiaro",
+          "italian": "chiaro",
+          "meaningHr": "jasan, očigledan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Fraza 'è chiaro che' donosi sigurnost, pa se koristi s indikativom.",
+          "exampleItalian": "È chiaro che questa soluzione costa meno.",
+          "exampleHr": "Jasno je da ovo rješenje košta manje."
+        },
+        {
+          "lemma": "frenetico",
+          "italian": "frenetico",
+          "meaningHr": "užurban, grozničav",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Čest opis ritma života u velikim gradovima poput Milana.",
+          "exampleItalian": "Il ritmo di lavoro qui è piuttosto frenetico.",
+          "exampleHr": "Ritam rada ovdje je prilično užurban."
+        },
+        {
+          "lemma": "valutare",
+          "italian": "valutare",
+          "meaningHr": "procijeniti, razmotriti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Vrlo čest u poslovnim razgovorima prije donošenja odluke.",
+          "exampleItalian": "Dobbiamo valutare bene tutte le proposte.",
+          "exampleHr": "Moramo dobro razmotriti sve prijedloge."
+        },
+        {
+          "lemma": "risultato",
+          "italian": "il risultato",
+          "meaningHr": "rezultat, ishod",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Uobičajena kolokacija je 'portare risultati' (donijeti rezultate).",
+          "exampleItalian": "Spero che questo impegno porti buoni risultati.",
+          "exampleHr": "Nadam se da će ovaj trud donijeti dobre rezultate."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i njezin šef Davide razgovaraju nakon sastanka s klijentima u blizini Brere i uspoređuju činjenice i dojmove o projektu.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Davide",
+            "italian": "Ana, cosa ne pensi della riunione di oggi? Sei contenta di come è andata?",
+            "translationHr": "Ana, što misliš o današnjem sastanku? Jesi li zadovoljna kako je prošao?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Secondo me i clienti sono interessati, ma non sono sicura che vogliano firmare subito.",
+            "translationHr": "Po meni su klijenti zainteresirani, ali nisam sigurna da žele odmah potpisati.",
+            "noteHr": "'Secondo me' + indikativ ('sono'), a 'non sono sicura che' + konjunktiv ('vogliano')."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Capisco. È chiaro che devono valutare il budget, però mi pare che il nostro progetto offra molto.",
+            "translationHr": "Razumijem. Jasno je da moraju procijeniti budžet, ali čini mi se da naš projekt nudi puno.",
+            "noteHr": "'È chiaro che' + indikativ ('devono'), a 'mi pare che' + konjunktiv ('offra')."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Certo, su questo sono d'accordo. È possibile che ci chiedano qualche modifica entro venerdì.",
+            "translationHr": "Naravno, u tome se slažem. Moguće je da će nas do petka tražiti neku izmjenu.",
+            "noteHr": "„È possibile che ... chiedano“ – konjunktiv nakon izraza mogućnosti."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Hai ragione. Allora è meglio che prepariamo già due alternative.",
+            "translationHr": "Imaš pravo. Onda je bolje da već pripremimo dvije alternative.",
+            "noteHr": "'Prepariamo' – 1. lice množine konjunktiva nakon 'è meglio che'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ottima idea. So che Marco conosce bene quei dati, quindi gli chiedo aiuto.",
+            "translationHr": "Odlična ideja. Znam da Marco dobro poznaje te podatke, pa ću ga zamoliti za pomoć.",
+            "noteHr": "'So che' izražava sigurnost, pa ide običan indikativ ('conosce')."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Perfetto. E ricordati: non è vero che dobbiamo accettare ogni condizione al primo colpo.",
+            "translationHr": "Savršeno. I zapamti: nije istina da moramo prihvatiti svaki uvjet iz prve.",
+            "noteHr": "„Non è vero che dobbiamo“ – za 'noi' je oblik isti u oba načina."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Certo, lo tengo a mente. Penso che domani avremo le idee ancora più chiare.",
+            "translationHr": "Naravno, imat ću to na umu. Mislim da ćemo sutra imati još jasnije ideje.",
+            "noteHr": "Za buduću radnju nakon 'penso che' često se koristi futur indikativa ('avremo'), jer talijanski nema futur konjunktiva."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Secondo me questo progetto ___ molto potenziale.",
+          "answer": "ha",
+          "distractors": [
+            "abbia",
+            "abbiano",
+            "hanno"
+          ],
+          "translationHr": "Po meni ovaj projekt ima puno potencijala.",
+          "grammarTag": "secondo_me",
+          "explanationHr": "Izraz 'secondo me' ne uvodi rečenicu s 'che' i koristi se s indikativom ('ha').",
+          "whyExplanationHr": "Ovo je česta zamka: iako izražavate mišljenje, sintaksa 'secondo me' u standardnom govoru ostaje u indikativu."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non sono sicuro che Giulia ___ già la risposta definitiva.",
+          "answer": "abbia",
+          "distractors": [
+            "ha",
+            "abbiano",
+            "avrà"
+          ],
+          "translationHr": "Nisam siguran da Giulia već ima konačan odgovor.",
+          "grammarTag": "congiuntivo_vs_indicativo",
+          "explanationHr": "Zanijekana sigurnost 'non sono sicuro che' traži konjunktiv ('abbia').",
+          "whyExplanationHr": "Da je rečenica potvrdna ('sono sicuro che'), stajalo bi 'ha'; negacija mijenja način u konjunktiv."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "So benissimo che il treno ___ alle otto in punto.",
+          "answer": "parte",
+          "distractors": [
+            "parta",
+            "partano",
+            "partino"
+          ],
+          "translationHr": "Vrlo dobro znam da vlak polazi točno u osam.",
+          "grammarTag": "congiuntivo_vs_indicativo",
+          "explanationHr": "Glagol 'sapere' u potvrdnom obliku izražava činjenicu, pa ide indikativ ('parte').",
+          "whyExplanationHr": "Čim govorite o provjerenoj činjenici, talijanski ostaje čvrsto u indikativu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "È possibile che il direttore ___ tardi alla riunione.",
+          "answer": "arrivi",
+          "distractors": [
+            "arriva",
+            "arrivano",
+            "arrivino"
+          ],
+          "translationHr": "Moguće je da direktor stigne kasno na sastanak.",
+          "grammarTag": "impersonal_opinions",
+          "explanationHr": "Bezlični izraz 'è possibile che' uvijek traži konjunktiv.",
+          "whyExplanationHr": "Mogućnost je suprotna sigurnosti, pa glagol na '-are' dobiva nastavak '-i'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "È chiaro che questa soluzione ___ meno delle altre.",
+          "answer": "costa",
+          "distractors": [
+            "costi",
+            "costino",
+            "costano"
+          ],
+          "translationHr": "Jasno je da ovo rješenje košta manje od drugih.",
+          "grammarTag": "congiuntivo_vs_indicativo",
+          "explanationHr": "Izraz 'è chiaro che' izražava očiglednu činjenicu, pa ostaje indikativ ('costa').",
+          "whyExplanationHr": "Iako izgleda slično kao 'è possibile che', značenje mu je potpuno sigurno, pa ne pokreće konjunktiv."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "venire",
+          "tense": "congiuntivo presente",
+          "person": "lui",
+          "contextSentenceWithBlank": "Non sono sicuro che Davide ___ all'aperitivo stasera.",
+          "conjugatedAnswer": "venga",
+          "distractors": [
+            "viene",
+            "vengono",
+            "vengano"
+          ],
+          "translationHr": "Nisam siguran da Davide večeras dolazi na aperitiv.",
+          "explanationHr": "Glagol 'venire' u konjunktivu jednine glasi 'venga'.",
+          "whyExplanationHr": "Nepravilna osnova 'veng-' jednaka je kao u 1. licu prezenta 'vengo'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dire",
+          "tense": "congiuntivo presente",
+          "person": "lui",
+          "contextSentenceWithBlank": "Penso che lui ___ sempre quello che pensa.",
+          "conjugatedAnswer": "dica",
+          "distractors": [
+            "dice",
+            "dicano",
+            "diceva"
+          ],
+          "translationHr": "Mislim da on uvijek kaže ono što misli.",
+          "explanationHr": "Glagol 'dire' u konjunktivu jednine glasi 'dica'.",
+          "whyExplanationHr": "Osnova 'dic-' iz 1. lica prezenta 'dico' prelazi u konjunktiv s nastavkom '-a'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "scegliere",
+          "tense": "congiuntivo presente",
+          "person": "lei",
+          "contextSentenceWithBlank": "Mi pare che Elena ___ sempre i locali migliori.",
+          "conjugatedAnswer": "scelga",
+          "distractors": [
+            "sceglie",
+            "scelgano",
+            "sceglierà"
+          ],
+          "translationHr": "Čini mi se da Elena uvijek bira najbolje lokale.",
+          "explanationHr": "Glagol 'scegliere' u konjunktivu jednine glasi 'scelga'.",
+          "whyExplanationHr": "Umetak '-lg-' iz 'scelgo' čuva se u svim licima jednine i u 3. licu množine konjunktiva."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "3. lice jednine",
+          "contextSentenceWithBlank": "Secondo me questo quartiere ___ perfetto per vivere.",
+          "conjugatedAnswer": "è",
+          "distractors": [
+            "sia",
+            "siano",
+            "sono"
+          ],
+          "translationHr": "Po meni je ova četvrt savršena za život.",
+          "explanationHr": "Nakon 'secondo me' koristi se indikativ 'è', a ne konjunktiv.",
+          "whyExplanationHr": "Ova vježba provjerava znate li prepoznati kad konjunktiv NIJE potreban."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "lavorare",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Sono sicuro che Matteo ___ ancora in centro.",
+          "conjugatedAnswer": "lavora",
+          "distractors": [
+            "lavori",
+            "lavorino",
+            "lavoriamo"
+          ],
+          "translationHr": "Siguran sam da Matteo još uvijek radi u centru.",
+          "explanationHr": "Potvrdna sigurnost 'sono sicuro che' traži indikativ ('lavora').",
+          "whyExplanationHr": "Konjunktiv bi ovdje zvučao neprirodno jer govornik izričito tvrdi da je siguran."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Po meni je ovaj kafić preskup.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Secondo me questo bar è troppo caro.",
+          "acceptableVariants": [
+            "Per me questo bar è troppo caro.",
+            "Secondo me questo locale è troppo caro."
+          ],
+          "keyGrammarPointHr": "Iza 'secondo me' dolazi indikativ ('è')."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Nisam siguran da Marco dolazi večeras.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Non sono sicuro che Marco venga stasera.",
+          "acceptableVariants": [
+            "Non sono sicuro che stasera Marco venga."
+          ],
+          "keyGrammarPointHr": "Zanijekana sigurnost traži konjunktiv 'venga'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Moguće je da danas pada kiša.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "È possibile che oggi piova.",
+          "acceptableVariants": [
+            "È possibile che piova oggi."
+          ],
+          "keyGrammarPointHr": "Bezlični izraz 'è possibile che' pokreće konjunktiv 'piova'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Znam da ona radi u Milanu već pet godina.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "So che lei lavora a Milano da cinque anni.",
+          "acceptableVariants": [
+            "So che lavora a Milano da cinque anni."
+          ],
+          "keyGrammarPointHr": "Činjenica nakon 'so che' ostaje u indikativu ('lavora')."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci da je važno da svi razumiju novi plan.",
+          "targetItalian": "È importante che tutti capiscano il nuovo piano.",
+          "acceptableVariants": [
+            "È fondamentale che tutti capiscano il nuovo piano."
+          ],
+          "whyExplanationHr": "Kad navodite tko nešto treba razumjeti ('tutti'), koristite 'che' i konjunktiv.",
+          "sampleAnswerHr": "Važno je da svi razumiju novi plan."
+        },
+        {
+          "cueHr": "Usporedi činjenicu i svoje mišljenje o cijeni najma u jednoj rečenici.",
+          "targetItalian": "So che il quartiere è bello, ma penso che gli affitti siano alti.",
+          "acceptableVariants": [
+            "È vero che il quartiere è bello, però secondo me gli affitti sono alti."
+          ],
+          "whyExplanationHr": "Kombinacija 'so che' + indikativ i 'penso che' + konjunktiv pokazuje sjajnu kontrolu stila.",
+          "sampleAnswerHr": "Znam da je kvart lijep, ali mislim da su najamnine visoke."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.06.L4",
+        "moduleId": "B1.06",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Aperitivo u Breri — iznošenje stava, slaganje i diplomatsko neslaganje",
+        "objectiveHr": "Voditi opuštenu, ali argumentiranu raspravu na talijanskom: pitati za mišljenje ('Che ne pensi?'), izraziti stav konjunktivom te se složiti ili pristojno suprotstaviti bez grubosti.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "expressing_opinions",
+          "polite_disagreement",
+          "conversational_congiuntivo"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kako se složiti ili ne složiti na talijanski način",
+        "conciseRuleHr": "Talijani u razgovoru cijene živu razmjenu mišljenja, ali izravno „Nije istina!“ ili „Nisi u pravu“ zvuči pregrubo. Umjesto toga, neslaganje se ublažava uvodima poput 'Capisco il tuo punto di vista, però…', 'Può darsi, ma…' ili 'Non ne sono così sicuro'. Kad se slažete, uz 'Sono d'accordo' prirodno je dodati 'Hai proprio ragione', 'È proprio così' ili 'La penso come te'. Konjunktiv u ovakvim rečenicama zvuči zrelo i kulturno.",
+        "quickHookHr": "U čemu je fora? U talijanskoj raspravi gotovo uvijek najprije priznate djelić tuđeg argumenta („Hai ragione su questo, però…“), a tek onda iznesete svoj stav. Tako možete oštro braniti mišljenje, a i dalje ostati srdačni.",
+        "patternFormula": "priznanje tuđeg stava (hai ragione / capisco) + però / ma + svoj stav (penso che / secondo me)",
+        "patternTable": [
+          {
+            "cue": "traženje mišljenja",
+            "form": "Che ne pensi? · Cosa ne dice?",
+            "example": "Che ne pensi della vita a Milano?"
+          },
+          {
+            "cue": "potpuno slaganje",
+            "form": "La penso come te · Sono d'accordo",
+            "example": "Hai proprio ragione, la penso esattamente come te."
+          },
+          {
+            "cue": "djelomično slaganje",
+            "form": "Può darsi, però… · È vero, ma…",
+            "example": "Può darsi che costi di più, ma offre molto."
+          },
+          {
+            "cue": "uljudno neslaganje",
+            "form": "Capisco, però non credo che…",
+            "example": "Capisco cosa intendi, però non credo che sia così semplice."
+          },
+          {
+            "cue": "ograđivanje",
+            "form": "Non ne sono convinto / convinta",
+            "example": "Sinceramente non ne sono molto convinta."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Ublažavanje neslaganja",
+            "croatianLogicHr": "U hrvatskom ćemo često reći „Ne bih se složio“ ili „Ma nije baš tako“.",
+            "italianLogicHr": "Talijanski koristi 'può darsi' (može biti), 'non ne sono sicuro' ili 'non credo che sia così' uz obavezan konjunktiv.",
+            "takeawayHr": "Umjesto izravnog 'non è vero', recite 'non credo che sia così' — zvuči znatno uljudnije."
+          },
+          {
+            "aspectHr": "„Mislim isto kao ti“",
+            "croatianLogicHr": "„Slažem se s tobom“ ili „I ja tako mislim“.",
+            "italianLogicHr": "Idiomatski talijanski izraz je „La penso come te“ (doslovno: mislim je kao ti, s 'la' za 'cosa/idea').",
+            "takeawayHr": "Zapamtite gotovu frazu 'la penso come te' — zvuči stopostotno prirodno."
+          }
+        ],
+        "commonTrapsHr": [
+          "Preizravan prijevod „Ne slažeš se?“ ili „U krivu si“ s 'hai torto' u prijateljskom razgovoru — radije recite 'non sono d'accordo'.",
+          "Izostavljanje 'la' u izrazu 'la penso come te': „Penso come te.“ zvuči nepotpuno.",
+          "Zaboravljanje prilagodbe roda u 'convinto / convinta' i 'sicuro / sicura'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Penso come te su questo.",
+            "right": "La penso come te su questo.",
+            "explanationHr": "Idiomatski izraz uvijek sadrži zamjenicu 'la': 'la penso come te'."
+          },
+          {
+            "wrong": "Tu hai torto, non è così.",
+            "right": "Capisco il tuo punto di vista, ma non credo che sia così.",
+            "explanationHr": "Ublaženi uvod i konjunktiv zvuče znatno prirodnije i kulturnije u razgovoru."
+          },
+          {
+            "wrong": "Può darsi che hai ragione.",
+            "right": "Può darsi che tu abbia ragione.",
+            "explanationHr": "Izraz 'può darsi che' označava mogućnost i traži konjunktiv ('abbia')."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Capisco il tuo punto di vista, ma non credo che sia la soluzione migliore.",
+            "translationHr": "Razumijem tvoje gledište, ali ne vjerujem da je to najbolje rješenje.",
+            "highlight": "non credo che sia"
+          },
+          {
+            "italian": "Può darsi che il traffico peggiori, ma i mezzi funzionano bene.",
+            "translationHr": "Može biti da se promet pogoršava, ali javni prijevoz dobro funkcionira.",
+            "highlight": "Può darsi che"
+          },
+          {
+            "italian": "Hai ragione, la penso esattamente come te.",
+            "translationHr": "Imaš pravo, mislim potpuno isto kao ti.",
+            "highlight": "la penso come te"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "pensarla",
+          "italian": "la penso così / come te",
+          "meaningHr": "tako mislim / mislim kao ti",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Zamjenica 'la' odnosi se na neizrečenu riječ 'cosa' ili 'questione'.",
+          "exampleItalian": "Su questo tema la penso esattamente come te.",
+          "exampleHr": "O ovoj temi mislim potpuno isto kao ti."
+        },
+        {
+          "lemma": "può darsi",
+          "italian": "può darsi (che)",
+          "meaningHr": "može biti (da), moguće je (da)",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Kad slijedi 'che', obavezno pokreće konjunktiv; samostalno znači „možda“.",
+          "exampleItalian": "Può darsi che abbiano già cambiato orario.",
+          "exampleHr": "Može biti da su već promijenili radno vrijeme."
+        },
+        {
+          "lemma": "essere convinto",
+          "italian": "essere convinto / convinta",
+          "meaningHr": "biti uvjeren / uvjerena",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "U nijekanju s 'che' pokreće konjunktiv; pazi na rod govornika.",
+          "exampleItalian": "Non sono convinta che questa scelta funzioni.",
+          "exampleHr": "Nisam uvjerena da ovaj izbor funkcionira."
+        },
+        {
+          "lemma": "intendere",
+          "italian": "cosa intendi",
+          "meaningHr": "što misliš reći, na što misliš",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Fraza 'capisco cosa intendi' znači „razumijem što želiš reći“.",
+          "exampleItalian": "Capisco cosa intendi, ma la pratica è diversa.",
+          "exampleHr": "Razumijem na što misliš, ali praksa je drukčija."
+        },
+        {
+          "lemma": "sinceramente",
+          "italian": "sinceramente",
+          "meaningHr": "iskreno",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Vrlo čest uvod kad želite iznijeti iskren, makar suprotan stav.",
+          "exampleItalian": "Sinceramente preferisco lavorare in un ambiente tranquillo.",
+          "exampleHr": "Iskreno, radije radim u mirnom okruženju."
+        },
+        {
+          "lemma": "dipendere",
+          "italian": "dipende dai casi",
+          "meaningHr": "ovisi od slučaja do slučaja",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Odličan diplomatski odgovor kad ne želite reći ni čisto 'da' ni 'ne'.",
+          "exampleItalian": "Dipende dai casi, non si può generalizzare.",
+          "exampleHr": "Ovisi od slučaja do slučaja, ne može se generalizirati."
+        },
+        {
+          "lemma": "esagerare",
+          "italian": "esagerare",
+          "meaningHr": "pretjerivati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U razgovoru: 'Non esageriamo!' (Nemojmo pretjerivati!).",
+          "exampleItalian": "Secondo me esageri un po' con le critiche.",
+          "exampleHr": "Po meni malo pretjeruješ s kritikama."
+        },
+        {
+          "lemma": "meritare",
+          "italian": "meritare",
+          "meaningHr": "zasluživati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se i za ljude i za mjesta ili projekte koji vrijede truda.",
+          "exampleItalian": "Penso che questa città meriti una possibilità.",
+          "exampleHr": "Mislim da ovaj grad zaslužuje priliku."
+        },
+        {
+          "lemma": "accogliente",
+          "italian": "accogliente",
+          "meaningHr": "ugodan, gostoljubiv, topao",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Opisuje i ljude i prostore poput kafića ili ureda.",
+          "exampleItalian": "Questo bar a Brera è davvero accogliente.",
+          "exampleHr": "Ovaj bar u Breri zaista je ugodan."
+        },
+        {
+          "lemma": "stipendio adeguato",
+          "italian": "uno stipendio adeguato",
+          "meaningHr": "primjerena plaća",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Učestala kolokacija u raspravama o tržištu rada.",
+          "exampleItalian": "Credo che ogni lavoratore meriti uno stipendio adeguato.",
+          "exampleHr": "Vjerujem da svaki radnik zaslužuje primjerenu plaću."
+        },
+        {
+          "lemma": "costo della vita",
+          "italian": "il costo della vita",
+          "meaningHr": "troškovi života",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za razliku od hrvatskog (množina), u talijanskom je 'il costo' u jednini.",
+          "exampleItalian": "Il costo della vita a Milano è cresciuto molto.",
+          "exampleHr": "Troškovi života u Milanu jako su porasli."
+        },
+        {
+          "lemma": "lavoro agile",
+          "italian": "il lavoro agile",
+          "meaningHr": "rad na daljinu, fleksibilni rad",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Službeni talijanski naziv za fleksibilan rad izvan ureda.",
+          "exampleItalian": "Penso che il lavoro agile aiuti molto le famiglie.",
+          "exampleHr": "Mislim da fleksibilni rad puno pomaže obiteljima."
+        },
+        {
+          "lemma": "soddisfatto",
+          "italian": "soddisfatto / soddisfatta",
+          "meaningHr": "zadovoljan / zadovoljna",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Ide s prijedlogom 'di': 'soddisfatto del risultato'.",
+          "exampleItalian": "Non credo che tutti siano soddisfatti delle nuove regole.",
+          "exampleHr": "Ne vjerujem da su svi zadovoljni novim pravilima."
+        },
+        {
+          "lemma": "compromesso",
+          "italian": "il compromesso",
+          "meaningHr": "kompromis",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Česta fraza: 'trovare un compromesso' (pronaći kompromis).",
+          "exampleItalian": "È meglio che troviamo un buon compromesso.",
+          "exampleHr": "Bolje je da pronađemo dobar kompromis."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Večernji aperitiv u Breri. Ana, Lorenzo i prijateljica Sofia uspoređuju život u Milanu i rad na daljinu te kulturno razmjenjuju različita mišljenja.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "italian": "Ragazzi, che ne pensate? È vero che sempre più persone lasciano Milano per il costo della vita?",
+            "translationHr": "Društvo, što mislite? Je li istina da sve više ljudi napušta Milano zbog troškova života?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Secondo me sì, gli affitti sono altissimi. Non credo che sia sostenibile per chi inizia a lavorare.",
+            "translationHr": "Po meni da, najamnine su ogromne. Ne vjerujem da je to održivo za one koji tek počinju raditi.",
+            "noteHr": "Kombinacija 'secondo me' + indikativ i 'non credo che' + konjunktiv ('sia')."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Capisco cosa intendi, però non ne sono così convinta. Penso che la città offra anche più occasioni.",
+            "translationHr": "Razumijem na što misliš, ali nisam u to toliko uvjerena. Mislim da grad nudi i više prilika.",
+            "noteHr": "Uljudno neslaganje: najprije razumijevanje ('capisco cosa intendi'), zatim vlastiti stav."
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "La penso come te, Ana! Può darsi che costi di più, ma qui trovi lavoro più facilmente.",
+            "translationHr": "Mislim kao ti, Ana! Može biti da košta više, ali ovdje lakše nađeš posao.",
+            "noteHr": "„La penso come te“ i „può darsi che costi“ (konjunktiv)."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Dipende dai casi. A mio parere il lavoro agile cambia tutto: non serve più abitare in centro.",
+            "translationHr": "Ovisi od slučaja do slučaja. Po mom mišljenju fleksibilni rad mijenja sve: više ne treba živjeti u centru.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Su questo hai ragione. È importante che le aziende diano più libertà ai dipendenti.",
+            "translationHr": "U tome imaš pravo. Važno je da tvrtke zaposlenicima daju više slobode.",
+            "noteHr": "„Diano“ – nepravilni konjunktiv glagola 'dare' u 3. licu množine."
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Esatto, ma dubito che tutti i capi vogliano rinunciare alla presenza in ufficio.",
+            "translationHr": "Točno, ali sumnjam da se svi šefovi žele odreći dolaska u ured.",
+            "noteHr": "'Dubito che ... vogliano' – konjunktiv nakon sumnje."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Forse hai ragione tu. Comunque, finché ci troviamo a Brera per l'aperitivo, Milano merita ancora!",
+            "translationHr": "Možda imaš pravo. U svakom slučaju, dok god se nalazimo u Breri na aperitivu, Milano još uvijek vrijedi!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Hai ragione su tutto: la ___ esattamente come te.",
+          "answer": "penso",
+          "distractors": [
+            "credo",
+            "sembro",
+            "dico"
+          ],
+          "translationHr": "U pravu si u svemu: mislim potpuno isto kao ti.",
+          "grammarTag": "expressing_opinions",
+          "explanationHr": "Ustaljeni izraz za slaganje glasi „la penso come te“.",
+          "whyExplanationHr": "Samo glagol 'pensare' tvori ovaj idiom sa zamjenicom 'la'; ostali glagoli ne idu u tu frazu."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Può darsi che Lorenzo ___ un po' con le sue critiche.",
+          "answer": "esageri",
+          "distractors": [
+            "esagera",
+            "esagerano",
+            "esagerino"
+          ],
+          "translationHr": "Može biti da Lorenzo malo pretjeruje sa svojim kritikama.",
+          "grammarTag": "conversational_congiuntivo",
+          "explanationHr": "Izraz 'può darsi che' pokreće konjunktiv, pa glagol 'esagerare' završava na '-i'.",
+          "whyExplanationHr": "'Può darsi che' uvijek izražava mogućnost, pa traži isti konjunktiv kao 'è possibile che'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Capisco il tuo punto di vista, ___ non credo che sia così semplice.",
+          "answer": "però",
+          "distractors": [
+            "perché",
+            "quindi",
+            "mentre"
+          ],
+          "translationHr": "Razumijem tvoje gledište, ali ne vjerujem da je to tako jednostavno.",
+          "grammarTag": "polite_disagreement",
+          "explanationHr": "Veznik 'però' uvodi suprotan stav nakon uljudnog priznanja.",
+          "whyExplanationHr": "Spoj 'capisco…, però…' najprirodniji je obrazac za pristojno neslaganje bez napetosti."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Non sono ___ che questa proposta porti risultati rapidi.",
+          "answer": "convinta",
+          "distractors": [
+            "sicuro",
+            "d'accordo",
+            "pensata"
+          ],
+          "translationHr": "Nisam uvjerena da ovaj prijedlog donosi brze rezultate.",
+          "grammarTag": "polite_disagreement",
+          "explanationHr": "Pridjev 'convinto/a' ublažava neslaganje; ovdje je u ženskom rodu jednine.",
+          "whyExplanationHr": "Za razliku od 'd'accordo', koje se ne spaja izravno s 'che', 'non sono convinta che' prirodno uvodi konjunktiv."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "È importante che le aziende ___ un buono stipendio.",
+          "answer": "offrano",
+          "distractors": [
+            "offrono",
+            "offra",
+            "offrino"
+          ],
+          "translationHr": "Važno je da tvrtke nude dobru plaću.",
+          "grammarTag": "conversational_congiuntivo",
+          "explanationHr": "Glagol 'offrire' (-ire) u 3. licu množine konjunktiva glasi 'offrano'.",
+          "whyExplanationHr": "Imenica 'le aziende' je množina, pa nastavak u konjunktivu mora biti '-ano'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "dare",
+          "tense": "congiuntivo presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "Spero che i capi ___ più fiducia al nostro gruppo.",
+          "conjugatedAnswer": "diano",
+          "distractors": [
+            "danno",
+            "dia",
+            "diamo"
+          ],
+          "translationHr": "Nadam se da će šefovi dati više povjerenja našoj skupini.",
+          "explanationHr": "Nepravilni konjunktiv glagola 'dare' u 3. licu množine glasi 'diano'.",
+          "whyExplanationHr": "Jednina glasi 'dia', a množina samo dodaje '-no': 'diano'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "essere",
+          "tense": "congiuntivo presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "Non credo che tutti ___ soddisfatti di questo orario.",
+          "conjugatedAnswer": "siano",
+          "distractors": [
+            "sono",
+            "sia",
+            "saranno"
+          ],
+          "translationHr": "Ne vjerujem da su svi zadovoljni ovim radnim vremenom.",
+          "explanationHr": "Riječ 'tutti' traži 3. lice množine konjunktiva: 'siano'.",
+          "whyExplanationHr": "Iako u hrvatskom kažemo 'svi jesu / svi su', 'tutti' je uvijek množina i traži 'siano'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "trovare",
+          "tense": "congiuntivo presente",
+          "person": "noi",
+          "contextSentenceWithBlank": "È meglio che ___ un compromesso prima di venerdì.",
+          "conjugatedAnswer": "troviamo",
+          "distractors": [
+            "trovano",
+            "trovi",
+            "trovino"
+          ],
+          "translationHr": "Bolje je da pronađemo kompromis prije petka.",
+          "explanationHr": "Prvo lice množine konjunktiva glagola 'trovare' glasi 'troviamo'.",
+          "whyExplanationHr": "Bezlični uvod 'è meglio che' poziva na zajedničko djelovanje, pa najčešće ide s 'noi'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "pensarla",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Su questo argomento io la ___ esattamente come te.",
+          "conjugatedAnswer": "penso",
+          "distractors": [
+            "pensi",
+            "pensiamo",
+            "credo"
+          ],
+          "translationHr": "O ovoj temi ja mislim potpuno isto kao ti.",
+          "explanationHr": "U izrazu slaganja 'la penso come te' glagol je u 1. licu jednine indikativa.",
+          "whyExplanationHr": "Ovdje nema zavisne rečenice s 'che', pa se glagol normalno mijenja u prezentu indikativa."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "avere",
+          "tense": "congiuntivo presente",
+          "person": "tu",
+          "contextSentenceWithBlank": "Può darsi che tu ___ ragione sul costo della vita.",
+          "conjugatedAnswer": "abbia",
+          "distractors": [
+            "hai",
+            "abbiamo",
+            "abbiano"
+          ],
+          "translationHr": "Može biti da imaš pravo u vezi s troškovima života.",
+          "explanationHr": "Izraz 'può darsi che' traži konjunktiv, a 2. lice jednine glagola 'avere' glasi 'abbia'.",
+          "whyExplanationHr": "Zamjenica 'tu' jasno pokazuje kome se obraćate, dok oblik 'abbia' ostaje isti za sva tri lica jednine."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Razumijem što misliš, ali ne vjerujem da je to tako.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Capisco cosa intendi, ma non credo che sia così.",
+          "acceptableVariants": [
+            "Capisco quello che intendi, però non credo che sia così."
+          ],
+          "keyGrammarPointHr": "Uljudno neslaganje spaja priznanje i 'non credo che sia'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Mislim potpuno isto kao ti.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "La penso esattamente come te.",
+          "acceptableVariants": [
+            "La penso proprio come te.",
+            "La penso come te."
+          ],
+          "keyGrammarPointHr": "Idiomatsko slaganje uvijek koristi 'la penso come te'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Može biti da imaju puno posla ovaj tjedan.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Può darsi che abbiano molto lavoro questa settimana.",
+          "acceptableVariants": [
+            "Può darsi che questa settimana abbiano tanto lavoro."
+          ],
+          "keyGrammarPointHr": "'Può darsi che' traži konjunktiv množine 'abbiano'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Bolje je da pronađemo dobar kompromis.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "È meglio che troviamo un buon compromesso.",
+          "acceptableVariants": [
+            "Penso che sia meglio trovare un buon compromesso."
+          ],
+          "keyGrammarPointHr": "'È meglio che' + 'troviamo' služi za konstruktivan prijedlog."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prijatelj kaže da je grad preskup; uljudno se djelomično ne složi i istakni poslovne prilike.",
+          "targetItalian": "Capisco cosa intendi, però penso che offra molte occasioni.",
+          "acceptableVariants": [
+            "Può darsi che sia caro, ma secondo me offre tante opportunità."
+          ],
+          "whyExplanationHr": "Priznanje tuđeg argumenta prije vlastitog stvara uravnotežen i prirodan ton.",
+          "sampleAnswerHr": "Razumijem što misliš, ali mislim da nudi mnogo prilika."
+        },
+        {
+          "cueHr": "Potpuno se složi s kolegicom na aperitivu.",
+          "targetItalian": "Hai ragione, la penso proprio come te.",
+          "acceptableVariants": [
+            "Sono d'accordo, la penso esattamente come te."
+          ],
+          "whyExplanationHr": "Kratko i srdačno slaganje odmah održava dobar ritam razgovora.",
+          "sampleAnswerHr": "U pravu si, mislim baš kao i ti."
+        }
+      ]
+    }
+  ]
+}

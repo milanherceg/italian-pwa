@@ -5,7 +5,10 @@ import { motion, useReducedMotion } from "framer-motion";
 import {
   BookOpen,
   Check,
+  Eye,
+  EyeOff,
   MessageCircle,
+  PenLine,
   Sparkles,
   Turtle,
   Volume2,
@@ -21,6 +24,7 @@ import type {
   ListenSelectExercise,
   MatchPairsExercise,
   ReadSelectExercise,
+  TypeOpenExercise,
   WordBankExercise,
 } from "@/lib/lesson/buildExerciseQueue";
 import { speakItalian, stopItalianSpeech } from "@/lib/audio/italian-tts";
@@ -41,6 +45,8 @@ interface ExerciseRendererProps {
   onSwitchSpeakFallback: (reason?: string) => void;
   noAudioMode: boolean;
   onSwitchNoAudio: () => void;
+  typedAnswer?: string;
+  onChangeTypedAnswer?: (value: string) => void;
 }
 
 interface PairTheme {
@@ -529,17 +535,17 @@ function WordBankCard({
 
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl border border-border bg-card p-5 shadow-xs">
+      <div className="parla-card rounded-2xl bg-card p-5">
         <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
           Prevedi na talijanski
         </div>
-        <p className="mt-2 text-lg font-semibold leading-snug text-foreground sm:text-xl">
+        <p className="mt-2 font-brand-serif text-lg font-bold leading-snug text-foreground sm:text-xl">
           {exercise.cueCroatian}
         </p>
       </div>
 
       {/* Answer Tray */}
-      <div className="min-h-[72px] rounded-2xl border-2 border-dashed border-border bg-secondary/35 p-3">
+      <div className="min-h-[72px] rounded-2xl border-2 border-dashed border-parla-ink/45 bg-secondary/45 p-3">
         {chosenIndices.length === 0 ? (
           <p className="py-3 text-center text-xs text-muted-foreground">
             Dodirni riječi ispod da složiš rečenicu
@@ -553,7 +559,7 @@ function WordBankCard({
                 disabled={disabled}
                 onClick={() => toggleIndex(bankIdx)}
                 lang="it"
-                className="inline-flex min-h-11 items-center rounded-xl border border-primary/40 border-b-4 bg-card px-3.5 text-sm font-semibold text-foreground shadow-xs transition-all active:translate-y-0.5"
+                className="parla-btn inline-flex min-h-11 items-center rounded-xl bg-poster-ochre-tint px-3.5 text-sm font-bold text-foreground"
               >
                 {exercise.bankTokens[bankIdx]}
               </button>
@@ -574,10 +580,10 @@ function WordBankCard({
               onClick={() => toggleIndex(idx)}
               lang="it"
               className={cn(
-                "inline-flex min-h-11 items-center rounded-xl border border-b-4 px-3.5 text-sm font-semibold transition-all",
+                "inline-flex min-h-11 items-center rounded-xl px-3.5 text-sm font-bold transition-all",
                 isUsed
-                  ? "border-border/40 bg-secondary/40 text-transparent select-none"
-                  : "border-border bg-card text-foreground shadow-xs hover:border-primary/40 hover:bg-accent/40 active:translate-y-0.5"
+                  ? "border-[1.5px] border-dashed border-parla-ink/30 bg-secondary/40 text-transparent select-none"
+                  : "parla-btn bg-card text-foreground hover:bg-secondary"
               )}
             >
               {token}
@@ -998,6 +1004,104 @@ function DialogueChoiceCard({
   );
 }
 
+function TypeOpenCard({
+  exercise,
+  disabled,
+  typedAnswer,
+  onChangeTypedAnswer,
+  noAudioMode,
+}: {
+  exercise: TypeOpenExercise;
+  disabled: boolean;
+  typedAnswer: string;
+  onChangeTypedAnswer: (value: string) => void;
+  noAudioMode: boolean;
+}) {
+  const [showHint, setShowHint] = React.useState(false);
+
+  React.useEffect(() => {
+    setShowHint(false);
+  }, [exercise.id]);
+
+  return (
+    <div className="space-y-4">
+      <div className="parla-card rounded-2xl bg-card p-5">
+        <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-accent-foreground">
+          <PenLine aria-hidden="true" className="size-3.5" />
+          <span>Napiši odgovor na talijanskom</span>
+        </div>
+        <p className="mt-3 font-brand-serif text-lg font-bold leading-snug text-foreground sm:text-xl">
+          {exercise.taskPromptHr}
+        </p>
+      </div>
+
+      <div className="space-y-2.5">
+        <textarea
+          value={typedAnswer}
+          onChange={(e) => onChangeTypedAnswer(e.target.value)}
+          disabled={disabled}
+          rows={3}
+          lang="it"
+          autoComplete="off"
+          autoCorrect="off"
+          spellCheck={false}
+          placeholder="Napiši svoj odgovor na talijanskom..."
+          aria-label="Odgovor na talijanskom"
+          className="w-full resize-none rounded-2xl border-2 border-border bg-card px-4 py-3 text-base font-medium text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none disabled:opacity-60"
+        />
+
+        <div className="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            onClick={() => setShowHint((prev) => !prev)}
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-border bg-secondary/60 px-3 text-xs font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+          >
+            {showHint ? (
+              <EyeOff aria-hidden="true" className="size-3.5" />
+            ) : (
+              <Eye aria-hidden="true" className="size-3.5" />
+            )}
+            <span>{showHint ? "Sakrij primjer" : "Pokaži primjer"}</span>
+          </button>
+        </div>
+
+        {showHint && (
+          <div className="rounded-2xl border border-border/80 bg-secondary/50 px-4 py-3 text-sm">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                Primjer odgovora
+              </span>
+              {!noAudioMode && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    speakItalian(exercise.sampleAnswerIt, { rate: 0.9 })
+                  }
+                  aria-label="Poslušaj primjer odgovora"
+                  className="inline-flex size-8 items-center justify-center rounded-lg text-primary hover:bg-accent"
+                >
+                  <Volume2 aria-hidden="true" className="size-4" />
+                </button>
+              )}
+            </div>
+            <p className="mt-1 font-semibold text-foreground" lang="it">
+              <InteractiveItalianText
+                text={exercise.sampleAnswerIt}
+                sentenceHr={exercise.sampleAnswerHr ?? exercise.taskPromptHr}
+              />
+            </p>
+            {exercise.sampleAnswerHr && (
+              <p className="mt-0.5 text-xs text-muted-foreground">
+                {exercise.sampleAnswerHr}
+              </p>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export function ExerciseRenderer({
   exercise,
   disabled,
@@ -1010,6 +1114,8 @@ export function ExerciseRenderer({
   onSwitchSpeakFallback,
   noAudioMode,
   onSwitchNoAudio,
+  typedAnswer = "",
+  onChangeTypedAnswer,
 }: ExerciseRendererProps) {
   switch (exercise.type) {
     case "match_pairs":
@@ -1075,6 +1181,16 @@ export function ExerciseRenderer({
           onFallbackSelectionChange={onChangeTokens}
           fallbackMode={speakFallbackMode}
           onSwitchToFallback={onSwitchSpeakFallback}
+        />
+      );
+    case "type_open":
+      return (
+        <TypeOpenCard
+          exercise={exercise}
+          disabled={disabled}
+          typedAnswer={typedAnswer}
+          onChangeTypedAnswer={onChangeTypedAnswer ?? (() => {})}
+          noAudioMode={noAudioMode}
         />
       );
   }

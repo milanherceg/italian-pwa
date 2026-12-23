@@ -1,0 +1,2196 @@
+{
+  "moduleId": "B1.05",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.05.L1",
+        "moduleId": "B1.05",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Čestice 'ci' i 'ne' — zamjena za mjesto i količinu",
+        "objectiveHr": "Naučiti kada 'ci' zamjenjuje mjesto ili dopunu s prijedlogom 'a', a kada 'ne' zamjenjuje količinu ili dopunu s prijedlogom 'di', te ih pravilno smjestiti u rečenicu tijekom vožnje metroom kroz Milano.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "particle_ci",
+          "particle_ne",
+          "partitive_ne"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "'Ci' za mjesto, 'ne' za količinu",
+        "conciseRuleHr": "Čestica 'ci' zamjenjuje već spomenuto mjesto („a Milano“, „in metro“, „al bar“) ili dopunu s prijedlogom 'a' („pensare a qualcosa“ postaje „pensarci“). Čestica 'ne' zamjenjuje dopunu s prijedlogom 'di' („parlare di qualcosa“ postaje „parlarne“) i, što je najvažnije, dio neke količine: kad izgovorite broj ili količinu bez imenice, 'ne' je obavezan. Obje čestice stoje ispred konjugiranog glagola, a iza infinitiva se spajaju s njim („andarci“, „parlarne“).",
+        "quickHookHr": "U čemu je fora? Hrvatski kaže „Imaš li karte? Imam dvije.“ i ništa ne dodaje, a talijanski bez 'ne' zvuči krnje: „Ne ho due.“ Isto vrijedi za mjesto: „Vai ai Navigli? Sì, ci vado.“ — 'ci' stoji ondje gdje mi kažemo „tamo“ ili mjesto jednostavno prešutimo.",
+        "patternFormula": "ci / ne + konjugirani glagol · infinitiv + -ci / -ne (andarci, parlarne)",
+        "patternTable": [
+          {
+            "cue": "mjesto (a / in / da + mjesto)",
+            "form": "ci",
+            "example": "Vai spesso ai Navigli? Sì, ci vado ogni venerdì."
+          },
+          {
+            "cue": "a + nešto (pensare a, credere a)",
+            "form": "ci",
+            "example": "Hai pensato al biglietto? No, non ci ho pensato."
+          },
+          {
+            "cue": "količina bez imenice",
+            "form": "ne",
+            "example": "Quanti biglietti hai? Ne ho due."
+          },
+          {
+            "cue": "di + nešto (parlare di, avere bisogno di)",
+            "form": "ne",
+            "example": "Del ritardo? Non ne so niente."
+          },
+          {
+            "cue": "uz infinitiv",
+            "form": "-ci / -ne",
+            "example": "Devo andarci domani, ma non voglio parlarne adesso."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izostavljena količina",
+            "croatianLogicHr": "U hrvatskom je dovoljno reći „Imam dvije.“ — imenica se podrazumijeva i ništa je ne zamjenjuje.",
+            "italianLogicHr": "Talijanski mora upotrijebiti 'ne' kao zamjenu za izostavljenu imenicu: „Ne ho due.“ Bez njega je rečenica gramatički nepotpuna.",
+            "takeawayHr": "Čim izgovorite broj ili količinu bez imenice, ispred glagola stavite 'ne'."
+          },
+          {
+            "aspectHr": "Već spomenuto mjesto",
+            "croatianLogicHr": "Hrvatski kaže „Idem tamo.“ ili samo „Idem.“ i mjesto često prešuti.",
+            "italianLogicHr": "Talijanski gotovo uvijek dodaje 'ci': „Ci vado.“ Samo „Vado.“ zvuči odsječeno, kao da nešto nedostaje.",
+            "takeawayHr": "Ako je mjesto već spomenuto, recite 'ci' umjesto da ga ponavljate ili prešućujete."
+          },
+          {
+            "aspectHr": "Glagoli s prijedlogom",
+            "croatianLogicHr": "Mi kažemo „mislim na to“ ili „govorim o tome“ — zamjenica nosi prijedlog sa sobom.",
+            "italianLogicHr": "Talijanski prijedlog „sakrije“ u česticu: 'a' + nešto postaje 'ci' („ci penso“), a 'di' + nešto postaje 'ne' („ne parlo“).",
+            "takeawayHr": "Najprije provjerite koji prijedlog glagol traži, a onda izaberite 'ci' ili 'ne'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Izostavljanje čestice 'ne' uz brojeve: „Ho due.“ umjesto „Ne ho due.“ — najčešća pogreška govornika hrvatskog.",
+          "Miješanje čestica kod glagola s prijedlogom: „Ci ho bisogno.“ umjesto „Ne ho bisogno.“, jer 'avere bisogno' traži 'di', a ne 'a'.",
+          "Zaboravljanje slaganja participa s partitivnim 'ne' u prošlom vremenu: „Di mele ne ho comprato tre.“ umjesto „Di mele ne ho comprate tre.“"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Quanti biglietti hai? Ho due.",
+            "right": "Quanti biglietti hai? Ne ho due.",
+            "explanationHr": "Broj bez imenice uvijek traži česticu 'ne' ispred glagola."
+          },
+          {
+            "wrong": "Vai al Duomo? Sì, vado.",
+            "right": "Vai al Duomo? Sì, ci vado.",
+            "explanationHr": "Već spomenuto mjesto zamjenjuje se česticom 'ci'."
+          },
+          {
+            "wrong": "Hai bisogno della mappa? Sì, ci ho bisogno.",
+            "right": "Hai bisogno della mappa? Sì, ne ho bisogno.",
+            "explanationHr": "Izraz 'avere bisogno di' traži 'ne', a ne 'ci'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Abito a Milano da due anni e ci sto benissimo.",
+            "translationHr": "U Milanu živim već dvije godine i jako mi je lijepo ovdje.",
+            "highlight": "ci sto"
+          },
+          {
+            "italian": "Quante fermate mancano? Ne mancano ancora tre.",
+            "translationHr": "Koliko je još stanica? Još tri.",
+            "highlight": "Ne mancano"
+          },
+          {
+            "italian": "Non credo a quello che dice, non ci credo proprio.",
+            "translationHr": "Ne vjerujem u to što govori, uopće ne vjerujem.",
+            "highlight": "ci credo"
+          },
+          {
+            "italian": "Hai sentito dello sciopero dei mezzi? Sì, ne parlano tutti.",
+            "translationHr": "Jesi li čuo za štrajk javnog prijevoza? Da, svi pričaju o tome.",
+            "highlight": "ne parlano"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "fermata",
+          "italian": "la fermata",
+          "meaningHr": "stanica (autobusa, tramvaja, metroa)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Za metro se kaže i 'stazione', ali u svakodnevnom govoru najčešće se čuje 'fermata'.",
+          "exampleItalian": "Scendiamo alla prossima fermata.",
+          "exampleHr": "Silazimo na sljedećoj stanici."
+        },
+        {
+          "lemma": "linea",
+          "italian": "la linea",
+          "meaningHr": "linija (prijevoza)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Milanske linije metroa označene su bojama: M2 je zelena linija.",
+          "exampleItalian": "La linea verde porta ai Navigli.",
+          "exampleHr": "Zelena linija vodi do Naviglija."
+        },
+        {
+          "lemma": "biglietto",
+          "italian": "il biglietto",
+          "meaningHr": "karta, vozna karta",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Gradska karta u Milanu vrijedi devedeset minuta i uključuje presjedanje.",
+          "exampleItalian": "Ho comprato il biglietto all'edicola.",
+          "exampleHr": "Kupio sam kartu na kiosku."
+        },
+        {
+          "lemma": "cambiare",
+          "italian": "cambiare (linea)",
+          "meaningHr": "presjesti (na drugu liniju)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Za presjedanje Talijani jednostavno kažu 'cambiare' ili 'cambiare linea'.",
+          "exampleItalian": "A Cadorna devi cambiare linea.",
+          "exampleHr": "U Cadorni moraš presjesti na drugu liniju."
+        },
+        {
+          "lemma": "scendere",
+          "italian": "scendere",
+          "meaningHr": "sići, izaći (iz vozila)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip je nepravilan ('sceso'), a u prošlom vremenu glagol ide s pomoćnim glagolom 'essere'.",
+          "exampleItalian": "Scendo a Porta Genova.",
+          "exampleHr": "Izlazim na Porta Genovi."
+        },
+        {
+          "lemma": "salire",
+          "italian": "salire",
+          "meaningHr": "ući (u vozilo), popeti se",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Prezent je nepravilan: 'salgo, sali, sale, saliamo, salite, salgono'.",
+          "exampleItalian": "Sali in metro con me?",
+          "exampleHr": "Ideš li sa mnom metroom?"
+        },
+        {
+          "lemma": "tornello",
+          "italian": "il tornello",
+          "meaningHr": "okretna rampa (na ulazu u metro)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Na ulazu i izlazu iz milanskog metroa kartu prislanjate na čitač uz rampu.",
+          "exampleItalian": "Il tornello non legge il mio biglietto.",
+          "exampleHr": "Rampa mi ne očitava kartu."
+        },
+        {
+          "lemma": "banchina",
+          "italian": "la banchina",
+          "meaningHr": "peron",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U metrou se kaže 'banchina', a na željezničkoj stanici često se govori o kolosijeku ('binario').",
+          "exampleItalian": "Aspettiamo sulla banchina.",
+          "exampleHr": "Čekamo na peronu."
+        },
+        {
+          "lemma": "esserci",
+          "italian": "esserci",
+          "meaningHr": "biti (negdje), postojati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Temelj izraza „c'è“ i „ci sono“; u spoju s 'ne' daje „ce n'è“ i „ce ne sono“.",
+          "exampleItalian": "Alla fermata c'è sempre tanta gente.",
+          "exampleHr": "Na stanici je uvijek puno ljudi."
+        },
+        {
+          "lemma": "pensarci",
+          "italian": "pensarci",
+          "meaningHr": "misliti na to, pobrinuti se za to",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nastaje od 'pensare a qualcosa'; izraz „ci penso io“ znači „ja ću se pobrinuti“.",
+          "exampleItalian": "Non preoccuparti, ci penso io.",
+          "exampleHr": "Ne brini, ja ću se pobrinuti za to."
+        },
+        {
+          "lemma": "crederci",
+          "italian": "crederci",
+          "meaningHr": "vjerovati u to",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nastaje od 'credere a qualcosa'; „Non ci credo!“ znači i „Ne mogu vjerovati!“.",
+          "exampleItalian": "Non ci credo, il treno è puntuale!",
+          "exampleHr": "Ne mogu vjerovati, vlak je točan!"
+        },
+        {
+          "lemma": "parlarne",
+          "italian": "parlarne",
+          "meaningHr": "razgovarati o tome",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nastaje od 'parlare di qualcosa'; čestica 'ne' preuzima dopunu s prijedlogom 'di'.",
+          "exampleItalian": "Ne parliamo stasera a cena.",
+          "exampleHr": "Razgovarat ćemo o tome večeras na večeri."
+        },
+        {
+          "lemma": "averne bisogno",
+          "italian": "averne bisogno",
+          "meaningHr": "trebati to",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Nastaje od 'avere bisogno di', zato uvijek ide 'ne', nikada 'ci'.",
+          "exampleItalian": "Ti presto la mappa se ne hai bisogno.",
+          "exampleHr": "Posudit ću ti plan grada ako ti treba."
+        },
+        {
+          "lemma": "quanto",
+          "italian": "quanto / quanti",
+          "meaningHr": "koliko",
+          "partOfSpeechHr": "upitni pridjev i zamjenica",
+          "usageNoteHr": "U odgovoru na pitanje s 'quanti' ili 'quante' gotovo uvijek dolazi čestica 'ne'.",
+          "exampleItalian": "Di biglietti ne compro due, uno per me e uno per Luca.",
+          "exampleHr": "Kupit ću dvije karte, jednu za sebe i jednu za Lucu."
+        },
+        {
+          "lemma": "Navigli",
+          "italian": "i Navigli",
+          "meaningHr": "Navigli, milanska četvrt uz kanale",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Talijani kažu 'andare ai Navigli', s članom u množini, jer je riječ o kanalima.",
+          "exampleItalian": "Il venerdì sera andiamo ai Navigli per l'aperitivo.",
+          "exampleHr": "Petkom navečer idemo na Navigli na aperitiv."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana, Hrvatica koja je nedavno počela raditi u Milanu, i njezina kolegica Giulia ulaze u metro na stanici Centrale i dogovaraju kako će stići do Naviglija.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Allora, vieni ai Navigli stasera? Ci vado con i colleghi dopo il lavoro.",
+            "translationHr": "Dakle, dolaziš li večeras na Navigli? Idem onamo s kolegama nakon posla.",
+            "noteHr": "„Ci vado“ – 'ci' zamjenjuje „ai Navigli“, pa mjesto ne treba ponavljati."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, ci vengo volentieri! Ma non ci sono mai stata. Come ci arrivo?",
+            "translationHr": "Da, rado dolazim! Ali nikad nisam bila ondje. Kako ću stići?",
+            "noteHr": "„Ci sono stata“ – u prošlom vremenu 'ci' stoji ispred pomoćnog glagola."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Facilissimo. Prendi la linea verde, la M2, e scendi a Porta Genova. Ci vogliono venti minuti.",
+            "translationHr": "Lako. Uzmeš zelenu liniju, M2, i izađeš na Porta Genovi. Treba dvadesetak minuta.",
+            "noteHr": "„Ci vogliono“ znači „potrebno je“ – idiomatsko 'ci' koje ćemo detaljnije obraditi u sljedećoj lekciji."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Perfetto. Hai un biglietto in più? Io non ne ho più nemmeno uno.",
+            "translationHr": "Savršeno. Imaš li jednu kartu viška? Ja više nemam nijednu.",
+            "noteHr": "„Non ne ho più nemmeno uno“ – 'ne' zamjenjuje karte, a 'uno' ostaje kao broj."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Aspetta, controllo… Sì, ne ho due. Uno è tuo, me lo ridai domani.",
+            "translationHr": "Čekaj, da provjerim… Da, imam dvije. Jedna je tvoja, vratit ćeš mi je sutra.",
+            "noteHr": "„Ne ho due“ – bez čestice 'ne' rečenica bi bila nepotpuna."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Grazie mille! E al ritorno? La metro funziona anche di notte?",
+            "translationHr": "Hvala ti puno! A povratak? Vozi li metro i noću?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Fino a mezzanotte e mezza circa. Ma non pensarci adesso, ci pensiamo dopo.",
+            "translationHr": "Otprilike do pola jedan iza ponoći. Ali ne razmišljaj sada o tome, smislit ćemo poslije.",
+            "noteHr": "„Pensarci“ – uz infinitiv se 'ci' spaja s glagolom."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Hai ragione. Ma dimmi, quanti colleghi ci saranno? Ne conosco solo due.",
+            "translationHr": "Imaš pravo. Ali reci mi, koliko će kolega biti ondje? Poznajem samo dvoje.",
+            "noteHr": "„Ci saranno“ je futur od 'esserci', a u „ne conosco“ čestica 'ne' zamjenjuje kolege."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Saremo in otto, credo. Tranquilla, sono simpatici. E di lavoro non ne parliamo, promesso!",
+            "translationHr": "Bit će nas osmero, mislim. Bez brige, simpatični su. A o poslu nećemo pričati, obećavam!",
+            "noteHr": "„Non ne parliamo“ – 'ne' ponavlja istaknuti dio „di lavoro“ s početka rečenice."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Allora ci sto! Dobbiamo cambiare linea a Cadorna?",
+            "translationHr": "Onda sam za! Moramo li presjesti u Cadorni?",
+            "noteHr": "„Starci“ u značenju „pristati, biti za“ vrlo je čest kolokvijalni izraz."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "No, restiamo sul treno: la verde va dritta fino a Porta Genova.",
+            "translationHr": "Ne, ostajemo u vlaku: zelena ide ravno do Porta Genove.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Vai spesso a Brera? Sì, ___ vado ogni sabato.",
+          "answer": "ci",
+          "distractors": [
+            "ne",
+            "lo",
+            "la"
+          ],
+          "translationHr": "Ideš li često u Breru? Da, idem onamo svake subote.",
+          "grammarTag": "particle_ci",
+          "explanationHr": "Čestica 'ci' zamjenjuje već spomenuto mjesto „a Brera“.",
+          "whyExplanationHr": "Talijanski ne voli ostaviti glagol kretanja bez odredišta: ono što mi prešutimo ili zamijenimo s „tamo“, on zamijeni s 'ci'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Quanti caffè bevi al giorno? ___ bevo almeno tre.",
+          "answer": "Ne",
+          "distractors": [
+            "Ci",
+            "Li",
+            "Lo"
+          ],
+          "translationHr": "Koliko kava popiješ dnevno? Popijem barem tri.",
+          "grammarTag": "partitive_ne",
+          "explanationHr": "Broj bez imenice traži 'ne', koji zamjenjuje „kave“.",
+          "whyExplanationHr": "Zamjenica 'li' značila bi da pijete točno određene kave, sve do jedne, a 'ne' označava dio veće količine."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Hai bisogno di aiuto con la valigia? No, grazie, non ___ ho bisogno.",
+          "answer": "ne",
+          "distractors": [
+            "ci",
+            "lo",
+            "gli"
+          ],
+          "translationHr": "Trebaš li pomoć s kovčegom? Ne, hvala, ne treba mi.",
+          "grammarTag": "particle_ne",
+          "explanationHr": "Izraz 'avere bisogno di' u zamjeni traži 'ne'.",
+          "whyExplanationHr": "Prijedlog 'di' u zamjeni se uvijek pretvara u 'ne', dok bi 'ci' odgovaralo samo prijedlogu 'a' ili mjestu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Non credere a quella storia: io non ___ credo per niente.",
+          "answer": "ci",
+          "distractors": [
+            "ne",
+            "la",
+            "gli"
+          ],
+          "translationHr": "Ne vjeruj toj priči: ja u nju uopće ne vjerujem.",
+          "grammarTag": "particle_ci",
+          "explanationHr": "Dopuna 'credere a qualcosa' zamjenjuje se česticom 'ci'.",
+          "whyExplanationHr": "Kod stvari i ideja dopuna s 'a' postaje 'ci', a 'gli' bi se upotrijebilo samo za osobu („credo a lui“ postaje „gli credo“)."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Della nuova linea M4 ___ parlano tutti i giornali.",
+          "answer": "ne",
+          "distractors": [
+            "ci",
+            "la",
+            "li"
+          ],
+          "translationHr": "O novoj liniji M4 pišu sve novine.",
+          "grammarTag": "particle_ne",
+          "explanationHr": "Glagol 'parlare di' traži 'ne', koji ponavlja istaknuti dio „della nuova linea“.",
+          "whyExplanationHr": "Kad dopunu s 'di' izbacite na početak rečenice radi naglaska, Talijani je ponove česticom 'ne' – bez nje rečenica zvuči nedovršeno."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "andare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Il cinema Anteo? Ci ___ stasera con Marco.",
+          "conjugatedAnswer": "vado",
+          "distractors": [
+            "vai",
+            "andiamo",
+            "vada"
+          ],
+          "translationHr": "Kino Anteo? Idem onamo večeras s Marcom.",
+          "explanationHr": "Prvo lice jednine glagola 'andare' glasi 'vado', a 'ci' stoji ispred njega.",
+          "whyExplanationHr": "Nepravilni glagol 'andare' u prezentu mijenja osnovu („vado, vai, va“), pa ga treba naučiti napamet zajedno s česticom."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Di biglietti ne ___ ancora quattro.",
+          "conjugatedAnswer": "abbiamo",
+          "distractors": [
+            "avete",
+            "hanno",
+            "abbia"
+          ],
+          "translationHr": "Karata imamo još četiri.",
+          "explanationHr": "Prvo lice množine glagola 'avere' glasi 'abbiamo'.",
+          "whyExplanationHr": "Istaknuta dopuna „di biglietti“ ponavlja se česticom 'ne', a glagol se slaže s nama koji karte imamo."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "esserci",
+          "tense": "passato prossimo",
+          "person": "io (ž. r.)",
+          "contextSentenceWithBlank": "A Milano? Sì, ci ___ stata l'anno scorso.",
+          "conjugatedAnswer": "sono",
+          "distractors": [
+            "ho",
+            "sei",
+            "era"
+          ],
+          "translationHr": "U Milanu? Da, bila sam ondje prošle godine.",
+          "explanationHr": "Glagol 'essere' u prošlom vremenu ima pomoćni glagol 'essere': „ci sono stata“.",
+          "whyExplanationHr": "„Ci ho stata“ klasična je pogreška: 'essere' nikad ne ide s pomoćnim glagolom 'avere'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "comprare",
+          "tense": "passato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "Quante mele hai comprato? Ne ho ___ sei.",
+          "conjugatedAnswer": "comprate",
+          "distractors": [
+            "comprato",
+            "comprati",
+            "comprata"
+          ],
+          "translationHr": "Koliko si jabuka kupio? Kupio sam šest.",
+          "explanationHr": "S partitivnim 'ne' particip se slaže s imenicom koju zamjenjuje: „mele“ daje „comprate“.",
+          "whyExplanationHr": "Čestica 'ne' u sebi „nosi“ jabuke (ž. r. mn.), pa im se particip prilagođava, iako se u hrvatskom slaže samo s govornikom."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "pensarci",
+          "tense": "imperativo negativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Non ___ troppo, ne parliamo domani!",
+          "conjugatedAnswer": "pensarci",
+          "distractors": [
+            "pensaci",
+            "ci pensare",
+            "pensarne"
+          ],
+          "translationHr": "Ne razmišljaj previše o tome, razgovarat ćemo sutra!",
+          "explanationHr": "Niječni imperativ za 'tu' gradi se od 'non' i infinitiva, a 'ci' se spaja s infinitivom.",
+          "whyExplanationHr": "Oblik 'pensaci' je potvrdni („razmisli o tome“); u niječnom obliku vraća se infinitiv, a čestica se i dalje lijepi na kraj."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Idem onamo svaki dan metroom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ci vado ogni giorno in metro.",
+          "acceptableVariants": [
+            "Ci vado tutti i giorni in metro.",
+            "Ci vado in metro ogni giorno."
+          ],
+          "keyGrammarPointHr": "Čestica 'ci' zamjenjuje već spomenuto mjesto i stoji ispred glagola."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Karata imam još samo dvije.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Di biglietti ne ho solo due.",
+          "acceptableVariants": [
+            "Ne ho solo due, di biglietti.",
+            "Di biglietti ne ho soltanto due."
+          ],
+          "keyGrammarPointHr": "Broj bez imenice traži 'ne', a istaknuta dopuna ponavlja se česticom."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ne brini, ja ću se pobrinuti za to.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non preoccuparti, ci penso io.",
+          "acceptableVariants": [
+            "Tranquillo, ci penso io.",
+            "Non ti preoccupare, ci penso io."
+          ],
+          "keyGrammarPointHr": "„Ci penso io“ ustaljen je izraz za preuzimanje brige o nečemu."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "O tome ćemo razgovarati sutra u uredu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Ne parliamo domani in ufficio.",
+          "acceptableVariants": [
+            "Domani ne parliamo in ufficio.",
+            "Ne parleremo domani in ufficio."
+          ],
+          "keyGrammarPointHr": "Glagol 'parlare di' u zamjeni traži 'ne'; prezent se često koristi za blisku budućnost."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Kolegica te pita ideš li na Navigli; reci da ideš onamo večeras.",
+          "targetItalian": "Sì, ci vado stasera.",
+          "acceptableVariants": [
+            "Sì, stasera ci vado."
+          ],
+          "whyExplanationHr": "Odgovor bez 'ci' zvučao bi odsječeno, kao da niste dovršili misao.",
+          "sampleAnswerHr": "Da, idem tamo večeras."
+        },
+        {
+          "cueHr": "Netko te pita koliko braće i sestara imaš; reci da imaš dvoje.",
+          "targetItalian": "Ne ho due.",
+          "acceptableVariants": [
+            "Ne ho due, un fratello e una sorella."
+          ],
+          "whyExplanationHr": "Broj bez imenice uvijek traži česticu 'ne' ispred glagola.",
+          "sampleAnswerHr": "Imam ih dva."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.05.L2",
+        "moduleId": "B1.05",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Ustaljeni glagoli s 'ci' i 'ne' (volerci, metterci, andarsene)",
+        "objectiveHr": "Usvojiti najčešće idiomatske glagole s česticama – 'volerci', 'metterci', 'andarsene', 'entrarci', 'tenerci', 'farcela' i 'non poterne più' – te ih razlikovati po značenju i konstrukciji.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "volerci_metterci",
+          "pronominal_verbs",
+          "particle_idioms"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "„Ci vuole“ ili „ci metto“? Glagoli kojima čestica mijenja značenje",
+        "conciseRuleHr": "Neki glagoli s česticom dobivaju novo, ustaljeno značenje. 'Volerci' znači „biti potrebno“ i slaže se s onim što je potrebno („ci vuole un'ora“, „ci vogliono due ore“), a 'metterci' znači „trebati nekome (vremena)“ i slaže se s osobom („io ci metto un'ora“). 'Andarsene' (otići, maknuti se) spaja dvije čestice: „me ne vado, te ne vai, se ne va“. Slično se ponašaju 'entrarci' (imati veze), 'tenerci' (biti stalo) i 'non poterne più' (ne moći više izdržati).",
+        "quickHookHr": "U čemu je fora? Hrvatsko „treba mi sat vremena“ ima dva talijanska lica: bezlično „ci vuole un'ora“ (općenito treba) i osobno „ci metto un'ora“ (meni treba). Zapitajte se: govorim li o putu ili o sebi?",
+        "patternFormula": "ci vuole + jednina / ci vogliono + množina · (io) ci metto + vrijeme · me / te / se / ce / ve / se + ne + andare",
+        "patternTable": [
+          {
+            "cue": "volerci (bezlično)",
+            "form": "ci vuole / ci vogliono",
+            "example": "Per arrivare in Duomo ci vogliono quindici minuti."
+          },
+          {
+            "cue": "metterci (osobno)",
+            "form": "ci metto, ci metti, ci mette…",
+            "example": "Con la bici ci metto dieci minuti."
+          },
+          {
+            "cue": "andarsene",
+            "form": "me ne vado, te ne vai, se ne va…",
+            "example": "È tardi, me ne vado a casa."
+          },
+          {
+            "cue": "entrarci",
+            "form": "c'entra / non c'entra",
+            "example": "Il ritardo non c'entra niente con lo sciopero."
+          },
+          {
+            "cue": "non poterne più",
+            "form": "non ne posso più",
+            "example": "Questo caldo in metro: non ne posso più!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "„Treba“ za vrijeme",
+            "croatianLogicHr": "Hrvatski koristi isti glagol za općenito i osobno trajanje: „Treba sat vremena.“ i „Treba mi sat vremena.“",
+            "italianLogicHr": "Talijanski razlikuje bezlično 'ci vuole' (koliko traje put) i osobno 'ci metto' (koliko meni treba); 'volerci' se slaže s vremenom, a 'metterci' s osobom.",
+            "takeawayHr": "Ako u rečenici postoji osoba koja nešto radi, posegnite za glagolom 'metterci'."
+          },
+          {
+            "aspectHr": "Odlazak",
+            "croatianLogicHr": "Kažemo samo „Odlazim.“ ili „Idem.“",
+            "italianLogicHr": "„Me ne vado“ naglašava odlazak s nekog mjesta i zvuči prirodnije od golog 'vado', koje traži odredište.",
+            "takeawayHr": "Kad odlazite, a ne kažete kamo, recite „me ne vado“."
+          },
+          {
+            "aspectHr": "„Nema veze“",
+            "croatianLogicHr": "„To nema veze s tim.“",
+            "italianLogicHr": "„Non c'entra“ – glagol 'entrarci' doslovno znači „ulaziti u to“, tj. biti dio priče.",
+            "takeawayHr": "Za nepovezanost ili nevažnost upotrijebite „non c'entra“."
+          }
+        ],
+        "commonTrapsHr": [
+          "Brkanje 'ci vuole' i 'ci metto': „Io ci vuole un'ora.“ nije moguće – uz osobu ide „ci metto“.",
+          "Neslaganje glagola 'volerci' s množinom: „Ci vuole due ore.“ umjesto „Ci vogliono due ore.“",
+          "Izostavljanje čestice 'ne' u glagolu 'andarsene': „Mi vado.“ umjesto „Me ne vado.“"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Ci vuole tre fermate.",
+            "right": "Ci vogliono tre fermate.",
+            "explanationHr": "Glagol 'volerci' slaže se s onim što je potrebno, a „tre fermate“ je množina."
+          },
+          {
+            "wrong": "Io ci vuole mezz'ora per arrivare.",
+            "right": "Io ci metto mezz'ora per arrivare.",
+            "explanationHr": "Kad navodite osobu, koristite glagol 'metterci'."
+          },
+          {
+            "wrong": "È tardi, mi vado.",
+            "right": "È tardi, me ne vado.",
+            "explanationHr": "Glagol 'andarsene' traži obje čestice, a 'mi' ispred 'ne' prelazi u 'me'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Da Centrale ai Navigli ci vogliono venticinque minuti.",
+            "translationHr": "Od Centralea do Naviglija treba dvadeset i pet minuta.",
+            "highlight": "ci vogliono"
+          },
+          {
+            "italian": "Di solito ci metto un quarto d'ora ad arrivare in ufficio.",
+            "translationHr": "Obično mi treba četvrt sata da stignem u ured.",
+            "highlight": "ci metto"
+          },
+          {
+            "italian": "Se ne sono andati senza salutare.",
+            "translationHr": "Otišli su bez pozdrava.",
+            "highlight": "Se ne sono andati"
+          },
+          {
+            "italian": "Ci tengo molto a questo progetto.",
+            "translationHr": "Jako mi je stalo do ovog projekta.",
+            "highlight": "Ci tengo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "volerci",
+          "italian": "volerci",
+          "meaningHr": "biti potreban (vrijeme, trud, stvari)",
+          "partOfSpeechHr": "bezlični glagol",
+          "usageNoteHr": "Slaže se s onim što je potrebno: „ci vuole“ za jedninu, „ci vogliono“ za množinu.",
+          "exampleItalian": "Per questo lavoro ci vuole pazienza.",
+          "exampleHr": "Za ovaj posao potrebno je strpljenje."
+        },
+        {
+          "lemma": "metterci",
+          "italian": "metterci",
+          "meaningHr": "trebati (nekome vremena)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uvijek ima osobu kao subjekt: „ci metto, ci metti, ci mette“.",
+          "exampleItalian": "Quanto ci metti a prepararti?",
+          "exampleHr": "Koliko ti treba da se spremiš?"
+        },
+        {
+          "lemma": "andarsene",
+          "italian": "andarsene",
+          "meaningHr": "otići, maknuti se",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U prošlom vremenu ide s 'essere': „me ne sono andato“ ili „me ne sono andata“.",
+          "exampleItalian": "Dopo l'aperitivo ce ne andiamo a casa.",
+          "exampleHr": "Nakon aperitiva idemo kući."
+        },
+        {
+          "lemma": "entrarci",
+          "italian": "entrarci",
+          "meaningHr": "imati veze (s nečim)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Najčešće u pitanju „Che c'entra?“ (Kakve to ima veze?) ili u nijekanju.",
+          "exampleItalian": "Io non c'entro niente con questa storia.",
+          "exampleHr": "Ja nemam nikakve veze s tom pričom."
+        },
+        {
+          "lemma": "tenerci",
+          "italian": "tenerci",
+          "meaningHr": "biti stalo (do nečega)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Gradi se s prijedlogom 'a': „ci tengo a te“, „ci tengo a venire“.",
+          "exampleItalian": "Ci tengo ad arrivare puntuale.",
+          "exampleHr": "Stalo mi je da stignem na vrijeme."
+        },
+        {
+          "lemma": "farcela",
+          "italian": "farcela",
+          "meaningHr": "uspjeti, izaći na kraj",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Spaja 'ci' i 'la': „ce la faccio, ce la fai“; „Non ce la faccio più“ znači da ste na izmaku snaga.",
+          "exampleItalian": "Ce la facciamo a prendere l'ultima metro?",
+          "exampleHr": "Hoćemo li stići na zadnji metro?"
+        },
+        {
+          "lemma": "non poterne più",
+          "italian": "non poterne più",
+          "meaningHr": "ne moći više izdržati",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Izražava zasićenost ili umor; 'ne' upućuje na ono što nas muči.",
+          "exampleItalian": "Di questo traffico non ne posso più.",
+          "exampleHr": "Ne mogu više podnijeti ovaj promet."
+        },
+        {
+          "lemma": "starci",
+          "italian": "starci",
+          "meaningHr": "pristati; stati (u prostor)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Ima dva značenja: „ci sto“ znači „pristajem“, a „non ci sta“ znači „ne stane unutra“.",
+          "exampleItalian": "In questa valigia non ci sta più niente.",
+          "exampleHr": "U ovaj kovčeg ne stane više ništa."
+        },
+        {
+          "lemma": "vederci",
+          "italian": "vederci",
+          "meaningHr": "vidjeti (dobro), imati dobar vid",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uz 'ci' glagol označava sposobnost vida: „non ci vedo bene“.",
+          "exampleItalian": "Senza occhiali non ci vedo.",
+          "exampleHr": "Bez naočala ne vidim."
+        },
+        {
+          "lemma": "averne abbastanza",
+          "italian": "averne abbastanza",
+          "meaningHr": "biti sit nečega",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Kolokvijalno i odlučno; 'ne' zamjenjuje ono čega vam je dosta.",
+          "exampleItalian": "Ne ho abbastanza di questi ritardi.",
+          "exampleHr": "Dosta mi je ovih kašnjenja."
+        },
+        {
+          "lemma": "valerne la pena",
+          "italian": "valerne la pena",
+          "meaningHr": "isplatiti se, vrijediti truda",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Najčešće u trećem licu jednine: „ne vale la pena“.",
+          "exampleItalian": "Il quartiere è lontano, ma ne vale la pena.",
+          "exampleHr": "Kvart je daleko, ali isplati se."
+        },
+        {
+          "lemma": "rendersene conto",
+          "italian": "rendersene conto",
+          "meaningHr": "shvatiti, postati svjestan",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Spaja povratnu zamjenicu i 'ne': „me ne rendo conto“, „te ne rendi conto“.",
+          "exampleItalian": "Non me ne sono reso conto subito.",
+          "exampleHr": "Nisam to odmah shvatio."
+        },
+        {
+          "lemma": "quarto d'ora",
+          "italian": "il quarto d'ora",
+          "meaningHr": "četvrt sata",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Česta mjera trajanja uz „ci vuole“ i „ci metto“.",
+          "exampleItalian": "Ci vuole un quarto d'ora a piedi.",
+          "exampleHr": "Pješice treba četvrt sata."
+        },
+        {
+          "lemma": "ora di punta",
+          "italian": "l'ora di punta",
+          "meaningHr": "špica, vršni sat prometa",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U Milanu je špica obično od osam do devet ujutro i od šest do sedam navečer.",
+          "exampleItalian": "All'ora di punta in metro non ci si muove.",
+          "exampleHr": "U špici se u metrou ne možeš ni pomaknuti."
+        },
+        {
+          "lemma": "sciopero",
+          "italian": "lo sciopero",
+          "meaningHr": "štrajk",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Štrajkovi javnog prijevoza u Italiji najavljuju se unaprijed, često za petak.",
+          "exampleItalian": "Venerdì c'è sciopero dei mezzi.",
+          "exampleHr": "U petak je štrajk javnog prijevoza."
+        },
+        {
+          "lemma": "mezzi",
+          "italian": "i mezzi (pubblici)",
+          "meaningHr": "javni prijevoz",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "U govoru Talijani obično kažu samo „i mezzi“.",
+          "exampleItalian": "Preferisco i mezzi alla macchina.",
+          "exampleHr": "Više volim javni prijevoz nego auto."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Petak navečer, špica na stanici Cadorna. Ana i Luca, kolega iz ureda, čekaju zakašnjeli vlak linije M2 prema Naviglijima.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Luca",
+            "italian": "Ancora dieci minuti di attesa? Non ne posso più di questi ritardi!",
+            "translationHr": "Još deset minuta čekanja? Ne mogu više podnijeti ova kašnjenja!",
+            "noteHr": "„Non ne posso più“ – 'ne' se odnosi na „di questi ritardi“."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Calma, Luca. Oggi c'è lo sciopero parziale, lo dice anche il tabellone.",
+            "translationHr": "Polako, Luca. Danas je djelomični štrajk, piše i na ploči.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Lo sciopero? E io che c'entro? Devo essere ai Navigli alle sette!",
+            "translationHr": "Štrajk? A kakve to veze ima sa mnom? Moram biti na Naviglijima u sedam!",
+            "noteHr": "„Che c'entro?“ – doslovno „kako ja ulazim u to?“, tj. „kakve to ima veze sa mnom?“"
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Da qui ci vogliono quindici minuti, se il treno arriva. Ce la fai, tranquillo.",
+            "translationHr": "Odavde treba petnaest minuta, ako vlak dođe. Stići ćeš, bez brige.",
+            "noteHr": "„Ci vogliono“ slaže se s „quindici minuti“, a „ce la fai“ znači „uspjet ćeš“."
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Tu sei ottimista. Io a piedi ci metterei almeno quaranta minuti.",
+            "translationHr": "Ti si optimistkinja. Meni bi pješice trebalo barem četrdeset minuta.",
+            "noteHr": "„Ci metterei“ – osobni glagol 'metterci' u kondicionalu."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "E allora aspettiamo. Ma perché ci tieni tanto a essere puntuale stasera?",
+            "translationHr": "Onda čekamo. Ali zašto ti je večeras toliko stalo do točnosti?",
+            "noteHr": "„Tenerci a“ znači „biti stalo do nečega“."
+          },
+          {
+            "speaker": "Luca",
+            "italian": "C'è anche Chiara, la ragazza del marketing. Ci tengo a fare bella figura.",
+            "translationHr": "Dolazi i Chiara, djevojka iz marketinga. Stalo mi je da ostavim dobar dojam.",
+            "noteHr": "„Fare bella figura“ ključan je talijanski pojam: ostaviti dobar dojam."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ah, adesso capisco! Allora ne vale la pena aspettare un po'.",
+            "translationHr": "Aha, sada shvaćam! Onda se isplati malo pričekati.",
+            "noteHr": "„Ne vale la pena“ – isplati se; 'ne' upućuje na trud čekanja."
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Ecco il treno, finalmente! Ma è pieno… non ci stiamo tutti e due.",
+            "translationHr": "Evo vlaka, napokon! Ali pun je… nećemo stati oboje.",
+            "noteHr": "„Starci“ – stati u prostor; „non ci stiamo“ znači da za nas nema mjesta."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ci stiamo, ci stiamo: spingi un po'! E se perdiamo anche questo, ce ne andiamo in taxi.",
+            "translationHr": "Stat ćemo, stat ćemo: gurni malo! A ako propustimo i ovaj, idemo taksijem.",
+            "noteHr": "„Ce ne andiamo“ – 'andarsene' u prvom licu množine: 'ci' prelazi u 'ce' ispred 'ne'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Per andare da Cadorna a Porta Genova ___ dieci minuti.",
+          "answer": "ci vogliono",
+          "distractors": [
+            "ci vuole",
+            "ci metto",
+            "ne vogliono"
+          ],
+          "translationHr": "Od Cadorne do Porta Genove treba deset minuta.",
+          "grammarTag": "volerci",
+          "explanationHr": "Glagol 'volerci' slaže se s „dieci minuti“, koje je u množini.",
+          "whyExplanationHr": "Hrvatsko „treba“ je nepromjenjivo, a talijanski glagol prati broj onoga što je potrebno."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Di solito io ___ venti minuti ad arrivare in ufficio.",
+          "answer": "ci metto",
+          "distractors": [
+            "ci vogliono",
+            "ci vuole",
+            "ne metto"
+          ],
+          "translationHr": "Obično mi treba dvadeset minuta da stignem u ured.",
+          "grammarTag": "metterci",
+          "explanationHr": "Uz osobu 'io' ide osobni glagol 'metterci'.",
+          "whyExplanationHr": "Glagol 'volerci' je bezličan i ne može imati 'io' kao subjekt; čim kažete tko troši vrijeme, prelazite na 'metterci'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Questa festa è noiosa: io ___ vado.",
+          "answer": "me ne",
+          "distractors": [
+            "mi ne",
+            "me ci",
+            "ne me"
+          ],
+          "translationHr": "Ova je zabava dosadna: ja odlazim.",
+          "grammarTag": "andarsene",
+          "explanationHr": "Glagol 'andarsene' u prvom licu jednine glasi „me ne vado“.",
+          "whyExplanationHr": "Ispred 'ne' zamjenica 'mi' prelazi u 'me', jednako kao u spoju „me lo“."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Il mio ritardo non ___ niente con il tuo problema.",
+          "answer": "c'entra",
+          "distractors": [
+            "ci vuole",
+            "ne vale",
+            "ci tiene"
+          ],
+          "translationHr": "Moje kašnjenje nema nikakve veze s tvojim problemom.",
+          "grammarTag": "entrarci",
+          "explanationHr": "Glagol 'entrarci' znači „imati veze“.",
+          "whyExplanationHr": "Doslovan prijevod hrvatskog „nema veze“ Talijanu bi zvučao strano; prirodan izraz je „non c'entra“."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Sono stanchissima, non ___ posso più!",
+          "answer": "ne",
+          "distractors": [
+            "ci",
+            "lo",
+            "la"
+          ],
+          "translationHr": "Strašno sam umorna, ne mogu više!",
+          "grammarTag": "non_poterne_piu",
+          "explanationHr": "Riječ je o ustaljenom izrazu 'non poterne più'.",
+          "whyExplanationHr": "Čestica 'ne' ovdje upućuje na ono što vas iscrpljuje (umor, posao), pa je bez nje izraz nepotpun."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "metterci",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Quanto ci ___ ad arrivare a casa in bici?",
+          "conjugatedAnswer": "metti",
+          "distractors": [
+            "mette",
+            "vuole",
+            "metto"
+          ],
+          "translationHr": "Koliko ti treba da biciklom stigneš kući?",
+          "explanationHr": "Drugo lice jednine glagola 'mettere' glasi 'metti'.",
+          "whyExplanationHr": "Pitate osobu koliko joj treba, pa birate osobni glagol 'metterci' u drugom licu."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "volerci",
+          "tense": "presente indicativo",
+          "person": "3. lice množine",
+          "contextSentenceWithBlank": "Per finire il progetto ci ___ almeno due settimane.",
+          "conjugatedAnswer": "vogliono",
+          "distractors": [
+            "vuole",
+            "mettono",
+            "voglio"
+          ],
+          "translationHr": "Za završetak projekta potrebna su barem dva tjedna.",
+          "explanationHr": "Glagol se slaže s „due settimane“, pa je u trećem licu množine.",
+          "whyExplanationHr": "Subjekt glagola 'volerci' je ono što je potrebno, a ne osoba koja to treba."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "andarsene",
+          "tense": "passato prossimo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Gli ospiti se ne ___ andati verso mezzanotte.",
+          "conjugatedAnswer": "sono",
+          "distractors": [
+            "hanno",
+            "siamo",
+            "è"
+          ],
+          "translationHr": "Gosti su otišli oko ponoći.",
+          "explanationHr": "Glagol 'andarsene' u prošlom vremenu ima pomoćni glagol 'essere'.",
+          "whyExplanationHr": "Glagoli kretanja i svi glagoli s povratnom zamjenicom u prošlom vremenu traže 'essere', nikada 'avere'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "farcela",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Non ce la ___ a finire tutto per domani.",
+          "conjugatedAnswer": "faccio",
+          "distractors": [
+            "fai",
+            "fa",
+            "faccia"
+          ],
+          "translationHr": "Neću uspjeti sve završiti do sutra.",
+          "explanationHr": "Prvo lice jednine glagola 'fare' glasi 'faccio'.",
+          "whyExplanationHr": "U izrazu 'farcela' čestice „ce la“ ostaju nepromijenjene, a mijenja se samo glagol 'fare'."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "tenerci",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Ci ___ molto a questa tradizione di famiglia.",
+          "conjugatedAnswer": "teniamo",
+          "distractors": [
+            "tengono",
+            "tieni",
+            "tenete"
+          ],
+          "translationHr": "Jako nam je stalo do ove obiteljske tradicije.",
+          "explanationHr": "Prvo lice množine glagola 'tenere' glasi 'teniamo'.",
+          "whyExplanationHr": "Hrvatski kaže „stalo nam je“ s dativom, a talijanski ima osobni subjekt: „(noi) ci teniamo“."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Do Duoma treba dvadeset minuta pješice.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Per il Duomo ci vogliono venti minuti a piedi.",
+          "acceptableVariants": [
+            "Ci vogliono venti minuti a piedi per il Duomo.",
+            "Fino al Duomo ci vogliono venti minuti a piedi."
+          ],
+          "keyGrammarPointHr": "Glagol 'volerci' je u množini zbog „venti minuti“."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Meni treba pola sata da stignem na posao.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Io ci metto mezz'ora ad arrivare al lavoro.",
+          "acceptableVariants": [
+            "Ci metto mezz'ora per arrivare al lavoro.",
+            "Ci metto mezz'ora ad arrivare in ufficio."
+          ],
+          "keyGrammarPointHr": "Osobno trajanje izražava se glagolom 'metterci'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Kasno je, idemo kući.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "È tardi, ce ne andiamo a casa.",
+          "acceptableVariants": [
+            "È tardi, andiamocene a casa.",
+            "Si è fatto tardi, ce ne andiamo a casa."
+          ],
+          "keyGrammarPointHr": "Glagol 'andarsene' za 'noi' glasi „ce ne andiamo“."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "To nema nikakve veze sa mnom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Questo non c'entra niente con me.",
+          "acceptableVariants": [
+            "Io non c'entro niente.",
+            "Non c'entra nulla con me."
+          ],
+          "keyGrammarPointHr": "Glagol 'entrarci' u nijekanju znači „nemati veze“."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da više ne možeš podnijeti gužvu u metrou.",
+          "targetItalian": "Non ne posso più della folla in metro.",
+          "acceptableVariants": [
+            "Della folla in metro non ne posso più."
+          ],
+          "whyExplanationHr": "Izraz 'non poterne più' traži 'di' i ono što vas muči.",
+          "sampleAnswerHr": "Ne mogu više podnijeti gužvu u metrou."
+        },
+        {
+          "cueHr": "Na odlasku s večere reci da odlaziš jer je kasno.",
+          "targetItalian": "Me ne vado, è tardi.",
+          "acceptableVariants": [
+            "È tardi, me ne vado."
+          ],
+          "whyExplanationHr": "„Me ne vado“ najprirodniji je način da najavite odlazak.",
+          "sampleAnswerHr": "Odlazim, kasno je."
+        },
+        {
+          "cueHr": "Reci kolegi da će uspjeti stići na vrijeme.",
+          "targetItalian": "Ce la fai ad arrivare in tempo.",
+          "acceptableVariants": [
+            "Ce la farai ad arrivare in tempo."
+          ],
+          "whyExplanationHr": "Glagol 'farcela' s prijedlogom 'a' i infinitivom znači „uspjeti u nečemu“.",
+          "sampleAnswerHr": "Uspijevaš stići na vrijeme."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.05.L3",
+        "moduleId": "B1.05",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: 'ci' i 'ne' u prošlom vremenu, uz modalne glagole i u spoju „ce n'è“",
+        "objectiveHr": "Povezati pravila iz prvih dviju lekcija: slaganje participa uz 'ne', položaj čestica uz modalne glagole i infinitiv te spojeve „ce n'è“, „ce ne sono“ i „ce ne vuole“.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "ne_participle_agreement",
+          "clitic_position_modals",
+          "ce_ne"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Gdje stoje 'ci' i 'ne' kad rečenica postane složenija",
+        "conciseRuleHr": "U prošlom vremenu 'ci' i 'ne' stoje ispred pomoćnog glagola („ci sono andata“, „ne ho bevuti due“). Kad 'ne' označava dio količine, particip se slaže u rodu i broju s imenicom koju zamjenjuje. Uz modalne glagole ('potere', 'dovere', 'volere') čestica može stajati ispred modalnog glagola ili se spojiti s infinitivom: „ci devo andare“ znači isto što i „devo andarci“. Kad se 'ci' i 'ne' nađu zajedno, 'ci' prelazi u 'ce': „ce n'è uno“, „ce ne sono tre“.",
+        "quickHookHr": "U čemu je fora? Zamislite 'ne' kao prozirnu kutiju s imenicom unutra: particip „vidi“ što je u kutiji i prilagodi se – „Di birre ne ho bevute due.“ Kod modalnih glagola imate slobodu: stavite česticu naprijed ili je zalijepite na infinitiv, samo je nemojte staviti u sredinu.",
+        "patternFormula": "ci / ne + avere / essere + particip (slaganje uz 'ne') · ci / ne + modalni glagol + infinitiv = modalni glagol + infinitiv-ci / -ne · ce + ne + glagol",
+        "patternTable": [
+          {
+            "cue": "passato prossimo + ci",
+            "form": "ci sono andato / andata",
+            "example": "Ai Navigli? Ci sono andata ieri sera."
+          },
+          {
+            "cue": "passato prossimo + ne",
+            "form": "ne ho preso / presa / presi / prese",
+            "example": "Di foto ne ho fatte cento."
+          },
+          {
+            "cue": "modalni glagol + ci",
+            "form": "ci devo andare = devo andarci",
+            "example": "In banca ci devo andare domani."
+          },
+          {
+            "cue": "modalni glagol + ne",
+            "form": "ne voglio parlare = voglio parlarne",
+            "example": "Non voglio parlarne adesso."
+          },
+          {
+            "cue": "ci + ne",
+            "form": "ce n'è / ce ne sono",
+            "example": "Ci sono posti liberi? Ce n'è solo uno."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Slaganje participa",
+            "croatianLogicHr": "„Popio sam dvije.“ – glagolski pridjev slaže se samo s govornikom.",
+            "italianLogicHr": "S partitivnim 'ne' particip se slaže s izostavljenom imenicom: „Ne ho bevute due“ (birre), „Ne ho comprati tre“ (biglietti).",
+            "takeawayHr": "Zapitajte se na što se 'ne' odnosi i prilagodite završetak participa toj imenici."
+          },
+          {
+            "aspectHr": "Položaj nenaglašenih riječi",
+            "croatianLogicHr": "Hrvatske enklitike drže drugo mjesto u rečenici: „Moram ići tamo.“ ili „Tamo moram ići.“",
+            "italianLogicHr": "Talijanske čestice ili stoje ispred cijelog glagolskog sklopa ili se lijepe na kraj infinitiva – nikada između.",
+            "takeawayHr": "Recite „ci devo andare“ ili „devo andarci“, ali nikada „devo ci andare“."
+          },
+          {
+            "aspectHr": "Postojanje i količina",
+            "croatianLogicHr": "„Ima li slobodnih mjesta? Ima jedno.“",
+            "italianLogicHr": "Talijanski spaja 'esserci' i 'ne': „Ce n'è uno.“ ili „Ce ne sono due.“",
+            "takeawayHr": "Na pitanje s „c'è“ ili „ci sono“ odgovorite s „ce n'è“ ili „ce ne sono“ i brojem."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ostavljanje participa u osnovnom obliku: „Di mele ne ho comprato tre.“ umjesto „Di mele ne ho comprate tre.“",
+          "Stavljanje čestice između modalnog glagola i infinitiva: „Devo ci andare.“",
+          "Zaboravljanje promjene 'ci' u 'ce' ispred 'ne': „Ci ne sono due.“ umjesto „Ce ne sono due.“"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Di pizze ne abbiamo ordinato quattro.",
+            "right": "Di pizze ne abbiamo ordinate quattro.",
+            "explanationHr": "Particip se slaže s „pizze“ (ž. r. mn.) jer ih 'ne' zamjenjuje."
+          },
+          {
+            "wrong": "Voglio ci tornare presto.",
+            "right": "Voglio tornarci presto.",
+            "explanationHr": "Čestica ide ispred modalnog glagola ili na kraj infinitiva, nikada u sredinu."
+          },
+          {
+            "wrong": "Ci ne sono ancora due.",
+            "right": "Ce ne sono ancora due.",
+            "explanationHr": "Ispred 'ne' čestica 'ci' prelazi u 'ce'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Quanti chilometri hai fatto in bici? Ne ho fatti trenta.",
+            "translationHr": "Koliko si kilometara prošao biciklom? Prošao sam trideset.",
+            "highlight": "Ne ho fatti"
+          },
+          {
+            "italian": "Al Museo del Novecento ci voglio tornare con calma.",
+            "translationHr": "U Museo del Novecento želim se vratiti na miru.",
+            "highlight": "ci voglio tornare"
+          },
+          {
+            "italian": "Ci sono ancora biglietti per stasera? Sì, ce ne sono pochi.",
+            "translationHr": "Ima li još karata za večeras? Da, ima ih malo.",
+            "highlight": "ce ne sono"
+          },
+          {
+            "italian": "Ce ne vuole di pazienza con questi ritardi!",
+            "translationHr": "Treba stvarno puno strpljenja s ovim kašnjenjima!",
+            "highlight": "Ce ne vuole"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "posto libero",
+          "italian": "il posto libero",
+          "meaningHr": "slobodno mjesto",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U vlaku ili metrou pitate: „È libero questo posto?“",
+          "exampleItalian": "In metro non c'è nemmeno un posto libero.",
+          "exampleHr": "U metrou nema nijednog slobodnog mjesta."
+        },
+        {
+          "lemma": "corsa",
+          "italian": "la corsa",
+          "meaningHr": "vožnja (javnim prijevozom)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Na kartama piše „corsa singola“ za jednokratnu vožnju; riječ znači i „trčanje“.",
+          "exampleItalian": "L'ultima corsa parte a mezzanotte e mezza.",
+          "exampleHr": "Zadnja vožnja polazi u pola jedan iza ponoći."
+        },
+        {
+          "lemma": "carnet",
+          "italian": "il carnet",
+          "meaningHr": "blok karata",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Riječ je preuzeta iz francuskog; milanski blok obično sadrži deset vožnji.",
+          "exampleItalian": "Ho comprato un carnet da dieci corse.",
+          "exampleHr": "Kupio sam blok od deset vožnji."
+        },
+        {
+          "lemma": "coincidenza",
+          "italian": "la coincidenza",
+          "meaningHr": "veza (za presjedanje)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Znači i „slučajnost“, ali u prometu označava vezu s drugim vlakom ili linijom.",
+          "exampleItalian": "Ho perso la coincidenza per Lodi.",
+          "exampleHr": "Propustio sam vezu za Lodi."
+        },
+        {
+          "lemma": "abbonamento",
+          "italian": "l'abbonamento",
+          "meaningHr": "pretplatna karta, pretplata",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Koristi se i za pretplatu na novine ili članarinu u teretani.",
+          "exampleItalian": "L'abbonamento mensile costa meno di quanto pensi.",
+          "exampleHr": "Mjesečna karta košta manje nego što misliš."
+        },
+        {
+          "lemma": "timbrare",
+          "italian": "timbrare",
+          "meaningHr": "poništiti (kartu), žigosati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U regionalnim vlakovima papirnatu kartu treba poništiti prije ulaska.",
+          "exampleItalian": "Ricordati di timbrare il biglietto!",
+          "exampleHr": "Ne zaboravi poništiti kartu!"
+        },
+        {
+          "lemma": "controllore",
+          "italian": "il controllore",
+          "meaningHr": "kontrolor karata",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Bez važeće karte kontrolor će vam napisati kaznu.",
+          "exampleItalian": "Il controllore mi ha chiesto il biglietto.",
+          "exampleHr": "Kontrolor mi je tražio kartu."
+        },
+        {
+          "lemma": "multa",
+          "italian": "la multa",
+          "meaningHr": "novčana kazna",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "„Prendere una multa“ znači „dobiti kaznu“.",
+          "exampleItalian": "Senza biglietto rischi una multa salata.",
+          "exampleHr": "Bez karte riskiraš paprenu kaznu."
+        },
+        {
+          "lemma": "uscita",
+          "italian": "l'uscita",
+          "meaningHr": "izlaz",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Na stanicama metroa izlazi su označeni nazivima ulica.",
+          "exampleItalian": "Prendi l'uscita verso via Vigevano.",
+          "exampleHr": "Izađi na izlaz prema ulici Vigevano."
+        },
+        {
+          "lemma": "tornarci",
+          "italian": "tornarci",
+          "meaningHr": "vratiti se onamo",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uz modalne glagole kažete „ci voglio tornare“ ili „voglio tornarci“.",
+          "exampleItalian": "Questo locale è fantastico, voglio tornarci presto.",
+          "exampleHr": "Ovaj je lokal fantastičan, želim se uskoro vratiti."
+        },
+        {
+          "lemma": "esserne",
+          "italian": "ce n'è / ce ne sono",
+          "meaningHr": "ima ga / ima ih",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Spoj glagola 'esserci' i partitivnog 'ne' u odgovorima na pitanja o količini.",
+          "exampleItalian": "Di bar sui Navigli ce ne sono tantissimi.",
+          "exampleHr": "Barova na Naviglijima ima jako puno."
+        },
+        {
+          "lemma": "rimanerci male",
+          "italian": "rimanerci male",
+          "meaningHr": "razočarati se, biti povrijeđen",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Vrlo čest kolokvijalni izraz: „ci sono rimasto male“.",
+          "exampleItalian": "Non mi ha invitato e ci sono rimasta male.",
+          "exampleHr": "Nije me pozvao i to me povrijedilo."
+        },
+        {
+          "lemma": "folla",
+          "italian": "la folla",
+          "meaningHr": "gužva, mnoštvo ljudi",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U govoru se za gužvu kaže i „c'è un sacco di gente“.",
+          "exampleItalian": "Alla fermata Duomo c'era una folla incredibile.",
+          "exampleHr": "Na stanici Duomo bila je nevjerojatna gužva."
+        },
+        {
+          "lemma": "parecchio",
+          "italian": "parecchio",
+          "meaningHr": "poprilično, dosta",
+          "partOfSpeechHr": "prilog i pridjev",
+          "usageNoteHr": "Kao pridjev se slaže s imenicom: „parecchi minuti“, „parecchie fermate“.",
+          "exampleItalian": "Abbiamo aspettato parecchio sulla banchina.",
+          "exampleHr": "Poprilično smo dugo čekali na peronu."
+        },
+        {
+          "lemma": "nemmeno uno",
+          "italian": "nemmeno uno",
+          "meaningHr": "nijedan, ni jedan jedini",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "S česticom 'ne' daje čestu konstrukciju „non ne ho nemmeno uno“.",
+          "exampleItalian": "Di biglietti non ne ho nemmeno uno.",
+          "exampleHr": "Karata nemam nijednu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana se vraća s Naviglija posljednjim metroom i u vagonu sreće Marca, susjeda iz zgrade. Prepričavaju večer i dogovaraju sljedeći izlazak.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Marco",
+            "italian": "Ana! Anche tu sull'ultima corsa? Sei stata ai Navigli?",
+            "translationHr": "Ana! I ti u zadnjem metrou? Bila si na Naviglijima?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, ci sono andata con i colleghi. Ci siamo rimasti fino a mezzanotte!",
+            "translationHr": "Da, išla sam s kolegama. Ostali smo ondje do ponoći!",
+            "noteHr": "„Ci sono andata“ – 'ci' stoji ispred pomoćnog glagola, a particip se slaže s Anom."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "E com'è andata? Quanti spritz avete bevuto?",
+            "translationHr": "I kako je bilo? Koliko ste spritzeva popili?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Io ne ho bevuti solo due, giuro! Ma Luca ne ha ordinati quattro.",
+            "translationHr": "Ja sam popila samo dva, kunem se! Ali Luca je naručio četiri.",
+            "noteHr": "„Ne ho bevuti“ – particip se slaže sa „spritz“ (m. r. mn.), a ne s Anom."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Classico Luca! E i locali? Ce n'erano di belli?",
+            "translationHr": "Tipičan Luca! A lokali? Je li bilo lijepih?",
+            "noteHr": "„Ce n'erano“ – spoj 'ci' i 'ne' u imperfektu: bilo ih je."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ce ne sono tantissimi lungo il canale. Ci voglio tornare con calma, magari di giorno.",
+            "translationHr": "Uz kanal ih ima jako puno. Želim se vratiti onamo na miru, možda danju.",
+            "noteHr": "„Ci voglio tornare“ – čestica stoji ispred modalnog glagola."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Ti capisco. Io ci sono andato una volta sola, ma ci sono rimasto male: c'era una folla incredibile.",
+            "translationHr": "Razumijem te. Ja sam ondje bio samo jednom, ali sam se razočarao: bila je nevjerojatna gužva.",
+            "noteHr": "„Rimanerci male“ znači „razočarati se“."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Il venerdì è sempre così. Possiamo andarci insieme domenica mattina, c'è il mercatino dell'antiquariato.",
+            "translationHr": "Petkom je uvijek tako. Možemo otići zajedno u nedjelju ujutro, tada je sajam antikviteta.",
+            "noteHr": "„Andarci“ – 'ci' se spaja s infinitivom; jednako bi bilo točno „ci possiamo andare“."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Ottima idea! Hai ancora biglietti? Io non ne ho nemmeno uno.",
+            "translationHr": "Odlična ideja! Imaš li još karata? Ja nemam nijednu.",
+            "noteHr": "„Non ne ho nemmeno uno“ – 'ne' zamjenjuje karte."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ho un carnet da dieci corse: ne ho usate tre, quindi ce ne sono ancora sette.",
+            "translationHr": "Imam blok od deset vožnji: iskoristila sam tri, znači ostalo ih je još sedam.",
+            "noteHr": "„Ne ho usate“ – particip se slaže s „corse“ (ž. r. mn.)."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Perfetto, allora ci vediamo domenica alle dieci alla fermata di Porta Genova!",
+            "translationHr": "Savršeno, onda se vidimo u nedjelju u deset na stanici Porta Genova!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Di biglietti per il concerto ne ho ___ due.",
+          "answer": "comprati",
+          "distractors": [
+            "comprato",
+            "comprate",
+            "comprata"
+          ],
+          "translationHr": "Kupio sam dvije karte za koncert.",
+          "grammarTag": "ne_participle_agreement",
+          "explanationHr": "Particip se slaže s „biglietti“ (m. r. mn.), koje 'ne' zamjenjuje.",
+          "whyExplanationHr": "Hrvatska karta je ženskog roda, ali talijanski particip prati talijansku imenicu 'biglietti', koja je muškog roda."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Il museo è bellissimo: ___ voglio tornare con mia sorella.",
+          "answer": "ci",
+          "distractors": [
+            "ne",
+            "lo",
+            "gli"
+          ],
+          "translationHr": "Muzej je prekrasan: želim se vratiti onamo sa sestrom.",
+          "grammarTag": "clitic_position_modals",
+          "explanationHr": "Čestica 'ci' zamjenjuje muzej kao mjesto i stoji ispred modalnog glagola.",
+          "whyExplanationHr": "Glagol 'tornare' traži odredište („tornare al museo“), a odredište se zamjenjuje česticom 'ci'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Ci sono ancora posti liberi? Sì, ___ uno vicino alla porta.",
+          "answer": "ce n'è",
+          "distractors": [
+            "c'è ne",
+            "ci ne è",
+            "ce ne sono"
+          ],
+          "translationHr": "Ima li još slobodnih mjesta? Da, ima jedno blizu vrata.",
+          "grammarTag": "ce_ne",
+          "explanationHr": "Spoj 'ci' + 'ne' + 'è' daje „ce n'è“, a jednina odgovara broju 'uno'.",
+          "whyExplanationHr": "Česta pogreška „c'è ne“ nastaje kad se 'ne' doda na gotov izraz „c'è“; ispravno je 'ci' pretvoriti u 'ce' i staviti 'ne' prije glagola."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Della promozione non voglio ___ adesso.",
+          "answer": "parlarne",
+          "distractors": [
+            "parlarci",
+            "ne parlare",
+            "parlare ne"
+          ],
+          "translationHr": "O promaknuću ne želim sada razgovarati.",
+          "grammarTag": "clitic_position_modals",
+          "explanationHr": "Uz modalni glagol 'ne' se može spojiti s infinitivom: „parlarne“.",
+          "whyExplanationHr": "Čestica se nikada ne stavlja kao zasebna riječ ispred ili iza infinitiva – ili ide ispred modalnog glagola ili se lijepi na infinitiv."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Ai Navigli? Sì, ___ siamo andati sabato scorso.",
+          "answer": "ci",
+          "distractors": [
+            "ne",
+            "li",
+            "gli"
+          ],
+          "translationHr": "Na Navigli? Da, išli smo onamo prošle subote.",
+          "grammarTag": "particle_ci",
+          "explanationHr": "U prošlom vremenu 'ci' stoji ispred pomoćnog glagola 'siamo'.",
+          "whyExplanationHr": "Zamjenica 'li' zamijenila bi izravni objekt, a ovdje je riječ o odredištu kretanja, koje traži 'ci'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "bere",
+          "tense": "passato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "Di birre ne ho ___ solo una.",
+          "conjugatedAnswer": "bevuta",
+          "distractors": [
+            "bevuto",
+            "bevute",
+            "bevuti"
+          ],
+          "translationHr": "Popio sam samo jedno pivo.",
+          "explanationHr": "Particip se slaže s „una“ (birra, ž. r. jd.).",
+          "whyExplanationHr": "Iako 'birre' stoji u množini, 'ne' ovdje zamjenjuje samo jednu bocu, pa se particip slaže s brojem 'una'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "In questura ci ___ andare lunedì per il permesso di soggiorno.",
+          "conjugatedAnswer": "devo",
+          "distractors": [
+            "deve",
+            "devi",
+            "debba"
+          ],
+          "translationHr": "U policiju moram otići u ponedjeljak zbog dozvole boravka.",
+          "explanationHr": "Prvo lice jednine glagola 'dovere' glasi 'devo', a 'ci' stoji ispred njega.",
+          "whyExplanationHr": "Kad čestica stoji ispred modalnog glagola, infinitiv ostaje bez nastavka: „ci devo andare“."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "esserci",
+          "tense": "imperfetto",
+          "person": "3. lice množine",
+          "contextSentenceWithBlank": "Di persone alla festa ce ne ___ almeno cinquanta.",
+          "conjugatedAnswer": "erano",
+          "distractors": [
+            "era",
+            "siano",
+            "fossero"
+          ],
+          "translationHr": "Na zabavi je bilo barem pedeset ljudi.",
+          "explanationHr": "Imperfekt opisuje prošlu situaciju, a množina se odnosi na „persone“.",
+          "whyExplanationHr": "Hrvatski kaže „bilo je pedeset ljudi“ u jednini, a talijanski glagol prati množinu onoga čega ima."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "rimanerci male",
+          "tense": "passato prossimo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Quando ha saputo la notizia, Giulia ci è ___ male.",
+          "conjugatedAnswer": "rimasta",
+          "distractors": [
+            "rimasto",
+            "rimasti",
+            "rimanuta"
+          ],
+          "translationHr": "Kad je čula vijest, Giulia se razočarala.",
+          "explanationHr": "Particip glagola 'rimanere' je nepravilan ('rimasto') i slaže se s Giulijom.",
+          "whyExplanationHr": "Uz pomoćni glagol 'essere' particip se uvijek slaže sa subjektom, pa ženska osoba traži 'rimasta'."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "potere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Se vuoi, ___ andarci insieme domani.",
+          "conjugatedAnswer": "possiamo",
+          "distractors": [
+            "possono",
+            "potete",
+            "possiate"
+          ],
+          "translationHr": "Ako želiš, možemo otići onamo zajedno sutra.",
+          "explanationHr": "Prvo lice množine glagola 'potere' glasi 'possiamo'.",
+          "whyExplanationHr": "Kad je čestica spojena s infinitivom („andarci“), modalni glagol stoji sam i normalno se konjugira."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Bila sam ondje prošli tjedan s kolegama.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Ci sono stata la settimana scorsa con i colleghi.",
+          "acceptableVariants": [
+            "Ci sono andata la settimana scorsa con i colleghi.",
+            "La settimana scorsa ci sono stata con i colleghi."
+          ],
+          "keyGrammarPointHr": "Čestica 'ci' ide ispred pomoćnog glagola, a particip se slaže s govornicom."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Fotografija sam snimio stotinu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Di foto ne ho fatte cento.",
+          "acceptableVariants": [
+            "Ne ho fatte cento, di foto.",
+            "Di fotografie ne ho fatte cento."
+          ],
+          "keyGrammarPointHr": "Particip 'fatte' slaže se s „foto“ (ž. r. mn.)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Moram se sutra vratiti onamo.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ci devo tornare domani.",
+          "acceptableVariants": [
+            "Devo tornarci domani.",
+            "Domani ci devo tornare."
+          ],
+          "keyGrammarPointHr": "Čestica stoji ispred modalnog glagola ili na kraju infinitiva."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Karata ima još samo jedna.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Di biglietti ce n'è ancora solo uno.",
+          "acceptableVariants": [
+            "Ce n'è ancora solo uno, di biglietti.",
+            "Di biglietti ne è rimasto solo uno."
+          ],
+          "keyGrammarPointHr": "Izraz „ce n'è“ nastaje od 'ci' + 'ne' + 'è'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prijatelj te pita jesi li bio u Breri; reci da si bio ondje jučer.",
+          "targetItalian": "Sì, ci sono stato ieri.",
+          "acceptableVariants": [
+            "Sì, ci sono stata ieri.",
+            "Sì, ieri ci sono andato."
+          ],
+          "whyExplanationHr": "U prošlom vremenu 'ci' dolazi ispred pomoćnog glagola 'sono'.",
+          "sampleAnswerHr": "Da, bio sam tamo jučer."
+        },
+        {
+          "cueHr": "Reci da se želiš ponovno vratiti onamo.",
+          "targetItalian": "Voglio tornarci.",
+          "acceptableVariants": [
+            "Ci voglio tornare.",
+            "Ci voglio ritornare."
+          ],
+          "whyExplanationHr": "Oba položaja čestice su točna; birajte onaj koji vam lakše teče u govoru.",
+          "sampleAnswerHr": "Želim se vratiti tamo."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.05.L4",
+        "moduleId": "B1.05",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Metroom do Naviglija — upute, trajanje i ljubazan odlazak",
+        "objectiveHr": "Voditi prirodan razgovor u metrou: pitati nepoznatu osobu za put uz formalno 'Lei', procijeniti trajanje s „ci vuole“ i „ci metto“ te se ljubazno oprostiti s „me ne vado“ i „ce ne andiamo“.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "ci_ne_conversation",
+          "lei_register",
+          "volerci_metterci"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kratki odgovori s 'ci' i 'ne' – zvučite kao Milanac",
+        "conciseRuleHr": "U živom razgovoru Talijani rijetko ponavljaju imenice: na pitanje odgovaraju kratko, a česticama 'ci' i 'ne' upućuju na već rečeno. S nepoznatim osobama koristite 'Lei' – čestice ostaju iste, mijenja se samo glagol („Ci va spesso?“ prema „Ci vai spesso?“). Fraze poput „ci vuole poco“, „non ne ho“, „me ne vado“ i „non ne vale la pena“ čine razgovor tečnim i prirodnim.",
+        "quickHookHr": "U čemu je fora? Kratki odgovor „Sì, ci vado.“ ili „No, non ne ho.“ zvuči domaće, dok „Sì, vado a Porta Genova.“ zvuči kao vježba iz udžbenika. Čestica je vaš mali pokazivač na već rečeno.",
+        "patternFormula": "pitanje (tu / Lei) → kratki odgovor: sì / no + (non) + ci / ne + glagol",
+        "patternTable": [
+          {
+            "cue": "pitanje o mjestu (Lei)",
+            "form": "Ci va spesso?",
+            "example": "Signora, ci va spesso ai Navigli?"
+          },
+          {
+            "cue": "pitanje o količini (tu)",
+            "form": "Ne hai?",
+            "example": "Hai spiccioli per la macchinetta? No, non ne ho."
+          },
+          {
+            "cue": "trajanje",
+            "form": "ci vuole poco / ci vuole un attimo",
+            "example": "Da qui al Duomo ci vuole un attimo."
+          },
+          {
+            "cue": "odlazak",
+            "form": "me ne vado / ce ne andiamo",
+            "example": "Si è fatto tardi, noi ce ne andiamo."
+          },
+          {
+            "cue": "procjena",
+            "form": "(non) ne vale la pena",
+            "example": "Il taxi costa troppo, non ne vale la pena."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Kratki odgovori",
+            "croatianLogicHr": "„Imaš li sitnoga? – Nemam.“ – sam glagol je dovoljan.",
+            "italianLogicHr": "„Hai spiccioli? – No, non ne ho.“ – 'ne' je obavezan i bez njega odgovor zvuči neprirodno.",
+            "takeawayHr": "U kratkim odgovorima o količini uvijek zadržite česticu 'ne'."
+          },
+          {
+            "aspectHr": "Obraćanje nepoznatima",
+            "croatianLogicHr": "Persiramo s „Vi“ i glagolom u drugom licu množine: „Idete li…?“",
+            "italianLogicHr": "Talijanski persira s 'Lei' i glagolom u trećem licu jednine: „Ci va spesso?“",
+            "takeawayHr": "Nepoznatoj osobi u metrou recite 'Scusi' i upotrijebite glagol u trećem licu jednine."
+          },
+          {
+            "aspectHr": "„Ne isplati se“",
+            "croatianLogicHr": "„Ne isplati se.“",
+            "italianLogicHr": "„Non ne vale la pena.“ ili kolokvijalno „Non vale la pena.“",
+            "takeawayHr": "Za procjenu truda dovoljna je ustaljena fraza „ne vale la pena“."
+          }
+        ],
+        "commonTrapsHr": [
+          "Persiranje s 'voi' prema jednoj osobi: „Scusate, ci andate?“ umjesto „Scusi, ci va?“",
+          "Predugi odgovori koji ponavljaju imenicu umjesto čestice: „Sì, ho spiccioli.“ umjesto „Sì, ne ho.“",
+          "Kratko „Vado.“ na odlasku umjesto „Me ne vado.“ ili „Vado via.“"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Scusi, quanto tempo ci vogliono per Porta Genova?",
+            "right": "Scusi, quanto tempo ci vuole per Porta Genova?",
+            "explanationHr": "„Quanto tempo“ je jednina, pa glagol ostaje „ci vuole“."
+          },
+          {
+            "wrong": "Hai spiccioli? Sì, ho.",
+            "right": "Hai spiccioli? Sì, ne ho.",
+            "explanationHr": "Kratki odgovor o količini traži česticu 'ne'."
+          },
+          {
+            "wrong": "Scusate signora, dove scendete?",
+            "right": "Scusi signora, dove scende?",
+            "explanationHr": "Jednoj osobi persirate s 'Lei' i trećim licem jednine."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Scusi, per i Navigli ci vuole molto?",
+            "translationHr": "Oprostite, treba li dugo do Naviglija?",
+            "highlight": "ci vuole"
+          },
+          {
+            "italian": "No, guardi, ci vogliono solo due fermate.",
+            "translationHr": "Ne, gledajte, samo su dvije stanice.",
+            "highlight": "ci vogliono"
+          },
+          {
+            "italian": "Ragazzi, è tardissimo: io me ne vado.",
+            "translationHr": "Društvo, jako je kasno: ja idem.",
+            "highlight": "me ne vado"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "scusare",
+          "italian": "scusi",
+          "meaningHr": "oprostite (formalno)",
+          "partOfSpeechHr": "glagol (imperativ za 'Lei')",
+          "usageNoteHr": "Formalni oblik glagola 'scusare'; prijateljima kažete 'scusa'.",
+          "exampleItalian": "Scusi, questo treno va a Porta Genova?",
+          "exampleHr": "Oprostite, ide li ovaj vlak do Porta Genove?"
+        },
+        {
+          "lemma": "guardare",
+          "italian": "guardi",
+          "meaningHr": "gledajte, znate (poštapalica)",
+          "partOfSpeechHr": "glagol (imperativ za 'Lei')",
+          "usageNoteHr": "Na početku odgovora ublažava ton, slično kao „znate“ ili „slušajte“.",
+          "exampleItalian": "Guardi, deve scendere alla prossima.",
+          "exampleHr": "Gledajte, morate izaći na sljedećoj."
+        },
+        {
+          "lemma": "direzione",
+          "italian": "la direzione",
+          "meaningHr": "smjer",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Na peronima piše 'direzione' i naziv krajnje stanice linije.",
+          "exampleItalian": "Prenda la metro in direzione Abbiategrasso.",
+          "exampleHr": "Uzmite metro u smjeru Abbiategrassa."
+        },
+        {
+          "lemma": "capolinea",
+          "italian": "il capolinea",
+          "meaningHr": "krajnja stanica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U množini se ne mijenja: „i capolinea“.",
+          "exampleItalian": "Questo treno finisce al capolinea di Assago.",
+          "exampleHr": "Ovaj vlak završava na krajnjoj stanici Assago."
+        },
+        {
+          "lemma": "sbagliare",
+          "italian": "sbagliare",
+          "meaningHr": "pogriješiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "„Ho sbagliato direzione“ znači da ste krenuli u pogrešnom smjeru.",
+          "exampleItalian": "Ho sbagliato fermata e sono sceso troppo presto.",
+          "exampleHr": "Pogriješio sam stanicu i izašao prerano."
+        },
+        {
+          "lemma": "spiccioli",
+          "italian": "gli spiccioli",
+          "meaningHr": "sitniš",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Gotovo se uvijek koristi u množini.",
+          "exampleItalian": "Non ho spiccioli per la macchinetta dei biglietti.",
+          "exampleHr": "Nemam sitniša za automat za karte."
+        },
+        {
+          "lemma": "macchinetta",
+          "italian": "la macchinetta",
+          "meaningHr": "automat (za karte, kavu)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Umanjenica od 'macchina'; u govoru označava i aparat za kavu.",
+          "exampleItalian": "La macchinetta accetta anche la carta di credito.",
+          "exampleHr": "Automat prima i kreditne kartice."
+        },
+        {
+          "lemma": "volerci poco",
+          "italian": "ci vuole poco",
+          "meaningHr": "ne treba dugo",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Suprotno značenje imaju „ci vuole tanto“ i kolokvijalno „ci vuole una vita“.",
+          "exampleItalian": "Per arrivare in centro ci vuole poco.",
+          "exampleHr": "Do centra se brzo stigne."
+        },
+        {
+          "lemma": "andare via",
+          "italian": "andare via",
+          "meaningHr": "otići",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Neutralnija inačica glagola 'andarsene'.",
+          "exampleItalian": "Vado via presto perché domani lavoro.",
+          "exampleHr": "Odlazim rano jer sutra radim."
+        },
+        {
+          "lemma": "locale",
+          "italian": "il locale",
+          "meaningHr": "lokal, bar, klub",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Mladim Milancima 'locale' je svako mjesto za večernji izlazak.",
+          "exampleItalian": "Conosco un locale carino sul Naviglio Grande.",
+          "exampleHr": "Znam simpatičan lokal na Naviglio Grandeu."
+        },
+        {
+          "lemma": "d'accordo",
+          "italian": "d'accordo",
+          "meaningHr": "dogovoreno, slažem se",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "„Essere d'accordo“ znači „slagati se“.",
+          "exampleItalian": "D'accordo, ci vediamo lì alle otto.",
+          "exampleHr": "Dogovoreno, vidimo se ondje u osam."
+        },
+        {
+          "lemma": "meno male",
+          "italian": "meno male",
+          "meaningHr": "sva sreća",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Izražava olakšanje; često se nastavlja s 'che'.",
+          "exampleItalian": "Meno male che ci sei tu!",
+          "exampleHr": "Sva sreća da si ti tu!"
+        },
+        {
+          "lemma": "accompagnare",
+          "italian": "accompagnare",
+          "meaningHr": "otpratiti, povesti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "„Ti accompagno“ znači „otpratit ću te“; formalno „La accompagno“.",
+          "exampleItalian": "Se vuole, La accompagno fino all'uscita.",
+          "exampleHr": "Ako želite, otpratit ću vas do izlaza."
+        },
+        {
+          "lemma": "passante",
+          "italian": "il passante (ferroviario)",
+          "meaningHr": "gradska podzemna željeznica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Milanska podzemna željeznica koja povezuje predgrađa sa središtem grada.",
+          "exampleItalian": "Con il passante ci mette meno tempo.",
+          "exampleHr": "Gradskom željeznicom treba vam manje vremena."
+        },
+        {
+          "lemma": "attimo",
+          "italian": "un attimo",
+          "meaningHr": "tren, trenutak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "„Ci vuole un attimo“ znači da je nešto gotovo za tren.",
+          "exampleItalian": "Aspetti un attimo, controllo la mappa.",
+          "exampleHr": "Pričekajte trenutak, pogledat ću plan."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana je na stanici Cadorna i nije sigurna kojim smjerom vozi zelena linija. Obraća se starijem gospodinu na peronu, a zatim telefonom zove kolegicu Giuliu.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Ana",
+            "italian": "Scusi, signore, sa se questo treno va ai Navigli? Ci vado per la prima volta.",
+            "translationHr": "Oprostite, gospodine, znate li ide li ovaj vlak do Naviglija? Idem onamo prvi put.",
+            "noteHr": "'Scusi' i 'sa' – formalno obraćanje s 'Lei'."
+          },
+          {
+            "speaker": "Signor Bianchi",
+            "italian": "Guardi, no: questa è la direzione sbagliata. Deve prendere la verde verso Abbiategrasso.",
+            "translationHr": "Gledajte, ne: ovo je pogrešan smjer. Morate uzeti zelenu prema Abbiategrassu.",
+            "noteHr": "'Guardi' ublažava ispravak i zvuči ljubazno."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ah, meno male che gliel'ho chiesto! E quanto ci vuole da qui?",
+            "translationHr": "Ah, sva sreća da sam vas pitala! I koliko treba odavde?",
+            "noteHr": "„Gliel'ho chiesto“ – sastavljena zamjenica iz prethodnog modula."
+          },
+          {
+            "speaker": "Signor Bianchi",
+            "italian": "Ci vuole poco, sono solo due fermate. Io ci metto cinque minuti ogni mattina.",
+            "translationHr": "Ne treba dugo, samo su dvije stanice. Meni svako jutro treba pet minuta.",
+            "noteHr": "Usporedite „ci vuole“ (općenito) i „ci metto“ (meni osobno)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Perfetto. Scusi ancora, ha spiccioli? Devo comprare il biglietto per il ritorno.",
+            "translationHr": "Savršeno. Oprostite još jednom, imate li sitniša? Moram kupiti kartu za povratak.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Bianchi",
+            "italian": "Mi dispiace, non ne ho. Ma a Porta Genova ce ne sono tante, di macchinette.",
+            "translationHr": "Žao mi je, nemam. Ali na Porta Genovi ima mnogo automata.",
+            "noteHr": "„Non ne ho“ – kratki odgovor s 'ne'; „ce ne sono tante“ najavljuje automate."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Giulia? Sono quasi arrivata, ho solo sbagliato direzione. Voi ci siete già?",
+            "translationHr": "Giulia? Skoro sam stigla, samo sam pogriješila smjer. Jeste li vi već ondje?",
+            "noteHr": "Telefonski razgovor: s kolegicom Ana odmah prelazi na neformalno 'tu' i 'voi'."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Sì, siamo al locale da mezz'ora. Ma Luca dice che è stanco e se ne va presto.",
+            "translationHr": "Da, u lokalu smo već pola sata. Ali Luca kaže da je umoran i da će rano otići.",
+            "noteHr": "„Se ne va“ – 'andarsene' u trećem licu jednine."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Davvero? Allora mi sbrigo! Arrivo in dieci minuti, al massimo.",
+            "translationHr": "Stvarno? Onda ću požuriti! Stižem za najviše deset minuta.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "D'accordo, ti aspettiamo. E non preoccuparti per il ritorno: ce ne andiamo insieme in taxi.",
+            "translationHr": "Dogovoreno, čekamo te. I ne brini za povratak: idemo zajedno taksijem.",
+            "noteHr": "„Ce ne andiamo“ – 'andarsene' za 'noi'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Grazie mille, signore, è stato gentilissimo. Buona serata!",
+            "translationHr": "Hvala vam puno, gospodine, bili ste jako ljubazni. Ugodna večer!",
+            "noteHr": "„È stato gentilissimo“ – zahvala u trećem licu, oblik za 'Lei'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Scusi, quanto tempo ___ per arrivare a Porta Genova?",
+          "answer": "ci vuole",
+          "distractors": [
+            "ci vogliono",
+            "ci mette",
+            "ne vuole"
+          ],
+          "translationHr": "Oprostite, koliko vremena treba do Porta Genove?",
+          "grammarTag": "volerci",
+          "explanationHr": "„Quanto tempo“ je jednina, pa glagol glasi „ci vuole“.",
+          "whyExplanationHr": "Pitate općenito koliko traje put, a ne koliko treba sugovorniku, pa birate bezlični 'volerci'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Hai spiccioli per il caffè? Mi dispiace, non ___ ho.",
+          "answer": "ne",
+          "distractors": [
+            "ci",
+            "li",
+            "lo"
+          ],
+          "translationHr": "Imaš li sitniša za kavu? Žao mi je, nemam.",
+          "grammarTag": "partitive_ne",
+          "explanationHr": "Pitanje o neodređenoj količini traži odgovor s česticom 'ne'.",
+          "whyExplanationHr": "„Spiccioli“ su u pitanju bez člana, dakle neodređena količina; 'li' bi upućivao na točno određeni novac."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Signora, ___ spesso a Milano per lavoro?",
+          "answer": "ci viene",
+          "distractors": [
+            "ci vieni",
+            "ci venite",
+            "ne viene"
+          ],
+          "translationHr": "Gospođo, dolazite li često u Milano poslovno?",
+          "grammarTag": "lei_register",
+          "explanationHr": "Uz 'Lei' glagol ide u treće lice jednine: „ci viene“.",
+          "whyExplanationHr": "Hrvatsko persiranje množinom („dolazite“) navodi na 'venite', ali talijanska uljudnost koristi treće lice jednine."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "È mezzanotte: io ___ vado, buonanotte a tutti!",
+          "answer": "me ne",
+          "distractors": [
+            "mi ne",
+            "ce ne",
+            "me ci"
+          ],
+          "translationHr": "Ponoć je: ja odlazim, laku noć svima!",
+          "grammarTag": "andarsene",
+          "explanationHr": "Glagol 'andarsene' u prvom licu jednine glasi „me ne vado“.",
+          "whyExplanationHr": "„Ce ne“ pripada samo prvom licu množine („ce ne andiamo“), a za 'io' zamjenica glasi 'me'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Il taxi costa cinquanta euro? Non ___ vale la pena.",
+          "answer": "ne",
+          "distractors": [
+            "ci",
+            "lo",
+            "la"
+          ],
+          "translationHr": "Taksi košta pedeset eura? Ne isplati se.",
+          "grammarTag": "particle_ne",
+          "explanationHr": "Ustaljeni izraz glasi „(non) ne vale la pena“.",
+          "whyExplanationHr": "Čestica 'ne' zamjenjuje ono zbog čega se trud (ne) isplati – ovdje skupu vožnju taksijem."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "sapere",
+          "tense": "presente indicativo",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Scusi, ___ dov'è l'uscita per via Vigevano?",
+          "conjugatedAnswer": "sa",
+          "distractors": [
+            "sai",
+            "sapete",
+            "sappia"
+          ],
+          "translationHr": "Oprostite, znate li gdje je izlaz za ulicu Vigevano?",
+          "explanationHr": "Formalno 'Lei' traži treće lice jednine: 'sa'.",
+          "whyExplanationHr": "Nakon formalnog 'Scusi' cijela rečenica mora ostati u istom registru, pa 'sai' ne dolazi u obzir."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "metterci",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Con la metro ci ___ dieci minuti, a piedi mezz'ora.",
+          "conjugatedAnswer": "metto",
+          "distractors": [
+            "mette",
+            "vuole",
+            "metti"
+          ],
+          "translationHr": "Metroom mi treba deset minuta, pješice pola sata.",
+          "explanationHr": "Prvo lice jednine glagola 'mettere' glasi 'metto'.",
+          "whyExplanationHr": "Govorite o vlastitom vremenu, pa koristite osobni 'metterci', a ne bezlični 'volerci'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "andarsene",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Luca è stanco e se ne ___ presto.",
+          "conjugatedAnswer": "va",
+          "distractors": [
+            "vado",
+            "vanno",
+            "vada"
+          ],
+          "translationHr": "Luca je umoran i rano odlazi.",
+          "explanationHr": "Treće lice jednine glagola 'andare' glasi 'va'.",
+          "whyExplanationHr": "U glagolu 'andarsene' samo se 'andare' konjugira, a „se ne“ označava treće lice."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ scendere alla prossima fermata, signora.",
+          "conjugatedAnswer": "Deve",
+          "distractors": [
+            "Devi",
+            "Dovete",
+            "Debba"
+          ],
+          "translationHr": "Morate izaći na sljedećoj stanici, gospođo.",
+          "explanationHr": "Formalno 'Lei' traži treće lice jednine: 'deve'.",
+          "whyExplanationHr": "Kad se obraćate gospođi, 'deve' zvuči uljudno, dok bi 'devi' bilo previše familijarno."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "essere",
+          "tense": "passato prossimo",
+          "person": "Lei (m. r.)",
+          "contextSentenceWithBlank": "Grazie, signore, è ___ gentilissimo!",
+          "conjugatedAnswer": "stato",
+          "distractors": [
+            "stata",
+            "stati",
+            "state"
+          ],
+          "translationHr": "Hvala, gospodine, bili ste jako ljubazni!",
+          "explanationHr": "Particip se slaže sa sugovornikom, gospodinom, pa glasi 'stato'.",
+          "whyExplanationHr": "Iako 'Lei' gramatički zvuči kao ženski rod, particip se slaže sa stvarnim spolom osobe kojoj se obraćate."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Oprostite, ide li ovaj vlak do Naviglija?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, questo treno va ai Navigli?",
+          "acceptableVariants": [
+            "Scusi, questo treno arriva ai Navigli?",
+            "Mi scusi, questo treno va ai Navigli?"
+          ],
+          "keyGrammarPointHr": "'Scusi' je formalno obraćanje nepoznatoj osobi."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ne treba dugo, samo su dvije stanice.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Ci vuole poco, sono solo due fermate.",
+          "acceptableVariants": [
+            "Non ci vuole molto, sono solo due fermate.",
+            "Ci vuole poco, solo due fermate."
+          ],
+          "keyGrammarPointHr": "„Ci vuole poco“ služi za brzu procjenu trajanja."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Sitniša nemam, žao mi je.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Spiccioli non ne ho, mi dispiace.",
+          "acceptableVariants": [
+            "Mi dispiace, di spiccioli non ne ho.",
+            "Non ne ho, di spiccioli, mi dispiace."
+          ],
+          "keyGrammarPointHr": "Istaknuta imenica na početku ponavlja se česticom 'ne'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Kasno je, mi odlazimo.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "È tardi, noi ce ne andiamo.",
+          "acceptableVariants": [
+            "È tardi, ce ne andiamo.",
+            "Si è fatto tardi, ce ne andiamo."
+          ],
+          "keyGrammarPointHr": "„Ce ne andiamo“ je oblik glagola 'andarsene' za 'noi'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj nepoznatu gospođu koliko treba do Duoma.",
+          "targetItalian": "Scusi, quanto ci vuole per il Duomo?",
+          "acceptableVariants": [
+            "Scusi signora, quanto ci vuole per arrivare al Duomo?"
+          ],
+          "whyExplanationHr": "Formalni 'scusi' i bezlični „ci vuole“ idealni su za pitanje nepoznatoj osobi.",
+          "sampleAnswerHr": "Oprostite, koliko treba do Duoma?"
+        },
+        {
+          "cueHr": "Reci prijateljici da ti treba deset minuta do lokala.",
+          "targetItalian": "Ci metto dieci minuti ad arrivare al locale.",
+          "acceptableVariants": [
+            "Arrivo al locale in dieci minuti."
+          ],
+          "whyExplanationHr": "Osobno trajanje izražava se glagolom 'metterci'.",
+          "sampleAnswerHr": "Treba mi deset minuta da stignem do lokala."
+        },
+        {
+          "cueHr": "Na kraju večeri reci društvu da odlaziš.",
+          "targetItalian": "Ragazzi, io me ne vado.",
+          "acceptableVariants": [
+            "Ragazzi, me ne vado.",
+            "Io vado via, ragazzi."
+          ],
+          "whyExplanationHr": "„Me ne vado“ prirodan je i ljubazan način oproštaja.",
+          "sampleAnswerHr": "Ekipa, ja odlazim."
+        }
+      ]
+    }
+  ]
+}

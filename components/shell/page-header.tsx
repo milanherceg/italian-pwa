@@ -35,7 +35,7 @@ export function PageHeader({
   return (
     <header className="flex flex-col gap-1.5 pb-1">
       <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <h1 className="font-serif text-2xl leading-[1.15] font-semibold tracking-tight text-foreground sm:text-[1.875rem]">
+        <h1 className="font-brand-serif text-2xl leading-[1.15] font-bold tracking-tight text-foreground sm:text-[1.875rem]">
           {resolvedTitle}
         </h1>
         {(resolvedCefrBadge || action) && (

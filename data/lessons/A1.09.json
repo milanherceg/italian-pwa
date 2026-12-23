@@ -1,0 +1,1532 @@
+{
+  "moduleId": "A1.09",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.09.L1",
+        "moduleId": "A1.09",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Modalni glagoli potere, volere i dovere + infinitiv",
+        "objectiveHr": "Naučiti konjugaciju i upotrebu triju glavnih talijanskih modalnih glagola (potere, volere, dovere) te ih izravno povezivati s infinitivom bez prijedloga.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "modal_verbs",
+          "potere_volere_dovere"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Modalni glagoli potere, volere i dovere uz infinitiv",
+        "conciseRuleHr": "Talijanski modalni glagoli potere (moći), volere (htjeti, željeti) i dovere (morati) u prezentu su nepravilni, ali slijede jasan obrazac: u jednini i 3. licu množine mijenjaju korijen, dok ga u 1. i 2. licu množine (noi, voi) čuvaju. Iza modalnog glagola uvijek izravno dolazi infinitiv bez ikakvog prijedloga (Posso entrare?, Voglio partire, Dobbiamo studiare).",
+        "quickHookHr": "U čemu je fora? Između modalnog glagola i drugog glagola u talijanskom nikad nema prijedloga 'di' ili 'a' — baš kao u hrvatskom 'mogu ići' = 'posso andare'. Samo pazi na noi i voi: possiamo, vogliamo, dobbiamo!",
+        "patternFormula": "potere / volere / dovere (konjugirano) + infinitiv (bez prijedloga)",
+        "patternTable": [
+          {
+            "cue": "potere (moći)",
+            "form": "posso, puoi, può, possiamo, potete, possono",
+            "example": "Possiamo uscire alle otto stasera?"
+          },
+          {
+            "cue": "volere (htjeti)",
+            "form": "voglio, vuoi, vuole, vogliamo, volete, vogliono",
+            "example": "Voglio visitare i Musei Vaticani."
+          },
+          {
+            "cue": "dovere (morati)",
+            "form": "devo, devi, deve, dobbiamo, dovete, devono",
+            "example": "Domani mattina devo lavorare presto."
+          },
+          {
+            "cue": "negacija (non + modalni)",
+            "form": "non posso / non voglio / non devo + infinitiv",
+            "example": "Stasera non posso venire perché devo studiare."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Modalni glagol + infinitiv bez prijedloga",
+            "croatianLogicHr": "U hrvatskom kažemo 'Moram raditi' i 'Mogu doći' izravno s infinitivom.",
+            "italianLogicHr": "Talijanski koristi potpuno istu strukturu: 'Devo lavorare', 'Posso venire' — nikakav prijedlog ne ide između dva glagola.",
+            "takeawayHr": "Iza potere, volere i dovere uvijek stavi čisti infinitiv."
+          },
+          {
+            "aspectHr": "Uljudno 'želim' vs. 'želio bih'",
+            "croatianLogicHr": "U hrvatskom 'Hoću kavu' zvuči previše izravno u kafiću, pa kažemo 'Želio bih'.",
+            "italianLogicHr": "Jednako je u talijanskom: 'voglio' je prirodno s prijateljima za planove (Voglio andare al mare), ali za naručivanje i uljudne molbe i dalje koristimo 'vorrei'.",
+            "takeawayHr": "U društvu reci 'Voglio vedere...', a u kafiću ili s nepoznatima 'Vorrei...'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne stavljaj prijedlog 'a' ili 'di' iza modalnog glagola: kaže se 'Devo andare', a ne 'Devo di andare'.",
+          "U 1. licu množine 'dovere' ima udvojeno b: 'dobbiamo', a 'volere' ima 'gl': 'vogliamo'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Domani devo di studiare per l'esame.",
+            "right": "Domani devo studiare per l'esame.",
+            "explanationHr": "Modalni glagoli potere, volere i dovere spajaju se s infinitivom bez prijedloga."
+          },
+          {
+            "wrong": "Noi deviamo partire alle sette.",
+            "right": "Noi dobbiamo partire alle sette.",
+            "explanationHr": "Prvo lice množine glagola dovere glasi 'dobbiamo'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Sabato pomeriggio posso uscire con te.",
+            "translationHr": "U subotu poslijepodne mogu izaći s tobom.",
+            "highlight": "posso uscire"
+          },
+          {
+            "italian": "Che cosa vuoi fare questo fine settimana?",
+            "translationHr": "Što želiš raditi ovaj vikend?",
+            "highlight": "vuoi fare"
+          },
+          {
+            "italian": "Stasera dobbiamo finire il progetto.",
+            "translationHr": "Večeras moramo dovršiti projekt.",
+            "highlight": "dobbiamo finire"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "potere",
+          "italian": "potere",
+          "meaningHr": "moći, smjeti",
+          "partOfSpeechHr": "modalni glagol",
+          "usageNoteHr": "Izražava mogućnost, priliku ili dopuštenje (posso, puoi, può, possiamo, potete, possono).",
+          "exampleItalian": "Puoi aprire la finestra per favore?",
+          "exampleHr": "Možeš li otvoriti prozor, molim te?"
+        },
+        {
+          "lemma": "volere",
+          "italian": "volere",
+          "meaningHr": "htjeti, željeti",
+          "partOfSpeechHr": "modalni glagol",
+          "usageNoteHr": "Izražava želju ili namjeru (voglio, vuoi, vuole, vogliamo, volete, vogliono).",
+          "exampleItalian": "Vogliamo prendere un gelato dopo cena.",
+          "exampleHr": "Želimo uzeti sladoled poslije večere."
+        },
+        {
+          "lemma": "dovere",
+          "italian": "dovere",
+          "meaningHr": "morati, trebati",
+          "partOfSpeechHr": "modalni glagol",
+          "usageNoteHr": "Izražava obavezu ili nužnost (devo, devi, deve, dobbiamo, dovete, devono).",
+          "exampleItalian": "Devo comprare i biglietti per il treno.",
+          "exampleHr": "Moram kupiti karte za vlak."
+        },
+        {
+          "lemma": "il programma",
+          "italian": "il programma",
+          "meaningHr": "plan, program",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Imenica muškog roda unatoč završetku na -a (množina: i programmi).",
+          "exampleItalian": "Qual è il tuo programma per domenica?",
+          "exampleHr": "Koji je tvoj plan za nedjelju?"
+        },
+        {
+          "lemma": "l'impegno",
+          "italian": "l'impegno",
+          "meaningHr": "obaveza, dogovor",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je gli impegni.",
+          "exampleItalian": "Oggi ho molti impegni di lavoro.",
+          "exampleHr": "Danas imam mnogo poslovnih obaveza."
+        },
+        {
+          "lemma": "partire",
+          "italian": "partire",
+          "meaningHr": "krenuti, otputovati",
+          "partOfSpeechHr": "pravilni glagol (-ire)",
+          "usageNoteHr": "Koristi se za polazak na put ili polazak vlaka/autobusa.",
+          "exampleItalian": "Il treno per Firenze deve partire alle nove.",
+          "exampleHr": "Vlak za Firencu treba krenuti u devet."
+        },
+        {
+          "lemma": "finire",
+          "italian": "finire (-isc-)",
+          "meaningHr": "završiti, dovršiti",
+          "partOfSpeechHr": "glagol (-ire, -isc-)",
+          "usageNoteHr": "Čest infinitiv uz modalne glagole (devo finire, voglio finire).",
+          "exampleItalian": "Devo finire questo lavoro entro venerdì.",
+          "exampleHr": "Moram završiti ovaj posao do petka."
+        },
+        {
+          "lemma": "la terrazza",
+          "italian": "la terrazza",
+          "meaningHr": "terasa",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Prijedlog za boravak na terasi je najčešće 'in terrazza' ili 'sulla terrazza'.",
+          "exampleItalian": "La sera possiamo cenare sulla terrazza.",
+          "exampleHr": "Navečer možemo večerati na terasi."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Matteo razgovaraju na terasi iznad rijeke Tiber i dogovaraju planove za vikend.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Ana, che cosa vuoi fare questo fine settimana?",
+            "translationHr": "Ana, što želiš raditi ovaj vikend?",
+            "noteHr": "Vuoi + infinitiv fare."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sabato voglio visitare una mostra, ma prima devo studiare un paio d'ore.",
+            "translationHr": "U subotu želim posjetiti jednu izložbu, ali najprije moram učiti nekoliko sati.",
+            "noteHr": "Voglio + visitare, devo + studiare."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Capisco! E nel pomeriggio possiamo andare al mare a Ostia?",
+            "translationHr": "Razumijem! A poslijepodne možemo li ići na more u Ostiju?",
+            "noteHr": "Possiamo + andare."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sabato pomeriggio purtroppo non posso venire perché ho un impegno con mia sorella.",
+            "translationHr": "U subotu poslijepodne nažalost ne mogu doći jer imam obavezu sa sestrom.",
+            "noteHr": "Non posso venire = ne mogu doći."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Nessun problema! Allora dobbiamo organizzare per domenica mattina.",
+            "translationHr": "Nema problema! Onda moramo organizirati za nedjelju ujutro.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Perfetto! Domenica posso partire presto e restare tutto il giorno.",
+            "translationHr": "Savršeno! U nedjelju mogu krenuti rano i ostati cijeli dan.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Stasera non ___ uscire perché ho la febbre.",
+          "answer": "posso",
+          "distractors": [
+            "voglio",
+            "potere",
+            "puoi"
+          ],
+          "translationHr": "Večeras ne mogu izaći jer imam temperaturu.",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Uz 'non' za nemogućnost u 1. licu jednine koristimo 'posso'.",
+          "whyExplanationHr": "Kontekst bolesti objašnjava da osoba nema mogućnost izaći (non posso)."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Domani mattina ___ svegliarmi alle sei per prendere il treno.",
+          "answer": "devo",
+          "distractors": [
+            "dobbiamo",
+            "posso",
+            "voglio"
+          ],
+          "translationHr": "Sutra ujutro se moram probuditi u šest da uhvatim vlak.",
+          "grammarTag": "potere_volere_dovere",
+          "explanationHr": "Rani vlak stvara obavezu, pa u 1. licu jednine koristimo 'devo'.",
+          "whyExplanationHr": "Glagol dovere u 1. licu jednine glasi 'devo' i izražava nužnost."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Voi ___ bere qualcosa sulla terrazza prima di cena?",
+          "answer": "volete",
+          "distractors": [
+            "vogliamo",
+            "vogliono",
+            "vuoi"
+          ],
+          "translationHr": "Želite li popiti nešto na terasi prije večere?",
+          "grammarTag": "potere_volere_dovere",
+          "explanationHr": "Drugo lice množine glagola volere glasi 'volete'.",
+          "whyExplanationHr": "Subjekt 'voi' čuva pravilnu osnovu vol- uz nastavak -ete."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "I miei amici ___ partire venerdì sera dopo il lavoro.",
+          "answer": "vogliono",
+          "distractors": [
+            "volete",
+            "vuole",
+            "vogliamo"
+          ],
+          "translationHr": "Moji prijatelji žele krenuti u petak navečer poslije posla.",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Treće lice množine glagola volere glasi 'vogliono'.",
+          "whyExplanationHr": "Subjekt 'i miei amici' (loro) traži oblik 'vogliono'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "potere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Se hai tempo, ___ vederci domani pomeriggio.",
+          "conjugatedAnswer": "possiamo",
+          "distractors": [
+            "potiamo",
+            "potete",
+            "possono"
+          ],
+          "translationHr": "Ako imaš vremena, možemo se vidjeti sutra poslijepodne.",
+          "explanationHr": "Prvo lice množine glagola potere glasi 'possiamo'.",
+          "whyExplanationHr": "Nepravilni oblik 'possiamo' koristi se za 'noi'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "A che ora ___ tornare a casa stasera?",
+          "conjugatedAnswer": "devi",
+          "distractors": [
+            "devo",
+            "deve",
+            "dovete"
+          ],
+          "translationHr": "U koliko sati se večeras moraš vratiti kući?",
+          "explanationHr": "Drugo lice jednine glagola dovere glasi 'devi'.",
+          "whyExplanationHr": "U jednini dovere koristi osnovu dev- (devo, devi, deve)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "volere",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Matteo ___ imparare a cucinare la pasta fresca.",
+          "conjugatedAnswer": "vuole",
+          "distractors": [
+            "voglio",
+            "vuoi",
+            "vogliono"
+          ],
+          "translationHr": "Matteo želi naučiti kuhati svježu tjesteninu.",
+          "explanationHr": "Treće lice jednine glagola volere glasi 'vuole'.",
+          "whyExplanationHr": "Jednina glagola volere ima dvoglas 'uo' u 2. i 3. licu (vuoi, vuole)."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Gli studenti ___ consegnare il compito lunedì.",
+          "conjugatedAnswer": "devono",
+          "distractors": [
+            "dobbiamo",
+            "dovono",
+            "deve"
+          ],
+          "translationHr": "Studenti moraju predati zadaću u ponedjeljak.",
+          "explanationHr": "Treće lice množine glagola dovere glasi 'devono'.",
+          "whyExplanationHr": "Uz subjekt u množini (gli studenti) koristimo oblik 'devono'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Večeras moram učiti za ispit.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Stasera devo studiare per l'esame.",
+          "acceptableVariants": [
+            "Devo studiare per l'esame stasera."
+          ],
+          "keyGrammarPointHr": "Devo + infinitiv bez prijedloga."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Možemo li se vidjeti u subotu poslijepodne?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Possiamo vederci sabato pomeriggio?",
+          "acceptableVariants": [
+            "Ci possiamo vedere sabato pomeriggio?"
+          ],
+          "keyGrammarPointHr": "Prvo lice množine 'possiamo' + infinitiv."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Želim posjetiti muzej, ali danas ne mogu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Voglio visitare il museo, ma oggi non posso.",
+          "acceptableVariants": [
+            "Voglio visitare un museo, ma oggi non posso."
+          ],
+          "keyGrammarPointHr": "Kontrast između 'voglio' i 'non posso'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju što želiš raditi za vikend i jednu obavezu koju najprije moraš završiti.",
+          "targetItalian": "Questo fine settimana voglio andare al mare, ma prima devo finire un lavoro.",
+          "acceptableVariants": [
+            "Nel fine settimana voglio uscire con gli amici, ma prima devo studiare."
+          ],
+          "whyExplanationHr": "Upotrijebi oba modalna glagola (voglio i devo) izravno s infinitivima.",
+          "sampleAnswerHr": "Ovaj vikend želim ići na more, ali prije moram završiti jedan posao."
+        },
+        {
+          "cueHr": "Pitaj kolegicu može li doći na večeru u petak.",
+          "targetItalian": "Puoi venire a cena venerdì?",
+          "acceptableVariants": [
+            "Puoi venire a cena venerdì sera?"
+          ],
+          "whyExplanationHr": "Koristi 2. lice jednine glagola potere: 'Puoi venire...?'",
+          "sampleAnswerHr": "Možeš li doći na večeru u petak?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.09.L2",
+        "moduleId": "A1.09",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Vještine, obaveze i razlika između sapere i potere",
+        "objectiveHr": "Razlikovati glagole sapere i potere uz infinitiv te usvojiti vokabular za sposobnosti, dogovore i svakodnevne obaveze.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "sapere_vs_potere",
+          "modal_verbs"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Sapere vs. potere: naučena vještina naspram trenutne mogućnosti",
+        "conciseRuleHr": "U hrvatskom oba značenja često prevodimo glagolom 'moći' ili 'znati', ali talijanski ih jasno dijeli. Glagol 'sapere' (so, sai, sa, sappiamo, sapete, sanno) + infinitiv znači 'znati / umjeti nešto jer smo to naučili' (So nuotare = Znam plivati). Glagol 'potere' + infinitiv znači imati priliku, dopuštenje ili fizičku mogućnost u tom trenutku (Oggi non posso nuotare perché l'acqua è fredda).",
+        "quickHookHr": "U čemu je fora? Ako znaš kuhati ili govoriti talijanski, uvijek je 'sapere' (So cucinare, So parlare italiano). Ako te boli noga ili nemaš vremena pa danas ne možeš kuhati, to je 'potere' (Oggi non posso cucinare)!",
+        "patternFormula": "sapere + infinitiv = naučena vještina | potere + infinitiv = trenutna mogućnost ili dopuštenje",
+        "patternTable": [
+          {
+            "cue": "sapere (znati / umjeti)",
+            "form": "so, sai, sa, sappiamo, sapete, sanno",
+            "example": "Sai suonare la chitarra?"
+          },
+          {
+            "cue": "sapere + vještina",
+            "form": "so + infinitiv",
+            "example": "So parlare bene l'italiano e il croato."
+          },
+          {
+            "cue": "potere + trenutna situacija",
+            "form": "posso + infinitiv",
+            "example": "Oggi non posso guidare perché sono stanco."
+          },
+          {
+            "cue": "potere za dopuštenje",
+            "form": "Posso + infinitiv?",
+            "example": "Scusi, posso aprire la finestra?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Znam plivati vs. Mogu plivati",
+            "croatianLogicHr": "U hrvatskom kažemo 'Znam voziti' za vještinu, a 'Mogu voziti' za trenutnu mogućnost.",
+            "italianLogicHr": "Talijanski radi isto s 'sapere' (So guidare = Znam voziti) i 'potere' (Posso guidare = Mogu voziti sada).",
+            "takeawayHr": "Kad god u hrvatskom možeš reći 'znam / umijem', u talijanskom koristi 'sapere'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Za jezike i vještine nikad ne govori 'Posso parlare italiano' kad misliš 'Znam govoriti talijanski' — ispravno je 'So parlare italiano'.",
+          "Pazi na 1. lice jednine i 3. lice množine glagola sapere: 'io so' (bez -o završetka kakav očekujemo) i 'loro sanno' (s dva n)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mia sorella può nuotare molto bene.",
+            "right": "Mia sorella sa nuotare molto bene.",
+            "explanationHr": "Plivanje je naučena vještina, pa treba koristiti glagol 'sapere' (sa nuotare)."
+          },
+          {
+            "wrong": "Io sapo cucinare la carbonara.",
+            "right": "Io so cucinare la carbonara.",
+            "explanationHr": "Prvo lice jednine glagola sapere je nepravilno i glasi 'so'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Sai cucinare un risotto ai funghi?",
+            "translationHr": "Znaš li skuhati rižoto s gljivama?",
+            "highlight": "Sai cucinare"
+          },
+          {
+            "italian": "So guidare, ma stasera non posso perché non ho la macchina.",
+            "translationHr": "Znam voziti, ali večeras ne mogu jer nemam auto.",
+            "highlight": "So guidare ... non posso"
+          },
+          {
+            "italian": "I miei colleghi sanno parlare tre lingue.",
+            "translationHr": "Moji kolege znaju govoriti tri jezika.",
+            "highlight": "sanno parlare"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "sapere",
+          "italian": "sapere",
+          "meaningHr": "znati, umjeti",
+          "partOfSpeechHr": "nepravilni glagol",
+          "usageNoteHr": "Uz infinitiv označava naučenu vještinu (so, sai, sa, sappiamo, sapete, sanno).",
+          "exampleItalian": "Sai nuotare bene?",
+          "exampleHr": "Znaš li dobro plivati?"
+        },
+        {
+          "lemma": "cucinare",
+          "italian": "cucinare",
+          "meaningHr": "kuhati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Često uz sapere ili volere (so cucinare, voglio cucinare).",
+          "exampleItalian": "Mio padre sa cucinare molto bene il pesce.",
+          "exampleHr": "Moj otac zna jako dobro pripremati ribu."
+        },
+        {
+          "lemma": "guidare",
+          "italian": "guidare",
+          "meaningHr": "voziti (automobil)",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Za upravljanje vozilom (guidare la macchina / lo scooter).",
+          "exampleItalian": "Non posso guidare senza occhiali.",
+          "exampleHr": "Ne mogu voziti bez naočala."
+        },
+        {
+          "lemma": "nuotare",
+          "italian": "nuotare",
+          "meaningHr": "plivati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Izgovara se s jasnim dvoglasom uo (nu-o-tare).",
+          "exampleItalian": "D'estate nuotiamo ogni mattina nel mare.",
+          "exampleHr": "Ljeti plivamo svako jutro u moru."
+        },
+        {
+          "lemma": "l'appuntamento",
+          "italian": "l'appuntamento",
+          "meaningHr": "sastanak, termin",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Vrijedi za poslovni sastanak, termin kod liječnika ili prijateljski dogovor.",
+          "exampleItalian": "Alle tre ho un appuntamento con il cliente.",
+          "exampleHr": "U tri sata imam sastanak s klijentom."
+        },
+        {
+          "lemma": "libero",
+          "italian": "libero / -a",
+          "meaningHr": "slobodan / slobodna",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Suprotnost od 'occupato' (zauzet).",
+          "exampleItalian": "Sei libero giovedì sera per una pizza?",
+          "exampleHr": "Jesi li slobodan u četvrtak navečer za pizzu?"
+        },
+        {
+          "lemma": "occupato",
+          "italian": "occupato / -a",
+          "meaningHr": "zauzet / zauzeta",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Koristi se za osobu koja ima obaveza, ali i za zauzeto mjesto ili WC.",
+          "exampleItalian": "Mi dispiace, questa settimana sono molto occupata.",
+          "exampleHr": "Žao mi je, ovaj tjedan sam jako zauzeta."
+        },
+        {
+          "lemma": "organizzare",
+          "italian": "organizzare",
+          "meaningHr": "organizirati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Čest glagol kod dogovaranja izleta, večera i susreta.",
+          "exampleItalian": "Possiamo organizzare una gita fuori porta domenica.",
+          "exampleHr": "Možemo organizirati izlet izvan grada u nedjelju."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Giulia planiraju zajedničku večeru kod kuće i razgovaraju o tome tko što zna skuhati i kada su slobodne.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Ana, sei libera venerdì sera? Possiamo organizzare una cena da me!",
+            "translationHr": "Ana, jesi li slobodna u petak navečer? Možemo organizirati večeru kod mene!",
+            "noteHr": "Da me = kod mene."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Volentieri! Venerdì non ho appuntamenti e non devo lavorare tardi.",
+            "translationHr": "Rado! U petak nemam sastanaka i ne moram raditi kasno.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Ottimo! Tu sai cucinare qualcosa di tipico o vuoi fare solo il dolce?",
+            "translationHr": "Odlično! Znaš li skuhati nešto tipično ili želiš napraviti samo desert?",
+            "noteHr": "Sai cucinare = znaš li kuhati (vještina)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "So preparare un buon tiramisù, ma non so cucinare bene la pasta fresca.",
+            "translationHr": "Znam pripremiti dobar tiramisu, ali ne znam dobro kuhati svježu tjesteninu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Nessun problema, la pasta la faccio io! Tu puoi portare una bottiglia di vino?",
+            "translationHr": "Nema problema, tjesteninu ću ja napraviti! Možeš li ti donijeti bocu vina?",
+            "noteHr": "Puoi portare = možeš li donijeti (trenutna zamolba)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Certo! Però non posso guidare quella sera, quindi vengo in autobus.",
+            "translationHr": "Naravno! Ali tu večer ne mogu voziti, pa dolazim autobusom.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Mia madre ___ parlare molto bene il francese e lo spagnolo.",
+          "answer": "sa",
+          "distractors": [
+            "può",
+            "vuole",
+            "deve"
+          ],
+          "translationHr": "Moja majka zna jako dobro govoriti francuski i španjolski.",
+          "grammarTag": "sapere_vs_potere",
+          "explanationHr": "Poznavanje jezika je naučena vještina pa traži glagol 'sapere' (sa).",
+          "whyExplanationHr": "Za sposobnosti i naučena znanja u talijanskom uvijek koristimo 'sapere', a ne 'potere'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Oggi ho troppi impegni e non ___ venire al cinema con voi.",
+          "answer": "posso",
+          "distractors": [
+            "so",
+            "devo",
+            "voglio"
+          ],
+          "translationHr": "Danas imam previše obaveza i ne mogu doći u kino s vama.",
+          "grammarTag": "sapere_vs_potere",
+          "explanationHr": "Nemogućnost zbog nedostatka vremena izražava se glagolom 'potere' (non posso).",
+          "whyExplanationHr": "Ovdje se radi o trenutnim okolnostima i vremenu, a ne o naučenoj vještini."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Scusa, oggi sono molto ___ e non ho tempo per un caffè.",
+          "answer": "occupato",
+          "distractors": [
+            "libero",
+            "tranquillo",
+            "rumoroso"
+          ],
+          "translationHr": "Oprosti, danas sam jako zauzet i nemam vremena za kavu.",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Pridjev 'occupato' znači 'zauzet'.",
+          "whyExplanationHr": "Nedostatak vremena ('non ho tempo') izravno upućuje na značenje 'zauzet'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Ragazzi, ___ nuotare tutti o qualcuno ha paura dell'acqua?",
+          "answer": "sapete",
+          "distractors": [
+            "potete",
+            "dovete",
+            "sanno"
+          ],
+          "translationHr": "Ekipa, znate li svi plivati ili se netko boji vode?",
+          "grammarTag": "sapere_vs_potere",
+          "explanationHr": "Drugo lice množine glagola sapere glasi 'sapete'.",
+          "whyExplanationHr": "Pitanje se odnosi na vještinu plivanja za 'voi' -> sapete."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "sapere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Non ___ ancora cucinare bene il risotto.",
+          "conjugatedAnswer": "so",
+          "distractors": [
+            "sapo",
+            "sa",
+            "posso"
+          ],
+          "translationHr": "Još ne znam dobro kuhati rižoto.",
+          "explanationHr": "Prvo lice jednine glagola sapere je 'so'.",
+          "whyExplanationHr": "Glagol sapere ima kratki nepravilni oblik 'so' za 'io'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "sapere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I nostri amici ___ organizzare feste fantastiche.",
+          "conjugatedAnswer": "sanno",
+          "distractors": [
+            "sapono",
+            "possono",
+            "sano"
+          ],
+          "translationHr": "Naši prijatelji znaju organizirati sjajne zabave.",
+          "explanationHr": "Treće lice množine glagola sapere glasi 'sanno' s udvojenim n.",
+          "whyExplanationHr": "Kao 'fanno' i 'vanno', i 'sapere' u 3. licu množine ima završetak -anno (sanno)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "potere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "___ portare anche il tuo amico alla cena?",
+          "conjugatedAnswer": "Puoi",
+          "distractors": [
+            "Sai",
+            "Devi",
+            "Vuoi"
+          ],
+          "translationHr": "Možeš li dovesti i svog prijatelja na večeru?",
+          "explanationHr": "Drugo lice jednine glagola potere glasi 'puoi'.",
+          "whyExplanationHr": "Pitanje izražava mogućnost dovođenja prijatelja na večeru."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "sapere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ già parlare un po' di italiano.",
+          "conjugatedAnswer": "sappiamo",
+          "distractors": [
+            "sapiamo",
+            "possiamo",
+            "siamo"
+          ],
+          "translationHr": "Mi već znamo govoriti malo talijanskog.",
+          "explanationHr": "Prvo lice množine glagola sapere piše se s dva p: 'sappiamo'.",
+          "whyExplanationHr": "Uz 'noi' glagol sapere udvostručuje suglasnik p (sappiamo)."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Znaš li voziti auto?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Sai guidare la macchina?",
+          "acceptableVariants": [
+            "Sai guidare?"
+          ],
+          "keyGrammarPointHr": "Naučena vještina = sapere (sai guidare)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Znam plivati, ali danas ne mogu jer je voda hladna.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "So nuotare, ma oggi non posso perché l'acqua è fredda.",
+          "acceptableVariants": [
+            "Io so nuotare, ma oggi non posso perché l'acqua è fredda."
+          ],
+          "keyGrammarPointHr": "Kontrast sapere (vještina) vs. potere (trenutna situacija)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Jesi li slobodan u petak navečer?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Sei libero venerdì sera?",
+          "acceptableVariants": [
+            "Sei libera venerdì sera?"
+          ],
+          "keyGrammarPointHr": "Slaganje pridjeva libero/libera u rodu."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci koje dvije vještine znaš raditi (npr. jezici, kuhanje, sport) i jednu stvar koju ne znaš.",
+          "targetItalian": "So parlare italiano e so cucinare la pasta, ma non so suonare il pianoforte.",
+          "acceptableVariants": [
+            "So nuotare e so guidare, ma non so suonare la chitarra."
+          ],
+          "whyExplanationHr": "Za sve naučene vještine koristi 'so + infinitiv'.",
+          "sampleAnswerHr": "Znam govoriti talijanski i znam kuhati tjesteninu, ali ne znam svirati klavir."
+        },
+        {
+          "cueHr": "Objasni da si danas zauzet i da ne možeš doći, ali da možeš u nedjelju.",
+          "targetItalian": "Oggi sono occupato e non posso venire, ma posso domenica.",
+          "acceptableVariants": [
+            "Oggi sono occupata e non posso venire, ma domenica sono libera."
+          ],
+          "whyExplanationHr": "Pazi na slaganje pridjeva occupato/occupata prema vlastitom rodu.",
+          "sampleAnswerHr": "Danas sam zauzet i ne mogu doći, ali mogu u nedjelju."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.09.L3",
+        "moduleId": "A1.09",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Modalni glagoli u planovima i obavezama",
+        "objectiveHr": "Uvježbati kombiniranje glagola potere, volere, dovere i sapere u potvrdnim, niječnim i upitnim rečenicama.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "modal_verbs",
+          "potere_volere_dovere",
+          "sapere_vs_potere"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Brzi pregled svih četiriju glagola: želim, mogu, moram, znam",
+        "conciseRuleHr": "U stvarnom razgovoru sva četiri glagola često dolaze jedan za drugim: želim nešto (voglio), ali moram nešto drugo (devo), pa provjeravam mogu li (posso) ili znam li (so). U niječnim rečenicama 'non' uvijek stoji ispred modalnog glagola (Non devo lavorare oggi = Danas ne moram raditi). U pitanjima ne mijenjamo red riječi nego samo intonaciju (Possiamo partire alle otto?).",
+        "quickHookHr": "U čemu je fora? Zapamti tri riječi za brzi test: ŽELJA = volere, OBAVEZA = dovere, PRILIKA = potere, ZNANJE = sapere. Kad ih jednom povežeš s tim značenjima, više nećeš miješati 'posso' i 'so'!",
+        "patternFormula": "Non + (potere/volere/dovere/sapere) + infinitiv | (Modalni glagol) + infinitiv + ?",
+        "patternTable": [
+          {
+            "cue": "želja (volere)",
+            "form": "voglio / non voglio",
+            "example": "Voglio riposare un po' dopo pranzo."
+          },
+          {
+            "cue": "obaveza (dovere)",
+            "form": "devo / non devo",
+            "example": "Non devo dimenticare i documenti!"
+          },
+          {
+            "cue": "mogućnost (potere)",
+            "form": "posso / non posso",
+            "example": "Possiamo prendere il treno delle dieci."
+          },
+          {
+            "cue": "vještina (sapere)",
+            "form": "so / non so",
+            "example": "Sai leggere una mappa della città?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Značenje 'non devo'",
+            "croatianLogicHr": "U hrvatskom 'ne moram' znači da nešto nije obavezno (slobodan sam to ne raditi).",
+            "italianLogicHr": "Isto vrijedi u talijanskom: 'Non devo lavorare' znači 'Ne moram raditi' (nema obaveze), za razliku od engleskog gdje to može značiti zabranu.",
+            "takeawayHr": "Talijansko 'non devo' ima potpuno istu logiku kao hrvatsko 'ne moram'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne konjugiraj drugi glagol iza modalnog: kaže se 'Devo comprare', nikad 'Devo compro'.",
+          "U 3. licu množine svi ovi glagoli završavaju na -no: possono, vogliono, devono, sanno."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Domani voglio vado al mare.",
+            "right": "Domani voglio andare al mare.",
+            "explanationHr": "Iza modalnog glagola drugi glagol uvijek ostaje u infinitivu."
+          },
+          {
+            "wrong": "Loro potono venire alle nove.",
+            "right": "Loro possono venire alle nove.",
+            "explanationHr": "Treće lice množine glagola potere glasi 'possono'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Domani non devo andare in ufficio perché è festa.",
+            "translationHr": "Sutra ne moram ići u ured jer je praznik.",
+            "highlight": "non devo andare"
+          },
+          {
+            "italian": "Volete ordinare subito o volete aspettare ancora un minuto?",
+            "translationHr": "Želite li naručiti odmah ili želite pričekati još minutu?",
+            "highlight": "Volete ordinare"
+          },
+          {
+            "italian": "Non sappiamo ancora dove possiamo parcheggiare.",
+            "translationHr": "Još ne znamo gdje možemo parkirati.",
+            "highlight": "Non sappiamo ... possiamo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "riposare",
+          "italian": "riposare",
+          "meaningHr": "odmoriti se, odmarati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Čest uz modalne glagole (devo riposare, voglio riposare).",
+          "exampleItalian": "Dopo una settimana difficile voglio solo riposare.",
+          "exampleHr": "Nakon teškog tjedna želim se samo odmoriti."
+        },
+        {
+          "lemma": "dimenticare",
+          "italian": "dimenticare",
+          "meaningHr": "zaboraviti",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "U 2. licu jd. i 1. licu mn. umeće h: dimentichi, dimentichiamo.",
+          "exampleItalian": "Non dobbiamo dimenticare gli occhiali da sole.",
+          "exampleHr": "Ne smijemo zaboraviti sunčane naočale."
+        },
+        {
+          "lemma": "decidere",
+          "italian": "decidere",
+          "meaningHr": "odlučiti",
+          "partOfSpeechHr": "pravilni glagol (-ere)",
+          "usageNoteHr": "Često u planiranju s prijateljima (Dobbiamo decidere!).",
+          "exampleItalian": "Dobbiamo decidere entro stasera dove andare.",
+          "exampleHr": "Do večeras moramo odlučiti kamo ići."
+        },
+        {
+          "lemma": "prenotare",
+          "italian": "prenotare",
+          "meaningHr": "rezervirati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Koristi se za stol u restoranu, hotel ili ulaznice.",
+          "exampleItalian": "Possiamo prenotare un tavolo per le otto?",
+          "exampleHr": "Možemo li rezervirati stol za osam sati?"
+        },
+        {
+          "lemma": "l'ufficio",
+          "italian": "l'ufficio",
+          "meaningHr": "ured",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Najčešće s prijedlogom 'in': andare in ufficio, lavorare in ufficio.",
+          "exampleItalian": "Il sabato non devo andare in ufficio.",
+          "exampleHr": "Subotom ne moram ići u ured."
+        },
+        {
+          "lemma": "la gita",
+          "italian": "la gita",
+          "meaningHr": "izlet",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kolokacija je 'fare una gita' (otići na izlet).",
+          "exampleItalian": "Vogliamo fare una gita ai Castelli Romani.",
+          "exampleHr": "Želimo otići na izlet u Castelli Romani."
+        },
+        {
+          "lemma": "purtroppo",
+          "italian": "purtroppo",
+          "meaningHr": "nažalost",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Vrlo korisna riječ za ublažavanje odbijanja ili loše vijesti.",
+          "exampleItalian": "Purtroppo non posso rimanere fino a tardi.",
+          "exampleHr": "Nažalost ne mogu ostati do kasno."
+        },
+        {
+          "lemma": "presto",
+          "italian": "presto",
+          "meaningHr": "rano, uskoro",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Suprotnost od 'tardi' (kasno).",
+          "exampleItalian": "Domani dobbiamo svegliarci molto presto.",
+          "exampleHr": "Sutra se moramo probuditi jako rano."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Sofia i Matteo sjede uz kavu i usklađuju obaveze za nedjeljni izlet izvan Rima.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "italian": "Matteo, dobbiamo decidere il programma per domenica!",
+            "translationHr": "Matteo, moramo odlučiti plan za nedjelju!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Hai ragione. Io voglio fare una gita al lago di Bracciano.",
+            "translationHr": "Imaš pravo. Ja želim otići na izlet na jezero Bracciano.",
+            "noteHr": "Fare una gita = otići na izlet."
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Bell'idea! Ma come possiamo andare fin lì? Tu sai guidare?",
+            "translationHr": "Lijepa ideja! Ali kako možemo otići do tamo? Znaš li voziti?",
+            "noteHr": "Possiamo (mogućnost) vs. sai (vještina)."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Sì, so guidare e posso prendere la macchina di mio fratello.",
+            "translationHr": "Da, znam voziti i mogu uzeti auto svoga brata.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Fantastico! Io non devo lavorare domenica, ma non voglio partire troppo presto.",
+            "translationHr": "Sjajno! Ja u nedjelju ne moram raditi, ali ne želim krenuti prerano.",
+            "noteHr": "Non devo = ne moram (nema obaveze)."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "D'accordo, partiamo alle dieci! Però dobbiamo prenotare il ristorante per pranzo.",
+            "translationHr": "Dogovoreno, krećemo u deset! Ali moramo rezervirati restoran za ručak.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Domani è domenica, quindi non ___ andare in ufficio.",
+          "answer": "devo",
+          "distractors": [
+            "posso",
+            "so",
+            "voglio"
+          ],
+          "translationHr": "Sutra je nedjelja, stoga ne moram ići u ured.",
+          "grammarTag": "potere_volere_dovere",
+          "explanationHr": "Nedostatak radne obaveze izražava se oblikom 'non devo'.",
+          "whyExplanationHr": "Nedjelja znači da osoba nema obavezu ići na posao (non devo)."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___ fare una gita al mare, ma dobbiamo finire prima i compiti.",
+          "answer": "Vogliamo",
+          "distractors": [
+            "Possiamo",
+            "Sappiamo",
+            "Dobbiamo"
+          ],
+          "translationHr": "Želimo otići na izlet na more, ali najprije moramo završiti zadaću.",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Kontekst suprotstavlja želju ('Vogliamo') i obavezu ('dobbiamo').",
+          "whyExplanationHr": "Veznik 'ma' (ali) uvodi obavezu koja koči našu želju (Vogliamo)."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ prenotare un tavolo per stasera, altrimenti non c'è posto.",
+          "answer": "Dobbiamo",
+          "distractors": [
+            "Sappiamo",
+            "Volete",
+            "Potete"
+          ],
+          "translationHr": "Moramo rezervirati stol za večeras, inače nema mjesta.",
+          "grammarTag": "potere_volere_dovere",
+          "explanationHr": "Nužnost za 'noi' izražava se glagolom 'dobbiamo'.",
+          "whyExplanationHr": "Upozorenje 'altrimenti non c'è posto' jasno pokazuje obavezu/nužnost."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___, stasera sono molto occupata e non posso uscire.",
+          "answer": "Purtroppo",
+          "distractors": [
+            "Volentieri",
+            "Presto",
+            "Sempre"
+          ],
+          "translationHr": "Nažalost, večeras sam jako zauzeta i ne mogu izaći.",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Prilog 'purtroppo' znači 'nažalost' i ublažava odbijanje.",
+          "whyExplanationHr": "Kada odbijamo poziv, 'purtroppo' je najprirodniji uvod."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Ragazzi, ___ decidere subito cosa mangiare!",
+          "conjugatedAnswer": "dovete",
+          "distractors": [
+            "dobbiamo",
+            "devono",
+            "devi"
+          ],
+          "translationHr": "Ekipa, morate odmah odlučiti što ćete jesti!",
+          "explanationHr": "Drugo lice množine glagola dovere glasi 'dovete'.",
+          "whyExplanationHr": "Obraćanje skupini ('Ragazzi') traži oblik za 'voi': dovete."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "potere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei genitori non ___ venire perché abitano lontano.",
+          "conjugatedAnswer": "possono",
+          "distractors": [
+            "potono",
+            "possiamo",
+            "può"
+          ],
+          "translationHr": "Moji roditelji ne mogu doći jer žive daleko.",
+          "explanationHr": "Treće lice množine glagola potere glasi 'possono'.",
+          "whyExplanationHr": "Subjekt 'i miei genitori' (loro) traži nepravilni oblik 'possono'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "volere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ riposare un'ora prima di uscire.",
+          "conjugatedAnswer": "vogliamo",
+          "distractors": [
+            "volemo",
+            "volete",
+            "vogliono"
+          ],
+          "translationHr": "Mi se želimo odmoriti sat vremena prije izlaska.",
+          "explanationHr": "Prvo lice množine glagola volere glasi 'vogliamo'.",
+          "whyExplanationHr": "Uz 'noi' osnova vol- prelazi u vogl- prije nastavka -iamo."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "sapere",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Marco ___ prenotare i biglietti online in due minuti.",
+          "conjugatedAnswer": "sa",
+          "distractors": [
+            "sape",
+            "può",
+            "sanno"
+          ],
+          "translationHr": "Marco zna rezervirati karte putem interneta u dvije minute.",
+          "explanationHr": "Treće lice jednine glagola sapere glasi 'sa'.",
+          "whyExplanationHr": "Jednosložni oblik 'sa' označava da Marco zna kako to napraviti."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Sutra ne moram ići u ured.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Domani non devo andare in ufficio.",
+          "acceptableVariants": [
+            "Non devo andare in ufficio domani."
+          ],
+          "keyGrammarPointHr": "Negacija 'non devo' + infinitiv."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Moramo rezervirati stol za subotu navečer.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Dobbiamo prenotare un tavolo per sabato sera.",
+          "acceptableVariants": [
+            "Dobbiamo prenotare un tavolo sabato sera."
+          ],
+          "keyGrammarPointHr": "Oblik 'dobbiamo' (dva b) + infinitiv."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Želim se malo odmoriti prije večere.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Voglio riposare un po' prima di cena.",
+          "acceptableVariants": [
+            "Prima di cena voglio riposare un po'."
+          ],
+          "keyGrammarPointHr": "Voglio + infinitiv riposare."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da ne moraš raditi u nedjelju i predloži da odete na izlet.",
+          "targetItalian": "Domenica non devo lavorare, quindi possiamo fare una gita!",
+          "acceptableVariants": [
+            "Non devo lavorare domenica, vogliamo fare una gita?"
+          ],
+          "whyExplanationHr": "Kombiniraj 'non devo' (odsustvo obaveze) i 'possiamo' (prijedlog).",
+          "sampleAnswerHr": "U nedjelju ne moram raditi, pa možemo otići na izlet!"
+        },
+        {
+          "cueHr": "Podsjeti ekipu da morate rano krenuti i da ne smijete zaboraviti karte.",
+          "targetItalian": "Dobbiamo partire presto e non dobbiamo dimenticare i biglietti.",
+          "acceptableVariants": [
+            "Domani dobbiamo partire presto, non dimentichiamo i biglietti."
+          ],
+          "whyExplanationHr": "Upotrijebi 'dobbiamo' + infinitiv u oba dijela rečenice.",
+          "sampleAnswerHr": "Moramo krenuti rano i ne smijemo zaboraviti karte."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.09.L4",
+        "moduleId": "A1.09",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Pozivi, prihvaćanje i uljudno odbijanje",
+        "objectiveHr": "Prirodno uputiti poziv na talijanskom, oduševljeno ga prihvatiti ili ga uljudno odbiti uz kratku ispriku i prijedlog novog termina.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "modal_verbs",
+          "potere_volere_dovere"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Kako pozvati, prihvatiti i uljudno odbiti na talijanskom",
+        "conciseRuleHr": "Kada nekoga pozivamo u društvu, osim 'Vuoi venire...?' i 'Puoi venire...?', Talijani obožavaju izraz 'Ti va di + infinitiv?' (Bi li ti se dalo / Imaš li volje...?). Za prihvaćanje koristimo 'Volentieri!', 'Certo!' ili 'Con piacere!'. Kada odbijamo, važno je ne zvučati grubo: započinjemo s 'Mi dispiace, ma...' (Žao mi je, ali...) ili 'Purtroppo non posso perché...' te na kraju dodamo 'Facciamo un'altra volta!' (Idemo drugi put!).",
+        "quickHookHr": "U čemu je fora? Nemoj samo reći 'No, non posso'. Talijanski bonton traži mekani sendvič: isprika ('Mi dispiace') + razlog s 'devo' ('devo studiare') + nada za sljedeći put ('Magari venerdì prossimo!').",
+        "patternFormula": "Poziv: Ti va di + inf.? / Vuoi + inf.? | Odbijanje: Mi dispiace, ma non posso perché devo + inf.",
+        "patternTable": [
+          {
+            "cue": "prijateljski poziv",
+            "form": "Ti va di + infinitiv?",
+            "example": "Ti va di prendere un gelato stasera?"
+          },
+          {
+            "cue": "prihvaćanje",
+            "form": "Volentieri! / Ottima idea!",
+            "example": "Ti va di uscire? — Sì, volentieri!"
+          },
+          {
+            "cue": "uljudno odbijanje",
+            "form": "Mi dispiace, ma non posso...",
+            "example": "Mi dispiace, ma stasera devo restare a casa."
+          },
+          {
+            "cue": "novi prijedlog",
+            "form": "Facciamo un'altra volta! / Magari sabato?",
+            "example": "Oggi non posso, facciamo sabato?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izraz 'Ti va di...?'",
+            "croatianLogicHr": "U hrvatskom kažemo 'Jesi li za to da...?' ili 'Bi li htio/htjela...?'.",
+            "italianLogicHr": "Talijanski koristi 'Ti va di + infinitiv?' (doslovno: Ide li ti...?), slično glagolu piacere jer ima dativnu zamjenicu 'ti' (a te) i bezlični glagol 'va'.",
+            "takeawayHr": "Izraz 'Ti va di...' + infinitiv zvuči iznimno prirodno u svakom prijateljskom pozivu."
+          }
+        ],
+        "commonTrapsHr": [
+          "Iza 'Ti va' obavezno dolazi prijedlog 'di' prije infinitiva ('Ti va di uscire?'), za razliku od 'Vuoi uscire?' gdje prijedloga nema.",
+          "Za 'Žao mi je' uvijek reci 'Mi dispiace', a ne 'Sono dispiaciuto' u svakodnevnom razgovoru."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Ti va uscire stasera con noi?",
+            "right": "Ti va di uscire stasera con noi?",
+            "explanationHr": "Konstrukcija 'Ti va' uvijek traži prijedlog 'di' ispred infinitiva."
+          },
+          {
+            "wrong": "No, non voglio venire oggi.",
+            "right": "Mi dispiace, ma oggi non posso venire.",
+            "explanationHr": "Reći 'non voglio' zvuči previše hladno; uljudnije je reći 'non posso' uz 'mi dispiace'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Ti va di fare una passeggiata lungo il Tevere?",
+            "translationHr": "Jesi li za šetnju uz rijeku Tiber?",
+            "highlight": "Ti va di"
+          },
+          {
+            "italian": "Mi dispiace molto, ma stasera devo finire una presentazione.",
+            "translationHr": "Jako mi je žao, ali večeras moram dovršiti jednu prezentaciju.",
+            "highlight": "Mi dispiace"
+          },
+          {
+            "italian": "Nessun problema, possiamo vederci la settimana prossima!",
+            "translationHr": "Nema problema, možemo se vidjeti sljedeći tjedan!",
+            "highlight": "la settimana prossima"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "andare (ti va di)",
+          "italian": "ti va di (+ inf.)",
+          "meaningHr": "jesi li za..., imaš li volje...",
+          "partOfSpeechHr": "frazni izraz",
+          "usageNoteHr": "U formalnom obraćanju na Vi glasi 'Le va di...?'.",
+          "exampleItalian": "Ti va di andare al cinema giovedì sera?",
+          "exampleHr": "Jesi li za kino u četvrtak navečer?"
+        },
+        {
+          "lemma": "mi dispiace",
+          "italian": "mi dispiace",
+          "meaningHr": "žao mi je",
+          "partOfSpeechHr": "frazni izraz",
+          "usageNoteHr": "Najčešći i najprirodniji izraz isprike u razgovoru.",
+          "exampleItalian": "Mi dispiace, ma oggi non posso proprio.",
+          "exampleHr": "Žao mi je, ali danas stvarno ne mogu."
+        },
+        {
+          "lemma": "certo",
+          "italian": "certo!",
+          "meaningHr": "naravno!, svakako!",
+          "partOfSpeechHr": "prilog / uzvik",
+          "usageNoteHr": "Topao i siguran pristanak na poziv ili molbu.",
+          "exampleItalian": "Puoi venire alle otto? — Certo, nessun problema!",
+          "exampleHr": "Možeš li doći u osam? — Naravno, nema problema!"
+        },
+        {
+          "lemma": "nessun problema",
+          "italian": "nessun problema",
+          "meaningHr": "nema problema",
+          "partOfSpeechHr": "frazni izraz",
+          "usageNoteHr": "Umirujući odgovor kad netko odbije poziv ili se ispriča.",
+          "exampleItalian": "Non puoi oggi? Nessun problema, facciamo domani!",
+          "exampleHr": "Ne možeš danas? Nema problema, idemo sutra!"
+        },
+        {
+          "lemma": "un'altra volta",
+          "italian": "un'altra volta",
+          "meaningHr": "drugi put",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Pazi na apostrof ispred ženske riječi 'altra': un'altra volta.",
+          "exampleItalian": "Stasera sono stanco, andiamo un'altra volta.",
+          "exampleHr": "Večeras sam umoran, idemo drugi put."
+        },
+        {
+          "lemma": "magari",
+          "italian": "magari",
+          "meaningHr": "možda, recimo, rado",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "U prijedlogu novog termina znači 'možda / recimo' (Magari venerdì?).",
+          "exampleItalian": "Oggi lavoro fino a tardi, magari usciamo domani?",
+          "exampleHr": "Danas radim do kasno, možda da izađemo sutra?"
+        },
+        {
+          "lemma": "la scusa",
+          "italian": "la scusa",
+          "meaningHr": "isprika, izgovor",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Glagol je 'scusarsi' ili jednostavnije 'chiedere scusa' (ispričati se).",
+          "exampleItalian": "Non devi cercare una scusa se sei stanco.",
+          "exampleHr": "Ne moraš tražiti izgovor ako si umoran."
+        },
+        {
+          "lemma": "prossimo",
+          "italian": "prossimo / -a",
+          "meaningHr": "sljedeći / sljedeća",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Uz dane ili tjedan: la settimana prossima, venerdì prossimo.",
+          "exampleItalian": "La settimana prossima possiamo organizzare una cena.",
+          "exampleHr": "Sljedeći tjedan možemo organizirati večeru."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na terasi iznad Tibera Marco poziva Anu i Lorenza na večeru u subotu; Lorenzo prihvaća, a Ana uljudno odbija.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Marco",
+            "italian": "Ragazzi, sabato sera voglio preparare la pizza in casa. Vi va di venire?",
+            "translationHr": "Ekipa, u subotu navečer želim napraviti pizzu kod kuće. Jeste li za to da dođete?",
+            "noteHr": "Vi va di venire = jeste li (vi) za to da dođete?"
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Certo! Vengo molto volentieri. Posso portare il vino o il dolce?",
+            "translationHr": "Naravno! Dolazim vrlo rado. Mogu li donijeti vino ili desert?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Ottima idea, porta pure il vino! E tu, Ana, puoi venire?",
+            "translationHr": "Izvrsna ideja, donesi slobodno vino! A ti, Ana, možeš li doći?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Mi dispiace tantissimo, ma sabato purtroppo non posso.",
+            "translationHr": "Jako mi je žao, ali u subotu nažalost ne mogu.",
+            "noteHr": "Uljudno odbijanje: Mi dispiace + purtroppo non posso."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Oh, che peccato! Hai già un impegno?",
+            "translationHr": "Oh, kakva šteta! Već imaš neku obavezu?",
+            "noteHr": "Che peccato! = Kakva šteta!"
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, devo accompagnare mia cugina all'aeroporto. Magari ci vediamo domenica per un caffè!",
+            "translationHr": "Da, moram otpratiti sestričnu na aerodrom. Možda se vidimo u nedjelju na kavi!",
+            "noteHr": "Predlaganje novog termina s 'magari'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Ti va ___ prendere un caffè dopo il lavoro?",
+          "answer": "di",
+          "distractors": [
+            "a",
+            "per",
+            "con"
+          ],
+          "translationHr": "Jesi li za kavu poslije posla?",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Izraz 'ti va' uvijek se spaja s infinitivom pomoću prijedloga 'di'.",
+          "whyExplanationHr": "Za razliku od 'vuoi', konstrukcija 'ti va di + infinitiv' obavezno traži 'di'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___ molto, ma stasera non posso uscire perché devo studiare.",
+          "answer": "Mi dispiace",
+          "distractors": [
+            "Volentieri",
+            "Certo",
+            "Ti va"
+          ],
+          "translationHr": "Jako mi je žao, ali večeras ne mogu izaći jer moram učiti.",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Uljudno odbijanje započinjemo izrazom 'Mi dispiace'.",
+          "whyExplanationHr": "Odbijanje poziva u talijanskom traži meku ispriku na početku rečenice."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Oggi sei occupato? Nessun problema, andiamo al cinema ___ volta!",
+          "answer": "un'altra",
+          "distractors": [
+            "una altra",
+            "prossima",
+            "sempre"
+          ],
+          "translationHr": "Danas si zauzet? Nema problema, idemo u kino drugi put!",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Izraz 'drugi put' piše se s apostrofom: 'un'altra volta'.",
+          "whyExplanationHr": "Ispred imenice ili pridjeva ženskog roda koji počinje samoglasnikom neodređeni član 'una' skraćuje se u 'un''."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Vieni con noi al concerto? — ___, con piacere!",
+          "answer": "Certo",
+          "distractors": [
+            "Purtroppo",
+            "Mai",
+            "Peccato"
+          ],
+          "translationHr": "Ideš li s nama na koncert? — Naravno, sa zadovoljstvom!",
+          "grammarTag": "modal_verbs",
+          "explanationHr": "Snažan potvrdan odgovor uz 'con piacere' je 'Certo!'.",
+          "whyExplanationHr": "Ostale opcije su negativne ili ne odgovaraju oduševljenom prihvaćanju."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "potere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Mi dispiace, ma venerdì sera proprio non ___ venire.",
+          "conjugatedAnswer": "posso",
+          "distractors": [
+            "può",
+            "so",
+            "devo"
+          ],
+          "translationHr": "Žao mi je, ali u petak navečer stvarno ne mogu doći.",
+          "explanationHr": "Prvo lice jednine glagola potere glasi 'posso'.",
+          "whyExplanationHr": "Odbijanje osobnog poziva koristi 1. lice jednine: non posso."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Non posso uscire perché ___ finire un lavoro urgente.",
+          "conjugatedAnswer": "devo",
+          "distractors": [
+            "voglio",
+            "posso",
+            "so"
+          ],
+          "translationHr": "Ne mogu izaći jer moram dovršiti jedan hitan posao.",
+          "explanationHr": "Obaveza kao razlog odbijanja izražava se oblikom 'devo'.",
+          "whyExplanationHr": "Najčešći razlog za odbijanje poziva uvodimo s 'perché devo + infinitiv'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "volere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "___ fare una passeggiata con me dopo cena?",
+          "conjugatedAnswer": "Vuoi",
+          "distractors": [
+            "Devi",
+            "Sai",
+            "Voglio"
+          ],
+          "translationHr": "Želiš li prošetati sa mnom poslije večere?",
+          "explanationHr": "Drugo lice jednine glagola volere glasi 'vuoi'.",
+          "whyExplanationHr": "Prijateljski poziv sugovorniku na 'ti' često počinje s 'Vuoi + infinitiv?'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "sapere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Non ___ ancora se possiamo venire sabato prossimo.",
+          "conjugatedAnswer": "sappiamo",
+          "distractors": [
+            "possiamo",
+            "siamo",
+            "sanno"
+          ],
+          "translationHr": "Još ne znamo možemo li doći sljedeće subote.",
+          "explanationHr": "Prvo lice množine glagola sapere glasi 'sappiamo'.",
+          "whyExplanationHr": "Ovdje se radi o informaciji ('ne znamo hoćemo li moći'), pa koristimo 'sappiamo'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Jesi li za šetnju poslije večere?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ti va di fare una passeggiata dopo cena?",
+          "acceptableVariants": [
+            "Vuoi fare una passeggiata dopo cena?"
+          ],
+          "keyGrammarPointHr": "Izraz 'Ti va di' + infinitiv."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Žao mi je, ali večeras ne mogu jer moram učiti.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi dispiace, ma stasera non posso perché devo studiare.",
+          "acceptableVariants": [
+            "Purtroppo stasera non posso perché devo studiare."
+          ],
+          "keyGrammarPointHr": "Mekano odbijanje: Mi dispiace + non posso + perché devo."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Nema problema, možemo se vidjeti sljedeći tjedan!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Nessun problema, possiamo vederci la settimana prossima!",
+          "acceptableVariants": [
+            "Nessun problema, ci vediamo la settimana prossima!"
+          ],
+          "keyGrammarPointHr": "Izraz 'nessun problema' i 'la settimana prossima'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pozovi prijatelja na pizzu ili piće u subotu koristeći izraz 'Ti va di...'.",
+          "targetItalian": "Ciao! Ti va di prendere una pizza insieme sabato sera?",
+          "acceptableVariants": [
+            "Ti va di bere qualcosa insieme sabato sera?"
+          ],
+          "whyExplanationHr": "Ne zaboravi prijedlog 'di' između 'Ti va' i infinitiva.",
+          "sampleAnswerHr": "Bok! Jesi li za to da pojedemo pizzu zajedno u subotu navečer?"
+        },
+        {
+          "cueHr": "Uljudno odbij poziv za večeras, navedi obavezu s 'devo' i predloži drugi dan.",
+          "targetItalian": "Mi dispiace, ma stasera non posso perché devo lavorare. Magari ci vediamo domani?",
+          "acceptableVariants": [
+            "Purtroppo oggi non posso perché devo studiare, facciamo un'altra volta!"
+          ],
+          "whyExplanationHr": "Koristi trodijelni obrazac: isprika + razlog s 'devo' + novi prijedlog.",
+          "sampleAnswerHr": "Žao mi je, ali večeras ne mogu jer moram raditi. Možda se vidimo sutra?"
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratku poruku prijatelju u kojoj odgovaraš na poziv za vikend: uljudno odbij subotu zbog konkretne obaveze (dovere), reci što znaš ili ne znaš raditi (sapere) i predloži novi dogovor za nedjelju (potere/volere).",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "uljudno odbijanje (Mi dispiace / Purtroppo)",
+          "dovere + infinitiv",
+          "potere ili volere + infinitiv",
+          "prijedlog novog termina (Magari / la settimana prossima / domenica)"
+        ],
+        "modelResponseItalian": "Ciao Matteo! Mi dispiace molto, ma sabato sera non posso venire alla tua cena perché devo lavorare fino a tardi. So preparare un buon dolce, quindi magari domenica posso passare a trovarti per un caffè! Ti va di vederci domenica pomeriggio?",
+        "modelResponseHr": "Bok Matteo! Jako mi je žao, ali u subotu navečer ne mogu doći na tvoju večeru jer moram raditi do kasno. Znam pripremiti dobar desert, pa možda u nedjelju mogu svratiti do tebe na kavu! Jesi li za to da se vidimo u nedjelju poslijepodne?"
+      }
+    }
+  ]
+}

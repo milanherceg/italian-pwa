@@ -182,7 +182,7 @@ export default function LoginPage() {
         </div>
 
         {authMethod === "pin" ? (
-          <Card className="border-border/80 shadow-sm">
+          <Card>
             <CardHeader className="gap-2">
               <div className="flex items-center justify-between gap-2">
                 <Badge variant="accent" className="gap-1.5">
@@ -190,7 +190,7 @@ export default function LoginPage() {
                   <span>{t.auth.pinBadge}</span>
                 </Badge>
               </div>
-              <CardTitle className="font-serif text-xl">
+              <CardTitle className="font-brand-serif text-xl font-bold">
                 {t.auth.pinTitle}
               </CardTitle>
               <CardDescription>{t.auth.pinSubtitle}</CardDescription>
@@ -199,7 +199,7 @@ export default function LoginPage() {
               <div
                 role="tablist"
                 aria-label={t.auth.pinTitle}
-                className="mt-1 grid grid-cols-2 gap-1 rounded-xl border border-border/80 bg-secondary p-1"
+                className="mt-1 grid grid-cols-2 gap-1 rounded-xl border-[1.5px] border-parla-ink bg-secondary p-1"
               >
                 <button
                   type="button"
@@ -207,9 +207,9 @@ export default function LoginPage() {
                   aria-selected={pinMode === "signin"}
                   onClick={() => switchPinMode("signin")}
                   className={cn(
-                    "min-h-10 rounded-lg px-3 text-xs font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                    "min-h-10 rounded-lg px-3 text-xs font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                     pinMode === "signin"
-                      ? "bg-card text-primary shadow-xs"
+                      ? "parla-pill bg-poster-ochre text-[#1C1917]"
                       : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -221,9 +221,9 @@ export default function LoginPage() {
                   aria-selected={pinMode === "signup"}
                   onClick={() => switchPinMode("signup")}
                   className={cn(
-                    "min-h-10 rounded-lg px-3 text-xs font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                    "min-h-10 rounded-lg px-3 text-xs font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                     pinMode === "signup"
-                      ? "bg-card text-primary shadow-xs"
+                      ? "parla-pill bg-poster-ochre text-[#1C1917]"
                       : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -324,6 +324,7 @@ export default function LoginPage() {
 
                 <Button
                   type="submit"
+                  variant="ochre"
                   size="lg"
                   disabled={submitting}
                   className="mt-1 min-h-12 w-full"
@@ -421,6 +422,7 @@ export default function LoginPage() {
 
                 <Button
                   type="submit"
+                  variant="ochre"
                   size="lg"
                   disabled={submitting}
                   className="mt-1 min-h-12 w-full"

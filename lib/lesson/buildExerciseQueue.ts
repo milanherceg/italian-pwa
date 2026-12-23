@@ -14,6 +14,7 @@ import {
   expandTargetVariants,
   gradeItalianAnswer,
 } from "@/lib/italian/answer-grader";
+import { isOpenTaskInstructionHr } from "@/lib/lesson/open-prompt-detection";
 import { extractSingleSentencePair } from "@/lib/lesson/sentence-pair";
 import type { Lesson } from "@/lib/schemas/lesson";
 
@@ -24,7 +25,8 @@ export type ExerciseType =
   | "listen_select"
   | "read_select"
   | "speak_mic"
-  | "dialogue_choice";
+  | "dialogue_choice"
+  | "type_open";
 
 export interface MatchPairItem {
   id: string;
@@ -91,9 +93,21 @@ export interface SpeakMicExercise {
   prompt: string;
   cueCroatian: string;
   targetItalian: string;
+  sampleAnswerHr?: string;
   acceptableVariants: string[];
   fallbackTokens: string[];
   fallbackBankTokens: string[];
+  whyExplanation?: string;
+}
+
+export interface TypeOpenExercise {
+  id: string;
+  type: "type_open";
+  prompt: string;
+  taskPromptHr: string;
+  sampleAnswerIt: string;
+  sampleAnswerHr?: string;
+  acceptableVariants: string[];
   whyExplanation?: string;
 }
 
@@ -119,7 +133,8 @@ export type LessonExercise =
   | ListenSelectExercise
   | ReadSelectExercise
   | SpeakMicExercise
-  | DialogueChoiceExercise;
+  | DialogueChoiceExercise
+  | TypeOpenExercise;
 
 /**
  * Deterministic PRNG (Mulberry32) seeded by lessonId so exercise ordering
@@ -280,7 +295,10 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
   const extraSpeaking = Array.isArray(rawLesson.speakingPrompts)
     ? (rawLesson.speakingPrompts as Array<{
         cueCroatian?: string;
+        promptHr?: string;
         targetItalian?: string;
+        sampleAnswerIt?: string;
+        sampleAnswerHr?: string;
         acceptableVariants?: string[];
         whyExplanation?: string;
       }>)
@@ -390,6 +408,7 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
     const rawCue = getRecallCueHr(rc);
     const pair = extractSingleSentencePair(rawPrimary, rawCue);
     if (!pair) continue;
+    if (isOpenTaskInstructionHr(pair.croatian, pair.italian)) continue;
 
     const tokens = tokenizeItalianSentence(pair.italian);
     if (tokens.length < 2) continue;
@@ -433,6 +452,7 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
     const rawCue = getVocabExampleHr(v);
     const pair = extractSingleSentencePair(rawTarget, rawCue);
     if (!pair) continue;
+    if (isOpenTaskInstructionHr(pair.croatian, pair.italian)) continue;
 
     const tokens = tokenizeItalianSentence(pair.italian);
     if (tokens.length < 3) continue;
@@ -514,29 +534,52 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
   const speakSource =
     extraSpeaking.length > 0
       ? extraSpeaking
-          .filter((s) => s.cueCroatian && s.targetItalian)
-          .slice(0, 2)
-          .map((s, idx) => ({
-            id: `spk-ext-${idx}`,
-            cue: String(s.cueCroatian),
-            target: String(s.targetItalian),
+          .map((s) => ({
+            cue: String(s.cueCroatian ?? s.promptHr ?? "").trim(),
+            target: String(s.targetItalian ?? s.sampleAnswerIt ?? "").trim(),
+            sampleAnswerHr:
+              typeof s.sampleAnswerHr === "string" && s.sampleAnswerHr.trim()
+                ? s.sampleAnswerHr.trim()
+                : undefined,
             variants: s.acceptableVariants ?? [],
             why: s.whyExplanation || fallbackWhy,
           }))
-      : recallItems.slice(-2).map((rc) => ({
-          id: `spk-${rc.id}`,
-          cue: getRecallCueHr(rc),
-          target: rc.targetItalian,
-          variants: rc.acceptableVariants ?? [],
-          why: rc.keyGrammarPoint || fallbackWhy,
-        }));
+          .filter((s) => s.cue && s.target)
+          .slice(0, 2)
+          .map((s, idx) => ({
+            id: `spk-ext-${idx}`,
+            ...s,
+          }))
+      : recallItems.slice(-2).map((rc) => {
+          const cue = getRecallCueHr(rc);
+          return {
+            id: `spk-${rc.id}`,
+            cue,
+            target: rc.targetItalian,
+            sampleAnswerHr: isOpenTaskInstructionHr(cue, rc.targetItalian)
+              ? undefined
+              : cue,
+            variants: rc.acceptableVariants ?? [],
+            why: rc.keyGrammarPoint || fallbackWhy,
+          };
+        });
 
   for (const spk of speakSource) {
     const expandedSpk = expandTargetVariants(spk.target);
     const rawSpkTarget = expandedSpk[0] ?? cleanTargetForDisplay(spk.target);
-    const pair = extractSingleSentencePair(rawSpkTarget, spk.cue);
-    const cleanSpkTarget = pair ? pair.italian : rawSpkTarget;
-    const cleanSpkCue = pair ? pair.croatian : spk.cue;
+    const samplePair = spk.sampleAnswerHr
+      ? extractSingleSentencePair(rawSpkTarget, spk.sampleAnswerHr)
+      : null;
+    const cuePair = !samplePair
+      ? extractSingleSentencePair(rawSpkTarget, spk.cue)
+      : null;
+    const cleanSpkTarget = samplePair
+      ? samplePair.italian
+      : cuePair
+        ? cuePair.italian
+        : rawSpkTarget;
+    const cleanSpkCue = cuePair ? cuePair.croatian : spk.cue;
+    const cleanSampleHr = samplePair ? samplePair.croatian : spk.sampleAnswerHr;
     const tokens = tokenizeItalianSentence(cleanSpkTarget);
     const lowerSet = new Set(tokens.map((t) => t.toLowerCase()));
     const distractors = deterministicShuffle(
@@ -544,7 +587,9 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       rng
     ).slice(0, 3);
 
-    const wasReduced = pair !== null && pair.italian !== rawSpkTarget.trim();
+    const wasReduced =
+      (samplePair !== null && samplePair.italian !== rawSpkTarget.trim()) ||
+      (cuePair !== null && cuePair.italian !== rawSpkTarget.trim());
     const variants = wasReduced
       ? expandTargetVariants(cleanSpkTarget)
       : Array.from(new Set([...expandedSpk, ...spk.variants]));
@@ -555,6 +600,7 @@ export function buildExerciseQueue(lesson: Lesson): LessonExercise[] {
       prompt: "Izgovori na talijanskom",
       cueCroatian: cleanSpkCue,
       targetItalian: cleanSpkTarget,
+      sampleAnswerHr: cleanSampleHr,
       acceptableVariants: variants,
       fallbackTokens: tokens,
       fallbackBankTokens: deterministicShuffle([...tokens, ...distractors], rng),

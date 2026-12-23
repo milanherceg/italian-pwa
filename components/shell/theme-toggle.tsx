@@ -90,7 +90,7 @@ export function ThemeToggleButton({
       aria-label={isDark ? t.theme.switchToLight : t.theme.switchToDark}
       title={isDark ? t.theme.switchToLight : t.theme.switchToDark}
       className={cn(
-        "inline-flex min-h-11 items-center gap-2.5 rounded-xl border border-border/80 bg-background/70 px-3 text-xs font-medium text-foreground transition-all hover:border-primary/35 hover:bg-accent/60 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        "parla-btn inline-flex min-h-11 items-center gap-2.5 rounded-xl bg-card px-3 text-xs font-semibold text-foreground hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         compact && "w-11 justify-center px-0",
         className
       )}

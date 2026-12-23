@@ -1,0 +1,2119 @@
+{
+  "moduleId": "B1.08",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.08.L1",
+        "moduleId": "B1.08",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Odnosne zamjenice che, cui i il quale",
+        "objectiveHr": "Naučiti pravilno povezivati rečenice odnosnim zamjenicama 'che', 'cui' (s prijedlozima i kao 'il cui') te 'il quale' u kontekstu razgovora o filmovima, knjigama i kulturi.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "pronomi_relativi",
+          "che_cui",
+          "il_quale"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Odnosne zamjenice: che, cui, il cui i il quale",
+        "conciseRuleHr": "Zamjenica 'che' nepromjenjiva je i koristi se za subjekt ili izravni objekt bez prijedloga ('Il film che ho visto', 'La regista che ha vinto'). Nakon prijedloga ('di, a, da, in, con, su, per') nikad ne ide 'che', nego nepromjenjiva zamjenica 'cui' ('Il libro di cui ti parlavo', 'La sala in cui proiettano il film'). Oblik 'il cui / la cui / i cui / le cui' znači 'čiji' i slaže se s imenicom koja slijedi, dok se 'il quale / la quale' koristi u formalnijem stilu ili kad treba izbjeći dvosmislenost.",
+        "quickHookHr": "U čemu je fora? U hrvatskom kažemo 'film o kojem sam ti pričao' i 'knjiga koja mi se sviđa'. Talijanski ima zlatno pravilo: bez prijedloga uvijek 'che', a čim postoji prijedlog (o, u, s, za...) odmah uskače 'cui'!",
+        "patternFormula": "imenica + che + glagol (subjekt/objekt) | imenica + prijedlog + cui (neizravni objekt) | il/la/i/le cui + imenica (pripadnost)",
+        "patternTable": [
+          {
+            "cue": "subjekt / izravni objekt",
+            "form": "che",
+            "example": "Il film che abbiamo visto ieri è bellissimo."
+          },
+          {
+            "cue": "nakon prijedloga",
+            "form": "di / a / in / con + cui",
+            "example": "Il regista di cui ti parlavo vive a Milano."
+          },
+          {
+            "cue": "pripadnost ('čiji')",
+            "form": "il / la / i / le cui + imenica",
+            "example": "È un'attrice la cui voce è inconfondibile."
+          },
+          {
+            "cue": "formalno ili jasnoća roda/broja",
+            "form": "il quale / la quale / i quali / le quali",
+            "example": "La mostra, della quale hanno parlato tutti, chiude domenica."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Padeži zamjenice 'koji'",
+            "croatianLogicHr": "Hrvatski mijenja zamjenicu 'koji' kroz sve padeže i rodove: kojeg, kojoj, o kojem, s kojom.",
+            "italianLogicHr": "Talijanski koristi nepromjenjivo 'che' (bez prijedloga) ili 'prijedlog + cui' (s prijedlogom), neovisno o rodu i broju.",
+            "takeawayHr": "Ne traži rod i broj u 'che' ni u 'cui' — oni su uvijek isti, a prijedlog stoji ispred 'cui'."
+          },
+          {
+            "aspectHr": "Zamjenica 'čiji'",
+            "croatianLogicHr": "Hrvatski slaže 'čiji, čija, čije' s imenicom koja slijedi: 'pisac čija je knjiga poznata'.",
+            "italianLogicHr": "Talijanski stavlja određeni član ispred 'cui', a član se slaže s imenicom iza sebe: 'lo scrittore il cui libro...', 'la regista la cui opera...'.",
+            "takeawayHr": "Za 'čiji' zapamti redoslijed: član (prema imenici koja slijedi) + 'cui' + imenica."
+          },
+          {
+            "aspectHr": "Zabrana 'che' nakon prijedloga",
+            "croatianLogicHr": "Hrvatski normalno kaže 'grad u kojem živim' ili 'tema o kojoj pričamo'.",
+            "italianLogicHr": "U talijanskom su 'in che', 'di che' ili 'con che' kao odnosne zamjenice pogrešni; mora biti 'in cui', 'di cui', 'con cui'.",
+            "takeawayHr": "Čim čuješ prijedlog ispred 'koji', zamijeni 'che' s 'cui'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška reći 'il libro di che ti parlavo' umjesto točnog 'il libro di cui ti parlavo'.",
+          "Kod 'il cui' govornici često slažu član s osobom o kojoj govore, a treba ga složiti s imenicom iza 'cui' (npr. 'l'autore la cui opera', jer je 'opera' ženskog roda).",
+          "U zavisnoj rečenici nemoj ponavljati zamjenicu nakon 'che' (pogrešno 'il film che l'ho visto', točno 'il film che ho visto')."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "La mostra di che mi hai parlato è già finita.",
+            "right": "La mostra di cui mi hai parlato è già finita.",
+            "explanationHr": "Iza prijedloga 'di' uvijek dolazi 'cui', nikada 'che'."
+          },
+          {
+            "wrong": "Il film che l'ho visto ieri era noioso.",
+            "right": "Il film che ho visto ieri era noioso.",
+            "explanationHr": "Zamjenica 'che' već je izravni objekt, pa se zamjenica 'lo' ne ponavlja."
+          },
+          {
+            "wrong": "Il regista il cui film hanno premiato, la cui storia è vera.",
+            "right": "Il regista il cui film hanno premiato racconta una storia vera.",
+            "explanationHr": "Član uz 'cui' slaže se s imenicom koja stoji neposredno iza njega ('il film', 'la storia')."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Il romanzo che sto leggendo è ambientato a Milano.",
+            "translationHr": "Roman koji trenutačno čitam smješten je u Milano.",
+            "highlight": "che"
+          },
+          {
+            "italian": "Il cinema in cui andiamo stasera proietta solo film d'autore.",
+            "translationHr": "Kino u koje idemo večeras prikazuje samo autorske filmove.",
+            "highlight": "in cui"
+          },
+          {
+            "italian": "Ho conosciuto una scrittrice i cui libri sono tradotti in venti lingue.",
+            "translationHr": "Upoznao sam spisateljicu čije su knjige prevedene na dvadeset jezika.",
+            "highlight": "i cui"
+          },
+          {
+            "italian": "La serie, della quale abbiamo discusso a lungo, avrà una nuova stagione.",
+            "translationHr": "Serija o kojoj smo dugo raspravljali imat će novu sezonu.",
+            "highlight": "della quale"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "regista",
+          "italian": "il / la regista",
+          "meaningHr": "redatelj / redateljica",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "Imenica na '-a' ima isti oblik u jednini za oba roda; mijenja se samo član.",
+          "exampleItalian": "La regista che ha vinto il premio è molto giovane.",
+          "exampleHr": "Redateljica koja je osvojila nagradu jako je mlada."
+        },
+        {
+          "lemma": "proiettare",
+          "italian": "proiettare",
+          "meaningHr": "prikazivati (film)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za projekciju filma u kinu ili na festivalu.",
+          "exampleItalian": "Al cinema Anteo proiettano un film restaurato.",
+          "exampleHr": "U kinu Anteo prikazuju restaurirani film."
+        },
+        {
+          "lemma": "sottotitoli",
+          "italian": "i sottotitoli",
+          "meaningHr": "titlovi",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Uobičajen izraz u kinu je 'in lingua originale con i sottotitoli'.",
+          "exampleItalian": "Preferisco i film con i sottotitoli in italiano.",
+          "exampleHr": "Više volim filmove s talijanskim titlovima."
+        },
+        {
+          "lemma": "doppiato",
+          "italian": "doppiato",
+          "meaningHr": "sinkroniziran",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "U Italiji se većina stranih filmova u kinima prikazuje sinkronizirano.",
+          "exampleItalian": "Non sopporto i film doppiati male.",
+          "exampleHr": "Ne podnosim loše sinkronizirane filmove."
+        },
+        {
+          "lemma": "trama",
+          "italian": "la trama",
+          "meaningHr": "radnja, zaplet (filma ili knjige)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Opisuje tijek priče u filmu, seriji ili romanu.",
+          "exampleItalian": "La trama del film di cui ti parlavo è molto originale.",
+          "exampleHr": "Radnja filma o kojem sam ti pričao vrlo je originalna."
+        },
+        {
+          "lemma": "romanzo",
+          "italian": "il romanzo",
+          "meaningHr": "roman",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Najčešći žanrovi su 'romanzo giallo' (krimić) i 'romanzo storico'.",
+          "exampleItalian": "Ho comprato il romanzo da cui è tratto il film.",
+          "exampleHr": "Kupio sam roman prema kojem je snimljen film."
+        },
+        {
+          "lemma": "mostra",
+          "italian": "la mostra",
+          "meaningHr": "izložba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Izraz 'andare a una mostra' znači otići na izložbu.",
+          "exampleItalian": "La mostra che abbiamo visitato a Palazzo Reale era stupenda.",
+          "exampleHr": "Izložba koju smo posjetili u Kraljevskoj palači bila je predivna."
+        },
+        {
+          "lemma": "recensione",
+          "italian": "la recensione",
+          "meaningHr": "recenzija, kritika",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se za kritike filmova, knjiga, predstava i restorana.",
+          "exampleItalian": "Ho letto una recensione positiva su questo spettacolo.",
+          "exampleHr": "Pročitao sam pozitivnu recenziju o ovoj predstavi."
+        },
+        {
+          "lemma": "colonna sonora",
+          "italian": "la colonna sonora",
+          "meaningHr": "filmska glazba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Označava glazbenu podlogu filma ili serije.",
+          "exampleItalian": "È un film la cui colonna sonora è diventata famosissima.",
+          "exampleHr": "To je film čija je glazba postala iznimno poznata."
+        },
+        {
+          "lemma": "protagonista",
+          "italian": "il / la protagonista",
+          "meaningHr": "glavni lik, protagonist",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "Kao i 'regista', ima isti oblik za muški i ženski rod u jednini.",
+          "exampleItalian": "L'attore che interpreta il protagonista è straordinario.",
+          "exampleHr": "Glumac koji tumači glavnog lika izvanredan je."
+        },
+        {
+          "lemma": "ambientato",
+          "italian": "ambientato",
+          "meaningHr": "smješten (radnjom)",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Najčešće ide uz 'in' + mjesto ili razdoblje: 'ambientato a Roma'.",
+          "exampleItalian": "Il libro è ambientato nella Milano degli anni Settanta.",
+          "exampleHr": "Knjiga je smještena u Milano sedamdesetih godina."
+        },
+        {
+          "lemma": "premio",
+          "italian": "il premio",
+          "meaningHr": "nagrada",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Izraz 'vincere un premio' znači osvojiti nagradu.",
+          "exampleItalian": "È un film che ha vinto molti premi internazionali.",
+          "exampleHr": "To je film koji je osvojio mnoge međunarodne nagrade."
+        },
+        {
+          "lemma": "tratto da",
+          "italian": "tratto da",
+          "meaningHr": "snimljen prema, temeljen na",
+          "partOfSpeechHr": "participni izraz",
+          "usageNoteHr": "Slaže se s imenicom: 'un film tratto da un libro', 'una storia tratta da...'.",
+          "exampleItalian": "Questa serie è tratta da una storia vera.",
+          "exampleHr": "Ova serija snimljena je prema istinitoj priči."
+        },
+        {
+          "lemma": "spettacolo",
+          "italian": "lo spettacolo",
+          "meaningHr": "predstava, projekcija",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U kinu označava i termin prikazivanja: 'lo spettacolo delle nove'.",
+          "exampleItalian": "Andiamo allo spettacolo delle ventuno e trenta?",
+          "exampleHr": "Idemo li na projekciju u dvadeset jedan i trideset?"
+        },
+        {
+          "lemma": "sala",
+          "italian": "la sala",
+          "meaningHr": "kinodvorana, dvorana",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U kontekstu kina i muzeja označava pojedinu dvoranu.",
+          "exampleItalian": "La sala in cui proiettano il film è al secondo piano.",
+          "exampleHr": "Dvorana u kojoj prikazuju film nalazi se na drugom katu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Predvorje kina Anteo u Milanu, petnaest minuta prije početka projekcije. Marko i Chiara čekaju prijatelje i razgovaraju o filmu i novoj knjizi.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Chiara",
+            "italian": "Allora, è questo il film di cui mi parlavi l'altra sera?",
+            "translationHr": "Dakle, je li ovo film o kojem si mi pričao one večeri?",
+            "noteHr": "Glagol 'parlare di' traži prijedlog 'di' ispred 'cui'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, è proprio quello! La regista che lo ha diretto ha appena vinto un premio a Venezia.",
+            "translationHr": "Da, baš taj! Redateljica koja ga je režirala upravo je osvojila nagradu u Veneciji.",
+            "noteHr": "Zamjenica 'che' stoji kao subjekt zavisne rečenice bez prijedloga."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Ah, ho letto una recensione che ne parlava benissimo. La proiezione è in lingua originale?",
+            "translationHr": "A, pročitala sam recenziju koja ga je jako hvalila. Je li projekcija na izvornom jeziku?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, con i sottotitoli in italiano. Sai che l'Anteo è uno dei pochi cinema in cui trovi sempre film non doppiati.",
+            "translationHr": "Da, s talijanskim titlovima. Znaš da je Anteo jedno od rijetkih kina u kojima uvijek možeš naći nesinkronizirane filmove.",
+            "noteHr": "Prijedlog 'in' + 'cui' označava mjesto ('u kojima')."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Per fortuna! A proposito, ho portato il romanzo da cui è tratto il film.",
+            "translationHr": "Srećom! Usput, donijela sam roman prema kojem je film snimljen.",
+            "noteHr": "Izraz 'tratto da' veže se uz prijedlog 'da', pa nastaje 'da cui'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Davvero? È lo stesso scrittore il cui ultimo libro è ambientato a Milano?",
+            "translationHr": "Stvarno? Je li to isti pisac čija je posljednja knjiga smještena u Milano?",
+            "noteHr": "Oblik 'il cui' slaže se s imenicom 'libro' (muški rod jednine)."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Esatto. Te lo presto volentieri appena finisco il capitolo che sto leggendo.",
+            "translationHr": "Točno. Rado ću ti ga posuditi čim završim poglavlje koje trenutačno čitam.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Grazie mille! Guarda, arriva anche Elena, con la quale dobbiamo vedere la mostra domenica.",
+            "translationHr": "Hvala puno! Gledaj, stiže i Elena, s kojom u nedjelju moramo pogledati izložbu.",
+            "noteHr": "Oblik 'con la quale' jasno pokazuje da se odnosi na Elenu (ženski rod)."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Perfetto, così decidiamo subito l'ora. La sala in cui entriamo è già aperta!",
+            "translationHr": "Savršeno, tako ćemo odmah dogovoriti vrijeme. Dvorana u koju ulazimo već je otvorena!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Il libro ___ ti parlavo ieri è finalmente uscito.",
+          "answer": "di cui",
+          "distractors": [
+            "di che",
+            "che",
+            "il cui"
+          ],
+          "translationHr": "Knjiga o kojoj sam ti jučer pričao napokon je izašla.",
+          "grammarTag": "cui_preposizione",
+          "explanationHr": "Glagol 'parlare di' traži prijedlog 'di', a nakon prijedloga uvijek ide 'cui'.",
+          "whyExplanationHr": "Oblik 'di che' ne može biti odnosna zamjenica jer talijanski nakon prijedloga dopušta samo 'cui' ili 'il quale'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La regista ___ ha vinto il festival è milanese.",
+          "answer": "che",
+          "distractors": [
+            "cui",
+            "chi",
+            "la cui"
+          ],
+          "translationHr": "Redateljica koja je pobijedila na festivalu je iz Milana.",
+          "grammarTag": "che_soggetto",
+          "explanationHr": "Zamjenica stoji kao subjekt bez prijedloga, pa se koristi 'che'.",
+          "whyExplanationHr": "Zamjenica 'chi' ne može stajati iza imenice ('la regista'); ona znači 'onaj tko'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "È una scrittrice ___ romanzi sono tradotti ovunque.",
+          "answer": "i cui",
+          "distractors": [
+            "la cui",
+            "che i",
+            "di cui"
+          ],
+          "translationHr": "To je spisateljica čiji su romani posvuda prevedeni.",
+          "grammarTag": "il_cui",
+          "explanationHr": "Imenica 'romanzi' je u muškom rodu množine, pa član ispred 'cui' glasi 'i'.",
+          "whyExplanationHr": "Član uz 'cui' nikad se ne slaže sa spisateljicom, nego uvijek s imenicom koja stoji odmah iza njega."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Il cinema ___ andiamo stasera è vicino al centro.",
+          "answer": "in cui",
+          "distractors": [
+            "in che",
+            "che",
+            "dove cui"
+          ],
+          "translationHr": "Kino u koje idemo večeras blizu je centra.",
+          "grammarTag": "cui_preposizione",
+          "explanationHr": "Uz glagol kretanja i zatvoreni prostor ide prijedlog 'in' + 'cui'.",
+          "whyExplanationHr": "Iako se u razgovoru ponekad čuje 'dove', kad rečenica ima prijedlog, standardni je oblik 'in cui'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "La serie, ___ abbiamo parlato molto, avrà un seguito.",
+          "answer": "della quale",
+          "distractors": [
+            "della che",
+            "di quale",
+            "del quale"
+          ],
+          "translationHr": "Serija o kojoj smo puno razgovarali imat će nastavak.",
+          "grammarTag": "il_quale",
+          "explanationHr": "Imenica 'la serie' je ženskog roda jednine, pa uz 'di' dobivamo 'della quale'.",
+          "whyExplanationHr": "Za razliku od 'cui', zamjenica 'il quale' spaja prijedlog i član u 'della quale' i slaže se s imenicom ispred sebe."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "proiettare",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Stasera al cinema Anteo ___ un vecchio film di Fellini.",
+          "conjugatedAnswer": "proiettano",
+          "distractors": [
+            "proiettono",
+            "proietta",
+            "proiettino"
+          ],
+          "translationHr": "Večeras u kinu Anteo prikazuju jedan stari Fellinijev film.",
+          "explanationHr": "Pravilni glagol na '-are' u trećem licu množine ima nastavak '-ano'.",
+          "whyExplanationHr": "Bezlično 'prikazuju' u talijanskom se često izražava trećim licem množine bez subjekta."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dirigere",
+          "tense": "passato prossimo",
+          "person": "lei",
+          "contextSentenceWithBlank": "La regista che ___ questo film ha vinto molti premi.",
+          "conjugatedAnswer": "ha diretto",
+          "distractors": [
+            "ha dirigito",
+            "è diretta",
+            "ha direzzato"
+          ],
+          "translationHr": "Redateljica koja je režirala ovaj film osvojila je mnoge nagrade.",
+          "explanationHr": "Glagol 'dirigere' ima nepravilan particip 'diretto' i uzima pomoćni glagol 'avere'.",
+          "whyExplanationHr": "Prijelazni glagoli s izravnim objektom ('questo film') uvijek idu s 'avere'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "leggere",
+          "tense": "presente con stare + gerundio",
+          "person": "io",
+          "contextSentenceWithBlank": "Il romanzo che ___ adesso è davvero coinvolgente.",
+          "conjugatedAnswer": "sto leggendo",
+          "distractors": [
+            "sono leggendo",
+            "sto leggiando",
+            "stavo leggo"
+          ],
+          "translationHr": "Roman koji sada čitam zaista je napet.",
+          "explanationHr": "Radnja u tijeku gradi se pomoću 'stare' u prezentu i gerunda 'leggendo'.",
+          "whyExplanationHr": "Talijan radnju koja traje upravo u ovom razdoblju rado naglašava konstrukcijom 'stare' + gerund."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "tradurre",
+          "tense": "presente indicativo (passivo)",
+          "person": "loro",
+          "contextSentenceWithBlank": "È un autore i cui libri ___ in moltissime lingue.",
+          "conjugatedAnswer": "sono tradotti",
+          "distractors": [
+            "sono tradutti",
+            "hanno tradotti",
+            "siano tradotti"
+          ],
+          "translationHr": "To je autor čije se knjige prevode na mnoge jezike.",
+          "explanationHr": "Pasiv se tvori pomoću 'essere' i nepravilnog participa 'tradotti'.",
+          "whyExplanationHr": "Glagol 'tradurre' pripada skupini glagola na '-urre' čiji particip uvijek završava na '-otto'."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "prestare",
+          "tense": "futuro semplice",
+          "person": "io",
+          "contextSentenceWithBlank": "Appena finisco il libro che mi hai consigliato, te lo ___.",
+          "conjugatedAnswer": "presterò",
+          "distractors": [
+            "prestarò",
+            "presto",
+            "presterei"
+          ],
+          "translationHr": "Čim završim knjigu koju si mi preporučio, posudit ću ti je.",
+          "explanationHr": "U futuru glagoli na '-are' mijenjaju samoglasnik 'a' u 'e': 'presterò'.",
+          "whyExplanationHr": "Za buduće obećanje nakon 'appena' talijanski prirodno koristi futur."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Film koji smo vidjeli bio je sjajan.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il film che abbiamo visto era fantastico.",
+          "acceptableVariants": [
+            "Il film che abbiamo visto è stato fantastico."
+          ],
+          "keyGrammarPointHr": "Izravni objekt bez prijedloga: zamjenica 'che'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Knjiga o kojoj sam ti pričao vrlo je poznata.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il libro di cui ti parlavo è molto famoso.",
+          "acceptableVariants": [
+            "Il libro di cui ti ho parlato è molto famoso."
+          ],
+          "keyGrammarPointHr": "Prijedlog 'di' + 'cui', nikako 'di che'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "To je redatelj čiji su filmovi jako originalni.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "È un regista i cui film sono molto originali.",
+          "acceptableVariants": [
+            "È il regista i cui film sono molto originali."
+          ],
+          "keyGrammarPointHr": "Član ispred 'cui' slaže se s 'film' (m. r. mn.): 'i cui'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Dvorana u kojoj prikazuju film je puna.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La sala in cui proiettano il film è piena.",
+          "acceptableVariants": [
+            "La sala dove proiettano il film è piena."
+          ],
+          "keyGrammarPointHr": "Prijedlog 'in' + 'cui' za mjesto u kojem se radnja odvija."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj prijatelja je li to film o kojem ti je pričao.",
+          "targetItalian": "È questo il film di cui mi parlavi?",
+          "acceptableVariants": [
+            "È questo il film di cui mi hai parlato?"
+          ],
+          "whyExplanationHr": "Glagol 'parlare di' traži 'di cui', nikako 'di che'.",
+          "sampleAnswerHr": "Je li ovo film o kojem si mi govorio?"
+        },
+        {
+          "cueHr": "Preporuči roman prema kojem je snimljen poznati film.",
+          "targetItalian": "Ti consiglio il romanzo da cui è tratto il film.",
+          "acceptableVariants": [
+            "Ti consiglio il libro da cui è stato tratto il film."
+          ],
+          "whyExplanationHr": "Uz izraz 'tratto da' stoji prijedlog 'da', pa nastaje 'da cui'.",
+          "sampleAnswerHr": "Preporučujem ti roman prema kojem je snimljen film."
+        },
+        {
+          "cueHr": "Opiši glumicu čiji je glas nezaboravan.",
+          "targetItalian": "È un'attrice la cui voce è indimenticabile.",
+          "acceptableVariants": [
+            "È un'attrice la cui voce è inconfondibile."
+          ],
+          "whyExplanationHr": "Imenica 'voce' je ženskog roda jednine, pa član ispred 'cui' glasi 'la'.",
+          "sampleAnswerHr": "To je glumica čiji je glas nezaboravan."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.08.L2",
+        "moduleId": "B1.08",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Kino, knjige, izložbe i kulturni događaji",
+        "objectiveHr": "Proširiti rječnik za opisivanje filmova, književnosti, izložbi i kazališnih predstava te naučiti razlikovati ključne talijanske kulturne kolokacije.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "lessico_cultura",
+          "cinema_libri",
+          "mostre_eventi"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kulturne kolokacije i lažni prijatelji: 'libreria', 'biblioteca', 'spettacolo'",
+        "conciseRuleHr": "Kod razgovora o kulturi najčešće pogreške nastaju zbog sličnosti riječi. 'La libreria' je knjižara u kojoj kupujemo knjige, dok je 'la biblioteca' knjižnica u kojoj ih posuđujemo. Glagol 'prenotare' znači rezervirati unaprijed, a 'rimanere colpito da' znači biti impresioniran nečim. Uz nazive filmova i knjiga pridjevi poput 'coinvolgente' (napet, zarazan) i 'commovente' (dirljiv) ostaju isti za oba roda u jednini.",
+        "quickHookHr": "U čemu je fora? U hrvatskom je biblioteka knjižnica, ali 'libreria' zvuči kao library — a zapravo je knjižara! Ako želiš posuditi knjigu, uvijek idi u 'biblioteca'.",
+        "patternFormula": "andare in libreria (kupiti) vs. andare in biblioteca (posuditi) | rimanere colpito da + imenica",
+        "patternTable": [
+          {
+            "cue": "knjižara (kupnja)",
+            "form": "la libreria",
+            "example": "Ho comprato questo saggio nella libreria sotto casa."
+          },
+          {
+            "cue": "knjižnica (posudba)",
+            "form": "la biblioteca",
+            "example": "Studio spesso nella biblioteca di quartiere."
+          },
+          {
+            "cue": "pridjevi na '-e'",
+            "form": "coinvolgente / commovente",
+            "example": "Un film commovente, una mostra coinvolgente."
+          },
+          {
+            "cue": "snažan dojam",
+            "form": "rimanere colpito da",
+            "example": "Sono rimasto molto colpito dalla fotografia del film."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Knjižara i knjižnica",
+            "croatianLogicHr": "Hrvatski jasno razlikuje knjižaru (kupnja) i knjižnicu (posudba).",
+            "italianLogicHr": "Talijanski koristi 'la libreria' za knjižaru (i za policu za knjige u stanu), a 'la biblioteca' za javnu knjižnicu.",
+            "takeawayHr": "U 'libreria' plaćaš na blagajni, a u 'biblioteca' pokazuješ člansku iskaznicu."
+          },
+          {
+            "aspectHr": "Pridjevi za dojam o filmu",
+            "croatianLogicHr": "Hrvatski kaže 'dirljiv film' i 'dirljiva priča' mijenjajući nastavak.",
+            "italianLogicHr": "Pridjevi na '-e' poput 'commovente', 'coinvolgente' i 'avvincente' ne mijenjaju se po rodu u jednini.",
+            "takeawayHr": "Zapamti da u množini svi ti pridjevi na '-e' prelaze u '-i' za oba roda."
+          },
+          {
+            "aspectHr": "Posuditi nekome i posuditi od nekoga",
+            "croatianLogicHr": "Hrvatski koristi isti glagol 'posuditi' u oba smjera.",
+            "italianLogicHr": "Talijanski razlikuje 'prestare' (dati nekome na posudbu) i 'prendere in prestito' (uzeti na posudbu).",
+            "takeawayHr": "Ako ti daješ knjigu prijatelju, reci 'ti presto'; ako je uzimaš iz knjižnice, reci 'prendo in prestito'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška reći 'presto un libro dalla biblioteca'; ispravno je 'prendo in prestito un libro in biblioteca'.",
+          "Riječ 'il finale' je muškog roda kad znači kraj filma ili knjige ('un finale sorprendente'), a 'la finale' ženskog kad znači sportsko finale.",
+          "Za ulaznice se u talijanskom ne kaže 'la carta', nego 'il biglietto'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Vado in libreria a prendere in prestito un romanzo.",
+            "right": "Vado in biblioteca a prendere in prestito un romanzo.",
+            "explanationHr": "Knjige se posuđuju u 'biblioteca', dok se u 'libreria' kupuju."
+          },
+          {
+            "wrong": "Il film ha avuto una finale davvero emozionante.",
+            "right": "Il film ha avuto un finale davvero emozionante.",
+            "explanationHr": "Završetak filma ili romana je muškog roda: 'il finale'."
+          },
+          {
+            "wrong": "Mi presti quel libro da te?",
+            "right": "Posso prendere in prestito quel libro?",
+            "explanationHr": "Glagol 'prestare' znači dati na posudbu, a ne uzeti od nekoga."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Sono rimasta colpita dalla mostra fotografica alla Triennale.",
+            "translationHr": "Ostala sam zadivljena fotografskom izložbom u Triennalu.",
+            "highlight": "rimasta colpita"
+          },
+          {
+            "italian": "Questo giallo ha una trama così avvincente che l'ho letto in una notte.",
+            "translationHr": "Ovaj krimić ima toliko napetu radnju da sam ga pročitao u jednoj noći.",
+            "highlight": "avvincente"
+          },
+          {
+            "italian": "Conviene prenotare i biglietti online perché la sala è piccola.",
+            "translationHr": "Isplati se rezervirati ulaznice putem interneta jer je dvorana mala.",
+            "highlight": "prenotare"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "libreria",
+          "italian": "la libreria",
+          "meaningHr": "knjižara; polica za knjige",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Mjesto gdje se knjige kupuju, a ne posuđuju.",
+          "exampleItalian": "Passo in libreria a comprare il nuovo romanzo di Cognetti.",
+          "exampleHr": "Svratit ću u knjižaru kupiti novi Cognettijev roman."
+        },
+        {
+          "lemma": "biblioteca",
+          "italian": "la biblioteca",
+          "meaningHr": "knjižnica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Javna ili sveučilišna ustanova za posudbu knjiga i učenje.",
+          "exampleItalian": "Ho trovato quel saggio raro nella biblioteca comunale.",
+          "exampleHr": "Pronašao sam taj rijedak esej u gradskoj knjižnici."
+        },
+        {
+          "lemma": "capolavoro",
+          "italian": "il capolavoro",
+          "meaningHr": "remek-djelo",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Koristi se za vrhunska djela filma, književnosti i slikarstva.",
+          "exampleItalian": "Quel quadro è considerato un capolavoro del Novecento.",
+          "exampleHr": "Ta slika smatra se remek-djelom dvadesetog stoljeća."
+        },
+        {
+          "lemma": "commovente",
+          "italian": "commovente",
+          "meaningHr": "dirljiv",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Isti je za muški i ženski rod u jednini; množina je 'commoventi'.",
+          "exampleItalian": "La scena finale del film è stata molto commovente.",
+          "exampleHr": "Završna scena filma bila je jako dirljiva."
+        },
+        {
+          "lemma": "coinvolgente",
+          "italian": "coinvolgente",
+          "meaningHr": "napet, privlačan, koji uvlači u priču",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Opisuje film, predstavu ili knjigu koja drži pažnju.",
+          "exampleItalian": "È uno spettacolo teatrale davvero coinvolgente.",
+          "exampleHr": "To je zaista zanimljiva kazališna predstava koja te potpuno uvuče."
+        },
+        {
+          "lemma": "prevedibile",
+          "italian": "prevedibile",
+          "meaningHr": "predvidljiv",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Suprotnost je 'imprevedibile' (nepredvidljiv).",
+          "exampleItalian": "La storia era carina, ma il finale era troppo prevedibile.",
+          "exampleHr": "Priča je bila simpatična, ali kraj je bio previše predvidljiv."
+        },
+        {
+          "lemma": "recitazione",
+          "italian": "la recitazione",
+          "meaningHr": "gluma",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Lažni prijatelj: ne znači recitiranje poezije, nego glumu na filmu ili u kazalištu.",
+          "exampleItalian": "La recitazione dell'attrice protagonista è impeccabile.",
+          "exampleHr": "Gluma glavne glumice je besprijekorna."
+        },
+        {
+          "lemma": "palcoscenico",
+          "italian": "il palcoscenico",
+          "meaningHr": "pozornica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U množini glasi 'i palcoscenici'.",
+          "exampleItalian": "Quando si apre il sipario, il palcoscenico è illuminato di blu.",
+          "exampleHr": "Kad se podigne zastor, pozornica je osvijetljena plavim svjetlom."
+        },
+        {
+          "lemma": "esposizione",
+          "italian": "l'esposizione",
+          "meaningHr": "izložba, postav",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Malo formalniji sinonim za 'la mostra'.",
+          "exampleItalian": "L'esposizione rimane aperta fino alla fine di ottobre.",
+          "exampleHr": "Izložba ostaje otvorena do kraja listopada."
+        },
+        {
+          "lemma": "biglietteria",
+          "italian": "la biglietteria",
+          "meaningHr": "blagajna za ulaznice",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Mjesto u kinu, kazalištu ili muzeju gdje se kupuju karte.",
+          "exampleItalian": "C'era una lunga fila davanti alla biglietteria del museo.",
+          "exampleHr": "Ispred muzejske blagajne bio je dug red."
+        },
+        {
+          "lemma": "esaurito",
+          "italian": "esaurito",
+          "meaningHr": "rasprodan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Za rasprodanu predstavu kaže se 'tutto esaurito'.",
+          "exampleItalian": "I biglietti per la prima serata sono già esauriti.",
+          "exampleHr": "Ulaznice za prvu večer već su rasprodane."
+        },
+        {
+          "lemma": "quadro",
+          "italian": "il quadro",
+          "meaningHr": "slika (umjetničko djelo)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Razlikuj od 'la foto' (fotografija) i 'il dipinto' (slika kao djelo).",
+          "exampleItalian": "Davanti a quel quadro si fermano sempre tutti i visitatori.",
+          "exampleHr": "Ispred te slike uvijek se zaustave svi posjetitelji."
+        },
+        {
+          "lemma": "scultura",
+          "italian": "la scultura",
+          "meaningHr": "skulptura, kip",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kipar je 'lo scultore' ili 'la scultrice'.",
+          "exampleItalian": "Nel cortile del palazzo c'è una scultura contemporanea.",
+          "exampleHr": "U dvorištu palače nalazi se suvremena skulptura."
+        },
+        {
+          "lemma": "rimanere colpito",
+          "italian": "rimanere colpito da",
+          "meaningHr": "biti impresioniran nečim, dojmiti se",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "U prošlom vremenu ide s 'essere': 'sono rimasto colpito'.",
+          "exampleItalian": "Siamo rimasti colpiti dalla qualità della mostra.",
+          "exampleHr": "Bili smo impresionirani kvalitetom izložbe."
+        },
+        {
+          "lemma": "prendere in prestito",
+          "italian": "prendere in prestito",
+          "meaningHr": "posuditi (uzeti na posudbu)",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Koristi se kad uzimaš knjigu iz knjižnice ili od prijatelja.",
+          "exampleItalian": "Ho preso in prestito tre romanzi dalla biblioteca.",
+          "exampleHr": "Posudio sam tri romana iz knjižnice."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Knjižara u centru Milana, subota poslijepodne. Ana i Paolo razgledavaju nove knjige i planiraju odlazak u muzej i kazalište.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Paolo",
+            "italian": "Guarda questa libreria, hanno appena messo in vetrina il nuovo romanzo di cui parlano tutti.",
+            "translationHr": "Pogledaj ovu knjižaru, upravo su u izlog stavili novi roman o kojem svi pričaju.",
+            "noteHr": "Imenica 'libreria' označava knjižaru u kojoj se knjige prodaju."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "È vero! Però prima voglio vedere se riesco a prenderlo in prestito in biblioteca.",
+            "translationHr": "Istina! Ali prvo želim provjeriti mogu li ga posuditi u knjižnici.",
+            "noteHr": "Izraz 'prendere in prestito' znači uzeti na posudbu."
+          },
+          {
+            "speaker": "Paolo",
+            "italian": "Fai bene, così risparmi un po'. A proposito, sei poi andata alla mostra alla Triennale?",
+            "translationHr": "Dobro činiš, tako ćeš malo uštedjeti. Usput, jesi li na kraju otišla na izložbu u Triennale?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, ci sono andata giovedì! Sono rimasta davvero colpita dalle sculture e dai quadri esposti.",
+            "translationHr": "Da, otišla sam u četvrtak! Zaista sam bila impresionirana izloženim skulpturama i slikama.",
+            "noteHr": "Čestica 'ci' zamjenjuje mjesto ('alla mostra'), a 'rimanere colpito da' izražava snažan dojam."
+          },
+          {
+            "speaker": "Paolo",
+            "italian": "Allora ci vado anch'io settimana prossima, sperando che non ci sia troppa fila in biglietteria.",
+            "translationHr": "Onda ću i ja otići idući tjedan, nadajući se da neće biti prevelik red na blagajni.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Conviene prenotare online. Hai voglia di venire a teatro venerdì sera con noi?",
+            "translationHr": "Isplati se rezervirati putem interneta. Imaš li volje doći s nama u kazalište u petak navečer?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Paolo",
+            "italian": "Volentieri! Che spettacolo danno? Spero che non sia già tutto esaurito.",
+            "translationHr": "Rado! Koju predstavu daju? Nadam se da nije već sve rasprodano.",
+            "noteHr": "Izraz 'tutto esaurito' označava rasprodanu dvoranu."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "È una commedia moderna di cui ho letto recensioni entusiaste: dicono che la recitazione sia strepitosa.",
+            "translationHr": "To je moderna komedija o kojoj sam čitala oduševljene recenzije: kažu da je gluma sjajna.",
+            "noteHr": "Riječ 'recitazione' znači gluma, a ne recitiranje."
+          },
+          {
+            "speaker": "Paolo",
+            "italian": "Perfetto, allora prendi pure i biglietti. Non vedo l'ora di vederla!",
+            "translationHr": "Savršeno, onda slobodno uzmi ulaznice. Jedva je čekam vidjeti!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Sono andato in ___ per prendere in prestito un libro di storia.",
+          "answer": "biblioteca",
+          "distractors": [
+            "libreria",
+            "biglietteria",
+            "edicola"
+          ],
+          "translationHr": "Otišao sam u knjižnicu posuditi jednu knjigu iz povijesti.",
+          "grammarTag": "lessico_cultura",
+          "explanationHr": "Knjige se posuđuju u 'biblioteca', dok se u 'libreria' kupuju.",
+          "whyExplanationHr": "Iako 'libreria' zvuči slično engleskom ili drugim jezicima, u talijanskom to znači isključivo knjižara."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "I biglietti per il concerto di venerdì sono già ___.",
+          "answer": "esauriti",
+          "distractors": [
+            "finiti",
+            "chiusi",
+            "scaduti"
+          ],
+          "translationHr": "Ulaznice za koncert u petak već su rasprodane.",
+          "grammarTag": "mostre_eventi",
+          "explanationHr": "Za rasprodane karte ili knjige u talijanskom se koristi pridjev 'esauriti'.",
+          "whyExplanationHr": "Riječ 'scaduti' znači istekao (npr. rok trajanja), a 'finiti' je previše općenito za prodaju karata."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Siamo rimasti molto ___ dalla recitazione dell'attore.",
+          "answer": "colpiti",
+          "distractors": [
+            "presi",
+            "toccati",
+            "guardati"
+          ],
+          "translationHr": "Bili smo jako impresionirani glumom glumca.",
+          "grammarTag": "lessico_cultura",
+          "explanationHr": "Ustaljeni izraz za snažan dojam glasi 'rimanere colpito da'.",
+          "whyExplanationHr": "Uz 'siamo rimasti' (množina) particip 'colpiti' mora se složiti u rodu i broju."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Il film aveva un ___ davvero imprevedibile.",
+          "answer": "finale",
+          "distractors": [
+            "fine",
+            "chiusura",
+            "scopo"
+          ],
+          "translationHr": "Film je imao zaista nepredvidljiv kraj.",
+          "grammarTag": "cinema_libri",
+          "explanationHr": "Završetak filma ili romana je muškog roda: 'il finale'.",
+          "whyExplanationHr": "Imenica 'la fine' je ženskog roda i označava sam završetak nečega ('alla fine del film'), a 'il finale' dramski rasplet."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "La scena dell'addio è stata così ___ che ho pianto.",
+          "answer": "commovente",
+          "distractors": [
+            "prevedibile",
+            "esaurita",
+            "doppiata"
+          ],
+          "translationHr": "Scena oproštaja bila je toliko dirljiva da sam zaplakala.",
+          "grammarTag": "cinema_libri",
+          "explanationHr": "Pridjev 'commovente' znači dirljiv i ima isti oblik za oba roda.",
+          "whyExplanationHr": "Kontekst suza jasno upućuje na emotivan, dirljiv prizor."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "rimanere",
+          "tense": "passato prossimo",
+          "person": "io (ž. r.)",
+          "contextSentenceWithBlank": "Ieri sera ___ davvero colpita dalla mostra.",
+          "conjugatedAnswer": "sono rimasta",
+          "distractors": [
+            "ho rimasto",
+            "sono rimanuta",
+            "sono rimasto"
+          ],
+          "translationHr": "Sinoć sam ostala zaista impresionirana izložbom.",
+          "explanationHr": "Glagol 'rimanere' ide s 'essere', ima nepravilan particip 'rimasto', a za ženski rod glasi 'rimasta'.",
+          "whyExplanationHr": "Pomoćni glagol 'essere' zahtijeva slaganje participa s osobom koja govori."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "prendere",
+          "tense": "passato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "___ in prestito tre romanzi dalla biblioteca di quartiere.",
+          "conjugatedAnswer": "Abbiamo preso",
+          "distractors": [
+            "Siamo presi",
+            "Abbiamo prenduto",
+            "Abbiamo presi"
+          ],
+          "translationHr": "Posudili smo tri romana iz kvartovske knjižnice.",
+          "explanationHr": "Glagol 'prendere' ima nepravilan particip 'preso' i koristi pomoćni glagol 'avere'.",
+          "whyExplanationHr": "Kad je riječ o posuđivanju knjiga, cijeli izraz glasi 'prendere in prestito'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "prenotare",
+          "tense": "infinito",
+          "person": "općenito",
+          "contextSentenceWithBlank": "Conviene ___ i biglietti prima che finiscano.",
+          "conjugatedAnswer": "prenotare",
+          "distractors": [
+            "prenotando",
+            "prenotiamo",
+            "di prenotare"
+          ],
+          "translationHr": "Isplati se rezervirati ulaznice prije nego što nestanu.",
+          "explanationHr": "Bezlični izraz 'conviene' prati čisti infinitiv bez prijedloga.",
+          "whyExplanationHr": "Baš kao i 'bisogna', izraz 'conviene' za opću preporuku ne treba prijedlog 'di'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "esporre",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "In questa galleria ___ spesso opere di giovani artisti.",
+          "conjugatedAnswer": "espongono",
+          "distractors": [
+            "esporrono",
+            "esponono",
+            "espongano"
+          ],
+          "translationHr": "U ovoj galeriji često izlažu djela mladih umjetnika.",
+          "explanationHr": "Glagol 'esporre' konjugira se preko osnove 'espon-': 'espongono'.",
+          "whyExplanationHr": "Kao i 'proporre' ili 'porre', u prezentu vraća skriveno '-n-' i dodaje '-go-' u prvom licu i trećem licu množine."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "commuovere",
+          "tense": "passato prossimo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Il finale di questo film ___ tutti gli spettatori.",
+          "conjugatedAnswer": "ha commosso",
+          "distractors": [
+            "ha commuovuto",
+            "è commosso",
+            "ha commovuto"
+          ],
+          "translationHr": "Kraj ovog filma dirnuo je sve gledatelje.",
+          "explanationHr": "Glagol 'commuovere' ima nepravilan particip 'commosso' i uzima 'avere' kad ima objekt.",
+          "whyExplanationHr": "Prijelazni glagol s objektom ('tutti gli spettatori') ide s 'avere', dok bi 'si è commosso' značilo 'ganuo se'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Idem u knjižnicu posuditi knjigu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vado in biblioteca a prendere in prestito un libro.",
+          "acceptableVariants": [
+            "Vado in biblioteca per prendere in prestito un libro."
+          ],
+          "keyGrammarPointHr": "Knjižnica je 'biblioteca', a posuditi za sebe je 'prendere in prestito'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ulaznice za izložbu već su rasprodane.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "I biglietti per la mostra sono già esauriti.",
+          "acceptableVariants": [
+            "I biglietti della mostra sono già esauriti."
+          ],
+          "keyGrammarPointHr": "Rasprodan se kaže 'esaurito' i slaže se s 'biglietti'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ostala sam impresionirana glumom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Sono rimasta colpita dalla recitazione.",
+          "acceptableVariants": [
+            "Sono rimasta molto colpita dalla recitazione."
+          ],
+          "keyGrammarPointHr": "Izraz 'rimanere colpito da' + ženski rod 'rimasta colpita'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Kraj romana bio je vrlo dirljiv.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Il finale del romanzo è stato molto commovente.",
+          "acceptableVariants": [
+            "Il finale del romanzo era molto commovente."
+          ],
+          "keyGrammarPointHr": "Kraj djela je muškog roda: 'il finale'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da ideš u knjižaru kupiti novi roman.",
+          "targetItalian": "Vado in libreria a comprare il nuovo romanzo.",
+          "acceptableVariants": [
+            "Passo in libreria a comprare il nuovo romanzo."
+          ],
+          "whyExplanationHr": "Za kupnju knjige biraj 'libreria', a za posudbu 'biblioteca'.",
+          "sampleAnswerHr": "Idem u knjižaru kupiti novi roman."
+        },
+        {
+          "cueHr": "Izrazi da te se jako dojmila fotografska izložba.",
+          "targetItalian": "Sono rimasto molto colpito dalla mostra fotografica.",
+          "acceptableVariants": [
+            "Sono rimasta molto colpita dalla mostra fotografica."
+          ],
+          "whyExplanationHr": "Uz 'rimanere colpito' uvijek ide prijedlog 'da' (ovdje 'dalla').",
+          "sampleAnswerHr": "Ostao sam jako impresioniran fotografskom izložbom."
+        },
+        {
+          "cueHr": "Savjetuj prijatelju da unaprijed rezervira karte putem interneta.",
+          "targetItalian": "Conviene prenotare i biglietti online in anticipo.",
+          "acceptableVariants": [
+            "Ti conviene prenotare i biglietti online."
+          ],
+          "whyExplanationHr": "Glagol 'prenotare' znači rezervirati, a bezlično 'conviene' daje blagu preporuku.",
+          "sampleAnswerHr": "Isplati se unaprijed rezervirati karte putem interneta."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.08.L3",
+        "moduleId": "B1.08",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Prijedlozi uz cui, il quale i zamjenica chi",
+        "objectiveHr": "Uvježbati točan odabir prijedloga ispred 'cui' i 'il quale' te razlikovati dvostruku odnosnu zamjenicu 'chi' ('onaj tko') od 'che' u složenijim rečenicama o kulturi.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "cui_preposizione",
+          "chi_relativo",
+          "il_quale"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Dvostruka zamjenica 'chi' i prijedlozi uz 'cui' i 'il quale'",
+        "conciseRuleHr": "Zamjenica 'chi' (onaj tko, tko god) u sebi spaja pokaznu i odnosnu zamjenicu ('colui che'), pa ispred nje NIKADA ne stoji imenica: 'Chi ama il cinema deve vedere questo film.' Za razliku od toga, 'che' i 'cui' uvijek se naslanjaju na neku imenicu ili zamjenicu ispred sebe ('La persona che...', 'Il motivo per cui...'). U složenim rečenicama s prijedlozima poput 'su', 'tra', 'per', 'con' i 'a', prijedlog uvijek stoji na početku odnosne rečenice ispred 'cui' ili sažetog 'il quale'.",
+        "quickHookHr": "U čemu je fora? Kad u hrvatskom možeš reći 'tko' bez prethodne imenice ('Tko čita, zna mnogo'), talijanski koristi 'chi' i glagol u 3. licu jednine. Čim imaš imenicu ('čovjek koji čita'), vraćaš se na 'che'!",
+        "patternFormula": "chi + glagol u 3. l. jd. (bez imenice ispred) | imenica + (prijedlog) + che / cui / il quale",
+        "patternTable": [
+          {
+            "cue": "bez imenice ('onaj tko')",
+            "form": "chi + 3. l. jd.",
+            "example": "Chi visita Milano non può perdersi la Scala."
+          },
+          {
+            "cue": "uzrok ('zbog čega')",
+            "form": "il motivo per cui",
+            "example": "Ecco il motivo per cui il museo è chiuso oggi."
+          },
+          {
+            "cue": "osoba s kojom...",
+            "form": "la persona con cui / con la quale",
+            "example": "La curatrice con cui ho parlato è stata gentilissima."
+          },
+          {
+            "cue": "tema ('o čemu')",
+            "form": "ciò di cui / quello di cui",
+            "example": "Quello di cui abbiamo bisogno è un buon documentario."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Opće poslovice i pravila s 'tko'",
+            "croatianLogicHr": "Hrvatski kaže 'Tko rano rani...' ili 'Svi koji vole kazalište...'.",
+            "italianLogicHr": "Talijanski koristi 'chi' s jedninskim glagolom kad nema imenice ispred: 'Chi ama il teatro...'.",
+            "takeawayHr": "Ako rečenica počinje s 'onaj tko' ili općenitim 'tko', koristi 'chi' i glagol u 3. licu jednine."
+          },
+          {
+            "aspectHr": "Izraz 'razlog zbog kojeg'",
+            "croatianLogicHr": "Hrvatski kaže 'razlog zbog kojeg' ili 'razlog zašto'.",
+            "italianLogicHr": "Talijanski gotovo uvijek koristi 'il motivo per cui' ili 'la ragione per cui', a ne 'perché'.",
+            "takeawayHr": "Iza 'motivo' i 'ragione' koristi 'per cui'."
+          },
+          {
+            "aspectHr": "Bezlično 'ono što' / 'ono o čemu'",
+            "croatianLogicHr": "Hrvatski koristi 'ono što' ili 'to o čemu'.",
+            "italianLogicHr": "Talijanski stavlja pokaznu zamjenicu 'quello' ili 'ciò' ispred 'che' ili 'di cui': 'quello che penso', 'ciò di cui parlavo'.",
+            "takeawayHr": "Nikad ne stavljaj 'che' samo za sebe u značenju 'ono što' — dodaj 'quello' ili 'ciò'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška staviti 'chi' iza imenice: pogrešno 'l'amico chi viene', točno 'l'amico che viene'.",
+          "Iza 'chi' u zavisnoj rečenici glagol uvijek ide u 3. lice jednine, čak i kad se misli na više ljudi ('Chi vuole entrare deve avere il biglietto').",
+          "Nemoj izostavljati 'quello' ili 'ciò' u rečenicama poput 'Quello che dici è vero' (pogrešno je 'Che dici è vero')."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "L'attore chi interpreta il protagonista è italiano.",
+            "right": "L'attore che interpreta il protagonista è italiano.",
+            "explanationHr": "Iza imenice ('l'attore') nikad ne ide 'chi', nego 'che'."
+          },
+          {
+            "wrong": "Chi vogliono visitare la mostra devono prenotare.",
+            "right": "Chi vuole visitare la mostra deve prenotare.",
+            "explanationHr": "Zamjenica 'chi' gramatički je uvijek u trećem licu jednine."
+          },
+          {
+            "wrong": "Che hai detto sul film è molto interessante.",
+            "right": "Quello che hai detto sul film è molto interessante.",
+            "explanationHr": "Za značenje 'ono što' ispred 'che' treba stajati 'quello' ili 'ciò'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Chi ama la letteratura italiana dovrebbe leggere questo saggio.",
+            "translationHr": "Tko voli talijansku književnost, trebao bi pročitati ovaj esej.",
+            "highlight": "Chi"
+          },
+          {
+            "italian": "Non ho capito il motivo per cui hanno annullato la proiezione.",
+            "translationHr": "Nisam razumio razlog zbog kojeg su otkazali projekciju.",
+            "highlight": "per cui"
+          },
+          {
+            "italian": "Quello che mi colpisce di più è la luce nei suoi quadri.",
+            "translationHr": "Ono što me se najviše doima jest svjetlo na njegovim slikama.",
+            "highlight": "Quello che"
+          },
+          {
+            "italian": "Il critico, con il quale non sono sempre d'accordo, stavolta ha ragione.",
+            "translationHr": "Kritičar, s kojim se ne slažem uvijek, ovaj put ima pravo.",
+            "highlight": "con il quale"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "critico",
+          "italian": "il critico / la critica",
+          "meaningHr": "kritičar / kritičarka",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "U kontekstu umjetnosti označava filmskog, književnog ili kazališnog kritičara.",
+          "exampleItalian": "Il critico con cui ho parlato ha lodato la regia.",
+          "exampleHr": "Kritičar s kojim sam razgovarao pohvalio je režiju."
+        },
+        {
+          "lemma": "documentario",
+          "italian": "il documentario",
+          "meaningHr": "dokumentarni film",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često se prikazuju u neovisnim kinima poput milanskog kinu Anteo.",
+          "exampleItalian": "Il documentario di cui ti parlavo dura novanta minuti.",
+          "exampleHr": "Dokumentarni film o kojem sam ti pričao traje devedeset minuta."
+        },
+        {
+          "lemma": "saggio",
+          "italian": "il saggio",
+          "meaningHr": "esej, stručna knjiga",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Osim značenja 'mudar', kao imenica u knjižari označava publicistiku i eseje.",
+          "exampleItalian": "Sto leggendo un saggio sulla storia del cinema italiano.",
+          "exampleHr": "Čitam stručnu knjigu o povijesti talijanskog filma."
+        },
+        {
+          "lemma": "curatore",
+          "italian": "il curatore / la curatrice",
+          "meaningHr": "kustos / kustosica",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "Osoba koja osmišljava i postavlja izložbu u muzeju ili galeriji.",
+          "exampleItalian": "La curatrice della mostra ci ha spiegato ogni sala.",
+          "exampleHr": "Kustosica izložbe objasnila nam je svaku dvoranu."
+        },
+        {
+          "lemma": "motivo",
+          "italian": "il motivo",
+          "meaningHr": "razlog",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Redovito se veže uz 'per cui': 'il motivo per cui'.",
+          "exampleItalian": "Non so il motivo per cui il teatro è chiuso stasera.",
+          "exampleHr": "Ne znam razlog zbog kojeg je kazalište večeras zatvoreno."
+        },
+        {
+          "lemma": "regia",
+          "italian": "la regia",
+          "meaningHr": "režija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Označava rad redatelja u filmu ili kazalištu.",
+          "exampleItalian": "La regia di questo film è davvero innovativa.",
+          "exampleHr": "Režija ovog filma zaista je inovativna."
+        },
+        {
+          "lemma": "pubblico",
+          "italian": "il pubblico",
+          "meaningHr": "publika",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U talijanskom je uvijek jednine i uzima glagol u jednini.",
+          "exampleItalian": "Il pubblico ha applaudito per dieci minuti alla fine.",
+          "exampleHr": "Publika je na kraju pljeskala deset minuta."
+        },
+        {
+          "lemma": "applaudire",
+          "italian": "applaudire",
+          "meaningHr": "pljeskati",
+          "partOfSpeechHr": "glagol (-isc-)",
+          "usageNoteHr": "U prezentu prima umetak '-isc-': 'applaudo' ili 'applaudisco' (oba su točna).",
+          "exampleItalian": "Tutti hanno applaudito quando è entrata l'attrice.",
+          "exampleHr": "Svi su zapljeskali kad je ušla glumica."
+        },
+        {
+          "lemma": "annullare",
+          "italian": "annullare",
+          "meaningHr": "otkazati, poništiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Za razliku od 'rinviare' (odgoditi), 'annullare' znači potpuno otkazati.",
+          "exampleItalian": "Hanno dovuto annullare il concerto per problemi tecnici.",
+          "exampleHr": "Morali su otkazati koncert zbog tehničkih problema."
+        },
+        {
+          "lemma": "trasmettere",
+          "italian": "trasmettere",
+          "meaningHr": "emitirati, prenositi",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za televiziju i radio; particip glasi 'trasmesso'.",
+          "exampleItalian": "Stasera trasmettono una bella intervista sulla Rai.",
+          "exampleHr": "Večeras na Raiju emitiraju jedan dobar intervju."
+        },
+        {
+          "lemma": "intervista",
+          "italian": "l'intervista",
+          "meaningHr": "intervju",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U talijanskom je ženskog roda; 'fare un'intervista' znači voditi intervju.",
+          "exampleItalian": "L'intervista in cui il regista racconta il suo passato è toccante.",
+          "exampleHr": "Intervju u kojem redatelj govori o svojoj prošlosti je dirljiv."
+        },
+        {
+          "lemma": "approfondire",
+          "italian": "approfondire",
+          "meaningHr": "produbiti, detaljnije istražiti",
+          "partOfSpeechHr": "glagol (-isc-)",
+          "usageNoteHr": "Čest glagol u novinarstvu i kulturi: 'approfondire un tema'.",
+          "exampleItalian": "È un tema su cui vorrei approfondire le mie conoscenze.",
+          "exampleHr": "To je tema o kojoj bih želio produbiti svoje znanje."
+        },
+        {
+          "lemma": "ciò che",
+          "italian": "ciò che",
+          "meaningHr": "ono što",
+          "partOfSpeechHr": "odnosni izraz",
+          "usageNoteHr": "Formalniji sinonim za 'quello che'.",
+          "exampleItalian": "Ciò che conta in un film è l'emozione che trasmette.",
+          "exampleHr": "Ono što je u filmu važno jest emocija koju prenosi."
+        },
+        {
+          "lemma": "dibattito",
+          "italian": "il dibattito",
+          "meaningHr": "rasprava, tribina",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Nakon projekcija u neovisnim kinima često slijedi razgovor s autorima.",
+          "exampleItalian": "Dopo il film c'è un dibattito a cui parteciperà anche il regista.",
+          "exampleHr": "Nakon filma održava se rasprava na kojoj će sudjelovati i redatelj."
+        },
+        {
+          "lemma": "ospite",
+          "italian": "l'ospite",
+          "meaningHr": "gost; domaćin",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "Kontekst određuje radi li se o gostu u emisiji ili domaćinu.",
+          "exampleItalian": "L'ospite di cui tutti aspettavano l'arrivo era il maestro.",
+          "exampleHr": "Gost čiji su dolazak svi čekali bio je maestro."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Nakon projekcije dokumentarnog filma u kinu Anteo, Marko i Elena ostaju na razgovoru s publikom i komentiraju ono što su vidjeli.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Che bel documentario! Quello che mi ha colpito di più è stato il modo in cui racconta la città.",
+            "translationHr": "Kakav lijep dokumentarac! Ono što me se najviše dojmilo bio je način na koji opisuje grad.",
+            "noteHr": "Izraz 'quello che' znači 'ono što', a 'in cui' stoji uz 'il modo'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Hai ragione. E adesso c'è il dibattito a cui parteciperà anche la curatrice dell'archivio.",
+            "translationHr": "Imaš pravo. A sada je rasprava na kojoj će sudjelovati i kustosica arhiva.",
+            "noteHr": "Glagol 'partecipare a' traži prijedlog 'a', pa nastaje 'a cui'."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Chi resta per il dibattito di solito può fare domande direttamente agli autori.",
+            "translationHr": "Tko ostane na raspravi, obično može izravno postavljati pitanja autorima.",
+            "noteHr": "Zamjenica 'chi' stoji bez imenice ispred sebe i traži glagol u 3. licu jednine."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ottimo! C'è un argomento su cui vorrei chiedere qualcosa: la scelta delle interviste.",
+            "translationHr": "Odlično! Postoji jedna tema o kojoj bih želio nešto pitati: odabir intervjua.",
+            "noteHr": "Prijedlog 'su' + 'cui' koristi se za temu o kojoj govorimo."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Vero, le persone con cui hanno parlato avevano storie incredibili. Ecco anche il critico del giornale!",
+            "translationHr": "Istina, ljudi s kojima su razgovarali imali su nevjerojatne priče. Evo i novinskog kritičara!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "È il giornalista le cui recensioni leggo ogni domenica mattina?",
+            "translationHr": "Je li to novinar čije recenzije čitam svake nedjelje ujutro?",
+            "noteHr": "Oblik 'le cui' slaže se s 'recensioni' (ženski rod množine)."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Proprio lui. Ma sai il motivo per cui il regista non è potuto venire stasera?",
+            "translationHr": "Baš on. Nego, znaš li razlog zbog kojeg redatelj večeras nije mogao doći?",
+            "noteHr": "Iza 'il motivo' uvijek ide 'per cui'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, è a Roma per un programma televisivo che trasmettono in diretta tra poco.",
+            "translationHr": "Da, u Rimu je zbog televizijske emisije koju uskoro emitiraju uživo.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Peccato, ma ciò che conta è che il pubblico abbia applaudito con entusiasmo.",
+            "translationHr": "Šteta, ali ono što je važno jest da je publika oduševljeno zapljeskala.",
+            "noteHr": "Izraz 'ciò che conta' znači 'ono što je važno'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ ama l'opera dovrebbe andare almeno una volta alla Scala.",
+          "answer": "Chi",
+          "distractors": [
+            "Che",
+            "Cui",
+            "Il quale"
+          ],
+          "translationHr": "Tko voli operu, trebao bi barem jednom otići u Scalu.",
+          "grammarTag": "chi_relativo",
+          "explanationHr": "Kad nema imenice ispred zamjenice, koristi se 'chi' u značenju 'onaj tko'.",
+          "whyExplanationHr": "Zamjenice 'che', 'cui' i 'il quale' uvijek se moraju vezati uz neku riječ ispred sebe."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non capisco il motivo ___ hanno annullato lo spettacolo.",
+          "answer": "per cui",
+          "distractors": [
+            "per che",
+            "che",
+            "il cui"
+          ],
+          "translationHr": "Ne razumijem razlog zbog kojeg su otkazali predstavu.",
+          "grammarTag": "cui_preposizione",
+          "explanationHr": "Uz imenicu 'il motivo' u talijanskom ide prijedlog 'per' + 'cui'.",
+          "whyExplanationHr": "Nakon prijedloga 'per' nikad se ne koristi 'che' kao odnosna zamjenica."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ hai detto sul documentario è molto interessante.",
+          "answer": "Quello che",
+          "distractors": [
+            "Che",
+            "Chi",
+            "Cui"
+          ],
+          "translationHr": "Ono što si rekao o dokumentarcu jako je zanimljivo.",
+          "grammarTag": "quello_che",
+          "explanationHr": "Za značenje 'ono što' treba pokazna zamjenica 'quello' (ili 'ciò') ispred 'che'.",
+          "whyExplanationHr": "Samo 'che' na početku takve rečenice zvučalo bi kao upitna riječ ('Što si rekao?')."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La mostra ___ abbiamo partecipato ieri era aperta fino a mezzanotte.",
+          "answer": "a cui",
+          "distractors": [
+            "a che",
+            "che",
+            "in cui"
+          ],
+          "translationHr": "Izložba na kojoj smo jučer sudjelovali bila je otvorena do ponoći.",
+          "grammarTag": "cui_preposizione",
+          "explanationHr": "Glagol 'partecipare' veže se uz prijedlog 'a', pa dobivamo 'a cui'.",
+          "whyExplanationHr": "Iako hrvatski kaže 'sudjelovati na', talijanski uvijek kaže 'partecipare a'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "L'argomento ___ stiamo discutendo riguarda il cinema moderno.",
+          "answer": "su cui",
+          "distractors": [
+            "su che",
+            "sul quale che",
+            "che"
+          ],
+          "translationHr": "Tema o kojoj raspravljamo tiče se suvremenog filma.",
+          "grammarTag": "cui_preposizione",
+          "explanationHr": "Uz glagol 'discutere' za temu može ići prijedlog 'su' ili 'di' + 'cui'.",
+          "whyExplanationHr": "Iza prijedloga 'su' odnosna zamjenica je 'cui' ili 'il quale', nikad 'che'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "dovere",
+          "tense": "presente indicativo",
+          "person": "chi (3. l. jd.)",
+          "contextSentenceWithBlank": "Chi vuole entrare in sala ___ mostrare il biglietto all'ingresso.",
+          "conjugatedAnswer": "deve",
+          "distractors": [
+            "devono",
+            "debba",
+            "dovere"
+          ],
+          "translationHr": "Tko želi ući u dvoranu, mora pokazati ulaznicu na ulazu.",
+          "explanationHr": "Uz zamjenicu 'chi' glagol uvijek stoji u trećem licu jednine: 'deve'.",
+          "whyExplanationHr": "Čak i kad pravilo vrijedi za sve posjetitelje, 'chi' gramatički traži jedninu."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "partecipare",
+          "tense": "futuro semplice",
+          "person": "lui",
+          "contextSentenceWithBlank": "Dopo il film c'è un dibattito a cui ___ anche il regista.",
+          "conjugatedAnswer": "parteciperà",
+          "distractors": [
+            "parteciparà",
+            "partecipa",
+            "parteciperanno"
+          ],
+          "translationHr": "Nakon filma je rasprava na kojoj će sudjelovati i redatelj.",
+          "explanationHr": "U futuru glagol na '-are' mijenja 'a' u 'e': 'parteciperà'.",
+          "whyExplanationHr": "Subjekt rečenice je 'il regista' (jednina), pa i glagol stoji u jednini."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "trasmettere",
+          "tense": "passato prossimo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Ieri sera ___ in televisione l'intervista alla scrittrice.",
+          "conjugatedAnswer": "hanno trasmesso",
+          "distractors": [
+            "hanno trasmettuto",
+            "sono trasmessi",
+            "hanno trasmeso"
+          ],
+          "translationHr": "Sinoć su na televiziji emitirali intervju sa spisateljicom.",
+          "explanationHr": "Glagol 'trasmettere' ima nepravilan particip 'trasmesso' i pomoćni glagol 'avere'.",
+          "whyExplanationHr": "Složenice od 'mettere' (kao 'trasmettere', 'promettere') uvijek završavaju na '-messo'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "applaudire",
+          "tense": "passato prossimo",
+          "person": "il pubblico (3. l. jd.)",
+          "contextSentenceWithBlank": "Alla fine dello spettacolo il pubblico ___ per cinque minuti.",
+          "conjugatedAnswer": "ha applaudito",
+          "distractors": [
+            "hanno applaudito",
+            "è applaudito",
+            "ha applauduto"
+          ],
+          "translationHr": "Na kraju predstave publika je pljeskala pet minuta.",
+          "explanationHr": "Imenica 'il pubblico' je u jednini, pa traži glagol u trećem licu jednine: 'ha applaudito'.",
+          "whyExplanationHr": "Zbirna imenica 'il pubblico' u talijanskom nikad ne prima množinski glagol."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "approfondire",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "È un argomento su cui ___ volentieri le mie ricerche.",
+          "conjugatedAnswer": "approfondirei",
+          "distractors": [
+            "approfondisco",
+            "approfondirò",
+            "approfondissi"
+          ],
+          "translationHr": "To je tema o kojoj bih rado produbio svoja istraživanja.",
+          "explanationHr": "Prilog 'volentieri' (rado) prirodno se slaže s kondicionalom 'approfondirei'.",
+          "whyExplanationHr": "Kondicionalom se želja izražava pristojno i nenametljivo."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Tko voli kino, ne može propustiti ovaj festival.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Chi ama il cinema non può perdere questo festival.",
+          "acceptableVariants": [
+            "Chi ama il cinema non può perdersi questo festival."
+          ],
+          "keyGrammarPointHr": "Zamjenica 'chi' + glagol u 3. licu jednine."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ne znam razlog zbog kojeg su otkazali koncert.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Non so il motivo per cui hanno annullato il concerto.",
+          "acceptableVariants": [
+            "Non conosco il motivo per cui hanno annullato il concerto."
+          ],
+          "keyGrammarPointHr": "Ustaljeni spoj 'il motivo per cui'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ono što je važno jest dobra priča.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Quello che conta è una buona storia.",
+          "acceptableVariants": [
+            "Ciò che conta è una buona storia."
+          ],
+          "keyGrammarPointHr": "Za 'ono što' treba 'quello che' ili 'ciò che'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Kustosica s kojom sam razgovarala bila je jako ljubazna.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "La curatrice con cui ho parlato è stata molto gentile.",
+          "acceptableVariants": [
+            "La curatrice con la quale ho parlato è stata molto gentile."
+          ],
+          "keyGrammarPointHr": "Prijedlog 'con' + 'cui' ili 'la quale'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da te zanima tema o kojoj je govorio kritičar.",
+          "targetItalian": "Mi interessa l'argomento di cui ha parlato il critico.",
+          "acceptableVariants": [
+            "Mi interessa il tema su cui ha parlato il critico."
+          ],
+          "whyExplanationHr": "Uz 'parlare di' koristi 'di cui', nikad 'di che'.",
+          "sampleAnswerHr": "Zanima me tema o kojoj je govorio kritičar."
+        },
+        {
+          "cueHr": "Objasni da svi koji žele sudjelovati na tribini moraju doći ranije.",
+          "targetItalian": "Chi vuole partecipare al dibattito deve arrivare prima.",
+          "acceptableVariants": [
+            "Chi desidera partecipare al dibattito deve venire prima."
+          ],
+          "whyExplanationHr": "Bez imenice ispred zamjenice, 'chi' uvijek ide s jedninskim glagolom.",
+          "sampleAnswerHr": "Tko želi sudjelovati u raspravi mora doći ranije."
+        },
+        {
+          "cueHr": "Pitaj zna li razlog zbog kojeg je muzej danas zatvoren.",
+          "targetItalian": "Sai il motivo per cui il museo è chiuso oggi?",
+          "acceptableVariants": [
+            "Conosci il motivo per cui il museo oggi è chiuso?"
+          ],
+          "whyExplanationHr": "Iza 'motivo' prirodno stoji 'per cui', a ne 'perché'.",
+          "sampleAnswerHr": "Znaš li razlog zbog kojeg je muzej danas zatvoren?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.08.L4",
+        "moduleId": "B1.08",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Preporuke filmova i izložbi u kinu Anteo",
+        "objectiveHr": "Vješto preporučivati i ocjenjivati filmove, knjige i izložbe u svakodnevnom razgovoru, spajajući odnosne rečenice s izrazima osobnog ukusa i argumentiranim stavom.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "pronomi_relativi",
+          "consigli_opinioni",
+          "lessico_cultura"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Kako preporučiti film ili izložbu: 'vale la pena', 'ti consiglio', 'secondo me'",
+        "conciseRuleHr": "Kad prijatelju preporučujemo film, knjigu ili izložbu, često kombiniramo izraz procjene ('vale la pena di vedere...', 'è uno di quei film che...') s odnosnom rečenicom koja objašnjava zašto nam se svidio. Primijeti da izraz 'essere uno di quei... che' može stajati s indikativom kad govorimo o konkretnoj činjenici, ili s konjunktivom kad ističemo subjektivni dojam. Za suzdržanu kritiku koriste se blagi izrazi poput 'non mi ha convinto del tutto' ili 'l'ho trovato un po' lento'.",
+        "quickHookHr": "U čemu je fora? Umjesto suhog 'Dobar je film', Talijan kaže 'È un film che vale davvero la pena di vedere!' i odmah doda odnosnu rečenicu s 'cui' ili 'che' da objasni razlog.",
+        "patternFormula": "vale la pena (di) + infinitiv | è uno di quei film che + glagol | non mi ha convinto del tutto",
+        "patternTable": [
+          {
+            "cue": "topla preporuka",
+            "form": "vale la pena (di) + infinitiv",
+            "example": "È una mostra che vale davvero la pena di visitare."
+          },
+          {
+            "cue": "svrstavanje u skupinu",
+            "form": "è uno di quei film che...",
+            "example": "È uno di quei libri che ti restano dentro a lungo."
+          },
+          {
+            "cue": "blaga kritika",
+            "form": "non mi ha convinto del tutto",
+            "example": "La trama è originale, ma il finale non mi ha convinto del tutto."
+          },
+          {
+            "cue": "iskrena ocjena",
+            "form": "l'ho trovato + pridjev",
+            "example": "L'ho trovato un po' lento nella prima parte."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izraz 'isplati se pogledati'",
+            "croatianLogicHr": "Hrvatski koristi povratni glagol 'isplati se' + infinitiv.",
+            "italianLogicHr": "Talijanski koristi 'vale la pena' + infinitiv (sa ili bez 'di'): 'Vale la pena vedere questo film.'",
+            "takeawayHr": "Izraz 'vale la pena' ne mijenja se po rodu ni broju, a u prošlom vremenu glasi 'è valsa la pena'."
+          },
+          {
+            "aspectHr": "Izraz 'naći nešto dosadnim / sporim'",
+            "croatianLogicHr": "Hrvatski radije kaže 'Meni je film bio malo spor'.",
+            "italianLogicHr": "Talijanski vrlo često koristi glagol 'trovare': 'L'ho trovato un po' lento.'",
+            "takeawayHr": "Kad ocjenjuješ dojam o filmu ili knjizi, 'l'ho trovato + pridjev' zvuči izrazito prirodno."
+          },
+          {
+            "aspectHr": "Osobni komentar bez oštrine",
+            "croatianLogicHr": "Hrvatski kaže 'Nije me baš oduševio' ili 'Nije mi baš sjeo'.",
+            "italianLogicHr": "Talijanski kaže 'Non mi ha convinto del tutto' ili 'Non è proprio il mio genere'.",
+            "takeawayHr": "Za pristojno neslaganje s tuđom preporukom koristi blage fraze poput 'non è il mio genere'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška prevesti 'nije moj tip filma' kao 'non è il mio tipo'; za filmove i knjige kaže se 'non è il mio genere'.",
+          "Izraz 'vale la pena' ne treba zamjenjivati s 'valere i soldi' kad govorimo o kvaliteti filma.",
+          "Kod 'è uno di quei film che' pazi da glagol iza 'che' bude u množini ('restano', 'fanno'), jer se odnosi na 'quei film', a ne na 'uno'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Questo genere di cinema non è il mio tipo.",
+            "right": "Questo genere di cinema non è proprio il mio genere.",
+            "explanationHr": "Za umjetničke žanrove koristi se riječ 'genere', dok se 'tipo' koristi za ljude."
+          },
+          {
+            "wrong": "È uno di quei libri che ti fa riflettere.",
+            "right": "È uno di quei libri che ti fanno riflettere.",
+            "explanationHr": "Odnosna zamjenica 'che' veže se uz množinu 'quei libri', pa i glagol stoji u množini."
+          },
+          {
+            "wrong": "Ho trovato che il film era molto lento.",
+            "right": "Ho trovato il film molto lento.",
+            "explanationHr": "Glagol 'trovare' u značenju ocjenjivanja izravno spaja imenicu i pridjev, bez 'che'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "È una mostra che vale davvero la pena di vedere prima che chiuda.",
+            "translationHr": "To je izložba koju se zaista isplati pogledati prije nego što se zatvori.",
+            "highlight": "vale davvero la pena"
+          },
+          {
+            "italian": "Non è proprio il mio genere, ma devo ammettere che la regia è ottima.",
+            "translationHr": "Nije baš moj žanr, ali moram priznati da je režija izvrsna.",
+            "highlight": "il mio genere"
+          },
+          {
+            "italian": "È uno di quei film di cui continui a parlare per giorni.",
+            "translationHr": "To je jedan od onih filmova o kojima nastavljaš pričati danima.",
+            "highlight": "di cui"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "valere la pena",
+          "italian": "valere la pena",
+          "meaningHr": "isplatiti se, vrijediti truda",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "U prezentu glasi 'vale la pena'; u prošlosti 'è valsa la pena'.",
+          "exampleItalian": "Vale la pena vedere questo film al cinema, non sul telefono.",
+          "exampleHr": "Isplati se pogledati ovaj film u kinu, a ne na mobitelu."
+        },
+        {
+          "lemma": "genere",
+          "italian": "il genere",
+          "meaningHr": "žanr, vrsta",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Izraz 'non è il mio genere' znači da nešto nije po našem ukusu.",
+          "exampleItalian": "Di solito non guardo i film d'azione, non sono il mio genere.",
+          "exampleHr": "Obično ne gledam akcijske filmove, nisu moj žanr."
+        },
+        {
+          "lemma": "convincere",
+          "italian": "convincere",
+          "meaningHr": "uvjeriti, oduševiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U kritici se često čuje 'non mi ha convinto del tutto'; particip je 'convinto'.",
+          "exampleItalian": "La prima parte è bella, ma la fine non mi ha convinto.",
+          "exampleHr": "Prvi dio je lijep, ali kraj me nije uvjerio."
+        },
+        {
+          "lemma": "del tutto",
+          "italian": "del tutto",
+          "meaningHr": "u potpunosti, posve",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Često u niječnom obliku: 'non del tutto' (ne sasvim).",
+          "exampleItalian": "Non sono del tutto d'accordo con quella recensione.",
+          "exampleHr": "Nisam u potpunosti suglasan s tom recenzijom."
+        },
+        {
+          "lemma": "capire al volo",
+          "italian": "capire al volo",
+          "meaningHr": "shvatiti u trenu, odmah razumjeti",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Kolokvijalni izraz za brzo shvaćanje.",
+          "exampleItalian": "Hai capito al volo che cosa intendevo dire.",
+          "exampleHr": "Odmah si shvatio što sam htio reći."
+        },
+        {
+          "lemma": "lento",
+          "italian": "lento",
+          "meaningHr": "spor, razvučen",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Za film ili knjigu bez dinamike kaže se 'un po' lento'.",
+          "exampleItalian": "Ho trovato il primo capitolo un po' troppo lento.",
+          "exampleHr": "Prvo poglavlje bilo mi je malo presporo."
+        },
+        {
+          "lemma": "riflettere",
+          "italian": "riflettere",
+          "meaningHr": "razmišljati, zamisliti se",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Izraz 'fa riflettere' znači 'potiče na razmišljanje'.",
+          "exampleItalian": "È un romanzo che fa riflettere sui rapporti familiari.",
+          "exampleHr": "To je roman koji potiče na razmišljanje o obiteljskim odnosima."
+        },
+        {
+          "lemma": "restare dentro",
+          "italian": "restare dentro",
+          "meaningHr": "ostaviti dubok trag, ostati u sjećanju",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Koristi se za djela koja nas emocionalno prate i nakon gledanja.",
+          "exampleItalian": "Ci sono film che ti restano dentro per settimane.",
+          "exampleHr": "Postoje filmovi koji u tebi ostanu tjednima."
+        },
+        {
+          "lemma": "consigliare",
+          "italian": "consigliare",
+          "meaningHr": "preporučiti, savjetovati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Suprotnost je 'sconsigliare' (odvratiti od nečega).",
+          "exampleItalian": "Ti consiglio caldamente la mostra fotografica in centro.",
+          "exampleHr": "Toplo ti preporučujem fotografsku izložbu u centru."
+        },
+        {
+          "lemma": "fotografia",
+          "italian": "la fotografia",
+          "meaningHr": "fotografija; filmska fotografija (snimateljski rad)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U filmskom kontekstu označava vizualni izgled, boje i svjetlo filma.",
+          "exampleItalian": "La fotografia di questo film è semplicemente spettacolare.",
+          "exampleHr": "Snimateljski rad u ovom filmu jednostavno je spektakularan."
+        },
+        {
+          "lemma": "spettacolare",
+          "italian": "spettacolare",
+          "meaningHr": "spektakularan, veličanstven",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Isti oblik za oba roda u jednini; množina je 'spettacolari'.",
+          "exampleItalian": "Le scene girate sulle Alpi sono spettacolari.",
+          "exampleHr": "Prizori snimljeni u Alpama su spektakularni."
+        },
+        {
+          "lemma": "girare",
+          "italian": "girare (un film)",
+          "meaningHr": "snimati (film)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Za snimanje filma ili scene uvijek se kaže 'girare', a ne 'registrare'.",
+          "exampleItalian": "Il film in cui recita Toni Servillo è stato girato a Napoli.",
+          "exampleHr": "Film u kojem glumi Toni Servillo snimljen je u Napulju."
+        },
+        {
+          "lemma": "ammettere",
+          "italian": "ammettere",
+          "meaningHr": "priznati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Izraz 'devo ammettere che' ublažava suprotan stav.",
+          "exampleItalian": "Devo ammettere che stavolta il critico aveva ragione.",
+          "exampleHr": "Moram priznati da je kritičar ovaj put imao pravo."
+        },
+        {
+          "lemma": "passaparola",
+          "italian": "il passaparola",
+          "meaningHr": "usmena preporuka, glas od uha do uha",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Nepromjenjiva imenica; označava širenje preporuka među ljudima.",
+          "exampleItalian": "Il film ha avuto successo grazie al passaparola del pubblico.",
+          "exampleHr": "Film je uspio zahvaljujući usmenoj preporuci publike."
+        },
+        {
+          "lemma": "imperdibile",
+          "italian": "imperdibile",
+          "meaningHr": "koji se ne smije propustiti",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Vrlo čest u najavama izložbi, koncerata i festivala.",
+          "exampleItalian": "È una retrospettiva imperdibile per chi ama il cinema.",
+          "exampleHr": "To je retrospektiva koju ne smiju propustiti ljubitelji filma."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Terasa kafića pokraj kina Anteo nakon večernje projekcije. Chiara, Marko i Luca uspoređuju dojmove o filmu i razmjenjuju preporuke za vikend.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Luca",
+            "italian": "Allora, com'era il film che siete andati a vedere all'Anteo?",
+            "translationHr": "Dakle, kakav je bio film koji ste išli gledati u Anteo?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Secondo me vale davvero la pena di vederlo! È uno di quei film che ti restano dentro.",
+            "translationHr": "Po mom mišljenju zaista ga se isplati pogledati! To je jedan od onih filmova koji ostanu u tebi.",
+            "noteHr": "Uz 'uno di quei film che' glagol 'restano' stoji u množini."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Concordo sulla fotografia, che è spettacolare. Però devo ammettere che la prima mezz'ora l'ho trovata un po' lenta.",
+            "translationHr": "Slažem se za fotografiju, koja je spektakularna. Ali moram priznati da mi je prvih pola sata bilo malo sporo.",
+            "noteHr": "Zarez ispred 'che' uvodi dodatno objašnjenje, a 'l'ho trovata' izravno spaja objekt i pridjev."
+          },
+          {
+            "speaker": "Luca",
+            "italian": "E il finale? Vi ha convinto?",
+            "translationHr": "A kraj? Je li vas uvjerio?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Moltissimo! È proprio il motivo per cui tutti ne parlano bene grazie al passaparola.",
+            "translationHr": "Jako! Upravo je to razlog zbog kojeg svi o njemu dobro govore zahvaljujući usmenoj preporuci.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, su quello ha ragione Chiara: è un finale che fa riflettere. E tu, Luca, cosa hai fatto?",
+            "translationHr": "Da, po tom pitanju Chiara ima pravo: to je kraj koji potiče na razmišljanje. A ti, Luca, što si ti radio?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Sono andato alla mostra su cui avevo letto un articolo ieri. Non è proprio il mio genere, ma le sale erano piene.",
+            "translationHr": "Otišao sam na izložbu o kojoj sam jučer pročitao članak. Nije baš moj žanr, ali dvorane su bile pune.",
+            "noteHr": "Izraz 'non è proprio il mio genere' pristojno pokazuje da nam nešto nije po ukusu."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Se ti va qualcosa di più leggero, domenica al museo del Novecento c'è una retrospettiva imperdibile.",
+            "translationHr": "Ako ti se gleda nešto lakše, u nedjelju u muzeju Novecento ima retrospektiva koja se ne smije propustiti.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luca",
+            "italian": "Ci sto! Chi prenota i biglietti stasera? Così non rischiamo di restare fuori.",
+            "translationHr": "Može! Tko će večeras rezervirati ulaznice? Tako nećemo riskirati da ostanemo vani.",
+            "noteHr": "Izraz 'Ci sto!' znači 'Pristajem!', 'Idem s vama!'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "È una mostra che ___ davvero la pena di visitare.",
+          "answer": "vale",
+          "distractors": [
+            "fa",
+            "costa",
+            "porta"
+          ],
+          "translationHr": "To je izložba koju se zaista isplati posjetiti.",
+          "grammarTag": "consigli_opinioni",
+          "explanationHr": "Ustaljeni izraz 'valere la pena' koristi glagol 'valere'.",
+          "whyExplanationHr": "Za razliku od hrvatskog 'isplatiti se', talijanski doslovno kaže da nešto 'vrijedi truda'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non guardo spesso i film horror, non sono proprio il mio ___.",
+          "answer": "genere",
+          "distractors": [
+            "tipo",
+            "stile",
+            "modo"
+          ],
+          "translationHr": "Ne gledam često horor-filmove, nisu baš moj žanr.",
+          "grammarTag": "lessico_cultura",
+          "explanationHr": "Za filmove, glazbu i knjige koristi se riječ 'genere', a ne 'tipo'.",
+          "whyExplanationHr": "Izraz 'il mio tipo' koristi se za ljude, dok se za ukus u umjetnosti uvijek bira 'genere'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "La trama era bella, ma il finale non mi ha convinto ___.",
+          "answer": "del tutto",
+          "distractors": [
+            "tutto",
+            "per niente",
+            "sempre"
+          ],
+          "translationHr": "Radnja je bila lijepa, ali kraj me nije u potpunosti uvjerio.",
+          "grammarTag": "consigli_opinioni",
+          "explanationHr": "Blago neslaganje izražava se priložnim izrazom 'del tutto'.",
+          "whyExplanationHr": "Izraz 'non... del tutto' ublažava kritiku, dok bi 'per niente' zvučalo preoštro uz pohvalu radnje."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Il nuovo film del regista è stato ___ interamente a Napoli.",
+          "answer": "girato",
+          "distractors": [
+            "registrato",
+            "scattato",
+            "filmato"
+          ],
+          "translationHr": "Novi film redatelja u potpunosti je snimljen u Napulju.",
+          "grammarTag": "cinema_libri",
+          "explanationHr": "Za snimanje filma u talijanskom se uvijek koristi glagol 'girare'.",
+          "whyExplanationHr": "Glagol 'registrare' služi za zvuk, a 'scattare' za fotografije."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "È uno di quei romanzi che ti ___ dentro per molto tempo.",
+          "answer": "restano",
+          "distractors": [
+            "resta",
+            "rimane",
+            "stanno"
+          ],
+          "translationHr": "To je jedan od onih romana koji u tebi ostanu dugo vremena.",
+          "grammarTag": "pronomi_relativi",
+          "explanationHr": "Zamjenica 'che' odnosi se na množinu 'quei romanzi', pa i glagol stoji u množini.",
+          "whyExplanationHr": "Govornici često pogriješe stavljajući jedninu zbog riječi 'uno', ali subjekt zavisne rečenice su 'quei romanzi'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "valere",
+          "tense": "passato prossimo",
+          "person": "la pena (3. l. jd.)",
+          "contextSentenceWithBlank": "Il viaggio fino a Venezia ___ davvero la pena per vedere quella mostra.",
+          "conjugatedAnswer": "è valso",
+          "distractors": [
+            "ha valso",
+            "è valuto",
+            "ha valuto"
+          ],
+          "translationHr": "Putovanje do Venecije zaista se isplatilo da bismo vidjeli tu izložbu.",
+          "explanationHr": "Glagol 'valere' u prošlom vremenu ima particip 'valso' i ide s 'essere'.",
+          "whyExplanationHr": "Particip se slaže sa subjektom 'il viaggio' (m. r.), dok bi uz 'la pena' kao subjekt stajalo 'è valsa la pena'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "convincere",
+          "tense": "passato prossimo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Devo ammettere che questo nuovo spettacolo non mi ___ del tutto.",
+          "conjugatedAnswer": "ha convinto",
+          "distractors": [
+            "ha convincito",
+            "è convinto",
+            "ha convinciuto"
+          ],
+          "translationHr": "Moram priznati da me ova nova predstava nije u potpunosti uvjerila.",
+          "explanationHr": "Glagol 'convincere' ima nepravilan particip 'convinto' i ide s 'avere'.",
+          "whyExplanationHr": "Kao i 'vincere' (vinto), i 'convincere' tvori particip na '-into'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "trovare",
+          "tense": "passato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "La prima parte del film ___ un po' lenta, ma poi migliora.",
+          "conjugatedAnswer": "l'ho trovata",
+          "distractors": [
+            "l'ho trovato",
+            "mi sono trovata",
+            "ho trovata"
+          ],
+          "translationHr": "Prvi dio filma bio mi je malo spor, ali kasnije postaje bolji.",
+          "explanationHr": "Ispred 'ho trovata' stoji sažeta zamjenica 'la' (za 'la prima parte'), pa se particip slaže u ženskom rodu.",
+          "whyExplanationHr": "Kad je izravna zamjenica 'lo/la' ispred složenog glagola, particip se obavezno slaže s njom."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "ammettere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "___ che la fotografia del documentario è davvero straordinaria.",
+          "conjugatedAnswer": "Ammetto",
+          "distractors": [
+            "Ammeto",
+            "Ammettisco",
+            "Ammesso"
+          ],
+          "translationHr": "Priznajem da je fotografija dokumentarca zaista izvanredna.",
+          "explanationHr": "Pravilni glagol na '-ere' u prvom licu jednine glasi 'ammetto' s dvostrukim 't'.",
+          "whyExplanationHr": "U pisanju je važno sačuvati dvostruko 't' iz infinitiva 'ammettere'."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "girare",
+          "tense": "passato prossimo (passivo)",
+          "person": "lui",
+          "contextSentenceWithBlank": "Il film in cui recita l'attore ___ interamente a Milano.",
+          "conjugatedAnswer": "è stato girato",
+          "distractors": [
+            "ha stato girato",
+            "è girato",
+            "fu girato"
+          ],
+          "translationHr": "Film u kojem glumi taj glumac u potpunosti je snimljen u Milanu.",
+          "explanationHr": "Pasiv u prošlom vremenu tvori se s 'è stato' + particip 'girato'.",
+          "whyExplanationHr": "U svakodnevnom govoru radnju završenu u prošlosti najprirodnije izražavamo pasivom u passato prossimo."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Zaista se isplati pogledati ovaj film.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vale davvero la pena di vedere questo film.",
+          "acceptableVariants": [
+            "Vale davvero la pena vedere questo film."
+          ],
+          "keyGrammarPointHr": "Ustaljeni izraz 'valere la pena (di)' + infinitiv."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "To nije baš moj žanr.",
+          "spokenPauseSeconds": 4,
+          "targetItalian": "Non è proprio il mio genere.",
+          "acceptableVariants": [
+            "Non è il mio genere."
+          ],
+          "keyGrammarPointHr": "Za ukus u filmovima i knjigama koristi se 'genere'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Kraj me nije u potpunosti uvjerio.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Il finale non mi ha convinto del tutto.",
+          "acceptableVariants": [
+            "Il finale non mi ha convinta del tutto."
+          ],
+          "keyGrammarPointHr": "Nepravilni particip glagola 'convincere' je 'convinto'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "To je jedan od onih filmova koji potiču na razmišljanje.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "È uno di quei film che fanno riflettere.",
+          "acceptableVariants": [
+            "È uno di quei film che ti fanno riflettere."
+          ],
+          "keyGrammarPointHr": "Glagol iza 'che' slaže se s množinom 'quei film'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Preporuči prijatelju izložbu i reci da se zaista isplati otići.",
+          "targetItalian": "Ti consiglio questa mostra, vale davvero la pena di visitarla.",
+          "acceptableVariants": [
+            "Ti consiglio la mostra, vale davvero la pena visitarla."
+          ],
+          "whyExplanationHr": "Spoj glagola 'consigliare' i izraza 'vale la pena' daje prirodnu preporuku.",
+          "sampleAnswerHr": "Preporučujem ti ovu izložbu, zaista ju vrijedi posjetiti."
+        },
+        {
+          "cueHr": "Reci da ti je prvi dio knjige bio malo spor.",
+          "targetItalian": "Ho trovato la prima parte del libro un po' lenta.",
+          "acceptableVariants": [
+            "La prima parte del libro l'ho trovata un po' lenta."
+          ],
+          "whyExplanationHr": "Glagol 'trovare' izravno spaja predmet ocjene i pridjev bez 'che'.",
+          "sampleAnswerHr": "Prvi dio knjige činio mi se pomalo sporim."
+        },
+        {
+          "cueHr": "Pristojno reci da taj žanr nije za tebe, ali da je gluma odlična.",
+          "targetItalian": "Non è il mio genere, ma devo ammettere che la recitazione è ottima.",
+          "acceptableVariants": [
+            "Non è proprio il mio genere, però la recitazione è ottima."
+          ],
+          "whyExplanationHr": "Izraz 'devo ammettere che' omekšava osobni stav i zvuči odmjereno.",
+          "sampleAnswerHr": "Nije moj žanr, ali moram priznati da je gluma odlična."
+        }
+      ]
+    }
+  ]
+}

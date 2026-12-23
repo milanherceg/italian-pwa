@@ -262,6 +262,10 @@ export const MatchingPairSchema = z.object({
 export const SpeakingPromptSchema = z.object({
   cueCroatian: z.string().describe("Natural Croatian prompt for speaking aloud in Italian."),
   targetItalian: z.string().describe("Short, natural target Italian phrase."),
+  sampleAnswerHr: z
+    .string()
+    .optional()
+    .describe("Exact, literal Croatian translation of targetItalian (used for word_bank fallback)."),
   acceptableVariants: z
     .array(z.string())
     .describe("1 to 3 valid alternative Italian phrasings."),

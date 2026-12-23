@@ -1,7 +1,7 @@
 import * as React from "react";
 
 /**
- * GPU-light static atmospheric mesh canvas rendered behind the entire app.
+ * GPU-light static warm paper & espresso canvas rendered behind the entire app.
  * Uses pure radial gradients without CSS blur filters or continuous animations
  * so iOS Safari and mobile PWAs maintain 60fps scrolling and instant tab switches.
  */
@@ -11,10 +11,10 @@ export function AmbientBackground() {
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden select-none"
     >
-      {/* Base canvas */}
-      <div className="absolute inset-0 bg-[#FAF9F6] transition-colors duration-300 dark:bg-[#0B1210]" />
+      {/* Base canvas: Sunlit Cream (#FDF8EE) / Warm Espresso (#141210) */}
+      <div className="absolute inset-0 bg-[#FDF8EE] transition-colors duration-300 dark:bg-[#141210]" />
 
-      {/* Static layered radial glows (zero filter: blur() GPU overhead) */}
+      {/* Subtle warm editorial glows */}
       <div
         className="absolute inset-0"
         style={{
@@ -26,13 +26,13 @@ export function AmbientBackground() {
         }}
       />
 
-      {/* Subtle architectural dot-grid texture */}
+      {/* Subtle poster paper dot-grid texture */}
       <div
-        className="absolute inset-0 opacity-[0.3] dark:opacity-[0.2]"
+        className="absolute inset-0 opacity-[0.35] dark:opacity-[0.22]"
         style={{
           backgroundImage:
             "radial-gradient(var(--ambient-dot) 1px, transparent 1px)",
-          backgroundSize: "24px 24px",
+          backgroundSize: "22px 22px",
         }}
       />
     </div>

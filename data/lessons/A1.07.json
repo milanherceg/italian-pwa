@@ -1,0 +1,1577 @@
+{
+  "moduleId": "A1.07",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.07.L1",
+        "moduleId": "A1.07",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Pokazne riječi questo i quello, slaganje boja i kvantifikatori",
+        "objectiveHr": "Naučiti pravilno koristiti pokazne riječi questo (ovaj) i quello (onaj), slagati pridjeve boja s imenicama te izražavati količinu kvantifikatorima.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "demonstratives",
+          "color_agreement",
+          "quantifiers"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Pokazivanje (questo / quello), boje i količine",
+        "conciseRuleHr": "Pokazna riječ questo (ovaj/ova/ovo) mijenja se jednostavno prema rodu i broju: questo, questa, questi, queste (ispred samoglasnika može i quest'). Pokazni pridjev quello (onaj/ona/ono) ispred imenice oponaša nastavke određenog člana: quel libro, quell'arancia, quello zaino, quella borsa, quei libri, quegli zaini, quelle borse. Boje na -o/-a/-i/-e (rosso, giallo, bianco, nero) slažu se s imenicom, dok su boje posuđene ili nepromjenjive (blu, rosa, viola, marrone — osim marrone/marroni) uvijek u istom obliku.",
+        "quickHookHr": "U čemu je fora? Zapamti trik za 'quello' ispred imenice: ako znaš koji određeni član ide ispred riječi (il, l', lo, la, i, gli, le), samo mu zalijepi 'que-'! Il libro -> quel libro; lo zaino -> quello zaino; gli amici -> quegli amici!",
+        "patternFormula": "questo/a/i/e + imenica | quel / quello / quell' / quella + imenica | imenica + boja | molto / poco / troppo / un po' di",
+        "patternTable": [
+          {
+            "cue": "ovaj / ova (blizu)",
+            "form": "questo / questa / questi / queste",
+            "example": "Quanto costa questa borsa rossa?"
+          },
+          {
+            "cue": "onaj / ona (dalje)",
+            "form": "quel / quello / quell' / quella",
+            "example": "Prendo quel maglione e quella sciarpa."
+          },
+          {
+            "cue": "oni / one (množina)",
+            "form": "quei / quegli / quelle",
+            "example": "Guarda quei pomodori e quelle mele!"
+          },
+          {
+            "cue": "boje (promjenjive vs. nepromjenjive)",
+            "form": "rosso/a/i/e | blu, rosa, viola",
+            "example": "Ho una giacca nera e due maglie blu."
+          },
+          {
+            "cue": "kvantifikatori",
+            "form": "molto, poco, troppo, un po' di",
+            "example": "Questo prezzo è troppo alto; voglio un po' di formaggio."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Oblici za quello ispred imenice",
+            "croatianLogicHr": "Hrvatski ima samo jedan oblik za svaki rod i broj (onaj, ona, ono, oni, one).",
+            "italianLogicHr": "Talijanski ispred imenice prilagođava quello početnom glasu sljedeće riječi jednako kao i određeni član (quel pane, quello zucchero, quell'olio).",
+            "takeawayHr": "Uvijek prvo u glavi stavi određeni član ispred imenice, a zatim ga pretvori u odgovarajući oblik od quello."
+          },
+          {
+            "aspectHr": "Nepromjenjive boje",
+            "croatianLogicHr": "U hrvatskom se gotovo sve boje sklanjaju i mijenjaju po rodu i broju (plava jakna, ružičaste cipele).",
+            "italianLogicHr": "U talijanskom boje poput blu (tamnoplava), rosa (ružičasta) i viola (ljubičasta) ostaju uvijek iste u jednini i množini (una borsa blu, due borse blu).",
+            "takeawayHr": "Nikad ne stavljaj nastavak -a ili -e na blu, rosa ili viola!"
+          }
+        ],
+        "commonTrapsHr": [
+          "Izraz 'un po' di' (malo nečega) uvijek se piše s apostrofom (skraćeno od poco), nikad 'un po di' bez apostrofa.",
+          "Kad stoje ispred imenice, molto, poco i troppo se slažu s imenicom (molti clienti, troppa frutta), a kad stoje ispred pridjeva, ostaju nepromjenjivi (è molto caro).",
+          "Pridjev boje verde (zelen) mijenja se samo u množini: una mela verde, due mele verdi."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Voglio quello formaggio e quei arance.",
+            "right": "Voglio quel formaggio e quelle arance.",
+            "explanationHr": "Ispred formaggio ide il -> quel, a arance je ženski rod množine (le) -> quelle."
+          },
+          {
+            "wrong": "Compro due magliette rose e blu.",
+            "right": "Compro due magliette rosa e blu.",
+            "explanationHr": "Boja rosa (ružičasta) je nepromjenjiva i ne mijenja se u množini."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Quanto costano quei pomodori rossi?",
+            "translationHr": "Koliko koštaju one crvene rajčice?",
+            "highlight": "quei pomodori rossi"
+          },
+          {
+            "italian": "Preferisco questa giacca blu a quella gialla.",
+            "translationHr": "Draža mi je ova tamnoplava jakna od one žute.",
+            "highlight": "questa giacca blu"
+          },
+          {
+            "italian": "Vorrei un po' di prosciutto e qualche oliva verde.",
+            "translationHr": "Htio bih malo pršuta i nekoliko zelenih maslina.",
+            "highlight": "un po' di"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "questo",
+          "italian": "questo / questa",
+          "meaningHr": "ovaj / ova",
+          "partOfSpeechHr": "pokazni pridjev / zamjenica",
+          "usageNoteHr": "Pokazuje nešto blizu govornika; množina questi / queste.",
+          "exampleItalian": "Questa mela è molto fresca.",
+          "exampleHr": "Ova jabuka je jako svježa."
+        },
+        {
+          "lemma": "quello",
+          "italian": "quel / quello / quella",
+          "meaningHr": "onaj / ona",
+          "partOfSpeechHr": "pokazni pridjev",
+          "usageNoteHr": "Prati pravila određenog člana ispred imenice.",
+          "exampleItalian": "Mi dà quel pezzo di parmigiano, per favore?",
+          "exampleHr": "Možete li mi dati onaj komad parmezana, molim?"
+        },
+        {
+          "lemma": "rosso",
+          "italian": "rosso / rossa",
+          "meaningHr": "crven / crvena",
+          "partOfSpeechHr": "pridjev boje (-o/-a/-i/-e)",
+          "usageNoteHr": "Slaže se u rodu i broju s imenicom.",
+          "exampleItalian": "Compriamo un chilo di peperoni rossi.",
+          "exampleHr": "Kupujemo kilogram crvenih paprika."
+        },
+        {
+          "lemma": "verde",
+          "italian": "verde",
+          "meaningHr": "zelen / zelena",
+          "partOfSpeechHr": "pridjev boje (-e/-i)",
+          "usageNoteHr": "Isti oblik u jednini za oba roda; množina verdi.",
+          "exampleItalian": "Queste olive verdi vengono dalla Puglia.",
+          "exampleHr": "Ove zelene masline dolaze iz Apulije."
+        },
+        {
+          "lemma": "blu",
+          "italian": "blu",
+          "meaningHr": "tamnoplav",
+          "partOfSpeechHr": "nepromjenjivi pridjev boje",
+          "usageNoteHr": "Uvijek ostaje blu bez obzira na rod i broj.",
+          "exampleItalian": "Quanto costano questi pantaloni blu?",
+          "exampleHr": "Koliko koštaju ove tamnoplave hlače?"
+        },
+        {
+          "lemma": "un po' di",
+          "italian": "un po' di",
+          "meaningHr": "malo (nečega)",
+          "partOfSpeechHr": "kvantifikator",
+          "usageNoteHr": "Uvijek se piše s apostrofom: un po' di.",
+          "exampleItalian": "Prendo anche un po' di pane fresco.",
+          "exampleHr": "Uzimam i malo svježeg kruha."
+        },
+        {
+          "lemma": "troppo",
+          "italian": "troppo / troppa",
+          "meaningHr": "previše, preskupo (uz pridjev)",
+          "partOfSpeechHr": "kvantifikator / prilog",
+          "usageNoteHr": "Ispred pridjeva se ne mijenja: è troppo caro.",
+          "exampleItalian": "Venti euro per una maglietta è troppo caro.",
+          "exampleHr": "Dvadeset eura za majicu je preskupo."
+        },
+        {
+          "lemma": "qualche",
+          "italian": "qualche",
+          "meaningHr": "nekoliko",
+          "partOfSpeechHr": "neodređeni pridjev",
+          "usageNoteHr": "Važno: iza qualche imenica je UVIJEK u jednini (qualche mela)!",
+          "exampleItalian": "Prendo qualche limone per la cena.",
+          "exampleHr": "Uzimam nekoliko limuna za večeru."
+        },
+        {
+          "lemma": "costare",
+          "italian": "costare (costa / costano)",
+          "meaningHr": "koštati, stajati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Quanto costa? (jednina) / Quanto costano? (množina).",
+          "exampleItalian": "Quanto costano queste fragole al chilo?",
+          "exampleHr": "Koliko koštaju ove jagode po kilogramu?"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ivana kupuje voće i povrće na štandu na rimskoj tržnici Campo de' Fiori.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Ivana",
+            "italian": "Buongiorno! Quanto costano questi pomodori rossi?",
+            "translationHr": "Dobar dan! Koliko koštaju ove crvene rajčice?",
+            "noteHr": "Množina -> questi pomodori, costano."
+          },
+          {
+            "speaker": "Venditore",
+            "italian": "Buongiorno, signora! Questi costano tre euro al chilo, sono dolcissimi.",
+            "translationHr": "Dobar dan, gospođo! Ove koštaju tri eura po kilogramu, jako su slatke.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivana",
+            "italian": "Bene, ne prendo un chilo. E vorrei anche un po' di quelle fragole.",
+            "translationHr": "Dobro, uzimam kilogram. I htjela bih malo onih jagoda.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Venditore",
+            "italian": "Perfetto! Prende anche qualche limone giallo? Sono appena arrivati.",
+            "translationHr": "Savršeno! Uzimate li i nekoliko žutih limuna? Upravo su stigli.",
+            "noteHr": "Iza qualche ide jednina (limone)."
+          },
+          {
+            "speaker": "Ivana",
+            "italian": "Sì, tre limoni vanno bene. Quant'è in tutto?",
+            "translationHr": "Da, tri limuna su u redu. Koliko je sve zajedno?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Venditore",
+            "italian": "In tutto sono sette euro e cinquanta.",
+            "translationHr": "Sve zajedno je sedam eura i pedeset centi.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Guarda ___ borsa rossa in vetrina, è bellissima!",
+          "answer": "quella",
+          "distractors": [
+            "quello",
+            "quel",
+            "quelle"
+          ],
+          "translationHr": "Pogledaj onu crvenu torbu u izlogu, predivna je!",
+          "grammarTag": "demonstratives",
+          "explanationHr": "Imenica borsa je ženskog roda jednine (la borsa), pa pokazna riječ glasi quella.",
+          "whyExplanationHr": "Određeni član za borsa je la, što kod pokazne riječi quello daje quella."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Mi scusi, quanto ___ questi pantaloni blu?",
+          "answer": "costano",
+          "distractors": [
+            "costa",
+            "costi",
+            "costiamo"
+          ],
+          "translationHr": "Oprostite, koliko koštaju ove tamnoplave hlače?",
+          "grammarTag": "quantifiers",
+          "explanationHr": "I pantaloni (hlače) su u talijanskom uvijek u množini, pa je glagol costano.",
+          "whyExplanationHr": "Pazi na imenice koje imaju samo množinu poput pantaloni i occhiali (naočale) — uvijek traže glagol u 3. licu množine."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Ho bisogno di ___ zucchero per il caffè.",
+          "answer": "un po' di",
+          "distractors": [
+            "qualche",
+            "molti",
+            "troppo"
+          ],
+          "translationHr": "Treba mi malo šećera za kavu.",
+          "grammarTag": "quantifiers",
+          "explanationHr": "Za nebrojive imenice u manjoj količini koristi se un po' di.",
+          "whyExplanationHr": "Qualche i molti ne mogu stajati uz nebrojivu jedninu zucchero na ovaj način."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Ho comprato due maglie ___ al mercato.",
+          "answer": "viola",
+          "distractors": [
+            "viole",
+            "violi",
+            "violo"
+          ],
+          "translationHr": "Kupila sam dvije ljubičaste majice na tržnici.",
+          "grammarTag": "color_agreement",
+          "explanationHr": "Boja viola je nepromjenjiva i ima isti oblik u jednini i množini.",
+          "whyExplanationHr": "Kao i blu i rosa, pridjev viola nikad ne dobiva množinske nastavke."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "costare",
+          "tense": "presente indicativo",
+          "person": "esso",
+          "contextSentenceWithBlank": "Quanto ___ questo maglione di lana?",
+          "conjugatedAnswer": "costa",
+          "distractors": [
+            "costano",
+            "costi",
+            "costo"
+          ],
+          "translationHr": "Koliko košta ovaj vuneni džemper?",
+          "explanationHr": "Jedan predmet (questo maglione) traži 3. lice jednine: costa.",
+          "whyExplanationHr": "U 3. licu jednine glagola na -are nastavak je -a."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "preferire",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Tra le due borse io ___ quella nera.",
+          "conjugatedAnswer": "preferisco",
+          "distractors": [
+            "prefero",
+            "preferisci",
+            "preferiamo"
+          ],
+          "translationHr": "Između dviju torbi ja više volim onu crnu.",
+          "explanationHr": "Glagol preferire pripada skupini na -ire s umetkom -isc- (preferisco).",
+          "whyExplanationHr": "U 1. licu jednine glagola s umetkom -isc- oblik glasi preferisco."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "comprare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Al mercato ___ sempre frutta e verdura fresca.",
+          "conjugatedAnswer": "compriamo",
+          "distractors": [
+            "comprate",
+            "comprano",
+            "compro"
+          ],
+          "translationHr": "Na tržnici uvijek kupujemo svježe voće i povrće.",
+          "explanationHr": "Prvo lice množine glagola comprare glasi compriamo.",
+          "whyExplanationHr": "Pravilni glagol na -are u 1. licu množine dobiva -iamo."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "prendere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "___ due etti di prosciutto crudo e un po' di pane.",
+          "conjugatedAnswer": "Prendo",
+          "distractors": [
+            "Prendi",
+            "Prende",
+            "Prendiamo"
+          ],
+          "translationHr": "Uzimam dvadeset dekagrama pršuta i malo kruha.",
+          "explanationHr": "Prvo lice jednine glagola prendere glasi prendo.",
+          "whyExplanationHr": "Pri naručivanju na tržnici u 1. licu jednine koristimo prendo ili vorrei."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Koliko koštaju one crvene cipele?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Quanto costano quelle scarpe rosse?",
+          "acceptableVariants": [
+            "Quanto costano quelle scarpe di colore rosso?"
+          ],
+          "keyGrammarPointHr": "Slaganje u ž. r. množini: quelle scarpe rosse + costano."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Kupujem nekoliko zelenih jabuka i malo sira.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Compro qualche mela verde e un po' di formaggio.",
+          "acceptableVariants": [
+            "Prendo qualche mela verde e un po' di formaggio."
+          ],
+          "keyGrammarPointHr": "Iza qualche ide jednina (qualche mela verde) + un po' di."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ova tamnoplava jakna je preskupa.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Questa giacca blu è troppo cara.",
+          "acceptableVariants": [
+            "Questa giacca blu costa troppo."
+          ],
+          "keyGrammarPointHr": "Nepromjenjivo blu i pridjev cara u ženskom rodu."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj prodavača koliko košta onaj komad sira.",
+          "targetItalian": "Scusi, quanto costa quel pezzo di formaggio?",
+          "acceptableVariants": [
+            "Quanto costa quel formaggio?"
+          ],
+          "whyExplanationHr": "Ispred pezzo (il) koristi se oblik quel.",
+          "sampleAnswerHr": "Oprostite, koliko košta onaj komad sira?"
+        },
+        {
+          "cueHr": "Reci da više voliš ove zelene masline.",
+          "targetItalian": "Preferisco queste olive verdi.",
+          "acceptableVariants": [
+            "Mi piacciono di più queste olive verdi."
+          ],
+          "whyExplanationHr": "Olive je ž. r. mn., pa pridjev verde prelazi u verdi.",
+          "sampleAnswerHr": "Više volim ove zelene masline."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.07.L2",
+        "moduleId": "A1.07",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Tržnica Campo de' Fiori, namirnice, boje, veličine i cijene",
+        "objectiveHr": "Usvojiti svakodnevni rječnik za kupovinu namirnica na tržnici i odjeće u trgovinama: mjere (etto, chilo), veličine (taglia), popusti i plaćanje.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "market_vocabulary",
+          "sizes_and_prices",
+          "food_items"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Mjere na tržnici i veličine u trgovini",
+        "conciseRuleHr": "Na talijanskim tržnicama namirnice se najčešće traže na kilograme (un chilo), pola kilograma (mezzo chilo) ili na sto grama (un etto = 100 g, due etti = 200 g). U trgovinama odjećom za veličinu se pita 'Che taglia porta?' (Koji broj nosite?), a za cipele 'Che numero porta?'. Za plaćanje na kraju razgovora služe riječi la cassa (blagajna), lo scontrino (račun), i contanti (gotovina) i la carta (kartica).",
+        "quickHookHr": "U čemu je fora? Na delikatesama nikad nećeš čuti 'cento grammi', nego 'un etto'! Ako želiš dvadeset deka pršuta, kažeš jednostavno 'due etti di prosciutto'.",
+        "patternFormula": "un etto / due etti di... | mezzo chilo di... | Che taglia porta? | pagare in contanti / con la carta",
+        "patternTable": [
+          {
+            "cue": "100 grama / 200 grama",
+            "form": "un etto / due etti",
+            "example": "Mi dia due etti di prosciutto crudo."
+          },
+          {
+            "cue": "pola kilograma / kilogram",
+            "form": "mezzo chilo / un chilo",
+            "example": "Vorrei mezzo chilo di fragole."
+          },
+          {
+            "cue": "veličina odjeće / obuće",
+            "form": "la taglia / il numero",
+            "example": "Ha questa camicia nella taglia media?"
+          },
+          {
+            "cue": "plaćanje",
+            "form": "in contanti / con la carta",
+            "example": "Posso pagare con la carta?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Dekagrami vs. etti",
+            "croatianLogicHr": "U hrvatskom kažemo 'deset deka' ili 'dvadeset deka'.",
+            "italianLogicHr": "Talijanski koristi jedinicu l'etto (= 100 g), pa je deset deka un etto, a dvadeset deka due etti.",
+            "takeawayHr": "Jedan etto je točno deset dekagrama."
+          },
+          {
+            "aspectHr": "Taglia vs. numero",
+            "croatianLogicHr": "U hrvatskom kažemo 'veličina' ili 'broj' i za majice i za cipele.",
+            "italianLogicHr": "Talijanski za odjeću koristi isključivo la taglia (piccola, media, grande), a za cipele il numero.",
+            "takeawayHr": "Za majicu pitaj za 'la taglia', a za cipele 'il numero'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Riječ 'il negozio' znači trgovina, dok je 'il mercato' otvorena tržnica (poput Campo de' Fiori).",
+          "Račun u trgovini i na tržnici zove se 'lo scontrino', dok je 'il conto' račun u restoranu ili kafiću.",
+          "Ne govori 'economico' za nešto jeftino u svakodnevnom govoru ako misliš 'povoljno' — uz 'economico' često se kaže i 'a buon prezzo' ili 'costa poco'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Vorrei due cento grammi di formaggio.",
+            "right": "Vorrei due etti di formaggio.",
+            "explanationHr": "U talijanskim trgovinama i na tržnici prirodno se naručuje na etti (due etti = 200 g)."
+          },
+          {
+            "wrong": "Che numero porta di giacca?",
+            "right": "Che taglia porta di giacca?",
+            "explanationHr": "Za odjeću (jakne, hlače, majice) koristi se riječ la taglia, a ne il numero."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Vorrei due etti di mozzarella fresca, per favore.",
+            "translationHr": "Htio bih dvadeset deka svježe mozzarelle, molim.",
+            "highlight": "due etti"
+          },
+          {
+            "italian": "Questa maglietta è troppo piccola, ha una taglia più grande?",
+            "translationHr": "Ova majica je premala, imate li veći broj?",
+            "highlight": "taglia"
+          },
+          {
+            "italian": "Pago con la carta e prendo lo scontrino alla cassa.",
+            "translationHr": "Plaćam karticom i uzimam račun na blagajni.",
+            "highlight": "lo scontrino"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il mercato",
+          "italian": "il mercato",
+          "meaningHr": "tržnica, plac",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Campo de' Fiori je najpoznatija jutarnja tržnica u središtu Rima.",
+          "exampleItalian": "Ogni mattina vado al mercato a comprare la frutta.",
+          "exampleHr": "Svako jutro idem na tržnicu kupiti voće."
+        },
+        {
+          "lemma": "l'etto",
+          "italian": "un etto (pl. gli etti)",
+          "meaningHr": "deset dekagrama (100 g)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Standardna mjera za sir, salamu i pršut.",
+          "exampleItalian": "Mi dà tre etti di prosciutto cotto?",
+          "exampleHr": "Možete li mi dati trideset deka kuhane šunke?"
+        },
+        {
+          "lemma": "il chilo",
+          "italian": "il chilo (mezzo chilo)",
+          "meaningHr": "kilogram (pola kilograma)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Cijena po kilogramu kaže se 'al chilo'.",
+          "exampleItalian": "Le arance costano due euro al chilo.",
+          "exampleHr": "Naranče koštaju dva eura po kilogramu."
+        },
+        {
+          "lemma": "la taglia",
+          "italian": "la taglia",
+          "meaningHr": "veličina (odjeće)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Taglia piccola / media / grande.",
+          "exampleItalian": "Provo questa gonna nella taglia media.",
+          "exampleHr": "Probam ovu suknju u srednjoj veličini."
+        },
+        {
+          "lemma": "lo sconto",
+          "italian": "lo sconto",
+          "meaningHr": "popust, sniženje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Con lo sconto = s popustom; i saldi = sezonska sniženja.",
+          "exampleItalian": "Su questi articoli c'è uno sconto del venti per cento.",
+          "exampleHr": "Na ove artikle postoji popust od dvadeset posto."
+        },
+        {
+          "lemma": "caro / economico",
+          "italian": "caro / economico",
+          "meaningHr": "skup / povoljan, jeftin",
+          "partOfSpeechHr": "pridjevi (-o/-a/-i/-e)",
+          "usageNoteHr": "Pazi: caro znači i 'drag' (ispred imena) i 'skup' (iza imenice ili s glagolom essere).",
+          "exampleItalian": "Questo negozio è un po' caro, ma la qualità è ottima.",
+          "exampleHr": "Ova trgovina je malo skupa, ali kvaliteta je izvrsna."
+        },
+        {
+          "lemma": "la cassa",
+          "italian": "la cassa",
+          "meaningHr": "blagajna",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Pagare alla cassa = platiti na blagajni.",
+          "exampleItalian": "La cassa è laggiù, vicino all'uscita.",
+          "exampleHr": "Blagajna je tamo dolje, blizu izlaza."
+        },
+        {
+          "lemma": "lo scontrino",
+          "italian": "lo scontrino",
+          "meaningHr": "račun (u trgovini)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Italiji je zakonska obveza uzeti račun pri izlasku iz trgovine.",
+          "exampleItalian": "Ecco il resto e lo scontrino, grazie!",
+          "exampleHr": "Izvolite ostatak novca i račun, hvala!"
+        },
+        {
+          "lemma": "in contanti / con la carta",
+          "italian": "in contanti / con la carta",
+          "meaningHr": "gotovinom / karticom",
+          "partOfSpeechHr": "priložna oznaka",
+          "usageNoteHr": "Na tržnici je često praktičnije imati gotovinu.",
+          "exampleItalian": "Preferisco pagare in contanti al mercato.",
+          "exampleHr": "Na tržnici radije plaćam gotovinom."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Luka ulazi u malu trgovinu odjećom pokraj tržnice Campo de' Fiori jer traži laganu košulju.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Commessa",
+            "italian": "Buongiorno! Posso aiutarLa?",
+            "translationHr": "Dobar dan! Mogu li Vam pomoći?",
+            "noteHr": "Standardan pozdrav prodavačice."
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Buongiorno, sì! Cerco quella camicia bianca in vetrina.",
+            "translationHr": "Dobar dan, da! Tražim onu bijelu košulju u izlogu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Commessa",
+            "italian": "Certo, è molto bella! Che taglia porta?",
+            "translationHr": "Naravno, jako je lijepa! Koji broj nosite?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Porto la media, ma voglio vedere anche quella azzurra.",
+            "translationHr": "Nosim srednju veličinu, ali želim vidjeti i onu svijetloplavu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Commessa",
+            "italian": "Ecco a Lei! Oggi c'è uno sconto del dieci per cento sulle camicie.",
+            "translationHr": "Izvolite! Danas je deset posto popusta na košulje.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Ottimo! Prendo quella bianca. Posso pagare con la carta?",
+            "translationHr": "Odlično! Uzimam onu bijelu. Mogu li platiti karticom?",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Vorrei ___ di prosciutto crudo e un pezzo di pane.",
+          "answer": "due etti",
+          "distractors": [
+            "due taglie",
+            "due sconti",
+            "due metri"
+          ],
+          "translationHr": "Htio bih dvadeset deka pršuta i komad kruha.",
+          "grammarTag": "market_vocabulary",
+          "explanationHr": "Hrana na delikatesama mjeri se u ettima (1 etto = 100 g).",
+          "whyExplanationHr": "Due etti je točan izraz za 200 grama na talijanskoj tržnici."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Questa giacca è un po' stretta: ha una ___ più grande?",
+          "answer": "taglia",
+          "distractors": [
+            "carta",
+            "cassa",
+            "cifra"
+          ],
+          "translationHr": "Ova jakna je malo uska: imate li veću veličinu?",
+          "grammarTag": "sizes_and_prices",
+          "explanationHr": "Za veličinu odjeće uvijek se pita riječju la taglia.",
+          "whyExplanationHr": "Riječ taglia odnosi se na konfekcijsku veličinu odjeće."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Su tutte le borse di pelle c'è uno ___ del venti per cento.",
+          "answer": "sconto",
+          "distractors": [
+            "scontrino",
+            "resto",
+            "prezzo"
+          ],
+          "translationHr": "Na sve kožne torbe postoji popust od dvadeset posto.",
+          "grammarTag": "sizes_and_prices",
+          "explanationHr": "Lo sconto znači popust ili sniženje cijene.",
+          "whyExplanationHr": "Postotak sniženja (del venti per cento) uvijek ide uz riječ sconto."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Non ho molti spiccioli, quindi pago ___.",
+          "answer": "con la carta",
+          "distractors": [
+            "in contanti",
+            "alla taglia",
+            "al chilo"
+          ],
+          "translationHr": "Nemam puno sitniša, pa plaćam karticom.",
+          "grammarTag": "sizes_and_prices",
+          "explanationHr": "Plaćanje karticom kaže se pagare con la carta.",
+          "whyExplanationHr": "Kad nemaš gotovine/sitniša (spiccioli), logičan izbor je kartica."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "portare",
+          "tense": "presente indicativo",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Mi scusi, che taglia ___ di camicia?",
+          "conjugatedAnswer": "porta",
+          "distractors": [
+            "porto",
+            "porti",
+            "portate"
+          ],
+          "translationHr": "Oprostite, koji broj košulje nosite?",
+          "explanationHr": "Formalno Lei traži 3. lice jednine glagola portare: porta.",
+          "whyExplanationHr": "U trgovini prodavač koristi glagol portare za veličinu koju kupac nosi."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "pagare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Oggi ___ in contanti perché ho già prelevato.",
+          "conjugatedAnswer": "pago",
+          "distractors": [
+            "paghi",
+            "paga",
+            "paghiamo"
+          ],
+          "translationHr": "Danas plaćam gotovinom jer sam već podigao novac.",
+          "explanationHr": "Prvo lice jednine glagola pagare glasi pago.",
+          "whyExplanationHr": "Nastavak -o za 1. lice jednine dodaje se na osnovu pag-."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "provare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Se permette, ___ questo cappotto davanti allo specchio.",
+          "conjugatedAnswer": "provo",
+          "distractors": [
+            "prova",
+            "provi",
+            "proviamo"
+          ],
+          "translationHr": "Ako dopuštate, probat ću ovaj kaput ispred ogledala.",
+          "explanationHr": "Prvo lice jednine glagola provare glasi provo.",
+          "whyExplanationHr": "Provare znači isprobati odjeću ili hranu."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "cercare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ un regalo tipico da portare a casa.",
+          "conjugatedAnswer": "cerchiamo",
+          "distractors": [
+            "cerciamo",
+            "cercate",
+            "cercano"
+          ],
+          "translationHr": "Mi tražimo tipičan poklon za ponijeti kući.",
+          "explanationHr": "Glagoli na -care u 1. l. mn. dobivaju h ispred -iamo: cerchiamo.",
+          "whyExplanationHr": "Slovo h čuva tvrdi glas 'k' ispred samoglasnika i."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Htio bih pola kilograma svježih jagoda.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vorrei mezzo chilo di fragole fresche.",
+          "acceptableVariants": [
+            "Prendo mezzo chilo di fragole fresche."
+          ],
+          "keyGrammarPointHr": "Mezzo chilo di + imenica + slaganje pridjeva (fresche)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Mogu li platiti karticom na blagajni?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Posso pagare con la carta alla cassa?",
+          "acceptableVariants": [
+            "Posso pagare con carta alla cassa?"
+          ],
+          "keyGrammarPointHr": "Pagare con la carta + alla cassa."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ova košulja je prevelika, nosim srednju veličinu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Questa camicia è troppo grande, porto la taglia media.",
+          "acceptableVariants": [
+            "Questa camicia è troppo grande, porto la media."
+          ],
+          "keyGrammarPointHr": "Troppo grande + portare la taglia media."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Naruči na štandu dvadeset deka sira i jedan kilogram naranči.",
+          "targetItalian": "Mi dia due etti di formaggio e un chilo di arance.",
+          "acceptableVariants": [
+            "Vorrei due etti di formaggio e un chilo di arance."
+          ],
+          "whyExplanationHr": "Mi dia je ljubazna formalna zamolba za prodavača.",
+          "sampleAnswerHr": "Dajte mi dvadeset deka sira i jedan kilogram naranči."
+        },
+        {
+          "cueHr": "Pitaj postoji li popust na tu crnu torbu.",
+          "targetItalian": "C'è uno sconto su questa borsa nera?",
+          "acceptableVariants": [
+            "C'è uno sconto su quella borsa nera?"
+          ],
+          "whyExplanationHr": "Prijedlog su koristi se za artikl na koji se odnosi popust.",
+          "sampleAnswerHr": "Ima li popusta na ovu crnu torbu?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.07.L3",
+        "moduleId": "A1.07",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Biranje robe, uspoređivanje boja i veličina te plaćanje",
+        "objectiveHr": "Uvježbati povezivanje pokaznih riječi questo/quello, slaganja boja i kvantifikatora u tipičnim situacijama kupovine i plaćanja.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "demonstratives",
+          "color_agreement",
+          "quantifiers"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Brzi odabir: questo vs. quello i zamjenica ne",
+        "conciseRuleHr": "Kad pokazuješ na robu u trgovini, questo i quello mogu stajati i samostalno bez imenice (zamjenice): 'Prendo questo' (Uzimam ovo), 'Preferisco quella' (Draža mi je ona). Za izbjegavanje ponavljanja imenice uz količinu, Talijani obožavaju česticu ne: 'Quanto ne vuole?' (Koliko toga želite?) — 'Ne prendo un chilo' (Uzimam toga jedan kilogram).",
+        "quickHookHr": "U čemu je fora? Kad ti prodavač pokaže jabuke i pita 'Quante ne prende?' (Koliko ih uzimate?), samo odgovori s 'Ne prendo cinque' ili 'Ne vorrei mezzo chilo'. Ta mala riječ 'ne' zamjenjuje cijelu imenicu i zvuči 100 % talijanski!",
+        "patternFormula": "questo / quello (samostalno) | ne + glagol + količina | troppo + pridjev",
+        "patternTable": [
+          {
+            "cue": "samostalno pokazivanje",
+            "form": "Prendo questo / questa.",
+            "example": "Questa giacca è bella, ma preferisco quella."
+          },
+          {
+            "cue": "zamjena imenice uz količinu",
+            "form": "ne + glagol + broj/mjera",
+            "example": "Le fragole sono buone: ne compro mezzo chilo."
+          },
+          {
+            "cue": "količina ispred imenice",
+            "form": "molto/a/i/e, poco/a/chi/che",
+            "example": "Oggi ci sono molti clienti e poca frutta."
+          },
+          {
+            "cue": "količina ispred pridjeva",
+            "form": "molto / troppo (nepromjenjivo)",
+            "example": "Queste scarpe sono molto comode, non troppo care."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Pokazna zamjenica quello bez imenice",
+            "croatianLogicHr": "U hrvatskom kažemo 'onaj tamo' ili 'ona tamo' bez promjene oblika.",
+            "italianLogicHr": "Kad stoji samostalno (bez imenice iza sebe), quello se uvijek ponaša pravilno: quello, quella, quelli, quelle (nikad quel ili quegli bez imenice).",
+            "takeawayHr": "Samostalno je uvijek 'quello / quelli' (Preferisco quello verde), a ispred imenice 'quel / quegli' (Preferisco quel maglione)."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne završavaj rečenicu s 'quel' ili 'quegli' — bez imenice iza njih obavezno piši 'quello' ili 'quelli'.",
+          "Pridjev 'poco' u množini dobiva slovo h da sačuva zvuk 'k': pochi (m. mn.) i poche (ž. mn.)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Tra questi due libri, prendo quel.",
+            "right": "Tra questi due libri, prendo quello.",
+            "explanationHr": "Kad stoji samostalno bez imenice, koristi se puni oblik quello."
+          },
+          {
+            "wrong": "Oggi ho comprato poci pomodori.",
+            "right": "Oggi ho comprato pochi pomodori.",
+            "explanationHr": "Množina od poco u muškom rodu piše se s h (pochi)."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Queste mele sono ottime: ne prendo subito un chilo.",
+            "translationHr": "Ove jabuke su izvrsne: odmah uzimam kilogram.",
+            "highlight": "ne prendo"
+          },
+          {
+            "italian": "Tra i due cappotti preferisco quello grigio.",
+            "translationHr": "Između dvaju kaputa draži mi je onaj sivi.",
+            "highlight": "quello grigio"
+          },
+          {
+            "italian": "Ci sono poche borse verdi, ma molte borse nere.",
+            "translationHr": "Ima malo zelenih torbi, ali mnogo crnih torbi.",
+            "highlight": "poche"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "grigio",
+          "italian": "grigio / grigia",
+          "meaningHr": "siv / siva",
+          "partOfSpeechHr": "pridjev boje (-o/-a/-i/-e)",
+          "usageNoteHr": "Množina muškog roda je grigi (s jednim i).",
+          "exampleItalian": "Ho comprato due paia di calzini grigi.",
+          "exampleHr": "Kupio sam dva para sivih čarapa."
+        },
+        {
+          "lemma": "giallo",
+          "italian": "giallo / gialla",
+          "meaningHr": "žut / žuta",
+          "partOfSpeechHr": "pridjev boje (-o/-a/-i/-e)",
+          "usageNoteHr": "Slaže se s imenicom u rodu i broju.",
+          "exampleItalian": "Questa sciarpa gialla è molto elegante.",
+          "exampleHr": "Ovaj žuti šal je jako elegantan."
+        },
+        {
+          "lemma": "comodo",
+          "italian": "comodo / comoda",
+          "meaningHr": "udoban / udobna",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Čest pridjev pri probavanju obuće i odjeće.",
+          "exampleItalian": "Queste scarpe bianche sono davvero comode.",
+          "exampleHr": "Ove bijele cipele su stvarno udobne."
+        },
+        {
+          "lemma": "stretto / largo",
+          "italian": "stretto / largo",
+          "meaningHr": "uzak, tijesan / širok",
+          "partOfSpeechHr": "pridjevi (-o/-a/-i/-e)",
+          "usageNoteHr": "Korisno u kabini za presvlačenje.",
+          "exampleItalian": "I pantaloni sono un po' stretti in vita.",
+          "exampleHr": "Hlače su malo uske u struku."
+        },
+        {
+          "lemma": "il resto",
+          "italian": "il resto",
+          "meaningHr": "ostatak novca, kusur",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ecco il resto = izvolite ostatak.",
+          "exampleItalian": "Pago con cinquanta euro e aspetto il resto.",
+          "exampleHr": "Plaćam s pedeset eura i čekam ostatak."
+        },
+        {
+          "lemma": "abbastanza",
+          "italian": "abbastanza",
+          "meaningHr": "dovoljno, prilično",
+          "partOfSpeechHr": "prilog / kvantifikator",
+          "usageNoteHr": "Nepromjenjiv je za sve rodove i brojeve.",
+          "exampleItalian": "Abbiamo abbastanza pomodori per fare il sugo.",
+          "exampleHr": "Imamo dovoljno rajčica za napraviti umak."
+        },
+        {
+          "lemma": "fresco",
+          "italian": "fresco / fresca",
+          "meaningHr": "svjež / svježa",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Množina je freschi / fresche.",
+          "exampleItalian": "Sul banco ci sono verdure sempre fresche.",
+          "exampleHr": "Na štandu je uvijek svježe povrće."
+        },
+        {
+          "lemma": "il sacchetto",
+          "italian": "il sacchetto (la busta)",
+          "meaningHr": "vrećica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Italiji se vrećica u trgovini često naplaćuje nekoliko centi.",
+          "exampleItalian": "Vuole un sacchetto per portare la spesa?",
+          "exampleHr": "Želite li vrećicu za nošenje namirnica?"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i njezina prijateljica Chiara kupuju poklone i namirnice pokraj tržnice Campo de' Fiori.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Chiara",
+            "italian": "Guarda quelle borse in pelle! Quale preferisci, questa marrone o quella rossa?",
+            "translationHr": "Pogledaj one kožne torbe! Koja ti je draža, ova smeđa ili ona crvena?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Preferisco quella rossa, è molto elegante e non costa troppo.",
+            "translationHr": "Draža mi je ona crvena, jako je elegantna i ne košta previše.",
+            "noteHr": "Quella rossa stoji samostalno bez imenice borsa."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Hai ragione. E adesso prendiamo un po' di frutta per stasera?",
+            "translationHr": "U pravu si. A sada uzimamo malo voća za večeras?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, ma ci sono poche pesche buone qui. Meglio andare all'altro banco.",
+            "translationHr": "Da, ali ovdje ima malo dobrih bresaka. Bolje otići na drugi štand.",
+            "noteHr": "Poche pesche = malo bresaka (ž. r. mn.)."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Guarda là: quelle fragole sono fresche! Quante ne prendiamo?",
+            "translationHr": "Pogledaj tamo: one jagode su svježe! Koliko ih uzimamo?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ne prendiamo mezzo chilo, abbiamo già abbastanza cibo in borsa.",
+            "translationHr": "Uzimamo ih pola kilograma, već imamo dovoljno hrane u torbi.",
+            "noteHr": "Ne zamjenjuje imenicu fragole."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Tra questi due vestiti, io compro ___ blu.",
+          "answer": "quello",
+          "distractors": [
+            "quel",
+            "quegli",
+            "quei"
+          ],
+          "translationHr": "Između ove dvije haljine, ja kupujem onu tamnoplavu.",
+          "grammarTag": "demonstratives",
+          "explanationHr": "Kad stoji samostalno bez imenice iza sebe, pokazna zamjenica muškog roda glasi quello.",
+          "whyExplanationHr": "Quel i quei mogu stajati samo neposredno ispred imenice, nikad samostalno."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Sul mercato ci sono ___ clienti stamattina perché piove.",
+          "answer": "pochi",
+          "distractors": [
+            "poci",
+            "poche",
+            "poca"
+          ],
+          "translationHr": "Jutros na tržnici ima malo kupaca jer pada kiša.",
+          "grammarTag": "quantifiers",
+          "explanationHr": "Imenica clienti je muškog roda množine, pa poco postaje pochi.",
+          "whyExplanationHr": "Da bismo sačuvali glas 'k' u množini, poco dobiva slovo h -> pochi."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Queste scarpe sono bellissime, ma purtroppo sono un po' ___.",
+          "answer": "strette",
+          "distractors": [
+            "stretto",
+            "stretti",
+            "stretta"
+          ],
+          "translationHr": "Ove cipele su predivne, ali nažalost su malo tijesne.",
+          "grammarTag": "color_agreement",
+          "explanationHr": "Le scarpe su ženskog roda množine, pa i pridjev mora biti u ž. r. mn. (strette).",
+          "whyExplanationHr": "Pridjevi na -o/-a/-i/-e uvijek prate rod i broj imenice na koju se odnose."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "I pomodori sono freschissimi: ___ prendo due chili.",
+          "answer": "ne",
+          "distractors": [
+            "ci",
+            "li",
+            "si"
+          ],
+          "translationHr": "Rajčice su najsvježije: uzimam ih dva kilograma.",
+          "grammarTag": "quantifiers",
+          "explanationHr": "Čestica ne zamjenjuje imenicu kad uz nju navodimo količinu (due chili).",
+          "whyExplanationHr": "Kad god u rečenici stoji količina bez ponavljanja imenice, koristi se ne."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "preferire",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Quale maglione ___ tra quello giallo e quello grigio?",
+          "conjugatedAnswer": "preferisci",
+          "distractors": [
+            "preferi",
+            "preferisco",
+            "preferite"
+          ],
+          "translationHr": "Koji džemper više voliš između onog žutog i onog sivog?",
+          "explanationHr": "Drugo lice jednine glagola preferire glasi preferisci.",
+          "whyExplanationHr": "Glagoli na -ire s umetkom -isc- u 2. licu jednine dobivaju -isci."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "pagare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Adesso ___ alla cassa e prendiamo lo scontrino.",
+          "conjugatedAnswer": "paghiamo",
+          "distractors": [
+            "pagiamo",
+            "pagate",
+            "pagano"
+          ],
+          "translationHr": "Sada plaćamo na blagajni i uzimamo račun.",
+          "explanationHr": "Glagoli na -gare u 1. licu množine dobivaju h: paghiamo.",
+          "whyExplanationHr": "Slovo h čuva tvrdi izgovor glasa 'g' ispred samoglasnika i."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "costare",
+          "tense": "presente indicativo",
+          "person": "essi",
+          "contextSentenceWithBlank": "Questi due sacchetti di arance ___ solo quattro euro.",
+          "conjugatedAnswer": "costano",
+          "distractors": [
+            "costa",
+            "costate",
+            "costiamo"
+          ],
+          "translationHr": "Ove dvije vrećice naranči koštaju samo četiri eura.",
+          "explanationHr": "Subjekt je u množini (due sacchetti), pa glagol glasi costano.",
+          "whyExplanationHr": "Glagol se uvijek slaže s glavnom imenicom subjekta (sacchetti -> costano)."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "volere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "___ un sacchetto di carta per la frutta, per favore.",
+          "conjugatedAnswer": "Voglio",
+          "distractors": [
+            "Vuoi",
+            "Vuole",
+            "Vogliamo"
+          ],
+          "translationHr": "Želim papirnatu vrećicu za voće, molim.",
+          "explanationHr": "Prvo lice jednine glagola volere glasi voglio.",
+          "whyExplanationHr": "U izravnijem razgovoru koristi se voglio, a u uljudnijem vorrei."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Ove bijele cipele su jako udobne.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Queste scarpe bianche sono molto comode.",
+          "acceptableVariants": [
+            "Queste scarpe bianche sono davvero comode."
+          ],
+          "keyGrammarPointHr": "Slaganje u ž. r. mn.: queste scarpe bianche + comode."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Imamo dovoljno vremena i dovoljno novca.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Abbiamo abbastanza tempo e abbastanza soldi.",
+          "acceptableVariants": [
+            "Abbiamo abbastanza tempo e soldi."
+          ],
+          "keyGrammarPointHr": "Nepromjenjivi kvantifikator abbastanza."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Između ovih dviju torbi više volim onu sivu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Tra queste due borse preferisco quella grigia.",
+          "acceptableVariants": [
+            "Fra queste due borse preferisco quella grigia."
+          ],
+          "keyGrammarPointHr": "Samostalna pokazna zamjenica quella + pridjev grigia."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prodavaču da su hlače malo uske i da želiš drugu veličinu.",
+          "targetItalian": "Questi pantaloni sono un po' stretti, vorrei un'altra taglia.",
+          "acceptableVariants": [
+            "I pantaloni sono un po' stretti, ha un'altra taglia?"
+          ],
+          "whyExplanationHr": "Pantaloni su uvijek u množini (questi, sono, stretti).",
+          "sampleAnswerHr": "Ove hlače su malo uske, želio bih drugu veličinu."
+        },
+        {
+          "cueHr": "Zahvali na ostatku novca i računu.",
+          "targetItalian": "Grazie per il resto e per lo scontrino!",
+          "acceptableVariants": [
+            "Grazie mille per il resto e lo scontrino."
+          ],
+          "whyExplanationHr": "Račun u trgovini je uvijek lo scontrino.",
+          "sampleAnswerHr": "Hvala na ostatku i na računu!"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.07.L4",
+        "moduleId": "A1.07",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Kupovina svježih namirnica i suvenira na Campo de' Fiori",
+        "objectiveHr": "Samostalno obaviti kupovinu na talijanskoj tržnici: raspitati se o cijeni i podrijetlu proizvoda, odabrati količinu i boju te uljudno platiti.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "market_dialogue",
+          "demonstratives",
+          "quantifiers"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Prirodna komunikacija na talijanskoj tržnici",
+        "conciseRuleHr": "Kupovina na talijanskoj tržnici je društven događaj, a prodavači su često pričljivi i srdačni. Tipična pitanja počinju s 'Mi dica!' (Recite!) ili 'Desidera?' (Što želite?). Kupac odgovara ljubazno s 'Vorrei...' ili 'Mi dà...', pita za svježinu ili podrijetlo ('È fresco?', 'Di dov'è questo olio?'), a kad je gotov, prodavač pita 'Altro?' (Još nešto?), na što odgovaraš 'No, basta così, grazie!' (Ne, to je sve, hvala!).",
+        "quickHookHr": "U čemu je fora? Kad želiš završiti narudžbu na štandu, nemoj samo zašutjeti! Na prodavačevo pitanje 'Altro?' (Još nešto?) reci 'Basta così, grazie!' i odmah pitaš 'Quant'è in tutto?'.",
+        "patternFormula": "Desidera? -> Vorrei... | Altro? -> Basta così, grazie! | Quant'è in tutto?",
+        "patternTable": [
+          {
+            "cue": "prodavač otvara razgovor",
+            "form": "Buongiorno, desidera?",
+            "example": "Buongiorno, signora, mi dica pure!"
+          },
+          {
+            "cue": "naručivanje",
+            "form": "Vorrei / Mi dà...",
+            "example": "Mi dà mezzo chilo di quelle ciliegie?"
+          },
+          {
+            "cue": "prodavač nudi još",
+            "form": "Altro? / Desidera altro?",
+            "example": "Altro per Lei oggi?"
+          },
+          {
+            "cue": "završetak narudžbe",
+            "form": "Basta così, grazie!",
+            "example": "No, basta così, grazie! Quant'è?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Završetak kupovine na štandu",
+            "croatianLogicHr": "U hrvatskom kažemo 'To bi bilo sve, hvala'.",
+            "italianLogicHr": "Talijanski koristi kratak i prirodan izraz 'Basta così!' ili 'Tutto qui, grazie!'.",
+            "takeawayHr": "Umjesto doslovnog prijevoda, reci jednostavno 'Basta così, grazie!'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Prodavačevo 'Mi dica!' ne znači grubu naredbu 'Reci mi!', nego ljubazno 'Izvolite, slušam Vas!'.",
+          "Pitanje za ukupan iznos na tržnici je 'Quant'è in tutto?' ili 'Quanto viene?' (Koliko to dođe?)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Non voglio più cose, grazie.",
+            "right": "Basta così, grazie!",
+            "explanationHr": "Prirodan talijanski izraz za 'to je sve' na tržnici je Basta così ili Tutto qui."
+          },
+          {
+            "wrong": "Quanto costa tutto insieme adesso?",
+            "right": "Quant'è in tutto?",
+            "explanationHr": "Kratko i prirodno pitanje za ukupan iznos glasi Quant'è in tutto?."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Buongiorno, desidera? — Vorrei un po' di quel pecorino romano.",
+            "translationHr": "Dobar dan, što želite? — Htio bih malo onog rimskog ovčjeg sira.",
+            "highlight": "desidera?"
+          },
+          {
+            "italian": "Desidera altro? — No, basta così, grazie!",
+            "translationHr": "Želite li još nešto? — Ne, to je sve, hvala!",
+            "highlight": "Basta così"
+          },
+          {
+            "italian": "Quant'è in tutto? — Sono dodici euro e venti.",
+            "translationHr": "Koliko je sve zajedno? — Dvanaest eura i dvadeset centi.",
+            "highlight": "Quant'è in tutto?"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "desiderare",
+          "italian": "Desidera?",
+          "meaningHr": "Što želite? Izvolite?",
+          "partOfSpeechHr": "uljudni izraz",
+          "usageNoteHr": "Vrlo čest uvod prodavača u Italiji.",
+          "exampleItalian": "Buongiorno signora, desidera qualcosa in particolare?",
+          "exampleHr": "Dobar dan gospođo, želite li nešto posebno?"
+        },
+        {
+          "lemma": "basta così",
+          "italian": "basta così",
+          "meaningHr": "dovoljno je tako, to je sve",
+          "partOfSpeechHr": "fraza",
+          "usageNoteHr": "Standardan odgovor kad prodavač pita 'Altro?'.",
+          "exampleItalian": "Altro per oggi? — No, basta così, grazie!",
+          "exampleHr": "Još nešto za danas? — Ne, to je sve, hvala!"
+        },
+        {
+          "lemma": "l'olio d'oliva",
+          "italian": "l'olio d'oliva",
+          "meaningHr": "maslinovo ulje",
+          "partOfSpeechHr": "imenički izraz m. r.",
+          "usageNoteHr": "Omiljeni talijanski suvenir na tržnici Campo de' Fiori.",
+          "exampleItalian": "Questa bottiglia di olio d'oliva è della Toscana.",
+          "exampleHr": "Ova boca maslinovog ulja je iz Toskane."
+        },
+        {
+          "lemma": "il formaggio",
+          "italian": "il formaggio",
+          "meaningHr": "sir",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Rimu je najpoznatiji ovčji sir il pecorino romano.",
+          "exampleItalian": "Questo formaggio stagionato è molto saporito.",
+          "exampleHr": "Ovaj zreli sir je jako ukusan."
+        },
+        {
+          "lemma": "assaggiare",
+          "italian": "assaggiare",
+          "meaningHr": "kušati, probati (hranu)",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Dok se odjeća proba s provare, hrana se kuša s assaggiare.",
+          "exampleItalian": "Vuole assaggiare un pezzetto di questo formaggio?",
+          "exampleHr": "Želite li kušati komadić ovog sira?"
+        },
+        {
+          "lemma": "la bottiglia",
+          "italian": "la bottiglia",
+          "meaningHr": "boca",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Una bottiglia di vino / di olio.",
+          "exampleItalian": "Prendo quella bottiglia verde di olio extravergine.",
+          "exampleHr": "Uzimam onu zelenu bocu ekstra djevičanskog ulja."
+        },
+        {
+          "lemma": "tipico",
+          "italian": "tipico / tipica",
+          "meaningHr": "tipičan, domaći",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Prodotti tipici = domaći, autohtoni proizvodi.",
+          "exampleItalian": "Qui vendono molti prodotti tipici italiani.",
+          "exampleHr": "Ovdje prodaju mnogo tipičnih talijanskih proizvoda."
+        },
+        {
+          "lemma": "in tutto",
+          "italian": "Quant'è in tutto?",
+          "meaningHr": "Koliko je sve zajedno?",
+          "partOfSpeechHr": "upitna fraza",
+          "usageNoteHr": "Najkraće pitanje za ukupan iznos kupovine.",
+          "exampleItalian": "Quant'è in tutto per le fragole e l'olio?",
+          "exampleHr": "Koliko je sve zajedno za jagode i ulje?"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Marko kupuje maslinovo ulje i sir kao poklon na živopisnom štandu na tržnici Campo de' Fiori.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Venditrice",
+            "italian": "Buongiorno! Mi dica pure, desidera assaggiare qualcosa?",
+            "translationHr": "Dobar dan! Samo recite, želite li kušati nešto?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Volentieri! Quanto costa quella bottiglia verde di olio d'oliva?",
+            "translationHr": "Rado! Koliko košta ona zelena boca maslinovog ulja?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Venditrice",
+            "italian": "Quella viene quindici euro, è un prodotto tipico della Sabina, vicino a Roma.",
+            "translationHr": "Ona dođe petnaest eura, to je tipičan proizvod iz Sabine, blizu Rima.",
+            "noteHr": "Venire se često koristi u značenju 'koštati'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ottimo, la prendo! E vorrei anche due etti di quel pecorino romano.",
+            "translationHr": "Odlično, uzimam je! I htio bih dvadeset deka onog rimskog ovčjeg sira.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Venditrice",
+            "italian": "Ecco due etti perfetti. Desidera altro?",
+            "translationHr": "Evo točno dvadeset deka. Želite li još nešto?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "No, basta così, grazie! Quant'è in tutto?",
+            "translationHr": "Ne, to je sve, hvala! Koliko je sve zajedno?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Venditrice",
+            "italian": "In tutto sono ventidue euro. Ecco il sacchetto e lo scontrino.",
+            "translationHr": "Sve zajedno je dvadeset dva eura. Izvolite vrećicu i račun.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Grazie mille, buona giornata!",
+            "translationHr": "Hvala puno, ugodan dan!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Buongiorno signore, ___? — Vorrei un chilo di mele.",
+          "answer": "desidera",
+          "distractors": [
+            "assaggia",
+            "costa",
+            "porta"
+          ],
+          "translationHr": "Dobar dan gospodine, što želite? — Htio bih kilogram jabuka.",
+          "grammarTag": "market_dialogue",
+          "explanationHr": "Prodavač uljudno otvara razgovor s 'Desidera?' (Što želite?).",
+          "whyExplanationHr": "Desidera? je najčešća formalna ponuda pomoći na štandu ili u trgovini."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Altro per Lei oggi? — No, ___, grazie!",
+          "answer": "basta così",
+          "distractors": [
+            "in tutto",
+            "un po' di",
+            "molto caro"
+          ],
+          "translationHr": "Još nešto za Vas danas? — Ne, to je sve, hvala!",
+          "grammarTag": "market_dialogue",
+          "explanationHr": "Kad smo sve odabrali, odgovaramo s 'Basta così, grazie!'.",
+          "whyExplanationHr": "Basta così jasno zatvara narudžbu na prirodan način."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Vuole ___ un pezzetto di questo formaggio fresco?",
+          "answer": "assaggiare",
+          "distractors": [
+            "provare",
+            "pagare",
+            "portare"
+          ],
+          "translationHr": "Želite li kušati komadić ovog svježeg sira?",
+          "grammarTag": "market_dialogue",
+          "explanationHr": "Za kušanje hrane i pića koristi se glagol assaggiare.",
+          "whyExplanationHr": "Dok se odjeća isprobava s provare, sir ili voće se kušaju s assaggiare."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Prendo ___ bottiglia gialla di olio d'oliva.",
+          "answer": "quella",
+          "distractors": [
+            "quel",
+            "quello",
+            "quelle"
+          ],
+          "translationHr": "Uzimam onu žutu bocu maslinovog ulja.",
+          "grammarTag": "demonstratives",
+          "explanationHr": "La bottiglia je ženski rod jednine, pa pokazni pridjev glasi quella.",
+          "whyExplanationHr": "Slaže se u rodu i broju s imenicom bottiglia."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "assaggiare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Volentieri, ___ sempre il formaggio prima di comprarlo.",
+          "conjugatedAnswer": "assaggio",
+          "distractors": [
+            "assaggi",
+            "assaggia",
+            "assaggiamo"
+          ],
+          "translationHr": "Rado, uvijek kušam sir prije nego što ga kupim.",
+          "explanationHr": "Prvo lice jednine glagola assaggiare glasi assaggio.",
+          "whyExplanationHr": "Osnova glagola je assagg-, a u 1. licu jednine završava na -o."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "desiderare",
+          "tense": "presente indicativo",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Buongiorno, ___ un sacchetto per portare le arance?",
+          "conjugatedAnswer": "desidera",
+          "distractors": [
+            "desidero",
+            "desideri",
+            "desiderano"
+          ],
+          "translationHr": "Dobar dan, želite li vrećicu za nošenje naranči?",
+          "explanationHr": "Formalno Lei traži 3. lice jednine: desidera.",
+          "whyExplanationHr": "U obraćanju kupcu s Lei uvijek koristimo nastavak -a za glagole na -are."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "vendere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Su questo banco ___ solo prodotti tipici del Lazio.",
+          "conjugatedAnswer": "vendono",
+          "distractors": [
+            "vende",
+            "vendete",
+            "vendiamo"
+          ],
+          "translationHr": "Na ovom štandu prodaju samo domaće proizvode iz Lacija.",
+          "explanationHr": "Treće lice množine glagola vendere glasi vendono.",
+          "whyExplanationHr": "Pravilni glagoli na -ere u 3. licu množine imaju nastavak -ono."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "prendere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Per cena ___ anche qualche pomodoro rosso.",
+          "conjugatedAnswer": "prendiamo",
+          "distractors": [
+            "prendete",
+            "prendono",
+            "prendo"
+          ],
+          "translationHr": "Za večeru uzimamo i nekoliko crvenih rajčica.",
+          "explanationHr": "Prvo lice množine glagola prendere glasi prendiamo.",
+          "whyExplanationHr": "U 1. licu množine svi pravilni glagoli imaju nastavak -iamo."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Želim dvadeset deka onog rimskog ovčjeg sira.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vorrei due etti di quel pecorino romano.",
+          "acceptableVariants": [
+            "Prendo due etti di quel pecorino romano."
+          ],
+          "keyGrammarPointHr": "Due etti di + quel pecorino (muški rod jd.)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ne, to je sve, hvala puno!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "No, basta così, grazie mille!",
+          "acceptableVariants": [
+            "Basta così, grazie mille!"
+          ],
+          "keyGrammarPointHr": "Fraza basta così za ljubazan završetak narudžbe."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ova zelena boca je malo skupa, ali je domaći proizvod.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Questa bottiglia verde è un po' cara, ma è un prodotto tipico.",
+          "acceptableVariants": [
+            "Questa bottiglia verde costa un po', ma è un prodotto tipico."
+          ],
+          "keyGrammarPointHr": "Slaganje pridjeva verde i cara sa ženskim rodom bottiglia."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj prodavača koliko košta ona boca maslinovog ulja.",
+          "targetItalian": "Scusi, quanto costa quella bottiglia di olio d'oliva?",
+          "acceptableVariants": [
+            "Quanto viene quella bottiglia di olio d'oliva?"
+          ],
+          "whyExplanationHr": "Quella se slaže s bottiglia u ženskom rodu.",
+          "sampleAnswerHr": "Oprostite, koliko košta ona boca maslinovog ulja?"
+        },
+        {
+          "cueHr": "Odgovori prodavaču da je to sve i da želiš platiti karticom.",
+          "targetItalian": "Basta così, grazie! Posso pagare con la carta?",
+          "acceptableVariants": [
+            "No, basta così, grazie. Pago con la carta?"
+          ],
+          "whyExplanationHr": "Kombinacija 'Basta così' i 'Posso pagare con la carta?' pokriva kraj svake kupovine.",
+          "sampleAnswerHr": "To je sve, hvala! Mogu li platiti karticom?"
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratki razgovor od 3 rečenice na tržnici u kojem pitaš za cijenu jedne namirnice, naručuješ određenu količinu i pitaš za ukupan iznos.",
+        "targetSentencesCount": 3,
+        "targetStructures": [
+          "Quanto costa / costano...?",
+          "un chilo / due etti / un po' di",
+          "Basta così, quant'è in tutto?"
+        ],
+        "modelResponseItalian": "Buongiorno, quanto costano queste fragole rosse? Vorrei mezzo chilo di fragole e due etti di formaggio. Basta così, grazie, quant'è in tutto?",
+        "modelResponseHr": "Dobar dan, koliko koštaju ove crvene jagode? Htio bih pola kilograma jagoda i dvadeset deka sira. To je sve, hvala, koliko je sve zajedno?"
+      }
+    }
+  ]
+}

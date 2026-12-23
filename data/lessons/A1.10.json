@@ -1,0 +1,1583 @@
+{
+  "moduleId": "A1.10",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.10.L1",
+        "moduleId": "A1.10",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Povratni glagoli u prezentu (alzarsi, vestirsi, prepararsi)",
+        "objectiveHr": "Naučiti konjugaciju povratnih glagola u prezentu uz odgovarajuće povratne zamjenice (mi, ti, si, ci, vi, si) za opis jutarnje i večernje rutine u stanu.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "reflexive_verbs",
+          "daily_routine"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Povratni glagoli u prezentu (verbi riflessivi)",
+        "conciseRuleHr": "Talijanski povratni glagoli u infinitivu završavaju na -si (alzarsi, svegliarsi, vestirsi, prepararsi). Pri konjugaciji u prezentu nastavak -si otpada, glagol dobiva uobičajene nastavke za -are, -ere ili -ire, a ispred njega staje povratna zamjenica koja se mijenja za svako lice: mi, ti, si, ci, vi, si.",
+        "quickHookHr": "U čemu je fora? U hrvatskom za sva lica govorimo isto 'se' (budim se, budimo se), dok talijanski za svako lice ima svoju zamjenicu (mi sveglio, ci svegliamo). Samo 3. lice jednine i množine koristi 'si'!",
+        "patternFormula": "povratna zamjenica (mi, ti, si, ci, vi, si) + glagol u prezentu",
+        "patternTable": [
+          {
+            "cue": "io",
+            "form": "mi + glagol (-o)",
+            "example": "La mattina mi sveglio alle sette."
+          },
+          {
+            "cue": "tu",
+            "form": "ti + glagol (-i)",
+            "example": "A che ora ti alzi di solito?"
+          },
+          {
+            "cue": "lui / lei / Lei",
+            "form": "si + glagol (-a / -e)",
+            "example": "Marco si veste velocemente."
+          },
+          {
+            "cue": "noi",
+            "form": "ci + glagol (-iamo)",
+            "example": "Ci prepariamo per uscire."
+          },
+          {
+            "cue": "voi",
+            "form": "vi + glagol (-ate / -ite)",
+            "example": "Vi riposate un po' nel pomeriggio?"
+          },
+          {
+            "cue": "loro",
+            "form": "si + glagol (-ano / -ono)",
+            "example": "I ragazzi si addormentano presto."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Promjenjiva zamjenica vs. nepromjenjivo 'se'",
+            "croatianLogicHr": "U hrvatskom je povratna zamjenica 'se' uvijek ista: ja se budim, ti se budiš, mi se budimo.",
+            "italianLogicHr": "U talijanskom se zamjenica mijenja prema licu: mi sveglio, ti svegli, ci svegliamo, vi svegliate.",
+            "takeawayHr": "Nikad ne stavljaj 'si' uz io, tu, noi ili voi — koristi mi, ti, ci, vi."
+          },
+          {
+            "aspectHr": "Povratni glagol nakon modalnog glagola",
+            "croatianLogicHr": "U hrvatskom kažemo 'Moram se probuditi rano'.",
+            "italianLogicHr": "U talijanskom zamjenica može ići na kraj infinitiva ('Devo svegliarmi presto') ili ispred modalnog glagola ('Mi devo svegliare presto').",
+            "takeawayHr": "Kad je infinitiv s modalnim glagolom, 'mi/ti/si/ci/vi' najčešće stoji zalijepljeno na kraju infinitiva."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška koristiti 'si' za sva lica (npr. pogrešno 'Io si alzo' umjesto točnog 'Io mi alzo').",
+          "Nemoj brkati 'svegliarsi' (probuditi se, otvoriti oči) i 'alzarsi' (ustati iz kreveta)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Noi si prepariamo per andare al lavoro.",
+            "right": "Noi ci prepariamo per andare al lavoro.",
+            "explanationHr": "Za 1. lice množine (noi) povratna zamjenica je 'ci', a ne 'si'."
+          },
+          {
+            "wrong": "Mi alzo alle sette, ma resto a letto fino alle otto.",
+            "right": "Mi sveglio alle sette, ma resto a letto fino alle otto.",
+            "explanationHr": "Ako još ležiš u krevetu, probudio si se ('mi sveglio'), ali još nisi ustao ('mi alzo')."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Durante la settimana mi sveglio alle sette e mi alzo subito.",
+            "translationHr": "Preko tjedna se budim u sedam i odmah ustajem.",
+            "highlight": "mi sveglio / mi alzo"
+          },
+          {
+            "italian": "Prima di uscire, Chiara si lava i denti e si mette la giacca.",
+            "translationHr": "Prije izlaska Chiara pere zube i oblači jaknu.",
+            "highlight": "si lava / si mette"
+          },
+          {
+            "italian": "La domenica ci riposiamo sul divano e non abbiamo fretta.",
+            "translationHr": "Nedjeljom se odmaramo na kauču i ne žurimo se.",
+            "highlight": "ci riposiamo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "svegliarsi",
+          "italian": "svegliarsi",
+          "meaningHr": "probuditi se",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "Označava trenutak buđenja, prije ustajanja iz kreveta.",
+          "exampleItalian": "La mattina mi sveglio quando suona la sveglia.",
+          "exampleHr": "Ujutro se budim kad zazvoni budilica."
+        },
+        {
+          "lemma": "alzarsi",
+          "italian": "alzarsi",
+          "meaningHr": "ustati (iz kreveta)",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "Označava fizičko ustajanje iz kreveta ili sa stolice.",
+          "exampleItalian": "Di solito ti alzi presto o tardi la domenica?",
+          "exampleHr": "Ustaješ li nedjeljom obično rano ili kasno?"
+        },
+        {
+          "lemma": "lavarsi",
+          "italian": "lavarsi",
+          "meaningHr": "umiti se, oprati se",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "Uz dijelove tijela koristi se određeni član: lavarsi le mani, lavarsi i denti.",
+          "exampleItalian": "Appena entro in bagno, mi lavo la faccia con l'acqua fredda.",
+          "exampleHr": "Čim uđem u kupaonicu, umijem se hladnom vodom."
+        },
+        {
+          "lemma": "vestirsi",
+          "italian": "vestirsi",
+          "meaningHr": "obući se, odjenuti se",
+          "partOfSpeechHr": "povratni glagol (-ire)",
+          "usageNoteHr": "Pravilan povratni glagol na -ire (mi vesto, ti vesti, si veste).",
+          "exampleItalian": "Mi vesto in cinque minuti e poi faccio colazione.",
+          "exampleHr": "Obučem se za pet minuta i onda doručkujem."
+        },
+        {
+          "lemma": "prepararsi",
+          "italian": "prepararsi",
+          "meaningHr": "spremiti se, pripremiti se",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "Često uz prijedlog per + infinitiv (prepararsi per uscire).",
+          "exampleItalian": "Ci prepariamo per andare in centro con il tram.",
+          "exampleHr": "Spremamo se ići u centar tramvajem."
+        },
+        {
+          "lemma": "mettersi",
+          "italian": "mettersi",
+          "meaningHr": "obući (na sebe), staviti",
+          "partOfSpeechHr": "povratni glagol (-ere)",
+          "usageNoteHr": "Koristi se uz konkretan odjevni predmet (mettersi il cappotto, mettersi le scarpe).",
+          "exampleItalian": "Quando esce di casa, Matteo si mette sempre gli occhiali da sole.",
+          "exampleHr": "Kad izlazi iz kuće, Matteo uvijek stavlja sunčane naočale."
+        },
+        {
+          "lemma": "riposarsi",
+          "italian": "riposarsi",
+          "meaningHr": "odmoriti se",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "Čest glagol za opuštanje kod kuće nakon posla ili šetnje.",
+          "exampleItalian": "Dopo pranzo ci riposiamo un quarto d'ora sul balcone.",
+          "exampleHr": "Poslije ručka odmaramo se petnaest minuta na balkonu."
+        },
+        {
+          "lemma": "addormentarsi",
+          "italian": "addormentarsi",
+          "meaningHr": "zaspati",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "Ima dvostruko d (ad-dor-men-tar-si).",
+          "exampleItalian": "La sera mi addormento sempre verso le undici.",
+          "exampleHr": "Navečer uvijek zaspim oko jedanaest sati."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i njezin rimski cimer Matteo susreću se u kuhinji apartmana u četvrti Monti tijekom užurbanog jutra.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Buongiorno Ana! Ti svegli sempre così presto?",
+            "translationHr": "Dobro jutro, Ana! Budiš li se uvijek tako rano?",
+            "noteHr": "Ti svegli = 2. lice jednine glagola svegliarsi."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, di solito mi sveglio alle sette, ma oggi mi alzo con calma.",
+            "translationHr": "Da, obično se budim u sedam, ali danas ustajem polako.",
+            "noteHr": "Razlika: mi sveglio (budim se) i mi alzo (ustajem)."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Io invece mi lavo velocemente e mi preparo subito per l'ufficio.",
+            "translationHr": "Ja se pak brzo umijem i odmah spremim za ured.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Che cosa ti metti oggi? Fuori fa un po' fresco.",
+            "translationHr": "Što oblačiš danas? Vani je malo svježe.",
+            "noteHr": "Ti metti + odjevni predmet."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Mi metto una camicia e una giacca leggera. E tu resti in appartamento?",
+            "translationHr": "Oblačim košulju i laganu jaknu. A ti ostaješ u apartmanu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Stamattina sì, mi riposo un po' e poi ci vediamo per pranzo!",
+            "translationHr": "Jutros da, malo ću se odmoriti, a onda se vidimo za ručak!",
+            "noteHr": "Ci vediamo = vidimo se (uzajamni povratni oblik)."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Ogni mattina ___ sveglio alle sei e mezzo per fare colazione con calma.",
+          "answer": "mi",
+          "distractors": [
+            "ti",
+            "si",
+            "ci"
+          ],
+          "translationHr": "Svakog jutra se budim u šest i trideset kako bih mirno doručkovao.",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Glagol 'sveglio' je u 1. licu jednine (io), pa ispred njega stoji povratna zamjenica 'mi'.",
+          "whyExplanationHr": "Nastavak -o pokazuje da je subjekt 'io', a uz njega uvijek ide 'mi'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Prima di andare a dormire, i bambini ___ lavano sempre i denti.",
+          "answer": "si",
+          "distractors": [
+            "ci",
+            "vi",
+            "ti"
+          ],
+          "translationHr": "Prije spavanja djeca uvijek peru zube.",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Uz 3. lice množine (i bambini = loro) koristimo povratnu zamjenicu 'si'.",
+          "whyExplanationHr": "Treće lice jednine i množine uvijek koristi 'si'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Ragazzi, a che ora ___ alzate domani mattina?",
+          "answer": "vi",
+          "distractors": [
+            "ci",
+            "si",
+            "ti"
+          ],
+          "translationHr": "Ekipa, u koliko sati ustajete sutra ujutro?",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Obraćanje skupini ('Ragazzi... alzate') traži 2. lice množine (voi), odnosno zamjenicu 'vi'.",
+          "whyExplanationHr": "Nastavak -ate upućuje na 'voi', uz koji ide zamjenica 'vi'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Io e mia sorella ___ prepariamo insieme per la festa di stasera.",
+          "answer": "ci",
+          "distractors": [
+            "si",
+            "vi",
+            "mi"
+          ],
+          "translationHr": "Moja sestra i ja spremamo se zajedno za večerašnju zabavu.",
+          "grammarTag": "daily_routine",
+          "explanationHr": "Subjekt 'io e mia sorella' odgovara zamjenici 'noi', pa koristimo 'ci'.",
+          "whyExplanationHr": "Za 1. lice množine (noi) povratna zamjenica uvijek je 'ci'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "alzarsi",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "La domenica non lavoro e ___ alle dieci.",
+          "conjugatedAnswer": "mi alzo",
+          "distractors": [
+            "si alzo",
+            "ti alzi",
+            "mi alzi"
+          ],
+          "translationHr": "Nedjeljom ne radim i ustajem u deset.",
+          "explanationHr": "Prvo lice jednine povratnog glagola alzarsi glasi 'mi alzo'.",
+          "whyExplanationHr": "Zamjenica 'mi' ide ispred glagola koji za 'io' završava na -o."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "vestirsi",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Luca è sempre in ritardo quando ___ la mattina.",
+          "conjugatedAnswer": "si veste",
+          "distractors": [
+            "si vesta",
+            "mi vesto",
+            "vi vestite"
+          ],
+          "translationHr": "Luca uvijek kasni kad se ujutro oblači.",
+          "explanationHr": "Treće lice jednine glagola vestirsi glasi 'si veste'.",
+          "whyExplanationHr": "Glagoli na -ire u 3. licu jednine završavaju na -e, a zamjenica je 'si'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "riposarsi",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Dopo una lunga passeggiata, ___ sul divano.",
+          "conjugatedAnswer": "ci riposiamo",
+          "distractors": [
+            "si riposiamo",
+            "vi riposate",
+            "ci riposano"
+          ],
+          "translationHr": "Nakon duge šetnje odmaramo se na kauču.",
+          "explanationHr": "Prvo lice množine glagola riposarsi glasi 'ci riposiamo'.",
+          "whyExplanationHr": "Uz 'noi' stavljamo zamjenicu 'ci' i nastavak -iamo."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "addormentarsi",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "A che ora ___ di solito la sera?",
+          "conjugatedAnswer": "ti addormenti",
+          "distractors": [
+            "mi addormento",
+            "si addormenta",
+            "ti addormento"
+          ],
+          "translationHr": "U koliko sati navečer obično zaspiš?",
+          "explanationHr": "Drugo lice jednine glagola addormentarsi glasi 'ti addormenti'.",
+          "whyExplanationHr": "Pitanje upućeno sugovorniku (tu) traži zamjenicu 'ti' i nastavak -i."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Ujutro se budim u sedam i odmah ustajem.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La mattina mi sveglio alle sette e mi alzo subito.",
+          "acceptableVariants": [
+            "Di mattina mi sveglio alle sette e mi alzo subito."
+          ],
+          "keyGrammarPointHr": "Razlika svegliarsi (probuditi se) i alzarsi (ustati)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Spremamo se za izlazak u centar.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ci prepariamo per uscire in centro.",
+          "acceptableVariants": [
+            "Ci prepariamo per andare in centro."
+          ],
+          "keyGrammarPointHr": "Prvo lice množine s povratnom zamjenicom 'ci'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Prije izlaska Matteo oblači laganu jaknu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Prima di uscire, Matteo si mette una giacca leggera.",
+          "acceptableVariants": [
+            "Prima di uscire Matteo si mette la giacca leggera."
+          ],
+          "keyGrammarPointHr": "Glagol 'mettersi' u 3. licu jednine (si mette)."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Opiši u jednoj ili dvije rečenice svoju jutarnju rutinu koristeći najmanje dva povratna glagola.",
+          "targetItalian": "Mi sveglio alle sette, mi lavo la faccia e mi vesto subito.",
+          "acceptableVariants": [
+            "Di solito mi alzo alle sette, mi preparo e esco di casa."
+          ],
+          "whyExplanationHr": "Pazi da za sva svoja djelovanja koristiš povratnu zamjenicu 'mi'.",
+          "sampleAnswerHr": "Budim se u sedam, umijem lice i odmah se obučem."
+        },
+        {
+          "cueHr": "Pitaj prijatelja u koliko sati obično ustaje vikendom.",
+          "targetItalian": "A che ora ti alzi di solito nel fine settimana?",
+          "acceptableVariants": [
+            "A che ora ti alzi il sabato e la domenica?"
+          ],
+          "whyExplanationHr": "U 2. licu jednine koristi 'ti alzi'.",
+          "sampleAnswerHr": "U koliko sati obično ustaješ vikendom?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.10.L2",
+        "moduleId": "A1.10",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Vrijeme, godišnja doba i vremenske prilike",
+        "objectiveHr": "Usvojiti nazive četiriju godišnjih doba, prostorija u apartmanu te glavne bezlične izraze za opisivanje vremenskih prilika na talijanskom.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "weather_expressions",
+          "seasons_and_home"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Bezlični vremenski izrazi: fare, essere, c'è i glagoli za padaline",
+        "conciseRuleHr": "Talijanski koristi tri glavna obrasca za vremenske prilike: 1) glagol fare u 3. licu jednine za temperaturu i opće vrijeme (fa caldo, fa freddo, fa bel tempo); 2) izraz c'è za pojavu na nebu ili u zraku (c'è il sole, c'è vento, c'è nebbia); 3) samostalne bezlične glagole (piove = pada kiša, nevica = pada snijeg) i pridjeve uz è (è nuvoloso).",
+        "quickHookHr": "U čemu je fora? Kad govoriš o vremenu vani, koristiš glagol 'fare' (Fuori fa caldo = Vani je vruće), a kad govoriš kako je TEBI, koristiš 'avere' (Ho caldo = Vruće mi je). Nikad ne reci 'Sono caldo'!",
+        "patternFormula": "fa + caldo/freddo/bel tempo | c'è + il sole/vento | piove / nevica",
+        "patternTable": [
+          {
+            "cue": "temperatura (fa + ...)",
+            "form": "fa caldo / fa freddo / fa fresco",
+            "example": "A luglio a Roma fa molto caldo."
+          },
+          {
+            "cue": "opće vrijeme (fa + ...)",
+            "form": "fa bel tempo / fa brutto tempo",
+            "example": "Oggi fa bel tempo, possiamo uscire."
+          },
+          {
+            "cue": "sunce, vjetar, magla (c'è + ...)",
+            "form": "c'è il sole / c'è vento / c'è nebbia",
+            "example": "Stamattina c'è il sole ma c'è anche vento."
+          },
+          {
+            "cue": "padaline i oblaci",
+            "form": "piove / nevica / è nuvoloso",
+            "example": "Prendi l'ombrello perché piove!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "'Fa caldo' vs. 'Ho caldo'",
+            "croatianLogicHr": "U hrvatskom za oba slučaja koristimo 'je': 'Vani je vruće' i 'Vruće mi je'.",
+            "italianLogicHr": "Talijanski strogo razlikuje vrijeme vani ('fa caldo') od osobnog osjećaja ('ho caldo' = imam vrućinu).",
+            "takeawayHr": "Za vrijeme uvijek reci 'fa caldo/freddo', a za sebe 'ho caldo/freddo'."
+          },
+          {
+            "aspectHr": "Godišnja doba i prijedlozi",
+            "croatianLogicHr": "U hrvatskom kažemo 'u proljeće, ljeti, u jesen, zimi'.",
+            "italianLogicHr": "Talijanski uz godišnja doba koristi prijedlog 'in' (in primavera, in estate, in autunno, in inverno) ili 'd'estate / d'inverno'.",
+            "takeawayHr": "Uz sva četiri godišnja doba najsigurnije je koristiti prijedlog 'in'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj prevoditi 'Je li vani hladno?' doslovno kao 'È freddo fuori?' — prirodno je 'Fa freddo fuori?'.",
+          "Imenica 'il tempo' znači i vrijeme (meteorološko) i vrijeme (sat/trajanje), ali u izrazu 'che tempo fa?' znači isključivo vremenske prilike."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Oggi è molto caldo a Roma.",
+            "right": "Oggi fa molto caldo a Roma.",
+            "explanationHr": "Za temperaturu zraka i opće vremenske prilike koristi se glagol 'fare' (fa caldo)."
+          },
+          {
+            "wrong": "Sono freddo, chiudo la finestra.",
+            "right": "Ho freddo, chiudo la finestra.",
+            "explanationHr": "Osjećaj hladnoće ili topline kod osobe izražava se glagolom 'avere' (ho freddo)."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "In primavera a Roma fa fresco e c'è spesso il sole.",
+            "translationHr": "U proljeće je u Rimu svježe i često sja sunce.",
+            "highlight": "fa fresco / c'è il sole"
+          },
+          {
+            "italian": "Quando piove, chiudiamo le finestre del balcone.",
+            "translationHr": "Kad pada kiša, zatvaramo prozore na balkonu.",
+            "highlight": "piove"
+          },
+          {
+            "italian": "D'inverno non nevica quasi mai a Roma, ma fa freddo la sera.",
+            "translationHr": "Zimi u Rimu gotovo nikad ne pada snijeg, ali navečer je hladno.",
+            "highlight": "nevica / fa freddo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il tempo",
+          "italian": "il tempo",
+          "meaningHr": "vrijeme (vremenske prilike)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Pitanje o vremenu glasi 'Che tempo fa oggi?' (Kakvo je vrijeme danas?).",
+          "exampleItalian": "Che tempo fa oggi a Roma?",
+          "exampleHr": "Kakvo je vrijeme danas u Rimu?"
+        },
+        {
+          "lemma": "piovere",
+          "italian": "piovere (piove)",
+          "meaningHr": "padati (kiša)",
+          "partOfSpeechHr": "bezlični glagol",
+          "usageNoteHr": "Koristi se samo u 3. licu jednine: piove (pada kiša).",
+          "exampleItalian": "Oggi piove forte, quindi resto in casa.",
+          "exampleHr": "Danas jako pada kiša, pa ostajem kod kuće."
+        },
+        {
+          "lemma": "il sole",
+          "italian": "il sole",
+          "meaningHr": "sunce",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za sunčano vrijeme kažemo 'c'è il sole' (ima sunca / sunčano je).",
+          "exampleItalian": "Finalmente c'è il sole e fa caldo!",
+          "exampleHr": "Napokon sja sunce i toplo je!"
+        },
+        {
+          "lemma": "il vento",
+          "italian": "il vento",
+          "meaningHr": "vjetar",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Koristi se u izrazu 'c'è vento' ili 'tira vento'.",
+          "exampleItalian": "Sul balcone c'è troppo vento stasera.",
+          "exampleHr": "Na balkonu večeras puše prejak vjetar."
+        },
+        {
+          "lemma": "nuvoloso",
+          "italian": "nuvoloso",
+          "meaningHr": "oblačan, oblačno",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Za vrijeme se koristi s glagolom essere: 'Oggi è nuvoloso'.",
+          "exampleItalian": "Il cielo è nuvoloso, ma non piove.",
+          "exampleHr": "Nebo je oblačno, ali ne pada kiša."
+        },
+        {
+          "lemma": "la primavera",
+          "italian": "la primavera",
+          "meaningHr": "proljeće",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "S prijedlogom: 'in primavera' (u proljeće).",
+          "exampleItalian": "In primavera i parchi di Roma sono bellissimi.",
+          "exampleHr": "U proljeće su rimski parkovi prekrasni."
+        },
+        {
+          "lemma": "l'estate",
+          "italian": "l'estate",
+          "meaningHr": "ljeto",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Imenica ženskog roda (la bella estate); s prijedlogom: 'in estate' ili 'd'estate'.",
+          "exampleItalian": "In estate fa molto caldo e andiamo al mare.",
+          "exampleHr": "Ljeti je jako vruće i idemo na more."
+        },
+        {
+          "lemma": "l'autunno",
+          "italian": "l'autunno",
+          "meaningHr": "jesen",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "S prijedlogom: 'in autunno' (u jesen).",
+          "exampleItalian": "In autunno le giornate diventano più corte.",
+          "exampleHr": "U jesen dani postaju kraći."
+        },
+        {
+          "lemma": "l'inverno",
+          "italian": "l'inverno",
+          "meaningHr": "zima",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "S prijedlogom: 'in inverno' ili 'd'inverno'.",
+          "exampleItalian": "In inverno fa freddo e ci mettiamo il cappotto.",
+          "exampleHr": "Zimi je hladno i oblačimo kaput."
+        },
+        {
+          "lemma": "l'ombrello",
+          "italian": "l'ombrello",
+          "meaningHr": "kišobran",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je gli ombrelli.",
+          "exampleItalian": "Prendo l'ombrello perché sembra che piova.",
+          "exampleHr": "Uzimam kišobran jer izgleda da će padati kiša."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana otvara prozor u dnevnom boravku apartmana i razgovara s Matteom o vremenu i godišnjim dobima u Rimu.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Ana, guarda fuori dalla finestra: che tempo fa oggi?",
+            "translationHr": "Ana, pogledaj kroz prozor: kakvo je vrijeme danas?",
+            "noteHr": "Che tempo fa? = standardno pitanje za vrijeme."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Oggi è nuvoloso e c'è un po' di vento, ma non piove.",
+            "translationHr": "Danas je oblačno i puše malo vjetra, ali ne pada kiša.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Meno male! In autunno il tempo a Roma cambia spesso.",
+            "translationHr": "Srećom! U jesen se vrijeme u Rimu često mijenja.",
+            "noteHr": "Meno male! = Srećom! / Hvala Bogu!"
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Vero, ma fa ancora abbastanza caldo rispetto a Zagabria.",
+            "translationHr": "Istina, ali još je prilično toplo u usporedbi sa Zagrebom.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Qual è la tua stagione preferita? La primavera o l'estate?",
+            "translationHr": "Koje je tvoje omiljeno godišnje doba? Proljeće ili ljeto?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Preferisco la primavera perché c'è il sole ma non fa troppo caldo.",
+            "translationHr": "Više volim proljeće jer sja sunce, ali nije prevruće.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Che ___ fa oggi a Milano? C'è il sole o piove?",
+          "answer": "tempo",
+          "distractors": [
+            "caldo",
+            "vento",
+            "sole"
+          ],
+          "translationHr": "Kakvo je vrijeme danas u Milanu? Sja li sunce ili pada kiša?",
+          "grammarTag": "weather_expressions",
+          "explanationHr": "Pitanje za vremenske prilike glasi 'Che tempo fa?'.",
+          "whyExplanationHr": "Imenica 'tempo' u ovom izrazu označava meteorološko vrijeme."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "In luglio e agosto ___ molto caldo nel sud Italia.",
+          "answer": "fa",
+          "distractors": [
+            "è",
+            "ha",
+            "c'è"
+          ],
+          "translationHr": "U srpnju i kolovozu na jugu Italije jako je vruće.",
+          "grammarTag": "weather_expressions",
+          "explanationHr": "Za opis temperature vani koristi se bezlični glagol 'fa' (fa caldo).",
+          "whyExplanationHr": "Talijanski koristi 'fare', a ne 'essere' za 'fa caldo / fa freddo'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Prendi l'ombrello prima di uscire perché ___!",
+          "answer": "piove",
+          "distractors": [
+            "nevica",
+            "fa sole",
+            "c'è vento"
+          ],
+          "translationHr": "Uzmi kišobran prije izlaska jer pada kiša!",
+          "grammarTag": "weather_expressions",
+          "explanationHr": "Kišobran (l'ombrello) nam treba kad pada kiša ('piove').",
+          "whyExplanationHr": "Glagol 'piovere' u 3. licu jednine glasi 'piove'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___ primavera i giorni sono più lunghi e le temperature sono piacevoli.",
+          "answer": "In",
+          "distractors": [
+            "A",
+            "Su",
+            "Con"
+          ],
+          "translationHr": "U proljeće su dani dulji i temperature su ugodne.",
+          "grammarTag": "seasons_and_home",
+          "explanationHr": "Uz godišnja doba u talijanskom se koristi prijedlog 'in' (in primavera).",
+          "whyExplanationHr": "Sva godišnja doba (in primavera, in estate, in autunno, in inverno) idu s 'in'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "fare",
+          "tense": "presente indicativo",
+          "person": "impersonale",
+          "contextSentenceWithBlank": "Oggi ___ bel tempo, andiamo a fare una passeggiata!",
+          "conjugatedAnswer": "fa",
+          "distractors": [
+            "è",
+            "fanno",
+            "fai"
+          ],
+          "translationHr": "Danas je lijepo vrijeme, idemo u šetnju!",
+          "explanationHr": "Bezlični izraz 'fa bel tempo' koristi 3. lice jednine glagola fare.",
+          "whyExplanationHr": "Bezlični vremenski izrazi uvijek su u 3. licu jednine."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "piovere",
+          "tense": "presente indicativo",
+          "person": "impersonale",
+          "contextSentenceWithBlank": "Guarda dalla finestra: ___ ancora o ha smesso?",
+          "conjugatedAnswer": "piove",
+          "distractors": [
+            "piovere",
+            "piovono",
+            "fa pioggia"
+          ],
+          "translationHr": "Pogledaj kroz prozor: pada li još kiša ili je prestala?",
+          "explanationHr": "Glagol piovere koristi se u 3. licu jednine kao 'piove'.",
+          "whyExplanationHr": "Osnova piov- dobiva nastavak -e za 3. lice jednine."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "esserci",
+          "tense": "presente indicativo",
+          "person": "impersonale",
+          "contextSentenceWithBlank": "Stamattina ___ un vento molto forte sul mare.",
+          "conjugatedAnswer": "c'è",
+          "distractors": [
+            "fa",
+            "ci sono",
+            "è"
+          ],
+          "translationHr": "Jutros na moru puše jako snažan vjetar.",
+          "explanationHr": "Uz jedninu 'un vento' koristi se izraz 'c'è'.",
+          "whyExplanationHr": "Za postojanje sunca, vjetra ili magle koristimo 'c'è' + imenica."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Puoi chiudere il balcone? ___ un po' freddo.",
+          "conjugatedAnswer": "Ho",
+          "distractors": [
+            "Sono",
+            "Faccio",
+            "Fa"
+          ],
+          "translationHr": "Možeš li zatvoriti balkon? Malo mi je hladno.",
+          "explanationHr": "Osobni osjećaj hladnoće izražava se glagolom avere: 'Ho freddo'.",
+          "whyExplanationHr": "Razlikuj 'fa freddo' (vani je hladno) od 'ho freddo' (meni je hladno)."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Kakvo je vrijeme danas u Rimu?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Che tempo fa oggi a Roma?",
+          "acceptableVariants": [
+            "Oggi che tempo fa a Roma?"
+          ],
+          "keyGrammarPointHr": "Pitanje za vrijeme: Che tempo fa?"
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Danas je sunčano i toplo.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Oggi c'è il sole e fa caldo.",
+          "acceptableVariants": [
+            "Oggi fa caldo e c'è il sole."
+          ],
+          "keyGrammarPointHr": "Spoj izraza 'c'è il sole' i 'fa caldo'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Zimi pada snijeg i vani je hladno.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "In inverno nevica e fuori fa freddo.",
+          "acceptableVariants": [
+            "D'inverno nevica e fa freddo fuori."
+          ],
+          "keyGrammarPointHr": "Prijedlog 'in' uz godišnje doba i bezlični 'nevica' / 'fa freddo'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Opiši kakvo je danas vrijeme u tvom gradu i što je dobro ponijeti sa sobom.",
+          "targetItalian": "Oggi è nuvoloso e piove, quindi prendo l'ombrello.",
+          "acceptableVariants": [
+            "Oggi c'è il sole e fa caldo, quindi non prendo la giacca."
+          ],
+          "whyExplanationHr": "Kombiniraj najmanje dva vremenska izraza (npr. 'c'è il sole' i 'fa caldo').",
+          "sampleAnswerHr": "Danas je oblačno i pada kiša, pa uzimam kišobran."
+        },
+        {
+          "cueHr": "Reci koje ti je omiljeno godišnje doba i zašto.",
+          "targetItalian": "La mia stagione preferita è la primavera perché fa fresco e c'è il sole.",
+          "acceptableVariants": [
+            "Preferisco l'estate perché fa caldo e posso andare al mare."
+          ],
+          "whyExplanationHr": "Koristi 'La mia stagione preferita è...' ili 'Preferisco...'.",
+          "sampleAnswerHr": "Moje omiljeno godišnje doba je proljeće jer je svježe i sunčano je."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.10.L3",
+        "moduleId": "A1.10",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Jutarnja rutina, dom i prognoza vremena",
+        "objectiveHr": "Integrirati povratne glagole i vremenske izraze u opis svakodnevnog života u stanu te svladati odabir odjeće ovisno o vremenskim prilikama.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "reflexive_verbs",
+          "weather_expressions"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Spajanje rutine i vremena: povratni glagoli + vremenski kontekst",
+        "conciseRuleHr": "Kad opisujemo kako vrijeme utječe na našu rutinu u stanu, spajamo vremenske rečenice s veznikom 'quando' (kad) ili 'se' (ako) i povratne glagole u prezentu. Također vježbamo prostorije u stanu (la camera da letto, il bagno, il soggiorno, la cucina) i razliku između 'mettersi' (obući na sebe) i 'togliersi' (skinuti sa sebe).",
+        "quickHookHr": "U čemu je fora? 'Mettersi' znači obući ili staviti na sebe (Mi metto il maglione), a suprotnost mu je 'togliersi' — skinuti sa sebe (Mi tolgo il cappotto quando entro in casa).",
+        "patternFormula": "Quando + vremenska prilika, + povratni glagol (mi/ti/si/ci/vi + glagol)",
+        "patternTable": [
+          {
+            "cue": "oblačenje prema vremenu",
+            "form": "Quando fa freddo, mi metto...",
+            "example": "Quando fa freddo, mi metto la sciarpa."
+          },
+          {
+            "cue": "skidanje u stanu",
+            "form": "Quando entro in casa, mi tolgo...",
+            "example": "Appena entro in casa, mi tolgo le scarpe."
+          },
+          {
+            "cue": "rutina u stanu",
+            "form": "in camera / in bagno / sul balcone",
+            "example": "Mi vesto in camera da letto e mi lavo in bagno."
+          },
+          {
+            "cue": "modalni + povratni",
+            "form": "devo prepararmi / voglio riposarmi",
+            "example": "Se piove, voglio riposarmi a casa."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Povratni oblik uz dijelove tijela i odjeću",
+            "croatianLogicHr": "U hrvatskom kažemo 'Oblačim jaknu' i 'Perem ruke' bez zamjenice 'se'.",
+            "italianLogicHr": "U talijanskom se za odijevanje i pranje na sebi vrlo često koristi povratni oblik: 'Mi metto la giacca', 'Mi lavo le mani'.",
+            "takeawayHr": "Kad nešto oblačiš, skidaš ili pereš na sebi, koristi povratni glagol (mi metto, mi tolgo, mi lavo)."
+          },
+          {
+            "aspectHr": "Prostorije bez člana uz 'in'",
+            "croatianLogicHr": "U hrvatskom kažemo 'u kuhinji, u kupaonici, u sobi'.",
+            "italianLogicHr": "U talijanskom se najčešće kaže 'in cucina', 'in bagno', 'in camera' bez člana, dok s 'sul' ide član ('sul balcone').",
+            "takeawayHr": "Zapamti kratke oblike bez člana: in cucina, in bagno, in camera."
+          }
+        ],
+        "commonTrapsHr": [
+          "Glagol 'togliersi' u 1. licu jednine glasi 'mi tolgo' (a ne 'mi toglio'!).",
+          "Uz 'in bagno' i 'in cucina' u svakodnevnom govoru ne stavljamo član."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Quando fa caldo, mi toglio la giacca.",
+            "right": "Quando fa caldo, mi tolgo la giacca.",
+            "explanationHr": "Prvo lice jednine glagola togliersi je nepravilno i glasi 'mi tolgo' (s 'lg', kao 'scelgo')."
+          },
+          {
+            "wrong": "Mi lavo le mie mani prima di mangiare.",
+            "right": "Mi lavo le mani prima di mangiare.",
+            "explanationHr": "Uz povratni glagol i dio tijela u talijanskom ne dodajemo posvojni pridjev 'mie', dovoljan je član 'le'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Quando piove, ci prepariamo con calma e prendiamo l'ombrello.",
+            "translationHr": "Kad pada kiša, spremamo se polako i uzimamo kišobran.",
+            "highlight": "ci prepariamo"
+          },
+          {
+            "italian": "Se fa molto caldo, apro le finestre del soggiorno e mi tolgo il maglione.",
+            "translationHr": "Ako je jako vruće, otvaram prozore dnevnog boravka i skidam džemper.",
+            "highlight": "fa molto caldo / mi tolgo"
+          },
+          {
+            "italian": "La sera devo svegliarmi presto, quindi mi addormento alle dieci.",
+            "translationHr": "Navečer znam da se moram probuditi rano, pa zaspim u deset.",
+            "highlight": "svegliarmi / mi addormento"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "l'appartamento",
+          "italian": "l'appartamento",
+          "meaningHr": "stan, apartman",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je gli appartamenti.",
+          "exampleItalian": "Il nostro appartamento ha due camere e un bel balcone.",
+          "exampleHr": "Naš apartman ima dvije sobe i lijep balkon."
+        },
+        {
+          "lemma": "la camera da letto",
+          "italian": "la camera da letto",
+          "meaningHr": "spavaća soba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U govoru se često skraćuje na 'la camera'.",
+          "exampleItalian": "Mi vesto sempre in camera da letto.",
+          "exampleHr": "Uvijek se oblačim u spavaćoj sobi."
+        },
+        {
+          "lemma": "il bagno",
+          "italian": "il bagno",
+          "meaningHr": "kupaonica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U izrazu za mjesto: 'in bagno' (u kupaonici).",
+          "exampleItalian": "La mattina vado subito in bagno per lavarmi.",
+          "exampleHr": "Ujutro odmah idem u kupaonicu umiti se."
+        },
+        {
+          "lemma": "il soggiorno",
+          "italian": "il soggiorno",
+          "meaningHr": "dnevni boravak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Može značiti i 'boravak' (npr. u hotelu ili gradu).",
+          "exampleItalian": "La sera ci riposiamo in soggiorno davanti alla TV.",
+          "exampleHr": "Navečer se odmaramo u dnevnom boravku ispred televizora."
+        },
+        {
+          "lemma": "il balcone",
+          "italian": "il balcone",
+          "meaningHr": "balkon",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Uz prijedlog za mjesto koristi se 'sul balcone' (na balkonu).",
+          "exampleItalian": "Quando c'è il sole, facciamo colazione sul balcone.",
+          "exampleHr": "Kad sja sunce, doručkujemo na balkonu."
+        },
+        {
+          "lemma": "la finestra",
+          "italian": "la finestra",
+          "meaningHr": "prozor",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često uz glagole aprire (otvoriti) i chiudere (zatvoriti).",
+          "exampleItalian": "Apro la finestra per vedere che tempo fa.",
+          "exampleHr": "Otvaram prozor da vidim kakvo je vrijeme."
+        },
+        {
+          "lemma": "togliersi",
+          "italian": "togliersi",
+          "meaningHr": "skinuti (sa sebe)",
+          "partOfSpeechHr": "povratni glagol (-ere)",
+          "usageNoteHr": "Nepravilno 1. lice jednine: mi tolgo; 2. lice: ti togli; 3. lice: si toglie.",
+          "exampleItalian": "Quando arrivo a casa, mi tolgo subito le scarpe.",
+          "exampleHr": "Kad stignem kući, odmah izujem cipele."
+        },
+        {
+          "lemma": "il cappotto",
+          "italian": "il cappotto",
+          "meaningHr": "kaput",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Zimski odjevni predmet, čest uz 'mettersi' i 'togliersi'.",
+          "exampleItalian": "Fa freddo oggi, quindi mi metto il cappotto.",
+          "exampleHr": "Danas je hladno, pa oblačim kaput."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Subotnje jutro u rimskom apartmanu: Ana i Matteo dogovaraju se oko jutarnje rutine i izlaska prema vremenskoj prognozi.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Ana",
+            "italian": "Matteo, sei già in piedi? Io mi sono appena svegliata, cioè mi sveglio adesso!",
+            "translationHr": "Matteo, već si na nogama? Ja sam se tek probudila, mislim sad se budim!",
+            "noteHr": "Essere in piedi = biti na nogama / budan i ustao."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Sì, sono sul balcone. Oggi fa fresco e c'è un po' di vento.",
+            "translationHr": "Da, na balkonu sam. Danas je svježe i puše malo vjetra.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Allora vado in bagno, mi lavo e poi mi vesto in camera.",
+            "translationHr": "Onda idem u kupaonicu, umijem se i zatim se obučem u sobi.",
+            "noteHr": "Slijed jutarnje rutine s povratnim glagolima."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Quando esci, mettiti una giacca pesante perché nel pomeriggio forse piove.",
+            "translationHr": "Kad budeš izlazila, obuci deblju jaknu jer poslijepodne možda pada kiša.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Va bene! E in soggiorno fa caldo?",
+            "translationHr": "U redu! A je li u dnevnom boravku toplo?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Sì, dentro si sta bene. Ti preparo un caffè mentre ti prepari!",
+            "translationHr": "Da, unutra je ugodno. Pripremit ću ti kavu dok se ti spremaš!",
+            "noteHr": "Ti preparo (tebi pripremam) vs. ti prepari (ti se spremaš)."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Appena arrivo in appartamento, mi ___ le scarpe e il cappotto.",
+          "answer": "tolgo",
+          "distractors": [
+            "metto",
+            "vesto",
+            "lavo"
+          ],
+          "translationHr": "Čim stignem u stan, izujem cipele i skinem kaput.",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Suprotnost glagolu 'mettersi' (obući) pri ulasku u stan je 'togliersi' (skinuti), u 1. licu 'mi tolgo'.",
+          "whyExplanationHr": "Kontekst dolaska kući traži skidanje cipela i kaputa."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Quando c'è il sole, facciamo sempre colazione ___ balcone.",
+          "answer": "sul",
+          "distractors": [
+            "in",
+            "nel",
+            "al"
+          ],
+          "translationHr": "Kad sja sunce, uvijek doručkujemo na balkonu.",
+          "grammarTag": "seasons_and_home",
+          "explanationHr": "Uz imenicu 'balcone' u talijanskom se koristi spojeni prijedlog 'sul' (na balkonu).",
+          "whyExplanationHr": "Za otvorene površine poput balkona ili terase koristi se 'sul / sulla'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Se ___ freddo, chiudo tutte le finestre della camera da letto.",
+          "answer": "fa",
+          "distractors": [
+            "è",
+            "c'è",
+            "ha"
+          ],
+          "translationHr": "Ako je hladno, zatvaram sve prozore spavaće sobe.",
+          "grammarTag": "weather_expressions",
+          "explanationHr": "Za opću temperaturu zraka koristi se bezlični izraz 'fa freddo'.",
+          "whyExplanationHr": "Glagol 'fare' gradi izraze 'fa caldo', 'fa freddo' i 'fa fresco'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Domani mattina devo ___ presto per prendere il treno.",
+          "answer": "alzarmi",
+          "distractors": [
+            "mi alzo",
+            "alzarsi",
+            "alzati"
+          ],
+          "translationHr": "Sutra ujutro moram rano ustati kako bih uhvatio vlak.",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Iza modalnog glagola 'devo' dolazi infinitiv na koji se za 1. lice lijepi zamjenica -mi ('alzarmi').",
+          "whyExplanationHr": "Infinitiv 'alzare' + povratna zamjenica 'mi' daje 'alzarmi'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "togliersi",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "In casa fa caldo, quindi ___ subito il maglione.",
+          "conjugatedAnswer": "mi tolgo",
+          "distractors": [
+            "mi toglio",
+            "si tolgo",
+            "mi metto"
+          ],
+          "translationHr": "U kući je toplo, pa odmah skidam džemper.",
+          "explanationHr": "Prvo lice jednine glagola togliersi glasi 'mi tolgo'.",
+          "whyExplanationHr": "Glagol togliere ima nepravilno 1. lice jednine 'tolgo'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "mettersi",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Quando piove, ___ l'impermeabile prima di uscire.",
+          "conjugatedAnswer": "ci mettiamo",
+          "distractors": [
+            "si mettiamo",
+            "vi mettete",
+            "ci mettono"
+          ],
+          "translationHr": "Kad pada kiša, prije izlaska oblačimo kabanicu.",
+          "explanationHr": "Prvo lice množine glagola mettersi glasi 'ci mettiamo'.",
+          "whyExplanationHr": "Uz 'noi' stavljamo povratnu zamjenicu 'ci' i nastavak -iamo."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "prepararsi",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Giulia ___ in fretta perché fuori inizia a piovere.",
+          "conjugatedAnswer": "si prepara",
+          "distractors": [
+            "si prepari",
+            "mi preparo",
+            "ci prepariamo"
+          ],
+          "translationHr": "Giulia se žurno sprema jer vani počinje padati kiša.",
+          "explanationHr": "Treće lice jednine glagola prepararsi glasi 'si prepara'.",
+          "whyExplanationHr": "Subjekt Giulia (lei) traži zamjenicu 'si' i nastavak -a."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "svegliarsi",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei coinquilini ___ sempre alle otto e mezza.",
+          "conjugatedAnswer": "si svegliano",
+          "distractors": [
+            "si sveglia",
+            "ci svegliamo",
+            "vi svegliate"
+          ],
+          "translationHr": "Moji cimeri se uvijek bude u osam i trideset.",
+          "explanationHr": "Treće lice množine glagola svegliarsi glasi 'si svegliano'.",
+          "whyExplanationHr": "Subjekt u množini (i miei coinquilini = loro) traži 'si' i nastavak -ano."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Kad je hladno, oblačim kaput.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Quando fa freddo, mi metto il cappotto.",
+          "acceptableVariants": [
+            "Quando fa freddo mi metto il cappotto."
+          ],
+          "keyGrammarPointHr": "Bezlični 'fa freddo' + povratni 'mi metto'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Kad stignem u apartman, skidam cipele.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Quando arrivo in appartamento, mi tolgo le scarpe.",
+          "acceptableVariants": [
+            "Quando arrivo nell'appartamento, mi tolgo le scarpe."
+          ],
+          "keyGrammarPointHr": "Nepravilno 1. lice 'mi tolgo' bez posvojnog pridjeva."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Kad sja sunce, doručkujemo na balkonu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Quando c'è il sole, facciamo colazione sul balcone.",
+          "acceptableVariants": [
+            "Quando c'è il sole facciamo colazione sul balcone."
+          ],
+          "keyGrammarPointHr": "Izraz 'c'è il sole' i prijedlog 'sul balcone'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci što oblačiš kad je vani hladno ili kad pada kiša.",
+          "targetItalian": "Quando fa freddo mi metto il cappotto, e quando piove prendo l'ombrello.",
+          "acceptableVariants": [
+            "Se fa freddo mi metto una giacca pesante e la sciarpa."
+          ],
+          "whyExplanationHr": "Poveži vremensku priliku (fa freddo / piove) s povratnim glagolom (mi metto).",
+          "sampleAnswerHr": "Kad je hladno oblačim kaput, a kad pada kiša uzimam kišobran."
+        },
+        {
+          "cueHr": "Opiši u jednoj rečenici što radiš kad uđeš u svoj stan.",
+          "targetItalian": "Quando entro in appartamento, mi tolgo le scarpe e mi lavo le mani.",
+          "acceptableVariants": [
+            "Appena arrivo a casa, mi tolgo la giacca e mi riposo in soggiorno."
+          ],
+          "whyExplanationHr": "Upotrijebi 'mi tolgo' i još jedan povratni glagol po izboru.",
+          "sampleAnswerHr": "Kad uđem u stan, izujem cipele i operem ruke."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.10.L4",
+        "moduleId": "A1.10",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Vikend u Rimu — stan, rutina i promjena vremena",
+        "objectiveHr": "Voditi prirodan razgovor o jutarnjoj rutini u stanu, iznenadnoj promjeni vremena i prilagodbi planova uz talijanske poštapalice.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "reflexive_verbs",
+          "weather_expressions"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Prirodne reakcije na vrijeme i rutinu u razgovoru",
+        "conciseRuleHr": "U živom talijanskom razgovoru rijetko dajemo suhe odgovore o vremenu ili rutini. Talijani rečenice povezuju kratkim poštapalicama i emotivnim reakcijama kao što su 'Mamma mia!' (čudo/iznenađenje), 'Meno male!' (srećom), 'Dai!' (hajde/ma daj) i 'Per fortuna' (nasreću). Te riječi odmah čine govor prirodnijim.",
+        "quickHookHr": "U čemu je fora? Kad odjednom počne padati kiša ili puhati vjetar, Talijan neće samo reći 'Piove'. Prije toga će ubaciti 'Mamma mia, guarda che tempo!' ili 'Che peccato, proprio oggi che volevamo uscire!'.",
+        "patternFormula": "Reakcija (Meno male / Che peccato) + vremenski izraz + prijedlog plana",
+        "patternTable": [
+          {
+            "cue": "olakšanje",
+            "form": "Meno male! / Per fortuna!",
+            "example": "Meno male che abbiamo preso l'ombrello!"
+          },
+          {
+            "cue": "razočaranje",
+            "form": "Che peccato! / Che brutto tempo!",
+            "example": "Che peccato, oggi piove tutto il giorno."
+          },
+          {
+            "cue": "poticaj prijatelju",
+            "form": "Dai, sbrigati! / Su, prepariamoci!",
+            "example": "Dai, vestiti che usciamo subito!"
+          },
+          {
+            "cue": "promjena plana",
+            "form": "Allora restiamo a casa e...",
+            "example": "Allora ci riposiamo in soggiorno."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izraz 'Che tempo!' i 'Che peccato!'",
+            "croatianLogicHr": "U hrvatskom kažemo 'Kakvo vrijeme!' ili 'Baš šteta!'.",
+            "italianLogicHr": "Talijanski koristi 'Che' + imenica bez člana: 'Che peccato!' (Kakva šteta!), 'Che freddo!' (Ala je hladno!), 'Che caldo!' (Ala je vruće!).",
+            "takeawayHr": "Za brzu reakciju na vrijeme samo reci 'Che caldo!' ili 'Che freddo!'."
+          },
+          {
+            "aspectHr": "Povratni imperativ 'Sbrigati!' i 'Vestiti!'",
+            "croatianLogicHr": "U hrvatskom prijatelju kažemo 'Požuri!' ili 'Obuci se!'.",
+            "italianLogicHr": "U neformalnom obraćanju (tu) povratna zamjenica lijepi se na kraj: 'Sbrigati!' (Požuri se!), 'Vestiti!' (Obuci se!).",
+            "takeawayHr": "Zapamti gotovu frazu za požurivanje cimera ili prijatelja: 'Dai, sbrigati!'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Izraz 'Che peccato!' znači 'Kakva šteta!', a ne 'Kakav grijeh!' u svakodnevnom razgovoru.",
+          "Ne govori 'Ho un caldo' — uz osjećaj topline ili hladnoće ne ide neodređeni član 'un': samo 'Ho caldo' ili 'Ho molto caldo'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Ho un freddo oggi in appartamento.",
+            "right": "Ho molto freddo oggi in appartamento.",
+            "explanationHr": "Uz izraze 'avere caldo/freddo' ne ide član 'un'; za jačanje koristi prilog 'molto'."
+          },
+          {
+            "wrong": "Che è peccato che piove!",
+            "right": "Che peccato che piova!",
+            "explanationHr": "Kao kratki uzvik bez zavisne rečenice najprirodnije je jednostavno reći 'Che peccato!'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Mamma mia, che vento oggi! Chiudi la finestra del soggiorno.",
+            "translationHr": "Majko mila, kakav vjetar danas! Zatvori prozor u dnevnom boravku.",
+            "highlight": "che vento"
+          },
+          {
+            "italian": "Dai, preparati in fretta che tra poco smette di piovere!",
+            "translationHr": "Hajde, spremi se brzo jer uskoro prestaje padati kiša!",
+            "highlight": "Dai, preparati"
+          },
+          {
+            "italian": "Per fortuna in primavera il tempo migliora sempre.",
+            "translationHr": "Nasreću se u proljeće vrijeme uvijek poboljša.",
+            "highlight": "Per fortuna"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "meno male",
+          "italian": "meno male",
+          "meaningHr": "srećom, hvala Bogu",
+          "partOfSpeechHr": "uzvik / izraz",
+          "usageNoteHr": "Vrlo čest izraz olakšanja u svakodnevnom govoru.",
+          "exampleItalian": "Meno male che non piove più!",
+          "exampleHr": "Srećom da više ne pada kiša!"
+        },
+        {
+          "lemma": "per fortuna",
+          "italian": "per fortuna",
+          "meaningHr": "nasreću, srećom",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Može stajati na početku ili u sredini rečenice.",
+          "exampleItalian": "Per fortuna abbiamo un ombrello in borsa.",
+          "exampleHr": "Nasreću imamo kišobran u torbi."
+        },
+        {
+          "lemma": "che peccato",
+          "italian": "che peccato",
+          "meaningHr": "kakva šteta, baš šteta",
+          "partOfSpeechHr": "uzvik / izraz",
+          "usageNoteHr": "Izražava blago razočaranje kad se pokvari plan.",
+          "exampleItalian": "Che peccato, oggi fa troppo freddo per il parco.",
+          "exampleHr": "Kakva šteta, danas je prehladno za park."
+        },
+        {
+          "lemma": "sbrigarsi",
+          "italian": "sbrigarsi",
+          "meaningHr": "požuriti se",
+          "partOfSpeechHr": "povratni glagol (-are)",
+          "usageNoteHr": "U prezentu: mi sbrigo, ti sbrighi, si sbriga. Zapovjedni oblik za 'tu': Sbrigati!",
+          "exampleItalian": "Mi sbrigo sempre quando devo prendere l'autobus.",
+          "exampleHr": "Uvijek se požurim kad moram uhvatiti autobus."
+        },
+        {
+          "lemma": "uscire",
+          "italian": "uscire",
+          "meaningHr": "izaći",
+          "partOfSpeechHr": "nepravilni glagol (-ire)",
+          "usageNoteHr": "U prezentu mijenja osnovu: esco, esci, esce, usciamo, uscite, escono.",
+          "exampleItalian": "Se c'è il sole, usciamo subito dopo pranzo.",
+          "exampleHr": "Ako bude sunca, izlazimo odmah poslije ručka."
+        },
+        {
+          "lemma": "restare",
+          "italian": "restare",
+          "meaningHr": "ostati",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Često u izrazu 'restare a casa' ili 'restare in appartamento'.",
+          "exampleItalian": "Quando fa brutto tempo, preferisco restare a casa.",
+          "exampleHr": "Kad je ružno vrijeme, radije ostajem kod kuće."
+        },
+        {
+          "lemma": "la sciarpa",
+          "italian": "la sciarpa",
+          "meaningHr": "šal",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Zimski ili jesenski dodatak kad puše vjetar.",
+          "exampleItalian": "Mettiti la sciarpa perché fuori c'è vento.",
+          "exampleHr": "Stavi šal jer vani puše vjetar."
+        },
+        {
+          "lemma": "cambiare",
+          "italian": "cambiare",
+          "meaningHr": "mijenjati (se), promijeniti",
+          "partOfSpeechHr": "pravilni glagol (-are)",
+          "usageNoteHr": "Čest glagol uz vrijeme (il tempo cambia) i planove (cambiare programma).",
+          "exampleItalian": "In autunno il tempo cambia molto velocemente.",
+          "exampleHr": "U jesen se vrijeme mijenja jako brzo."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Nedjeljno jutro u rimskom apartmanu: Ana i Matteo planiraju šetnju po vili Borghese, ali ih iznenađuje nagla promjena vremena.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Ana, sei pronta? Io mi sono già vestito... cioè mi metto le scarpe e usciamo!",
+            "translationHr": "Ana, jesi li spremna? Ja sam se već obukao... mislim obuvam cipele i idemo!",
+            "noteHr": "Mi metto le scarpe = obuvam cipele."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Aspetta un attimo, mi lavo le mani e mi preparo in due minuti.",
+            "translationHr": "Pričekaj trenutak, operem ruke i spremna sam za dvije minute.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Mamma mia! Guarda dal balcone: è diventato tutto nuvoloso e inizia a piovere!",
+            "translationHr": "Majko mila! Pogledaj s balkona: sve se naoblačilo i počinje padati kiša!",
+            "noteHr": "Mamma mia! = prirodan uzvik čuđenja."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Che peccato! E c'è anche vento. Dobbiamo cambiare programma.",
+            "translationHr": "Kakva šteta! A puše i vjetar. Moramo promijeniti plan.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Allora mi tolgo la giacca e restiamo in appartamento stamattina.",
+            "translationHr": "Onda skidam jaknu i ostajemo jutros u apartmanu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Per fortuna in cucina abbiamo il caffè caldo! Ci riposiamo un po' in soggiorno.",
+            "translationHr": "Nasreću u kuhinji imamo tople kave! Malo ćemo se odmoriti u dnevnom boravku.",
+            "noteHr": "Per fortuna = nasreću."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Ottima idea! E se nel pomeriggio c'è il sole, usciamo più tardi.",
+            "translationHr": "Izvrsna ideja! A ako poslijepodne bude sunca, izađemo kasnije.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___! Guarda che brutto tempo, piove forte e c'è vento.",
+          "answer": "Mamma mia",
+          "distractors": [
+            "Meno male",
+            "Per fortuna",
+            "Prego"
+          ],
+          "translationHr": "Majko mila! Pogledaj kakvo ružno vrijeme, jako pada kiša i puše vjetar.",
+          "grammarTag": "weather_expressions",
+          "explanationHr": "Uzvik 'Mamma mia' izražava iznenađenje ili nelagodu zbog lošeg vremena.",
+          "whyExplanationHr": "'Meno male' i 'Per fortuna' koriste se za olakšanje, a ne za lošu vijest."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non piove più e c'è il sole: ___ che non siamo rimasti a casa!",
+          "answer": "meno male",
+          "distractors": [
+            "che peccato",
+            "che freddo",
+            "purtroppo"
+          ],
+          "translationHr": "Više ne pada kiša i sja sunce: srećom da nismo ostali kod kuće!",
+          "grammarTag": "weather_expressions",
+          "explanationHr": "Izraz 'meno male' koristi se za olakšanje kad stvari ispadnu dobro.",
+          "whyExplanationHr": "Sunce nakon kiše donosi olakšanje, pa odgovara 'meno male'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Fuori fa molto freddo, quindi mettiti la ___ prima di uscire.",
+          "answer": "sciarpa",
+          "distractors": [
+            "finestra",
+            "cucina",
+            "stagione"
+          ],
+          "translationHr": "Vani je jako hladno, pa stavi šal prije izlaska.",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Uz hladnoću i glagol 'mettersi' (staviti na sebe) logično ide 'la sciarpa' (šal).",
+          "whyExplanationHr": "Ostale ponuđene imenice ne mogu se obući ili staviti na sebe."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___! Il treno parte tra dieci minuti e non siamo ancora pronti.",
+          "answer": "Sbrigati",
+          "distractors": [
+            "Riposati",
+            "Togliti",
+            "Addormentati"
+          ],
+          "translationHr": "Požuri se! Vlak kreće za deset minuta, a mi još nismo spremni.",
+          "grammarTag": "reflexive_verbs",
+          "explanationHr": "Glagol 'sbrigarsi' znači požuriti se, a 'Sbrigati!' je zapovjedni oblik za 2. lice jednine.",
+          "whyExplanationHr": "Situacija s vlakom koji uskoro kreće traži požurivanje."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "sbrigarsi",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Se ___ un po', possiamo prendere il tram delle otto.",
+          "conjugatedAnswer": "mi sbrigo",
+          "distractors": [
+            "mi sbriga",
+            "ti sbrighi",
+            "si sbriga"
+          ],
+          "translationHr": "Ako se malo požurim, možemo uhvatiti tramvaj u osam.",
+          "explanationHr": "Prvo lice jednine glagola sbrigarsi glasi 'mi sbrigo'.",
+          "whyExplanationHr": "Slovo 'g' ostaje tvrdo ispred -o (mi sbrigo)."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "uscire",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Quando fa bel tempo, ___ sempre per fare una passeggiata.",
+          "conjugatedAnswer": "usciamo",
+          "distractors": [
+            "esciamo",
+            "escono",
+            "uscite"
+          ],
+          "translationHr": "Kad je lijepo vrijeme, uvijek izlazimo u šetnju.",
+          "explanationHr": "Prvo lice množine glagola uscire čuva osnovu usc- i glasi 'usciamo'.",
+          "whyExplanationHr": "Samo 1., 2., 3. lice jednine i 3. lice množine imaju osnovu esc- (esco, esci, esce, escono)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "cambiare",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "In primavera il tempo ___ spesso da un'ora all'altra.",
+          "conjugatedAnswer": "cambia",
+          "distractors": [
+            "cambiano",
+            "cambio",
+            "cambiamo"
+          ],
+          "translationHr": "U proljeće se vrijeme često mijenja iz sata u sat.",
+          "explanationHr": "Subjekt 'il tempo' je u 3. licu jednine, pa glagol glasi 'cambia'.",
+          "whyExplanationHr": "Pravilan glagol na -are u 3. licu jednine završava na -a."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "restare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Se piove forte, ___ in appartamento e prepariamo la pasta.",
+          "conjugatedAnswer": "restiamo",
+          "distractors": [
+            "restate",
+            "restano",
+            "resto"
+          ],
+          "translationHr": "Ako jako pada kiša, ostajemo u apartmanu i pripremamo tjesteninu.",
+          "explanationHr": "Nastavak -iamo u 'prepariamo' pokazuje da je subjekt 'noi', pa glagol glasi 'restiamo'.",
+          "whyExplanationHr": "Oba glagola u rečenici moraju biti u 1. licu množine (noi)."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Kakva šteta, danas pada kiša i moramo ostati kod kuće.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Che peccato, oggi piove e dobbiamo restare a casa.",
+          "acceptableVariants": [
+            "Che peccato! Oggi piove e dobbiamo rimanere a casa."
+          ],
+          "keyGrammarPointHr": "Uzvik 'Che peccato' + bezlični 'piove' + modalni 'dobbiamo'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Srećom imamo kišobran u apartmanu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Per fortuna abbiamo un ombrello in appartamento.",
+          "acceptableVariants": [
+            "Meno male che abbiamo un ombrello in appartamento."
+          ],
+          "keyGrammarPointHr": "Izraz 'Per fortuna' + 'in appartamento'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Oblačim cipele i izlazimo odmah!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mi metto le scarpe e usciamo subito!",
+          "acceptableVariants": [
+            "Mi metto le scarpe e usciamo adesso!"
+          ],
+          "keyGrammarPointHr": "Povratni 'mi metto' i nepravilni 'usciamo'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reagiraj na loše vrijeme vani (npr. kišu ili vjetar) i predloži prijatelju što možete raditi u stanu.",
+          "targetItalian": "Che peccato, oggi piove e fa freddo! Allora restiamo in soggiorno e prepariamo un caffè.",
+          "acceptableVariants": [
+            "Mamma mia, c'è vento e fa brutto tempo! Restiamo a casa e ci riposiamo."
+          ],
+          "whyExplanationHr": "Započni uzvikom (Che peccato / Mamma mia), opiši vrijeme i predloži plan.",
+          "sampleAnswerHr": "Kakva šteta, danas pada kiša i hladno je! Onda ostanimo u dnevnom boravku i pripremimo kavu."
+        },
+        {
+          "cueHr": "Reci prijatelju da se požuri i obuče jaknu jer napokon sja sunce.",
+          "targetItalian": "Dai, sbrigati e mettiti la giacca perché c'è il sole!",
+          "acceptableVariants": [
+            "Dai, vestiti subito che oggi fa bel tempo!"
+          ],
+          "whyExplanationHr": "Koristi 'Dai!' i neformalne povratne oblike (sbrigati, vestiti, mettiti).",
+          "sampleAnswerHr": "Hajde, požuri i obuci jaknu jer sja sunce!"
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratku poruku cimeru ili prijatelju o svom jutru u rimskom apartmanu: opiši kada se budiš i spremaš (najmanje dva povratna glagola), kakvo je danas vrijeme vani i što si zbog toga obukao ili odlučio raditi.",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "najmanje dva povratna glagola u prezentu (npr. mi sveglio, mi alzo, mi preparo)",
+          "bezlični vremenski izraz (fa caldo/freddo, piove, c'è il sole)",
+          "odijevanje ili skidanje (mi metto / mi tolgo)",
+          "prirodna reakcija (Meno male / Per fortuna / Che peccato)"
+        ],
+        "modelResponseItalian": "Ciao Matteo! Stamattina mi sveglio alle otto e mi preparo con calma in camera. Purtroppo fuori fa freddo e c'è molto vento, che peccato! Per fortuna ho un cappotto caldo, quindi mi metto la sciarpa ed esco per prendere un caffè.",
+        "modelResponseHr": "Bok Matteo! Jutros se budim u osam i polako se spremam u sobi. Nažalost, vani je hladno i puše jak vjetar, kakva šteta! Nasreću imam topao kaput, pa stavljam šal i izlazim popiti kavu."
+      }
+    }
+  ]
+}

@@ -4,39 +4,54 @@
 
 :root {
   color-scheme: light dark;
-  --radius: 0.875rem;
+  --radius: 1rem;
 
-  /* Warm alabaster light & deep forest-obsidian dark tokens via light-dark() */
-  --background: light-dark(#faf9f6, #0b1210);
-  --foreground: light-dark(#1c1f1d, #f3f2ee);
-  --card: light-dark(#ffffff, #121d19);
-  --card-foreground: light-dark(#1c1f1d, #f3f2ee);
-  --popover: light-dark(#ffffff, #121d19);
-  --popover-foreground: light-dark(#1c1f1d, #f3f2ee);
+  /* Sunlit Italian Poster (Light) & Warm Espresso Poster (Dark) */
+  --background: light-dark(#FDF8EE, #141210);
+  --foreground: light-dark(#1C1917, #FAF5EB);
+  --card: light-dark(#FFFDF8, #1E1B18);
+  --card-foreground: light-dark(#1C1917, #FAF5EB);
+  --popover: light-dark(#FFFDF8, #1E1B18);
+  --popover-foreground: light-dark(#1C1917, #FAF5EB);
 
-  /* Ambient mesh palette */
-  --ambient-emerald: light-dark(rgba(27, 67, 50, 0.08), rgba(16, 185, 129, 0.12));
-  --ambient-amber: light-dark(rgba(217, 119, 6, 0.06), rgba(217, 169, 56, 0.09));
-  --ambient-sand: light-dark(rgba(212, 163, 115, 0.08), rgba(20, 184, 166, 0.1));
-  --ambient-dot: light-dark(rgba(27, 67, 50, 0.08), rgba(255, 255, 255, 0.05));
+  /* Tactile Ink & Flat Offset Shadow Tokens */
+  --parla-ink: light-dark(#1C1917, #3E3831);
+  --parla-shadow: light-dark(#1C1917, #0A0908);
 
-  /* Deep forest green (light) -> sage-emerald (dark) */
-  --primary: light-dark(#1b4332, #40916c);
-  --primary-foreground: light-dark(#faf9f6, #0d1612);
-  --secondary: light-dark(#f2f0ea, #252422);
-  --secondary-foreground: light-dark(#1c1f1d, #eae8e1);
-  --muted: light-dark(#f0eee8, #242321);
-  --muted-foreground: light-dark(#5c635e, #9e9b93);
-  --accent: light-dark(#e7f0ec, #1b2e25);
-  --accent-foreground: light-dark(#1b4332, #8fd4b1);
-  --destructive: light-dark(#9b2c2c, #e06c6c);
-  --destructive-foreground: light-dark(#faf9f6, #1a0f0f);
-  --border: light-dark(#e5e2da, #2c2a28);
-  --input: light-dark(#e5e2da, #2c2a28);
-  --ring: light-dark(#1b4332, #40916c);
+  /* Signature Italian Poster Accents */
+  --poster-cobalt: light-dark(#2251D1, #1E3A8A);
+  --poster-terracotta: light-dark(#D45B32, #B84E2C);
+  --poster-terracotta-tint: light-dark(#F6DDD2, #2F1D17);
+  --poster-sage: light-dark(#7FA186, #2B3E31);
+  --poster-sage-tint: light-dark(#DCE7DD, #1C2920);
+  --poster-emerald: light-dark(#1B4332, #173A2B);
+  --poster-ochre: light-dark(#F6C945, #EAB844);
+  --poster-ochre-hover: light-dark(#F2BE2C, #DDA934);
+  --poster-ochre-tint: light-dark(#FDF0C4, #302714);
+
+  /* Ambient subtle paper texture */
+  --ambient-emerald: light-dark(rgba(27, 67, 50, 0.045), rgba(64, 145, 108, 0.07));
+  --ambient-amber: light-dark(rgba(212, 91, 50, 0.045), rgba(234, 184, 68, 0.06));
+  --ambient-sand: light-dark(rgba(246, 201, 69, 0.06), rgba(184, 78, 44, 0.05));
+  --ambient-dot: light-dark(rgba(28, 25, 23, 0.075), rgba(250, 245, 235, 0.045));
+
+  /* Semantic Palette */
+  --primary: light-dark(#1B4332, #40916C);
+  --primary-foreground: light-dark(#FAF5EB, #141210);
+  --secondary: light-dark(#F3ECD9, #29241F);
+  --secondary-foreground: light-dark(#1C1917, #FAF5EB);
+  --muted: light-dark(#F3ECD9, #26221D);
+  --muted-foreground: light-dark(#57534E, #A89F94);
+  --accent: light-dark(#DCE7DD, #1E2E24);
+  --accent-foreground: light-dark(#1B4332, #9EE0B8);
+  --destructive: light-dark(#B91C1C, #E06C6C);
+  --destructive-foreground: light-dark(#FAF5EB, #1A0F0F);
+  --border: light-dark(#DFD5C3, #3E3831);
+  --input: light-dark(#DFD5C3, #3E3831);
+  --ring: light-dark(#1C1917, #EAB844);
   --target-size: 24px;
 
-  scrollbar-color: light-dark(#c9c5bc, #3d3b37) transparent;
+  scrollbar-color: light-dark(#C9BFA9, #3E3831) transparent;
 }
 
 :root:has(> head > meta[name="color-scheme"][content="dark"]) {
@@ -73,13 +88,56 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-parla-ink: var(--parla-ink);
+  --color-poster-cobalt: var(--poster-cobalt);
+  --color-poster-terracotta: var(--poster-terracotta);
+  --color-poster-terracotta-tint: var(--poster-terracotta-tint);
+  --color-poster-sage: var(--poster-sage);
+  --color-poster-sage-tint: var(--poster-sage-tint);
+  --color-poster-emerald: var(--poster-emerald);
+  --color-poster-ochre: var(--poster-ochre);
+  --color-poster-ochre-tint: var(--poster-ochre-tint);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-newsreader), ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-brand-serif), var(--font-newsreader), ui-serif, Georgia, Cambria, "Times New Roman", serif;
   --font-brand-serif: var(--font-brand-serif), var(--font-newsreader), ui-serif, Georgia, Cambria, "Times New Roman", serif;
+}
+
+/* ============================================================================
+   Italian Mid-Century Modern / Soft Neo-Brutalism Surface Utilities
+   ============================================================================ */
+
+.parla-card {
+  border: 1.5px solid var(--parla-ink);
+  box-shadow: 0 3px 0 0 var(--parla-shadow);
+}
+
+.parla-pill {
+  border: 1.5px solid var(--parla-ink);
+  box-shadow: 0 2px 0 0 var(--parla-shadow);
+}
+
+.parla-btn {
+  border: 1.5px solid var(--parla-ink);
+  box-shadow: 0 2.5px 0 0 var(--parla-shadow);
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease, opacity 120ms ease;
+}
+
+.parla-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 0 var(--parla-shadow);
+}
+
+.parla-cta-ochre {
+  background-color: var(--poster-ochre);
+  color: #1C1917;
+}
+
+.parla-cta-ochre:hover:not(:disabled) {
+  background-color: var(--poster-ochre-hover);
 }
 
 html {
@@ -136,7 +194,7 @@ dialog:modal {
 dialog::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
-  background-color: rgba(18, 18, 17, 0.52);
+  background-color: rgba(20, 18, 16, 0.56);
   backdrop-filter: blur(4px);
 }
 
@@ -169,9 +227,9 @@ summary::-webkit-details-marker {
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(212, 175, 55, 0.28) 25%,
-    rgba(191, 219, 254, 0.45) 50%,
-    rgba(212, 175, 55, 0.28) 75%,
+    rgba(246, 201, 69, 0.45) 25%,
+    rgba(212, 91, 50, 0.45) 50%,
+    rgba(246, 201, 69, 0.45) 75%,
     transparent 100%
   );
 }
@@ -235,9 +293,9 @@ summary::-webkit-details-marker {
   width: 22px;
   height: 22px;
   border-radius: 9999px;
-  background: var(--primary);
-  border: 3px solid #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  background: var(--poster-ochre);
+  border: 2px solid var(--parla-ink);
+  box-shadow: 0 2px 0 0 var(--parla-shadow);
   cursor: pointer;
   transition: transform 0.15s ease;
 }
@@ -250,9 +308,9 @@ summary::-webkit-details-marker {
   width: 22px;
   height: 22px;
   border-radius: 9999px;
-  background: var(--primary);
-  border: 3px solid #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+  background: var(--poster-ochre);
+  border: 2px solid var(--parla-ink);
+  box-shadow: 0 2px 0 0 var(--parla-shadow);
   cursor: pointer;
   transition: transform 0.15s ease;
 }

@@ -17,7 +17,6 @@ import {
 import {
   StaggerContainer,
   StaggerItem,
-  TactilePress,
 } from "@/components/motion/MotionPrimitives";
 import { useSettings } from "@/components/providers/SettingsProvider";
 import { PwaInstallBanner } from "@/components/pwa/PwaInstallBanner";
@@ -386,69 +385,75 @@ export function TodayDashboardClient({
         />
       </StaggerItem>
 
-      {/* 3. Two Clean Quick-Action Cards (side-by-side 2-column grid on mobile) */}
+      {/* 3. Two Tactile Quick-Action Cards (side-by-side 2-column grid on mobile) */}
       <StaggerItem>
         <section
           aria-label="Brze radnje"
           className="grid grid-cols-2 gap-3.5 sm:gap-4"
         >
-          <TactilePress>
-            <Link
-              href={reviewHref}
-              prefetch={true}
-              className="group flex h-full flex-col justify-between gap-3 rounded-3xl border border-black/[0.06] bg-white/92 p-4 shadow-sm transition-colors hover:border-primary/35 sm:p-5 dark:border-white/[0.08] dark:bg-[#121D19]/92"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="flex size-10 items-center justify-center rounded-2xl bg-emerald-500/12 text-emerald-700 dark:text-emerald-300">
-                  {combinedReviewCount > 0 ? (
-                    <Layers aria-hidden="true" className="size-5" />
-                  ) : (
-                    <CheckCircle2 aria-hidden="true" className="size-5" />
-                  )}
-                </span>
-                <ArrowRight
-                  aria-hidden="true"
-                  className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5"
-                />
-              </div>
+          <Link
+            href={reviewHref}
+            prefetch={true}
+            className="parla-card parla-btn group relative flex h-full flex-col justify-between gap-3 overflow-hidden rounded-3xl bg-poster-sage-tint p-4 sm:p-5"
+          >
+            <div
+              aria-hidden="true"
+              className="absolute inset-x-0 top-0 hidden h-1.5 bg-poster-sage dark:block"
+            />
+            <div className="flex items-center justify-between gap-2">
+              <span className="parla-pill flex size-10 items-center justify-center rounded-2xl bg-poster-sage text-[#1C1917] dark:text-[#FAF5EB]">
+                {combinedReviewCount > 0 ? (
+                  <Layers aria-hidden="true" className="size-5" />
+                ) : (
+                  <CheckCircle2 aria-hidden="true" className="size-5" />
+                )}
+              </span>
+              <ArrowRight
+                aria-hidden="true"
+                className="size-4 text-foreground transition-transform group-hover:translate-x-0.5"
+              />
+            </div>
 
-              <div>
-                <p className="text-sm font-semibold text-foreground">Ponovi</p>
-                <p className="mt-0.5 text-xs font-medium text-emerald-700 dark:text-emerald-300">
-                  {combinedReviewCount > 0
-                    ? `${combinedReviewCount} spremno`
-                    : "Sve čisto ✓"}
-                </p>
-              </div>
-            </Link>
-          </TactilePress>
+            <div>
+              <p className="font-brand-serif text-base font-bold text-foreground">
+                Ponovi
+              </p>
+              <p className="mt-0.5 text-xs font-semibold text-foreground/80">
+                {combinedReviewCount > 0
+                  ? `${combinedReviewCount} riječi za danas`
+                  : "Sve čisto ✓"}
+              </p>
+            </div>
+          </Link>
 
-          <TactilePress>
-            <Link
-              href="/review/espresso"
-              prefetch={true}
-              className="group flex h-full flex-col justify-between gap-3 rounded-3xl border border-amber-500/25 bg-gradient-to-br from-amber-500/10 via-white/95 to-white/90 p-4 shadow-sm transition-colors hover:border-amber-500/45 sm:p-5 dark:border-amber-400/25 dark:from-amber-400/12 dark:via-[#121D19]/95 dark:to-[#121D19]/90"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="flex size-10 items-center justify-center rounded-2xl bg-amber-500/18 text-amber-700 dark:bg-amber-400/18 dark:text-amber-300">
-                  <Coffee aria-hidden="true" className="size-5" />
-                </span>
-                <ArrowRight
-                  aria-hidden="true"
-                  className="size-4 text-amber-700 transition-transform group-hover:translate-x-0.5 dark:text-amber-300"
-                />
-              </div>
+          <Link
+            href="/review/espresso"
+            prefetch={true}
+            className="parla-card parla-btn group relative flex h-full flex-col justify-between gap-3 overflow-hidden rounded-3xl bg-poster-terracotta-tint p-4 sm:p-5"
+          >
+            <div
+              aria-hidden="true"
+              className="absolute inset-x-0 top-0 hidden h-1.5 bg-poster-terracotta dark:block"
+            />
+            <div className="flex items-center justify-between gap-2">
+              <span className="parla-pill flex size-10 items-center justify-center rounded-2xl bg-poster-terracotta text-white">
+                <Coffee aria-hidden="true" className="size-5" />
+              </span>
+              <ArrowRight
+                aria-hidden="true"
+                className="size-4 text-foreground transition-transform group-hover:translate-x-0.5"
+              />
+            </div>
 
-              <div>
-                <p className="text-sm font-semibold text-foreground">
-                  Espresso runda
-                </p>
-                <p className="mt-0.5 text-xs text-muted-foreground">
-                  90 s brzi sprint
-                </p>
-              </div>
-            </Link>
-          </TactilePress>
+            <div>
+              <p className="font-brand-serif text-base font-bold text-foreground">
+                Espresso
+              </p>
+              <p className="mt-0.5 text-xs font-semibold text-foreground/80">
+                90 s brzi sprint
+              </p>
+            </div>
+          </Link>
         </section>
       </StaggerItem>
     </StaggerContainer>

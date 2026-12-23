@@ -1,0 +1,1623 @@
+{
+  "moduleId": "A1.04",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.04.L1",
+        "moduleId": "A1.04",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Prezent pravilnih glagola (-are, -ere, -ire) i negacija non",
+        "objectiveHr": "Naučiti tvoriti prezent pravilnih talijanskih glagola na -are, -ere i -ire (uključujući skupinu s umetkom -isc-) te pravilno tvoriti niječne rečenice pomoću čestice non.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "present_regular_are",
+          "present_regular_ere",
+          "present_regular_ire",
+          "negation"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Tri pravilne konjugacije u prezentu i negacija s non",
+        "conciseRuleHr": "Talijanski glagoli u infinitivu završavaju na -are (npr. lavorare), -ere (npr. leggere) ili -ire (npr. dormire). Za tvorbu prezenta odbacuje se nastavak infinitiva i dodaje se osobni nastavak. Neki česti glagoli na -ire (poput capire i finire) u jednini i 3. licu množine dobivaju umetak -isc-. Niječna rečenica tvori se tako da se čestica non stavi neposredno ispred glagola.",
+        "quickHookHr": "U čemu je fora? Dobra je vijest da su nastavci za io (-o), tu (-i) i noi (-iamo) isti u sve tri skupine! Samo pazi na 3. lice jednine: za -are je -a (lavora), a za -ere i -ire je -e (legge, dorme).",
+        "patternFormula": "(Non) + korijen glagola + osobni nastavak (-o, -i, -a/-e, -iamo, -ate/-ete/-ite, -ano/-ono)",
+        "patternTable": [
+          {
+            "cue": "io",
+            "form": "-o (parlo / leggo / dormo / capisco)",
+            "example": "Lavoro in centro a Roma."
+          },
+          {
+            "cue": "tu",
+            "form": "-i (parli / leggi / dormi / capisci)",
+            "example": "Capisci bene l'italiano?"
+          },
+          {
+            "cue": "lui / lei / Lei",
+            "form": "-a / -e (parla / legge / dorme / capisce)",
+            "example": "Marco non legge il giornale."
+          },
+          {
+            "cue": "noi",
+            "form": "-iamo (parliamo / leggiamo / dormiamo / capiamo)",
+            "example": "Noi finiamo alle cinque."
+          },
+          {
+            "cue": "voi",
+            "form": "-ate / -ete / -ite (parlate / leggete / dormite / capite)",
+            "example": "Aprite la finestra, per favore."
+          },
+          {
+            "cue": "loro",
+            "form": "-ano / -ono (parlano / leggono / dormono / capiscono)",
+            "example": "Loro abitano nel quartiere Monti."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Umetak -isc- kod glagola na -ire",
+            "croatianLogicHr": "U hrvatskom nema umetka između osnove i nastavka koji nestaje u 1. i 2. licu množine.",
+            "italianLogicHr": "Kod glagola poput capire i finire dodaje se -isc- u io, tu, lui/lei i loro, ali nikad u noi i voi (capiamo, capite).",
+            "takeawayHr": "Zapamti pravilo čizme: -isc- ide svugdje osim u noi i voi."
+          },
+          {
+            "aspectHr": "Položaj negacije non",
+            "croatianLogicHr": "Hrvatska niječnica 'ne' stoji ispred glagola (Ne radim danas).",
+            "italianLogicHr": "Talijanski funkcionira jednako: non ide odmah ispred glagola (Non lavoro oggi), bez pomoćnih glagola.",
+            "takeawayHr": "Za niječnu rečenicu samo stavi non izravno ispred glagola."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj dodavati -isc- u oblicima za noi i voi: kaže se noi finiamo i voi finite, nikako finisciamo.",
+          "Ne miješaj nastavak 3. lica jednine: glagoli na -are imaju -a (abita), a ne -e.",
+          "Kod glagola na -care/-gare (npr. pagare, cercare) u tu i noi dodaje se h (tu paghi, noi paghiamo) da se sačuva tvrdi izgovor."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Noi capisciamo tutto.",
+            "right": "Noi capiamo tutto.",
+            "explanationHr": "U 1. i 2. licu množine (noi, voi) umetak -isc- se nikada ne koristi."
+          },
+          {
+            "wrong": "Lui abite a Monti.",
+            "right": "Lui abita a Monti.",
+            "explanationHr": "Glagol abitare pripada skupini -are, pa u 3. licu jednine završava na -a."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Ogni mattina lavoro da casa e bevo un caffè.",
+            "translationHr": "Svakog jutra radim od kuće i pijem kavu.",
+            "highlight": "lavoro"
+          },
+          {
+            "italian": "Scusi, non capisco questa parola.",
+            "translationHr": "Oprostite, ne razumijem ovu riječ.",
+            "highlight": "non capisco"
+          },
+          {
+            "italian": "Elena e Marco finiscono il lavoro alle sei.",
+            "translationHr": "Elena i Marco završavaju s poslom u šest.",
+            "highlight": "finiscono"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "lavorare",
+          "italian": "lavorare",
+          "meaningHr": "raditi",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol prve konjugacije za posao i rad.",
+          "exampleItalian": "Lavoro in un ufficio vicino al Colosseo.",
+          "exampleHr": "Radim u uredu blizu Koloseuma."
+        },
+        {
+          "lemma": "abitare",
+          "italian": "abitare",
+          "meaningHr": "stanovati, živjeti",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Koristi se s prijedlogom a za gradove i kvartove ili in za ulice i države.",
+          "exampleItalian": "Abito nel quartiere Monti da due anni.",
+          "exampleHr": "Stanujem u kvartu Monti već dvije godine."
+        },
+        {
+          "lemma": "parlare",
+          "italian": "parlare",
+          "meaningHr": "govoriti, pričati",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol na -are; jezik nakon njega ide s određenim članom ili bez njega.",
+          "exampleItalian": "Parli italiano molto bene!",
+          "exampleHr": "Govoriš talijanski jako dobro!"
+        },
+        {
+          "lemma": "leggere",
+          "italian": "leggere",
+          "meaningHr": "čitati",
+          "partOfSpeechHr": "glagol (-ere)",
+          "usageNoteHr": "Pravilni glagol druge konjugacije; pazi na izgovor u io leggo i tu leggi.",
+          "exampleItalian": "La mattina leggo sempre le notizie.",
+          "exampleHr": "Ujutro uvijek čitam vijesti."
+        },
+        {
+          "lemma": "scrivere",
+          "italian": "scrivere",
+          "meaningHr": "pisati",
+          "partOfSpeechHr": "glagol (-ere)",
+          "usageNoteHr": "Pravilni glagol na -ere za pisanje poruka, e-pošte i bilješki.",
+          "exampleItalian": "Scrivo un messaggio alla mia collega.",
+          "exampleHr": "Pišem poruku svojoj kolegici."
+        },
+        {
+          "lemma": "prendere",
+          "italian": "prendere",
+          "meaningHr": "uzeti, popiti, pojesti",
+          "partOfSpeechHr": "glagol (-ere)",
+          "usageNoteHr": "Vrlo čest u svakodnevici za kavu, doručak ili prijevoz.",
+          "exampleItalian": "Prendo un espresso veloce al bar.",
+          "exampleHr": "Pijem brzi espresso u kafiću."
+        },
+        {
+          "lemma": "dormire",
+          "italian": "dormire",
+          "meaningHr": "spavati",
+          "partOfSpeechHr": "glagol (-ire)",
+          "usageNoteHr": "Čisti pravilni glagol treće konjugacije bez umetka -isc-.",
+          "exampleItalian": "Di solito dormo sette ore a notte.",
+          "exampleHr": "Obično spavam sedam sati noću."
+        },
+        {
+          "lemma": "capire",
+          "italian": "capire (-isc-)",
+          "meaningHr": "razumjeti, shvatiti",
+          "partOfSpeechHr": "glagol (-ire)",
+          "usageNoteHr": "Glagol na -ire s umetkom -isc- u jednini i 3. licu množine.",
+          "exampleItalian": "Capisco quasi tutto quando parli lentamente.",
+          "exampleHr": "Razumijem gotovo sve kad govoriš polako."
+        },
+        {
+          "lemma": "finire",
+          "italian": "finire (-isc-)",
+          "meaningHr": "završiti",
+          "partOfSpeechHr": "glagol (-ire)",
+          "usageNoteHr": "Također koristi umetak -isc- (finisco, finisci, finisce, finiscono).",
+          "exampleItalian": "Finisco di lavorare alle diciotto.",
+          "exampleHr": "Završavam s poslom u osamnaest sati."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Jutro je u rimskom kvartu Monti. Elena i Marko piju kavu za šankom prije posla i razgovaraju o svojoj dnevnoj rutini.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Ciao Marko! Prendi un caffè prima di lavorare?",
+            "translationHr": "Bok Marko! Piješ kavu prije posla?",
+            "noteHr": "Glagol prendere koristi se i za naručivanje ili konzumaciju pića."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, volentieri. Io abito qui vicino, ma non dormo mai molto.",
+            "translationHr": "Da, rado. Stanujem ovdje blizu, ali nikad ne spavam puno.",
+            "noteHr": "Negacija non uvijek stoji izravno ispred glagola (non dormo)."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "A che ora inizi la mattina?",
+            "translationHr": "U koliko sati počinješ ujutro?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Inizio alle nove e leggo subito le email. E tu?",
+            "translationHr": "Počinjem u devet i odmah čitam e-poštu. A ti?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Io lavoro in una libreria qui a Monti. Apriamo alle dieci e finiamo alle sette.",
+            "translationHr": "Ja radim u knjižari ovdje u Montiju. Otvaramo u deset i završavamo u sedam.",
+            "noteHr": "U 1. licu množine aprire i finire imaju isti nastavak -iamo, bez umetka -isc-."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Che bello! Capisci già tutti i clienti romani?",
+            "translationHr": "Kako lijepo! Razumiješ li već sve rimske kupce?",
+            "noteHr": "Capisci ima umetak -isc- za 2. lice jednine."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Quasi sempre! Se parlano troppo veloce, dico che non capisco.",
+            "translationHr": "Gotovo uvijek! Ako govore prebrzo, kažem da ne razumijem.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Io ___ in un piccolo appartamento a Monti.",
+          "answer": "abito",
+          "distractors": [
+            "abita",
+            "abiti",
+            "abitiamo"
+          ],
+          "translationHr": "Ja stanujem u malom stanu u Montiju.",
+          "grammarTag": "present_regular_are",
+          "explanationHr": "Uz zamjenicu io pravilni glagol abitare ima nastavak -o.",
+          "whyExplanationHr": "Zašto 'abito'? Prvo lice jednine (io) u svim pravilnim talijanskim konjugacijama uvijek završava na -o."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Noi ___ il giornale ogni mattina al bar.",
+          "answer": "leggiamo",
+          "distractors": [
+            "leggete",
+            "leggono",
+            "legge"
+          ],
+          "translationHr": "Mi čitamo novine svako jutro u kafiću.",
+          "grammarTag": "present_regular_ere",
+          "explanationHr": "Uz noi glagol leggere dobiva nastavak -iamo.",
+          "whyExplanationHr": "Zašto 'leggiamo'? Prvo lice množine (noi) uvijek završava na -iamo bez obzira na to je li glagol na -are, -ere ili -ire."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Scusi, ___ bene quando parlo italiano?",
+          "answer": "capisce",
+          "distractors": [
+            "capisco",
+            "capisci",
+            "capite"
+          ],
+          "translationHr": "Oprostite, razumijete li dobro kad govorim talijanski?",
+          "grammarTag": "present_regular_ire",
+          "explanationHr": "Formalno Lei traži 3. lice jednine, a capire koristi umetak -isc- (capisce).",
+          "whyExplanationHr": "Zašto 'capisce'? Pristojno obraćanje 'Scusi' pokazuje da je riječ o formalnom Lei, koje ide u 3. lice jednine s umetkom -isc-."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Stasera ___ lavoro tardi, esco alle cinque.",
+          "answer": "non",
+          "distractors": [
+            "no",
+            "mai",
+            "niente"
+          ],
+          "translationHr": "Večeras ne radim kasno, izlazim u pet.",
+          "grammarTag": "negation",
+          "explanationHr": "Glagolska negacija ispred glagola uvijek je non, nikako no.",
+          "whyExplanationHr": "Zašto 'non'? Riječ 'no' koristi se kao samostalan odgovor ('Ne'), dok se ispred glagola uvijek stavlja 'non'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "lavorare",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "A che ora ___ oggi in ufficio?",
+          "conjugatedAnswer": "lavori",
+          "distractors": [
+            "lavora",
+            "lavoro",
+            "lavorate"
+          ],
+          "translationHr": "U koliko sati danas radiš u uredu?",
+          "explanationHr": "Drugo lice jednine (tu) glagola lavorare ima nastavak -i.",
+          "whyExplanationHr": "Zašto 'lavori'? Odbacivanjem -are i dodavanjem nastavka -i za tu dobiva se pravilan oblik lavori."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "scrivere",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Marco ___ molte email ogni giorno.",
+          "conjugatedAnswer": "scrive",
+          "distractors": [
+            "scriva",
+            "scrivi",
+            "scrivono"
+          ],
+          "translationHr": "Marco svaki dan piše puno e-mailova.",
+          "explanationHr": "Glagoli na -ere u 3. licu jednine završavaju na -e.",
+          "whyExplanationHr": "Zašto 'scrive'? Za razliku od glagola na -are (-a), glagoli na -ere i -ire u 3. licu jednine imaju nastavak -e."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "finire",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Oggi ___ la lezione alle dodici.",
+          "conjugatedAnswer": "finiamo",
+          "distractors": [
+            "finisciamo",
+            "finiscono",
+            "finite"
+          ],
+          "translationHr": "Danas završavamo lekciju u dvanaest.",
+          "explanationHr": "U 1. licu množine (noi) glagol finire gubi umetak -isc- i glasi finiamo.",
+          "whyExplanationHr": "Zašto 'finiamo'? Umetak -isc- nikad se ne pojavljuje u oblicima za noi i voi."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "dormire",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei amici non ___ mai prima di mezzanotte.",
+          "conjugatedAnswer": "dormono",
+          "distractors": [
+            "dormano",
+            "dormiscono",
+            "dorme"
+          ],
+          "translationHr": "Moji prijatelji nikad ne spavaju prije ponoći.",
+          "explanationHr": "Glagol dormire je pravilan glagol na -ire bez umetka -isc-, pa u 3. licu množine glasi dormono.",
+          "whyExplanationHr": "Zašto 'dormono'? Glagoli na -ere i -ire u 3. licu množine (loro) dobivaju nastavak -ono, a dormire nema -isc-."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Stanujem u Rimu i radim u centru.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Abito a Roma e lavoro in centro.",
+          "acceptableVariants": [
+            "Io abito a Roma e lavoro in centro."
+          ],
+          "keyGrammarPointHr": "Pravilni glagoli na -are u 1. licu jednine (-o)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ne razumijem ovu riječ.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non capisco questa parola.",
+          "acceptableVariants": [
+            "Io non capisco questa parola."
+          ],
+          "keyGrammarPointHr": "Negacija non ispred glagola capire s umetkom -isc-."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Završavamo s poslom u šest sati.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Finiamo di lavorare alle sei.",
+          "acceptableVariants": [
+            "Noi finiamo di lavorare alle sei.",
+            "Finiamo il lavoro alle sei."
+          ],
+          "keyGrammarPointHr": "Oblik noi finiamo bez umetka -isc-."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci gdje stanuješ i gdje radiš ili studiraš.",
+          "targetItalian": "Abito a Zagabria e lavoro in ufficio.",
+          "acceptableVariants": [
+            "Abito a Roma e studio italiano."
+          ],
+          "whyExplanationHr": "Koristi glagole abitare, lavorare ili studiare s nastavkom -o za 1. lice jednine.",
+          "sampleAnswerHr": "Stanujem u Zagrebu i radim u uredu."
+        },
+        {
+          "cueHr": "Reci sugovorniku da ne razumiješ kad govori prebrzo.",
+          "targetItalian": "Non capisco quando parli troppo veloce.",
+          "acceptableVariants": [
+            "Scusa, non capisco se parli veloce."
+          ],
+          "whyExplanationHr": "Stavi non izravno ispred capisco i ne zaboravi umetak -isc-.",
+          "sampleAnswerHr": "Ne razumijem kad govoriš prebrzo."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.04.L2",
+        "moduleId": "A1.04",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Jutarnje i večernje navike te dijelovi dana",
+        "objectiveHr": "Usvojiti ključni vokabular za dijelove dana, obroke i svakodnevne navike u talijanskom kontekstu.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "daily_routine",
+          "parts_of_day",
+          "meals",
+          "present_regular_are"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Dijelovi dana i kolokacije za obroke",
+        "conciseRuleHr": "Dijelovi dana (la mattina, il pomeriggio, la sera, la notte) mogu stajati sami za opće navike (La mattina bevo il caffè) ili s prijedlogom di (di mattina, di sera). Za doručak talijanski koristi izraz fare colazione, dok su ručak i večera često samostalni glagoli: pranzare (ručati) i cenare (večerati).",
+        "quickHookHr": "U čemu je fora? Talijani za 'doručkovati' nemaju jedan glagol nego frazu fare colazione, dok za ručak i večeru najčešće kažu pranzare i cenare umjesto 'jesti ručak'.",
+        "patternFormula": "la mattina / di mattina + glagol | fare colazione / pranzare / cenare",
+        "patternTable": [
+          {
+            "cue": "jutro",
+            "form": "la mattina / di mattina",
+            "example": "La mattina faccio colazione alle sette."
+          },
+          {
+            "cue": "poslijepodne",
+            "form": "il pomeriggio / di pomeriggio",
+            "example": "Il pomeriggio lavoro fino alle cinque."
+          },
+          {
+            "cue": "večer",
+            "form": "la sera / di sera",
+            "example": "La sera faccio una passeggiata a Monti."
+          },
+          {
+            "cue": "noć",
+            "form": "la notte / di notte",
+            "example": "Di notte il quartiere è tranquillo."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Glagoli za obroke",
+            "croatianLogicHr": "U hrvatskom imamo sva tri glagola: doručkovati, ručati, večerati.",
+            "italianLogicHr": "Talijanski ima pranzare (ručati) i cenare (večerati), ali za doručak koristi fare colazione.",
+            "takeawayHr": "Nikad ne izmišljaj glagol 'colazionare' — uvijek reci fare colazione."
+          },
+          {
+            "aspectHr": "Šetnja i navike",
+            "croatianLogicHr": "Hrvatski kaže 'ići u šetnju' ili 'šetati'.",
+            "italianLogicHr": "Talijanski jako voli kolokaciju fare una passeggiata (napraviti šetnju) uz glagol camminare (hodati).",
+            "takeawayHr": "Za opuštenu večernju šetnju najprirodnije je reći fare una passeggiata."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj brkati 'la mattina' (jutro) i 'domattina' (sutra ujutro).",
+          "La sera znači večer i u Rimu počinje oko 18 sati, dok je il pomeriggio vrijeme nakon ručka.",
+          "Prilog 'di solito' (obično) ne mijenja oblik i najčešće stoji na početku rečenice ili ispred glagola."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "La mattina mangio colazione.",
+            "right": "La mattina faccio colazione.",
+            "explanationHr": "Uz imenicu colazione prirodan talijanski glagol je fare (faccio colazione), a ne mangiare."
+          },
+          {
+            "wrong": "Di sera mangio la cena alle otto.",
+            "right": "La sera ceno alle otto.",
+            "explanationHr": "Za večeranje je u svakodnevnom govoru puno prirodniji glagol cenare."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Di solito faccio colazione con un cappuccino e un cornetto.",
+            "translationHr": "Obično doručkujem uz cappuccino i kroasan.",
+            "highlight": "faccio colazione"
+          },
+          {
+            "italian": "Il pomeriggio leggo un libro o studio italiano.",
+            "translationHr": "Poslijepodne čitam knjigu ili učim talijanski.",
+            "highlight": "Il pomeriggio"
+          },
+          {
+            "italian": "La sera ceniamo sempre alle otto e mezza.",
+            "translationHr": "Navečer uvijek večeramo u osam i trideset.",
+            "highlight": "ceniamo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "la mattina",
+          "italian": "la mattina",
+          "meaningHr": "jutro",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Označava dio dana do podneva; la mattina = ujutro (općenito).",
+          "exampleItalian": "La mattina ascolto sempre la radio.",
+          "exampleHr": "Ujutro uvijek slušam radio."
+        },
+        {
+          "lemma": "il pomeriggio",
+          "italian": "il pomeriggio",
+          "meaningHr": "poslijepodne",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Vrijeme nakon ručka do rane večeri (otprilike 13–18 h).",
+          "exampleItalian": "Il pomeriggio lavoro fino alle sei.",
+          "exampleHr": "Poslijepodne radim do šest."
+        },
+        {
+          "lemma": "la sera",
+          "italian": "la sera",
+          "meaningHr": "večer",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Od sumraka do odlaska na spavanje; di sera = navečer.",
+          "exampleItalian": "La sera guardo un film con gli amici.",
+          "exampleHr": "Navečer gledam film s prijateljima."
+        },
+        {
+          "lemma": "la colazione",
+          "italian": "la colazione",
+          "meaningHr": "doručak",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Najčešće u izrazu fare colazione (doručkovati).",
+          "exampleItalian": "Faccio colazione alle sette e mezza.",
+          "exampleHr": "Doručkujem u sedam i trideset."
+        },
+        {
+          "lemma": "pranzare",
+          "italian": "pranzare",
+          "meaningHr": "ručati",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol na -are; u Italiji se obično ruča oko 13 sati.",
+          "exampleItalian": "Oggi pranzo in trattoria con Elena.",
+          "exampleHr": "Danas ručam u trattoriji s Elenom."
+        },
+        {
+          "lemma": "cenare",
+          "italian": "cenare",
+          "meaningHr": "večerati",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol na -are; večera u Rimu počinje oko 20 sati.",
+          "exampleItalian": "Non ceniamo mai prima delle otto.",
+          "exampleHr": "Nikad ne večeramo prije osam."
+        },
+        {
+          "lemma": "la passeggiata",
+          "italian": "la passeggiata",
+          "meaningHr": "šetnja",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Dolazi uz glagol fare (fare una passeggiata = prošetati).",
+          "exampleItalian": "Dopo cena facciamo una passeggiata in centro.",
+          "exampleHr": "Poslije večere idemo u šetnju centrom."
+        },
+        {
+          "lemma": "di solito",
+          "italian": "di solito",
+          "meaningHr": "obično, uobičajeno",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Nepromjenjiv izraz za opisivanje redovitih navika.",
+          "exampleItalian": "Di solito torno a casa alle sette.",
+          "exampleHr": "Obično se vraćam kući u sedam."
+        },
+        {
+          "lemma": "camminare",
+          "italian": "camminare",
+          "meaningHr": "hodati, pješačiti",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol prve konjugacije.",
+          "exampleItalian": "Cammino venti minuti ogni giorno.",
+          "exampleHr": "Hodam dvadeset minuta svaki dan."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Pauza za ručak u maloj trattoriji u kvartu Monti. Luka i Giulia razgovaraju o tome kako provode tipičan radni dan.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Che buon profumo! Di solito pranzi sempre a quest'ora?",
+            "translationHr": "Kako lijep miris! Obično uvijek ručaš u ovo vrijeme?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Sì, pranzo verso l'una. La mattina faccio solo una colazione veloce.",
+            "translationHr": "Da, ručam oko jedan. Ujutro imam samo brzi doručak.",
+            "noteHr": "Fare colazione je stalna kolokacija za doručkovanje."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "E il pomeriggio cosa fai dopo il lavoro?",
+            "translationHr": "A poslijepodne što radiš nakon posla?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Cammino un po' per Monti e poi studio italiano fino alle sette.",
+            "translationHr": "Malo prošetam po Montiju i onda učim talijanski do sedam.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Bravissimo! La sera ceni tardi o presto?",
+            "translationHr": "Bravo! Navečer večeraš kasno ili rano?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Ceno verso le otto e mezza e poi faccio una passeggiata.",
+            "translationHr": "Večeram oko osam i trideset i zatim idem u šetnju.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Anch'io! Di sera Roma è ancora più bella.",
+            "translationHr": "I ja isto! Navečer je Rim još ljepši.",
+            "noteHr": "Di sera naglašava općenito doba dana (navečer)."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ solito bevo un caffè prima di uscire.",
+          "answer": "Di",
+          "distractors": [
+            "A",
+            "In",
+            "Da"
+          ],
+          "translationHr": "Obično popijem kavu prije izlaska.",
+          "grammarTag": "daily_routine",
+          "explanationHr": "Izraz za 'obično' uvijek je di solito.",
+          "whyExplanationHr": "Zašto 'Di'? Prijedlog di tvori stalni priložni izraz di solito."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Dopo cena facciamo una ___ vicino al Colosseo.",
+          "answer": "passeggiata",
+          "distractors": [
+            "colazione",
+            "mattina",
+            "cena"
+          ],
+          "translationHr": "Poslije večere idemo u šetnju blizu Koloseuma.",
+          "grammarTag": "daily_routine",
+          "explanationHr": "Fare una passeggiata znači ići u šetnju.",
+          "whyExplanationHr": "Zašto 'passeggiata'? Glagol fare nakon večere prirodno se veže uz šetnju (una passeggiata)."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Il ___ lavoro dalle due alle sei.",
+          "answer": "pomeriggio",
+          "distractors": [
+            "mattina",
+            "sera",
+            "notte"
+          ],
+          "translationHr": "Poslijepodne radim od dva do šest.",
+          "grammarTag": "parts_of_day",
+          "explanationHr": "Il pomeriggio je muškog roda i označava vrijeme od 14 do 18 sati.",
+          "whyExplanationHr": "Zašto 'pomeriggio'? Određeni član il traži imenicu muškog roda, a i sati (od dva do šest) jasno upućuju na poslijepodne."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La mattina i miei colleghi ___ colazione al bar.",
+          "answer": "fanno",
+          "distractors": [
+            "mangiano",
+            "prendono",
+            "bevono"
+          ],
+          "translationHr": "Ujutro moji kolege doručkuju u kafiću.",
+          "grammarTag": "meals",
+          "explanationHr": "Uz colazione uvijek se koristi glagol fare (za loro: fanno).",
+          "whyExplanationHr": "Zašto 'fanno'? Kolokacija fare colazione nepromjenjiva je za doručkovanje."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "pranzare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Oggi ___ alle tredici con un'amica.",
+          "conjugatedAnswer": "pranzo",
+          "distractors": [
+            "pranzoiamo",
+            "pranzi",
+            "pranza"
+          ],
+          "translationHr": "Danas ručam u trinaest sati s prijateljicom.",
+          "explanationHr": "Pravilni glagol na -are u 1. licu jednine završava na -o.",
+          "whyExplanationHr": "Zašto 'pranzo'? Odbacivanjem -are ostaje osnova pranz-, kojoj za io dodajemo -o."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "cenare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Di solito ___ a casa alle otto.",
+          "conjugatedAnswer": "ceniamo",
+          "distractors": [
+            "ceni",
+            "cenate",
+            "cenano"
+          ],
+          "translationHr": "Obično večeramo kod kuće u osam.",
+          "explanationHr": "Prvo lice množine (noi) dobiva nastavak -iamo.",
+          "whyExplanationHr": "Zašto 'ceniamo'? Nastavak -iamo označava 1. lice množine za glagol cenare."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "camminare",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Tu ___ molto per andare al lavoro?",
+          "conjugatedAnswer": "cammini",
+          "distractors": [
+            "cammina",
+            "cammino",
+            "camminate"
+          ],
+          "translationHr": "Hodaš li puno kad ideš na posao?",
+          "explanationHr": "Drugo lice jednine (tu) glagola na -are završava na -i.",
+          "whyExplanationHr": "Zašto 'cammini'? Zamjenica tu uvijek traži završetak -i."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "studiare",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Giulia ___ italiano ogni pomeriggio.",
+          "conjugatedAnswer": "studia",
+          "distractors": [
+            "studii",
+            "studio",
+            "studiano"
+          ],
+          "translationHr": "Giulia uči talijanski svako poslijepodne.",
+          "explanationHr": "Treće lice jednine glagola na -are završava na -a.",
+          "whyExplanationHr": "Zašto 'studia'? Osnova studi- već završava na i, pa u 3. licu jednine dodajemo -a."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Ujutro obično doručkujem kod kuće.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "La mattina di solito faccio colazione a casa.",
+          "acceptableVariants": [
+            "Di mattina di solito faccio colazione a casa."
+          ],
+          "keyGrammarPointHr": "Kolokacija fare colazione i prilog di solito."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Poslijepodne učim talijanski.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Il pomeriggio studio italiano.",
+          "acceptableVariants": [
+            "Di pomeriggio studio l'italiano."
+          ],
+          "keyGrammarPointHr": "Dio dana il pomeriggio + prezent glagola studiare."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Navečer idemo u šetnju nakon večere.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La sera facciamo una passeggiata dopo cena.",
+          "acceptableVariants": [
+            "Di sera facciamo una passeggiata dopo cena."
+          ],
+          "keyGrammarPointHr": "Izraz fare una passeggiata u 1. licu množine."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Opiši kad obično doručkuješ i ručaš.",
+          "targetItalian": "Di solito faccio colazione alle otto e pranzo all'una.",
+          "acceptableVariants": [
+            "La mattina faccio colazione alle otto e pranzo alle tredici."
+          ],
+          "whyExplanationHr": "Poveži dijelove dana s izrazom fare colazione i glagolom pranzare.",
+          "sampleAnswerHr": "Obično doručkujem u osam i ručam u jedan."
+        },
+        {
+          "cueHr": "Reci što radiš navečer nakon posla.",
+          "targetItalian": "La sera ceno alle otto e poi leggo un libro.",
+          "acceptableVariants": [
+            "La sera faccio una passeggiata e poi ceno."
+          ],
+          "whyExplanationHr": "Kombiniraj la sera, cenare i jedan pravilan glagol poput leggere ili guardare.",
+          "sampleAnswerHr": "Navečer večeram u osam i onda čitam knjigu."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.04.L3",
+        "moduleId": "A1.04",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Rimski radni dan od jutra do mraka",
+        "objectiveHr": "Integrirati pravilne glagole sve tri konjugacije (-are, -ere, -ire/-isc-), negaciju non i vokabular dnevne rutine u povezanim rečenicama.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "present_regular_are",
+          "present_regular_ere",
+          "present_regular_ire",
+          "negation"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Sažetak triju konjugacija i najčešće pogreške",
+        "conciseRuleHr": "U jednoj rečenici često spajamo glagole različitih skupina: npr. lavoro (-are), leggo (-ere) i finisco (-ire s -isc-). Za tečno izražavanje važno je automatski birati ispravan nastavak za 3. lice (-a za -are, -e za -ere/-ire) i 3. lice množine (-ano za -are, -ono za -ere/-ire). Čestica non uvijek ostaje ispred glagola koji niječe.",
+        "quickHookHr": "U čemu je fora? Pogledaj samo samoglasnik u 3. licu: -are uvijek čuva 'a' (parla, parlano), dok -ere i -ire dijele 'e' u jednini i 'o' u množini (legge/leggono, dorme/dormono).",
+        "patternFormula": "-are -> -a / -ano | -ere, -ire -> -e / -ono | non + glagol",
+        "patternTable": [
+          {
+            "cue": "-are (lavorare)",
+            "form": "lavoro, lavori, lavora, lavoriamo, lavorate, lavorano",
+            "example": "Loro lavorano fino alle sei."
+          },
+          {
+            "cue": "-ere (scrivere)",
+            "form": "scrivo, scrivi, scrive, scriviamo, scrivete, scrivono",
+            "example": "Scrivono una relazione."
+          },
+          {
+            "cue": "-ire (aprire)",
+            "form": "apro, apri, apre, apriamo, aprite, aprono",
+            "example": "Il negozio apre alle nove."
+          },
+          {
+            "cue": "-ire s -isc- (preferire)",
+            "form": "preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono",
+            "example": "Preferiamo il tè al caffè."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Redoslijed s prilogom sempre / mai",
+            "croatianLogicHr": "Hrvatski često stavlja prilog ispred glagola (Nikad ne radim subotom).",
+            "italianLogicHr": "Talijanski koristi dvostruku negaciju s mai: non ide ispred glagola, a mai odmah iza glagola (Non lavoro mai il sabato).",
+            "takeawayHr": "Prilog učestalosti poput sempre ili mai u talijanskom najčešće stoji odmah iza glagola."
+          },
+          {
+            "aspectHr": "Glagol preferire (-isc-)",
+            "croatianLogicHr": "Hrvatski ima samo jedan obrazac za 'preferirati'.",
+            "italianLogicHr": "Talijanski preferire spada u -isc- skupinu (preferisco, preferisce), ali u noi/voi gubi umetak (preferiamo).",
+            "takeawayHr": "Uz capire i finire, odmah zapamti i preferire kao dio -isc- trojca."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne stavljaj 'non' nakon glagola: ispravno je 'Non lavoro mai', a ne 'Lavoro non mai'.",
+          "Pazi na slaganje 3. lica množine: 'i negozi aprono' (a ne 'aprano').",
+          "U hrvatskom je 'subotom' instrumental; u talijanskom za redovitu radnju koristi 'il sabato' ili 'ogni sabato'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "I bar aprano alle sette.",
+            "right": "I bar aprono alle sette.",
+            "explanationHr": "Aprire je glagol na -ire, pa 3. lice množine ima nastavak -ono, a ne -ano."
+          },
+          {
+            "wrong": "Preferisciamo lavorare da casa.",
+            "right": "Preferiamo lavorare da casa.",
+            "explanationHr": "Kao i capire i finire, glagol preferire u noi i voi nema umetak -isc-."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "La libreria apre alle nove e chiude alle venti.",
+            "translationHr": "Knjižara se otvara u devet i zatvara u dvadeset.",
+            "highlight": "apre"
+          },
+          {
+            "italian": "Preferisco prendere l'autobus quando piove.",
+            "translationHr": "Radije idem autobusom kad pada kiša.",
+            "highlight": "Preferisco"
+          },
+          {
+            "italian": "Non lavoriamo mai la domenica.",
+            "translationHr": "Nikad ne radimo nedjeljom.",
+            "highlight": "Non lavoriamo mai"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "aprire",
+          "italian": "aprire",
+          "meaningHr": "otvoriti, otvarati",
+          "partOfSpeechHr": "glagol (-ire)",
+          "usageNoteHr": "Pravilni glagol na -ire bez umetka -isc- (apro, apri, apre).",
+          "exampleItalian": "Il bar sotto casa apre alle sei.",
+          "exampleHr": "Kafić ispod zgrade otvara se u šest."
+        },
+        {
+          "lemma": "chiudere",
+          "italian": "chiudere",
+          "meaningHr": "zatvoriti, zatvarati",
+          "partOfSpeechHr": "glagol (-ere)",
+          "usageNoteHr": "Pravilni glagol na -ere u prezentu (chiudo, chiudi, chiude).",
+          "exampleItalian": "Gli uffici chiudono alle diciassette.",
+          "exampleHr": "Uredi se zatvaraju u sedamnaest sati."
+        },
+        {
+          "lemma": "preferire",
+          "italian": "preferire (-isc-)",
+          "meaningHr": "preferirati, radije birati",
+          "partOfSpeechHr": "glagol (-ire)",
+          "usageNoteHr": "Koristi umetak -isc- u jednini i 3. licu množine.",
+          "exampleItalian": "Preferisco lavorare la mattina presto.",
+          "exampleHr": "Radije radim rano ujutro."
+        },
+        {
+          "lemma": "iniziare",
+          "italian": "iniziare",
+          "meaningHr": "početi, započinjati",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol na -are; 2. lice jednine je inizi.",
+          "exampleItalian": "La riunione inizia alle dieci in punto.",
+          "exampleHr": "Sastanak počinje u deset točno."
+        },
+        {
+          "lemma": "ascoltare",
+          "italian": "ascoltare",
+          "meaningHr": "slušati",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Izravni objekt bez prijedloga (ascoltare la musica, a ne 'a').",
+          "exampleItalian": "Ascolto un podcast italiano mentre cammino.",
+          "exampleHr": "Slušam talijanski podcast dok hodam."
+        },
+        {
+          "lemma": "guardare",
+          "italian": "guardare",
+          "meaningHr": "gledati",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Također prima izravni objekt (guardare un film / la TV).",
+          "exampleItalian": "La sera non guardiamo molto la televisione.",
+          "exampleHr": "Navečer ne gledamo puno televiziju."
+        },
+        {
+          "lemma": "partire",
+          "italian": "partire",
+          "meaningHr": "krenuti, otputovati",
+          "partOfSpeechHr": "glagol (-ire)",
+          "usageNoteHr": "Pravilni glagol na -ire bez umetka -isc- (parto, parti, parte).",
+          "exampleItalian": "Il treno parte dalla stazione Termini alle otto.",
+          "exampleHr": "Vlak kreće s kolodvora Termini u osam."
+        },
+        {
+          "lemma": "sempre",
+          "italian": "sempre",
+          "meaningHr": "uvijek",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Obično stoji odmah nakon konjugiranog glagola.",
+          "exampleItalian": "Bevo sempre un caffè dopo pranzo.",
+          "exampleHr": "Uvijek popijem kavu poslije ručka."
+        },
+        {
+          "lemma": "mai",
+          "italian": "non ... mai",
+          "meaningHr": "nikad",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "U niječnoj rečenici traži non ispred glagola.",
+          "exampleItalian": "Non leggo mai le email di lavoro di notte.",
+          "exampleHr": "Nikad ne čitam poslovne e-mailove noću."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Poslijepodne u malom uredu blizu ulice Via Nazionale. Matteo i Ana usklađuju radno vrijeme i obveze za ostatak dana.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Ana, a che ora chiude la biblioteca oggi?",
+            "translationHr": "Ana, u koliko sati se danas zatvara knjižnica?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Chiude alle diciannove, ma io finisco il lavoro alle diciotto.",
+            "translationHr": "Zatvara se u devetnaest sati, ali ja završavam s poslom u osamnaest.",
+            "noteHr": "Chiude (-ere -> -e) i finisco (-ire s -isc-)."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Io invece preferisco lavorare fino alle sei e poi partire subito per casa.",
+            "translationHr": "Ja pak radije radim do šest i onda odmah krećem kući.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Prendi la metro o cammini fino a Monti?",
+            "translationHr": "Ideš metroom ili pješačiš do Montija?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Di solito cammino e ascolto la radio. Non prendo mai la metro la sera.",
+            "translationHr": "Obično pješačim i slušam radio. Navečer nikad ne idem metroom.",
+            "noteHr": "Dvostruka negacija: non + glagol + mai."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Brava scelta! Noi apriamo l'ufficio alle nove domani, giusto?",
+            "translationHr": "Dobar izbor! Sutra otvaramo ured u devet, zar ne?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Sì, iniziamo alle nove in punto. Non arriviamo tardi!",
+            "translationHr": "Da, počinjemo u devet točno. Ne kasnimo!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Il supermercato ___ alle otto e mezza.",
+          "answer": "apre",
+          "distractors": [
+            "apra",
+            "aprisce",
+            "aprono"
+          ],
+          "translationHr": "Supermarket se otvara u osam i trideset.",
+          "grammarTag": "present_regular_ire",
+          "explanationHr": "Aprire je pravilan glagol na -ire bez -isc-, pa u 3. licu jednine glasi apre.",
+          "whyExplanationHr": "Zašto 'apre'? Subjekt 'il supermercato' je u jednini i aprire ne prima umetak -isc-."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Noi ___ il tè verde al caffè americano.",
+          "answer": "preferiamo",
+          "distractors": [
+            "preferisciamo",
+            "preferite",
+            "preferiscono"
+          ],
+          "translationHr": "Mi više volimo zeleni čaj nego američku kavu.",
+          "grammarTag": "present_regular_ire",
+          "explanationHr": "U 1. licu množine glagol preferire nema umetak -isc-.",
+          "whyExplanationHr": "Zašto 'preferiamo'? Uz zamjenicu noi oblik uvijek završava na -iamo bez -isc-."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Non ___ mai la TV durante il pranzo.",
+          "answer": "guardiamo",
+          "distractors": [
+            "guardate",
+            "guardano",
+            "guarda"
+          ],
+          "translationHr": "Nikad ne gledamo televiziju tijekom ručka.",
+          "grammarTag": "negation",
+          "explanationHr": "Usklađeno 1. lice množine s negacijom non ... mai.",
+          "whyExplanationHr": "Zašto 'guardiamo'? U kontekstu zajedničkog ručka jedini ponuđeni oblik s kontekstualnim množinskim nastavkom bez zamjenice voi/loro je guardiamo."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "I treni per Firenze ___ ogni ora.",
+          "answer": "partono",
+          "distractors": [
+            "partano",
+            "parte",
+            "partiscono"
+          ],
+          "translationHr": "Vlakovi za Firencu kreću svaki sat.",
+          "grammarTag": "present_regular_ire",
+          "explanationHr": "Subjekt 'i treni' je u 3. licu množine, pa partire glasi partono.",
+          "whyExplanationHr": "Zašto 'partono'? Glagol partire ne koristi -isc-, a za 3. lice množine skupina -ire ima nastavak -ono."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "chiudere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I negozi del quartiere ___ alle otto di sera.",
+          "conjugatedAnswer": "chiudono",
+          "distractors": [
+            "chiudano",
+            "chiude",
+            "chiudete"
+          ],
+          "translationHr": "Trgovine u kvartu zatvaraju se u osam navečer.",
+          "explanationHr": "Glagol na -ere u 3. licu množine dobiva nastavak -ono.",
+          "whyExplanationHr": "Zašto 'chiudono'? Subjekt 'i negozi' je u množini, a druga konjugacija (-ere) za loro ima nastavak -ono."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "preferire",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ camminare invece di prendere il bus.",
+          "conjugatedAnswer": "preferisco",
+          "distractors": [
+            "prefero",
+            "preferisci",
+            "preferisce"
+          ],
+          "translationHr": "Ja radije hodam umjesto da idem autobusom.",
+          "explanationHr": "Preferire je -isc- glagol, pa u 1. licu jednine glasi preferisco.",
+          "whyExplanationHr": "Zašto 'preferisco'? U 1. licu jednine dodaje se umetak -isc- prije nastavka -o."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "ascoltare",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Voi ___ musica italiana mentre studiate?",
+          "conjugatedAnswer": "ascoltate",
+          "distractors": [
+            "ascoltiamo",
+            "ascoltano",
+            "ascolti"
+          ],
+          "translationHr": "Slušate li talijansku glazbu dok učite?",
+          "explanationHr": "Drugo lice množine (voi) glagola na -are završava na -ate.",
+          "whyExplanationHr": "Zašto 'ascoltate'? Zamjenica voi za prvu konjugaciju (-are) uvijek traži nastavak -ate."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "prendere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Non ___ mai l'autobus la mattina?",
+          "conjugatedAnswer": "prendi",
+          "distractors": [
+            "prende",
+            "prendo",
+            "prendete"
+          ],
+          "translationHr": "Nikad ne ideš autobusom ujutro?",
+          "explanationHr": "Drugo lice jednine (tu) glagola prendere glasi prendi.",
+          "whyExplanationHr": "Zašto 'prendi'? Za tu glagol gubi -ere i dobiva nastavak -i."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Knjižara se otvara u devet ujutro.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "La libreria apre alle nove di mattina.",
+          "acceptableVariants": [
+            "La libreria apre alle nove la mattina."
+          ],
+          "keyGrammarPointHr": "Glagol aprire u 3. licu jednine (apre)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Nikad ne gledamo televiziju ujutro.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non guardiamo mai la televisione la mattina.",
+          "acceptableVariants": [
+            "Non guardiamo mai la TV di mattina."
+          ],
+          "keyGrammarPointHr": "Dvostruka negacija non ... mai uz 1. lice množine."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Radije piješ čaj ili kavu?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Preferisci prendere il tè o il caffè?",
+          "acceptableVariants": [
+            "Preferisci il tè o il caffè?"
+          ],
+          "keyGrammarPointHr": "Oblik tu preferisci s umetkom -isc-."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci u koliko sati počinješ i završavaš s poslom ili učenjem.",
+          "targetItalian": "Inizio alle nove e finisco alle cinque.",
+          "acceptableVariants": [
+            "Inizio a lavorare alle nove e finisco alle diciassette."
+          ],
+          "whyExplanationHr": "Pazi na pravilan nastavak u 1. licu jednine: inizio i finisco.",
+          "sampleAnswerHr": "Počinjem u devet i završavam u pet."
+        },
+        {
+          "cueHr": "Reci jednu stvar koju nikad ne radiš navečer.",
+          "targetItalian": "La sera non lavoro mai.",
+          "acceptableVariants": [
+            "Non bevo mai caffè la sera."
+          ],
+          "whyExplanationHr": "Koristi konstrukciju non + glagol + mai.",
+          "sampleAnswerHr": "Navečer nikad ne radim."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.04.L4",
+        "moduleId": "A1.04",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Večernji susret i razgovor o navikama u Montiju",
+        "objectiveHr": "Prirodno razgovarati o svakodnevnim navikama, postavljati pitanja i reagirati uz svakodnevne talijanske poštapalice.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "present_regular_are",
+          "present_regular_ere",
+          "present_regular_ire",
+          "negation"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Prirodne reakcije i ritam razgovora o rutini",
+        "conciseRuleHr": "U živom talijanskom razgovoru o navikama rijetko samo nižemo činjenice; rečenice povezujemo kratkim reakcijama poput davvero? (stvarno?), allora (onda, dakle), per fortuna (na sreću) i non proprio (ne baš). Na pitanje koje uključuje negaciju ne odgovaramo automatski s 'sì' ako se ne slažemo, nego kratko pojasnimo s 'no' i točnom tvrdnjom.",
+        "quickHookHr": "U čemu je fora? Kad želiš zvučati kao lokalac na trgu u Montiju, ubaci 'allora' kad počinješ priču ili 'davvero?' kad te nešto iznenadi — odmah kupuješ vrijeme i zvučiš prirodno!",
+        "patternFormula": "Reakcija (Davvero? / Allora / Per fortuna) + (Non) + glagol u prezentu",
+        "patternTable": [
+          {
+            "cue": "čudenje / zanimanje",
+            "form": "Davvero?",
+            "example": "Davvero? Non dormi mai il pomeriggio?"
+          },
+          {
+            "cue": "povezivanje misli",
+            "form": "Allora...",
+            "example": "Allora, a che ora ceni stasera?"
+          },
+          {
+            "cue": "olakšanje",
+            "form": "Per fortuna!",
+            "example": "Per fortuna il venerdì finisco presto!"
+          },
+          {
+            "cue": "blago neslaganje",
+            "form": "Non proprio.",
+            "example": "Lavori tanto? — Non proprio, oggi è tranquillo."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Pitanja bez upitnih čestica",
+            "croatianLogicHr": "Hrvatski često dodaje česticu 'li' (Radiš li danas?).",
+            "italianLogicHr": "Talijanski ne koristi česticu 'li': potvrdna i upitna rečenica imaju isti red riječi, mijenja se samo intonacija (Lavori oggi?).",
+            "takeawayHr": "Za da/ne pitanje samo podigni glas na kraju rečenice — bez ikakvih dodatnih riječi."
+          },
+          {
+            "aspectHr": "Poštapalica allora",
+            "croatianLogicHr": "U hrvatskom kažemo 'dakle', 'onda' ili 'pa'.",
+            "italianLogicHr": "Talijansko allora otvara pitanje, mijenja temu ili najavljuje prijedlog.",
+            "takeawayHr": "Allora na početku rečenice sjajno zvuči kad prelaziš na dogovor."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne prevodi hrvatsko 'li' u talijanski — 'Lavori li?' ne postoji.",
+          "Izraz 'non proprio' znači 'ne baš' i puno je blaži od odrješitog 'no'.",
+          "Pazi da ne izostaviš 'non' kad kažeš 'Non vedo l'ora!' (Jedva čekam!)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Capisci tu se io parlo veloce?",
+            "right": "Capisci se parlo veloce?",
+            "explanationHr": "U talijanskom se osobne zamjenice (tu, io) u običnim pitanjima izostavljaju jer su jasne iz nastavka glagola."
+          },
+          {
+            "wrong": "No lavoro il sabato.",
+            "right": "Non lavoro il sabato.",
+            "explanationHr": "Ispred glagola uvijek stoji non, a ne no."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Allora, finisci di lavorare alle sei stasera?",
+            "translationHr": "Dakle, završavaš večeras s poslom u šest?",
+            "highlight": "Allora"
+          },
+          {
+            "italian": "Davvero? Non bevi mai il caffè dopo pranzo?",
+            "translationHr": "Stvarno? Nikad ne piješ kavu poslije ručka?",
+            "highlight": "Davvero?"
+          },
+          {
+            "italian": "Per fortuna oggi non abbiamo riunioni!",
+            "translationHr": "Na sreću, danas nemamo sastanke!",
+            "highlight": "Per fortuna"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "allora",
+          "italian": "allora",
+          "meaningHr": "dakle, onda, pa",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Česta poštapalica za početak pitanja ili prijelaz na novu temu.",
+          "exampleItalian": "Allora, cosa fai stasera dopo cena?",
+          "exampleHr": "Dakle, što radiš večeras poslije večere?"
+        },
+        {
+          "lemma": "davvero",
+          "italian": "davvero?",
+          "meaningHr": "stvarno?, zbilja?",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Prirodna reakcija na zanimljivu ili neočekivanu informaciju.",
+          "exampleItalian": "Davvero? Abiti anche tu a Monti?",
+          "exampleHr": "Stvarno? I ti stanuješ u Montiju?"
+        },
+        {
+          "lemma": "per fortuna",
+          "italian": "per fortuna",
+          "meaningHr": "na sreću",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Izražava olakšanje u svakodnevnom razgovoru.",
+          "exampleItalian": "Per fortuna oggi non piove.",
+          "exampleHr": "Na sreću, danas ne pada kiša."
+        },
+        {
+          "lemma": "non proprio",
+          "italian": "non proprio",
+          "meaningHr": "ne baš",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Uljudan ili blag način za djelomično neslaganje.",
+          "exampleItalian": "Non proprio, finisco verso le sette.",
+          "exampleHr": "Ne baš, završavam oko sedam."
+        },
+        {
+          "lemma": "stasera",
+          "italian": "stasera",
+          "meaningHr": "večeras",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Spaja 'questa sera' u jednu riječ bez člana.",
+          "exampleItalian": "Stasera ceniamo in piazza.",
+          "exampleHr": "Večeras večeramo na trgu."
+        },
+        {
+          "lemma": "domani",
+          "italian": "domani",
+          "meaningHr": "sutra",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "U prezentu se često koristi za bliske, sigurne planove.",
+          "exampleItalian": "Domani lavoro da casa tutta la mattina.",
+          "exampleHr": "Sutra cijelo jutro radim od kuće."
+        },
+        {
+          "lemma": "incontrare",
+          "italian": "incontrare",
+          "meaningHr": "sresti, susresti",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol na -are za susret s ljudima.",
+          "exampleItalian": "La sera incontro sempre i miei amici qui.",
+          "exampleHr": "Navečer ovdje uvijek susrećem svoje prijatelje."
+        },
+        {
+          "lemma": "riposare",
+          "italian": "riposare",
+          "meaningHr": "odmarati se",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Čest uz di solito za opis opuštanja nakon posla.",
+          "exampleItalian": "Dopo pranzo riposo venti minuti.",
+          "exampleHr": "Poslije ručka odmaram dvadeset minuta."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Večer na trgu Madonna dei Monti u Rimu. Sofia i Marko slučajno se sreću tijekom večernje šetnje nakon posla.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Sofia",
+            "italian": "Ciao Marko! Che sorpresa! Finisci sempre così tardi?",
+            "translationHr": "Bok Marko! Kakvo iznenađenje! Završavaš li uvijek ovako kasno?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ciao Sofia! Non proprio, oggi ho finito alle sette. E tu?",
+            "translationHr": "Bok Sofia! Ne baš, danas sam završio u sedam. A ti?",
+            "noteHr": "Non proprio ublažava odgovor ('ne baš')."
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Per fortuna oggi non lavoro il pomeriggio, quindi riposo un po'.",
+            "translationHr": "Na sreću, danas ne radim poslijepodne, pa se malo odmaram.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Davvero? Che fortuna! Allora stasera ceni fuori?",
+            "translationHr": "Stvarno? Kakva sreća! Dakle večeras večeraš vani?",
+            "noteHr": "Davvero? i Allora čine prijelaz prirodnim."
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Sì, incontro Elena qui in piazza alle otto e mezza.",
+            "translationHr": "Da, nalazim se s Elenom ovdje na trgu u osam i trideset.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Io invece torno a casa, leggo un libro e dormo presto.",
+            "translationHr": "Ja se pak vraćam kući, čitam knjigu i spavam rano.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Sofia",
+            "italian": "Fai bene! Ci vediamo domani mattina al bar?",
+            "translationHr": "Dobro radiš! Vidimo se sutra ujutro u kafiću?",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___, a che ora apri il negozio domani?",
+          "answer": "Allora",
+          "distractors": [
+            "Davvero",
+            "Mai",
+            "Non"
+          ],
+          "translationHr": "Dakle, u koliko sati sutra otvaraš trgovinu?",
+          "grammarTag": "daily_routine",
+          "explanationHr": "Allora služi za prirodan početak pitanja ili dogovora.",
+          "whyExplanationHr": "Zašto 'Allora'? Kao uvodna poštapalica, allora povezuje prethodni razgovor s novim pitanjem."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___, oggi non piove e possiamo camminare.",
+          "answer": "Per fortuna",
+          "distractors": [
+            "Non proprio",
+            "Di solito",
+            "Davvero"
+          ],
+          "translationHr": "Na sreću, danas ne pada kiša i možemo hodati.",
+          "grammarTag": "daily_routine",
+          "explanationHr": "Per fortuna izražava olakšanje zbog povoljne situacije.",
+          "whyExplanationHr": "Zašto 'Per fortuna'? Lijepo vrijeme koje omogućuje šetnju tipična je situacija za izraz olakšanja."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___? Abiti vicino al Colosseo?",
+          "answer": "Davvero",
+          "distractors": [
+            "Allora",
+            "Sempre",
+            "Stasera"
+          ],
+          "translationHr": "Stvarno? Stanuješ blizu Koloseuma?",
+          "grammarTag": "daily_routine",
+          "explanationHr": "Davvero? izražava ugodno iznenađenje.",
+          "whyExplanationHr": "Zašto 'Davvero'? Samostalno pitanje od jedne riječi za čuđenje u razgovoru je davvero?."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Lavori anche la domenica? — ___, solo ogni tanto.",
+          "answer": "Non proprio",
+          "distractors": [
+            "Per fortuna",
+            "Davvero",
+            "Sempre"
+          ],
+          "translationHr": "Radiš li i nedjeljom? — Ne baš, samo povremeno.",
+          "grammarTag": "negation",
+          "explanationHr": "Non proprio znači 'ne baš' kad je odgovor djelomično negativan.",
+          "whyExplanationHr": "Zašto 'Non proprio'? Dodatak 'samo povremeno' pokazuje da je odgovor blaži od čistog 'ne'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "incontrare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Stasera ___ i miei amici in piazza.",
+          "conjugatedAnswer": "incontro",
+          "distractors": [
+            "incontri",
+            "incontra",
+            "incontriamo"
+          ],
+          "translationHr": "Večeras susrećem svoje prijatelje na trgu.",
+          "explanationHr": "Pravilni glagol na -are u 1. licu jednine završava na -o.",
+          "whyExplanationHr": "Zašto 'incontro'? Za 1. lice jednine odbacujemo -are i dodajemo -o."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "riposare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Il fine settimana ___ sempre a casa.",
+          "conjugatedAnswer": "riposiamo",
+          "distractors": [
+            "riposate",
+            "riposano",
+            "riposa"
+          ],
+          "translationHr": "Vikendom se uvijek odmaramo kod kuće.",
+          "explanationHr": "Prvo lice množine (noi) dobiva nastavak -iamo.",
+          "whyExplanationHr": "Zašto 'riposiamo'? Za noi glagol riposare dobiva standardni nastavak -iamo."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "capire",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Scusa, ___ quello che scrivo?",
+          "conjugatedAnswer": "capisci",
+          "distractors": [
+            "capisco",
+            "capisce",
+            "capite"
+          ],
+          "translationHr": "Oprosti, razumiješ li to što pišem?",
+          "explanationHr": "Drugo lice jednine (tu) glagola capire ima umetak -isc- (capisci).",
+          "whyExplanationHr": "Zašto 'capisci'? Neformalno 'Scusa' pokazuje da se obraćamo s tu, pa koristimo oblik capisci."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "leggere",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Elena non ___ mai di notte.",
+          "conjugatedAnswer": "legge",
+          "distractors": [
+            "legga",
+            "leggi",
+            "leggono"
+          ],
+          "translationHr": "Elena nikad ne čita noću.",
+          "explanationHr": "Treće lice jednine glagola na -ere završava na -e.",
+          "whyExplanationHr": "Zašto 'legge'? Elena je 3. lice jednine, a druga konjugacija (-ere) ima nastavak -e."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Stvarno večeras ne radiš?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Davvero stasera non lavori?",
+          "acceptableVariants": [
+            "Stasera davvero non lavori?"
+          ],
+          "keyGrammarPointHr": "Reakcija davvero i upitna intonacija s non."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Na sreću, sutra počinjemo u deset.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Per fortuna domani iniziamo alle dieci.",
+          "acceptableVariants": [
+            "Per fortuna iniziamo alle dieci domani."
+          ],
+          "keyGrammarPointHr": "Izraz per fortuna i 1. lice množine iniziamo."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ne baš, obično završavam u šest.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non proprio, di solito finisco alle sei.",
+          "acceptableVariants": [
+            "Non proprio, finisco di solito alle sei."
+          ],
+          "keyGrammarPointHr": "Izraz non proprio i -isc- glagol finisco."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reagiraj s čuđenjem na prijateljevu rutinu i pitaj ga kad večera.",
+          "targetItalian": "Davvero? Allora a che ora ceni?",
+          "acceptableVariants": [
+            "Davvero? E a che ora ceni di solito?"
+          ],
+          "whyExplanationHr": "Spoji davvero? i allora za prirodan prijelaz u pitanju.",
+          "sampleAnswerHr": "Stvarno? Onda u koliko sati večeraš?"
+        },
+        {
+          "cueHr": "Reci što večeras radiš i u koliko sati ideš spavati.",
+          "targetItalian": "Stasera leggo un libro e dormo alle undici.",
+          "acceptableVariants": [
+            "Stasera ceno a casa e poi riposo."
+          ],
+          "whyExplanationHr": "Koristi stasera i dva pravilna glagola u 1. licu jednine.",
+          "sampleAnswerHr": "Večeras čitam knjigu i spavam u jedanaest."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratak opis svog tipičnog radnog dana u Rimu u 3–4 rečenice: spomeni kad doručkuješ, gdje radiš ili učiš, nešto što nikad ne radiš i što radiš navečer.",
+        "targetSentencesCount": 3,
+        "targetStructures": [
+          "present_regular_are",
+          "present_regular_ere",
+          "present_regular_ire",
+          "negation"
+        ],
+        "modelResponseItalian": "La mattina faccio colazione alle otto e poi lavoro fino alle cinque. Il pomeriggio cammino per il quartiere e studio italiano. Non guardo mai la televisione, ma la sera leggo sempre un libro.",
+        "modelResponseHr": "Ujutro doručkujem u osam, a zatim radim do pet. Poslijepodne šećem po kvartu i učim talijanski. Nikad ne gledam televiziju, ali navečer uvijek čitam knjigu."
+      }
+    }
+  ]
+}

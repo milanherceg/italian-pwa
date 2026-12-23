@@ -1,0 +1,1615 @@
+{
+  "moduleId": "A1.03",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.03.L1",
+        "moduleId": "A1.03",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Glavni brojevi, kazivanje vremena i prijedlozi a, in, di",
+        "objectiveHr": "Savladati glavne brojeve od 0 do 1000+, pitati i reći koliko je sati te pravilno upotrebljavati osnovne prijedloge a, in i di.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "cardinal_numbers",
+          "telling_time",
+          "prepositions_a_in_di"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Brojevi, točno vrijeme i prijedlozi a, in, di",
+        "conciseRuleHr": "Za pitanje o vremenu koristimo 'Che ore sono?' ili 'Che ora è?'. Odgovor gotovo uvijek ide u množini sa 'Sono le...' (Sono le otto), osim za jedan sat (È l'una), podne (È mezzogiorno) i ponoć (È mezzanotte). Prijedlog a označava točno vrijeme (alle nove) i gradove (a Roma), in označava države i prijevoz (in Italia, in treno), a di označava podrijetlo ili vlasništvo.",
+        "quickHookHr": "U čemu je fora? U talijanskom se samo za 1 sat kaže 'È l'una' (jednina), dok su svi ostali sati u množini: 'Sono le due', 'Sono le dieci' — doslovno 'Su dva', 'Su deset'.",
+        "patternFormula": "Che ore sono? -> Sono le + broj | A che ora? -> Alle + broj",
+        "patternTable": [
+          {
+            "cue": "1:00",
+            "form": "È l'una.",
+            "example": "Il treno parte all'una."
+          },
+          {
+            "cue": "12:00 / 0:00",
+            "form": "È mezzogiorno / È mezzanotte.",
+            "example": "Arriviamo a mezzogiorno."
+          },
+          {
+            "cue": "8:15",
+            "form": "Sono le otto e un quarto.",
+            "example": "La lezione inizia alle otto e un quarto."
+          },
+          {
+            "cue": "9:30",
+            "form": "Sono le nove e mezza (e mezzo).",
+            "example": "Ci vediamo alle nove e mezza."
+          },
+          {
+            "cue": "grad vs država",
+            "form": "a Roma / in Italia",
+            "example": "Vado a Firenze in treno."
+          },
+          {
+            "cue": "brojevi 21, 28...",
+            "form": "ventuno, ventotto",
+            "example": "Il biglietto costa ventotto euro."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Kazivanje punog sata",
+            "croatianLogicHr": "U hrvatskom kažemo 'Jedan sat je' ili 'Osam je sati'.",
+            "italianLogicHr": "Talijanski koristi 'È l'una' za 1 sat i množinu 'Sono le otto' za sve ostale sate.",
+            "takeawayHr": "Zapamti parove: Sono le... za pitanje 'Koliko je sati?', a Alle... za 'U koliko sati?'."
+          },
+          {
+            "aspectHr": "Prijedlozi za grad i državu",
+            "croatianLogicHr": "U hrvatskom kažemo 'u Rimu' i 'u Italiji' s istim prijedlogom u.",
+            "italianLogicHr": "Talijanski odvaja gradove s prijedlogom a (a Roma) od država i regija s prijedlogom in (in Croazia, in Toscana).",
+            "takeawayHr": "Grad = a (a Roma, a Firenze), država = in (in Italia, in Croazia)."
+          }
+        ],
+        "commonTrapsHr": [
+          "Desetice ispred uno i otto gube zadnji samoglasnik: ventuno (ne ventiuno), ventotto (ne ventiotto).",
+          "Ispred mezzogiorno i mezzanotte ne ide član: kažemo 'a mezzogiorno', a ne 'alle mezzogiorno'.",
+          "Za vožnju vlakom ili autom koristi se prijedlog in bez člana: in treno, in autobus."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Il treno parte a nove.",
+            "right": "Il treno parte alle nove.",
+            "explanationHr": "Za točno vrijeme polaska spajamo prijedlog a i član le u oblik alle (osim all'una i a mezzogiorno)."
+          },
+          {
+            "wrong": "Abito in Roma.",
+            "right": "Abito a Roma.",
+            "explanationHr": "Uz imena gradova u talijanskom se uvijek koristi prijedlog a, a ne in."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Scusi, che ore sono? Sono le dieci e un quarto.",
+            "translationHr": "Oprostite, koliko je sati? Deset i petnaest je.",
+            "highlight": "Sono le dieci"
+          },
+          {
+            "italian": "Il treno per Firenze parte alle undici e trenta.",
+            "translationHr": "Vlak za Firencu polazi u jedanaest i trideset.",
+            "highlight": "alle undici"
+          },
+          {
+            "italian": "Vado a Milano in treno, arrivo di pomeriggio.",
+            "translationHr": "Idem u Milano vlakom, stižem poslijepodne.",
+            "highlight": "a Milano in treno"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "l'ora",
+          "italian": "l'ora",
+          "meaningHr": "sat (vrijeme na satu)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Množina je le ore; koristi se u pitanjima Che ora è? / Che ore sono?",
+          "exampleItalian": "A che ora parte il treno?",
+          "exampleHr": "U koliko sati polazi vlak?"
+        },
+        {
+          "lemma": "il minuto",
+          "italian": "il minuto",
+          "meaningHr": "minuta",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U talijanskom je muškog roda; množina i minuti.",
+          "exampleItalian": "Il treno arriva tra dieci minuti.",
+          "exampleHr": "Vlak stiže za deset minuta."
+        },
+        {
+          "lemma": "mezzogiorno",
+          "italian": "mezzogiorno",
+          "meaningHr": "podne",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Uvijek ide bez člana: È mezzogiorno / a mezzogiorno.",
+          "exampleItalian": "Pranziamo insieme a mezzogiorno.",
+          "exampleHr": "Ručamo zajedno u podne."
+        },
+        {
+          "lemma": "mezzanotte",
+          "italian": "mezzanotte",
+          "meaningHr": "ponoć",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Također bez člana: È mezzanotte / a mezzanotte.",
+          "exampleItalian": "L'ultimo treno è a mezzanotte.",
+          "exampleHr": "Posljednji vlak je u ponoć."
+        },
+        {
+          "lemma": "il treno",
+          "italian": "il treno",
+          "meaningHr": "vlak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Putovanje vlakom izražava se izrazom in treno.",
+          "exampleItalian": "Viaggio spesso in treno da Roma a Napoli.",
+          "exampleHr": "Često putujem vlakom iz Rima u Napulj."
+        },
+        {
+          "lemma": "il binario",
+          "italian": "il binario",
+          "meaningHr": "peron, kolosijek",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi i binari.",
+          "exampleItalian": "Il treno parte dal binario cinque.",
+          "exampleHr": "Vlak polazi s petog perona."
+        },
+        {
+          "lemma": "la stazione",
+          "italian": "la stazione",
+          "meaningHr": "kolodvor, stanica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Imenice na -zione su uvijek ženskog roda.",
+          "exampleItalian": "La stazione Termini è molto grande.",
+          "exampleHr": "Kolodvor Termini je jako velik."
+        },
+        {
+          "lemma": "in orario",
+          "italian": "in orario",
+          "meaningHr": "na vrijeme, točno po voznom redu",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Suprotno od in ritardo (u zakašnjenju).",
+          "exampleItalian": "Per fortuna il treno è in orario.",
+          "exampleHr": "Srećom, vlak je na vrijeme."
+        },
+        {
+          "lemma": "in ritardo",
+          "italian": "in ritardo",
+          "meaningHr": "u zakašnjenju, kasni",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Koristi se uz glagol essere: Il treno è in ritardo di dieci minuti.",
+          "exampleItalian": "Il treno di Milano è in ritardo.",
+          "exampleHr": "Vlak iz Milana kasni."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na glavnom rimskom kolodvoru Stazione Termini. Ivan provjerava polazak vlaka za Firencu na šalteru za informacije.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Ivan",
+            "italian": "Buongiorno! Scusi, a che ora parte il prossimo treno per Firenze?",
+            "translationHr": "Dobar dan! Oprostite, u koliko sati polazi sljedeći vlak za Firencu?",
+            "noteHr": "A che ora = u koliko sati."
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Buongiorno! Il prossimo treno parte alle dieci e venti.",
+            "translationHr": "Dobar dan! Sljedeći vlak polazi u deset i dvadeset.",
+            "noteHr": "Alle dieci e venti spaja prijedlog a i član le."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Perfetto. E che ore sono adesso?",
+            "translationHr": "Savršeno. A koliko je sada sati?",
+            "noteHr": "Adesso = sada."
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Sono le nove e quarantacinque. Ha ancora trentacinque minuti.",
+            "translationHr": "Devet i četrdeset pet je. Imate još trideset pet minuta.",
+            "noteHr": "Ha je formalni oblik za Vi (Lei)."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Da quale binario parte? È in orario?",
+            "translationHr": "S kojeg perona polazi? Je li na vrijeme?",
+            "noteHr": "Da quale binario = s kojeg perona."
+          },
+          {
+            "speaker": "Impiegata",
+            "italian": "Parte dal binario dodici ed è perfettamente in orario. Buon viaggio!",
+            "translationHr": "Polazi s dvanaestog perona i potpuno je na vrijeme. Sretan put!",
+            "noteHr": "Dal = da + il (s perona)."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Scusi, a che ora parte il treno? Parte ___ nove e mezza.",
+          "answer": "alle",
+          "distractors": [
+            "alla",
+            "a",
+            "nel"
+          ],
+          "translationHr": "Oprostite, u koliko sati polazi vlak? Polazi u devet i trideset.",
+          "grammarTag": "telling_time",
+          "explanationHr": "Za sve sate osim 1, podneva i ponoći koristi se spojeni prijedlog alle.",
+          "whyExplanationHr": "Sat je u množini ženskog roda (le nove), pa a + le daje alle."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Quest'estate vado ___ Italia con gli amici.",
+          "answer": "in",
+          "distractors": [
+            "a",
+            "di",
+            "da"
+          ],
+          "translationHr": "Ovog ljeta idem u Italiju s prijateljima.",
+          "grammarTag": "prepositions_a_in_di",
+          "explanationHr": "Ispred imena država u talijanskom se koristi prijedlog in.",
+          "whyExplanationHr": "Za gradove koristimo a (a Roma), a za države in (in Italia)."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Che ore sono? ___ l'una e dieci.",
+          "answer": "È",
+          "distractors": [
+            "Sono",
+            "Siamo",
+            "Ha"
+          ],
+          "translationHr": "Koliko je sati? Jedan i deset je.",
+          "grammarTag": "telling_time",
+          "explanationHr": "Jedan sat (l'una) je u jednini, pa glagol essere glasi È.",
+          "whyExplanationHr": "Samo l'una, mezzogiorno i mezzanotte traže jedninu È."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Il biglietto costa ___ euro.",
+          "answer": "ventotto",
+          "distractors": [
+            "ventiotto",
+            "venti otto",
+            "ventuno otto"
+          ],
+          "translationHr": "Karta košta dvadeset osam eura.",
+          "grammarTag": "cardinal_numbers",
+          "explanationHr": "Desetica venti gubi krajnje -i ispred broja otto, pa pišemo ventotto.",
+          "whyExplanationHr": "Pravilo vrijedi za sve složene brojeve od 20 do 99 ispred uno i otto."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "partire",
+          "tense": "presente indicativo",
+          "person": "lui/lei",
+          "contextSentenceWithBlank": "Il treno per Bologna ___ alle sette di mattina.",
+          "conjugatedAnswer": "parte",
+          "distractors": [
+            "parto",
+            "parti",
+            "partono"
+          ],
+          "translationHr": "Vlak za Bolognu polazi u sedam ujutro.",
+          "explanationHr": "Pravilni glagol na -ire (partire) u 3. licu jednine završava na -e: parte.",
+          "whyExplanationHr": "Partire nema umetak -isc-, nego se mijenja pravilno."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "arrivare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ alla stazione Termini a mezzogiorno.",
+          "conjugatedAnswer": "arriviamo",
+          "distractors": [
+            "arrivo",
+            "arrivate",
+            "arrivano"
+          ],
+          "translationHr": "Mi stižemo na kolodvor Termini u podne.",
+          "explanationHr": "Za 1. lice množine (noi) glagol arrivare ima oblik arriviamo.",
+          "whyExplanationHr": "Nastavak -iamo koristi se za sve glagole u 1. licu množine."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Scusi, che ore ___ adesso?",
+          "conjugatedAnswer": "sono",
+          "distractors": [
+            "è",
+            "siamo",
+            "siete"
+          ],
+          "translationHr": "Oprostite, koliko je sada sati?",
+          "explanationHr": "Imenica le ore je u množini, pa u pitanju ide 3. lice množine sono.",
+          "whyExplanationHr": "Che ore sono je najčešći standardni oblik pitanja za vrijeme."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ ventiquattro anni e abito a Roma.",
+          "conjugatedAnswer": "ho",
+          "distractors": [
+            "hai",
+            "ha",
+            "sono"
+          ],
+          "translationHr": "Imam dvadeset četiri godine i živim u Rimu.",
+          "explanationHr": "Prvo lice jednine glagola avere glasi ho.",
+          "whyExplanationHr": "Za dob uvijek koristimo glagol avere, nikad essere."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Oprostite, koliko je sati?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, che ore sono?",
+          "acceptableVariants": [
+            "Scusi, che ora è?",
+            "Mi scusi, che ore sono?"
+          ],
+          "keyGrammarPointHr": "Pitanje za vrijeme che ore sono."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Vlak polazi u deset i petnaest s petog perona.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il treno parte alle dieci e un quarto dal binario cinque.",
+          "acceptableVariants": [
+            "Il treno parte alle dieci e quindici dal binario cinque."
+          ],
+          "keyGrammarPointHr": "Satnica s alle i polazak s perona dal binario."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Idem u Firencu vlakom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vado a Firenze in treno.",
+          "acceptableVariants": [
+            "Io vado a Firenze in treno."
+          ],
+          "keyGrammarPointHr": "Grad s a (a Firenze) i prijevoz s in (in treno)."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj na šalteru u koliko sati polazi sljedeći vlak za Milano.",
+          "targetItalian": "Buongiorno, a che ora parte il prossimo treno per Milano?",
+          "acceptableVariants": [
+            "Scusi, a che ora parte il treno per Milano?"
+          ],
+          "whyExplanationHr": "Spoji ljubazni pozdrav s pitanjem a che ora parte.",
+          "sampleAnswerHr": "Dobar dan, u koliko sati polazi sljedeći vlak za Milano?"
+        },
+        {
+          "cueHr": "Reci da je sada podne i da je vlak na vrijeme.",
+          "targetItalian": "Adesso è mezzogiorno e il treno è in orario.",
+          "acceptableVariants": [
+            "È mezzogiorno e il treno è in orario."
+          ],
+          "whyExplanationHr": "Mezzogiorno ide uz jedninu è bez člana.",
+          "sampleAnswerHr": "Sada je podne i vlak je na vrijeme."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.03.L2",
+        "moduleId": "A1.03",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Dani u tjednu, mjeseci, datumi i dijelovi dana",
+        "objectiveHr": "Naučiti dane u tjednu, mjesece, izražavanje datuma i dijelove dana za dogovaranje putovanja i susreta.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "days_and_months",
+          "dates",
+          "parts_of_day"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kalendar, datumi i dijelovi dana na talijanskom",
+        "conciseRuleHr": "Dani u tjednu (lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica) i mjeseci (gennaio... dicembre) u talijanskom se pišu malim početnim slovom. Za određeni dan kažemo samo ime dana bez prijedloga (Parto venerdì — Polazim u petak), dok član il ispred dana znači 'svakog' (Il venerdì lavoro — Petkom radim). Za datume koristimo određeni član il + glavni broj (il quindici maggio), osim prvog u mjesecu (il primo maggio).",
+        "quickHookHr": "U čemu je fora? Talijani ne koriste prijedlog ispred dana u tjednu kad govore o jednokratnom planu: 'Vado a Roma lunedì' znači 'Idem u Rim u ponedjeljak' — bez ikakvog 'in' ili 'a'!",
+        "patternFormula": "il + broj + mjesec | (il) + dan u tjednu | di mattina / di sera",
+        "patternTable": [
+          {
+            "cue": "jedanput u petak",
+            "form": "venerdì (bez člana)",
+            "example": "Venerdì vado a Firenze."
+          },
+          {
+            "cue": "svakog petka",
+            "form": "il venerdì (s članom)",
+            "example": "Il venerdì prendo sempre il treno."
+          },
+          {
+            "cue": "prvi u mjesecu",
+            "form": "il primo + mjesec",
+            "example": "Oggi è il primo giugno."
+          },
+          {
+            "cue": "ostali datumi",
+            "form": "il + broj + mjesec",
+            "example": "Partiamo il dodici aprile."
+          },
+          {
+            "cue": "u mjesecu",
+            "form": "a / in + mjesec",
+            "example": "A luglio fa molto caldo."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Redni vs glavni brojevi u datumu",
+            "croatianLogicHr": "U hrvatskom za sve datume koristimo redne brojeve (petnaesti svibnja).",
+            "italianLogicHr": "Talijanski koristi redni broj samo za prvi dan u mjesecu (il primo), a za sve ostale dane obične glavne brojeve (il due, il quindici, il trenta).",
+            "takeawayHr": "Zapamti: il primo maggio, ali il due maggio, il dieci agosto."
+          },
+          {
+            "aspectHr": "Pisanje dana i mjeseci",
+            "croatianLogicHr": "Baš kao i u hrvatskom, dani i mjeseci pišu se malim slovom.",
+            "italianLogicHr": "Isto pravilo vrijedi u talijanskom (lunedì, gennaio), za razliku od engleskog jezika.",
+            "takeawayHr": "Uvijek piši lunedì, sabato, aprile malim početnim slovom."
+          }
+        ],
+        "commonTrapsHr": [
+          "Svi dani od ponedjeljka do subote muškog su roda (il lunedì, il sabato), a samo je nedjelja ženskog roda (la domenica).",
+          "Za 'ujutro' i 'navečer' kao opću naviku najčešće se koristi di mattina / di sera ili la mattina / la sera, a ne a mattina.",
+          "Za godišnja doba i mjesece ispred samog mjeseca najčešće stoji prijedlog a ili in (a maggio, in agosto)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "In lunedì parto per Roma.",
+            "right": "Lunedì parto per Roma.",
+            "explanationHr": "Ispred dana u tjednu za pojedinačni događaj ne stavlja se prijedlog."
+          },
+          {
+            "wrong": "Oggi è il quindicesimo ottobre.",
+            "right": "Oggi è il quindici ottobre.",
+            "explanationHr": "Za datume od 2. do 31. u mjesecu uvijek se koriste glavni brojevi, nikad redni."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Oggi è giovedì, quindici ottobre.",
+            "translationHr": "Danas je četvrtak, petnaesti listopada.",
+            "highlight": "quindici ottobre"
+          },
+          {
+            "italian": "Sabato mattina prendo il treno per Venezia.",
+            "translationHr": "U subotu ujutro uzimam vlak za Veneciju.",
+            "highlight": "Sabato mattina"
+          },
+          {
+            "italian": "A settembre torniamo al lavoro.",
+            "translationHr": "U rujnu se vraćamo na posao.",
+            "highlight": "A settembre"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "oggi",
+          "italian": "oggi",
+          "meaningHr": "danas",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Stoji na početku ili na kraju rečenice.",
+          "exampleItalian": "Oggi abbiamo molti appuntamenti.",
+          "exampleHr": "Danas imamo mnogo dogovora."
+        },
+        {
+          "lemma": "domani",
+          "italian": "domani",
+          "meaningHr": "sutra",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Sutra ujutro kaže se domani mattina.",
+          "exampleItalian": "Domani mattina parto alle otto.",
+          "exampleHr": "Sutra ujutro polazim u osam."
+        },
+        {
+          "lemma": "la settimana",
+          "italian": "la settimana",
+          "meaningHr": "tjedan",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "La prossima settimana = sljedeći tjedan.",
+          "exampleItalian": "Questa settimana lavoro da casa.",
+          "exampleHr": "Ovaj tjedan radim od kuće."
+        },
+        {
+          "lemma": "il mese",
+          "italian": "il mese",
+          "meaningHr": "mjesec (u godini)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi i mesi.",
+          "exampleItalian": "Agosto è il mese delle vacanze.",
+          "exampleHr": "Kolovoz je mjesec godišnjih odmora."
+        },
+        {
+          "lemma": "l'anno",
+          "italian": "l'anno",
+          "meaningHr": "godina",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi gli anni.",
+          "exampleItalian": "Ogni anno visitiamo Roma.",
+          "exampleHr": "Svake godine posjećujemo Rim."
+        },
+        {
+          "lemma": "il giorno",
+          "italian": "il giorno",
+          "meaningHr": "dan",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Tutti i giorni = svaki dan.",
+          "exampleItalian": "Che giorno è oggi?",
+          "exampleHr": "Koji je danas dan?"
+        },
+        {
+          "lemma": "il fine settimana",
+          "italian": "il fine settimana",
+          "meaningHr": "vikend",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U govoru se često koristi i riječ il weekend.",
+          "exampleItalian": "Nel fine settimana andiamo al mare.",
+          "exampleHr": "Za vikend idemo na more."
+        },
+        {
+          "lemma": "la mattina",
+          "italian": "la mattina",
+          "meaningHr": "jutro",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Ujutro = la mattina ili di mattina.",
+          "exampleItalian": "La mattina bevo sempre un caffè.",
+          "exampleHr": "Ujutro uvijek pijem kavu."
+        },
+        {
+          "lemma": "la sera",
+          "italian": "la sera",
+          "meaningHr": "večer",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Navečer = la sera ili di sera.",
+          "exampleItalian": "La sera ceniamo alle venti.",
+          "exampleHr": "Navečer večeramo u dvadeset sati."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Luka na kolodvoru Termini planiraju vikend-izlet vlakom i provjeravaju kalendar.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Luka",
+            "italian": "Ana, che giorno è oggi? È già giovedì?",
+            "translationHr": "Ana, koji je danas dan? Je li već četvrtak?",
+            "noteHr": "Che giorno è oggi? = Koji je danas dan?"
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, oggi è giovedì dieci aprile. Domani è venerdì!",
+            "translationHr": "Da, danas je četvrtak, deseti travnja. Sutra je petak!",
+            "noteHr": "Datum se kaže glavnim brojem: dieci aprile."
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Ottimo! Questo fine settimana andiamo a Napoli?",
+            "translationHr": "Odlično! Idemo li ovog vikenda u Napulj?",
+            "noteHr": "Questo fine settimana = ovog vikenda."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Volentieri! Sabato mattina partiamo presto e torniamo domenica sera.",
+            "translationHr": "Rado! U subotu ujutro polazimo rano i vraćamo se u nedjelju navečer.",
+            "noteHr": "Ispred sabato i domenica ne ide prijedlog."
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Perfetto. E il prossimo mese, a maggio, andiamo anche a Bologna.",
+            "translationHr": "Savršeno. A sljedećeg mjeseca, u svibnju, idemo i u Bolognu.",
+            "noteHr": "Ispred mjeseca stoji prijedlog a (a maggio)."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì! Il primo maggio è festa e abbiamo tre giorni liberi.",
+            "translationHr": "Da! Prvi svibnja je praznik i imamo tri slobodna dana.",
+            "noteHr": "Samo za 1. u mjesecu koristi se redni broj il primo."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ parto per Firenze con il treno delle otto.",
+          "answer": "Venerdì",
+          "distractors": [
+            "In venerdì",
+            "A venerdì",
+            "Di venerdì"
+          ],
+          "translationHr": "U petak polazim za Firencu vlakom u osam.",
+          "grammarTag": "days_and_months",
+          "explanationHr": "Za određeni dan u tjednu u talijanskom ne koristimo prijedlog ispred imena dana.",
+          "whyExplanationHr": "Samo ime dana (Venerdì) već znači 'u petak'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La festa del lavoro è il ___ maggio.",
+          "answer": "primo",
+          "distractors": [
+            "uno",
+            "un",
+            "prima"
+          ],
+          "translationHr": "Praznik rada je prvi svibnja.",
+          "grammarTag": "dates",
+          "explanationHr": "Prvi dan u mjesecu uvijek se izražava rednim brojem muškog roda: il primo.",
+          "whyExplanationHr": "To je jedini datum u mjesecu koji koristi redni broj umjesto glavnog."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ agosto fa molto caldo a Roma.",
+          "answer": "In",
+          "distractors": [
+            "Al",
+            "Sui",
+            "Con"
+          ],
+          "translationHr": "U kolovozu je u Rimu jako vruće.",
+          "grammarTag": "days_and_months",
+          "explanationHr": "Ispred imena mjeseca najčešće se koriste prijedlozi in ili a.",
+          "whyExplanationHr": "In agosto i a agosto su oba ispravna, a nikako al ili con."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___ domenica riposiamo sempre a casa.",
+          "answer": "La",
+          "distractors": [
+            "Il",
+            "Lo",
+            "Le"
+          ],
+          "translationHr": "Nedjeljom se uvijek odmaramo kod kuće.",
+          "grammarTag": "days_and_months",
+          "explanationHr": "Domenica je jedini dan u tjednu ženskog roda, a član la znači 'svake nedjelje'.",
+          "whyExplanationHr": "Svi ostali dani imaju član il, dok domenica ima la."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "tornare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Domenica sera noi ___ a Roma in treno.",
+          "conjugatedAnswer": "torniamo",
+          "distractors": [
+            "torno",
+            "tornate",
+            "tornano"
+          ],
+          "translationHr": "U nedjelju navečer vraćamo se u Rim vlakom.",
+          "explanationHr": "Pravilni glagol tornare u 1. licu množine glasi torniamo.",
+          "whyExplanationHr": "Subjekt noi uvijek traži nastavak -iamo."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "lavorare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Dal lunedì al venerdì io ___ in ufficio.",
+          "conjugatedAnswer": "lavoro",
+          "distractors": [
+            "lavori",
+            "lavora",
+            "lavoriamo"
+          ],
+          "translationHr": "Od ponedjeljka do petka radim u uredu.",
+          "explanationHr": "Prvo lice jednine glagola lavorare glasi lavoro.",
+          "whyExplanationHr": "Nastavak za 1. lice jednine u prezentu je uvijek -o."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "partire",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Ragazzi, ___ domani mattina o sabato?",
+          "conjugatedAnswer": "partite",
+          "distractors": [
+            "partiamo",
+            "partono",
+            "parte"
+          ],
+          "translationHr": "Dečki, polazite li sutra ujutro ili u subotu?",
+          "explanationHr": "Drugo lice množine glagola na -ire završava na -ite: partite.",
+          "whyExplanationHr": "Obraćanje skupini (ragazzi = voi) traži nastavak -ite."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "lui/lei",
+          "contextSentenceWithBlank": "Domani ___ mercoledì venti novembre.",
+          "conjugatedAnswer": "è",
+          "distractors": [
+            "sono",
+            "sei",
+            "siamo"
+          ],
+          "translationHr": "Sutra je srijeda, dvadeseti studenoga.",
+          "explanationHr": "Za navođenje dana i datuma koristi se 3. lice jednine glagola essere: è.",
+          "whyExplanationHr": "Dan i datum u rečenici stoje u jednini."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Danas je petak, petnaesti lipnja.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Oggi è venerdì, quindici giugno.",
+          "acceptableVariants": [
+            "Oggi è venerdì quindici giugno.",
+            "Oggi è venerdì, il quindici giugno."
+          ],
+          "keyGrammarPointHr": "Dan i datum bez rednog broja nakon 1. u mjesecu."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "U subotu ujutro polazimo rano.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Sabato mattina partiamo presto.",
+          "acceptableVariants": [
+            "Sabato mattina noi partiamo presto."
+          ],
+          "keyGrammarPointHr": "Dan u tjednu bez prijedloga ispred."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Nedjeljom uvijek pijem kavu s obitelji.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La domenica bevo sempre il caffè con la famiglia.",
+          "acceptableVariants": [
+            "La domenica prendo sempre il caffè con la famiglia."
+          ],
+          "keyGrammarPointHr": "Član la ispred domenica označava radnju svake nedjelje."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju koji je danas dan i kad krećeš na put.",
+          "targetItalian": "Oggi è giovedì e domani mattina parto per Firenze.",
+          "acceptableVariants": [
+            "Oggi è giovedì, domani parto per Firenze."
+          ],
+          "whyExplanationHr": "Upotrijebi oggi è + dan i domani mattina bez prijedloga.",
+          "sampleAnswerHr": "Danas je četvrtak i sutra ujutro krećem za Firencu."
+        },
+        {
+          "cueHr": "Reci da prvog svibnja ne radiš i da ideš na more.",
+          "targetItalian": "Il primo maggio non lavoro e vado al mare.",
+          "acceptableVariants": [
+            "Il primo maggio non lavoro, vado al mare."
+          ],
+          "whyExplanationHr": "Zapamti redni broj il primo za prvi dan u mjesecu.",
+          "sampleAnswerHr": "Prvog svibnja ne radim i idem na more."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.03.L3",
+        "moduleId": "A1.03",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Satnica vlakova, brojevi i prijedlozi u praksi",
+        "objectiveHr": "Integrirati glavne brojeve, cijene, vremena polaska i dolaska te prijedloge a, in, di pri kupnji karte za vlak.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "cardinal_numbers",
+          "telling_time",
+          "train_travel",
+          "prepositions_a_in_di"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Kupnja karte, 24-satno vrijeme i cijene na kolodvoru",
+        "conciseRuleHr": "Na kolodvorima, u voznim redovima i na službenim zaslonima u Italiji koristi se 24-satni sustav (le quattordici e trenta = 14:30), dok u svakodnevnom govoru prevladava 12-satni sustav uz dodatak di mattina, di pomeriggio ili di sera. Pri kupnji karte biraš solo andata (jedan smjer) ili andata e ritorno (povratna karta), a cijene vježbaš s brojevima od 10 do 1000+.",
+        "quickHookHr": "U čemu je fora? Na talijanskom se broj 100 kaže cento (nikad un cento!), a broj 1000 kaže mille (množina duemila), bez dodatnog člana ispred.",
+        "patternFormula": "Un biglietto di andata e ritorno per + grad | Quanto costa? -> Costa + broj + euro.",
+        "patternTable": [
+          {
+            "cue": "jedan smjer",
+            "form": "solo andata",
+            "example": "Vorrei un biglietto di solo andata per Pisa."
+          },
+          {
+            "cue": "povratna karta",
+            "form": "andata e ritorno",
+            "example": "Un biglietto di andata e ritorno per Napoli."
+          },
+          {
+            "cue": "14:30 (službeno)",
+            "form": "le quattordici e trenta",
+            "example": "Il treno parte alle quattordici e trenta."
+          },
+          {
+            "cue": "14:30 (govorno)",
+            "form": "le due e mezza di pomeriggio",
+            "example": "Ci vediamo alle due e mezza di pomeriggio."
+          },
+          {
+            "cue": "cijena (100+)",
+            "form": "centoventi / duecento",
+            "example": "Due biglietti costano centoventi euro."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Stotice i tisućice",
+            "croatianLogicHr": "U hrvatskom kažemo 'sto', 'dvjesto', 'tisuću'.",
+            "italianLogicHr": "Talijanski koristi cento (100), duecento (200), mille (1000) i duemila (2000), a sve se piše kao jedna riječ (centocinquanta).",
+            "takeawayHr": "Složeni brojevi u talijanskom se pišu zajedno kao jedna riječ."
+          },
+          {
+            "aspectHr": "Dijelovi dana uz sate",
+            "croatianLogicHr": "U hrvatskom kažemo 'u dva popodne' ili 'u osam navečer'.",
+            "italianLogicHr": "Talijanski koristi prijedlog di: alle due di pomeriggio, alle otto di sera.",
+            "takeawayHr": "Za dio dana uz sat koristi prijedlog di (di mattina, di pomeriggio, di sera)."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne govori 'un cento' ili 'un mille' — dovoljno je samo cento i mille.",
+          "Imenica euro u talijanskom je nepromjenjiva: un euro, cinquanta euro (nikad euri!).",
+          "Kod presjedanja koristi se glagol cambiare (cambiare treno a Bologna)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Due biglietti costano sessanta euri.",
+            "right": "Due biglietti costano sessanta euro.",
+            "explanationHr": "Riječ euro u talijanskom nikad ne dobiva nastavak za množinu; uvijek ostaje euro."
+          },
+          {
+            "wrong": "Il biglietto costa un cento euro.",
+            "right": "Il biglietto costa cento euro.",
+            "explanationHr": "Ispred brojeva cento (100) i mille (1000) ne stavlja se riječ un."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Vorrei due biglietti di andata e ritorno per Firenze.",
+            "translationHr": "Želio bih dvije povratne karte za Firencu.",
+            "highlight": "andata e ritorno"
+          },
+          {
+            "italian": "Il treno veloce costa ottantacinque euro.",
+            "translationHr": "Brzi vlak košta osamdeset pet eura.",
+            "highlight": "ottantacinque euro"
+          },
+          {
+            "italian": "L'arrivo a Venezia è alle sedici e quarantacinque.",
+            "translationHr": "Dolazak u Veneciju je u šesnaest i četrdeset pet.",
+            "highlight": "alle sedici"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il biglietto",
+          "italian": "il biglietto",
+          "meaningHr": "karta (putna, ulaznica)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi i biglietti.",
+          "exampleItalian": "Ho già comprato il biglietto online.",
+          "exampleHr": "Već sam kupio kartu na internetu."
+        },
+        {
+          "lemma": "l'andata",
+          "italian": "l'andata",
+          "meaningHr": "odlazak, polazni smjer",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Solo andata znači karta u jednom smjeru.",
+          "exampleItalian": "Prendo un biglietto di solo andata.",
+          "exampleHr": "Uzimam kartu u jednom smjeru."
+        },
+        {
+          "lemma": "il ritorno",
+          "italian": "il ritorno",
+          "meaningHr": "povratak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Andata e ritorno znači povratna karta.",
+          "exampleItalian": "Il ritorno è previsto per domenica.",
+          "exampleHr": "Povratak je predviđen za nedjelju."
+        },
+        {
+          "lemma": "la partenza",
+          "italian": "la partenza",
+          "meaningHr": "polazak",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Na kolodvorima na ploči piše Partenze (Polasci).",
+          "exampleItalian": "La partenza è alle quindici in punto.",
+          "exampleHr": "Polazak je točno u petnaest sati."
+        },
+        {
+          "lemma": "l'arrivo",
+          "italian": "l'arrivo",
+          "meaningHr": "dolazak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Na kolodvorima na ploči piše Arrivi (Dolasci).",
+          "exampleItalian": "L'arrivo a Milano è alle diciotto.",
+          "exampleHr": "Dolazak u Milano je u osamnaest sati."
+        },
+        {
+          "lemma": "la coincidenza",
+          "italian": "la coincidenza",
+          "meaningHr": "presjedanje, veza (vlaka)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Perdere la coincidenza znači propustiti vezu.",
+          "exampleItalian": "Abbiamo una coincidenza a Bologna.",
+          "exampleHr": "Imamo presjedanje u Bologni."
+        },
+        {
+          "lemma": "l'orario",
+          "italian": "l'orario",
+          "meaningHr": "vozni red, radno vrijeme",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "L'orario dei treni = vozni red vlakova.",
+          "exampleItalian": "Controllo l'orario sul telefono.",
+          "exampleHr": "Provjeravam vozni red na mobitelu."
+        },
+        {
+          "lemma": "il posto",
+          "italian": "il posto",
+          "meaningHr": "mjesto (sjedalo)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Posto finestrino = mjesto uz prozor.",
+          "exampleItalian": "Preferisco un posto vicino al finestrino.",
+          "exampleHr": "Radije bih mjesto pokraj prozora."
+        },
+        {
+          "lemma": "il numero",
+          "italian": "il numero",
+          "meaningHr": "broj",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina i numeri.",
+          "exampleItalian": "Qual è il numero del nostro treno?",
+          "exampleHr": "Koji je broj našeg vlaka?"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na blagajni kolodvora Termini Marko kupuje povratne karte za sebe i Elenu za putovanje u Firencu.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Marko",
+            "italian": "Buongiorno! Vorrei due biglietti di andata e ritorno per Firenze, per favore.",
+            "translationHr": "Dobar dan! Želio bih dvije povratne karte za Firencu, molim.",
+            "noteHr": "Andata e ritorno = povratna karta."
+          },
+          {
+            "speaker": "Bigliettaio",
+            "italian": "Certo. Per oggi o per domani? Preferite il treno delle tredici o delle quindici?",
+            "translationHr": "Naravno. Za danas ili za sutra? Želite li vlak u trinaest ili u petnaest sati?",
+            "noteHr": "Na šalterima se često koristi 24-satno računanje vremena."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Per oggi, quello delle tredici e dieci. È diretto o dobbiamo cambiare?",
+            "translationHr": "Za danas, onaj u trinaest i deset. Je li izravan ili moramo presjedati?",
+            "noteHr": "Quello delle... = onaj od (taj vlak)."
+          },
+          {
+            "speaker": "Bigliettaio",
+            "italian": "È diretto, senza coincidenza. L'arrivo a Firenze è alle quattordici e quarantacinque.",
+            "translationHr": "Izravan je, bez presjedanja. Dolazak u Firencu je u četrnaest i četrdeset pet.",
+            "noteHr": "Senza coincidenza = bez presjedanja."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Perfetto! Quanto costano i due biglietti insieme?",
+            "translationHr": "Savršeno! Koliko koštaju dvije karte zajedno?",
+            "noteHr": "Quanto costano = koliko koštaju (množina)."
+          },
+          {
+            "speaker": "Bigliettaio",
+            "italian": "In totale sono centoquaranta euro. Ecco i biglietti, posti ventuno e ventidue.",
+            "translationHr": "Ukupno su sto četrdeset eura. Evo karata, sjedala dvadeset jedan i dvadeset dva.",
+            "noteHr": "Euro se ne mijenja u množini; brojevi su centoquaranta i ventuno."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Due biglietti per Milano costano novanta ___.",
+          "answer": "euro",
+          "distractors": [
+            "euri",
+            "eure",
+            "eura"
+          ],
+          "translationHr": "Dvije karte za Milano koštaju devedeset eura.",
+          "grammarTag": "cardinal_numbers",
+          "explanationHr": "Naziv valute euro u talijanskom je nepromjenjiv i u množini glasi euro.",
+          "whyExplanationHr": "Za razliku od hrvatskog (eura/euri), talijanski uvijek ostavlja oblik euro."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Vorrei un biglietto di ___ e ritorno per Napoli.",
+          "answer": "andata",
+          "distractors": [
+            "partenza",
+            "ritornare",
+            "arrivo"
+          ],
+          "translationHr": "Želio bih povratnu kartu za Napulj.",
+          "grammarTag": "train_travel",
+          "explanationHr": "Ustaljeni izraz za povratnu kartu glasi andata e ritorno.",
+          "whyExplanationHr": "Doslovno 'odlazak i povratak', uvijek tim redoslijedom."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Il treno parte alle sette ___ mattina.",
+          "answer": "di",
+          "distractors": [
+            "in",
+            "a",
+            "per"
+          ],
+          "translationHr": "Vlak polazi u sedam ujutro.",
+          "grammarTag": "prepositions_a_in_di",
+          "explanationHr": "Uz satnicu se dio dana najčešće dodaje prijedlogom di: di mattina, di sera.",
+          "whyExplanationHr": "Prijedlog di povezuje sat i dio dana u prirodnu cjelinu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Questo treno costa ___ cinquanta euro.",
+          "answer": "cento",
+          "distractors": [
+            "un cento",
+            "centi",
+            "centa"
+          ],
+          "translationHr": "Ovaj vlak košta sto pedeset eura.",
+          "grammarTag": "cardinal_numbers",
+          "explanationHr": "Broj 100 u talijanskom glasi cento i ne prima un ispred sebe.",
+          "whyExplanationHr": "Cento je nepromjenjivo u stoticama od 100 do 199."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "costare",
+          "tense": "presente indicativo",
+          "person": "lui/lei",
+          "contextSentenceWithBlank": "Scusi, quanto ___ un biglietto di solo andata?",
+          "conjugatedAnswer": "costa",
+          "distractors": [
+            "costo",
+            "costi",
+            "costano"
+          ],
+          "translationHr": "Oprostite, koliko košta karta u jednom smjeru?",
+          "explanationHr": "Subjekt un biglietto je u jednini, pa glagol costare glasi costa.",
+          "whyExplanationHr": "Za jednu stvar pitamo 'Quanto costa?', a za više stvari 'Quanto costano?'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "cambiare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi non abbiamo un treno diretto, ___ a Bologna.",
+          "conjugatedAnswer": "cambiamo",
+          "distractors": [
+            "cambio",
+            "cambiate",
+            "cambiano"
+          ],
+          "translationHr": "Nemamo izravni vlak, presjedamo u Bologni.",
+          "explanationHr": "Prvo lice množine glagola cambiare glasi cambiamo.",
+          "whyExplanationHr": "U 1. licu množine ispred -iamo ne udvaja se slovo i."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "prendere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Tu ___ il treno delle quattordici o delle sedici?",
+          "conjugatedAnswer": "prendi",
+          "distractors": [
+            "prendo",
+            "prende",
+            "prendete"
+          ],
+          "translationHr": "Uzimaš li vlak u četrnaest ili u šesnaest sati?",
+          "explanationHr": "Drugo lice jednine (tu) ima nastavak -i: prendi.",
+          "whyExplanationHr": "Svi pravilni glagoli u 2. licu jednine završavaju na -i."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "partire",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I treni veloci per Milano ___ ogni ora.",
+          "conjugatedAnswer": "partono",
+          "distractors": [
+            "parte",
+            "partiamo",
+            "partite"
+          ],
+          "translationHr": "Brzi vlakovi za Milano polaze svaki sat.",
+          "explanationHr": "Subjekt i treni veloci je u 3. licu množine, pa ide partono.",
+          "whyExplanationHr": "Glagoli na -ire u 3. licu množine dobivaju nastavak -ono."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Želio bih povratnu kartu za Firencu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vorrei un biglietto di andata e ritorno per Firenze.",
+          "acceptableVariants": [
+            "Vorrei un biglietto andata e ritorno per Firenze."
+          ],
+          "keyGrammarPointHr": "Izraz un biglietto di andata e ritorno."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Koliko koštaju dvije karte?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Quanto costano due biglietti?",
+          "acceptableVariants": [
+            "Quanto costano i due biglietti?"
+          ],
+          "keyGrammarPointHr": "Množina glagola costare: quanto costano."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Polazak je u petnaest i trideset.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "La partenza è alle quindici e trenta.",
+          "acceptableVariants": [
+            "La partenza è alle tre e mezza di pomeriggio."
+          ],
+          "keyGrammarPointHr": "Službeno 24-satno vrijeme uz alle."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Kupi na blagajni dvije karte u jednom smjeru za Veneciju i pitaj za cijenu.",
+          "targetItalian": "Vorrei due biglietti di solo andata per Venezia, quanto costano?",
+          "acceptableVariants": [
+            "Buongiorno, vorrei due biglietti di solo andata per Venezia. Quanto costano?"
+          ],
+          "whyExplanationHr": "Koristi solo andata i množinu quanto costano.",
+          "sampleAnswerHr": "Želio bih dvije karte u jednom smjeru za Veneciju, koliko koštaju?"
+        },
+        {
+          "cueHr": "Reci da imate presjedanje u Bologni u šesnaest sati.",
+          "targetItalian": "Abbiamo una coincidenza a Bologna alle sedici.",
+          "acceptableVariants": [
+            "Dobbiamo cambiare a Bologna alle sedici."
+          ],
+          "whyExplanationHr": "Grad ide s prijedlogom a (a Bologna), a sat s alle (alle sedici).",
+          "sampleAnswerHr": "Imamo presjedanje u Bologni u šesnaest sati."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.03.L4",
+        "moduleId": "A1.03",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Dogovori, kašnjenja i snalaženje na kolodvoru",
+        "objectiveHr": "Prirodno dogovoriti vrijeme i mjesto susreta, reagirati na kašnjenje vlaka te koristiti uobičajene poštapalice za zaključivanje dogovora.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "making_plans",
+          "delays_and_schedules",
+          "pragmatics"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Prvi dogovori, kašnjenja i prirodne reakcije",
+        "conciseRuleHr": "Kad se dogovaramo na talijanskom, najčešća su pitanja 'A che ora ci vediamo?' (U koliko sati se vidimo?) i 'Va bene per te?' (Odgovara li ti?). Ako vlak kasni, kažemo 'Il treno ha quindici minuti di ritardo' ili 'è in ritardo di un quarto d'ora'. Za završetak dogovora koristimo kratke izraze poput 'Perfetto!', 'D'accordo!', 'A dopo!' (Vidimo se kasnije!) ili 'Ci sentiamo!' (Čujemo se!).",
+        "quickHookHr": "U čemu je fora? Talijani za 'Vidimo se u tri' gotovo uvijek kažu 'Ci vediamo alle tre' (doslovno 'Vidimo se'), a za 'Čujemo se kasnije' kažu 'Ci sentiamo dopo!'.",
+        "patternFormula": "Ci vediamo + a / alle + vrijeme | Purtroppo + il treno è in ritardo di...",
+        "patternTable": [
+          {
+            "cue": "dogovoriti susret",
+            "form": "Ci vediamo alle...",
+            "example": "Ci vediamo alle dieci davanti al bar."
+          },
+          {
+            "cue": "provjera dogovora",
+            "form": "Va bene per te? / D'accordo?",
+            "example": "Alle undici va bene per te?"
+          },
+          {
+            "cue": "kašnjenje",
+            "form": "in ritardo di + vrijeme",
+            "example": "Il treno è in ritardo di venti minuti."
+          },
+          {
+            "cue": "radno vrijeme",
+            "form": "aperto / chiuso",
+            "example": "La biglietteria è aperta fino alle ventidue."
+          },
+          {
+            "cue": "pozdrav do susreta",
+            "form": "A dopo! / A presto!",
+            "example": "Perfetto, allora a dopo!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izražavanje kašnjenja",
+            "croatianLogicHr": "U hrvatskom kažemo 'Vlak kasni 15 minuta'.",
+            "italianLogicHr": "Talijanski koristi imenicu ritardo s prijedlogom di: è in ritardo di quindici minuti (ili ha quindici minuti di ritardo).",
+            "takeawayHr": "Ispred broja minuta kašnjenja uvijek stavi prijedlog di."
+          },
+          {
+            "aspectHr": "Radno vrijeme",
+            "croatianLogicHr": "Kažemo 'otvoreno od 8 do 20'.",
+            "italianLogicHr": "Talijanski koristi parove da... a... ili dalle... alle... (aperto dalle otto alle venti).",
+            "takeawayHr": "Za raspon sati uvijek koristi dalle + početni sat + alle + završni sat."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne govori 'in ritardo 10 minuti' bez prijedloga — obavezno dodaj di (in ritardo di dieci minuti).",
+          "Pridjevi aperto (otvoren) i chiuso (zatvoren) slažu se s imenicom: il bar è aperto, la stazione è aperta.",
+          "Izraz 'ci vediamo' znači 'vidimo se', dok 'ci sentiamo' znači 'čujemo se'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Il treno è in ritardo dieci minuti.",
+            "right": "Il treno è in ritardo di dieci minuti.",
+            "explanationHr": "Trajanje kašnjenja u talijanskom se uvijek uvodi prijedlogom di."
+          },
+          {
+            "wrong": "Il bar è aperto da otto a venti.",
+            "right": "Il bar è aperto dalle otto alle venti.",
+            "explanationHr": "Za raspon sati spajamo prijedloge s članom: dalle (da + le) i alle (a + le)."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Purtroppo il treno è in ritardo di venti minuti.",
+            "translationHr": "Nažalost, vlak kasni dvadeset minuta.",
+            "highlight": "in ritardo di"
+          },
+          {
+            "italian": "Ci vediamo davanti all'ingresso alle undici e un quarto?",
+            "translationHr": "Vidimo li se ispred ulaza u jedanaest i petnaest?",
+            "highlight": "Ci vediamo"
+          },
+          {
+            "italian": "Il negozio è aperto dalle nove alle diciannove.",
+            "translationHr": "Trgovina je otvorena od devet do devetnaest sati.",
+            "highlight": "dalle nove alle"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "l'appuntamento",
+          "italian": "l'appuntamento",
+          "meaningHr": "dogovor, sastanak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Avere un appuntamento = imati dogovor/sastanak.",
+          "exampleItalian": "Ho un appuntamento alle dieci in centro.",
+          "exampleHr": "Imam dogovor u deset u centru."
+        },
+        {
+          "lemma": "presto",
+          "italian": "presto",
+          "meaningHr": "rano, uskoro",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "A presto! znači 'Vidimo se uskoro!'.",
+          "exampleItalian": "Domani mi sveglio molto presto.",
+          "exampleHr": "Sutra se budim jako rano."
+        },
+        {
+          "lemma": "tardi",
+          "italian": "tardi",
+          "meaningHr": "kasno",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "È tardi! = Kasno je!; ne brkati s in ritardo (kasniti na dogovor/vlak).",
+          "exampleItalian": "Scusa, è tardi e devo andare.",
+          "exampleHr": "Oprosti, kasno je i moram ići."
+        },
+        {
+          "lemma": "purtroppo",
+          "italian": "purtroppo",
+          "meaningHr": "nažalost",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Vrlo čest uvod kad javljamo lošu vijest ili kašnjenje.",
+          "exampleItalian": "Purtroppo oggi la biglietteria è chiusa.",
+          "exampleHr": "Nažalost, danas je blagajna zatvorena."
+        },
+        {
+          "lemma": "circa",
+          "italian": "circa",
+          "meaningHr": "otprilike, oko",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Može stajati ispred ili iza broja (alle dieci circa).",
+          "exampleItalian": "Arrivo alla stazione alle nove circa.",
+          "exampleHr": "Stižem na kolodvor oko devet sati."
+        },
+        {
+          "lemma": "aperto",
+          "italian": "aperto",
+          "meaningHr": "otvoren",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Slaže se u rodu i broju (aperta, aperti, aperte).",
+          "exampleItalian": "La farmacia della stazione è sempre aperta.",
+          "exampleHr": "Ljekarna na kolodvoru uvijek je otvorena."
+        },
+        {
+          "lemma": "chiuso",
+          "italian": "chiuso",
+          "meaningHr": "zatvoren",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Slaže se u rodu i broju (chiusa, chiusi, chiuse).",
+          "exampleItalian": "Il museo è chiuso il lunedì.",
+          "exampleHr": "Muzej je zatvoren ponedjeljkom."
+        },
+        {
+          "lemma": "aspettare",
+          "italian": "aspettare",
+          "meaningHr": "čekati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pravilni glagol na -are; izravno uzima objekt bez prijedloga (aspetto il treno).",
+          "exampleItalian": "Ti aspetto davanti al bar della stazione.",
+          "exampleHr": "Čekam te ispred kafića na kolodvoru."
+        },
+        {
+          "lemma": "d'accordo",
+          "italian": "d'accordo",
+          "meaningHr": "dogovoreno, u redu",
+          "partOfSpeechHr": "uzvik / prilog",
+          "usageNoteHr": "Brz i prirodan način potvrde plana.",
+          "exampleItalian": "D'accordo, ci vediamo alle undici!",
+          "exampleHr": "Dogovoreno, vidimo se u jedanaest!"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Luka zove Elenu s kolodvora Termini jer mu vlak kasni, pa pomiču vrijeme prvog dogovora.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Luka",
+            "italian": "Ciao Elena! Scusa, sei già alla stazione Termini?",
+            "translationHr": "Bok Elena! Oprosti, jesi li već na kolodvoru Termini?",
+            "noteHr": "Sei già... = jesi li već..."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Ciao Luka! Sì, sono qui al bar. Tu a che ora arrivi?",
+            "translationHr": "Bok Luka! Da, ovdje sam u kafiću. U koliko sati ti stižeš?",
+            "noteHr": "Tu a che ora arrivi? = U koliko sati ti stižeš?"
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Purtroppo il mio treno è in ritardo di quindici minuti.",
+            "translationHr": "Nažalost, moj vlak kasni petnaest minuta.",
+            "noteHr": "In ritardo di + trajanje kašnjenja."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Nessun problema! Quindi arrivi alle dieci e mezza circa?",
+            "translationHr": "Nema problema! Dakle stižeš oko deset i trideset?",
+            "noteHr": "Circa nakon sata znači 'otprilike'."
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Sì, esatto. Mi aspetti al bar o ci vediamo al binario cinque?",
+            "translationHr": "Da, točno. Čekaš li me u kafiću ili se vidimo na petom peronu?",
+            "noteHr": "Mi aspetti = čekaš li me."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Ti aspetto qui, il bar è aperto dalle sette alle ventuno.",
+            "translationHr": "Čekam te ovdje, kafić je otvoren od sedam do dvadeset jedan sat.",
+            "noteHr": "Dalle... alle... označava radno vrijeme."
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Perfetto, d'accordo! Allora a dopo!",
+            "translationHr": "Savršeno, dogovoreno! Onda se vidimo kasnije!",
+            "noteHr": "A dopo! je uobičajen pozdrav kad se uskoro vidite."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Il treno da Firenze è in ritardo ___ venti minuti.",
+          "answer": "di",
+          "distractors": [
+            "da",
+            "a",
+            "per"
+          ],
+          "translationHr": "Vlak iz Firence kasni dvadeset minuta.",
+          "grammarTag": "delays_and_schedules",
+          "explanationHr": "Trajanje kašnjenja uvodi se prijedlogom di: in ritardo di...",
+          "whyExplanationHr": "Bez prijedloga di rečenica zvuči nepotpuno u talijanskom."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La biglietteria è aperta ___ otto alle venti.",
+          "answer": "dalle",
+          "distractors": [
+            "alle",
+            "della",
+            "nelle"
+          ],
+          "translationHr": "Blagajna je otvorena od osam do dvadeset sati.",
+          "grammarTag": "delays_and_schedules",
+          "explanationHr": "Početak raspona sati izražava se spojenim prijedlogom dalle (da + le).",
+          "whyExplanationHr": "Par dalle... alle... standardan je za radno vrijeme."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ il treno ha un guasto e non parte in orario.",
+          "answer": "Purtroppo",
+          "distractors": [
+            "Perfetto",
+            "Presto",
+            "Circa"
+          ],
+          "translationHr": "Nažalost, vlak ima kvar i ne polazi na vrijeme.",
+          "grammarTag": "pragmatics",
+          "explanationHr": "Prilog purtroppo znači 'nažalost' i uvodi neugodnu vijest.",
+          "whyExplanationHr": "Ostale opcije ne odgovaraju smislu rečenice o kašnjenju."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La stazione piccola è ___ la domenica pomeriggio.",
+          "answer": "chiusa",
+          "distractors": [
+            "chiuso",
+            "chiusi",
+            "chiuse"
+          ],
+          "translationHr": "Mala stanica je zatvorena nedjeljom poslijepodne.",
+          "grammarTag": "delays_and_schedules",
+          "explanationHr": "Imenica la stazione je ženskog roda u jednini, pa pridjev glasi chiusa.",
+          "whyExplanationHr": "Pridjevi aperto i chiuso uvijek se slažu s imenicom u rodu i broju."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "aspettare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ l'autobus davanti alla stazione.",
+          "conjugatedAnswer": "aspetto",
+          "distractors": [
+            "aspetti",
+            "aspetta",
+            "aspettiamo"
+          ],
+          "translationHr": "Čekam autobus ispred kolodvora.",
+          "explanationHr": "Pravilni glagol aspettare u 1. licu jednine glasi aspetto.",
+          "whyExplanationHr": "Glagol aspettare ne traži prijedlog ispred objekta (aspetto l'autobus)."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "aprire",
+          "tense": "presente indicativo",
+          "person": "lui/lei",
+          "contextSentenceWithBlank": "Il bar della stazione ___ alle sei di mattina.",
+          "conjugatedAnswer": "apre",
+          "distractors": [
+            "apro",
+            "apri",
+            "aprono"
+          ],
+          "translationHr": "Kafić na kolodvoru otvara se u šest ujutro.",
+          "explanationHr": "Glagol aprire u 3. licu jednine ima oblik apre.",
+          "whyExplanationHr": "Aprire se mijenja pravilno bez umetka -isc-."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "chiudere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I negozi in centro ___ alle venti.",
+          "conjugatedAnswer": "chiudono",
+          "distractors": [
+            "chiude",
+            "chiudo",
+            "chiudiamo"
+          ],
+          "translationHr": "Trgovine u centru zatvaraju se u dvadeset sati.",
+          "explanationHr": "Subjekt i negozi je u 3. licu množine, pa oblik glasi chiudono.",
+          "whyExplanationHr": "Pravilni glagol na -ere u 3. licu množine završava na -ono."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "arrivare",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Scusa, a che ora ___ a Roma?",
+          "conjugatedAnswer": "arrivi",
+          "distractors": [
+            "arrivo",
+            "arriva",
+            "arriviamo"
+          ],
+          "translationHr": "Oprosti, u koliko sati stižeš u Rim?",
+          "explanationHr": "Drugo lice jednine (tu) glagola arrivare glasi arrivi.",
+          "whyExplanationHr": "Neformalno pitanje prijatelju traži 2. lice jednine na -i."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Nažalost, vlak kasni deset minuta.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Purtroppo il treno è in ritardo di dieci minuti.",
+          "acceptableVariants": [
+            "Purtroppo il treno ha dieci minuti di ritardo."
+          ],
+          "keyGrammarPointHr": "Purtroppo + in ritardo di + minute."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Vidimo li se u jedanaest ispred kolodvora?",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Ci vediamo alle undici davanti alla stazione?",
+          "acceptableVariants": [
+            "Ci vediamo davanti alla stazione alle undici?"
+          ],
+          "keyGrammarPointHr": "Dogovor s ci vediamo alle..."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Trgovina je otvorena od devet do devetnaest.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il negozio è aperto dalle nove alle diciannove.",
+          "acceptableVariants": [
+            "Il negozio è aperto dalle nove alle sette di sera."
+          ],
+          "keyGrammarPointHr": "Raspon radnog vremena dalle... alle..."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Javi prijatelju da ti vlak kasni petnaest minuta i predloži novi sat susreta.",
+          "targetItalian": "Purtroppo il treno è in ritardo di quindici minuti, ci vediamo alle undici?",
+          "acceptableVariants": [
+            "Scusa, il treno è in ritardo di quindici minuti, va bene alle undici?"
+          ],
+          "whyExplanationHr": "Spoji purtroppo + in ritardo di i prijedlog s ci vediamo alle...",
+          "sampleAnswerHr": "Nažalost vlak kasni petnaest minuta, vidimo li se u jedanaest?"
+        },
+        {
+          "cueHr": "Potvrdi dogovor i reci da se vidite kasnije.",
+          "targetItalian": "D'accordo, ti aspetto davanti al bar, a dopo!",
+          "acceptableVariants": [
+            "Perfetto, d'accordo! A dopo!"
+          ],
+          "whyExplanationHr": "Koristi kratke i prirodne reakcije d'accordo i a dopo.",
+          "sampleAnswerHr": "Dogovoreno, čekam te ispred kafića, vidimo se poslije!"
+        }
+      ]
+    }
+  ]
+}

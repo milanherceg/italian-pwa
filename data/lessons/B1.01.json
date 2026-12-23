@@ -1,0 +1,2220 @@
+{
+  "moduleId": "B1.01",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.01.L1",
+        "moduleId": "B1.01",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Kondicional prezenta za uljudne želje i molbe",
+        "objectiveHr": "Naučiti tvorbu pravilnog i nepravilnog kondicionala prezenta te ga koristiti za uljudne zahtjeve pri prijavi u milanski hotel.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "condizionale_presente",
+          "polite_softening",
+          "modal_conditional"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Kondicional prezenta: osnova futura + nastavci -ei, -esti, -ebbe",
+        "conciseRuleHr": "Talijanski kondicional prezenta tvori se od iste osnove kao futur: infinitiv gubi završno -e, a glagoli na -are mijenjaju -a- u -e- ('parlare' postaje 'parlerei'). Na tu osnovu dodaju se nastavci -ei, -esti, -ebbe, -emmo, -este, -ebbero. Nepravilne osnove iste su kao u futuru: 'sarei', 'avrei', 'farei', 'potrei', 'dovrei', 'vorrei', 'andrei', 'verrei'. Koristi se za želje, uljudne molbe, pretpostavke i savjete.",
+        "quickHookHr": "Ako znaš futur, znaš i kondicional: samo zamijeniš nastavak. 'Parlerò' postaje 'parlerei', a 'sarò' postaje 'sarei'. Jedna talijanska riječ zamjenjuje cijeli hrvatski spoj 'bih' + glagolski pridjev.",
+        "patternFormula": "osnova futura (parler-, prender-, partir-, sar-, avr-, vorr-) + -ei / -esti / -ebbe / -emmo / -este / -ebbero",
+        "patternTable": [
+          {
+            "cue": "io",
+            "form": "parlerei",
+            "example": "Parlerei volentieri con il direttore."
+          },
+          {
+            "cue": "tu",
+            "form": "prenderesti",
+            "example": "Prenderesti un caffè con me?"
+          },
+          {
+            "cue": "lui / lei / Lei (formalno)",
+            "form": "partirebbe",
+            "example": "Il treno partirebbe alle otto."
+          },
+          {
+            "cue": "noi",
+            "form": "saremmo",
+            "example": "Saremmo felici di tornare."
+          },
+          {
+            "cue": "voi",
+            "form": "avreste",
+            "example": "Avreste una camera libera?"
+          },
+          {
+            "cue": "loro",
+            "form": "vorrebbero",
+            "example": "I signori vorrebbero la vista sul cortile."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Tvorba kondicionala",
+            "croatianLogicHr": "Hrvatski kondicional je složen: kondicionalni oblik glagola biti (bih, bi, bismo) i glagolski pridjev radni koji se slaže u rodu ('želio bih', 'željela bih').",
+            "italianLogicHr": "Talijanski kondicional je jedna riječ s nastavkom za lice, bez razlike u rodu: 'vorrei' jednako kažu i muškarac i žena.",
+            "takeawayHr": "Ne traži talijanski ekvivalent za 'bih' jer je sve već sadržano u nastavku '-ei'."
+          },
+          {
+            "aspectHr": "Uljudnost u uslužnim situacijama",
+            "croatianLogicHr": "U hrvatskom je molba u prezentu ('Mogu li dobiti ručnik?') sasvim pristojna.",
+            "italianLogicHr": "U talijanskom 'Posso avere' i osobito 'Voglio' zvuče izravnije, pa se u hotelu, trgovini i uredu redovito koristi kondicional.",
+            "takeawayHr": "Kad tražiš uslugu, prebaci se na 'vorrei', 'potrei' ili 'sarebbe possibile'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Glagoli na -are ne zadržavaju -a-: kaže se 'parlerei' i 'comprerei', a ne 'parlarei' ni 'comprarei'.",
+          "Glagoli na -care i -gare dobivaju 'h' da sačuvaju tvrdi izgovor ('cercherei', 'pagherei'), a glagoli na -ciare i -giare gube 'i' ('comincerei', 'mangerei').",
+          "Prvo lice množine u kondicionalu ima dvostruko 'm' ('saremmo', 'vorremmo'), a u futuru jedno ('saremo', 'vorremo'), i ta se razlika jasno čuje."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Voglio un caffè, per favore.",
+            "right": "Vorrei un caffè, per favore.",
+            "explanationHr": "Hrvatsko 'hoću' ili 'želim' doslovno prevedeno kao 'voglio' zvuči kao zahtjev, a ne kao molba."
+          },
+          {
+            "wrong": "Noi vorremo una camera doppia.",
+            "right": "Noi vorremmo una camera doppia.",
+            "explanationHr": "S jednim 'm' to je futur ('htjet ćemo'), a za uljudnu želju treba dvostruko 'mm'."
+          },
+          {
+            "wrong": "Io pagarei con la carta.",
+            "right": "Io pagherei con la carta.",
+            "explanationHr": "Glagoli na -are mijenjaju -a- u -e-, a uz -gare se dodaje 'h' radi tvrdog izgovora."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Vorrei una camera tranquilla, lontana dall'ascensore.",
+            "translationHr": "Željela bih mirnu sobu, podalje od dizala.",
+            "highlight": "Vorrei"
+          },
+          {
+            "italian": "Potrebbe chiamarmi un taxi per domani alle sette?",
+            "translationHr": "Biste li mi mogli pozvati taksi za sutra u sedam?",
+            "highlight": "Potrebbe"
+          },
+          {
+            "italian": "Al posto Suo, prenoterei il ristorante in anticipo.",
+            "translationHr": "Na Vašem mjestu, rezervirala bih restoran unaprijed.",
+            "highlight": "prenoterei"
+          },
+          {
+            "italian": "Saremmo felici di tornare in primavera.",
+            "translationHr": "Rado bismo se vratili na proljeće.",
+            "highlight": "Saremmo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "volere",
+          "italian": "vorrei",
+          "meaningHr": "želio bih, željela bih",
+          "partOfSpeechHr": "glagol (1. l. jd. kondicionala)",
+          "usageNoteHr": "Najuobičajeniji uljudni način da izrazite želju ili narudžbu; 'voglio' zvuči prezahtjevno.",
+          "exampleItalian": "Vorrei una camera con vista sul giardino.",
+          "exampleHr": "Željela bih sobu s pogledom na vrt."
+        },
+        {
+          "lemma": "potere",
+          "italian": "potrei",
+          "meaningHr": "mogao bih, mogla bih",
+          "partOfSpeechHr": "glagol (1. l. jd. kondicionala)",
+          "usageNoteHr": "Nepravilna osnova 'potr-'; u pitanju zvuči kao skromna molba za dopuštenje.",
+          "exampleItalian": "Potrei lasciare qui la valigia fino alle due?",
+          "exampleHr": "Bih li mogao ostaviti kovčeg ovdje do dva sata?"
+        },
+        {
+          "lemma": "dovere",
+          "italian": "dovrei",
+          "meaningHr": "trebao bih, trebala bih",
+          "partOfSpeechHr": "glagol (1. l. jd. kondicionala)",
+          "usageNoteHr": "Ublažava obvezu; zvuči manje strogo od 'devo'.",
+          "exampleItalian": "Domani dovrei partire molto presto.",
+          "exampleHr": "Sutra bih trebao krenuti vrlo rano."
+        },
+        {
+          "lemma": "essere",
+          "italian": "sarebbe",
+          "meaningHr": "bio bi, bila bi, bilo bi",
+          "partOfSpeechHr": "glagol (3. l. jd. kondicionala)",
+          "usageNoteHr": "U spoju 'sarebbe possibile' + infinitiv služi kao univerzalan uljudan upit.",
+          "exampleItalian": "Sarebbe possibile avere un asciugamano in più?",
+          "exampleHr": "Bi li bilo moguće dobiti još jedan ručnik?"
+        },
+        {
+          "lemma": "preferire",
+          "italian": "preferirei",
+          "meaningHr": "radije bih",
+          "partOfSpeechHr": "glagol (1. l. jd. kondicionala)",
+          "usageNoteHr": "Glagol s umetkom '-isc-' u prezentu, ali u kondicionalu bez umetka.",
+          "exampleItalian": "Preferirei una camera a un piano alto.",
+          "exampleHr": "Radije bih sobu na višem katu."
+        },
+        {
+          "lemma": "andare bene",
+          "italian": "andrebbe bene",
+          "meaningHr": "bi li odgovaralo, bi li bilo u redu",
+          "partOfSpeechHr": "glagolski izraz (kondicional)",
+          "usageNoteHr": "Ono što odgovara je subjekt, a osoba stoji u dativu: 'Le andrebbe bene?'",
+          "exampleItalian": "Le andrebbe bene la camera trecentoquattro?",
+          "exampleHr": "Bi li Vam odgovarala soba tristo četiri?"
+        },
+        {
+          "lemma": "servire",
+          "italian": "servirebbe",
+          "meaningHr": "trebalo bi (nekome)",
+          "partOfSpeechHr": "glagol (3. l. jd. kondicionala)",
+          "usageNoteHr": "Konstrukcija kao hrvatsko 'trebati nekome': stvar je subjekt, osoba je u dativu ('mi', 'Le').",
+          "exampleItalian": "Le servirebbe un adattatore per la presa?",
+          "exampleHr": "Bi li Vam trebao adapter za utičnicu?"
+        },
+        {
+          "lemma": "bastare",
+          "italian": "basterebbe",
+          "meaningHr": "bilo bi dovoljno",
+          "partOfSpeechHr": "glagol (3. l. jd. kondicionala)",
+          "usageNoteHr": "Često uz infinitiv ili imenicu; umiruje sugovornika da je postupak jednostavan.",
+          "exampleItalian": "Basterebbe una firma qui sotto.",
+          "exampleHr": "Bio bi dovoljan potpis ovdje dolje."
+        },
+        {
+          "lemma": "sapere",
+          "italian": "saprebbe",
+          "meaningHr": "biste li znali",
+          "partOfSpeechHr": "glagol (3. l. jd. kondicionala)",
+          "usageNoteHr": "Formula 'Mi saprebbe dire' vrlo je uljudan način traženja informacije s 'Lei'.",
+          "exampleItalian": "Mi saprebbe indicare una farmacia qui vicino?",
+          "exampleHr": "Biste li mi znali pokazati neku ljekarnu u blizini?"
+        },
+        {
+          "lemma": "prenotazione",
+          "italian": "la prenotazione",
+          "meaningHr": "rezervacija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Uz nju idu izrazi 'a nome di' (na ime) i 'fare una prenotazione'.",
+          "exampleItalian": "Ho una prenotazione a nome Horvat per tre notti.",
+          "exampleHr": "Imam rezervaciju na ime Horvat za tri noći."
+        },
+        {
+          "lemma": "richiesta",
+          "italian": "la richiesta",
+          "meaningHr": "molba, zahtjev",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Spoj 'avrei una richiesta' mekši je od 'ho una richiesta'.",
+          "exampleItalian": "Avrei una piccola richiesta per la reception.",
+          "exampleHr": "Imala bih jednu malu molbu za recepciju."
+        },
+        {
+          "lemma": "cortile",
+          "italian": "il cortile",
+          "meaningHr": "dvorište",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Soba koja 'dà sul cortile' gleda na dvorište i obično je tiša.",
+          "exampleItalian": "La camera dà sul cortile interno.",
+          "exampleHr": "Soba gleda na unutarnje dvorište."
+        },
+        {
+          "lemma": "vassoio",
+          "italian": "il vassoio",
+          "meaningHr": "pladanj",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je 'i vassoi'; čest u hotelskom izrazu za doručak u sobi.",
+          "exampleItalian": "Le portiamo la colazione su un vassoio.",
+          "exampleHr": "Donijet ćemo Vam doručak na pladnju."
+        },
+        {
+          "lemma": "deposito bagagli",
+          "italian": "il deposito bagagli",
+          "meaningHr": "garderoba za prtljagu",
+          "partOfSpeechHr": "imenica m. r. (izraz)",
+          "usageNoteHr": "Postoji u hotelima i na kolodvorima; 'bagagli' je množina od 'bagaglio'.",
+          "exampleItalian": "Il deposito bagagli si trova accanto alla reception.",
+          "exampleHr": "Garderoba za prtljagu nalazi se pokraj recepcije."
+        },
+        {
+          "lemma": "riunione",
+          "italian": "la riunione",
+          "meaningHr": "sastanak",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Poslovni sastanak; za privatni susret češće se kaže 'appuntamento'.",
+          "exampleItalian": "Domani ho una riunione importante in centro.",
+          "exampleHr": "Sutra imam važan sastanak u centru."
+        },
+        {
+          "lemma": "gentile",
+          "italian": "gentilissima",
+          "meaningHr": "iznimno ljubazna",
+          "partOfSpeechHr": "pridjev (apsolutni superlativ)",
+          "usageNoteHr": "Nastavak '-issimo/-issima' pojačava pridjev; 'Sarebbe gentilissimo' je zahvala unaprijed.",
+          "exampleItalian": "Lei è stata gentilissima, grazie di tutto.",
+          "exampleHr": "Bili ste iznimno ljubazni, hvala na svemu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana Horvat iz Zagreba stiže navečer u mali boutique hotel u milanskoj četvrti Brera. Na recepciji je dočekuje Giulia, a Ana uljudno iznosi nekoliko molbi.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Buonasera e benvenuta all'Hotel Brera Suites. Come posso aiutarLa?",
+            "translationHr": "Dobra večer i dobro došli u hotel Brera Suites. Kako Vam mogu pomoći?",
+            "noteHr": "Veliko slovo u 'aiutarLa' u pisanom tekstu označava formalno obraćanje s 'Lei'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Buonasera! Ho una prenotazione a nome Horvat. Vorrei fare il check-in, se possibile.",
+            "translationHr": "Dobra večer! Imam rezervaciju na ime Horvat. Željela bih se prijaviti, ako je moguće.",
+            "noteHr": "'Vorrei' je najčešći uljudni početak svake molbe."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Certo, signora Horvat. Ecco qui: una camera doppia per tre notti. Le servirebbe anche il parcheggio?",
+            "translationHr": "Naravno, gospođo Horvat. Evo: dvokrevetna soba za tri noći. Biste li trebali i parkirno mjesto?",
+            "noteHr": "'Le servirebbe' doslovno znači 'bi li Vam trebalo', s osobom u dativu kao u hrvatskom."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "No, grazie, sono arrivata in treno. Però avrei una richiesta: preferirei una camera tranquilla, lontana dall'ascensore.",
+            "translationHr": "Ne, hvala, došla sam vlakom. Ali imala bih jednu molbu: radije bih mirnu sobu, podalje od dizala.",
+            "noteHr": "'Avrei una richiesta' zvuči mekše od 'ho una richiesta'."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Vediamo... Potrei darLe la trecentoquattro, che dà sul cortile interno. Andrebbe bene?",
+            "translationHr": "Da vidimo... Mogla bih Vam dati sobu tristo četiri, koja gleda na unutarnje dvorište. Bi li Vam odgovarala?",
+            "noteHr": "Izraz 'dare su' znači 'gledati na' kad je riječ o sobi ili prozoru."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sarebbe perfetta, grazie mille. Un'altra cosa: domani mattina dovrei partire presto per una riunione. Sarebbe possibile fare colazione alle sei e mezza?",
+            "translationHr": "Bila bi savršena, hvala lijepa. Još nešto: sutra ujutro trebala bih rano krenuti na sastanak. Bi li bilo moguće doručkovati u šest i pol?",
+            "noteHr": "'Sarebbe possibile' + infinitiv je univerzalna formula za uljudan upit."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Di solito la colazione comincia alle sette, ma potremmo prepararLe un vassoio in camera. Le andrebbe?",
+            "translationHr": "Doručak obično počinje u sedam, ali mogli bismo Vam pripremiti pladanj u sobi. Bi li Vam to odgovaralo?",
+            "noteHr": "'Le andrebbe?' je kratak i elegantan način da ponudite rješenje."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sarebbe gentilissima! E mi saprebbe dire dove posso lasciare la valigia domani dopo il check-out?",
+            "translationHr": "Bili biste iznimno ljubazni! A biste li mi znali reći gdje mogu ostaviti kovčeg sutra nakon odjave?",
+            "noteHr": "'Sarebbe gentilissima' je česta zahvala unaprijed."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Certamente. Il deposito bagagli è gratuito: basterebbe lasciarla qui alla reception. Desidera altro?",
+            "translationHr": "Svakako. Garderoba za prtljagu je besplatna: bilo bi dovoljno da ga ostavite ovdje na recepciji. Želite li još nešto?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "No, per ora è tutto. Mi farebbe solo un favore: mi chiamerebbe un taxi per domani alle sette?",
+            "translationHr": "Ne, zasad je to sve. Samo biste mi učinili jednu uslugu: biste li mi pozvali taksi za sutra u sedam?",
+            "noteHr": "Niz kondicionala ('farebbe', 'chiamerebbe') čini molbu vrlo uljudnom, ali ne i ukočenom."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Scusi, ___ un'altra coperta per la notte.",
+          "answer": "vorrei",
+          "distractors": [
+            "vorrò",
+            "volerei",
+            "vorresti"
+          ],
+          "translationHr": "Oprostite, željela bih još jedan pokrivač za noć.",
+          "grammarTag": "condizionale_presente",
+          "explanationHr": "Prvo lice jednine kondicionala glagola 'volere' glasi 'vorrei'.",
+          "whyExplanationHr": "Nepravilna osnova 'vorr-' ista je kao u futuru, a nastavak '-ei' pretvara želju u uljudnu molbu."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___ possibile avere la colazione in camera?",
+          "answer": "Sarebbe",
+          "distractors": [
+            "Sarei",
+            "Essere",
+            "Sarebbero"
+          ],
+          "translationHr": "Bi li bilo moguće dobiti doručak u sobu?",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Bezlični upit traži treće lice jednine: 'sarebbe possibile'.",
+          "whyExplanationHr": "Subjekt je cijela radnja 'avere la colazione', a ne osoba, pa glagol stoji u trećem licu jednine."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Domani ___ partire alle sei, quindi lascio le chiavi stasera.",
+          "answer": "dovrei",
+          "distractors": [
+            "doverei",
+            "dovrebbe",
+            "dovremmo"
+          ],
+          "translationHr": "Sutra bih trebala krenuti u šest, pa ključeve ostavljam večeras.",
+          "grammarTag": "modal_conditional",
+          "explanationHr": "Govornik je 'io' (lascio), pa treba prvo lice 'dovrei'.",
+          "whyExplanationHr": "Glagol 'dovere' gubi samoglasnik u osnovi ('dovr-'), a kondicional ublažava obvezu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Noi ___ una camera con due letti singoli, se possibile.",
+          "answer": "vorremmo",
+          "distractors": [
+            "vorremo",
+            "volremmo",
+            "vorreste"
+          ],
+          "translationHr": "Željeli bismo sobu s dva odvojena kreveta, ako je moguće.",
+          "grammarTag": "condizionale_presente",
+          "explanationHr": "Prvo lice množine kondicionala glasi 'vorremmo', s dvostrukim 'm'.",
+          "whyExplanationHr": "Oblik 'vorremo' s jednim 'm' je futur i ne zvuči kao uljudna želja."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Scusi, mi ___ indicare la fermata della metropolitana più vicina?",
+          "answer": "saprebbe",
+          "distractors": [
+            "saperebbe",
+            "saprei",
+            "sapreste"
+          ],
+          "translationHr": "Oprostite, biste li mi znali pokazati najbližu stanicu podzemne željeznice?",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Uz 'Scusi' obraćamo se s 'Lei', pa treba treće lice 'saprebbe'.",
+          "whyExplanationHr": "Formalno obraćanje u talijanskom koristi treće lice jednine, a ne drugo lice množine kao hrvatsko persiranje."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "parlare",
+          "tense": "condizionale presente",
+          "person": "noi",
+          "contextSentenceWithBlank": "Con il direttore ___ volentieri domani mattina.",
+          "conjugatedAnswer": "parleremmo",
+          "distractors": [
+            "parlaremmo",
+            "parleremo",
+            "parlerebbero"
+          ],
+          "translationHr": "S direktorom bismo rado razgovarali sutra ujutro.",
+          "explanationHr": "Kod glagola na -are '-a-' prelazi u '-e-', a nastavak za 'noi' je '-emmo'.",
+          "whyExplanationHr": "Osnova je ista kao u futuru ('parler-'), samo se mijenja nastavak."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "pagare",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Se per Lei va bene, ___ con la carta di credito.",
+          "conjugatedAnswer": "pagherei",
+          "distractors": [
+            "pagarei",
+            "pagerei",
+            "pagheresti"
+          ],
+          "translationHr": "Ako Vam odgovara, platila bih kreditnom karticom.",
+          "explanationHr": "Glagoli na -gare dodaju 'h' ispred '-erei': 'pagherei'.",
+          "whyExplanationHr": "Bez slova 'h' skupina 'ge' čitala bi se meko, a glagol mora zadržati tvrdi glas 'g'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "venire",
+          "tense": "condizionale presente",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei colleghi ___ volentieri alla cena di gala.",
+          "conjugatedAnswer": "verrebbero",
+          "distractors": [
+            "venirebbero",
+            "verrebbe",
+            "verremmo"
+          ],
+          "translationHr": "Moji bi kolege rado došli na svečanu večeru.",
+          "explanationHr": "Nepravilna osnova glagola 'venire' je 'verr-', a nastavak za 'loro' '-ebbero'.",
+          "whyExplanationHr": "Udvojeno 'rr' u osnovi nastaje kao i u futuru ('verrò'), pa oblici poput 'venirebbero' ne postoje."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "avere",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "___ bisogno di un adattatore per il caricabatterie.",
+          "conjugatedAnswer": "Avrei",
+          "distractors": [
+            "Averei",
+            "Avresti",
+            "Avremmo"
+          ],
+          "translationHr": "Trebao bih adapter za punjač.",
+          "explanationHr": "Kondicional glagola 'avere' za 'io' glasi 'avrei'.",
+          "whyExplanationHr": "Osnova 'avr-' gubi samoglasnik infinitiva, isto kao u futuru 'avrò'."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "fare",
+          "tense": "condizionale presente",
+          "person": "tu",
+          "contextSentenceWithBlank": "Marco, mi ___ un favore: passeresti tu alla reception?",
+          "conjugatedAnswer": "faresti",
+          "distractors": [
+            "fareste",
+            "faceresti",
+            "farebbe"
+          ],
+          "translationHr": "Marco, bi li mi učinio uslugu: bi li ti svratio do recepcije?",
+          "explanationHr": "Prijatelju se obraćamo s 'tu', pa treba drugo lice jednine 'faresti'.",
+          "whyExplanationHr": "Osnova glagola 'fare' je kratka 'far-', a ne 'facer-', iako prezent glasi 'faccio'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Željela bih mirnu sobu s pogledom na dvorište.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Vorrei una camera tranquilla con vista sul cortile.",
+          "acceptableVariants": [
+            "Vorrei una camera tranquilla che dà sul cortile."
+          ],
+          "keyGrammarPointHr": "Uljudna želja: 'vorrei' + imenica."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Bi li bilo moguće dobiti doručak u sobu?",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Sarebbe possibile avere la colazione in camera?",
+          "acceptableVariants": [
+            "Sarebbe possibile fare colazione in camera?"
+          ],
+          "keyGrammarPointHr": "Bezlični upit: 'sarebbe possibile' + infinitiv."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Sutra bih trebao krenuti vrlo rano.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Domani dovrei partire molto presto.",
+          "acceptableVariants": [
+            "Domani mattina dovrei partire molto presto."
+          ],
+          "keyGrammarPointHr": "Ublažena obveza: 'dovrei' + infinitiv."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Biste li mi mogli pozvati taksi za sedam sati?",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Potrebbe chiamarmi un taxi per le sette?",
+          "acceptableVariants": [
+            "Mi potrebbe chiamare un taxi per le sette?"
+          ],
+          "keyGrammarPointHr": "Formalna molba: 'potrebbe' + infinitiv, zamjenica se može spojiti s infinitivom."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Uljudno zatraži sobu na višem katu.",
+          "targetItalian": "Preferirei una camera a un piano alto.",
+          "acceptableVariants": [
+            "Vorrei una camera a un piano alto, se possibile."
+          ],
+          "whyExplanationHr": "'Preferirei' ublažava želju i ostavlja recepciji prostor da ponudi drugo rješenje.",
+          "sampleAnswerHr": "Radije bih sobu na višem katu."
+        },
+        {
+          "cueHr": "Pitaj recepcionarku zna li gdje je najbliža ljekarna.",
+          "targetItalian": "Mi saprebbe dire dov'è la farmacia più vicina?",
+          "acceptableVariants": [
+            "Saprebbe dirmi dov'è la farmacia più vicina?"
+          ],
+          "whyExplanationHr": "Kondicional glagola 'sapere' u trećem licu standardni je uljudni način traženja informacije s 'Lei'.",
+          "sampleAnswerHr": "Biste li mi znali reći gdje je najbliža ljekarna?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.01.L2",
+        "moduleId": "B1.01",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Hotelske usluge, pritužbe i formule ublažavanja",
+        "objectiveHr": "Usvojiti rječnik hotelskih usluga i čvrste kondicionalne formule kojima se smireno i uljudno iznosi problem ili pritužba.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "polite_softening",
+          "condizionale_presente",
+          "hotel_vocabulary"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Formule ublažavanja: kako tražiti, a ne zahtijevati",
+        "conciseRuleHr": "U uslužnim situacijama talijanski gotovo uvijek pakira molbu u kondicional. Najčešći okviri su 'Potrebbe' + infinitiv, 'Sarebbe possibile' + infinitiv, 'Le dispiacerebbe' + infinitiv i 'Avrei bisogno di' + imenica. Glagol 'gradire' ('gradirei') pripada višem, pisanom registru i čest je u e-porukama i pritužbama. Isti sadržaj može zvučati grubo ili profinjeno, ovisno o okviru koji odaberete.",
+        "quickHookHr": "Zamisli da je kondicional jastučić između tebe i sugovornika. Što je ozbiljniji zahtjev ili pritužba, to je jastučić deblji: od 'vorrei' do 'Le dispiacerebbe'.",
+        "patternFormula": "Potrebbe / Sarebbe possibile / Le dispiacerebbe + infinitiv; Avrei bisogno di / Gradirei + imenica",
+        "patternTable": [
+          {
+            "cue": "osnovna želja",
+            "form": "Vorrei + imenica / infinitiv",
+            "example": "Vorrei cambiare camera."
+          },
+          {
+            "cue": "molba za radnju",
+            "form": "Potrebbe + infinitiv",
+            "example": "Potrebbe mandare un tecnico?"
+          },
+          {
+            "cue": "upit o mogućnosti",
+            "form": "Sarebbe possibile + infinitiv",
+            "example": "Sarebbe possibile posticipare il check-out?"
+          },
+          {
+            "cue": "vrlo uljudna molba",
+            "form": "Le dispiacerebbe + infinitiv",
+            "example": "Le dispiacerebbe controllare il conto?"
+          },
+          {
+            "cue": "potreba",
+            "form": "Avrei bisogno di + imenica",
+            "example": "Avrei bisogno di un asciugamano."
+          },
+          {
+            "cue": "pisani, viši registar",
+            "form": "Gradirei + imenica",
+            "example": "Gradirei una conferma scritta."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Smetanje i dopuštenje",
+            "croatianLogicHr": "Hrvatski kaže 'Bi li Vam smetalo da...' i nastavlja zavisnom rečenicom s prezentom.",
+            "italianLogicHr": "Talijanski koristi 'Le dispiacerebbe' i odmah infinitiv, bez veznika: 'Le dispiacerebbe chiudere la finestra?'",
+            "takeawayHr": "Nakon 'Le dispiacerebbe' najprirodnije je izravno staviti infinitiv."
+          },
+          {
+            "aspectHr": "Izražavanje potrebe",
+            "croatianLogicHr": "Hrvatski kaže 'trebam ručnik' ili 'treba mi ručnik', bez prijedloga.",
+            "italianLogicHr": "Talijanski kaže 'ho bisogno di un asciugamano', uljudnije 'avrei bisogno di', ili 'mi servirebbe un asciugamano'.",
+            "takeawayHr": "Uz imenicu 'bisogno' uvijek dolazi prijedlog 'di'."
+          }
+        ],
+        "commonTrapsHr": [
+          "'Camera' u talijanskom znači soba, a ne kamera; kamera je 'la telecamera' ili 'la videocamera'.",
+          "'Inconveniente' je imenica muškog roda sa značenjem 'neugodnost, problem', a ne pridjev 'nezgodan': ispričavamo se 'per l'inconveniente'.",
+          "Nakon 'Le dispiacerebbe' nemojte kalkirati hrvatsko 'da' + prezent; prirodan nastavak je infinitiv: 'Le dispiacerebbe aspettare un attimo?'"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Ho bisogno un asciugamano.",
+            "right": "Avrei bisogno di un asciugamano.",
+            "explanationHr": "Hrvatsko 'trebam' nema prijedlog, ali talijanski izraz 'aver bisogno' uvijek traži 'di'."
+          },
+          {
+            "wrong": "Mi scusi per l'inconvenienza.",
+            "right": "Mi scusi per l'inconveniente.",
+            "explanationHr": "Imenica glasi 'l'inconveniente' i muškog je roda, iako hrvatska 'neugodnost' navodi na ženski oblik."
+          },
+          {
+            "wrong": "Le dispiacerebbe che aspetta un attimo?",
+            "right": "Le dispiacerebbe aspettare un attimo?",
+            "explanationHr": "Doslovan prijevod hrvatskog 'da pričekate' daje neprirodnu rečenicu, a Talijani ovdje koriste infinitiv."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Le dispiacerebbe controllare di nuovo il conto?",
+            "translationHr": "Biste li, molim Vas, još jednom provjerili račun?",
+            "highlight": "Le dispiacerebbe"
+          },
+          {
+            "italian": "Sarebbe possibile posticipare il check-out a mezzogiorno?",
+            "translationHr": "Bi li bilo moguće odjavu pomaknuti na podne?",
+            "highlight": "Sarebbe possibile"
+          },
+          {
+            "italian": "Gradirei una conferma scritta della prenotazione.",
+            "translationHr": "Bila bih zahvalna na pisanoj potvrdi rezervacije.",
+            "highlight": "Gradirei"
+          },
+          {
+            "italian": "Avrei bisogno di due asciugamani in più.",
+            "translationHr": "Trebala bih još dva ručnika.",
+            "highlight": "Avrei bisogno di"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "climatizzatore",
+          "italian": "il climatizzatore",
+          "meaningHr": "klima-uređaj",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U govoru se često skraćuje u 'il clima' ili 'l'aria condizionata'.",
+          "exampleItalian": "Il climatizzatore della mia camera fa un rumore strano.",
+          "exampleHr": "Klima-uređaj u mojoj sobi čudno buči."
+        },
+        {
+          "lemma": "rumore",
+          "italian": "il rumore",
+          "meaningHr": "buka, šum",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Kolokacija 'fare rumore' znači bučiti.",
+          "exampleItalian": "Di notte c'è troppo rumore dalla strada.",
+          "exampleHr": "Noću je s ulice previše buke."
+        },
+        {
+          "lemma": "reclamo",
+          "italian": "il reclamo",
+          "meaningHr": "pritužba, reklamacija",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ustaljeni izraz je 'fare un reclamo'; zvuči službeno, ali ne agresivno.",
+          "exampleItalian": "Vorrei fare un reclamo per il rumore notturno.",
+          "exampleHr": "Željela bih uložiti pritužbu zbog noćne buke."
+        },
+        {
+          "lemma": "inconveniente",
+          "italian": "l'inconveniente",
+          "meaningHr": "neugodnost, poteškoća",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Lažni prijatelj: ovdje je imenica, a ne pridjev 'nezgodan'.",
+          "exampleItalian": "Ci scusiamo per l'inconveniente.",
+          "exampleHr": "Ispričavamo se zbog neugodnosti."
+        },
+        {
+          "lemma": "disponibile",
+          "italian": "disponibile",
+          "meaningHr": "slobodan, dostupan; susretljiv",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Za stvari znači 'slobodan', a za osobe 'spreman pomoći'.",
+          "exampleItalian": "Al momento non abbiamo camere disponibili.",
+          "exampleHr": "Trenutačno nemamo slobodnih soba."
+        },
+        {
+          "lemma": "supplemento",
+          "italian": "il supplemento",
+          "meaningHr": "doplata",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Iznos koji se plaća povrh osnovne cijene, česta riječ u hotelima i vlakovima.",
+          "exampleItalian": "Per la vista sul Duomo c'è un supplemento di trenta euro.",
+          "exampleHr": "Za pogled na katedralu plaća se doplata od trideset eura."
+        },
+        {
+          "lemma": "posticipare",
+          "italian": "posticipare",
+          "meaningHr": "pomaknuti na kasnije, odgoditi",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Suprotno je 'anticipare' (pomaknuti na ranije).",
+          "exampleItalian": "Potrei posticipare il check-out a mezzogiorno?",
+          "exampleHr": "Bih li mogla pomaknuti odjavu na podne?"
+        },
+        {
+          "lemma": "sveglia",
+          "italian": "la sveglia",
+          "meaningHr": "buđenje telefonom; budilica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U hotelu 'la sveglia' znači uslugu buđenja telefonom.",
+          "exampleItalian": "Mi servirebbe la sveglia alle sei.",
+          "exampleHr": "Trebalo bi mi buđenje u šest."
+        },
+        {
+          "lemma": "gradire",
+          "italian": "gradirei",
+          "meaningHr": "bio bih zahvalan na, rado bih primio",
+          "partOfSpeechHr": "glagol (1. l. jd. kondicionala)",
+          "usageNoteHr": "Viši, pisani registar; vrlo čest u formalnim e-porukama.",
+          "exampleItalian": "Gradirei una risposta entro stasera.",
+          "exampleHr": "Bila bih zahvalna na odgovoru do večeras."
+        },
+        {
+          "lemma": "dispiacere",
+          "italian": "Le dispiacerebbe",
+          "meaningHr": "bi li Vam smetalo",
+          "partOfSpeechHr": "glagolski izraz (kondicional)",
+          "usageNoteHr": "Jedna od najuljudnijih formula; iza nje dolazi infinitiv.",
+          "exampleItalian": "Le dispiacerebbe abbassare un po' la musica?",
+          "exampleHr": "Bi li Vam smetalo malo stišati glazbu?"
+        },
+        {
+          "lemma": "favore",
+          "italian": "il favore",
+          "meaningHr": "usluga",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Izraz 'fare un favore a qualcuno' znači učiniti nekome uslugu.",
+          "exampleItalian": "Mi farebbe un grande favore.",
+          "exampleHr": "Učinili biste mi veliku uslugu."
+        },
+        {
+          "lemma": "sostituire",
+          "italian": "sostituire",
+          "meaningHr": "zamijeniti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U prezentu ima umetak '-isc-': 'sostituisco', ali kondicional glasi 'sostituirei'.",
+          "exampleItalian": "Potreste sostituire gli asciugamani, per favore?",
+          "exampleHr": "Biste li mogli zamijeniti ručnike, molim Vas?"
+        },
+        {
+          "lemma": "asciugamano",
+          "italian": "l'asciugamano",
+          "meaningHr": "ručnik",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je 'gli asciugamani'.",
+          "exampleItalian": "Avrei bisogno di due asciugamani puliti.",
+          "exampleHr": "Trebala bih dva čista ručnika."
+        },
+        {
+          "lemma": "servizio in camera",
+          "italian": "il servizio in camera",
+          "meaningHr": "posluga u sobu",
+          "partOfSpeechHr": "imenica m. r. (izraz)",
+          "usageNoteHr": "Talijani često koriste i engleski izraz, ali talijanski je posve uobičajen.",
+          "exampleItalian": "Il servizio in camera è attivo fino a mezzanotte.",
+          "exampleHr": "Posluga u sobu radi do ponoći."
+        },
+        {
+          "lemma": "al più presto",
+          "italian": "al più presto",
+          "meaningHr": "što prije, čim prije",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Uljudnije i manje napeto od 'subito'.",
+          "exampleItalian": "Le mandiamo un tecnico al più presto.",
+          "exampleHr": "Poslat ćemo Vam tehničara što prije."
+        },
+        {
+          "lemma": "tecnico",
+          "italian": "il tecnico",
+          "meaningHr": "tehničar, majstor",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je 'i tecnici'; kao pridjev znači 'tehnički'.",
+          "exampleItalian": "Il tecnico arriva tra dieci minuti.",
+          "exampleHr": "Tehničar stiže za deset minuta."
+        },
+        {
+          "lemma": "soggiorno",
+          "italian": "il soggiorno",
+          "meaningHr": "boravak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U stanu 'il soggiorno' znači i dnevni boravak.",
+          "exampleItalian": "Le auguriamo un piacevole soggiorno a Milano.",
+          "exampleHr": "Želimo Vam ugodan boravak u Milanu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Kasno je navečer i Ana iz sobe zove recepciju jer klima-uređaj glasno buči. Noćni recepcionar Lorenzo pokušava riješiti problem što diplomatskije.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Lorenzo",
+            "italian": "Reception, buonasera, sono Lorenzo. Mi dica pure.",
+            "translationHr": "Recepcija, dobra večer, Lorenzo na telefonu. Izvolite, recite.",
+            "noteHr": "'Mi dica pure' je ljubazan poziv da sugovornik iznese svoju molbu."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Buonasera, chiamo dalla camera trecentoquattro. Mi dispiace disturbarLa a quest'ora, ma il climatizzatore fa un rumore fortissimo e non riesco a dormire.",
+            "translationHr": "Dobra večer, zovem iz sobe tristo četiri. Žao mi je što Vas uznemiravam u ovo doba, ali klima-uređaj užasno buči i ne mogu spavati.",
+            "noteHr": "Isprika na početku ('Mi dispiace disturbarLa') ublažava pritužbu koja slijedi."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Mi scusi tanto per l'inconveniente. Potrei mandarLe subito un tecnico, oppure preferirebbe cambiare camera?",
+            "translationHr": "Oprostite na neugodnosti. Mogao bih Vam odmah poslati tehničara, ili biste radije promijenili sobu?",
+            "noteHr": "Recepcionar nudi dvije mogućnosti u kondicionalu, što je tipično za dobru uslugu."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Preferirei cambiare camera, se ce n'è una disponibile. Domani avrei una giornata molto lunga.",
+            "translationHr": "Radije bih promijenila sobu, ako je neka slobodna. Sutra me čeka jako dug dan.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Allora, avrei la quattrocentodieci, ma ha la vista sul Duomo e di solito c'è un supplemento.",
+            "translationHr": "Dakle, imao bih sobu četiristo deset, ali ona gleda na katedralu i obično se za nju plaća doplata.",
+            "noteHr": "'Avrei' umjesto 'ho' zvuči kao ponuda koja još nije konačna."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Capisco. Le dispiacerebbe verificare se si può fare un'eccezione? Non vorrei pagare per un problema che non dipende da me.",
+            "translationHr": "Razumijem. Biste li, molim Vas, provjerili može li se napraviti iznimka? Ne bih htjela plaćati za problem koji ne ovisi o meni.",
+            "noteHr": "'Non vorrei' je diplomatski način da se odbije nešto nepravedno."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Ha ragione, signora. Nessun supplemento, naturalmente. Le servirebbe aiuto con i bagagli?",
+            "translationHr": "U pravu ste, gospođo. Bez doplate, naravno. Biste li trebali pomoć s prtljagom?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "No, grazie, ce la faccio da sola. Però gradirei due asciugamani puliti nella nuova camera.",
+            "translationHr": "Ne, hvala, snaći ću se sama. Ali bila bih zahvalna na dva čista ručnika u novoj sobi.",
+            "noteHr": "'Gradirei' je profinjeniji od 'vorrei' i vrlo prikladan nakon pritužbe."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Li faccio portare al più presto. Desidera anche la sveglia per domattina?",
+            "translationHr": "Odmah ću ih dati donijeti. Želite li i buđenje sutra ujutro?",
+            "noteHr": "'Far portare' znači dati da netko drugi nešto donese."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, alle sei e un quarto, grazie. È stato gentilissimo, mi ha davvero salvato la serata.",
+            "translationHr": "Da, u šest i petnaest, hvala. Bili ste iznimno ljubazni, stvarno ste mi spasili večer.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Mi scusi per l'___: Le mandiamo subito un tecnico.",
+          "answer": "inconveniente",
+          "distractors": [
+            "inconvenienza",
+            "inconvenuto",
+            "incontro"
+          ],
+          "translationHr": "Ispričavam se zbog neugodnosti: odmah Vam šaljemo tehničara.",
+          "grammarTag": "hotel_vocabulary",
+          "explanationHr": "Ustaljena isprika glasi 'scusi per l'inconveniente'.",
+          "whyExplanationHr": "Riječ je o imenici muškog roda koja nema oblik na '-za', iako hrvatska 'neugodnost' navodi na ženski rod."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Per la camera con vista sul Duomo c'è un ___ di venti euro.",
+          "answer": "supplemento",
+          "distractors": [
+            "supplente",
+            "complemento",
+            "sopralluogo"
+          ],
+          "translationHr": "Za sobu s pogledom na katedralu plaća se doplata od dvadeset eura.",
+          "grammarTag": "hotel_vocabulary",
+          "explanationHr": "Doplata povrh osnovne cijene zove se 'il supplemento'.",
+          "whyExplanationHr": "'Supplente' je zamjenski učitelj, a 'complemento' gramatički dodatak, pa samo 'supplemento' odgovara cijeni."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Le ___ abbassare un po' la musica? Sono le undici.",
+          "answer": "dispiacerebbe",
+          "distractors": [
+            "dispiacerei",
+            "piacerebbe",
+            "dispiaceresti"
+          ],
+          "translationHr": "Bi li Vam smetalo malo stišati glazbu? Jedanaest je sati.",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Formula je 'Le dispiacerebbe' + infinitiv, s glagolom u trećem licu jednine.",
+          "whyExplanationHr": "Subjekt je radnja 'abbassare la musica', a osoba kojoj bi smetalo stoji u dativu 'Le'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Avrei bisogno ___ un adattatore per la presa.",
+          "answer": "di",
+          "distractors": [
+            "a",
+            "da",
+            "per"
+          ],
+          "translationHr": "Trebao bih adapter za utičnicu.",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Izraz 'aver bisogno' uvijek se veže prijedlogom 'di'.",
+          "whyExplanationHr": "Hrvatsko 'trebam' nema prijedlog, pa ga govornici hrvatskog lako izostave, ali u talijanskom je obavezan."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Al momento non abbiamo camere ___ per stanotte.",
+          "answer": "disponibili",
+          "distractors": [
+            "disponibile",
+            "disposte",
+            "disponenti"
+          ],
+          "translationHr": "Trenutačno nemamo slobodnih soba za noćas.",
+          "grammarTag": "hotel_vocabulary",
+          "explanationHr": "Pridjev se slaže s imenicom 'camere' u množini: 'disponibili'.",
+          "whyExplanationHr": "Pridjevi na '-e' imaju istu množinu za oba roda, i to na '-i'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "gradire",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "___ una risposta entro domani mattina.",
+          "conjugatedAnswer": "Gradirei",
+          "distractors": [
+            "Graderei",
+            "Gradiresti",
+            "Gradirebbe"
+          ],
+          "translationHr": "Bila bih zahvalna na odgovoru do sutra ujutro.",
+          "explanationHr": "Glagoli na -ire zadržavaju '-i-' u kondicionalu: 'gradirei'.",
+          "whyExplanationHr": "Samo glagoli na -are mijenjaju samoglasnik u '-e-', dok '-ire' ostaje nepromijenjen."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "potere",
+          "tense": "condizionale presente",
+          "person": "voi",
+          "contextSentenceWithBlank": "Ragazzi, ___ abbassare la voce in corridoio?",
+          "conjugatedAnswer": "potreste",
+          "distractors": [
+            "potrebbero",
+            "potereste",
+            "potremmo"
+          ],
+          "translationHr": "Dečki, biste li mogli tiše govoriti u hodniku?",
+          "explanationHr": "Obraćanje skupini ('Ragazzi') traži drugo lice množine 'potreste'.",
+          "whyExplanationHr": "Nepravilna osnova 'potr-' nema samoglasnik '-e-', pa 'potereste' ne postoji."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "sostituire",
+          "tense": "condizionale presente",
+          "person": "Lei (formalno)",
+          "contextSentenceWithBlank": "Mi ___ gli asciugamani entro stasera?",
+          "conjugatedAnswer": "sostituirebbe",
+          "distractors": [
+            "sostituerebbe",
+            "sostituiresti",
+            "sostituirei"
+          ],
+          "translationHr": "Biste li mi zamijenili ručnike do večeras?",
+          "explanationHr": "Formalno obraćanje traži treće lice jednine 'sostituirebbe'.",
+          "whyExplanationHr": "Umetak '-isc-' postoji samo u prezentu, a u kondicionalu se dodaje nastavak izravno na 'sostituir-'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "mandare",
+          "tense": "condizionale presente",
+          "person": "noi",
+          "contextSentenceWithBlank": "Le ___ volentieri un tecnico, ma stanotte non è in servizio.",
+          "conjugatedAnswer": "manderemmo",
+          "distractors": [
+            "mandaremmo",
+            "manderemo",
+            "manderebbero"
+          ],
+          "translationHr": "Rado bismo Vam poslali tehničara, ali noćas nije na dužnosti.",
+          "explanationHr": "Za 'noi' kondicional glasi 'manderemmo', s '-e-' u osnovi i dvostrukim 'm'.",
+          "whyExplanationHr": "Rečenica opisuje želju koja se ne može ostvariti, a to je tipična uloga kondicionala."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "servire",
+          "tense": "condizionale presente",
+          "person": "lui / lei (3. l. jd.)",
+          "contextSentenceWithBlank": "Le ___ altro per la camera?",
+          "conjugatedAnswer": "servirebbe",
+          "distractors": [
+            "serverebbe",
+            "servirei",
+            "servirebbero"
+          ],
+          "translationHr": "Bi li Vam trebalo još nešto za sobu?",
+          "explanationHr": "Subjekt je 'altro' u jednini, pa glagol stoji u trećem licu jednine.",
+          "whyExplanationHr": "Kao i u hrvatskom 'treba mi', osoba je u dativu ('Le'), a ono što treba je subjekt."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Bi li Vam smetalo provjeriti račun?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Le dispiacerebbe controllare il conto?",
+          "acceptableVariants": [
+            "Le dispiacerebbe verificare il conto?"
+          ],
+          "keyGrammarPointHr": "'Le dispiacerebbe' + infinitiv, bez veznika."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Klima-uređaj u mojoj sobi jako buči.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il climatizzatore della mia camera fa molto rumore.",
+          "acceptableVariants": [
+            "Il climatizzatore nella mia camera fa molto rumore."
+          ],
+          "keyGrammarPointHr": "Kolokacija 'fare rumore' znači bučiti."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Bi li bilo moguće pomaknuti odjavu na podne?",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Sarebbe possibile posticipare il check-out a mezzogiorno?",
+          "acceptableVariants": [
+            "Sarebbe possibile fare il check-out a mezzogiorno?"
+          ],
+          "keyGrammarPointHr": "'Sarebbe possibile' + infinitiv; 'posticipare' znači pomaknuti na kasnije."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Trebala bih dva čista ručnika.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Avrei bisogno di due asciugamani puliti.",
+          "acceptableVariants": [
+            "Mi servirebbero due asciugamani puliti."
+          ],
+          "keyGrammarPointHr": "'Avrei bisogno di' + imenica, uvijek s prijedlogom 'di'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Smireno uloži pritužbu zbog buke u sobi.",
+          "targetItalian": "Vorrei fare un reclamo per il rumore in camera.",
+          "acceptableVariants": [
+            "Vorrei segnalare un problema di rumore in camera."
+          ],
+          "whyExplanationHr": "'Fare un reclamo' je standardna kolokacija, a 'vorrei' drži ton smirenim.",
+          "sampleAnswerHr": "Želio bih uložiti pritužbu zbog buke u sobi."
+        },
+        {
+          "cueHr": "Zatraži buđenje telefonom u šest sati.",
+          "targetItalian": "Mi servirebbe la sveglia alle sei.",
+          "acceptableVariants": [
+            "Potrei avere la sveglia alle sei?"
+          ],
+          "whyExplanationHr": "U hotelu 'la sveglia' znači uslugu buđenja telefonom, a ne samo budilicu na stolu.",
+          "sampleAnswerHr": "Trebalo bi mi buđenje u šest."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.01.L3",
+        "moduleId": "B1.01",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Savjeti i želje među prijateljima",
+        "objectiveHr": "Uvježbati davanje savjeta i izražavanje želja kondicionalom ('dovresti', 'al posto tuo', 'mi piacerebbe') u neformalnom razgovoru o razgledavanju Milana.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "condizionale_presente",
+          "giving_advice",
+          "expressing_wishes"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Savjeti i želje: 'dovresti', 'al posto tuo', 'mi piacerebbe'",
+        "conciseRuleHr": "Za savjet prijatelju talijanski koristi kondicional modalnih glagola: 'dovresti' (trebao bi) je jasan savjet, a 'potresti' (mogao bi) blag prijedlog. Formula 'al posto tuo' + kondicional prvog lica ('io prenderei') predstavlja savjet kao vlastiti izbor. Želje se izražavaju s 'mi piacerebbe' + infinitiv ili 'avrei voglia di' + infinitiv, a bezličan savjet s 'bisognerebbe' ili 'ti converrebbe'.",
+        "quickHookHr": "Talijan rijetko kaže 'moraš'. Radije kaže što bi on učinio na tvom mjestu: 'Io, al posto tuo, andrei in metro.' Tako savjet zvuči kao prijateljska preporuka, a ne kao naredba.",
+        "patternFormula": "dovresti / potresti + infinitiv; al posto tuo + kondicional (io); mi piacerebbe / avrei voglia di + infinitiv",
+        "patternTable": [
+          {
+            "cue": "jasan savjet",
+            "form": "dovresti + infinitiv",
+            "example": "Dovresti prenotare prima."
+          },
+          {
+            "cue": "blag prijedlog",
+            "form": "potresti + infinitiv",
+            "example": "Potresti chiamare domattina."
+          },
+          {
+            "cue": "savjet kroz vlastiti izbor",
+            "form": "al posto tuo + kondicional (io)",
+            "example": "Al posto tuo, prenderei la metro."
+          },
+          {
+            "cue": "upozorenje",
+            "form": "faresti meglio a + infinitiv",
+            "example": "Faresti meglio a evitare il centro."
+          },
+          {
+            "cue": "bezličan savjet",
+            "form": "bisognerebbe / ti converrebbe + infinitiv",
+            "example": "Ti converrebbe comprare un giornaliero."
+          },
+          {
+            "cue": "želja",
+            "form": "mi piacerebbe / avrei voglia di + infinitiv",
+            "example": "Mi piacerebbe vedere il Cenacolo."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izražavanje želje",
+            "croatianLogicHr": "Hrvatski kaže 'volio bih' ili 'voljela bih', s osobom kao subjektom.",
+            "italianLogicHr": "Talijanski kaže 'mi piacerebbe', s osobom u dativu, slično hrvatskom 'bilo bi mi drago'; ako se sviđa nešto u množini, glagol ide u množinu: 'mi piacerebbero'.",
+            "takeawayHr": "Misli na 'bilo bi mi drago' i nećeš pogriješiti u licu glagola."
+          },
+          {
+            "aspectHr": "Trajanje puta",
+            "croatianLogicHr": "Hrvatski kaže 'trebalo bi ti dvadeset minuta', bezlično.",
+            "italianLogicHr": "Talijanski koristi 'metterci' s osobom kao subjektom: 'ci metteresti venti minuti'.",
+            "takeawayHr": "Za vrijeme koje netko potroši na put koristi 'metterci' u odgovarajućem licu."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne prevodite 'volio bih' svaki put kao 'amerei': 'mi piacerebbe' je neutralno, a 'amerei' naglašeno i rjeđe.",
+          "Izraz 'faresti meglio' traži prijedlog 'a' ispred infinitiva: 'faresti meglio a partire presto'.",
+          "'Dovresti' u savjetu ne zvuči strogo kao hrvatsko 'moraš'; za stvarnu obvezu Talijan bi rekao 'devi'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mi piacerebbe di vedere il Cenacolo.",
+            "right": "Mi piacerebbe vedere il Cenacolo.",
+            "explanationHr": "Nakon 'mi piacerebbe' infinitiv dolazi izravno, bez prijedloga 'di'."
+          },
+          {
+            "wrong": "Faresti meglio evitare il centro.",
+            "right": "Faresti meglio a evitare il centro.",
+            "explanationHr": "Izraz 'fare meglio' uvijek se veže prijedlogom 'a' ispred infinitiva."
+          },
+          {
+            "wrong": "Io piacerei visitare la Scala.",
+            "right": "Mi piacerebbe visitare la Scala.",
+            "explanationHr": "Doslovan prijevod 'ja bih volio' stavlja osobu u subjekt, a u talijanskom je osoba u dativu 'mi'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Dovresti prenotare il Cenacolo con largo anticipo.",
+            "translationHr": "Posljednju večeru trebala bi rezervirati dosta unaprijed.",
+            "highlight": "Dovresti"
+          },
+          {
+            "italian": "Al posto tuo, prenderei la metro invece del taxi.",
+            "translationHr": "Na tvom mjestu, uzela bih podzemnu umjesto taksija.",
+            "highlight": "prenderei"
+          },
+          {
+            "italian": "Mi piacerebbe mangiare un vero risotto alla milanese.",
+            "translationHr": "Voljela bih pojesti pravi milanski rižoto.",
+            "highlight": "Mi piacerebbe"
+          },
+          {
+            "italian": "Ti converrebbe comprare un biglietto giornaliero.",
+            "translationHr": "Isplatilo bi ti se kupiti dnevnu kartu.",
+            "highlight": "Ti converrebbe"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "dovere",
+          "italian": "dovresti",
+          "meaningHr": "trebao bi, trebala bi",
+          "partOfSpeechHr": "glagol (2. l. jd. kondicionala)",
+          "usageNoteHr": "Najčešći oblik prijateljskog savjeta; mekši od 'devi'.",
+          "exampleItalian": "Dovresti assolutamente vedere il Duomo al tramonto.",
+          "exampleHr": "Svakako bi trebao vidjeti katedralu u sumrak."
+        },
+        {
+          "lemma": "potere",
+          "italian": "potresti",
+          "meaningHr": "mogao bi, mogla bi",
+          "partOfSpeechHr": "glagol (2. l. jd. kondicionala)",
+          "usageNoteHr": "Blag prijedlog koji sugovorniku ostavlja slobodu izbora.",
+          "exampleItalian": "Potresti chiamare la biglietteria domattina.",
+          "exampleHr": "Mogla bi sutra ujutro nazvati blagajnu."
+        },
+        {
+          "lemma": "al posto tuo",
+          "italian": "al posto tuo",
+          "meaningHr": "na tvom mjestu",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Uz njega ide kondicional prvog lica; formalno je 'al posto Suo'.",
+          "exampleItalian": "Al posto tuo, partirei prima delle otto.",
+          "exampleHr": "Na tvom mjestu, krenuo bih prije osam."
+        },
+        {
+          "lemma": "fare meglio a",
+          "italian": "faresti meglio a",
+          "meaningHr": "bolje bi ti bilo da",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Zvuči kao prijateljsko upozorenje; uvijek s 'a' i infinitivom.",
+          "exampleItalian": "Faresti meglio a portare un ombrello.",
+          "exampleHr": "Bolje bi ti bilo da poneseš kišobran."
+        },
+        {
+          "lemma": "piacere",
+          "italian": "mi piacerebbe",
+          "meaningHr": "volio bih, voljela bih",
+          "partOfSpeechHr": "glagol (3. l. jd. kondicionala)",
+          "usageNoteHr": "Osoba je u dativu ('mi', 'ti', 'gli'), a glagol se slaže s onim što se sviđa.",
+          "exampleItalian": "Mi piacerebbe tanto vedere un'opera alla Scala.",
+          "exampleHr": "Jako bih voljela pogledati operu u Scali."
+        },
+        {
+          "lemma": "avere voglia di",
+          "italian": "avrei voglia di",
+          "meaningHr": "rado bih, imam volje za",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Izražava trenutačnu želju ili raspoloženje; iza njega ide imenica ili infinitiv.",
+          "exampleItalian": "Avrei voglia di un gelato artigianale.",
+          "exampleHr": "Rado bih pojela domaći sladoled."
+        },
+        {
+          "lemma": "bisognare",
+          "italian": "bisognerebbe",
+          "meaningHr": "trebalo bi",
+          "partOfSpeechHr": "bezlični glagol (kondicional)",
+          "usageNoteHr": "Bezličan savjet koji ne upire prstom ni u koga.",
+          "exampleItalian": "Bisognerebbe prenotare almeno due settimane prima.",
+          "exampleHr": "Trebalo bi rezervirati barem dva tjedna unaprijed."
+        },
+        {
+          "lemma": "convenire",
+          "italian": "ti converrebbe",
+          "meaningHr": "isplatilo bi ti se",
+          "partOfSpeechHr": "glagol (3. l. jd. kondicionala)",
+          "usageNoteHr": "Nepravilna osnova 'converr-'; savjet koji ističe praktičnu korist.",
+          "exampleItalian": "Ti converrebbe comprare un abbonamento settimanale.",
+          "exampleHr": "Isplatilo bi ti se kupiti tjednu pretplatu."
+        },
+        {
+          "lemma": "consigliare",
+          "italian": "consigliare",
+          "meaningHr": "savjetovati, preporučiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Veže se s 'di' ispred infinitiva: 'ti consiglio di andare'.",
+          "exampleItalian": "Ti consiglio di visitare la Pinacoteca di Brera.",
+          "exampleHr": "Savjetujem ti da posjetiš Pinakoteku Brera."
+        },
+        {
+          "lemma": "Cenacolo",
+          "italian": "il Cenacolo",
+          "meaningHr": "Posljednja večera (Leonardova freska)",
+          "partOfSpeechHr": "vlastita imenica m. r.",
+          "usageNoteHr": "Milanci tako zovu Leonardovu fresku i prostor u kojem se nalazi.",
+          "exampleItalian": "Per vedere il Cenacolo bisogna prenotare.",
+          "exampleHr": "Da biste vidjeli Posljednju večeru, treba rezervirati."
+        },
+        {
+          "lemma": "tipico",
+          "italian": "tipico",
+          "meaningHr": "tipičan, domaći, tradicionalan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Uz 'qualcosa' dolazi s prijedlogom 'di': 'qualcosa di tipico'.",
+          "exampleItalian": "Vorrei assaggiare qualcosa di tipico milanese.",
+          "exampleHr": "Htjela bih probati nešto tipično milansko."
+        },
+        {
+          "lemma": "spreco",
+          "italian": "lo spreco",
+          "meaningHr": "rasipanje, bacanje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Česta kolokacija je 'uno spreco di soldi' ili 'uno spreco di tempo'.",
+          "exampleItalian": "Il taxi per due fermate è uno spreco di soldi.",
+          "exampleHr": "Taksi za dvije stanice čisto je bacanje novca."
+        },
+        {
+          "lemma": "metterci",
+          "italian": "ci metteresti",
+          "meaningHr": "trebalo bi ti (vremena)",
+          "partOfSpeechHr": "pronominalni glagol (kondicional)",
+          "usageNoteHr": "Subjekt je osoba koja troši vrijeme, a čestica 'ci' ne mijenja oblik.",
+          "exampleItalian": "A piedi ci metteresti mezz'ora.",
+          "exampleHr": "Pješice bi ti trebalo pola sata."
+        },
+        {
+          "lemma": "biglietto giornaliero",
+          "italian": "il biglietto giornaliero",
+          "meaningHr": "dnevna karta",
+          "partOfSpeechHr": "imenica m. r. (izraz)",
+          "usageNoteHr": "Vrijedi cijeli dan u gradskom prijevozu; u govoru samo 'il giornaliero'.",
+          "exampleItalian": "Il biglietto giornaliero vale su metro, tram e autobus.",
+          "exampleHr": "Dnevna karta vrijedi u podzemnoj, tramvaju i autobusu."
+        },
+        {
+          "lemma": "osteria",
+          "italian": "l'osteria",
+          "meaningHr": "gostionica, konoba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Obično jednostavniji i jeftiniji lokal s domaćom kuhinjom.",
+          "exampleItalian": "Sui Navigli c'è un'osteria che fa un ottimo risotto.",
+          "exampleHr": "Na Naviglima postoji gostionica koja radi odličan rižoto."
+        },
+        {
+          "lemma": "guida",
+          "italian": "la guida",
+          "meaningHr": "vodič",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Ženskog je roda i kad je vodič muškarac; 'fare da guida' znači glumiti vodiča.",
+          "exampleItalian": "Marco mi ha fatto da guida per tutta la città.",
+          "exampleHr": "Marco mi je bio vodič po cijelom gradu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana se navečer u hotelskom baru nalazi sa starim prijateljem Marcom, Milancem. Ima pola slobodnog dana i traži savjete što vidjeti i gdje jesti.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Marco",
+            "italian": "Allora, Ana, com'è andata la prima giornata a Milano? Ti piace l'hotel?",
+            "translationHr": "Dakle, Ana, kako je prošao prvi dan u Milanu? Sviđa li ti se hotel?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Benissimo, grazie! Però domani avrei mezza giornata libera e non so cosa fare. Tu cosa mi consiglieresti?",
+            "translationHr": "Odlično, hvala! Ali sutra imam pola slobodnog dana i ne znam što bih. Što bi mi ti savjetovao?",
+            "noteHr": "Kondicional 'consiglieresti' pitanje čini toplijim i manje izravnim."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Beh, dovresti assolutamente vedere il Cenacolo, ma bisognerebbe prenotare settimane prima.",
+            "translationHr": "Pa, svakako bi trebala vidjeti Posljednju večeru, ali trebalo bi rezervirati tjednima unaprijed.",
+            "noteHr": "'Bisognerebbe' je bezličan savjet, ne odnosi se izravno na Anu."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Accidenti, non lo sapevo. Mi piacerebbe tanto vederlo!",
+            "translationHr": "Kvragu, to nisam znala. Baš bih ga voljela vidjeti!",
+            "noteHr": "'Accidenti' je blag uzvik razočaranja, prihvatljiv u svakom društvu."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Potresti provare a chiamare domattina: a volte liberano qualche biglietto. Io, al posto tuo, ci proverei.",
+            "translationHr": "Mogla bi pokušati nazvati sutra ujutro: ponekad se oslobodi poneka karta. Ja bih na tvom mjestu pokušao.",
+            "noteHr": "'Al posto tuo' + kondicional prvog lica tipičan je talijanski savjet."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Va bene, ci provo. E per pranzo? Avrei voglia di qualcosa di tipico, ma non troppo turistico.",
+            "translationHr": "Dobro, pokušat ću. A za ručak? Rado bih nešto tipično, ali ne previše turistički.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Allora faresti meglio a evitare la zona del Duomo. Io andrei in un'osteria sui Navigli e ordinerei un risotto alla milanese.",
+            "translationHr": "Onda bi ti bilo bolje da izbjegneš područje oko katedrale. Ja bih otišao u neku gostionicu na Naviglima i naručio milanski rižoto.",
+            "noteHr": "'Faresti meglio a' zvuči kao prijateljsko upozorenje."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Perfetto! E per spostarmi? Prenderei un taxi, così non perdo tempo.",
+            "translationHr": "Savršeno! A kako da se krećem? Uzela bih taksi, da ne gubim vrijeme.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marco",
+            "italian": "No, dai, sarebbe uno spreco di soldi! Con la metro ci metteresti venti minuti. Ti converrebbe comprare un biglietto giornaliero.",
+            "translationHr": "Ma daj, to bi bilo bacanje novca! Podzemnom bi ti trebalo dvadeset minuta. Isplatilo bi ti se kupiti dnevnu kartu.",
+            "noteHr": "'Ci metteresti' pokazuje kako se trajanje izražava glagolom 'metterci'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Hai ragione. Sai cosa? Verresti con me a pranzo? Così mi faresti anche da guida!",
+            "translationHr": "U pravu si. Znaš što? Bi li došao sa mnom na ručak? Tako bi mi bio i vodič!",
+            "noteHr": "Poziv u kondicionalu ('verresti') ostavlja prijatelju mogućnost da odbije."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Volentieri! Ci vediamo alle dodici e mezza davanti alla Darsena.",
+            "translationHr": "Rado! Vidimo se u dvanaest i trideset ispred Darsene.",
+            "noteHr": "Darsena je staro milansko pristanište na spoju kanala Naviglio."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Se hai mal di testa, ___ riposarti un po'.",
+          "answer": "dovresti",
+          "distractors": [
+            "doveresti",
+            "dovrebbe",
+            "dovreste"
+          ],
+          "translationHr": "Ako te boli glava, trebao bi se malo odmoriti.",
+          "grammarTag": "giving_advice",
+          "explanationHr": "Savjet prijatelju ('hai', 'riposarti') traži drugo lice jednine 'dovresti'.",
+          "whyExplanationHr": "Zamjenica 'ti' u 'riposarti' potvrđuje da se obraćamo s 'tu', a ne s 'Lei' ili 'voi'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Al posto ___, io prenderei la metro.",
+          "answer": "tuo",
+          "distractors": [
+            "tu",
+            "te",
+            "ti"
+          ],
+          "translationHr": "Na tvom mjestu, ja bih uzeo podzemnu.",
+          "grammarTag": "giving_advice",
+          "explanationHr": "Izraz glasi 'al posto tuo', s posvojnim pridjevom iza imenice.",
+          "whyExplanationHr": "Posvojni pridjev ovdje stoji iza imenice jer je riječ o ustaljenom izrazu, slično kao 'a casa mia'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Faresti meglio ___ partire prima delle otto.",
+          "answer": "a",
+          "distractors": [
+            "di",
+            "da",
+            "per"
+          ],
+          "translationHr": "Bolje bi ti bilo da kreneš prije osam.",
+          "grammarTag": "giving_advice",
+          "explanationHr": "Izraz 'fare meglio' veže infinitiv prijedlogom 'a'.",
+          "whyExplanationHr": "Hrvatsko 'bolje da' ne daje nikakav trag o prijedlogu, pa ovaj izraz valja naučiti napamet kao cjelinu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Mi ___ molto visitare la Pinacoteca di Brera.",
+          "answer": "piacerebbe",
+          "distractors": [
+            "piacerei",
+            "piacerebbero",
+            "piaceresti"
+          ],
+          "translationHr": "Jako bih voljela posjetiti Pinakoteku Brera.",
+          "grammarTag": "expressing_wishes",
+          "explanationHr": "Subjekt je infinitiv 'visitare', pa glagol stoji u trećem licu jednine.",
+          "whyExplanationHr": "U talijanskom se ne kaže 'ja bih volio', nego 'meni bi se svidjelo', pa osoba stoji u dativu 'mi'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Marco, con la metro ci ___ solo venti minuti.",
+          "answer": "metteresti",
+          "distractors": [
+            "mettiresti",
+            "metterei",
+            "metterebbero"
+          ],
+          "translationHr": "Marco, podzemnom bi ti trebalo samo dvadeset minuta.",
+          "grammarTag": "condizionale_presente",
+          "explanationHr": "Obraćamo se Marcu s 'tu', pa treba drugo lice 'metteresti'.",
+          "whyExplanationHr": "Kod glagola 'metterci' vrijeme troši osoba, pa se glagol slaže s njom, a ne s brojem minuta."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "consigliare",
+          "tense": "condizionale presente",
+          "person": "tu",
+          "contextSentenceWithBlank": "Tu cosa mi ___ di vedere a Milano?",
+          "conjugatedAnswer": "consiglieresti",
+          "distractors": [
+            "consigliaresti",
+            "consiglieri",
+            "consiglierebbe"
+          ],
+          "translationHr": "Što bi mi ti savjetovao da vidim u Milanu?",
+          "explanationHr": "Glagol na -are mijenja '-a-' u '-e-': 'consiglieresti'.",
+          "whyExplanationHr": "Zamjenica 'tu' na početku jasno traži drugo lice jednine s nastavkom '-esti'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "andare",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Al posto tuo, ___ alla Scala almeno una volta.",
+          "conjugatedAnswer": "andrei",
+          "distractors": [
+            "anderei",
+            "andresti",
+            "andassi"
+          ],
+          "translationHr": "Na tvom mjestu, otišla bih u Scalu barem jednom.",
+          "explanationHr": "Glagol 'andare' ima skraćenu osnovu 'andr-': 'andrei'.",
+          "whyExplanationHr": "Nakon 'al posto tuo' govornik opisuje vlastiti izbor, pa treba prvo lice jednine."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "avere",
+          "tense": "condizionale presente",
+          "person": "noi",
+          "contextSentenceWithBlank": "Io e Marco stasera ___ voglia di un aperitivo sui Navigli.",
+          "conjugatedAnswer": "avremmo",
+          "distractors": [
+            "averemmo",
+            "avrebbe",
+            "avreste"
+          ],
+          "translationHr": "Marco i ja bismo večeras rado otišli na aperitiv na Navigli.",
+          "explanationHr": "Subjekt 'io e Marco' odgovara zamjenici 'noi', pa treba 'avremmo'.",
+          "whyExplanationHr": "Dvostruko 'mm' razlikuje kondicional 'avremmo' od futura 'avremo'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "venire",
+          "tense": "condizionale presente",
+          "person": "tu",
+          "contextSentenceWithBlank": "Marco, ___ con me a pranzo domani?",
+          "conjugatedAnswer": "verresti",
+          "distractors": [
+            "veniresti",
+            "verrei",
+            "verreste"
+          ],
+          "translationHr": "Marco, bi li došao sa mnom sutra na ručak?",
+          "explanationHr": "Nepravilna osnova 'verr-' i nastavak '-esti' daju 'verresti'.",
+          "whyExplanationHr": "Poziv u kondicionalu zvuči mekše od prezenta 'vieni?' jer prijatelju ostavlja prostor da odbije."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "convenire",
+          "tense": "condizionale presente",
+          "person": "3. l. jd. (bezlično)",
+          "contextSentenceWithBlank": "Ti ___ comprare un abbonamento settimanale.",
+          "conjugatedAnswer": "converrebbe",
+          "distractors": [
+            "converresti",
+            "convenirebbe",
+            "converrebbero"
+          ],
+          "translationHr": "Isplatilo bi ti se kupiti tjednu pretplatu.",
+          "explanationHr": "Subjekt je infinitiv 'comprare', pa glagol stoji u trećem licu jednine.",
+          "whyExplanationHr": "Kao i 'venire', glagol 'convenire' ima nepravilnu osnovu s udvojenim 'rr'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Trebao bi rezervirati kartu dosta unaprijed.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Dovresti prenotare il biglietto con largo anticipo.",
+          "acceptableVariants": [
+            "Dovresti prenotare il biglietto molto prima."
+          ],
+          "keyGrammarPointHr": "Savjet: 'dovresti' + infinitiv."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Na tvom mjestu, uzeo bih podzemnu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Al posto tuo, prenderei la metro.",
+          "acceptableVariants": [
+            "Al tuo posto, prenderei la metropolitana."
+          ],
+          "keyGrammarPointHr": "'Al posto tuo' + kondicional prvog lica."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Voljela bih probati pravi milanski rižoto.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi piacerebbe assaggiare un vero risotto alla milanese.",
+          "acceptableVariants": [
+            "Vorrei assaggiare un vero risotto alla milanese."
+          ],
+          "keyGrammarPointHr": "Želja: 'mi piacerebbe' + infinitiv, bez prijedloga."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Bolje bi ti bilo da izbjegavaš centar u podne.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Faresti meglio a evitare il centro a mezzogiorno.",
+          "acceptableVariants": [
+            "Faresti meglio a non andare in centro a mezzogiorno."
+          ],
+          "keyGrammarPointHr": "Upozorenje: 'faresti meglio a' + infinitiv."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj prijatelja što bi ti savjetovao da posjetiš.",
+          "targetItalian": "Tu cosa mi consiglieresti di visitare?",
+          "acceptableVariants": [
+            "Cosa mi consiglieresti di vedere?"
+          ],
+          "whyExplanationHr": "'Consigliare' traži 'di' ispred infinitiva, a kondicional pitanje čini mekšim.",
+          "sampleAnswerHr": "Što bi mi ti preporučio da posjetim?"
+        },
+        {
+          "cueHr": "Reci da bi rado popio nešto tipično.",
+          "targetItalian": "Avrei voglia di bere qualcosa di tipico.",
+          "acceptableVariants": [
+            "Mi piacerebbe bere qualcosa di tipico."
+          ],
+          "whyExplanationHr": "Nakon 'qualcosa' pridjev dolazi s prijedlogom 'di': 'qualcosa di tipico'.",
+          "sampleAnswerHr": "Imao bih želju popiti nešto tipično."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.01.L4",
+        "moduleId": "B1.01",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Diplomatski zahtjevi kod konsijerža",
+        "objectiveHr": "Voditi diplomatski razgovor s hotelskim konsijeržom, prihvatiti alternativu umjesto odbijenog zahtjeva i prirodno prijeći s formalnog 'Lei' na prijateljsko 'tu'.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "condizionale_presente",
+          "polite_softening",
+          "register_shift"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Prebacivanje registra: 'Le andrebbe?' i 'Ti andrebbe?'",
+        "conciseRuleHr": "Kondicional je isti alat i u formalnom i u neformalnom razgovoru, a mijenjaju se samo lice glagola i zamjenica. S osobom kojoj persirate koristite treće lice jednine i zamjenice 'Le' i 'La' ('Le andrebbe?', 'Mi metterebbe in lista?'), a s prijateljem drugo lice i 'ti' ('Ti andrebbe?', 'Mi metteresti?'). Kad zahtjev nije moguće ispuniti, odbijanje se ublažava kondicionalom i odmah se nudi alternativa: 'Purtroppo è esaurito, però Le proporrei...'.",
+        "quickHookHr": "Kod 'andare' i 'servire' glagol se ne mijenja, mijenja se samo zamjenica: 'Le andrebbe?' za gospodina na recepciji, 'Ti andrebbe?' za prijatelja. Kod 'potere', 'volere' i 'fare' mijenja se i nastavak: 'potrebbe' prema 'potresti'.",
+        "patternFormula": "Lei: Le / La + glagol u 3. l. jd. kondicionala; tu: ti + glagol u 2. l. jd. kondicionala",
+        "patternTable": [
+          {
+            "cue": "Lei, ponuda",
+            "form": "Le andrebbe di + infinitiv?",
+            "example": "Le andrebbe di cenare alle otto?"
+          },
+          {
+            "cue": "tu, ponuda",
+            "form": "Ti andrebbe di + infinitiv?",
+            "example": "Ti andrebbe di cenare con me?"
+          },
+          {
+            "cue": "Lei, molba",
+            "form": "Mi metterebbe...?",
+            "example": "Mi metterebbe in lista d'attesa?"
+          },
+          {
+            "cue": "tu, molba",
+            "form": "Mi metteresti...?",
+            "example": "Mi metteresti in lista anche tu?"
+          },
+          {
+            "cue": "Lei, preporuka",
+            "form": "Le consiglierei di + infinitiv",
+            "example": "Le consiglierei di assaggiare la cotoletta."
+          },
+          {
+            "cue": "tu, preporuka",
+            "form": "Ti consiglierei di + infinitiv",
+            "example": "Ti consiglierei di prendere la metro."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Persiranje",
+            "croatianLogicHr": "Hrvatski persira drugim licem množine: 'Biste li mi rezervirali stol?'",
+            "italianLogicHr": "Talijanski persira trećim licem jednine i zamjenicom 'Lei': 'Mi prenoterebbe un tavolo?'",
+            "takeawayHr": "Kad persiraš, govori kao da pričaš o trećoj osobi: 'potrebbe', 'vorrebbe', 'Le'."
+          },
+          {
+            "aspectHr": "Uljudno odbijanje",
+            "croatianLogicHr": "Hrvatski uslužni govor često odbija izravno: 'Nema više karata.'",
+            "italianLogicHr": "Talijanska uslužna kultura gotovo uvijek dodaje 'purtroppo' i alternativu u kondicionalu: 'Purtroppo è esaurito, però potrei...'",
+            "takeawayHr": "Odbijanje bez alternative zvuči hladno, zato uvijek ponudi 'però potrei'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne prevodite hrvatsko persiranje s 'voi': 'Potreste aiutarmi?' upućeno jednoj osobi zvuči staromodno ili regionalno, a standardno je 'Potrebbe aiutarmi?'.",
+          "Ne miješajte 'tu' i 'Lei' s istom osobom: ako ste počeli s 'Le', ostanite pri tome dok vam sugovornik ne ponudi 'possiamo darci del tu'.",
+          "'Ti andrebbe' u značenju 'bi li ti se dalo' traži prijedlog 'di' ispred infinitiva: 'Ti andrebbe di uscire?'"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Signor Bellini, mi prenoteresti un tavolo?",
+            "right": "Signor Bellini, mi prenoterebbe un tavolo?",
+            "explanationHr": "Obraćanje sa 'signor' traži formalno treće lice, a ne prisno drugo lice."
+          },
+          {
+            "wrong": "Ti andrebbe cenare con me?",
+            "right": "Ti andrebbe di cenare con me?",
+            "explanationHr": "Izraz 'andare di' u značenju 'dati se, htjeti' uvijek traži 'di' ispred infinitiva."
+          },
+          {
+            "wrong": "Ti ringrazio infinitamente, signor Bellini.",
+            "right": "La ringrazio infinitamente, signor Bellini.",
+            "explanationHr": "Uz formalno obraćanje izravni objekt je 'La', a ne prisno 'ti'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Le andrebbe bene un tavolo alle otto e mezza?",
+            "translationHr": "Bi li Vam odgovarao stol u pola devet?",
+            "highlight": "Le andrebbe"
+          },
+          {
+            "italian": "Ti andrebbe di venire a cena con me stasera?",
+            "translationHr": "Bi li ti se dalo doći sa mnom na večeru večeras?",
+            "highlight": "Ti andrebbe di"
+          },
+          {
+            "italian": "Purtroppo è esaurito, però Le proporrei un'alternativa.",
+            "translationHr": "Nažalost, rasprodano je, ali predložio bih Vam alternativu.",
+            "highlight": "Le proporrei"
+          },
+          {
+            "italian": "Le consiglierei di assaggiare la cotoletta.",
+            "translationHr": "Preporučio bih Vam da probate milanski odrezak.",
+            "highlight": "Le consiglierei"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "essere utile",
+          "italian": "essere utile",
+          "meaningHr": "biti od pomoći",
+          "partOfSpeechHr": "glagolski izraz",
+          "usageNoteHr": "Profinjena formula konsijerža: 'In cosa posso esserLe utile?'",
+          "exampleItalian": "In cosa posso esserLe utile, signora?",
+          "exampleHr": "Kako Vam mogu biti od pomoći, gospođo?"
+        },
+        {
+          "lemma": "esaurito",
+          "italian": "esaurito",
+          "meaningHr": "rasprodan",
+          "partOfSpeechHr": "pridjev (particip)",
+          "usageNoteHr": "Za predstave i karte; za osobu znači 'iscrpljen'.",
+          "exampleItalian": "Lo spettacolo di stasera è esaurito.",
+          "exampleHr": "Večerašnja predstava je rasprodana."
+        },
+        {
+          "lemma": "lista d'attesa",
+          "italian": "la lista d'attesa",
+          "meaningHr": "lista čekanja",
+          "partOfSpeechHr": "imenica ž. r. (izraz)",
+          "usageNoteHr": "Kaže se 'mettere in lista d'attesa', bez člana iza 'in'.",
+          "exampleItalian": "Posso metterLa in lista d'attesa per stasera.",
+          "exampleHr": "Mogu Vas staviti na listu čekanja za večeras."
+        },
+        {
+          "lemma": "prova generale",
+          "italian": "la prova generale",
+          "meaningHr": "generalna proba",
+          "partOfSpeechHr": "imenica ž. r. (izraz)",
+          "usageNoteHr": "U Scali su generalne probe ponekad otvorene za publiku po nižoj cijeni.",
+          "exampleItalian": "La prova generale è giovedì pomeriggio.",
+          "exampleHr": "Generalna proba je u četvrtak poslijepodne."
+        },
+        {
+          "lemma": "proporre",
+          "italian": "proporrei",
+          "meaningHr": "predložio bih",
+          "partOfSpeechHr": "glagol (1. l. jd. kondicionala)",
+          "usageNoteHr": "Nepravilna osnova 'proporr-'; savršena za nuđenje alternative.",
+          "exampleItalian": "Le proporrei un tavolo sulla terrazza.",
+          "exampleHr": "Predložio bih Vam stol na terasi."
+        },
+        {
+          "lemma": "senz'altro",
+          "italian": "senz'altro",
+          "meaningHr": "svakako, bez sumnje",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Elegantniji od 'certo', vrlo čest u uslužnom govoru.",
+          "exampleItalian": "Senz'altro, ci penso io.",
+          "exampleHr": "Svakako, ja ću se za to pobrinuti."
+        },
+        {
+          "lemma": "nel frattempo",
+          "italian": "nel frattempo",
+          "meaningHr": "u međuvremenu",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Povezuje dvije radnje koje teku usporedno.",
+          "exampleItalian": "Nel frattempo Le prenoto un tavolo per cena.",
+          "exampleHr": "U međuvremenu ću Vam rezervirati stol za večeru."
+        },
+        {
+          "lemma": "appartato",
+          "italian": "appartato",
+          "meaningHr": "povučen, izdvojen, na mirnom mjestu",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Za stol ili kutak gdje se može mirno razgovarati.",
+          "exampleItalian": "Preferiremmo un tavolo un po' appartato.",
+          "exampleHr": "Radije bismo stol malo podalje od gužve."
+        },
+        {
+          "lemma": "specialità della casa",
+          "italian": "la specialità della casa",
+          "meaningHr": "specijalitet kuće",
+          "partOfSpeechHr": "imenica ž. r. (izraz)",
+          "usageNoteHr": "Imenica 'specialità' je nepromjenjiva u množini.",
+          "exampleItalian": "La specialità della casa è il risotto allo zafferano.",
+          "exampleHr": "Specijalitet kuće je rižoto sa šafranom."
+        },
+        {
+          "lemma": "cotoletta",
+          "italian": "la cotoletta",
+          "meaningHr": "milanski pohani odrezak",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "'Cotoletta alla milanese' je teleći odrezak s kosti, pohan na maslacu.",
+          "exampleItalian": "A Milano la cotoletta si serve con l'osso.",
+          "exampleHr": "U Milanu se odrezak jede s kosti."
+        },
+        {
+          "lemma": "andare",
+          "italian": "ti andrebbe di",
+          "meaningHr": "bi li ti se dalo, bi li htio",
+          "partOfSpeechHr": "glagolski izraz (kondicional)",
+          "usageNoteHr": "Neformalan, topao poziv; formalno je 'Le andrebbe di'.",
+          "exampleItalian": "Ti andrebbe di fare due passi in Galleria?",
+          "exampleHr": "Bi li ti se dalo malo prošetati Galerijom?"
+        },
+        {
+          "lemma": "pazzesco",
+          "italian": "pazzesco",
+          "meaningHr": "lud, nevjerojatan",
+          "partOfSpeechHr": "pridjev (razgovorno)",
+          "usageNoteHr": "Pojačava imenicu: 'un traffico pazzesco' znači luda gužva.",
+          "exampleItalian": "Stamattina c'era un traffico pazzesco in tangenziale.",
+          "exampleHr": "Jutros je na obilaznici bila luda gužva."
+        },
+        {
+          "lemma": "entro",
+          "italian": "entro",
+          "meaningHr": "do (krajnjeg roka), unutar",
+          "partOfSpeechHr": "prijedlog",
+          "usageNoteHr": "Označava rok do kojeg se nešto mora dogoditi.",
+          "exampleItalian": "Dovrei essere a casa entro le undici.",
+          "exampleHr": "Trebao bih biti kod kuće do jedanaest."
+        },
+        {
+          "lemma": "ringraziare",
+          "italian": "La ringrazio",
+          "meaningHr": "zahvaljujem Vam",
+          "partOfSpeechHr": "glagol (formalno)",
+          "usageNoteHr": "Glagol traži izravni objekt: 'La ringrazio', a ne 'Le ringrazio'.",
+          "exampleItalian": "La ringrazio per la Sua disponibilità.",
+          "exampleHr": "Zahvaljujem Vam na susretljivosti."
+        },
+        {
+          "lemma": "infinitamente",
+          "italian": "infinitamente",
+          "meaningHr": "beskrajno, od srca",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Pojačava zahvalu u svečanijem tonu.",
+          "exampleItalian": "Grazie infinitamente per il Suo aiuto.",
+          "exampleHr": "Beskrajno hvala na Vašoj pomoći."
+        },
+        {
+          "lemma": "ritardo",
+          "italian": "il ritardo",
+          "meaningHr": "kašnjenje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Kaže se 'essere in ritardo' (kasniti) i 'scusa il ritardo'.",
+          "exampleItalian": "Scusa il ritardo, ho perso l'autobus.",
+          "exampleHr": "Oprosti što kasnim, propustio sam autobus."
+        },
+        {
+          "lemma": "tranquillo",
+          "italian": "tranquillo",
+          "meaningHr": "miran; bez brige",
+          "partOfSpeechHr": "pridjev / uzvik",
+          "usageNoteHr": "Kao uzvik 'Tranquillo!' znači 'Ništa zato, bez brige!' i slaže se u rodu sa sugovornikom.",
+          "exampleItalian": "Tranquillo, ti aspetto volentieri.",
+          "exampleHr": "Bez brige, rado ću te pričekati."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Sljedećeg jutra Ana se obraća hotelskom konsijeržu, gospodinu Belliniju, jer bi željela otići u Scalu i rezervirati večeru. Usred razgovora stiže njezin prijatelj Marco.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Bellini",
+            "italian": "Buongiorno, signora Horvat. In cosa posso esserLe utile?",
+            "translationHr": "Dobro jutro, gospođo Horvat. Kako Vam mogu biti od pomoći?",
+            "noteHr": "Ovo je jedna od najprofinjenijih formula u talijanskoj uslužnoj djelatnosti."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Buongiorno! Avrei una domanda un po' difficile: mi piacerebbe andare alla Scala stasera. Ci sarebbero ancora dei biglietti?",
+            "translationHr": "Dobro jutro! Imala bih malo težak upit: voljela bih večeras otići u Scalu. Bi li još bilo karata?",
+            "noteHr": "'Ci sarebbero' priprema sugovornika na mogući negativan odgovor."
+          },
+          {
+            "speaker": "Bellini",
+            "italian": "Purtroppo lo spettacolo di stasera è esaurito. Però potrei metterLa in lista d'attesa, oppure Le proporrei la prova generale di giovedì.",
+            "translationHr": "Nažalost, večerašnja predstava je rasprodana. Ali mogao bih Vas staviti na listu čekanja, ili bih Vam predložio generalnu probu u četvrtak.",
+            "noteHr": "Klasičan obrazac: 'purtroppo' + odbijanje + alternativa u kondicionalu."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Giovedì purtroppo non sarò più a Milano. Mi metterebbe in lista d'attesa, per favore?",
+            "translationHr": "U četvrtak nažalost više neću biti u Milanu. Biste li me stavili na listu čekanja, molim Vas?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Bellini",
+            "italian": "Senz'altro. Nel frattempo, Le servirebbe un tavolo per cena? Conosco un ristorante ottimo qui vicino.",
+            "translationHr": "Svakako. U međuvremenu, biste li trebali stol za večeru? Znam izvrstan restoran ovdje u blizini.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sarebbe fantastico. Saremmo in due, verso le otto e mezza, e preferiremmo un tavolo un po' appartato.",
+            "translationHr": "Bilo bi fantastično. Bili bismo dvoje, oko pola devet, i radije bismo stol malo podalje od gužve.",
+            "noteHr": "'Saremmo in due' je uobičajen način da se kaže broj osoba pri rezervaciji."
+          },
+          {
+            "speaker": "Bellini",
+            "italian": "Ecco fatto: tavolo per due alle venti e trenta. Le consiglierei di assaggiare la cotoletta, è la specialità della casa.",
+            "translationHr": "Gotovo: stol za dvoje u dvadeset i trideset. Preporučio bih Vam da probate milanski odrezak, specijalitet je kuće.",
+            "noteHr": "'Ecco fatto' znači 'evo, riješeno' i zvuči vrlo prirodno."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Ciao Ana! Scusa il ritardo, c'era un traffico pazzesco.",
+            "translationHr": "Bok Ana! Oprosti što kasnim, bila je luda gužva.",
+            "noteHr": "Marco koristi neformalno 'scusa', a ne formalno 'scusi'."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ciao! Tranquillo. Senti, stasera ti andrebbe di cenare con me? Ho appena prenotato un tavolo.",
+            "translationHr": "Bok! Bez brige. Slušaj, bi li ti se dalo večeras večerati sa mnom? Upravo sam rezervirala stol.",
+            "noteHr": "Ana se odmah prebacuje na 'tu': 'ti andrebbe' umjesto 'Le andrebbe'."
+          },
+          {
+            "speaker": "Marco",
+            "italian": "Volentieri, ma dovrei essere a casa entro le undici: domani lavoro presto. Ti andrebbe bene?",
+            "translationHr": "Rado, ali trebao bih biti kod kuće do jedanaest: sutra rano radim. Bi li ti to odgovaralo?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Certo. Signor Bellini, La ringrazio infinitamente: è stato davvero gentilissimo.",
+            "translationHr": "Naravno. Gospodine Bellini, od srca Vam zahvaljujem: bili ste zaista iznimno ljubazni.",
+            "noteHr": "Vraćajući se konsijeržu, Ana se vraća i formalnom 'La'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Signora, Le ___ un tavolo vicino alla finestra?",
+          "answer": "andrebbe bene",
+          "distractors": [
+            "andresti bene",
+            "andrei bene",
+            "anderebbe bene"
+          ],
+          "translationHr": "Gospođo, bi li Vam odgovarao stol kraj prozora?",
+          "grammarTag": "register_shift",
+          "explanationHr": "Subjekt je 'un tavolo', pa glagol stoji u trećem licu jednine 'andrebbe'.",
+          "whyExplanationHr": "Osoba kojoj nešto odgovara stoji u dativu 'Le', pa se glagol ne mijenja prema sugovorniku."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Ciao Marco, ti andrebbe ___ fare un giro in Galleria?",
+          "answer": "di",
+          "distractors": [
+            "a",
+            "da",
+            "per"
+          ],
+          "translationHr": "Bok Marco, bi li ti se dalo prošetati Galerijom?",
+          "grammarTag": "register_shift",
+          "explanationHr": "Izraz 'andare di' u značenju 'dati se' veže infinitiv prijedlogom 'di'.",
+          "whyExplanationHr": "Bez 'di' rečenica zvuči kao kalk hrvatskog 'bi li ti se dalo prošetati' i Talijanu para uši."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Purtroppo lo spettacolo è ___, ma posso metterLa in lista d'attesa.",
+          "answer": "esaurito",
+          "distractors": [
+            "esausto",
+            "esaurente",
+            "eseguito"
+          ],
+          "translationHr": "Nažalost, predstava je rasprodana, ali mogu Vas staviti na listu čekanja.",
+          "grammarTag": "polite_softening",
+          "explanationHr": "Za rasprodane karte i predstave koristi se 'esaurito'.",
+          "whyExplanationHr": "'Esausto' znači iscrpljen i koristi se za ljude, a ne za predstave."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Signor Bellini, ___ ringrazio di cuore per l'aiuto.",
+          "answer": "La",
+          "distractors": [
+            "Le",
+            "Ti",
+            "Gli"
+          ],
+          "translationHr": "Gospodine Bellini, od srca Vam zahvaljujem na pomoći.",
+          "grammarTag": "register_shift",
+          "explanationHr": "Glagol 'ringraziare' traži izravni objekt, a formalni izravni objekt je 'La'.",
+          "whyExplanationHr": "Hrvatsko 'zahvaljujem Vam' s dativom navodi na 'Le', ali talijanski glagol zahvaljuje nekoga, a ne nekome."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Ciao Ana, scusa il ___, c'era un traffico pazzesco!",
+          "answer": "ritardo",
+          "distractors": [
+            "ritiro",
+            "ritorno",
+            "riguardo"
+          ],
+          "translationHr": "Bok Ana, oprosti što kasnim, bila je luda gužva!",
+          "grammarTag": "register_shift",
+          "explanationHr": "Ustaljena isprika za kašnjenje glasi 'scusa il ritardo'.",
+          "whyExplanationHr": "Talijanski se ispričava imenicom ('il ritardo'), dok hrvatski koristi glagol ('što kasnim')."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "proporre",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Purtroppo è tutto pieno, però Le ___ un'alternativa.",
+          "conjugatedAnswer": "proporrei",
+          "distractors": [
+            "proponerei",
+            "proporresti",
+            "proporrebbe"
+          ],
+          "translationHr": "Nažalost, sve je puno, ali predložio bih Vam alternativu.",
+          "explanationHr": "Glagol 'proporre' ima nepravilnu osnovu 'proporr-'.",
+          "whyExplanationHr": "Glagoli izvedeni od 'porre' ('proporre', 'comporre') čuvaju udvojeno 'rr' u futuru i kondicionalu."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "mettere",
+          "tense": "condizionale presente",
+          "person": "Lei (formalno)",
+          "contextSentenceWithBlank": "Signore, mi ___ in lista d'attesa, per favore?",
+          "conjugatedAnswer": "metterebbe",
+          "distractors": [
+            "metteresti",
+            "mettirebbe",
+            "metterei"
+          ],
+          "translationHr": "Gospodine, biste li me stavili na listu čekanja, molim Vas?",
+          "explanationHr": "Obraćanje sa 'Signore' traži formalno treće lice 'metterebbe'.",
+          "whyExplanationHr": "Talijansko persiranje koristi treće lice jednine, pa 'metteresti' ovdje zvuči prisno i neprikladno."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "condizionale presente",
+          "person": "noi",
+          "contextSentenceWithBlank": "___ in due, verso le otto e mezza.",
+          "conjugatedAnswer": "Saremmo",
+          "distractors": [
+            "Sarebbero",
+            "Saressimo",
+            "Sareste"
+          ],
+          "translationHr": "Bili bismo dvoje, oko pola devet.",
+          "explanationHr": "Kondicional glagola 'essere' za 'noi' glasi 'saremmo'.",
+          "whyExplanationHr": "Kondicional pri rezervaciji zvuči kao uljudan upit, a ne kao gotova činjenica."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "dovere",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Volentieri, ma ___ essere a casa entro le undici.",
+          "conjugatedAnswer": "dovrei",
+          "distractors": [
+            "doverei",
+            "dovresti",
+            "dovrebbero"
+          ],
+          "translationHr": "Rado, ali trebao bih biti kod kuće do jedanaest.",
+          "explanationHr": "Za 'io' kondicional glagola 'dovere' glasi 'dovrei'.",
+          "whyExplanationHr": "Kondicional ublažava ograničenje, pa Marco ne zvuči kao da odbija poziv."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "preferire",
+          "tense": "condizionale presente",
+          "person": "noi",
+          "contextSentenceWithBlank": "Se possibile, ___ un tavolo un po' appartato.",
+          "conjugatedAnswer": "preferiremmo",
+          "distractors": [
+            "preferiressimo",
+            "preferirebbero",
+            "preferireste"
+          ],
+          "translationHr": "Ako je moguće, radije bismo stol malo podalje od gužve.",
+          "explanationHr": "Za 'noi' kondicional glasi 'preferiremmo', s dvostrukim 'm'.",
+          "whyExplanationHr": "'Se possibile' i kondicional zajedno čine želju vrlo diskretnom."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Bi li ti se dalo večerati sa mnom večeras?",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Ti andrebbe di cenare con me stasera?",
+          "acceptableVariants": [
+            "Stasera ti andrebbe di cenare con me?"
+          ],
+          "keyGrammarPointHr": "Neformalni poziv: 'ti andrebbe di' + infinitiv."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Biste li me stavili na listu čekanja?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mi metterebbe in lista d'attesa?",
+          "acceptableVariants": [
+            "Potrebbe mettermi in lista d'attesa?"
+          ],
+          "keyGrammarPointHr": "Formalna molba u trećem licu jednine kondicionala."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Preporučio bih Vam da probate specijalitet kuće.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Le consiglierei di assaggiare la specialità della casa.",
+          "acceptableVariants": [
+            "Le consiglierei di provare la specialità della casa."
+          ],
+          "keyGrammarPointHr": "Formalna preporuka: 'Le consiglierei di' + infinitiv."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Gospodine Bellini, od srca Vam zahvaljujem.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Signor Bellini, La ringrazio di cuore.",
+          "acceptableVariants": [
+            "Signor Bellini, La ringrazio infinitamente."
+          ],
+          "keyGrammarPointHr": "'Ringraziare' traži izravni objekt: formalno 'La'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj konsijerža ima li još karata za večerašnju predstavu.",
+          "targetItalian": "Ci sarebbero ancora dei biglietti per stasera?",
+          "acceptableVariants": [
+            "Sarebbero ancora disponibili dei biglietti per stasera?"
+          ],
+          "whyExplanationHr": "'Ci sarebbero' ublažava pitanje i ostavlja sugovorniku prostor da kaže ne.",
+          "sampleAnswerHr": "Bi li još bilo karata za večeras?"
+        },
+        {
+          "cueHr": "Pozovi prijatelja na aperitiv.",
+          "targetItalian": "Ti andrebbe di prendere un aperitivo con me?",
+          "acceptableVariants": [
+            "Ti andrebbe un aperitivo insieme?"
+          ],
+          "whyExplanationHr": "S prijateljem koristiš 'ti', a s infinitivom obavezno dodaješ 'di'.",
+          "sampleAnswerHr": "Bi li ti odgovaralo popiti aperitiv sa mnom?"
+        },
+        {
+          "cueHr": "Uljudno odbij prijedlog jer u četvrtak više nisi u Milanu.",
+          "targetItalian": "Purtroppo giovedì non sarò più a Milano.",
+          "acceptableVariants": [
+            "Mi dispiace, ma giovedì non sarò più a Milano."
+          ],
+          "whyExplanationHr": "'Purtroppo' na početku odmah signalizira žaljenje i ublažava odbijanje.",
+          "sampleAnswerHr": "Nažalost u četvrtak više neću biti u Milanu."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratku e-poruku recepciji milanskog hotela prije dolaska. Uljudno zatraži mirnu sobu, pitaj je li moguća kasnija odjava i zamoli preporuku za restoran, koristeći barem tri različita oblika kondicionala.",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "uljudna želja s 'vorrei' ili 'preferirei'",
+          "upit 'Sarebbe possibile' + infinitiv",
+          "formalna molba 'Potrebbe' ili 'Mi saprebbe' + infinitiv",
+          "formalan završetak 'La ringrazio' ili 'Gradirei una conferma'"
+        ],
+        "modelResponseItalian": "Gentile reception, arriverò venerdì sera e vorrei una camera tranquilla, possibilmente lontana dall'ascensore. Sarebbe possibile posticipare il check-out di domenica a mezzogiorno? Mi saprebbe anche consigliare un ristorante tipico in zona Brera? La ringrazio in anticipo e gradirei una breve conferma.",
+        "modelResponseHr": "Poštovana recepcijo, stižem u petak navečer i željela bih mirnu sobu, po mogućnosti podalje od dizala. Bi li bilo moguće u nedjelju odjavu pomaknuti na podne? Biste li mi mogli preporučiti i neki tipičan restoran u četvrti Brera? Unaprijed zahvaljujem i bila bih zahvalna na kratkoj potvrdi."
+      }
+    }
+  ]
+}

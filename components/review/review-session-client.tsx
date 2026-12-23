@@ -790,10 +790,10 @@ export function ReviewSessionClient({
     : "";
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-[#FAF9F6] text-foreground dark:bg-[#0D1512]">
+    <div className="flex h-dvh flex-col overflow-hidden bg-[#FDF8EE] text-foreground dark:bg-[#141210]">
       {/* Top Session Header */}
       <header
-        className="shrink-0 border-b border-black/[0.06] bg-[#FAF9F6]/85 px-4 pb-3 backdrop-blur-xl backdrop-saturate-150 dark:border-white/[0.08] dark:bg-[#0D1512]/85"
+        className="shrink-0 border-b-[1.5px] border-parla-ink bg-[#FDF8EE] px-4 pb-3 dark:bg-[#141210]"
         style={{
           paddingTop:
             "max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.5rem))",
@@ -871,13 +871,13 @@ export function ReviewSessionClient({
               {queue.length > 2 && (
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 top-0 bottom-6 translate-y-5 scale-[0.92] rounded-[28px] border border-black/[0.06] bg-white/70 opacity-30 shadow-xs dark:border-white/[0.08] dark:bg-[#13201B]/70"
+                  className="parla-card pointer-events-none absolute inset-x-0 top-0 bottom-6 translate-y-5 scale-[0.92] rounded-[28px] bg-card opacity-45"
                 />
               )}
               {queue.length > 1 && (
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 top-0 bottom-6 translate-y-2.5 scale-[0.96] rounded-[28px] border border-black/[0.07] bg-white/85 opacity-60 shadow-sm dark:border-white/[0.09] dark:bg-[#13201B]/85"
+                  className="parla-card pointer-events-none absolute inset-x-0 top-0 bottom-6 translate-y-2.5 scale-[0.96] rounded-[28px] bg-card opacity-75"
                 />
               )}
 
@@ -948,7 +948,7 @@ export function ReviewSessionClient({
                         if (!isRevealed) handleReveal();
                       }}
                       className={cn(
-                        "rounded-[28px] border border-black/[0.08] bg-white p-6 shadow-[0_12px_36px_-12px_rgba(27,67,50,0.12)] dark:border-white/[0.1] dark:bg-[#13201B]",
+                        "parla-card rounded-[28px] bg-card p-6",
                         !isRevealed && "cursor-pointer"
                       )}
                     >
@@ -996,7 +996,7 @@ export function ReviewSessionClient({
                         aria-hidden={isRevealed}
                         style={{ backfaceVisibility: "hidden" }}
                         className={cn(
-                          "col-start-1 row-start-1 flex min-h-[340px] flex-col justify-between rounded-[28px] border border-black/[0.08] bg-white p-6 shadow-[0_12px_36px_-12px_rgba(27,67,50,0.12)] transition-shadow hover:shadow-[0_16px_40px_-12px_rgba(27,67,50,0.16)] dark:border-white/[0.1] dark:bg-[#13201B]",
+                          "parla-card col-start-1 row-start-1 flex min-h-[340px] flex-col justify-between rounded-[28px] bg-card p-6",
                           !isRevealed ? "cursor-pointer" : "pointer-events-none"
                         )}
                       >
@@ -1016,7 +1016,7 @@ export function ReviewSessionClient({
                           transform: "rotateY(180deg)",
                         }}
                         className={cn(
-                          "col-start-1 row-start-1 flex min-h-[340px] flex-col justify-between rounded-[28px] border border-black/[0.08] bg-white p-6 shadow-[0_12px_36px_-12px_rgba(27,67,50,0.12)] dark:border-white/[0.1] dark:bg-[#13201B]",
+                          "parla-card col-start-1 row-start-1 flex min-h-[340px] flex-col justify-between rounded-[28px] bg-card p-6",
                           isRevealed ? "pointer-events-auto" : "pointer-events-none"
                         )}
                       >
@@ -1091,7 +1091,7 @@ export function ReviewSessionClient({
       {/* Bottom Action Dock: Reveal or 4-Column Color-Coded Rating Buttons */}
       {!loading && currentCard && (
         <footer
-          className="shrink-0 border-t border-black/[0.06] bg-[#FAF9F6]/90 px-4 pt-3 backdrop-blur-xl backdrop-saturate-150 dark:border-white/[0.08] dark:bg-[#0D1512]/90"
+          className="shrink-0 border-t-[1.5px] border-parla-ink bg-[#FDF8EE] px-4 pt-3 dark:bg-[#141210]"
           style={{
             paddingBottom:
               "max(0.875rem, calc(env(safe-area-inset-bottom, 0px) + 0.5rem))",
@@ -1099,7 +1099,7 @@ export function ReviewSessionClient({
         >
           <div className="mx-auto flex w-full max-w-xl flex-col gap-2">
             {!isRevealed ? (
-              <Button size="lg" onClick={handleReveal} className="min-h-12 w-full gap-2 rounded-2xl">
+              <Button variant="ochre" size="lg" onClick={handleReveal} className="min-h-12 w-full gap-2 rounded-2xl">
                 <Eye aria-hidden="true" className="size-4" />
                 <span>Pokaži prijevod</span>
                 <KeycapBadge className="ml-1">Enter</KeycapBadge>
@@ -1115,32 +1115,32 @@ export function ReviewSessionClient({
                           label: "Ne znam",
                           interval: previewIntervals.again,
                           tone:
-                            "border-rose-500/25 bg-rose-500/[0.08] text-rose-800 hover:bg-rose-500/[0.14] dark:border-rose-400/25 dark:bg-rose-500/[0.12] dark:text-rose-200",
-                          subTone: "text-rose-700/80 dark:text-rose-300/80",
+                            "bg-poster-terracotta-tint text-[#9E3B1B] dark:text-[#FAF5EB]",
+                          subTone: "text-[#9E3B1B]/80 dark:text-[#FAF5EB]/75",
                         },
                         {
                           grade: Rating.Hard,
                           label: "Teško",
                           interval: previewIntervals.hard,
                           tone:
-                            "border-amber-500/25 bg-amber-500/[0.08] text-amber-900 hover:bg-amber-500/[0.14] dark:border-amber-400/25 dark:bg-amber-500/[0.12] dark:text-amber-200",
-                          subTone: "text-amber-800/80 dark:text-amber-300/80",
+                            "bg-poster-ochre-tint text-[#1C1917] dark:text-[#FAF5EB]",
+                          subTone: "text-[#57534E] dark:text-[#FAF5EB]/75",
                         },
                         {
                           grade: Rating.Good,
                           label: "Znam",
                           interval: previewIntervals.good,
                           tone:
-                            "border-emerald-600/30 bg-emerald-500/[0.12] text-[#1B4332] hover:bg-emerald-500/[0.18] dark:border-emerald-400/30 dark:bg-emerald-500/[0.16] dark:text-emerald-200",
-                          subTone: "text-emerald-800/85 dark:text-emerald-300/85",
+                            "bg-poster-sage-tint text-[#1B4332] dark:text-[#FAF5EB]",
+                          subTone: "text-[#1B4332]/85 dark:text-[#FAF5EB]/75",
                         },
                         {
                           grade: Rating.Easy,
                           label: "Lagano",
                           interval: previewIntervals.easy,
                           tone:
-                            "border-teal-600/25 bg-teal-500/[0.09] text-teal-900 hover:bg-teal-500/[0.15] dark:border-teal-400/25 dark:bg-teal-500/[0.12] dark:text-teal-200",
-                          subTone: "text-teal-800/80 dark:text-teal-300/80",
+                            "bg-poster-emerald text-[#FAF5EB]",
+                          subTone: "text-[#FAF5EB]/80",
                         },
                       ] as const
                     ).map(({ grade, label, interval, tone, subTone }) => {
@@ -1152,7 +1152,7 @@ export function ReviewSessionClient({
                           disabled={submittingGrade !== null}
                           onClick={() => void handleGrade(grade)}
                           className={cn(
-                            "flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl border px-1.5 py-2 transition-all active:scale-[0.97] disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                            "parla-btn flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl px-1.5 py-2 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                             tone
                           )}
                         >

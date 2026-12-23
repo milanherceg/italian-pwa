@@ -658,10 +658,10 @@ export function InteractiveReaderClient({
   );
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
+    <div className="flex h-dvh flex-col overflow-hidden bg-[#FDF8EE] text-foreground dark:bg-[#161412]">
       {/* Sticky Slim Top Reading Header */}
       <header
-        className="relative z-30 shrink-0 border-b border-black/10 bg-[#F8F7F4]/90 backdrop-blur-xl backdrop-saturate-150 dark:border-white/10 dark:bg-[#141413]/90"
+        className="relative z-30 shrink-0 border-b-[1.5px] border-parla-ink bg-[#FDF8EE] dark:bg-[#161412]"
         style={{
           paddingTop:
             "max(0.5rem, calc(env(safe-area-inset-top, 0px) + 0.35rem))",

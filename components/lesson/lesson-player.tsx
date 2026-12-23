@@ -40,6 +40,7 @@ import {
 } from "@/lib/audio/sfx";
 import { getModuleGrammarGuide } from "@/lib/grammar/module-guides";
 import { gradeItalianAnswer } from "@/lib/italian/answer-grader";
+import { evaluateOpenItalianResponse } from "@/lib/lesson/open-prompt-detection";
 import {
   buildExerciseQueue,
   type LessonExercise,
@@ -116,6 +117,7 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
     null
   );
   const [selectedTokens, setSelectedTokens] = React.useState<string[]>([]);
+  const [typedAnswer, setTypedAnswer] = React.useState("");
   const [speakFallbackMode, setSpeakFallbackMode] = React.useState(false);
   const [feedback, setFeedback] = React.useState<FeedbackState | null>(null);
   const [showWhyOnCorrect, setShowWhyOnCorrect] = React.useState(false);
@@ -245,6 +247,7 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
   const resetPerCardState = () => {
     setSelectedOption(null);
     setSelectedTokens([]);
+    setTypedAnswer("");
     setSpeakFallbackMode(false);
     setFeedback(null);
     setShowWhyOnCorrect(false);
@@ -520,6 +523,20 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
               userId
             );
             break;
+          case "type_open":
+            recordWeakSpot(
+              {
+                category: "gramatika",
+                italianTarget: currentExercise.sampleAnswerIt,
+                croatianCue:
+                  currentExercise.sampleAnswerHr ?? currentExercise.taskPromptHr,
+                hintOrOptions: currentExercise.acceptableVariants,
+                whyExplanation: currentExercise.whyExplanation,
+                sourceLabel,
+              },
+              userId
+            );
+            break;
           case "listen_select":
             recordWeakSpot(
               {
@@ -580,6 +597,8 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
         return selectedTokens.length > 0;
       case "speak_mic":
         return speakFallbackMode && selectedTokens.length > 0;
+      case "type_open":
+        return typedAnswer.trim().length > 0;
       case "match_pairs":
         return false; // Auto-completes when all pairs are matched
     }
@@ -589,6 +608,7 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
     selectedOption,
     selectedTokens.length,
     speakFallbackMode,
+    typedAnswer,
   ]);
 
   const handleCheck = () => {
@@ -667,6 +687,20 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
           currentExercise.targetItalian,
           currentExercise.whyExplanation,
           ok ? currentExercise.targetItalian : undefined
+        );
+        break;
+      }
+      case "type_open": {
+        const res = evaluateOpenItalianResponse(
+          typedAnswer,
+          currentExercise.sampleAnswerIt,
+          currentExercise.acceptableVariants
+        );
+        recordOutcome(
+          res.isCorrect,
+          `Primjer točnog odgovora: ${currentExercise.sampleAnswerIt}`,
+          currentExercise.whyExplanation,
+          res.isCorrect ? currentExercise.sampleAnswerIt : undefined
         );
         break;
       }
@@ -763,6 +797,8 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
         audioText = currentExercise.completedSentence;
       } else if (currentExercise.type === "word_bank" && feedback) {
         audioText = currentExercise.targetItalian;
+      } else if (currentExercise.type === "type_open" && feedback) {
+        audioText = currentExercise.sampleAnswerIt;
       }
       if (audioText.trim()) {
         speakItalian(audioText, { rate: 1.0 });
@@ -1114,7 +1150,7 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
     <div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
       {/* Top Bar */}
       <header
-        className="shrink-0 border-b border-border/70 bg-card/85 px-4 pb-3 backdrop-blur-xl"
+        className="shrink-0 border-b-[1.5px] border-parla-ink bg-[#FDF8EE] px-4 pb-3 dark:bg-[#141210]"
         style={{
           paddingTop:
             "max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.5rem))",
@@ -1137,10 +1173,10 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
               aria-valuenow={progressPercent}
               aria-valuemin={0}
               aria-valuemax={100}
-              className="h-3.5 w-full overflow-hidden rounded-full bg-secondary"
+              className="h-3.5 w-full overflow-hidden rounded-full border-[1.5px] border-parla-ink bg-secondary"
             >
               <div
-                className="h-full rounded-full bg-primary transition-all duration-300 ease-out"
+                className="h-full rounded-full bg-poster-emerald transition-all duration-300 ease-out dark:bg-[#40916C]"
                 style={{ width: `${Math.max(6, progressPercent)}%` }}
               />
             </div>
@@ -1437,6 +1473,8 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                 onSwitchNoAudio={() => {
                   updateNoAudioMode(true);
                 }}
+                typedAnswer={typedAnswer}
+                onChangeTypedAnswer={setTypedAnswer}
               />
             </>
           )}
@@ -1449,9 +1487,9 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
           "shrink-0 border-t px-4 pt-3 transition-colors sm:px-6",
           feedback
             ? feedback.isCorrect
-              ? "border-emerald-500/30 bg-emerald-500/10 dark:bg-emerald-950/50"
-              : "border-rose-500/30 bg-rose-500/10 dark:bg-rose-950/50"
-            : "border-border/80 bg-card/95 backdrop-blur-xl"
+              ? "border-t-[1.5px] border-parla-ink bg-poster-sage-tint"
+              : "border-t-[1.5px] border-parla-ink bg-poster-terracotta-tint"
+            : "border-t-[1.5px] border-parla-ink bg-[#FDF8EE] dark:bg-[#141210]"
         )}
         style={{
           paddingBottom:
@@ -1471,9 +1509,10 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
               </div>
               <Button
                 type="button"
+                variant="ochre"
                 disabled={!canCheck}
                 onClick={handleCheck}
-                className="min-h-12 w-full gap-2 rounded-2xl border-b-4 border-emerald-900/40 text-base font-bold sm:ml-auto sm:w-auto sm:min-w-44"
+                className="min-h-12 w-full gap-2 rounded-2xl text-base font-bold sm:ml-auto sm:w-auto sm:min-w-44"
               >
                 <span>Provjeri</span>
                 <KeycapBadge>Enter</KeycapBadge>
@@ -1592,10 +1631,10 @@ export function LessonPlayer({ lesson, userId }: LessonPlayerProps) {
                   type="button"
                   onClick={handleContinue}
                   className={cn(
-                    "min-h-12 flex-1 gap-2 rounded-2xl border-b-4 text-base font-bold sm:flex-none sm:min-w-44",
+                    "min-h-12 flex-1 gap-2 rounded-2xl text-base font-bold sm:flex-none sm:min-w-44",
                     feedback.isCorrect
-                      ? "border-emerald-900/40 bg-emerald-600 text-white hover:bg-emerald-500"
-                      : "border-rose-900/40 bg-rose-600 text-white hover:bg-rose-500"
+                      ? "bg-poster-emerald text-[#FAF5EB] hover:opacity-95"
+                      : "bg-poster-terracotta text-white hover:opacity-95"
                   )}
                 >
                   <span>Nastavi</span>

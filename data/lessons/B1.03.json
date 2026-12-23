@@ -1,0 +1,2231 @@
+{
+  "moduleId": "B1.03",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.03.L1",
+        "moduleId": "B1.03",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Trapassato prossimo – radnja prije radnje",
+        "objectiveHr": "Naučit ćeš tvoriti `trapassato prossimo` s imperfektom glagola `avere` i `essere` te njime jasno pokazati što se dogodilo prije neke druge prošle radnje.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "trapassato_prossimo",
+          "past_time_sequencing",
+          "auxiliary_choice"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Imperfekt od `avere` ili `essere` + particip = ranija prošlost",
+        "conciseRuleHr": "`Trapassato prossimo` tvori se od imperfekta pomoćnog glagola (`avevo`, `ero`) i participa prošlog. Koristi se za radnju koja se dogodila i završila prije neke druge prošle radnje ili trenutka. Pomoćni glagol biraš jednako kao u `passato prossimo`: glagoli kretanja, promjene stanja i povratni glagoli idu s `essere`, a particip se tada slaže s podmetom u rodu i broju.",
+        "quickHookHr": "Zamisli vremensku crtu s dvije točke u prošlosti. Ono što je bliže sadašnjosti ide u `passato prossimo`, a ono što se dogodilo još ranije u `trapassato`. Kad sam ja stigao, vlak je već bio otišao: `era già partito`.",
+        "patternFormula": "avevo / ero (imperfetto) + participio passato → Quando sono arrivato, il film era già cominciato.",
+        "patternTable": [
+          {
+            "cue": "ja",
+            "form": "avevo visto / ero arrivato (-a)",
+            "example": "Avevo già visto quel film."
+          },
+          {
+            "cue": "ti",
+            "form": "avevi finito / eri uscito (-a)",
+            "example": "Eri già uscito quando ti ho chiamato?"
+          },
+          {
+            "cue": "on, ona, Vi (formalno)",
+            "form": "aveva prenotato / era partito (-a)",
+            "example": "Giulia era già partita per Roma."
+          },
+          {
+            "cue": "mi",
+            "form": "avevamo mangiato / eravamo tornati (-e)",
+            "example": "Avevamo già mangiato quando sono arrivati."
+          },
+          {
+            "cue": "vi",
+            "form": "avevate capito / eravate rimasti (-e)",
+            "example": "Non avevate capito l'indirizzo?"
+          },
+          {
+            "cue": "oni, one",
+            "form": "avevano chiuso / erano andati (-e)",
+            "example": "I negozi avevano già chiuso."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izražavanje ranije prošlosti",
+            "croatianLogicHr": "U suvremenom hrvatskom pluskvamperfekt (`bio sam došao`) gotovo se ne koristi, nego redoslijed izražavamo perfektom i riječima poput 'već' ili 'prije toga'.",
+            "italianLogicHr": "Talijanski i u svakodnevnom govoru redovito koristi `trapassato prossimo` kad želi naglasiti da je jedna radnja prethodila drugoj.",
+            "takeawayHr": "Ako u hrvatsku rečenicu možeš umetnuti 'već prije toga', u talijanskoj ti najvjerojatnije treba `trapassato`."
+          },
+          {
+            "aspectHr": "Glagolski vid naspram glagolskog vremena",
+            "croatianLogicHr": "Hrvatski svršenim vidom ('pojeo', 'stigao') već sam po sebi pokazuje da je radnja dovršena.",
+            "italianLogicHr": "Talijanski nema glagolski vid u hrvatskom smislu, nego dovršenost i redoslijed izražava izborom glagolskog vremena.",
+            "takeawayHr": "Ne oslanjaj se na vid: u talijanskom redoslijed događaja nosi glagolsko vrijeme."
+          },
+          {
+            "aspectHr": "Slaganje participa",
+            "croatianLogicHr": "U hrvatskom se glagolski pridjev radni uvijek slaže s podmetom ('ona je otišla').",
+            "italianLogicHr": "U talijanskom se particip slaže s podmetom samo uz `essere`, a uz `avere` ostaje na `-o`.",
+            "takeawayHr": "Reci `lei era partita`, ali `lei aveva mangiato`."
+          }
+        ],
+        "commonTrapsHr": [
+          "Korištenje `passato prossimo` za obje radnje, pa slušatelj ne zna što se dogodilo prvo: `quando sono arrivato, il treno è partito` znači da je vlak krenuo tek kad si ti stigao.",
+          "Miješanje pomoćnih glagola, primjerice `avevo andato` umjesto `ero andato`, jer se zaboravi da glagoli kretanja traže `essere`.",
+          "Zaboravljeno slaganje participa uz `essere`: za ženski rod treba `era uscita`, a ne `era uscito`."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Quando sono arrivata alla stazione, il treno è già partito.",
+            "right": "Quando sono arrivata alla stazione, il treno era già partito.",
+            "explanationHr": "Vlak je otišao prije tvog dolaska, pa ta radnja ide u `trapassato`."
+          },
+          {
+            "wrong": "Avevo andato a Isola prima di cena.",
+            "right": "Ero andato a Isola prima di cena.",
+            "explanationHr": "`Andare` je glagol kretanja i traži pomoćni glagol `essere`."
+          },
+          {
+            "wrong": "Giulia aveva uscita presto.",
+            "right": "Giulia era uscita presto.",
+            "explanationHr": "`Uscire` ide s `essere`, a particip se slaže s podmetom ženskog roda."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Quando sono arrivato al concerto, la band aveva già cominciato a suonare.",
+            "translationHr": "Kad sam stigao na koncert, bend je već počeo svirati.",
+            "highlight": "aveva già cominciato"
+          },
+          {
+            "italian": "Giulia mi ha detto che era già stata a Isola molte volte.",
+            "translationHr": "Giulia mi je rekla da je već mnogo puta bila u Isoli.",
+            "highlight": "era già stata"
+          },
+          {
+            "italian": "Non avevo mai mangiato un risotto così buono prima di quella sera.",
+            "translationHr": "Nikad prije te večeri nisam jeo tako dobar rižoto.",
+            "highlight": "Non avevo mai mangiato"
+          },
+          {
+            "italian": "Ci eravamo appena seduti quando è cominciato a piovere.",
+            "translationHr": "Tek što smo sjeli, počela je padati kiša.",
+            "highlight": "Ci eravamo appena seduti"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "già",
+          "italian": "già",
+          "meaningHr": "već",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "U složenim vremenima prirodno stoji između pomoćnog glagola i participa.",
+          "exampleItalian": "Quando sono arrivato, Giulia era già uscita.",
+          "exampleHr": "Kad sam stigao, Giulia je već izašla."
+        },
+        {
+          "lemma": "appena",
+          "italian": "appena",
+          "meaningHr": "upravo, tek što",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Uz `trapassato` označava radnju koja se dogodila samo trenutak ranije.",
+          "exampleItalian": "Il concerto era appena cominciato quando abbiamo trovato i posti.",
+          "exampleHr": "Koncert je tek bio počeo kad smo našli mjesta."
+        },
+        {
+          "lemma": "mai",
+          "italian": "non... mai",
+          "meaningHr": "nikad",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Uz `trapassato` opisuje iskustvo koje do nekog trenutka u prošlosti još nisi imao.",
+          "exampleItalian": "Non avevo mai visto Milano di notte.",
+          "exampleHr": "Nikad prije nisam vidio Milano noću."
+        },
+        {
+          "lemma": "prima di",
+          "italian": "prima di",
+          "meaningHr": "prije (nečega)",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Iza njega dolazi imenica ili infinitiv: `prima di cena`, `prima di uscire`.",
+          "exampleItalian": "Prima di uscire avevo spento tutte le luci.",
+          "exampleHr": "Prije izlaska ugasio sam sva svjetla."
+        },
+        {
+          "lemma": "dopo che",
+          "italian": "dopo che",
+          "meaningHr": "nakon što",
+          "partOfSpeechHr": "veznik",
+          "usageNoteHr": "Često uvodi raniju radnju u `trapassato`, a glavna rečenica ostaje u `passato prossimo`.",
+          "exampleItalian": "Dopo che avevamo cenato, siamo andati al concerto.",
+          "exampleHr": "Nakon što smo večerali, otišli smo na koncert."
+        },
+        {
+          "lemma": "fino a quel momento",
+          "italian": "fino a quel momento",
+          "meaningHr": "do tog trenutka",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Naglašava da je nešto vrijedilo sve do jedne točke u prošlosti.",
+          "exampleItalian": "Fino a quel momento non avevo mai suonato davanti al pubblico.",
+          "exampleHr": "Do tog trenutka nikad nisam svirao pred publikom."
+        },
+        {
+          "lemma": "nel frattempo",
+          "italian": "nel frattempo",
+          "meaningHr": "u međuvremenu",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Povezuje radnju koja se dogodila dok je trajala neka druga.",
+          "exampleItalian": "Nel frattempo gli altri avevano già ordinato da bere.",
+          "exampleHr": "U međuvremenu su ostali već naručili piće."
+        },
+        {
+          "lemma": "in ritardo",
+          "italian": "in ritardo",
+          "meaningHr": "sa zakašnjenjem, kasno",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Za osobe se kaže `essere in ritardo` ili `arrivare in ritardo`, a nikako `essere tardi`.",
+          "exampleItalian": "Siamo arrivati in ritardo perché il tram non passava.",
+          "exampleHr": "Zakasnili smo jer tramvaj nije dolazio."
+        },
+        {
+          "lemma": "accorgersi",
+          "italian": "accorgersi (di)",
+          "meaningHr": "primijetiti, shvatiti",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Particip je `accorto`, a složena vremena tvori s `essere`.",
+          "exampleItalian": "Mi sono accorto che avevo lasciato il telefono in ufficio.",
+          "exampleHr": "Shvatio sam da sam ostavio mobitel u uredu."
+        },
+        {
+          "lemma": "dimenticare",
+          "italian": "dimenticare",
+          "meaningHr": "zaboraviti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Postoji i povratni oblik `dimenticarsi di`, koji složena vremena tvori s `essere`.",
+          "exampleItalian": "Avevo dimenticato i biglietti sulla scrivania.",
+          "exampleHr": "Zaboravio sam karte na radnom stolu."
+        },
+        {
+          "lemma": "cominciare",
+          "italian": "cominciare",
+          "meaningHr": "početi, započeti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Bez objekta (`il film è cominciato`) uzima `essere`, a s objektom (`ho cominciato il libro`) uzima `avere`.",
+          "exampleItalian": "Lo spettacolo era già cominciato da dieci minuti.",
+          "exampleHr": "Predstava je trajala već deset minuta."
+        },
+        {
+          "lemma": "partire",
+          "italian": "partire",
+          "meaningHr": "otputovati, krenuti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Glagol kretanja, pa uzima `essere` i slaže particip s podmetom.",
+          "exampleItalian": "Quando ho chiamato Sara, era già partita per Roma.",
+          "exampleHr": "Kad sam nazvao Saru, već je otputovala u Rim."
+        },
+        {
+          "lemma": "locale",
+          "italian": "il locale",
+          "meaningHr": "lokal, klub, mjesto za izlazak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Milanu se tako zove svaki bar, klub ili restoran za večernji izlazak.",
+          "exampleItalian": "Il locale aveva già chiuso quando siamo arrivati.",
+          "exampleHr": "Lokal je već bio zatvoren kad smo stigli."
+        },
+        {
+          "lemma": "coda",
+          "italian": "la coda",
+          "meaningHr": "red (ljudi koji čekaju)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kaže se `fare la coda`, a u Milanu ćeš čuti i `fare la fila`.",
+          "exampleItalian": "Avevamo fatto la coda per un'ora prima di entrare.",
+          "exampleHr": "Prije ulaska stajali smo u redu sat vremena."
+        },
+        {
+          "lemma": "quartiere",
+          "italian": "il quartiere",
+          "meaningHr": "kvart, četvrt",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Isola je nekoć bila radnički kvart, a danas je jedno od najživljih mjesta u Milanu.",
+          "exampleItalian": "Non ero mai stato in questo quartiere prima di stasera.",
+          "exampleHr": "Nikad prije večeras nisam bio u ovom kvartu."
+        },
+        {
+          "lemma": "canzone",
+          "italian": "la canzone",
+          "meaningHr": "pjesma (glazbena)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Pjesma kao književno djelo je `la poesia`.",
+          "exampleItalian": "Avevano già suonato la mia canzone preferita.",
+          "exampleHr": "Već su odsvirali moju omiljenu pjesmu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Subota navečer u kvartu Isola. Marko, Hrvat koji radi u Milanu, prepričava prijateljici Giuliji kako je zakasnio na koncert u malom jazz klubu.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Allora, Marko, com'è andato il concerto di ieri sera al Blue Note?",
+            "translationHr": "Dakle, Marko, kako je prošao sinoćnji koncert u Blue Noteu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Lascia perdere! Quando sono arrivato, il concerto era già cominciato da mezz'ora.",
+            "translationHr": "Pusti to! Kad sam stigao, koncert je trajao već pola sata.",
+            "noteHr": "`Era già cominciato` – koncert je počeo prije Markova dolaska."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Ma come? Eri uscito dall'ufficio in ritardo?",
+            "translationHr": "Kako to? Jesi li kasno izašao iz ureda?",
+            "noteHr": "Pitanje o radnji koja prethodi dolasku, pa opet `trapassato`."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "No, ero uscito presto, ma avevo dimenticato i biglietti a casa e sono dovuto tornare indietro.",
+            "translationHr": "Ne, izašao sam rano, ali sam zaboravio karte kod kuće i morao sam se vratiti.",
+            "noteHr": "Karte je zaboravio prije nego što se vratio po njih: `avevo dimenticato`."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Classico! E poi? Avevi già prenotato il tavolo, no?",
+            "translationHr": "Klasika! I onda? Stol si već bio rezervirao, zar ne?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, l'avevo prenotato una settimana prima, ma nel frattempo l'avevano dato a un'altra coppia.",
+            "translationHr": "Da, rezervirao sam ga tjedan dana ranije, ali su ga u međuvremenu dali drugom paru.",
+            "noteHr": "`L'avevo prenotato` – zamjenica `lo` gubi samoglasnik ispred `avevo`."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Che sfortuna! E la cantante? Era brava come dicevano tutti?",
+            "translationHr": "Kakav peh! A pjevačica? Je li bila dobra kao što su svi govorili?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Bravissima. Non avevo mai sentito una voce così dal vivo, nemmeno a Zagabria.",
+            "translationHr": "Odlična. Nikad prije nisam čuo takav glas uživo, čak ni u Zagrebu.",
+            "noteHr": "`Non avevo mai sentito` – iskustvo koje do te večeri nije imao."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Allora alla fine ne è valsa la pena!",
+            "translationHr": "Znači da se na kraju ipak isplatilo!",
+            "noteHr": "`Valerne la pena` znači isplatiti se."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, anche se, quando ho finalmente trovato un posto, lei aveva già cantato la mia canzone preferita.",
+            "translationHr": "Da, iako je moju omiljenu pjesmu već otpjevala dok sam ja napokon našao mjesto.",
+            "noteHr": "Pjesma je otpjevana prije nego što je Marko sjeo."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Dai, la prossima volta usciamo insieme e ti porto io, così arriviamo puntuali!",
+            "translationHr": "Ma daj, idući put izlazimo zajedno i ja te vodim, pa ćemo stići na vrijeme!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Quando siamo arrivati al binario, il treno ___ già partito.",
+          "answer": "era",
+          "distractors": [
+            "aveva",
+            "ha",
+            "avevamo"
+          ],
+          "translationHr": "Kad smo stigli na peron, vlak je već otišao.",
+          "grammarTag": "trapassato_prossimo",
+          "explanationHr": "`Partire` je glagol kretanja, pa u `trapassato` uzima `era`.",
+          "whyExplanationHr": "Vlak je otišao prije našeg dolaska, a glagoli kretanja nikad ne idu s `avere`."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Giulia non ___ mai visto il Duomo prima di trasferirsi a Milano.",
+          "answer": "aveva",
+          "distractors": [
+            "era",
+            "è",
+            "avevano"
+          ],
+          "translationHr": "Giulia nikad nije vidjela katedralu prije nego što se preselila u Milano.",
+          "grammarTag": "trapassato_prossimo",
+          "explanationHr": "`Vedere` je prijelazni glagol, pa uzima `avere` u imperfektu.",
+          "whyExplanationHr": "Riječ je o iskustvu koje do preseljenja nije imala, a podmet je jedna osoba, pa treba `aveva`."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Le ragazze erano ___ presto, quindi non le abbiamo incontrate.",
+          "answer": "uscite",
+          "distractors": [
+            "uscito",
+            "uscita",
+            "usciti"
+          ],
+          "translationHr": "Djevojke su izašle rano, pa ih nismo sreli.",
+          "grammarTag": "participle_agreement",
+          "explanationHr": "Uz `essere` particip se slaže s podmetom ženskog roda množine.",
+          "whyExplanationHr": "Hrvatski također kaže 'izašle', pa ovdje možeš slijediti hrvatski osjećaj za rod i broj."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Mi sono accorto che ___ dimenticato le chiavi solo davanti al portone.",
+          "answer": "avevo",
+          "distractors": [
+            "ero",
+            "sono",
+            "abbia"
+          ],
+          "translationHr": "Tek pred ulaznim vratima shvatio sam da sam zaboravio ključeve.",
+          "grammarTag": "trapassato_prossimo",
+          "explanationHr": "Zaboravljanje se dogodilo prije nego što je to shvatio, pa treba `avevo dimenticato`.",
+          "whyExplanationHr": "Talijanski mora gramatički pokazati da je zaborav bio prije spoznaje, dok hrvatski to prepušta kontekstu."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Quando la polizia è arrivata, i ladri erano già ___.",
+          "answer": "scappati",
+          "distractors": [
+            "scappato",
+            "scappate",
+            "scappando"
+          ],
+          "translationHr": "Kad je stigla policija, lopovi su već pobjegli.",
+          "grammarTag": "participle_agreement",
+          "explanationHr": "`Ladri` je muški rod množine, pa particip glasi `scappati`.",
+          "whyExplanationHr": "Bijeg se dogodio prije dolaska policije, a uz `essere` particip uvijek prati podmet."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "prenotare",
+          "tense": "trapassato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Il ristorante era pieno, ma per fortuna ___ un tavolo il giorno prima.",
+          "conjugatedAnswer": "avevamo prenotato",
+          "distractors": [
+            "eravamo prenotati",
+            "avevamo prenotata",
+            "avremo prenotato"
+          ],
+          "translationHr": "Restoran je bio pun, ali srećom smo dan ranije rezervirali stol.",
+          "explanationHr": "`Prenotare` je prijelazni glagol, pa uzima `avere`, a particip ostaje na `-o`.",
+          "whyExplanationHr": "Rezervacija je prethodila dolasku u pun restoran, pa je to ranija prošlost."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "arrivare",
+          "tense": "trapassato prossimo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Quando l'ho chiamata, Sara ___ già a casa.",
+          "conjugatedAnswer": "era arrivata",
+          "distractors": [
+            "aveva arrivato",
+            "era arrivato",
+            "è arrivata"
+          ],
+          "translationHr": "Kad sam je nazvao, Sara je već stigla kući.",
+          "explanationHr": "`Arrivare` ide s `essere`, a particip se slaže sa Sarom.",
+          "whyExplanationHr": "Dolazak kući dogodio se prije poziva, a ženski podmet traži završetak `-a`."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "dire",
+          "tense": "trapassato prossimo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Ero sorpreso perché i miei amici non mi ___ niente della festa.",
+          "conjugatedAnswer": "avevano detto",
+          "distractors": [
+            "avevano detti",
+            "erano detti",
+            "hanno detto"
+          ],
+          "translationHr": "Bio sam iznenađen jer mi prijatelji nisu ništa rekli o zabavi.",
+          "explanationHr": "Nepravilni particip `detto` uz `avere` ne mijenja završetak.",
+          "whyExplanationHr": "Šutnja prijatelja prethodila je iznenađenju, pa ide korak dalje u prošlost."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "svegliarsi",
+          "tense": "trapassato prossimo",
+          "person": "io (m. r.)",
+          "contextSentenceWithBlank": "Ho perso la riunione perché quella mattina ___ tardi.",
+          "conjugatedAnswer": "mi ero svegliato",
+          "distractors": [
+            "mi avevo svegliato",
+            "ero svegliato",
+            "mi sono svegliati"
+          ],
+          "translationHr": "Propustio sam sastanak jer sam se tog jutra kasno probudio.",
+          "explanationHr": "Povratni glagoli u složenim vremenima uvijek uzimaju `essere`.",
+          "whyExplanationHr": "Uzrok (kasno buđenje) dogodio se prije posljedice, pa ga Talijan stavlja u `trapassato`."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "finire",
+          "tense": "trapassato prossimo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Quando ti ho scritto, ___ già il progetto?",
+          "conjugatedAnswer": "avevi finito",
+          "distractors": [
+            "eri finito",
+            "avevi finita",
+            "avresti finito"
+          ],
+          "translationHr": "Kad sam ti pisao, jesi li već bio završio projekt?",
+          "explanationHr": "`Finire` s objektom uzima `avere`, a particip ostaje `finito`.",
+          "whyExplanationHr": "Pitanje se odnosi na stanje prije trenutka u kojem je poruka poslana."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Kad sam stigao, film je već počeo.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Quando sono arrivato, il film era già cominciato.",
+          "acceptableVariants": [
+            "Quando sono arrivato, il film era già iniziato."
+          ],
+          "keyGrammarPointHr": "Ranija radnja (početak filma) ide u `trapassato` s `essere`."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Nikad prije toga nisam bio u Milanu.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non ero mai stato a Milano prima.",
+          "acceptableVariants": [
+            "Prima non ero mai stato a Milano."
+          ],
+          "keyGrammarPointHr": "`Non... mai` uz `trapassato` za iskustvo prije nekog trenutka u prošlosti."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Giulia je zaboravila da je već rezervirala stol.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Giulia ha dimenticato che aveva già prenotato il tavolo.",
+          "acceptableVariants": [
+            "Giulia si è dimenticata che aveva già prenotato il tavolo."
+          ],
+          "keyGrammarPointHr": "Glavna radnja ide u `passato prossimo`, a ranija u `trapassato`."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Ona je već izašla kad sam je nazvao.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Lei era già uscita quando l'ho chiamata.",
+          "acceptableVariants": [
+            "Era già uscita quando l'ho chiamata."
+          ],
+          "keyGrammarPointHr": "Uz `essere` particip se slaže s podmetom ženskog roda."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Ispričaj da si stigao na stanicu, a vlak je već otišao.",
+          "targetItalian": "Quando sono arrivato in stazione, il treno era già partito.",
+          "acceptableVariants": [
+            "Sono arrivato in stazione, ma il treno era già partito."
+          ],
+          "whyExplanationHr": "Odlazak vlaka prethodi tvom dolasku, zato kažeš `era partito`.",
+          "sampleAnswerHr": "Kad sam stigao na kolodvor, vlak je već bio otišao."
+        },
+        {
+          "cueHr": "Reci da nikad prije nisi jeo pravi milanski rižoto.",
+          "targetItalian": "Non avevo mai mangiato un vero risotto alla milanese.",
+          "acceptableVariants": [
+            "Prima non avevo mai mangiato un vero risotto alla milanese."
+          ],
+          "whyExplanationHr": "`Trapassato` s `mai` opisuje iskustvo koje do tog trenutka nisi imao.",
+          "sampleAnswerHr": "Nikad prije nisam jeo pravi milanski rižoto."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.03.L2",
+        "moduleId": "B1.03",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Nezgode, nesporazumi i vremenski izrazi",
+        "objectiveHr": "Usvojit ćeš riječi za nezgode na putovanju i nesporazume te naučiti pravilno smjestiti `già`, `appena`, `mai`, `ormai` i `dopo che` u priču o prošlosti.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "trapassato_prossimo",
+          "time_expressions",
+          "travel_mishaps"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "`Già`, `appena` i `mai` stoje između pomoćnog glagola i participa",
+        "conciseRuleHr": "Vremenski prilozi `già`, `appena`, `mai` i `ancora` u složenim vremenima obično stoje između pomoćnog glagola i participa: `avevo già pagato`, `era appena partito`. Veznik `dopo che` uvodi raniju radnju u `trapassato`, a `prima di` s infinitivom omogućuje ti da izbjegneš složeniju konstrukciju `prima che` s konjunktivom. Izraz `fino a quel momento` naglašava da je nešto vrijedilo sve do jedne točke u prošlosti.",
+        "quickHookHr": "Prilog se ugura u sredinu kao nadjev u sendviču: `avevo – già – visto`. Ako ga staviš na kraj, nije strašno, ali zvuči manje prirodno.",
+        "patternFormula": "avevo / ero + già / appena / mai + participio | dopo che + trapassato | prima di + infinito",
+        "patternTable": [
+          {
+            "cue": "već",
+            "form": "già",
+            "example": "Avevo già pagato il conto."
+          },
+          {
+            "cue": "upravo, tek",
+            "form": "appena",
+            "example": "Il treno era appena partito."
+          },
+          {
+            "cue": "nikad prije",
+            "form": "non... mai",
+            "example": "Non avevo mai perso un volo."
+          },
+          {
+            "cue": "još ne",
+            "form": "non... ancora",
+            "example": "Non avevamo ancora deciso dove dormire."
+          },
+          {
+            "cue": "nakon što",
+            "form": "dopo che + trapassato",
+            "example": "Dopo che avevamo cenato, siamo usciti."
+          },
+          {
+            "cue": "prije nego što",
+            "form": "prima di + infinito",
+            "example": "Prima di partire, avevo controllato tutto."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Položaj priloga 'već'",
+            "croatianLogicHr": "U hrvatskom se 'već' slobodno kreće rečenicom: 'već sam platio' ili 'platio sam već'.",
+            "italianLogicHr": "U talijanskom `già` u složenim vremenima prirodno stoji između pomoćnog glagola i participa.",
+            "takeawayHr": "Uvježbaj ritam `avevo già...` kao jednu cjelinu."
+          },
+          {
+            "aspectHr": "'Tek što' i 'upravo'",
+            "croatianLogicHr": "Hrvatski razlikuje 'upravo je otišao' i 'tek što je otišao'.",
+            "italianLogicHr": "Talijanski za oboje koristi `appena`, a uz `trapassato` dobivaš sliku 'samo trenutak ranije'.",
+            "takeawayHr": "`Era appena partito` znači da si ga promašio za dlaku."
+          },
+          {
+            "aspectHr": "Prije nego što",
+            "croatianLogicHr": "Hrvatski 'prije nego što' koristi s običnim indikativom: 'prije nego što sam izašao'.",
+            "italianLogicHr": "Talijanski `prima che` traži konjunktiv, pa je za isti podmet jednostavnije i prirodnije reći `prima di` s infinitivom.",
+            "takeawayHr": "Ako je podmet isti, reci `prima di uscire`, a nikako `prima che esco`."
+          }
+        ],
+        "commonTrapsHr": [
+          "Doslovan prijevod 'prije nego što sam izašao' kao `prima che sono uscito`, umjesto prirodnog `prima di uscire`.",
+          "Stavljanje `già` na početak rečenice po uzoru na hrvatski: `già avevo pagato` zvuči neprirodno.",
+          "Brkanje `ormai` i `già`: `ormai` znači da je nešto gotovo i da se više ne može promijeniti, a ne samo 'već'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Prima che sono partito, ho chiuso il gas.",
+            "right": "Prima di partire, avevo chiuso il gas.",
+            "explanationHr": "Kad je podmet isti, koristi se `prima di` s infinitivom umjesto `prima che`."
+          },
+          {
+            "wrong": "Avevo pagato già il conto.",
+            "right": "Avevo già pagato il conto.",
+            "explanationHr": "`Già` prirodno stoji između pomoćnog glagola i participa."
+          },
+          {
+            "wrong": "Quando sono arrivato, il negozio era già chiusa.",
+            "right": "Quando sono arrivato, il negozio era già chiuso.",
+            "explanationHr": "Particip se slaže s imenicom `negozio`, koja je muškog roda."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Avevo appena chiuso la valigia quando mi sono accorto di non avere il passaporto.",
+            "translationHr": "Tek što sam zatvorio kovčeg, shvatio sam da nemam putovnicu.",
+            "highlight": "Avevo appena chiuso"
+          },
+          {
+            "italian": "Fino a quel momento non avevo mai avuto problemi con le prenotazioni online.",
+            "translationHr": "Do tog trenutka nikad nisam imao problema s rezervacijama preko interneta.",
+            "highlight": "non avevo mai avuto"
+          },
+          {
+            "italian": "Dopo che il padrone di casa aveva annullato la prenotazione, abbiamo dovuto cercare un altro alloggio.",
+            "translationHr": "Nakon što je stanodavac otkazao rezervaciju, morali smo potražiti drugi smještaj.",
+            "highlight": "aveva annullato"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "malinteso",
+          "italian": "il malinteso",
+          "meaningHr": "nesporazum",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Kaže se `c'è stato un malinteso` kad se dvije strane nisu dobro razumjele.",
+          "exampleItalian": "C'era stato un malinteso sull'orario dell'appuntamento.",
+          "exampleHr": "Došlo je do nesporazuma oko vremena sastanka."
+        },
+        {
+          "lemma": "disguido",
+          "italian": "il disguido",
+          "meaningHr": "zabuna, propust u organizaciji",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Uljudna riječ za tehničku ili organizacijsku pogrešku, česta u službenim isprikama.",
+          "exampleItalian": "Ci scusiamo per il disguido con la consegna.",
+          "exampleHr": "Ispričavamo se zbog zabune s dostavom."
+        },
+        {
+          "lemma": "inconveniente",
+          "italian": "l'inconveniente",
+          "meaningHr": "neugodnost, nezgoda",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Manja nevolja na putovanju ili u svakodnevici, a čut ćeš je i u isprici `ci scusiamo per l'inconveniente`.",
+          "exampleItalian": "Il viaggio era stato pieno di piccoli inconvenienti.",
+          "exampleHr": "Putovanje je bilo puno malih nezgoda."
+        },
+        {
+          "lemma": "prenotazione",
+          "italian": "la prenotazione",
+          "meaningHr": "rezervacija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Glagol je `prenotare`, a za otkazivanje se kaže `annullare` ili `disdire`.",
+          "exampleItalian": "Avevo fatto la prenotazione tre settimane prima.",
+          "exampleHr": "Rezervaciju sam napravio tri tjedna ranije."
+        },
+        {
+          "lemma": "annullare",
+          "italian": "annullare",
+          "meaningHr": "otkazati, poništiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za rezervacije, letove, narudžbe i sastanke.",
+          "exampleItalian": "La compagnia aveva annullato il volo senza avvisarci.",
+          "exampleHr": "Zrakoplovna tvrtka otkazala je let, a da nas nije obavijestila."
+        },
+        {
+          "lemma": "smarrire",
+          "italian": "smarrire",
+          "meaningHr": "zagubiti, izgubiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Službeniji od `perdere`, pa ga čuješ u zračnim lukama i na policiji.",
+          "exampleItalian": "La compagnia aerea aveva smarrito la mia valigia.",
+          "exampleHr": "Zrakoplovna tvrtka zagubila je moj kovčeg."
+        },
+        {
+          "lemma": "bagaglio",
+          "italian": "il bagaglio",
+          "meaningHr": "prtljaga",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ručna prtljaga je `il bagaglio a mano`.",
+          "exampleItalian": "Il bagaglio non era ancora arrivato quando siamo usciti dall'aeroporto.",
+          "exampleHr": "Prtljaga još nije stigla kad smo izašli iz zračne luke."
+        },
+        {
+          "lemma": "coincidenza",
+          "italian": "la coincidenza",
+          "meaningHr": "presjedanje, veza; slučajnost",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Na putovanjima znači vezu s drugim vlakom ili letom, a kaže se `perdere la coincidenza`.",
+          "exampleItalian": "Avevamo perso la coincidenza per pochi minuti.",
+          "exampleHr": "Propustili smo vezu za nekoliko minuta."
+        },
+        {
+          "lemma": "sciopero",
+          "italian": "lo sciopero",
+          "meaningHr": "štrajk",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Italiji su štrajkovi prijevoza česti, ali se uvijek najavljuju unaprijed.",
+          "exampleItalian": "Non sapevamo che avevano annunciato uno sciopero dei treni.",
+          "exampleHr": "Nismo znali da su najavili štrajk željeznice."
+        },
+        {
+          "lemma": "rendersi conto",
+          "italian": "rendersi conto (di)",
+          "meaningHr": "shvatiti, postati svjestan",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Particip je `reso`, a složena vremena tvori s `essere`: `mi ero reso conto`.",
+          "exampleItalian": "Non mi ero reso conto che era così tardi.",
+          "exampleHr": "Nisam shvatio da je tako kasno."
+        },
+        {
+          "lemma": "scoprire",
+          "italian": "scoprire",
+          "meaningHr": "otkriti, saznati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip je nepravilan: `scoperto`.",
+          "exampleItalian": "Abbiamo scoperto che qualcuno aveva già occupato il nostro tavolo.",
+          "exampleHr": "Otkrili smo da je netko već zauzeo naš stol."
+        },
+        {
+          "lemma": "alloggio",
+          "italian": "l'alloggio",
+          "meaningHr": "smještaj",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Općenita riječ za hotel, stan ili sobu tijekom putovanja.",
+          "exampleItalian": "Avevamo trovato un alloggio economico vicino alla stazione Garibaldi.",
+          "exampleHr": "Našli smo jeftin smještaj blizu stanice Garibaldi."
+        },
+        {
+          "lemma": "padrone di casa",
+          "italian": "il padrone di casa",
+          "meaningHr": "stanodavac, domaćin",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Osoba koja iznajmljuje stan, a u ženskom rodu `la padrona di casa`.",
+          "exampleItalian": "Il padrone di casa ci aveva lasciato le chiavi nella cassetta.",
+          "exampleHr": "Stanodavac nam je ostavio ključeve u sandučiću."
+        },
+        {
+          "lemma": "ormai",
+          "italian": "ormai",
+          "meaningHr": "već (i nema natrag)",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Izražava da je situacija gotova i da se više ne može promijeniti.",
+          "exampleItalian": "Ormai il treno era partito e non potevamo fare niente.",
+          "exampleHr": "Vlak je već otišao i nismo mogli ništa učiniti."
+        },
+        {
+          "lemma": "all'improvviso",
+          "italian": "all'improvviso",
+          "meaningHr": "iznenada",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Uvodi neočekivani događaj, obično u `passato prossimo`.",
+          "exampleItalian": "All'improvviso mi sono accorto che avevo perso il passaporto.",
+          "exampleHr": "Iznenada sam shvatio da sam izgubio putovnicu."
+        },
+        {
+          "lemma": "per fortuna",
+          "italian": "per fortuna",
+          "meaningHr": "srećom",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Suprotno značenje imaju `purtroppo` i `per sfortuna`.",
+          "exampleItalian": "Per fortuna avevo stampato la conferma della prenotazione.",
+          "exampleHr": "Srećom sam ispisao potvrdu rezervacije."
+        },
+        {
+          "lemma": "conferma",
+          "italian": "la conferma",
+          "meaningHr": "potvrda",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Česti spojevi su `e-mail di conferma` i `codice di conferma`.",
+          "exampleItalian": "Non avevo ricevuto nessuna conferma dall'albergo.",
+          "exampleHr": "Nisam dobio nikakvu potvrdu od hotela."
+        },
+        {
+          "lemma": "a mie spese",
+          "italian": "a mie spese",
+          "meaningHr": "o mom trošku",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Mijenja se po osobi: `a tue spese`, `a sue spese`, `a nostre spese`.",
+          "exampleItalian": "Il padrone di casa ci ha offerto un'altra stanza a sue spese.",
+          "exampleHr": "Stanodavac nam je ponudio drugu sobu o svom trošku."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Markova sestrična Ana upravo je stigla u Milano, ali stan koji je rezervirala u Isoli odjednom nije slobodan. Marko dolazi pomoći i zajedno razgovaraju sa stanodavcem, gospodinom Ferrijem.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Ana",
+            "italian": "Marko, meno male che sei arrivato! Il padrone di casa dice che non c'è nessuna prenotazione.",
+            "translationHr": "Marko, dobro da si došao! Stanodavac kaže da nema nikakve rezervacije.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Buonasera, signor Ferri. Mia cugina aveva prenotato l'appartamento tre settimane fa e ha anche la conferma.",
+            "translationHr": "Dobra večer, gospodine Ferri. Moja sestrična rezervirala je stan prije tri tjedna i ima potvrdu.",
+            "noteHr": "`Aveva prenotato` – rezervacija prethodi današnjem problemu."
+          },
+          {
+            "speaker": "Signor Ferri",
+            "italian": "Mi dispiace molto, deve esserci stato un disguido. Il sistema aveva annullato la prenotazione dopo che il pagamento non era andato a buon fine.",
+            "translationHr": "Jako mi je žao, sigurno je došlo do zabune. Sustav je otkazao rezervaciju nakon što plaćanje nije prošlo.",
+            "noteHr": "`Dopo che` s `trapassato`: neuspjelo plaćanje dogodilo se prvo."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ma io avevo già pagato! Ho ricevuto anche un'e-mail di conferma dalla banca.",
+            "translationHr": "Ali ja sam već platila! Dobila sam i e-poruku s potvrdom od banke.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Ferri",
+            "italian": "Ha ragione, adesso lo vedo. Fino a quel momento non mi ero reso conto che il pagamento era arrivato il giorno dopo.",
+            "translationHr": "Imate pravo, sada to vidim. Do tog trenutka nisam shvatio da je uplata stigla dan kasnije.",
+            "noteHr": "`Non mi ero reso conto` – povratni glagol u `trapassato` ide s `essere`."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Quindi l'appartamento è ancora libero?",
+            "translationHr": "Znači, stan je još slobodan?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Ferri",
+            "italian": "Purtroppo no. Avevo appena dato le chiavi a una coppia di tedeschi quando sua cugina ha suonato.",
+            "translationHr": "Nažalost, nije. Tek što sam predao ključeve jednom njemačkom paru, pozvonila je vaša sestrična.",
+            "noteHr": "`Avevo appena dato` – predaja ključeva dogodila se samo trenutak ranije."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ottimo. Ho perso la coincidenza a Verona per lo sciopero e adesso anche questo!",
+            "translationHr": "Baš super. Zbog štrajka sam propustila presjedanje u Veroni, a sada još i ovo!",
+            "noteHr": "Ironično `ottimo` ovdje znači upravo suprotno."
+          },
+          {
+            "speaker": "Signor Ferri",
+            "italian": "Per farmi perdonare, Le offro un altro alloggio qui vicino, a mie spese, per tre notti.",
+            "translationHr": "Da se iskupim, nudim vam drugi smještaj ovdje blizu, o mom trošku, za tri noći.",
+            "noteHr": "`A mie spese` znači o mom trošku."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Per fortuna! Ana, ormai è tardi: accettiamo e domani ne parliamo con calma.",
+            "translationHr": "Srećom! Ana, već je kasno: prihvatimo, a sutra ćemo o tome mirno razgovarati.",
+            "noteHr": "`Ormai` – već je kasno i ne isplati se dalje tražiti."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Il treno era ___ partito: l'abbiamo visto allontanarsi dal binario.",
+          "answer": "appena",
+          "distractors": [
+            "ancora",
+            "mai",
+            "prima"
+          ],
+          "translationHr": "Vlak je upravo otišao: gledali smo kako se udaljava od perona.",
+          "grammarTag": "time_expressions",
+          "explanationHr": "`Appena` uz `trapassato` znači da se radnja dogodila samo trenutak ranije.",
+          "whyExplanationHr": "Vidjeli su vlak kako odlazi, dakle promašili su ga za dlaku, a to je točno značenje izraza `era appena partito`."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non avevo ___ visto uno sciopero dei treni prima di trasferirmi in Italia.",
+          "answer": "mai",
+          "distractors": [
+            "già",
+            "appena",
+            "sempre"
+          ],
+          "translationHr": "Nikad nisam vidio štrajk željeznice prije nego što sam se preselio u Italiju.",
+          "grammarTag": "time_expressions",
+          "explanationHr": "`Non... mai` niječe iskustvo do određenog trenutka u prošlosti.",
+          "whyExplanationHr": "Talijanski uz `mai` zadržava i `non`, pa dvostruka negacija ovdje nije pogreška nego pravilo, baš kao u hrvatskom 'nikad nisam'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ che avevamo trovato un alloggio, siamo andati a cena.",
+          "answer": "Dopo",
+          "distractors": [
+            "Prima",
+            "Mentre",
+            "Fino"
+          ],
+          "translationHr": "Nakon što smo našli smještaj, otišli smo na večeru.",
+          "grammarTag": "past_time_sequencing",
+          "explanationHr": "`Dopo che` uvodi raniju radnju u `trapassato`.",
+          "whyExplanationHr": "Smještaj je pronađen prvi, a `prima che` bi tražio konjunktiv i promijenio redoslijed."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Il padrone di casa non si era reso ___ del malinteso.",
+          "answer": "conto",
+          "distractors": [
+            "contro",
+            "cosa",
+            "conti"
+          ],
+          "translationHr": "Stanodavac nije bio svjestan nesporazuma.",
+          "grammarTag": "fixed_expressions",
+          "explanationHr": "Ustaljeni izraz glasi `rendersi conto di qualcosa`.",
+          "whyExplanationHr": "`Conto` je ovdje nepromjenjiv dio izraza, pa se ne slaže ni s podmetom ni s objektom."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "___ di partire, avevo controllato due volte la prenotazione.",
+          "answer": "Prima",
+          "distractors": [
+            "Dopo",
+            "Appena",
+            "Già"
+          ],
+          "translationHr": "Prije polaska dvaput sam provjerio rezervaciju.",
+          "grammarTag": "time_expressions",
+          "explanationHr": "`Prima di` s infinitivom znači 'prije nego što'.",
+          "whyExplanationHr": "Kad je podmet isti, Talijan bira `prima di partire` jer je kraće i ne traži konjunktiv."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "annullare",
+          "tense": "trapassato prossimo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Siamo rimasti senza camera perché ___ la prenotazione.",
+          "conjugatedAnswer": "avevano annullato",
+          "distractors": [
+            "erano annullati",
+            "avevano annullata",
+            "hanno annullati"
+          ],
+          "translationHr": "Ostali smo bez sobe jer su otkazali rezervaciju.",
+          "explanationHr": "`Annullare` je prijelazni glagol, pa uzima `avere`, a particip ostaje na `-o`.",
+          "whyExplanationHr": "Otkazivanje je bilo prije nego što su ostali bez sobe, pa se priča vraća korak unatrag."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "smarrire",
+          "tense": "trapassato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "Ero nervoso perché ___ il bagaglio all'aeroporto.",
+          "conjugatedAnswer": "avevo smarrito",
+          "distractors": [
+            "ero smarrito",
+            "avevo smarrita",
+            "avrei smarrito"
+          ],
+          "translationHr": "Bio sam nervozan jer sam zagubio prtljagu u zračnoj luci.",
+          "explanationHr": "`Smarrire` s objektom uzima `avere`, a particip je `smarrito`.",
+          "whyExplanationHr": "Gubitak prtljage uzrok je nervoze i dogodio se prije nje."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "rendersi conto",
+          "tense": "trapassato prossimo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Ana era arrabbiata perché ___ conto del disguido troppo tardi.",
+          "conjugatedAnswer": "si era resa",
+          "distractors": [
+            "si aveva resa",
+            "si era reso",
+            "era resa"
+          ],
+          "translationHr": "Ana je bila ljuta jer je prekasno shvatila da je došlo do zabune.",
+          "explanationHr": "Povratni glagol uzima `essere`, a particip se slaže s Anom: `resa`.",
+          "whyExplanationHr": "Povratna zamjenica `si` ne smije nestati, a uz `essere` particip uvijek prati rod podmeta."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "partire",
+          "tense": "trapassato prossimo",
+          "person": "voi (m. r.)",
+          "contextSentenceWithBlank": "Quando vi ho chiamato, ___ già per Verona?",
+          "conjugatedAnswer": "eravate partiti",
+          "distractors": [
+            "avevate partito",
+            "eravate partito",
+            "siete partiti"
+          ],
+          "translationHr": "Kad sam vas nazvao, jeste li već bili krenuli za Veronu?",
+          "explanationHr": "`Partire` ide s `essere`, a uz `voi` particip dobiva množinu.",
+          "whyExplanationHr": "Pitaš o radnji koja je mogla prethoditi pozivu, zato `trapassato`."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Tek što sam izašao iz stana, počela je kiša.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Ero appena uscito dall'appartamento quando ha cominciato a piovere.",
+          "acceptableVariants": [
+            "Ero appena uscito dall'appartamento quando è cominciato a piovere."
+          ],
+          "keyGrammarPointHr": "`Appena` stoji između `ero` i participa."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Shvatili smo da je stanodavac otkazao rezervaciju.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Abbiamo capito che il padrone di casa aveva annullato la prenotazione.",
+          "acceptableVariants": [
+            "Ci siamo resi conto che il padrone di casa aveva annullato la prenotazione."
+          ],
+          "keyGrammarPointHr": "Otkazivanje je bilo prije spoznaje, pa ide u `trapassato`."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Do tog trenutka nikad nisam izgubio prtljagu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Fino a quel momento non avevo mai smarrito il bagaglio.",
+          "acceptableVariants": [
+            "Fino a quel momento non avevo mai perso il bagaglio."
+          ],
+          "keyGrammarPointHr": "`Fino a quel momento` uz `trapassato` za iskustvo do jedne točke u prošlosti."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Prije polaska provjerio sam vozni red.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Prima di partire avevo controllato l'orario dei treni.",
+          "acceptableVariants": [
+            "Prima di partire, avevo controllato l'orario dei treni."
+          ],
+          "keyGrammarPointHr": "`Prima di` s infinitivom umjesto `prima che`."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Objasni da je došlo do nesporazuma oko rezervacije.",
+          "targetItalian": "C'è stato un malinteso con la prenotazione.",
+          "acceptableVariants": [
+            "C'è stato un disguido con la prenotazione."
+          ],
+          "whyExplanationHr": "`Malinteso` je nesporazum među ljudima, a `disguido` organizacijski propust.",
+          "sampleAnswerHr": "Došlo je do nesporazuma s rezervacijom."
+        },
+        {
+          "cueHr": "Reci da si propustio presjedanje zbog štrajka.",
+          "targetItalian": "Ho perso la coincidenza per lo sciopero.",
+          "acceptableVariants": [
+            "Ho perso la coincidenza a causa dello sciopero."
+          ],
+          "whyExplanationHr": "Talijani za propušteni vlak ili let kažu `perdere`, baš kao za izgubljenu stvar.",
+          "sampleAnswerHr": "Propustio sam presjedanje zbog štrajka."
+        },
+        {
+          "cueHr": "Reci da je vlak upravo bio otišao kad si stigao na peron.",
+          "targetItalian": "Quando sono arrivato al binario, il treno era appena partito.",
+          "acceptableVariants": [
+            "Il treno era appena partito quando sono arrivato al binario."
+          ],
+          "whyExplanationHr": "`Era appena partito` slikovito pokazuje da si vlak promašio za dlaku.",
+          "sampleAnswerHr": "Kad sam stigao na peron, vlak je upravo bio otišao."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.03.L3",
+        "moduleId": "B1.03",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Passato prossimo, imperfetto ili trapassato?",
+        "objectiveHr": "Uvježbat ćeš kombiniranje triju prošlih vremena u jednoj priči te slaganje participa s izravnim zamjenicama u `trapassato prossimo`.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "trapassato_prossimo",
+          "passato_prossimo_vs_imperfetto",
+          "pronoun_agreement"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Tri prošla vremena, tri uloge u priči",
+        "conciseRuleHr": "U pripovijedanju `passato prossimo` nosi glavne događaje, `imperfetto` opisuje pozadinu, stanja i navike, a `trapassato prossimo` vraća nas korak unatrag na ono što se dogodilo još ranije. Ako ispred pomoćnog glagola stoje zamjenice `lo`, `la`, `li` ili `le`, particip se s njima slaže i uz `avere`: `l'avevo già vista`, `li avevo lasciati`.",
+        "quickHookHr": "Zamisli film: `passato prossimo` je radnja, `imperfetto` je scenografija, a `trapassato` je kratki povratak u prošlost. Svako vrijeme ima svoju ulogu, zato ih ne miješaš nasumce.",
+        "patternFormula": "sfondo (imperfetto) + evento (passato prossimo) + antefatto (trapassato prossimo)",
+        "patternTable": [
+          {
+            "cue": "pozadina, stanje",
+            "form": "imperfetto",
+            "example": "Era sabato e il mercato era pieno di gente."
+          },
+          {
+            "cue": "glavni događaj",
+            "form": "passato prossimo",
+            "example": "All'improvviso ho cercato il portafoglio."
+          },
+          {
+            "cue": "ranija radnja",
+            "form": "trapassato prossimo",
+            "example": "L'avevo messo nella tasca della giacca."
+          },
+          {
+            "cue": "zamjenica + avere",
+            "form": "l'avevo vista / li avevo presi",
+            "example": "Le chiavi? Le avevo lasciate sul tavolo."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Pozadina i događaj",
+            "croatianLogicHr": "Hrvatski razliku između pozadine i događaja uglavnom izražava glagolskim vidom: 'šetao sam' naspram 'prošetao sam'.",
+            "italianLogicHr": "Talijanski za istu razliku koristi `imperfetto` i `passato prossimo`.",
+            "takeawayHr": "Nesvršeni opis često postaje `imperfetto`, a svršeni događaj `passato prossimo`."
+          },
+          {
+            "aspectHr": "Povratak unatrag u priči",
+            "croatianLogicHr": "Hrvatski se vraća unatrag riječima poput 'prije toga' ili 'već', dok glagol ostaje u perfektu.",
+            "italianLogicHr": "Talijanski sam glagol premješta korak unatrag u `trapassato`.",
+            "takeawayHr": "Kad u priči skočiš unatrag, promijeni i glagolsko vrijeme."
+          },
+          {
+            "aspectHr": "Slaganje sa zamjenicom",
+            "croatianLogicHr": "U hrvatskom se glagolski pridjev radni slaže s podmetom, nikad s objektom.",
+            "italianLogicHr": "U talijanskom se particip uz `avere` slaže s izravnom zamjenicom `lo`, `la`, `li` ili `le` koja stoji ispred glagola.",
+            "takeawayHr": "Ako je objekt ženskog roda i stoji ispred glagola, reci `l'avevo lasciata`."
+          }
+        ],
+        "commonTrapsHr": [
+          "Prepričavanje svega u `passato prossimo`, pa priča gubi pozadinu i jasan redoslijed.",
+          "Zaboravljeno slaganje participa sa zamjenicom: `la borsa l'avevo lasciato` umjesto `l'avevo lasciata`.",
+          "Korištenje `imperfetto` umjesto `trapassato` za dovršenu raniju radnju: `sapevo che Luca partiva` znači da je odlazak bio u planu, a ne da je Luca već otišao."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "La borsa? L'avevo lasciato in macchina.",
+            "right": "La borsa? L'avevo lasciata in macchina.",
+            "explanationHr": "Particip se slaže sa zamjenicom `la`, koja zamjenjuje imenicu `borsa`."
+          },
+          {
+            "wrong": "Sapevo che Luca partiva già.",
+            "right": "Sapevo che Luca era già partito.",
+            "explanationHr": "Za dovršenu raniju radnju treba `trapassato`, a ne `imperfetto`."
+          },
+          {
+            "wrong": "Quando sono arrivato, Marta ha già cucinato.",
+            "right": "Quando sono arrivato, Marta aveva già cucinato.",
+            "explanationHr": "Kuhanje je završilo prije dolaska, pa ide u `trapassato`."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Era sabato mattina e il mercato di piazzale Lagosta era pieno di gente.",
+            "translationHr": "Bila je subota ujutro i tržnica na trgu Lagosta bila je puna ljudi.",
+            "highlight": "era"
+          },
+          {
+            "italian": "Quando ho voluto pagare, mi sono accorta che il portafoglio non c'era più.",
+            "translationHr": "Kad sam htjela platiti, shvatila sam da novčanika više nema.",
+            "highlight": "mi sono accorta"
+          },
+          {
+            "italian": "L'avevo messo nella borsa appena prima di uscire di casa.",
+            "translationHr": "Stavila sam ga u torbu neposredno prije izlaska iz kuće.",
+            "highlight": "L'avevo messo"
+          },
+          {
+            "italian": "Le chiavi? Le avevo lasciate sul tavolo del bar.",
+            "translationHr": "Ključevi? Ostavila sam ih na stolu u kafiću.",
+            "highlight": "Le avevo lasciate"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "portafoglio",
+          "italian": "il portafoglio",
+          "meaningHr": "novčanik",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ne brkaj ga s `la cartella`, što je aktovka ili mapa.",
+          "exampleItalian": "Avevo messo il portafoglio nella tasca interna.",
+          "exampleHr": "Stavio sam novčanik u unutarnji džep."
+        },
+        {
+          "lemma": "tasca",
+          "italian": "la tasca",
+          "meaningHr": "džep",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često bez člana: `ho le chiavi in tasca`.",
+          "exampleItalian": "Le chiavi erano rimaste nella tasca dei pantaloni.",
+          "exampleHr": "Ključevi su ostali u džepu hlača."
+        },
+        {
+          "lemma": "bancarella",
+          "italian": "la bancarella",
+          "meaningHr": "štand (na tržnici)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Tipičan štand na tržnici ili sajmu.",
+          "exampleItalian": "Mi ero fermata davanti a una bancarella di frutta.",
+          "exampleHr": "Zaustavila sam se ispred štanda s voćem."
+        },
+        {
+          "lemma": "folla",
+          "italian": "la folla",
+          "meaningHr": "gužva, mnoštvo ljudi",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kaže se `c'è folla` ili `c'era una folla enorme`.",
+          "exampleItalian": "C'era una folla enorme davanti al mercato.",
+          "exampleHr": "Ispred tržnice bila je ogromna gužva."
+        },
+        {
+          "lemma": "borseggiatore",
+          "italian": "il borseggiatore",
+          "meaningHr": "džeparoš",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Glagol je `borseggiare`, a sama krađa `il borseggio`.",
+          "exampleItalian": "Un borseggiatore mi aveva seguito dalla metropolitana.",
+          "exampleHr": "Džeparoš me pratio od podzemne željeznice."
+        },
+        {
+          "lemma": "furto",
+          "italian": "il furto",
+          "meaningHr": "krađa",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Krađa se prijavljuje izrazom `denunciare un furto`.",
+          "exampleItalian": "Il furto era avvenuto in pochi secondi.",
+          "exampleHr": "Krađa se dogodila u nekoliko sekundi."
+        },
+        {
+          "lemma": "rubare",
+          "italian": "rubare",
+          "meaningHr": "ukrasti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Konstrukcija je `rubare qualcosa a qualcuno`: `mi hanno rubato la borsa`.",
+          "exampleItalian": "Qualcuno mi aveva rubato il telefono dalla borsa.",
+          "exampleHr": "Netko mi je ukrao mobitel iz torbe."
+        },
+        {
+          "lemma": "urtare",
+          "italian": "urtare",
+          "meaningHr": "gurnuti, udariti u prolazu",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Džeparoši često prvo naguraju žrtvu da joj odvrate pažnju.",
+          "exampleItalian": "Un ragazzo mi aveva urtato pochi secondi prima.",
+          "exampleHr": "Neki me mladić gurnuo nekoliko sekundi prije toga."
+        },
+        {
+          "lemma": "fare caso a",
+          "italian": "fare caso a",
+          "meaningHr": "obratiti pažnju na, primijetiti",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Najčešće se koristi niječno: `non ci ho fatto caso`.",
+          "exampleItalian": "Non avevo fatto caso a quell'uomo con il cappello.",
+          "exampleHr": "Nisam obratio pažnju na onog čovjeka sa šeširom."
+        },
+        {
+          "lemma": "denuncia",
+          "italian": "la denuncia",
+          "meaningHr": "prijava (policiji)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Službeno `sporgere denuncia`, a razgovorno `fare la denuncia`.",
+          "exampleItalian": "Abbiamo sporto denuncia al commissariato di zona.",
+          "exampleHr": "Podnijeli smo prijavu u kvartovskoj policijskoj postaji."
+        },
+        {
+          "lemma": "commissariato",
+          "italian": "il commissariato",
+          "meaningHr": "policijska postaja",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U većim gradovima postoji i `la questura`, središnji policijski ured.",
+          "exampleItalian": "Il commissariato era a due passi dal mercato.",
+          "exampleHr": "Policijska postaja bila je na dva koraka od tržnice."
+        },
+        {
+          "lemma": "carta d'identità",
+          "italian": "la carta d'identità",
+          "meaningHr": "osobna iskaznica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U uredima i bankama često ćeš čuti općenito `un documento`.",
+          "exampleItalian": "Avevo lasciato la carta d'identità in albergo.",
+          "exampleHr": "Osobnu iskaznicu ostavio sam u hotelu."
+        },
+        {
+          "lemma": "bloccare",
+          "italian": "bloccare",
+          "meaningHr": "blokirati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Za bankovne kartice kaže se `bloccare la carta`.",
+          "exampleItalian": "Avevo già bloccato la carta quando la banca mi ha chiamato.",
+          "exampleHr": "Karticu sam već blokirao kad me banka nazvala."
+        },
+        {
+          "lemma": "consolato",
+          "italian": "il consolato",
+          "meaningHr": "konzulat",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ovdje se obraćaš kad u inozemstvu izgubiš osobne dokumente.",
+          "exampleItalian": "Il giorno dopo sono andata al consolato per un documento provvisorio.",
+          "exampleHr": "Sutradan sam otišla u konzulat po privremeni dokument."
+        },
+        {
+          "lemma": "distrarsi",
+          "italian": "distrarsi",
+          "meaningHr": "omesti se, izgubiti pažnju",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Particip je `distratto`, a složena vremena tvori s `essere`.",
+          "exampleItalian": "Mi ero distratta solo per un attimo.",
+          "exampleHr": "Omela sam se samo na trenutak."
+        },
+        {
+          "lemma": "capitare",
+          "italian": "capitare",
+          "meaningHr": "dogoditi se (slučajno)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uzima `essere`: `mi è capitato`, `mi era capitato`.",
+          "exampleItalian": "Una cosa simile non mi era mai capitata.",
+          "exampleHr": "Tako nešto mi se nikad nije dogodilo."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Policijska postaja blizu kvarta Isola. Ana prijavljuje krađu novčanika na tržnici, a agentica Rinaldi postavlja pitanja služeći se oblikom `Lei`.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Agente Rinaldi",
+            "italian": "Buongiorno, signora. Mi racconti con calma che cosa è successo.",
+            "translationHr": "Dobar dan, gospođo. Ispričajte mi polako što se dogodilo.",
+            "noteHr": "Formalni imperativ `mi racconti` uz oblik `Lei`."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Ero al mercato di piazzale Lagosta, c'era moltissima gente e stavo guardando una bancarella di formaggi.",
+            "translationHr": "Bila sam na tržnici na trgu Lagosta, bilo je jako puno ljudi i gledala sam jedan štand sa sirevima.",
+            "noteHr": "Pozadina priče ide u `imperfetto`."
+          },
+          {
+            "speaker": "Agente Rinaldi",
+            "italian": "E quando si è accorta che il portafoglio non c'era più?",
+            "translationHr": "A kad ste primijetili da novčanika više nema?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Quando ho voluto pagare. L'avevo messo nella tasca della giacca solo dieci minuti prima.",
+            "translationHr": "Kad sam htjela platiti. Stavila sam ga u džep jakne samo deset minuta ranije.",
+            "noteHr": "`L'avevo messo` – ranija radnja, a `lo` se odnosi na novčanik."
+          },
+          {
+            "speaker": "Agente Rinaldi",
+            "italian": "Aveva notato qualcuno di sospetto vicino a Lei?",
+            "translationHr": "Jeste li prije toga primijetili nekoga sumnjivog u svojoj blizini?",
+            "noteHr": "`Aveva notato` ovdje je oblik za `Lei`, a ne za treće lice."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Sì, poco prima un ragazzo mi aveva urtato, ma in quel momento non ci ho fatto caso.",
+            "translationHr": "Da, malo prije toga gurnuo me neki mladić, ali u tom trenutku nisam obraćala pažnju.",
+            "noteHr": "`Non farci caso` znači ne obraćati pažnju."
+          },
+          {
+            "speaker": "Agente Rinaldi",
+            "italian": "È un trucco classico dei borseggiatori. Che cosa c'era nel portafoglio?",
+            "translationHr": "To je klasičan trik džeparoša. Što je bilo u novčaniku?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Circa sessanta euro, la carta d'identità e la carta di credito, ma per fortuna l'avevo già bloccata dal telefono.",
+            "translationHr": "Šezdesetak eura, osobna iskaznica i kreditna kartica, ali sam je srećom već blokirala preko mobitela.",
+            "noteHr": "`L'avevo bloccata` – particip se slaže sa `la`, odnosno s karticom."
+          },
+          {
+            "speaker": "Agente Rinaldi",
+            "italian": "Ha fatto benissimo. Adesso compiliamo la denuncia e Le do una copia per il consolato.",
+            "translationHr": "Odlično ste postupili. Sada ćemo ispuniti prijavu i dat ću vam primjerak za konzulat.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Grazie. Sa, non mi era mai successo prima, né a Zagabria né in viaggio.",
+            "translationHr": "Hvala. Znate, to mi se nikad prije nije dogodilo, ni u Zagrebu ni na putovanjima.",
+            "noteHr": "`Non mi era mai successo` – `succedere` uzima `essere`."
+          },
+          {
+            "speaker": "Agente Rinaldi",
+            "italian": "Purtroppo capita. La prossima volta tenga la borsa davanti a sé, soprattutto quando c'è folla.",
+            "translationHr": "Nažalost, događa se. Idući put držite torbu ispred sebe, osobito kad je gužva.",
+            "noteHr": "`Tenga` je formalni imperativ od `tenere`."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Il portafoglio? L'avevo ___ nella tasca della giacca.",
+          "answer": "messo",
+          "distractors": [
+            "messa",
+            "messi",
+            "mettuto"
+          ],
+          "translationHr": "Novčanik? Stavila sam ga u džep jakne.",
+          "grammarTag": "pronoun_agreement",
+          "explanationHr": "Zamjenica `lo` zamjenjuje `portafoglio`, pa particip ostaje u muškom rodu jednine.",
+          "whyExplanationHr": "Particip se ne slaže s govornicom, nego s novčanikom, a `mettuto` uopće ne postoji jer je `messo` nepravilan oblik."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La carta di credito? Per fortuna l'avevo già ___.",
+          "answer": "bloccata",
+          "distractors": [
+            "bloccato",
+            "bloccati",
+            "bloccate"
+          ],
+          "translationHr": "Kreditna kartica? Srećom sam je već blokirala.",
+          "grammarTag": "pronoun_agreement",
+          "explanationHr": "Zamjenica `la` stoji ispred `avevo`, pa se particip slaže u ženskom rodu.",
+          "whyExplanationHr": "Hrvatski ovdje ne mijenja oblik prema objektu, ali talijanski mora, jer zamjenica stoji ispred glagola."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Quel giorno ___ moltissima gente al mercato.",
+          "answer": "c'era",
+          "distractors": [
+            "c'è stato",
+            "c'erano",
+            "ci sono"
+          ],
+          "translationHr": "Toga dana na tržnici je bilo jako puno ljudi.",
+          "grammarTag": "passato_prossimo_vs_imperfetto",
+          "explanationHr": "Opis situacije ide u `imperfetto`, a `gente` je jednina, pa treba `c'era`.",
+          "whyExplanationHr": "Iako hrvatski kaže 'puno ljudi' u množini, talijanski `gente` je zbirna imenica u jednini."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Mentre ___ una bancarella, un ragazzo mi ha urtato.",
+          "answer": "guardavo",
+          "distractors": [
+            "ho guardato",
+            "avevo guardato",
+            "guarderò"
+          ],
+          "translationHr": "Dok sam razgledavala jedan štand, gurnuo me neki mladić.",
+          "grammarTag": "passato_prossimo_vs_imperfetto",
+          "explanationHr": "Radnja u tijeku koju prekida događaj ide u `imperfetto`.",
+          "whyExplanationHr": "`Mentre` otvara pozadinu, a pozadina je uvijek `imperfetto`, kao hrvatski nesvršeni 'razgledavala'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Non mi ___ mai successo prima di quel giorno.",
+          "answer": "era",
+          "distractors": [
+            "aveva",
+            "ha",
+            "è stato"
+          ],
+          "translationHr": "To mi se nikad nije dogodilo prije toga dana.",
+          "grammarTag": "trapassato_prossimo",
+          "explanationHr": "`Succedere` uzima `essere`, a iskustvo prije tog dana traži `trapassato`.",
+          "whyExplanationHr": "Glagoli koji opisuju događanje (`succedere`, `capitare`) nikad ne idu s `avere`."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "lasciare",
+          "tense": "trapassato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "Le chiavi? Le ___ sul tavolo del bar.",
+          "conjugatedAnswer": "avevo lasciate",
+          "distractors": [
+            "avevo lasciato",
+            "ero lasciate",
+            "avevo lasciati"
+          ],
+          "translationHr": "Ključevi? Ostavio sam ih na stolu u kafiću.",
+          "explanationHr": "Zamjenica `le` zamjenjuje `le chiavi`, pa particip dobiva ženski rod množine.",
+          "whyExplanationHr": "Talijanski particip uz `avere` prati izravnu zamjenicu ispred glagola, a ne podmet."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "notare",
+          "tense": "trapassato prossimo",
+          "person": "Lei (formalno)",
+          "contextSentenceWithBlank": "Signora, ___ qualcuno di sospetto prima del furto?",
+          "conjugatedAnswer": "aveva notato",
+          "distractors": [
+            "era notata",
+            "avevi notato",
+            "aveva notata"
+          ],
+          "translationHr": "Gospođo, jeste li primijetili nekoga sumnjivog prije krađe?",
+          "explanationHr": "Uz `Lei` glagol stoji u trećem licu jednine.",
+          "whyExplanationHr": "Agentica govori formalno, pa `avevi` ne dolazi u obzir, a bez zamjenice ispred glagola particip ostaje na `-o`."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "imperfetto",
+          "person": "bezlično",
+          "contextSentenceWithBlank": "Quando sono uscita dal commissariato, ___ già buio.",
+          "conjugatedAnswer": "era",
+          "distractors": [
+            "è stato",
+            "era stato",
+            "sarà"
+          ],
+          "translationHr": "Kad sam izašla iz policijske postaje, već je bio mrak.",
+          "explanationHr": "Opis stanja u prošlosti ide u `imperfetto`.",
+          "whyExplanationHr": "Mrak je pozadina u trenutku izlaska, a ne događaj, pa nema potrebe za složenim vremenom."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "rubare",
+          "tense": "trapassato prossimo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Ho capito subito che mi ___ il telefono.",
+          "conjugatedAnswer": "avevano rubato",
+          "distractors": [
+            "erano rubati",
+            "hanno rubati",
+            "avevano rubata"
+          ],
+          "translationHr": "Odmah sam shvatio da su mi ukrali mobitel.",
+          "explanationHr": "`Rubare` uzima `avere`, a objekt stoji iza glagola, pa particip ostaje na `-o`.",
+          "whyExplanationHr": "Krađa se dogodila prije nego što je to shvatio, pa ide u `trapassato`."
+        },
+        {
+          "id": "verb-5",
+          "infinitive": "accorgersi",
+          "tense": "passato prossimo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Ana ___ del furto solo alla cassa.",
+          "conjugatedAnswer": "si è accorta",
+          "distractors": [
+            "si ha accorta",
+            "si era accorto",
+            "si accorgeva"
+          ],
+          "translationHr": "Ana je krađu primijetila tek na blagajni.",
+          "explanationHr": "Glavni događaj priče ide u `passato prossimo`, s `essere` i slaganjem participa.",
+          "whyExplanationHr": "Spoznaja na blagajni je ključni trenutak priče, a ne pozadina ni ranija radnja."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Novčanik sam stavila u torbu prije izlaska.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Avevo messo il portafoglio nella borsa prima di uscire.",
+          "acceptableVariants": [
+            "Prima di uscire avevo messo il portafoglio nella borsa."
+          ],
+          "keyGrammarPointHr": "Ranija radnja u `trapassato`, a `prima di` s infinitivom."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Već sam blokirao karticu kad je nazvala policija.",
+          "spokenPauseSeconds": 7,
+          "targetItalian": "Avevo già bloccato la carta quando ha chiamato la polizia.",
+          "acceptableVariants": [
+            "Quando ha chiamato la polizia, avevo già bloccato la carta."
+          ],
+          "keyGrammarPointHr": "Blokiranje kartice prethodi pozivu, zato `avevo già bloccato`."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Bila je gužva i nisam pazila na torbu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "C'era folla e non facevo attenzione alla borsa.",
+          "acceptableVariants": [
+            "C'era tanta gente e non facevo attenzione alla borsa."
+          ],
+          "keyGrammarPointHr": "Pozadina i stanja idu u `imperfetto`."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "To mi se nikad prije nije dogodilo.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non mi era mai successo prima.",
+          "acceptableVariants": [
+            "Prima non mi era mai successo."
+          ],
+          "keyGrammarPointHr": "`Succedere` uzima `essere` i u `trapassato`."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci policajcu da su ti ukrali novčanik na tržnici.",
+          "targetItalian": "Mi hanno rubato il portafoglio al mercato.",
+          "acceptableVariants": [
+            "Qualcuno mi ha rubato il portafoglio al mercato."
+          ],
+          "whyExplanationHr": "Talijani za nepoznatog počinitelja koriste treće lice množine, baš kao hrvatski 'ukrali su mi'.",
+          "sampleAnswerHr": "Ukrali su mi novčanik na tržnici."
+        },
+        {
+          "cueHr": "Objasni da si novčanik malo prije toga stavio u džep.",
+          "targetItalian": "L'avevo messo in tasca poco prima.",
+          "acceptableVariants": [
+            "Poco prima l'avevo messo in tasca."
+          ],
+          "whyExplanationHr": "Stavljanje novčanika u džep prethodi krađi, pa koristiš `trapassato`.",
+          "sampleAnswerHr": "Bio sam ga stavio u džep malo prije."
+        },
+        {
+          "cueHr": "Reci da želiš podnijeti prijavu.",
+          "targetItalian": "Vorrei sporgere denuncia.",
+          "acceptableVariants": [
+            "Vorrei fare una denuncia."
+          ],
+          "whyExplanationHr": "`Sporgere denuncia` je službeni izraz koji policija odmah prepoznaje.",
+          "sampleAnswerHr": "Želio bih podnijeti prijavu."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.03.L4",
+        "moduleId": "B1.03",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Prepričavanje putovanja koje je pošlo po zlu",
+        "objectiveHr": "Naučit ćeš živo prepričati neuspješan izlet koristeći `trapassato prossimo` i prirodne diskursne izraze, te reagirati na tuđu priču kao pravi Talijan.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "trapassato_prossimo",
+          "storytelling",
+          "discourse_markers"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Kako zvučati prirodno dok pričaš priču",
+        "conciseRuleHr": "Dobra priča na talijanskom spaja glagolska vremena i male diskursne signale. Pripovjedač koristi `pensa che` za iznenađujući detalj, `a quel punto` za preokret, `fatto sta che` za ishod i `insomma` za sažetak. Slušatelj reagira kratkim izrazima poput `ma dai!`, `e poi?` ili `meno male!`, čime pokazuje da prati priču.",
+        "quickHookHr": "Talijanski razgovor je stolni tenis. Ako samo šutiš i slušaš, sugovornik misli da ti je dosadno, zato ubaci `ma dai!` ili `e poi?`.",
+        "patternFormula": "Pensa che + trapassato… A quel punto + passato prossimo… Fatto sta che… Insomma…",
+        "patternTable": [
+          {
+            "cue": "iznenađujući detalj",
+            "form": "Pensa che...",
+            "example": "Pensa che avevo prenotato l'albergo sbagliato!"
+          },
+          {
+            "cue": "preokret u priči",
+            "form": "A quel punto...",
+            "example": "A quel punto abbiamo chiamato un taxi."
+          },
+          {
+            "cue": "ishod",
+            "form": "Fatto sta che...",
+            "example": "Fatto sta che siamo arrivati a mezzanotte."
+          },
+          {
+            "cue": "sažetak",
+            "form": "Insomma...",
+            "example": "Insomma, un disastro totale."
+          },
+          {
+            "cue": "nevjerica",
+            "form": "Ma dai! / Non ci credo!",
+            "example": "Ma dai, davvero l'avevi dimenticato?"
+          },
+          {
+            "cue": "olakšanje",
+            "form": "Meno male che...",
+            "example": "Meno male che avevi il caricabatterie!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Reakcije slušatelja",
+            "croatianLogicHr": "Hrvatski slušatelj često reagira kratkim 'aha', 'ma da?' ili 'ozbiljno?'.",
+            "italianLogicHr": "Talijanski slušatelj reagira glasnije i češće: `ma dai!`, `davvero?`, `non ci credo!`.",
+            "takeawayHr": "Dvije ili tri reakcije tijekom priče čine te mnogo prirodnijim sugovornikom."
+          },
+          {
+            "aspectHr": "Uvođenje detalja",
+            "croatianLogicHr": "Hrvatski kaže 'zamisli' ili 'zamislite'.",
+            "italianLogicHr": "Talijanski koristi `pensa che` ili `immagina che`, često s `trapassato` za ono što se već bilo dogodilo.",
+            "takeawayHr": "`Pensa che` je tvoj talijanski 'zamisli'."
+          },
+          {
+            "aspectHr": "Zaključak priče",
+            "croatianLogicHr": "Hrvatski priču sažima riječima 'ukratko' ili 'na kraju'.",
+            "italianLogicHr": "Talijanski kaže `insomma` ili `alla fine`, a `fatto sta che` naglašava ishod koji se ne može promijeniti.",
+            "takeawayHr": "Kad kažeš `insomma`, sugovornik zna da slijedi poanta."
+          }
+        ],
+        "commonTrapsHr": [
+          "Doslovno prevođenje 'zamisli' kao `immagina` bez nastavka, pa rečenica zvuči nedovršeno.",
+          "Pretjerano korištenje `allora` kao jedinog veznika u priči, umjesto raznolikih `poi`, `a quel punto` i `alla fine`.",
+          "Reagiranje s `vero?` kad se čudiš, iako se za čuđenje kaže `davvero?` ili `ma dai!`."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "In quel punto abbiamo chiamato un taxi.",
+            "right": "A quel punto abbiamo chiamato un taxi.",
+            "explanationHr": "Ustaljeni izraz za preokret glasi `a quel punto`, s prijedlogom `a`."
+          },
+          {
+            "wrong": "Vero? Non ci credo!",
+            "right": "Davvero? Non ci credo!",
+            "explanationHr": "Za čuđenje se kaže `davvero?`, a `vero?` traži potvrdu nečega što već znaš."
+          },
+          {
+            "wrong": "Quando siamo arrivati a Como, l'ultimo battello partiva già.",
+            "right": "Quando siamo arrivati a Como, l'ultimo battello era già partito.",
+            "explanationHr": "Brod je otišao prije dolaska, pa treba `trapassato`."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Pensa che avevamo controllato l'orario del battello la sera prima!",
+            "translationHr": "Zamisli, večer prije smo provjerili raspored broda!",
+            "highlight": "Pensa che"
+          },
+          {
+            "italian": "A quel punto abbiamo capito che avevamo letto l'orario invernale.",
+            "translationHr": "U tom smo trenutku shvatili da smo čitali zimski raspored.",
+            "highlight": "A quel punto"
+          },
+          {
+            "italian": "Insomma, siamo tornati a Milano stanchi morti ma felici.",
+            "translationHr": "Ukratko, vratili smo se u Milano mrtvi umorni, ali sretni.",
+            "highlight": "Insomma"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "pensa che",
+          "italian": "pensa che",
+          "meaningHr": "zamisli (da)",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Uvodi iznenađujući detalj u priči, a formalni oblik je `pensi che`.",
+          "exampleItalian": "Pensa che avevo prenotato due mesi prima!",
+          "exampleHr": "Zamisli, rezervirao sam dva mjeseca ranije!"
+        },
+        {
+          "lemma": "a quel punto",
+          "italian": "a quel punto",
+          "meaningHr": "u tom trenutku, tada",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Označava preokret u priči i obično ga prati `passato prossimo`.",
+          "exampleItalian": "A quel punto abbiamo deciso di tornare indietro.",
+          "exampleHr": "U tom smo trenutku odlučili vratiti se."
+        },
+        {
+          "lemma": "fatto sta che",
+          "italian": "fatto sta che",
+          "meaningHr": "bilo kako bilo, činjenica je da",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Prelazi s pojedinosti na ishod koji se više ne može promijeniti.",
+          "exampleItalian": "Fatto sta che siamo arrivati a casa a mezzanotte.",
+          "exampleHr": "Bilo kako bilo, kući smo stigli u ponoć."
+        },
+        {
+          "lemma": "insomma",
+          "italian": "insomma",
+          "meaningHr": "ukratko, dakle, uglavnom",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Sažima priču ili ublažava odgovor: `insomma sì` znači 'pa, uglavnom da'.",
+          "exampleItalian": "Insomma, è stata una giornata indimenticabile.",
+          "exampleHr": "Ukratko, bio je to nezaboravan dan."
+        },
+        {
+          "lemma": "ma dai",
+          "italian": "ma dai!",
+          "meaningHr": "ma daj!, ne može biti!",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Izražava čuđenje ili nevjericu, a ponekad i blago bodrenje.",
+          "exampleItalian": "Ma dai, davvero avevi perso anche il treno del ritorno?",
+          "exampleHr": "Ma daj, zar si stvarno propustio i vlak za povratak?"
+        },
+        {
+          "lemma": "macché",
+          "italian": "macché",
+          "meaningHr": "ma kakvi, ni govora",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Snažno niječe ono što je sugovornik pretpostavio.",
+          "exampleItalian": "Macché vacanza, è stato un disastro dall'inizio alla fine!",
+          "exampleHr": "Ma kakav odmor, bila je to katastrofa od početka do kraja!"
+        },
+        {
+          "lemma": "meno male",
+          "italian": "meno male (che)",
+          "meaningHr": "još dobro (da), srećom",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Izražava olakšanje, a iza `che` dolazi indikativ.",
+          "exampleItalian": "Meno male che avevi portato l'ombrello!",
+          "exampleHr": "Još dobro da si ponio kišobran!"
+        },
+        {
+          "lemma": "non ci posso credere",
+          "italian": "non ci posso credere",
+          "meaningHr": "ne mogu vjerovati",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Kraći razgovorni oblik je `non ci credo`.",
+          "exampleItalian": "Non ci posso credere, l'avevi dimenticato di nuovo!",
+          "exampleHr": "Ne mogu vjerovati, opet si ga zaboravio!"
+        },
+        {
+          "lemma": "battello",
+          "italian": "il battello",
+          "meaningHr": "brodić, putnički brod",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Na talijanskim jezerima tako se zovu redovne brodske linije.",
+          "exampleItalian": "Il battello per Bellagio partiva ogni mezz'ora.",
+          "exampleHr": "Brod za Bellagio polazio je svakih pola sata."
+        },
+        {
+          "lemma": "ultima corsa",
+          "italian": "l'ultima corsa",
+          "meaningHr": "zadnji polazak, zadnja vožnja",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Vrijedi za autobuse, brodove i tramvaje.",
+          "exampleItalian": "Avevamo perso l'ultima corsa della sera.",
+          "exampleHr": "Propustili smo zadnji večernji polazak."
+        },
+        {
+          "lemma": "rimanere a piedi",
+          "italian": "rimanere a piedi",
+          "meaningHr": "ostati bez prijevoza",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Doslovno 'ostati pješice', a vrijedi i kad ti se pokvari automobil.",
+          "exampleItalian": "Siamo rimasti a piedi perché la macchina si era rotta.",
+          "exampleHr": "Ostali smo bez prijevoza jer nam se pokvario automobil."
+        },
+        {
+          "lemma": "caricabatterie",
+          "italian": "il caricabatterie",
+          "meaningHr": "punjač",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Imenica je nepromjenjiva: `il caricabatterie`, `i caricabatterie`.",
+          "exampleItalian": "Avevo lasciato il caricabatterie sul comodino dell'albergo.",
+          "exampleHr": "Punjač sam ostavio na noćnom ormariću u hotelu."
+        },
+        {
+          "lemma": "scarico",
+          "italian": "scarico",
+          "meaningHr": "prazan, ispražnjen (o bateriji)",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Suprotno je `carico`, a kaže se `ho il telefono scarico`.",
+          "exampleItalian": "Il mio telefono era completamente scarico.",
+          "exampleHr": "Mobitel mi je bio potpuno prazan."
+        },
+        {
+          "lemma": "stanco morto",
+          "italian": "stanco morto",
+          "meaningHr": "mrtav umoran",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Slaže se u rodu i broju: `stanca morta`, `stanchi morti`.",
+          "exampleItalian": "Sono tornata a casa stanca morta ma felice.",
+          "exampleHr": "Vratila sam se kući mrtva umorna, ali sretna."
+        },
+        {
+          "lemma": "per colmo di sfortuna",
+          "italian": "per colmo di sfortuna",
+          "meaningHr": "povrh svega, za vrh nesreće",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Uvodi posljednju i najgoru nevolju u nizu.",
+          "exampleItalian": "Per colmo di sfortuna, aveva cominciato a piovere.",
+          "exampleHr": "Povrh svega, počela je padati kiša."
+        },
+        {
+          "lemma": "andare storto",
+          "italian": "andare storto",
+          "meaningHr": "poći po zlu",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Kaže se `è andato tutto storto` ili `qualcosa è andato storto`.",
+          "exampleItalian": "Quel giorno era andato storto tutto quello che avevamo programmato.",
+          "exampleHr": "Toga dana pošlo je po zlu sve što smo isplanirali."
+        },
+        {
+          "lemma": "tramonto",
+          "italian": "il tramonto",
+          "meaningHr": "zalazak sunca",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Izlazak sunca je `l'alba`.",
+          "exampleItalian": "Non avevo mai visto un tramonto così sul lago.",
+          "exampleHr": "Nikad prije nisam vidio takav zalazak sunca nad jezerom."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Aperitiv na terasi u Isoli. Giulia priča Marku kako je izlet na jezero Como s prijateljicom Chiarom pošao po zlu, a Marko živo reagira na svaki detalj.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Marko",
+            "italian": "Allora, com'è andata la gita sul lago di Como? Racconta!",
+            "translationHr": "Pa, kako je prošao izlet na jezero Como? Pričaj!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Un disastro, guarda. Pensa che avevo controllato tutto la sera prima: treno, battello, ristorante.",
+            "translationHr": "Katastrofa, vjeruj mi. Zamisli, večer prije sam sve provjerila: vlak, brod, restoran.",
+            "noteHr": "`Pensa che` uvodi iznenađujući detalj, a `avevo controllato` raniju radnju."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "E allora? Che cosa è andato storto?",
+            "translationHr": "Pa? Što je pošlo po zlu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Siamo arrivate a Varenna e l'ultimo battello per Bellagio era appena partito. L'avevamo perso per due minuti!",
+            "translationHr": "Stigle smo u Varennu, a zadnji brod za Bellagio upravo je otišao. Promašile smo ga za dvije minute!",
+            "noteHr": "`Siamo arrivate` – ženski rod množine jer su putovale dvije prijateljice."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ma dai! E non c'era un'altra corsa?",
+            "translationHr": "Ma daj! I nije bilo drugog polaska?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Macché! Avevo letto l'orario invernale invece di quello estivo. A quel punto Chiara voleva uccidermi.",
+            "translationHr": "Ma kakvi! Čitala sam zimski raspored umjesto ljetnog. U tom trenutku Chiara me htjela ubiti.",
+            "noteHr": "`Macché` znači 'ma kakvi, ni govora'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Non ci posso credere, proprio tu che organizzi sempre tutto!",
+            "translationHr": "Ne mogu vjerovati, baš ti koja uvijek sve organiziraš!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Lo so! E per colmo di sfortuna, il mio telefono era scarico perché avevo dimenticato il caricabatterie in albergo.",
+            "translationHr": "Znam! A povrh svega, mobitel mi je bio prazan jer sam punjač zaboravila u hotelu.",
+            "noteHr": "Uzrok (zaboravljeni punjač) prethodi stanju (prazna baterija)."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Meno male che Chiara aveva il suo! Come siete tornate?",
+            "translationHr": "Još dobro da je Chiara imala svoj! Kako ste se vratile?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Fatto sta che siamo rimaste a piedi fino alle otto, poi un pescatore gentile ci ha portate a Bellagio in barca.",
+            "translationHr": "Bilo kako bilo, ostale smo bez prijevoza do osam, a onda nas je ljubazni ribar odvezao čamcem u Bellagio.",
+            "noteHr": "`Ci ha portate` – slaganje participa sa `ci` nije obavezno, ali je često."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Che storia! Insomma, alla fine ne è valsa la pena?",
+            "translationHr": "Kakva priča! Dakle, je li se na kraju isplatilo?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Insomma sì: eravamo stanche morte, ma il tramonto sul lago era incredibile.",
+            "translationHr": "Pa, uglavnom da: bile smo mrtve umorne, ali zalazak sunca nad jezerom bio je nevjerojatan.",
+            "noteHr": "`Insomma` ovdje znači 'pa, uglavnom' i ublažava odgovor."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ che avevo prenotato il ristorante sbagliato!",
+          "answer": "Pensa",
+          "distractors": [
+            "Penso",
+            "Pensato",
+            "Pensare"
+          ],
+          "translationHr": "Zamisli, rezervirao sam pogrešan restoran!",
+          "grammarTag": "discourse_markers",
+          "explanationHr": "`Pensa che` je imperativ koji uvodi iznenađujući detalj.",
+          "whyExplanationHr": "Pripovjedač se izravno obraća slušatelju, kao u hrvatskom 'zamisli', pa treba imperativ, a ne prvo lice."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "A quel ___ abbiamo deciso di prendere un taxi.",
+          "answer": "punto",
+          "distractors": [
+            "momento",
+            "posto",
+            "volta"
+          ],
+          "translationHr": "U tom smo trenutku odlučili uzeti taksi.",
+          "grammarTag": "discourse_markers",
+          "explanationHr": "Ustaljeni izraz za preokret glasi `a quel punto`.",
+          "whyExplanationHr": "Hrvatski kaže 'u tom trenutku', ali talijanski uz `momento` traži `in`, a uz prijedlog `a` dolazi samo `punto`."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Ma ___! Davvero avevi letto l'orario sbagliato?",
+          "answer": "dai",
+          "distractors": [
+            "da",
+            "dare",
+            "dici"
+          ],
+          "translationHr": "Ma daj! Zar si stvarno čitao pogrešan raspored?",
+          "grammarTag": "listener_reactions",
+          "explanationHr": "`Ma dai!` je najčešća talijanska reakcija nevjerice.",
+          "whyExplanationHr": "Izraz je skamenjen i dolazi od glagola `dare`, točno kao hrvatsko 'ma daj!'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___ male che avevi portato il caricabatterie!",
+          "answer": "Meno",
+          "distractors": [
+            "Più",
+            "Molto",
+            "Tanto"
+          ],
+          "translationHr": "Još dobro da si ponio punjač!",
+          "grammarTag": "listener_reactions",
+          "explanationHr": "`Meno male che` izražava olakšanje.",
+          "whyExplanationHr": "Doslovno 'manje loše', a značenje odgovara hrvatskom 'još dobro da'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Il telefono era scarico perché non l'___ caricato la notte prima.",
+          "answer": "avevo",
+          "distractors": [
+            "ero",
+            "sono",
+            "avrei"
+          ],
+          "translationHr": "Mobitel je bio prazan jer ga nisam napunio noć prije.",
+          "grammarTag": "trapassato_prossimo",
+          "explanationHr": "Nepunjenje je uzrok koji prethodi stanju, pa treba `avevo caricato`.",
+          "whyExplanationHr": "`Caricare` je prijelazni glagol, a uzrok iz ranije prošlosti Talijan stavlja u `trapassato`."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "partire",
+          "tense": "trapassato prossimo",
+          "person": "lui (il battello)",
+          "contextSentenceWithBlank": "Quando siamo arrivate al molo, l'ultimo battello ___ da due minuti.",
+          "conjugatedAnswer": "era partito",
+          "distractors": [
+            "aveva partito",
+            "era partita",
+            "partiva"
+          ],
+          "translationHr": "Kad smo stigle na pristanište, zadnji je brod otišao prije dvije minute.",
+          "explanationHr": "`Partire` uzima `essere`, a particip se slaže s imenicom `battello`.",
+          "whyExplanationHr": "Podmet je brod, a ne govornice, pa particip ostaje u muškom rodu jednine."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dimenticare",
+          "tense": "trapassato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "Il telefono si è spento perché ___ il caricabatterie in albergo.",
+          "conjugatedAnswer": "avevo dimenticato",
+          "distractors": [
+            "ero dimenticato",
+            "avevo dimenticata",
+            "dimenticavo"
+          ],
+          "translationHr": "Mobitel se ugasio jer sam punjač zaboravio u hotelu.",
+          "explanationHr": "`Dimenticare` s objektom uzima `avere`.",
+          "whyExplanationHr": "Zaborav se dogodio ranije i uzrok je gašenja mobitela."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "rimanere",
+          "tense": "passato prossimo",
+          "person": "noi (ž. r.)",
+          "contextSentenceWithBlank": "Siccome il traghetto non c'era, ___ a piedi fino a sera.",
+          "conjugatedAnswer": "siamo rimaste",
+          "distractors": [
+            "abbiamo rimasto",
+            "siamo rimasto",
+            "eravamo rimaste"
+          ],
+          "translationHr": "Budući da trajekta nije bilo, ostale smo bez prijevoza do večeri.",
+          "explanationHr": "`Rimanere` uzima `essere`, a particip se slaže s dvjema ženama.",
+          "whyExplanationHr": "Ovo je glavni događaj priče, a ne ranija radnja, pa ostaje u `passato prossimo`."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "succedere",
+          "tense": "trapassato prossimo",
+          "person": "lei (una cosa)",
+          "contextSentenceWithBlank": "Una cosa del genere non mi ___ mai prima.",
+          "conjugatedAnswer": "era successa",
+          "distractors": [
+            "aveva successo",
+            "era successo",
+            "è successa"
+          ],
+          "translationHr": "Tako nešto mi se nikad prije nije dogodilo.",
+          "explanationHr": "`Succedere` uzima `essere`, a particip se slaže s imenicom `cosa`.",
+          "whyExplanationHr": "Podmet je `una cosa`, ženskog roda, a `aveva successo` znači 'imao je uspjeh'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Zamisli, zaboravio sam putovnicu kod kuće!",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Pensa che avevo dimenticato il passaporto a casa!",
+          "acceptableVariants": [
+            "Pensa che avevo lasciato il passaporto a casa!"
+          ],
+          "keyGrammarPointHr": "`Pensa che` s `trapassato` za iznenađujući raniji detalj."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Kad smo stigli, zadnji brod je već otišao.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Quando siamo arrivati, l'ultimo battello era già partito.",
+          "acceptableVariants": [
+            "Quando siamo arrivati, l'ultimo traghetto era già partito."
+          ],
+          "keyGrammarPointHr": "Odlazak broda prethodi dolasku, zato `era già partito`."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Još dobro da si imao punjač!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Meno male che avevi il caricabatterie!",
+          "acceptableVariants": [
+            "Per fortuna avevi il caricabatterie!"
+          ],
+          "keyGrammarPointHr": "`Meno male che` izražava olakšanje i traži indikativ."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Ukratko, bila je to katastrofa.",
+          "spokenPauseSeconds": 4,
+          "targetItalian": "Insomma, è stato un disastro.",
+          "acceptableVariants": [
+            "Insomma, è stato un vero disastro."
+          ],
+          "keyGrammarPointHr": "`Insomma` najavljuje sažetak ili poantu priče."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reagiraj s nevjericom na prijateljevu priču.",
+          "targetItalian": "Ma dai, non ci posso credere!",
+          "acceptableVariants": [
+            "Davvero? Non ci credo!"
+          ],
+          "whyExplanationHr": "Glasna reakcija pokazuje da pozorno slušaš, što je u talijanskom razgovoru znak pristojnosti.",
+          "sampleAnswerHr": "Ma daj, ne mogu vjerovati!"
+        },
+        {
+          "cueHr": "Započni priču zanimljivim detaljem: sve si provjerio večer prije.",
+          "targetItalian": "Pensa che avevo controllato tutto la sera prima!",
+          "acceptableVariants": [
+            "Pensa che la sera prima avevo controllato tutto!"
+          ],
+          "whyExplanationHr": "`Pensa che` odmah privlači pažnju, a `trapassato` smješta provjeru prije nezgode.",
+          "sampleAnswerHr": "Zamisli, bio sam sve provjerio večer prije!"
+        },
+        {
+          "cueHr": "Sažmi priču jednom rečenicom.",
+          "targetItalian": "Insomma, è stato un disastro, ma ci siamo divertiti.",
+          "acceptableVariants": [
+            "Insomma, un disastro, ma ci siamo divertiti lo stesso."
+          ],
+          "whyExplanationHr": "`Insomma` zatvara priču i daje sugovorniku znak da može reagirati.",
+          "sampleAnswerHr": "Uglavnom, bila je katastrofa, ali smo se zabavili."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratku priču od pet rečenica o izletu ili putovanju koje je pošlo po zlu. Upotrijebi barem dva oblika `trapassato prossimo` i izraze `pensa che`, `a quel punto` i `insomma`.",
+        "targetSentencesCount": 5,
+        "targetStructures": [
+          "trapassato prossimo",
+          "pensa che",
+          "a quel punto",
+          "insomma"
+        ],
+        "modelResponseItalian": "L'estate scorsa sono andato a Verona per vedere l'Aida all'Arena. Pensa che avevo comprato i biglietti tre mesi prima! Quando sono arrivato in stazione, però, il treno era già partito. A quel punto ho preso un autobus lentissimo e sono arrivato a metà del primo atto. Insomma, un piccolo disastro, ma la musica era meravigliosa.",
+        "modelResponseHr": "Prošlog ljeta otišao sam u Veronu pogledati Aidu u Areni. Zamisli, karte sam kupio tri mjeseca ranije! Kad sam stigao na stanicu, vlak je već bio otišao. U tom sam trenutku sjeo u jako spor autobus i stigao usred prvog čina. Ukratko, mala katastrofa, ali glazba je bila prekrasna."
+      }
+    }
+  ]
+}

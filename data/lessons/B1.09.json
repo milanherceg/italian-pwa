@@ -1,0 +1,1997 @@
+{
+  "moduleId": "B1.09",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.09.L1",
+        "moduleId": "B1.09",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Formalni imperativ (Lei/Loro) sa zamjenicama",
+        "objectiveHr": "Naučiti tvorbu formalnog imperativa za 'Lei' (i 'Loro') u potvrdnom i niječnom obliku te pravilan položaj zamjenica ispred glagola u poslovnom i tehničkom okruženju.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "imperativo_formale",
+          "pronomi_imperativo",
+          "registro_formale"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Formalni imperativ (Lei) i zamjenice ispred glagola",
+        "conciseRuleHr": "Formalni imperativ za obraćanje s 'Lei' koristi oblike konjunktiva prezenta: glagoli na '-are' dobivaju nastavak '-i' ('Ascolti!', 'Controlli!'), a glagoli na '-ere' i '-ire' nastavak '-a' ('Scriva!', 'Apra!', 'Finisca!'). Za razliku od neformalnog imperativa ('tu'), kod formalnog imperativa sve nenaglašene zamjenice (izravne, neizravne, povratne, sastavljene i čestice 'ci'/'ne') uvijek stoje ISPRED glagola, i u potvrdnom i u niječnom obliku: 'Me lo mandi!', 'Non si preoccupi!'.",
+        "quickHookHr": "U čemu je fora? U neformalnom 'tu' zamjenice se lijepe na kraj glagola ('Mandamelo!'), ali čim prijeđeš na ljubazno 'Lei', zamjenice skaču ispred glagola ('Me lo mandi!') i ne spajaju se s njim. U množini 'Loro' nastavci su '-ino' i '-ano', no u svakodnevnom poslovnom govoru najčešće se koristi 'Voi' ('Mandatemelo!').",
+        "patternFormula": "(-are -> -i | -ere/-ire -> -a) + zamjenica UVIJEK ispred glagola: (Non) + [zamjenica] + glagol",
+        "patternTable": [
+          {
+            "cue": "glagoli na -are (parlare, inviare)",
+            "form": "-i",
+            "example": "Mi invii il modulo compilato, per favore."
+          },
+          {
+            "cue": "glagoli na -ere (scrivere, leggere)",
+            "form": "-a",
+            "example": "Lo legga con attenzione prima di firmare."
+          },
+          {
+            "cue": "glagoli na -ire (aprire / finire)",
+            "form": "-a / -isca",
+            "example": "Apra l'allegato e finisca la procedura."
+          },
+          {
+            "cue": "nepravilni oblici (essere, avere, fare, dare, dire, andare)",
+            "form": "sia, abbia, faccia, dia, dica, vada",
+            "example": "Mi faccia sapere appena arriva in ufficio."
+          },
+          {
+            "cue": "niječni oblik s zamjenicom",
+            "form": "Non + zamjenica + glagol",
+            "example": "Non si preoccupi, lo sistemiamo subito."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Zamjenice uz formalni imperativ",
+            "croatianLogicHr": "U hrvatskom uz 'Vi' zamjenica stoji na drugom mjestu u rečenici ili iza glagola ('Pošaljite mi ga', 'Nemojte se brinuti').",
+            "italianLogicHr": "U talijanskom uz 'Lei' zamjenica uvijek stoji neposredno ispred glagola ('Me lo mandi', 'Non si preoccupi').",
+            "takeawayHr": "Kad nekome persiraš s 'Lei', nikad ne lijepi zamjenicu na kraj imperativa — stavi je ispred!"
+          },
+          {
+            "aspectHr": "Obrnuti samoglasnici u nastavcima",
+            "croatianLogicHr": "Hrvatski za zapovjedni način ima posebne nastavke '-ite/-jte' neovisno o glagolskoj osnovi.",
+            "italianLogicHr": "Talijanski formalni imperativ obrće samoglasnike u odnosu na prezent: '-are' dobiva '-i', a '-ere/-ire' dobivaju '-a'.",
+            "takeawayHr": "Zapamti zamjenu: glagol na '-are' u formalnom imperativu završava na '-i', a '-ere/-ire' na '-a'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška lijepiti zamjenicu na kraj formalnog imperativa kao kod 'tu' (pogrešno 'Mandimi', točno 'Mi mandi').",
+          "Pazi na pravopis glagola na '-care' i '-gare' u formalnom imperativu: ispred '-i' dodaje se 'h' ('Cerchi!', 'Colleghi!', 'Spieghi!').",
+          "Ne miješaj formalni imperativ jednine ('Lei') s prezentom indikativa ('Lei manda' je izjava 'Vi šaljete', a 'Mandi!' je uputa 'Pošaljite!')."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Signora, mandimi il file appena può.",
+            "right": "Signora, mi mandi il file appena può.",
+            "explanationHr": "Kod formalnog imperativa ('Lei') zamjenica 'mi' uvijek stoji ispred glagola."
+          },
+          {
+            "wrong": "Collega il cavo alla presa principale, dottore.",
+            "right": "Colleghi il cavo alla presa principale, dottore.",
+            "explanationHr": "Za 'Lei' glagol 'collegare' dobiva nastavak '-i' i umeće 'h' da sačuva tvrdi glas 'g'."
+          },
+          {
+            "wrong": "Non preoccupisi, è solo un aggiornamento.",
+            "right": "Non si preoccupi, è solo un aggiornamento.",
+            "explanationHr": "I u niječnom formalnom imperativu povratna zamjenica 'si' stoji ispred glagola."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Se ha un problema con l'accesso, mi chiami subito.",
+            "translationHr": "Ako imate problem s pristupom, nazovite me odmah.",
+            "highlight": "mi chiami"
+          },
+          {
+            "italian": "Inserisca la password e prema il tasto verde.",
+            "translationHr": "Unesite lozinku i pritisnite zelenu tipku.",
+            "highlight": "Inserisca ... prema"
+          },
+          {
+            "italian": "Non ne parli con nessuno prima della riunione.",
+            "translationHr": "Nemojte ni s kim razgovarati o tome prije sastanka.",
+            "highlight": "Non ne parli"
+          },
+          {
+            "italian": "Ci dia cinque minuti per verificare il sistema.",
+            "translationHr": "Dajte nam pet minuta da provjerimo sustav.",
+            "highlight": "Ci dia"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "aggiornamento",
+          "italian": "l'aggiornamento",
+          "meaningHr": "ažuriranje, nadogradnja",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često se koristi za softver, sustave i poslovne izvještaje.",
+          "exampleItalian": "L'aggiornamento del sistema richiede dieci minuti.",
+          "exampleHr": "Ažuriranje sustava traje deset minuta."
+        },
+        {
+          "lemma": "allegato",
+          "italian": "l'allegato",
+          "meaningHr": "privitak",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Standardna riječ za dokument priložen uz poruku e-pošte.",
+          "exampleItalian": "Apra l'allegato che le ho appena inviato.",
+          "exampleHr": "Otvorite privitak koji sam Vam upravo poslao."
+        },
+        {
+          "lemma": "procedura",
+          "italian": "la procedura",
+          "meaningHr": "postupak, procedura",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Uobičajena u tehničkim uputama i uredskim pravilnicima.",
+          "exampleItalian": "Segua la procedura indicata sullo schermo.",
+          "exampleHr": "Slijedite postupak prikazan na zaslonu."
+        },
+        {
+          "lemma": "schermo",
+          "italian": "lo schermo",
+          "meaningHr": "zaslon, ekran",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Počinje sa 's + suglasnik', pa prima član 'lo' i u množini 'gli schermi'.",
+          "exampleItalian": "Sul mio schermo appare un messaggio di errore.",
+          "exampleHr": "Na mom zaslonu pojavljuje se poruka o pogrešci."
+        },
+        {
+          "lemma": "collegare",
+          "italian": "collegare",
+          "meaningHr": "povezati, spojiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U formalnom imperativu glasi 'colleghi' (s 'h' ispred 'i').",
+          "exampleItalian": "Colleghi il dispositivo alla rete aziendale.",
+          "exampleHr": "Spojite uređaj na poslovnu mrežu."
+        },
+        {
+          "lemma": "inserire",
+          "italian": "inserire (-isc-)",
+          "meaningHr": "unijeti, umetnuti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Spada u glagole s umetkom '-isc-'; formalni imperativ je 'inserisca'.",
+          "exampleItalian": "Inserisca il codice di sicurezza nel campo vuoto.",
+          "exampleHr": "Unesite sigurnosni kôd u prazno polje."
+        },
+        {
+          "lemma": "riavviare",
+          "italian": "riavviare",
+          "meaningHr": "ponovno pokrenuti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Ključan glagol u tehničkoj podršci za računala i aplikacije.",
+          "exampleItalian": "Se il programma si blocca, lo riavvii subito.",
+          "exampleHr": "Ako se program zamrzne, odmah ga ponovno pokrenite."
+        },
+        {
+          "lemma": "verificare",
+          "italian": "verificare",
+          "meaningHr": "provjeriti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Formalniji i precizniji sinonim za 'controllare'; imperativ je 'verifichi'.",
+          "exampleItalian": "Verifichi che tutti i dati siano corretti.",
+          "exampleHr": "Provjerite jesu li svi podaci točni."
+        },
+        {
+          "lemma": "accesso",
+          "italian": "l'accesso",
+          "meaningHr": "pristup, prijava",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu 'dati di accesso' (podaci za prijavu).",
+          "exampleItalian": "Non riesco a completare l'accesso al portale.",
+          "exampleHr": "Ne uspijevam dovršiti prijavu na portal."
+        },
+        {
+          "lemma": "rete",
+          "italian": "la rete",
+          "meaningHr": "mreža",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Označava internetsku, poslovnu ili profesionalnu mrežu.",
+          "exampleItalian": "La rete dell'ufficio oggi è molto veloce.",
+          "exampleHr": "Uredska mreža danas je jako brza."
+        },
+        {
+          "lemma": "assistenza",
+          "italian": "l'assistenza tecnica",
+          "meaningHr": "tehnička podrška",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U Italiji se za odjel podrške najčešće kaže 'l'assistenza tecnica' ili 'il supporto'.",
+          "exampleItalian": "Chiami l'assistenza tecnica se l'errore persiste.",
+          "exampleHr": "Nazovite tehničku podršku ako se pogreška nastavi."
+        },
+        {
+          "lemma": "premere",
+          "italian": "premere",
+          "meaningHr": "pritisnuti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pravilni glagol na '-ere'; formalni imperativ je 'prema'.",
+          "exampleItalian": "Prema il pulsante blu per salvare le modifiche.",
+          "exampleHr": "Pritisnite plavi gumb kako biste spremili izmjene."
+        },
+        {
+          "lemma": "dispositivo",
+          "italian": "il dispositivo",
+          "meaningHr": "uređaj",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Općenita riječ za prijenosno računalo, tablet ili pametni telefon.",
+          "exampleItalian": "Spenga il dispositivo prima di scollegare i cavi.",
+          "exampleHr": "Isključite uređaj prije odspajanja kabela."
+        },
+        {
+          "lemma": "credenziali",
+          "italian": "le credenziali",
+          "meaningHr": "vjerodajnice, podaci za prijavu",
+          "partOfSpeechHr": "imenica ž. r. mn.",
+          "usageNoteHr": "U informatici se gotovo uvijek koristi u množini.",
+          "exampleItalian": "Conservi le sue credenziali in un luogo sicuro.",
+          "exampleHr": "Čuvajte svoje podatke za prijavu na sigurnom mjestu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "U tehnološkom centru u Milanu nova direktorica projekta gospođa Ferri zove tehničku podršku jer se ne može prijaviti na interni sustav.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Dottoressa Ferri",
+            "italian": "Buongiorno, sono Elena Ferri del terzo piano. Non riesco ad accedere al portale dopo l'aggiornamento di stamattina.",
+            "translationHr": "Dobar dan, ovdje Elena Ferri s trećeg kata. Ne uspijevam pristupiti portalu nakon jutrošnjeg ažuriranja.",
+            "noteHr": "U profesionalnoj komunikaciji u Italiji često se koriste akademske ili poslovne titule poput 'Dottoressa'."
+          },
+          {
+            "speaker": "Tecnico (Luca)",
+            "italian": "Buongiorno, dottoressa. Non si preoccupi, risolviamo subito. Mi dica che cosa vede sullo schermo in questo momento.",
+            "translationHr": "Dobar dan, gospođo. Ne brinite, odmah ćemo to riješiti. Recite mi što trenutačno vidite na zaslonu.",
+            "noteHr": "'Non si preoccupi' i 'Mi dica' primjeri su formalnog imperativa sa zamjenicom ispred glagola."
+          },
+          {
+            "speaker": "Dottoressa Ferri",
+            "italian": "Mi chiede di inserire nuovamente le credenziali, ma quando premo invio compare un avviso rosso.",
+            "translationHr": "Traži me da ponovno unesem podatke za prijavu, ali kad pritisnem slanje, pojavljuje se crveno upozorenje.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Tecnico (Luca)",
+            "italian": "Capisco. Faccia così: chiuda la finestra del programma e riavvii il dispositivo. Poi lo ricolleghi alla rete aziendale.",
+            "translationHr": "Razumijem. Učinite ovako: zatvorite prozor programa i ponovno pokrenite uređaj. Zatim ga ponovno spojite na poslovnu mrežu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Dottoressa Ferri",
+            "italian": "Va bene, aspetto un attimo... Ecco, si è acceso. Adesso che cosa devo fare esattamente?",
+            "translationHr": "U redu, čekam trenutak... Evo, upalio se. Što sada točno trebam učiniti?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Tecnico (Luca)",
+            "italian": "Ora apra la posta elettronica, cerchi il mio messaggio e segua la procedura nell'allegato. Non la salti, mi raccomando.",
+            "translationHr": "Sada otvorite elektroničku poštu, potražite moju poruku i slijedite postupak u privitku. Nemojte ga preskočiti, molim Vas.",
+            "noteHr": "'Non la salti' — u niječnom imperativu izravna zamjenica 'la' (za 'la procedura') ostaje ispred glagola."
+          },
+          {
+            "speaker": "Dottoressa Ferri",
+            "italian": "Perfetto, ho inserito il nuovo codice e adesso funziona tutto. Grazie mille per l'assistenza!",
+            "translationHr": "Savršeno, unijela sam novi kôd i sada sve radi. Puno hvala na pomoći!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Tecnico (Luca)",
+            "italian": "Si figuri, dottoressa! Se nota altri problemi, mi scriva pure e ci dia un colpo di telefono.",
+            "translationHr": "Nema na čemu, gospođo! Ako primijetite druge probleme, slobodno mi pišite i nazovite nas.",
+            "noteHr": "'Si figuri' je ljubazan formalni odgovor na zahvalu ('Nema na čemu')."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Signor Conti, ___ il modulo e lo consegni alla reception.",
+          "answer": "compili",
+          "distractors": [
+            "compila",
+            "compilare",
+            "compilato"
+          ],
+          "translationHr": "Gospodine Conti, ispunite obrazac i predajte ga na recepciji.",
+          "grammarTag": "imperativo_formale",
+          "explanationHr": "Za formalno obraćanje s 'Lei' glagol 'compilare' (-are) dobiva nastavak '-i'.",
+          "whyExplanationHr": "Formalni imperativ glagola na '-are' koristi nastavak '-i' (jednak konjunktivu prezenta), dok je 'compila' neformalno za 'tu'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non ___ preoccupi, le invio subito il nuovo collegamento.",
+          "answer": "si",
+          "distractors": [
+            "ti",
+            "vi",
+            "se"
+          ],
+          "translationHr": "Nemojte se brinuti, odmah Vam šaljem novu poveznicu.",
+          "grammarTag": "pronomi_imperativo",
+          "explanationHr": "Uz formalno 'Lei' koristi se povratna zamjenica 'si' ispred glagola.",
+          "whyExplanationHr": "Obraćanje s 'Lei' traži 3. lice jednine ('si'), a ne 'ti' ili 'vi'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Dottoressa, ___ pure la finestra se fa troppo caldo in sala.",
+          "answer": "apra",
+          "distractors": [
+            "apri",
+            "apre",
+            "aprendo"
+          ],
+          "translationHr": "Gospođo, slobodno otvorite prozor ako je u dvorani prevruće.",
+          "grammarTag": "imperativo_formale",
+          "explanationHr": "Glagol 'aprire' (-ire bez umetka '-isc-') u formalnom imperativu glasi 'apra'.",
+          "whyExplanationHr": "Glagoli na '-ere' i '-ire' u formalnom imperativu dobivaju nastavak '-a' ('apra'), dok je 'apri' neformalni oblik za 'tu'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Ecco la nuova password: ___ subito e non la condivida con nessuno.",
+          "answer": "la salvi",
+          "distractors": [
+            "salvala",
+            "salviala",
+            "la salva"
+          ],
+          "translationHr": "Evo nove lozinke: odmah je spremite i nemojte je dijeliti ni s kim.",
+          "grammarTag": "pronomi_imperativo",
+          "explanationHr": "Uz formalni imperativ zamjenica 'la' stoji ispred glagola 'salvi'.",
+          "whyExplanationHr": "U formalnom imperativu zamjenica nikad ne stoji iza glagola ('salvala' je za 'tu'), nego isključivo ispred ('la salvi')."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Per attivare il profilo, ___ il codice ricevuto via messaggio.",
+          "answer": "inserisca",
+          "distractors": [
+            "inserisci",
+            "inserisce",
+            "inseria"
+          ],
+          "translationHr": "Za aktivaciju profila unesite kôd primljen porukom.",
+          "grammarTag": "imperativo_formale",
+          "explanationHr": "Glagol 'inserire' prima umetak '-isc-' pa formalni imperativ glasi 'inserisca'.",
+          "whyExplanationHr": "Kod glagola na '-ire' s umetkom '-isc-' formalni imperativ čuva taj umetak i završava na '-a' ('inserisca')."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "dire",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Mi ___ pure tutto quello che è successo durante la presentazione.",
+          "conjugatedAnswer": "dica",
+          "distractors": [
+            "di'",
+            "dice",
+            "dici"
+          ],
+          "translationHr": "Slobodno mi recite sve što se dogodilo tijekom prezentacije.",
+          "explanationHr": "Nepravilni glagol 'dire' u formalnom imperativu ima oblik 'dica'.",
+          "whyExplanationHr": "Formalni imperativ preuzima oblik konjunktiva prezenta; za 'dire' to je 'dica', dok je 'di'' oblik za 'tu'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "collegare",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ lo schermo esterno prima di avviare il programma.",
+          "conjugatedAnswer": "Colleghi",
+          "distractors": [
+            "Collega",
+            "Collegi",
+            "Colleghia"
+          ],
+          "translationHr": "Spojite vanjski zaslon prije pokretanja programa.",
+          "explanationHr": "Glagol na '-gare' umeće 'h' ispred nastavka '-i' kako bi sačuvao tvrdi izgovor.",
+          "whyExplanationHr": "Bez slova 'h' oblik 'collegi' čitao bi se meko, pa je obavezno pisati 'Colleghi'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "fare",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Mi ___ sapere appena riceve la conferma dal cliente.",
+          "conjugatedAnswer": "faccia",
+          "distractors": [
+            "fai",
+            "fa'",
+            "faccia'"
+          ],
+          "translationHr": "Javite mi čim dobijete potvrdu od klijenta.",
+          "explanationHr": "Nepravilni glagol 'fare' u formalnom imperativu glasi 'faccia'.",
+          "whyExplanationHr": "Izraz 'mi faccia sapere' standardna je uljudna formula u poslovnom talijanskom."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "essere",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ paziente ancora per un minuto, il server si sta riavviando.",
+          "conjugatedAnswer": "Sia",
+          "distractors": [
+            "Sii",
+            "È",
+            "Sarà"
+          ],
+          "translationHr": "Budite strpljivi još jednu minutu, poslužitelj se ponovno pokreće.",
+          "explanationHr": "Glagol 'essere' u formalnom imperativu koristi oblik 'sia'.",
+          "whyExplanationHr": "Oblik 'sii' koristi se za 'tu', a za uljudno 'Lei' obavezno je 'Sia'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Pošaljite mi privitak čim stignete u ured.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi mandi l'allegato appena arriva in ufficio.",
+          "acceptableVariants": [
+            "Mi invii l'allegato appena arriva in ufficio."
+          ],
+          "keyGrammarPointHr": "Formalni imperativ s zamjenicom 'mi' ispred glagola."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Nemojte se brinuti, odmah ćemo provjeriti sustav.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Non si preoccupi, verifichiamo subito il sistema.",
+          "acceptableVariants": [
+            "Non si preoccupi, controlliamo subito il sistema."
+          ],
+          "keyGrammarPointHr": "Niječni formalni imperativ povratnog glagola ('Non si preoccupi')."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Unesite lozinku i pritisnite zelenu tipku.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Inserisca la password e prema il tasto verde.",
+          "acceptableVariants": [
+            "Inserisca la parola d'ordine e prema il pulsante verde."
+          ],
+          "keyGrammarPointHr": "Formalni imperativ glagola na '-ire' ('-isca') i '-ere' ('-a')."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Recite mi što vidite na zaslonu u ovom trenutku.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi dica che cosa vede sullo schermo in questo momento.",
+          "acceptableVariants": [
+            "Mi dica cosa vede sullo schermo adesso."
+          ],
+          "keyGrammarPointHr": "Nepravilni formalni imperativ 'dica' sa zamjenicom ispred glagola."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Ljubazno zamolite kolegu s kojim ste na Vi da Vam pošalje dokument i da se ne brine zbog kašnjenja.",
+          "targetItalian": "Mi mandi pure il documento quando può e non si preoccupi per il ritardo.",
+          "acceptableVariants": [
+            "Mi invii il documento appena può e non si preoccupi del ritardo."
+          ],
+          "whyExplanationHr": "Čestica 'pure' uz formalni imperativ ublažava zahtjev i zvuči kao 'slobodno'.",
+          "sampleAnswerHr": "Slobodno mi pošaljite dokument kad možete i ne brinite zbog kašnjenja."
+        },
+        {
+          "cueHr": "Dajte klijentu jasnu uputu da otvori privitak i provjeri podatke za prijavu.",
+          "targetItalian": "Apra l'allegato e verifichi le sue credenziali di accesso.",
+          "acceptableVariants": [
+            "Apra l'allegato e controlli i suoi dati di accesso."
+          ],
+          "whyExplanationHr": "Zapamti izmjenu nastavaka: 'aprire' daje 'apra', a 'verificare' daje 'verifichi'.",
+          "sampleAnswerHr": "Otvorite privitak i provjerite svoje pristupne podatke."
+        },
+        {
+          "cueHr": "Recite nadređenoj osobi da Vam javi čim završi sastanak.",
+          "targetItalian": "Mi faccia sapere appena finisce la riunione.",
+          "acceptableVariants": [
+            "Mi faccia sapere non appena termina la riunione."
+          ],
+          "whyExplanationHr": "Izraz 'Mi faccia sapere' prirodan je i vrlo čest u talijanskim uredima.",
+          "sampleAnswerHr": "Javite mi čim sastanak završi."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.09.L2",
+        "moduleId": "B1.09",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Posao, tehnologija i uzročno-posljedični veznici",
+        "objectiveHr": "Usvojiti ključni poslovno-tehnološki vokabular te naučiti precizno izražavati uzrok i posljedicu pomoću veznika 'siccome', 'dato che', 'perciò', 'quindi' i 'a causa di'.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "connettivi_causali",
+          "connettivi_conseguenziali",
+          "lessico_tecnologia"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Uzročni i posljedični veznici: siccome, dato che, quindi, perciò",
+        "conciseRuleHr": "Za izražavanje uzroka na početku rečenice koriste se 'siccome' i 'dato che' ('budući da', 's obzirom na to da'), dok 'perché' gotovo uvijek stoji u sredini rečenice kao odgovor na pitanje zašto. Kad je uzrok imenica (a ne cijela rečenica), koriste se 'a causa di' (negativan uzrok: 'zbog') i 'grazie a' (pozitivan uzrok: 'zahvaljujući'). Posljedicu najprirodnije izražavaju 'quindi', 'perciò' ('stoga', 'zato') i formalnije 'di conseguenza'.",
+        "quickHookHr": "U čemu je fora? U hrvatskom često počinjemo rečenicu sa 'Zato što...', no u talijanskom 'Perché' ne voli stajati na početku uzročne rečenice! Ako želiš krenuti od razloga, reci 'Siccome...' ili 'Dato che...', a 'perché' čuvaj za sredinu rečenice.",
+        "patternFormula": "Siccome / Dato che + [uzrok], [posljedica] | [uzrok], quindi / perciò + [posljedica] | a causa di / grazie a + [imenica]",
+        "patternTable": [
+          {
+            "cue": "uzrok na početku rečenice",
+            "form": "Siccome / Dato che",
+            "example": "Siccome il server è lento, lavoriamo in locale."
+          },
+          {
+            "cue": "uzrok u sredini rečenice",
+            "form": "perché / poiché",
+            "example": "Lavoriamo in locale perché il server è lento."
+          },
+          {
+            "cue": "posljedica",
+            "form": "quindi / perciò / di conseguenza",
+            "example": "La riunione è stata spostata, quindi abbiamo più tempo."
+          },
+          {
+            "cue": "imenica kao uzrok",
+            "form": "a causa di (loše) / grazie a (dobro)",
+            "example": "A causa di un guasto, l'ufficio è rimasto senza rete."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Početak rečenice: 'Budući da' vs. 'Zato što'",
+            "croatianLogicHr": "U govornom hrvatskom ponekad se kaže i 'Zato što je kasnio, nismo stigli', iako je pravilnije 'Budući da...'.",
+            "italianLogicHr": "Talijanski strogo razlikuje: na početku rečenice ide 'Siccome' ili 'Dato che', a u sredini 'perché'.",
+            "takeawayHr": "Nikad ne počinji izjavnu rečenicu s 'Perché...' kad objašnjavaš razlog — koristi 'Siccome' ili 'Dato che'."
+          },
+          {
+            "aspectHr": "Razlikovanje 'zbog' i 'zahvaljujući'",
+            "croatianLogicHr": "Hrvatski često koristi 'zbog' i za dobre i za loše stvari, iako je 'zahvaljujući' preciznije za dobre.",
+            "italianLogicHr": "Talijanski jasno dijeli: 'a causa di' ide za problem ili prepreku, a 'grazie a' za pozitivan ishod.",
+            "takeawayHr": "Za kvar ili kašnjenje reci 'a causa di', a za uspjeh ili dobru pomoć 'grazie a'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj miješati 'perché' (jer / zašto) i 'perciò' (stoga / zato): 'perché' uvodi uzrok, a 'perciò' uvodi posljedicu.",
+          "Iza 'a causa di' i 'grazie a' dolazi imenica ili imenička fraza, a ne glagolska rečenica (za rečenicu koristi 'siccome' ili 'dato che').",
+          "Pazi na stapanje prijedloga 'di' i 'a' s članom: 'a causa del guasto', 'grazie alla collega'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Perché pioveva forte, siamo rimasti in ufficio.",
+            "right": "Siccome pioveva forte, siamo rimasti in ufficio.",
+            "explanationHr": "Na početku rečenice za uzrok se koriste 'siccome' ili 'dato che', a ne 'perché'."
+          },
+          {
+            "wrong": "Il progetto è riuscito a causa del tuo aiuto.",
+            "right": "Il progetto è riuscito grazie al tuo aiuto.",
+            "explanationHr": "Za pozitivan uzrok u talijanskom se koristi 'grazie a', dok je 'a causa di' za negativne uzroke."
+          },
+          {
+            "wrong": "Ho perso il file, perché devo rifarlo.",
+            "right": "Ho perso il file, perciò devo rifarlo.",
+            "explanationHr": "'Perciò' (stoga/zato) uvodi posljedicu, dok 'perché' (jer) uvodi uzrok."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Dato che la scadenza è domani, dobbiamo finire la relazione oggi.",
+            "translationHr": "S obzirom na to da je rok sutra, moramo danas završiti izvješće.",
+            "highlight": "Dato che"
+          },
+          {
+            "italian": "Abbiamo ricevuto molti ordini, quindi il sito è rallentato.",
+            "translationHr": "Primili smo mnogo narudžbi, pa se mrežna stranica usporila.",
+            "highlight": "quindi"
+          },
+          {
+            "italian": "A causa di un problema tecnico, la videochiamata è stata annullata.",
+            "translationHr": "Zbog tehničkog problema videopoziv je otkazan.",
+            "highlight": "A causa di"
+          },
+          {
+            "italian": "Grazie alla nuova applicazione, coordiniamo i turni in un attimo.",
+            "translationHr": "Zahvaljujući novoj aplikaciji, smjene usklađujemo u trenu.",
+            "highlight": "Grazie alla"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "scadenza",
+          "italian": "la scadenza",
+          "meaningHr": "rok (izvršenja)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se i za poslovne rokove i za rok trajanja dokumenata ili proizvoda.",
+          "exampleItalian": "La scadenza per consegnare il progetto è venerdì.",
+          "exampleHr": "Rok za predaju projekta je petak."
+        },
+        {
+          "lemma": "guasto",
+          "italian": "il guasto",
+          "meaningHr": "kvar",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Uobičajena riječ za tehnički kvar na mreži, uređaju ili vlaku.",
+          "exampleItalian": "Stiamo cercando di riparare il guasto al più presto.",
+          "exampleHr": "Pokušavamo popraviti kvar što je prije moguće."
+        },
+        {
+          "lemma": "siccome",
+          "italian": "siccome",
+          "meaningHr": "budući da, kako",
+          "partOfSpeechHr": "veznik",
+          "usageNoteHr": "Uvijek stoji na početku rečenice i uvodi već poznat uzrok.",
+          "exampleItalian": "Siccome manca la corrente, salviamo tutto sui portatili.",
+          "exampleHr": "Budući da nema struje, spremamo sve na prijenosna računala."
+        },
+        {
+          "lemma": "dato che",
+          "italian": "dato che",
+          "meaningHr": "s obzirom na to da",
+          "partOfSpeechHr": "veznik",
+          "usageNoteHr": "Može stajati na početku ili u sredini rečenice; neutralan i čest u poslu.",
+          "exampleItalian": "Dato che sei già in sede, puoi accendere la stampante?",
+          "exampleHr": "S obzirom na to da si već u uredu, možeš li uključiti pisač?"
+        },
+        {
+          "lemma": "quindi",
+          "italian": "quindi",
+          "meaningHr": "stoga, dakle, pa",
+          "partOfSpeechHr": "veznik",
+          "usageNoteHr": "Najčešći posljedični veznik u govornom i pisanom talijanskom.",
+          "exampleItalian": "Il cliente ha approvato il preventivo, quindi possiamo iniziare.",
+          "exampleHr": "Klijent je odobrio ponudu, pa možemo početi."
+        },
+        {
+          "lemma": "perciò",
+          "italian": "perciò",
+          "meaningHr": "zato, stoga",
+          "partOfSpeechHr": "veznik",
+          "usageNoteHr": "Naglašava izravnu logičku posljedicu prethodne tvrdnje.",
+          "exampleItalian": "Non ho ricevuto la conferma, perciò ho chiamato l'ufficio.",
+          "exampleHr": "Nisam dobio potvrdu, zato sam nazvao ured."
+        },
+        {
+          "lemma": "di conseguenza",
+          "italian": "di conseguenza",
+          "meaningHr": "slijedom toga, posljedično",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Nešto formalniji izraz za posljedicu u izvješćima i sastancima.",
+          "exampleItalian": "Il budget è diminuito e, di conseguenza, abbiamo ridotto le spese.",
+          "exampleHr": "Proračun se smanjio i, slijedom toga, smanjili smo troškove."
+        },
+        {
+          "lemma": "a causa di",
+          "italian": "a causa di",
+          "meaningHr": "zbog (negativnog uzroka)",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Prijedlog 'di' spaja se s određenim članom ('a causa del/della').",
+          "exampleItalian": "Il treno è arrivato tardi a causa di un problema tecnico.",
+          "exampleHr": "Vlak je stigao kasno zbog tehničkog problema."
+        },
+        {
+          "lemma": "grazie a",
+          "italian": "grazie a",
+          "meaningHr": "zahvaljujući",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Koristi se isključivo za pozitivan uzrok ili zaslugu.",
+          "exampleItalian": "Abbiamo rispettato i tempi grazie alla tua collaborazione.",
+          "exampleHr": "Poštovali smo rokove zahvaljujući tvojoj suradnji."
+        },
+        {
+          "lemma": "relazione",
+          "italian": "la relazione",
+          "meaningHr": "izvješće; odnos",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U poslovnom kontekstu često znači pisano izvješće ili elaborat.",
+          "exampleItalian": "Devo consegnare la relazione trimestrale entro lunedì.",
+          "exampleHr": "Moram predati tromjesečno izvješće do ponedjeljka."
+        },
+        {
+          "lemma": "caricare",
+          "italian": "caricare",
+          "meaningHr": "učitati, poslati na poslužitelj; napuniti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se i za učitavanje datoteka i za punjenje baterije.",
+          "exampleItalian": "Ho appena caricato i documenti nella cartella condivisa.",
+          "exampleHr": "Upravo sam učitao dokumente u dijeljenu mapu."
+        },
+        {
+          "lemma": "scaricare",
+          "italian": "scaricare",
+          "meaningHr": "preuzeti (s mreže); isprazniti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Suprotno od 'caricare'; 'la batteria è scarica' znači da je baterija prazna.",
+          "exampleItalian": "Puoi scaricare il programma dal sito ufficiale.",
+          "exampleHr": "Program možeš preuzeti sa službene mrežne stranice."
+        },
+        {
+          "lemma": "cartella",
+          "italian": "la cartella",
+          "meaningHr": "mapa, fascikl",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Označava i papirnati fascikl i digitalnu mapu na računalu.",
+          "exampleItalian": "Trovi tutte le fatture nella cartella principale.",
+          "exampleHr": "Sve račune pronaći ćeš u glavnoj mapi."
+        },
+        {
+          "lemma": "stampante",
+          "italian": "la stampante",
+          "meaningHr": "pisač",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Pazi na rod: iako završava na '-e', riječ je ženskog roda ('la stampante').",
+          "exampleItalian": "La stampante del secondo piano non ha più carta.",
+          "exampleHr": "Pisač na drugom katu više nema papira."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "U uredu milanskog tehnološkog centra kolege Giulia i Matteo usklađuju zadatke prije važnog sastanka s klijentima.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Matteo, hai già caricato la presentazione nella cartella condivisa? La riunione comincia tra venti minuti.",
+            "translationHr": "Matteo, jesi li već učitao prezentaciju u dijeljenu mapu? Sastanak počinje za dvadeset minuta.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Non ancora, purtroppo. A causa di un guasto alla rete, stamattina non sono riuscito a scaricare gli ultimi grafici.",
+            "translationHr": "Još nisam, nažalost. Zbog kvara na mreži jutros nisam uspio preuzeti najnovije grafikone.",
+            "noteHr": "'A causa di' koristi se jer je riječ o negativnom uzroku (kvaru)."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Capito. Siccome il tempo stringe, usiamo la mia connessione del telefono così finiamo in fretta.",
+            "translationHr": "Razumijem. Budući da vrijeme pritišće, upotrijebit ćemo moju telefonsku vezu kako bismo brzo završili.",
+            "noteHr": "'Il tempo stringe' čest je idiom koji znači da je vremena sve manje."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Ottima idea! Dato che i dati sono già pronti sul mio portatile, ci metterò solo cinque minuti.",
+            "translationHr": "Izvrsna ideja! S obzirom na to da su podaci već spremni na mom prijenosniku, trebat će mi samo pet minuta.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Perfetto. Nel frattempo stampo la relazione per i clienti, perciò vado un attimo nell'altra stanza.",
+            "translationHr": "Savršeno. U međuvremenu ću ispisati izvješće za klijente, zato idem na trenutak u drugu sobu.",
+            "noteHr": "'Perciò' povezuje uzrok i posljedicu."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Attenta però: la stampante grande è bloccata, quindi ti conviene usare quella piccola vicino all'ingresso.",
+            "translationHr": "Samo pazi: veliki pisač je zablokiran, pa ti je bolje upotrijebiti onaj mali blizu ulaza.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Grazie per l'avviso! Grazie alla tua segnalazione evito di perdere tempo.",
+            "translationHr": "Hvala na upozorenju! Zahvaljujući tvojoj dojavi izbjegavam gubljenje vremena.",
+            "noteHr": "'Grazie alla' uvodi pozitivan uzrok."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Di nulla. La scadenza è vicina, ma di conseguenza lavoriamo ancora meglio sotto pressione.",
+            "translationHr": "Nema na čemu. Rok je blizu, ali slijedom toga pod pritiskom radimo još bolje.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ la riunione è stata rimandata, abbiamo tutto il pomeriggio libero.",
+          "answer": "Siccome",
+          "distractors": [
+            "Perché",
+            "Perciò",
+            "Quindi"
+          ],
+          "translationHr": "Budući da je sastanak odgođen, imamo cijelo poslijepodne slobodno.",
+          "grammarTag": "connettivi_causali",
+          "explanationHr": "Na početku rečenice za poznati uzrok koristi se 'Siccome', nikako 'Perché'.",
+          "whyExplanationHr": "'Siccome' prirodno otvara rečenicu s uzrokom, dok 'perciò' i 'quindi' uvode posljedicu."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Il volo è stato cancellato ___ forte nebbia su Milano.",
+          "answer": "a causa della",
+          "distractors": [
+            "grazie alla",
+            "siccome la",
+            "perciò la"
+          ],
+          "translationHr": "Let je otkazan zbog guste magle nad Milanom.",
+          "grammarTag": "connettivi_causali",
+          "explanationHr": "Za negativan uzrok ispred imenice koristi se 'a causa di' + član ('della').",
+          "whyExplanationHr": "Otkazivanje leta negativna je posljedica, pa se ne može koristiti 'grazie alla'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Non ho salvato il documento, ___ devo riscrivere tutto da capo.",
+          "answer": "perciò",
+          "distractors": [
+            "perché",
+            "siccome",
+            "dato che"
+          ],
+          "translationHr": "Nisam spremio dokument, stoga moram sve ponovno napisati ispočetka.",
+          "grammarTag": "connettivi_conseguenziali",
+          "explanationHr": "Drugi dio rečenice izražava posljedicu, pa traži 'perciò' (ili 'quindi').",
+          "whyExplanationHr": "Ostale tri opcije uvode uzrok, a ovdje je potrebno uvesti rezultat pogreške."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___ tuo supporto tecnico, siamo riusciti a rispettare la scadenza.",
+          "answer": "Grazie al",
+          "distractors": [
+            "A causa del",
+            "Dato che il",
+            "Quindi il"
+          ],
+          "translationHr": "Zahvaljujući tvojoj tehničkoj podršci uspjeli smo poštovati rok.",
+          "grammarTag": "connettivi_causali",
+          "explanationHr": "Pozitivan ishod uz imeničku frazu zahtijeva izraz 'Grazie a' + član ('al').",
+          "whyExplanationHr": "Imenica 'supporto' je muškog roda, pa 'grazie a + il' daje 'grazie al'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "___ hai già finito la relazione, puoi inviarla subito al direttore.",
+          "answer": "Dato che",
+          "distractors": [
+            "A causa di",
+            "Di conseguenza",
+            "Perciò"
+          ],
+          "translationHr": "S obzirom na to da si već završio izvješće, možeš ga odmah poslati direktoru.",
+          "grammarTag": "connettivi_causali",
+          "explanationHr": "'Dato che' stoji ispred cijele zavisne rečenice s glagolom ('hai finito').",
+          "whyExplanationHr": "'A causa di' traži imenicu, dok 'di conseguenza' i 'perciò' uvode posljedicu, a ne uzrok."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "caricare",
+          "tense": "passato prossimo",
+          "person": "io",
+          "contextSentenceWithBlank": "Ho ___ tutti i file nella cartella condivisa prima della pausa.",
+          "conjugatedAnswer": "caricato",
+          "distractors": [
+            "caricando",
+            "carico",
+            "carichiamo"
+          ],
+          "translationHr": "Učitao sam sve datoteke u dijeljenu mapu prije stanke.",
+          "explanationHr": "Pravilni particip glagola 'caricare' glasi 'caricato'.",
+          "whyExplanationHr": "Uz pomoćni glagol 'ho' u 'passato prossimo' potreban je particip prošli ('caricato')."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "scaricare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Di solito ___ gli aggiornamenti solo a fine giornata.",
+          "conjugatedAnswer": "scarichiamo",
+          "distractors": [
+            "scariciamo",
+            "scaricate",
+            "scaricavamo"
+          ],
+          "translationHr": "Obično preuzimamo ažuriranja tek na kraju dana.",
+          "explanationHr": "Glagol na '-care' umeće 'h' u 1. licu množine prezenta ('scarichiamo').",
+          "whyExplanationHr": "Prilog 'di solito' upućuje na sadašnju naviku, a 'h' čuva tvrdi glas 'k'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "riuscire",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "___ a collegarti alla rete con la nuova password?",
+          "conjugatedAnswer": "Riesci",
+          "distractors": [
+            "Riusci",
+            "Riesce",
+            "Riesco"
+          ],
+          "translationHr": "Uspijevaš li se spojiti na mrežu s novom lozinkom?",
+          "explanationHr": "Nepravilni glagol 'riuscire' u 2. licu jednine prezenta mijenja osnovu u 'riesc-'.",
+          "whyExplanationHr": "Naglasak pada na osnovu, pa 'u' postaje 'ie' u oblicima 'riesco, riesci, riesce'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "stampare",
+          "tense": "condizionale presente",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Mi ___ queste due pagine per la riunione delle tre?",
+          "conjugatedAnswer": "stamperebbe",
+          "distractors": [
+            "stamperà",
+            "stampa",
+            "stampava"
+          ],
+          "translationHr": "Biste li mi ispisali ove dvije stranice za sastanak u tri?",
+          "explanationHr": "Za uljudnu zamolbu u poslovnom razgovoru koristi se kondicional prezenta ('stamperebbe').",
+          "whyExplanationHr": "Kondicional ublažava zahtjev i zvuči pristojnije od izravnog prezenta ili imperativa."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Budući da je poslužitelj spor, radit ćemo na mom računalu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Siccome il server è lento, lavoreremo sul mio computer.",
+          "acceptableVariants": [
+            "Dato che il server è lento, lavoriamo sul mio computer."
+          ],
+          "keyGrammarPointHr": "Uzročni veznik 'siccome' na početku rečenice."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Zbog kvara na mreži nisam mogao preuzeti izvješće.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "A causa di un guasto alla rete non ho potuto scaricare la relazione.",
+          "acceptableVariants": [
+            "A causa di un problema di rete non sono riuscito a scaricare la relazione."
+          ],
+          "keyGrammarPointHr": "'A causa di' za negativan uzrok ispred imenice."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Rok je sutra, stoga moramo odmah poslati dokumente.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La scadenza è domani, perciò dobbiamo inviare subito i documenti.",
+          "acceptableVariants": [
+            "La scadenza è domani, quindi dobbiamo mandare subito i documenti."
+          ],
+          "keyGrammarPointHr": "Posljedični veznik 'perciò' ili 'quindi'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Zahvaljujući tvojoj pomoći završili smo sve na vrijeme.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Grazie al tuo aiuto abbiamo finito tutto in tempo.",
+          "acceptableVariants": [
+            "Grazie al tuo aiuto siamo riusciti a finire tutto in tempo."
+          ],
+          "keyGrammarPointHr": "'Grazie a' za pozitivan uzrok."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Objasnite kolegi da je sastanak odgođen zbog tehničkog problema i da zato imate sat vremena više.",
+          "targetItalian": "La riunione è stata rimandata a causa di un problema tecnico, quindi abbiamo un'ora in più.",
+          "acceptableVariants": [
+            "A causa di un guasto tecnico la riunione è rimandata, perciò abbiamo più tempo."
+          ],
+          "whyExplanationHr": "Kombinacija 'a causa di' i 'quindi' jasno povezuje uzrok i posljedicu.",
+          "sampleAnswerHr": "Sastanak je odgođen zbog tehničkog problema, pa imamo sat vremena više."
+        },
+        {
+          "cueHr": "Započnite rečenicu s 'Budući da...' i recite da morate učitati datoteke u dijeljenu mapu.",
+          "targetItalian": "Siccome la scadenza è oggi, devo caricare i file nella cartella condivisa.",
+          "acceptableVariants": [
+            "Dato che abbiamo poco tempo, carico subito i file nella cartella condivisa."
+          ],
+          "whyExplanationHr": "Usmjeri pozornost na to da 'siccome' stoji na početku, a ne 'perché'.",
+          "sampleAnswerHr": "Budući da je rok danas, moram učitati datoteke u dijeljenu mapu."
+        },
+        {
+          "cueHr": "Zahvalite suradnici na brzoj provjeri podataka.",
+          "targetItalian": "Grazie alla tua verifica rapida abbiamo evitato un errore.",
+          "acceptableVariants": [
+            "Grazie al tuo controllo veloce possiamo consegnare tutto in orario."
+          ],
+          "whyExplanationHr": "Prijedlog 'a' u 'grazie a' uvijek se spaja s članom imenice koja slijedi.",
+          "sampleAnswerHr": "Zahvaljujući tvojoj brzoj provjeri izbjegli smo pogrešku."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.09.L3",
+        "moduleId": "B1.09",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Upute, koordinacija tima i povezivanje uzroka",
+        "objectiveHr": "Integrirati formalni imperativ sa zamjenicama i uzročno-posljedične veznike u rješavanju stvarnih uredskih i tehničkih situacija.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "imperativo_formale",
+          "connettivi_causali",
+          "pronomi_combinati"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Spajanje formalnih uputa i logičkih veznika u praksi",
+        "conciseRuleHr": "U poslovnoj koordinaciji često spajamo objašnjenje razloga ('Siccome...', 'Dato che...', 'A causa di...') i konkretnu uputu u formalnom imperativu ('Mi mandi...', 'Lo controlli...', 'Non si dimentichi...'). Ako uz formalni imperativ koristimo sastavljene zamjenice ('me lo', 'ce la', 'glielo'), obje ostaju ispred glagola i ne spajaju se s njim ('Me lo invii!', 'Glielo spieghi!').",
+        "quickHookHr": "U čemu je fora? Kad u jednoj rečenici objasniš zašto nešto tražiš i zatim daš uputu, tvoj talijanski zvuči profesionalno i uvjerljivo, a ne zapovjednički. Primjer: 'Siccome il cliente aspetta, me lo mandi appena può.'",
+        "patternFormula": "Siccome / Dato che + [razlog], + (non) + [zamjenica] + [formalni imperativ]",
+        "patternTable": [
+          {
+            "cue": "razlog + formalni imperativ sa zamjenicom",
+            "form": "Siccome..., me lo mandi",
+            "example": "Siccome il documento è urgente, me lo mandi entro le dodici."
+          },
+          {
+            "cue": "negativan uzrok + niječna uputa",
+            "form": "A causa di..., non si preoccupi",
+            "example": "A causa dell'aggiornamento il sito è lento, ma non si preoccupi."
+          },
+          {
+            "cue": "sastavljena zamjenica uz Lei",
+            "form": "glielo / me la / ce li + glagol",
+            "example": "Se il modulo non è chiaro, glielo spieghi con calma."
+          },
+          {
+            "cue": "posljedica + preporuka",
+            "form": "Quindi + imperativ",
+            "example": "I dati sono sensibili, quindi li salvi con una password."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Sastavljene zamjenice u uputama",
+            "croatianLogicHr": "Hrvatski kaže 'Pošaljite mi ga' ili 'Objasnite joj to' sa zamjenicama iza glagola.",
+            "italianLogicHr": "Talijanski u formalnom obraćanju stavlja obje zamjenice ispred glagola odvojeno: 'Me lo mandi', 'Glielo spieghi'.",
+            "takeawayHr": "Nikad ne spajaj 'me lo' na kraj formalnog imperativa — piši i govori 'Me lo mandi!'."
+          },
+          {
+            "aspectHr": "Ublažavanje poslovnog tona",
+            "croatianLogicHr": "Hrvatski često dodaje 'molim Vas' ili 'slobodno'.",
+            "italianLogicHr": "Talijanski uz formalni imperativ rado dodaje 'pure', 'per cortesia' ili 'appena può'.",
+            "takeawayHr": "Riječca 'pure' iza formalnog imperativa ('Entri pure', 'Mi chiami pure') daje topao i pristojan ton."
+          }
+        ],
+        "commonTrapsHr": [
+          "Kod sastavljenih zamjenica ispred glagola ne zaboravi promijeniti 'mi, ti, ci, vi' u 'me, te, ce, ve' kad iza njih dolazi 'lo, la, li, le, ne' ('Me lo invii', a ne 'Mi lo invii').",
+          "Pazi da 'gli' i 'le' ispred 'lo, la, li, le, ne' uvijek postaju 'glielo, gliela, glieli, gliele, gliene'.",
+          "Nemoj koristiti 'quindi' i 'perciò' zajedno u istoj rečenici ('quindi perciò' je suvišno udvajanje)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Signor Rossi, mandamelo prima di sera.",
+            "right": "Signor Rossi, me lo mandi prima di sera.",
+            "explanationHr": "Gospodinu Rossiju se persira, pa je potreban formalni imperativ 'mandi' sa zamjenicama ispred glagola."
+          },
+          {
+            "wrong": "Mi lo controlli quando ha un minuto.",
+            "right": "Me lo controlli quando ha un minuto.",
+            "explanationHr": "Ispred zamjenice 'lo', oblik 'mi' prelazi u 'me'."
+          },
+          {
+            "wrong": "Dato che c'è un errore, quindi perciò riavvii il PC.",
+            "right": "Dato che c'è un errore, riavvii il PC.",
+            "explanationHr": "Kad rečenica počinje s 'Dato che', drugi dio ne treba dodatni veznik 'quindi' ili 'perciò'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Siccome la stampante è guasta, me lo invii in formato digitale.",
+            "translationHr": "Budući da je pisač pokvaren, pošaljite mi ga u digitalnom obliku.",
+            "highlight": "me lo invii"
+          },
+          {
+            "italian": "La procedura è cambiata, quindi la legga prima di iniziare.",
+            "translationHr": "Postupak se promijenio, pa ga pročitajte prije nego što počnete.",
+            "highlight": "quindi la legga"
+          },
+          {
+            "italian": "A causa del traffico arriveremo tardi, perciò inizi pure senza di noi.",
+            "translationHr": "Zbog prometa ćemo zakasniti, stoga slobodno počnite bez nas.",
+            "highlight": "perciò inizi pure"
+          },
+          {
+            "italian": "Non si dimentichi di salvare la bozza prima di chiudere.",
+            "translationHr": "Nemojte zaboraviti spremiti nacrt prije zatvaranja.",
+            "highlight": "Non si dimentichi"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "bozza",
+          "italian": "la bozza",
+          "meaningHr": "nacrt, radna verzija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se za prvu verziju teksta, ugovora ili poruke e-pošte.",
+          "exampleItalian": "Salvi la bozza prima di uscire dal programma.",
+          "exampleHr": "Spremite nacrt prije izlaska iz programa."
+        },
+        {
+          "lemma": "formato",
+          "italian": "il formato",
+          "meaningHr": "oblik, format (datoteke)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Uobičajeno u spojevima 'in formato digitale' ili 'in formato testo'.",
+          "exampleItalian": "Può esportare la tabella in formato digitale?",
+          "exampleHr": "Možete li izvesti tablicu u digitalnom formatu?"
+        },
+        {
+          "lemma": "condividere",
+          "italian": "condividere",
+          "meaningHr": "dijeliti, podijeliti (datoteku, zaslon)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U mrežnim sastancima često se čuje 'condividere lo schermo'.",
+          "exampleItalian": "Condivida lo schermo così vediamo tutti i grafici.",
+          "exampleHr": "Podijelite zaslon kako bismo svi vidjeli grafikone."
+        },
+        {
+          "lemma": "rimandare",
+          "italian": "rimandare",
+          "meaningHr": "odgoditi; ponovno poslati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U poslovnom kontekstu najčešće znači odgoditi sastanak ili rok.",
+          "exampleItalian": "Abbiamo dovuto rimandare la riunione a giovedì.",
+          "exampleHr": "Morali smo odgoditi sastanak za četvrtak."
+        },
+        {
+          "lemma": "annullare",
+          "italian": "annullare",
+          "meaningHr": "otkazati, poništiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Za razliku od 'rimandare' (odgoditi), 'annullare' znači potpuno otkazati.",
+          "exampleItalian": "Se il cliente non risponde, annulli l'appuntamento.",
+          "exampleHr": "Ako klijent ne odgovori, otkažite termin."
+        },
+        {
+          "lemma": "conferma",
+          "italian": "la conferma",
+          "meaningHr": "potvrda",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Vrlo česta u poslovnoj korespondenciji: 'in attesa di conferma'.",
+          "exampleItalian": "Aspetto la sua conferma prima di prenotare la sala.",
+          "exampleHr": "Čekam Vašu potvrdu prije rezervacije dvorane."
+        },
+        {
+          "lemma": "urgente",
+          "italian": "urgente",
+          "meaningHr": "hitan, žuran",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Isti oblik za muški i ženski rod u jednini; množina je 'urgenti'.",
+          "exampleItalian": "Questo incarico è urgente, quindi ha la priorità.",
+          "exampleHr": "Ovaj je zadatak hitan, pa ima prednost."
+        },
+        {
+          "lemma": "incarico",
+          "italian": "l'incarico",
+          "meaningHr": "zadatak, zaduženje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Formalnija riječ za poslovni zadatak ili odgovornost; množina 'gli incarichi'.",
+          "exampleItalian": "Il direttore mi ha affidato un nuovo incarico.",
+          "exampleHr": "Direktor mi je povjerio novi zadatak."
+        },
+        {
+          "lemma": "priorità",
+          "italian": "la priorità",
+          "meaningHr": "prednost, prioritet",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nepromjenjiva imenica zbog naglašenog završnog sloga ('le priorità').",
+          "exampleItalian": "La sicurezza dei dati è la nostra priorità assoluta.",
+          "exampleHr": "Sigurnost podataka naš je apsolutni prioritet."
+        },
+        {
+          "lemma": "avviso",
+          "italian": "l'avviso",
+          "meaningHr": "obavijest, upozorenje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu 'fino a nuovo avviso' (do daljnje obavijesti).",
+          "exampleItalian": "Ho ricevuto un avviso di manutenzione programmata.",
+          "exampleHr": "Primio sam obavijest o planiranom održavanju."
+        },
+        {
+          "lemma": "manutenzione",
+          "italian": "la manutenzione",
+          "meaningHr": "održavanje",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se za tehničko održavanje sustava, strojeva ili zgrada.",
+          "exampleItalian": "Il portale non è disponibile per manutenzione.",
+          "exampleHr": "Portal nije dostupan zbog održavanja."
+        },
+        {
+          "lemma": "dimenticarsi",
+          "italian": "dimenticarsi (di)",
+          "meaningHr": "zaboraviti",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "U formalnom imperativu glasi 'si dimentichi' (i 'h' ispred 'i').",
+          "exampleItalian": "Non si dimentichi di chiudere la sessione.",
+          "exampleHr": "Nemojte zaboraviti zatvoriti sesiju."
+        },
+        {
+          "lemma": "spostare",
+          "italian": "spostare",
+          "meaningHr": "pomaknuti, premjestiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za premještanje datoteka ili termina sastanka.",
+          "exampleItalian": "Sposti i documenti vecchi nell'archivio.",
+          "exampleHr": "Premjestite stare dokumente u arhivu."
+        },
+        {
+          "lemma": "archivio",
+          "italian": "l'archivio",
+          "meaningHr": "arhiva, pismohrana",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je 'gli archivi' (samo jedno 'i' na kraju).",
+          "exampleItalian": "Conserviamo tutti i contratti nell'archivio digitale.",
+          "exampleHr": "Sve ugovore čuvamo u digitalnoj arhivi."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Voditelj projekta gospodin Bellini daje završne upute vanjskoj suradnici gospođi Marchetti prije održavanja poslužitelja.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Signor Bellini",
+            "italian": "Buon pomeriggio, signora Marchetti. Siccome stasera iniziamo la manutenzione del sistema, dobbiamo mettere al sicuro tutte le bozze.",
+            "translationHr": "Dobar dan, gospođo Marchetti. Budući da večeras počinjemo održavanje sustava, moramo na sigurno spremiti sve nacrte.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signora Marchetti",
+            "italian": "Certamente, signor Bellini. Ho già preparato la cartella con i contratti. Devo inviargliela adesso?",
+            "translationHr": "Svakako, gospodine Bellini. Već sam pripremila mapu s ugovorima. Trebam li Vam je poslati sada?",
+            "noteHr": "'Inviargliela' je primjer sastavljene zamjenice uz infinitiv."
+          },
+          {
+            "speaker": "Signor Bellini",
+            "italian": "Sì, per cortesia, me la invii subito. Dato che la verifica è urgente, la controllo prima delle sei.",
+            "translationHr": "Da, molim Vas, pošaljite mi je odmah. S obzirom na to da je provjera hitna, pregledat ću je prije šest sati.",
+            "noteHr": "U formalnom imperativu 'me la' stoji ispred glagola 'invii'."
+          },
+          {
+            "speaker": "Signora Marchetti",
+            "italian": "Perfetto, la sto caricando proprio ora. E per quanto riguarda l'incarico del cliente di Torino?",
+            "translationHr": "Savršeno, upravo je učitavam. A što se tiče zadatka klijenta iz Torina?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Bellini",
+            "italian": "A causa della manutenzione non possiamo fare modifiche fino a domani, quindi sposti l'incontro a giovedì.",
+            "translationHr": "Zbog održavanja ne možemo raditi izmjene do sutra, pa premjestite sastanak za četvrtak.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signora Marchetti",
+            "italian": "Va bene, gli scrivo subito per chiedere conferma. Devo spiegargli anche il motivo tecnico?",
+            "translationHr": "U redu, odmah ću mu pisati da zatražim potvrdu. Trebam li mu objasniti i tehnički razlog?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Bellini",
+            "italian": "Sì, glielo spieghi brevemente, ma non si dimentichi di dirgli che i dati sono al sicuro nell'archivio.",
+            "translationHr": "Da, objasnite mu to ukratko, ali nemojte mu zaboraviti reći da su podaci na sigurnom u arhivi.",
+            "noteHr": "'Glielo spieghi' i 'non si dimentichi' pokazuju točan položaj zamjenica uz formalni imperativ."
+          },
+          {
+            "speaker": "Signora Marchetti",
+            "italian": "Ricevuto, signor Bellini. Le mando tutto in copia appena ho finito.",
+            "translationHr": "Primljeno, gospodine Bellini. Šaljem Vam sve u kopiji čim završim.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Signora, ___ invii la bozza definitiva prima della chiusura dell'ufficio.",
+          "answer": "me la",
+          "distractors": [
+            "mi la",
+            "mela",
+            "la mi"
+          ],
+          "translationHr": "Gospođo, pošaljite mi konačni nacrt prije zatvaranja ureda.",
+          "grammarTag": "pronomi_combinati",
+          "explanationHr": "Neizravna zamjenica 'mi' ispred 'la' postaje 'me' i stoji odvojeno ispred glagola.",
+          "whyExplanationHr": "U sastavljenim zamjenicama 'mi + la' uvijek daje 'me la', a formalni imperativ ne spaja zamjenice na kraj."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Il sistema sarà spento per due ore ___ manutenzione straordinaria.",
+          "answer": "a causa della",
+          "distractors": [
+            "grazie alla",
+            "perché la",
+            "siccome la"
+          ],
+          "translationHr": "Sustav će biti isključen dva sata zbog izvanrednog održavanja.",
+          "grammarTag": "connettivi_causali",
+          "explanationHr": "Isključivanje sustava je prekid rada, pa se uz imenicu koristi 'a causa della'.",
+          "whyExplanationHr": "'A causa di' + član 'la' daje 'a causa della' i objašnjava uzrok zastoja."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Non ___ dimentichi di salvare le modifiche prima di chiudere la finestra.",
+          "answer": "si",
+          "distractors": [
+            "ti",
+            "ci",
+            "se"
+          ],
+          "translationHr": "Nemojte zaboraviti spremiti izmjene prije zatvaranja prozora.",
+          "grammarTag": "imperativo_formale",
+          "explanationHr": "Uz formalni imperativ 'dimentichi' ide povratna zamjenica 'si' za 'Lei'.",
+          "whyExplanationHr": "Zamjenica 'se' koristi se samo ispred druge zamjenice ('se lo'), a ovdje je sama pa ostaje 'si'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La riunione è molto importante, ___ prepari i grafici con cura.",
+          "answer": "perciò",
+          "distractors": [
+            "siccome",
+            "dato che",
+            "perché"
+          ],
+          "translationHr": "Sastanak je vrlo važan, stoga pažljivo pripremite grafikone.",
+          "grammarTag": "connettivi_conseguenziali",
+          "explanationHr": "Drugi dio rečenice je posljedica i uputa, pa traži 'perciò'.",
+          "whyExplanationHr": "Za razliku od 'siccome', 'dato che' i 'perché' koji uvode uzrok, 'perciò' uvodi posljedicu."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Se il collega ha dubbi sulla procedura, ___ spieghi con un esempio.",
+          "answer": "glielo",
+          "distractors": [
+            "gli lo",
+            "le lo",
+            "lo gli"
+          ],
+          "translationHr": "Ako kolega ima nedoumica oko postupka, objasnite mu to jednim primjerom.",
+          "grammarTag": "pronomi_combinati",
+          "explanationHr": "Spoj 'gli + lo' uvijek se piše zajedno kao jedna riječ 'glielo'.",
+          "whyExplanationHr": "Talijanski spaja 'gli' i 'lo' u 'glielo' i u formalnom imperativu stavlja ih ispred glagola."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "dimenticarsi",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Non si ___ di confermare la prenotazione entro le cinque.",
+          "conjugatedAnswer": "dimentichi",
+          "distractors": [
+            "dimentica",
+            "dimentici",
+            "dimenticarsi"
+          ],
+          "translationHr": "Nemojte zaboraviti potvrditi rezervaciju do pet sati.",
+          "explanationHr": "Glagol na '-care' u formalnom imperativu dobiva '-hi' ('dimentichi').",
+          "whyExplanationHr": "Kao i kod svih glagola na '-care', slovo 'h' čuva tvrdi glas 'k' ispred nastavka '-i'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "spostare",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ pure l'appuntamento a domani se oggi è troppo impegnato.",
+          "conjugatedAnswer": "Sposti",
+          "distractors": [
+            "Sposta",
+            "Spostare",
+            "Sposto"
+          ],
+          "translationHr": "Slobodno premjestite termin za sutra ako ste danas prezauzeti.",
+          "explanationHr": "Pravilni glagol na '-are' u formalnom imperativu ima nastavak '-i'.",
+          "whyExplanationHr": "Oblik 'Sposta' pripada neformalnom 'tu', a u razgovoru s nadređenima ili klijentima obavezno je 'Sposti'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "condividere",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ lo schermo appena è pronto per iniziare la dimostrazione.",
+          "conjugatedAnswer": "Condivida",
+          "distractors": [
+            "Condividi",
+            "Condivide",
+            "Condivida'"
+          ],
+          "translationHr": "Podijelite zaslon čim budete spremni za početak prikaza.",
+          "explanationHr": "Glagol 'condividere' (-ere) u formalnom imperativu završava na '-a' ('Condivida').",
+          "whyExplanationHr": "Glagoli druge skupine (-ere) u formalnom imperativu uvijek dobivaju nastavak '-a'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "rimandare",
+          "tense": "passato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "A causa della mancanza di dati, abbiamo ___ la decisione a lunedì.",
+          "conjugatedAnswer": "rimandato",
+          "distractors": [
+            "rimandare",
+            "rimandati",
+            "rimando"
+          ],
+          "translationHr": "Zbog nedostatka podataka odgodili smo odluku za ponedjeljak.",
+          "explanationHr": "Uz pomoćni glagol 'avere' particip prošli ostaje u nepromijenjenom obliku 'rimandato'.",
+          "whyExplanationHr": "Prijelazni glagol 'rimandare' tvori složeno prošlo vrijeme s 'avere' i participom na '-ato'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Pošaljite mi je čim dobijete potvrdu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Me la invii appena riceve la conferma.",
+          "acceptableVariants": [
+            "Me la mandi appena ottiene la conferma."
+          ],
+          "keyGrammarPointHr": "Sastavljena zamjenica 'me la' ispred formalnog imperativa."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Nemojte zaboraviti spremiti nacrt u arhivu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Non si dimentichi di salvare la bozza nell'archivio.",
+          "acceptableVariants": [
+            "Non dimentichi di salvare la bozza in archivio."
+          ],
+          "keyGrammarPointHr": "Niječni formalni imperativ glagola na '-care' ('dimentichi')."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Budući da je zadatak hitan, podijelite zaslon odmah.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Siccome l'incarico è urgente, condivida subito lo schermo.",
+          "acceptableVariants": [
+            "Dato che il compito è urgente, condivida lo schermo subito."
+          ],
+          "keyGrammarPointHr": "'Siccome' za uzrok + formalni imperativ na '-a'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Zbog održavanja smo odgodili sastanak za sutra.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "A causa della manutenzione abbiamo rimandato la riunione a domani.",
+          "acceptableVariants": [
+            "Per via della manutenzione abbiamo spostato l'incontro a domani."
+          ],
+          "keyGrammarPointHr": "'A causa della' + imenica ženskog roda."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Zamolite klijenta da Vam pošalje dokument u digitalnom formatu jer je pisač u kvaru.",
+          "targetItalian": "Siccome la stampante è guasta, me lo invii in formato digitale.",
+          "acceptableVariants": [
+            "La stampante non funziona, perciò me lo mandi in formato digitale."
+          ],
+          "whyExplanationHr": "Korištenjem 'me lo invii' pokazuješ sigurno vladanje zamjenicama u formalnom registru.",
+          "sampleAnswerHr": "Budući da je pisač pokvaren, pošaljite mi to u digitalnom obliku."
+        },
+        {
+          "cueHr": "Upozorite suradnicu da ne zaboravi potvrditi termin jer je rok danas.",
+          "targetItalian": "Dato che la scadenza è oggi, non si dimentichi di confermare l'appuntamento.",
+          "acceptableVariants": [
+            "La scadenza è oggi, quindi non si dimentichi di dare conferma."
+          ],
+          "whyExplanationHr": "Pazi na 'h' u izgovoru i pisanju oblika 'si dimentichi'.",
+          "sampleAnswerHr": "S obzirom na to da je rok danas, nemojte zaboraviti potvrditi termin."
+        },
+        {
+          "cueHr": "Objasnite da ste završili projekt na vrijeme zahvaljujući dobroj organizaciji tima.",
+          "targetItalian": "Grazie all'ottima organizzazione del team abbiamo rispettato la scadenza.",
+          "acceptableVariants": [
+            "Siamo riusciti a finire in tempo grazie alla buona organizzazione della squadra."
+          ],
+          "whyExplanationHr": "'Grazie a' je prirodan i profesionalan način za isticanje zasluge.",
+          "sampleAnswerHr": "Zahvaljujući odličnoj organizaciji tima poštovali smo rok."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.09.L4",
+        "moduleId": "B1.09",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Tehnička podrška i koordinacija uživo",
+        "objectiveHr": "Samostalno voditi profesionalni razgovor o rješavanju tehničkog problema, davanju jasnih uputa na Vi i obrazlaganju poslovnih odluka.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "imperativo_formale",
+          "connettivi_causali",
+          "comunicazione_professionale"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Pragmatika poslovne podrške: jasnoća, smirenost i ublažavanje",
+        "conciseRuleHr": "U stvarnoj poslovnoj komunikaciji na talijanskom važno je spojiti precizne upute i ljubazan ton. Umjesto golih naredbi koriste se okviri poput 'Faccia una prova...', 'Provi a...', 'Le chiedo la cortesia di...'. Za brzo prebacivanje s problema na rješenje odlično služe kratki prijelazi: 'Detto questo...', 'In ogni caso...', 'Facciamo così...'.",
+        "quickHookHr": "U čemu je fora? Kad nešto pođe po zlu u tehnici, Talijani najprije umire sugovornika ('Non si preoccupi', 'Nessun problema'), zatim daju korak po korak uputu ('Prima..., poi...'), a na kraju provjere rezultat ('Mi faccia sapere se funziona').",
+        "patternFormula": "Umirenje (Non si preoccupi) + Uzrok (A causa di...) + Korak (Provi a... / Faccia...) + Provjera (Mi dica se...)",
+        "patternTable": [
+          {
+            "cue": "smirivanje sugovornika",
+            "form": "Non si preoccupi / Vediamo subito",
+            "example": "Non si preoccupi, vediamo subito come risolvere il problema."
+          },
+          {
+            "cue": "prijedlog prvog koraka",
+            "form": "Provi a + infinitiv",
+            "example": "Provi a ricaricare la pagina e mi dica che cosa succede."
+          },
+          {
+            "cue": "prijelaz na rješenje",
+            "form": "Facciamo così / Detto questo",
+            "example": "Facciamo così: le mando un nuovo link di accesso."
+          },
+          {
+            "cue": "zatvaranje razgovora",
+            "form": "Resto a disposizione / Mi faccia sapere",
+            "example": "Resto a disposizione per qualsiasi altra necessità."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Formula 'Provi a...' za blagu uputu",
+            "croatianLogicHr": "U hrvatskom kažemo 'Pokušajte osvježiti stranicu'.",
+            "italianLogicHr": "Talijanski koristi isti glagol u formalnom imperativu s prijedlogom 'a': 'Provi a ricaricare la pagina'.",
+            "takeawayHr": "Izraz 'Provi a + infinitiv' najmekši je i najčešći način da nekome na Vi predložiš tehnički korak."
+          },
+          {
+            "aspectHr": "Završna poslovna ljubaznost",
+            "croatianLogicHr": "U hrvatskom kažemo 'Stojim na raspolaganju za dodatna pitanja'.",
+            "italianLogicHr": "Talijanski koristi gotovo istu frazu: 'Resto a disposizione' ili 'Sono a sua disposizione'.",
+            "takeawayHr": "Fraza 'Resto a disposizione' univerzalna je i zvuči prirodno i u govoru i u pisanoj poruci."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nakon glagola 'provare' (pokušati) uvijek dolazi prijedlog 'a', nikada 'di' ('Provi a riavviare', nikako 'Provi di riavviare').",
+          "Nemoj doslovno prevoditi 'nema problema' kao 'non c'è problema' u svakom kontekstu — u formalnoj podršci prirodnije je 'nessun problema' ili 'non si preoccupi'.",
+          "Kad zahvaljuješ na strpljenju, reci 'Grazie per la pazienza', ne zaboravljajući član 'la'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Provi di chiudere e riaprire l'applicazione.",
+            "right": "Provi a chiudere e riaprire l'applicazione.",
+            "explanationHr": "Glagol 'provare' u značenju 'pokušati' uvijek traži prijedlog 'a'."
+          },
+          {
+            "wrong": "Grazie per pazienza, signor direttore.",
+            "right": "Grazie per la pazienza, signor direttore.",
+            "explanationHr": "Nakon prijedloga 'per' apstraktna imenica 'pazienza' u ovom izrazu traži određeni član 'la'."
+          },
+          {
+            "wrong": "Mi fa sapere se ha risolto?",
+            "right": "Mi faccia sapere se ha risolto.",
+            "explanationHr": "Kao ljubazna uputa na kraju razgovora prirodniji je formalni imperativ 'Mi faccia sapere'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Provi a scollegare la rete e a riconnettersi tra dieci secondi.",
+            "translationHr": "Pokušajte odspojiti mrežu i ponovno se povezati za deset sekundi.",
+            "highlight": "Provi a scollegare"
+          },
+          {
+            "italian": "Facciamo così: le invio il file aggiornato in un altro formato.",
+            "translationHr": "Učinimo ovako: poslat ću Vam ažuriranu datoteku u drugom formatu.",
+            "highlight": "Facciamo così"
+          },
+          {
+            "italian": "Detto questo, il sistema ora è completamente operativo.",
+            "translationHr": "Uz to rečeno, sustav je sada potpuno spreman za rad.",
+            "highlight": "Detto questo"
+          },
+          {
+            "italian": "Resto a sua completa disposizione per ogni chiarimento.",
+            "translationHr": "Stojim Vam na potpunom raspolaganju za svako pojašnjenje.",
+            "highlight": "Resto a sua completa disposizione"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "risolvere",
+          "italian": "risolvere",
+          "meaningHr": "riješiti (problem)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip prošli je nepravilan: 'risolto' ('Abbiamo risolto il problema').",
+          "exampleItalian": "Siamo riusciti a risolvere l'errore in pochi minuti.",
+          "exampleHr": "Uspjeli smo riješiti pogrešku u nekoliko minuta."
+        },
+        {
+          "lemma": "ricaricare",
+          "italian": "ricaricare",
+          "meaningHr": "osvježiti (stranicu), ponovno napuniti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U pregledniku znači ponovno učitati stranicu.",
+          "exampleItalian": "Provi a ricaricare la pagina premendo questo tasto.",
+          "exampleHr": "Pokušajte osvježiti stranicu pritiskom na ovu tipku."
+        },
+        {
+          "lemma": "scollegare",
+          "italian": "scollegare",
+          "meaningHr": "odspojiti, isključiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Suprotno od 'collegare'; formalni imperativ je 'scolleghi'.",
+          "exampleItalian": "Scolleghi il cavo prima di spostare il monitor.",
+          "exampleHr": "Odspojite kabel prije premještanja monitora."
+        },
+        {
+          "lemma": "operativo",
+          "italian": "operativo",
+          "meaningHr": "aktivan, u pogonu, spreman za rad",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Često opisuje sustav ili tim koji normalno radi.",
+          "exampleItalian": "Dopo l'intervento tecnico il servizio è di nuovo operativo.",
+          "exampleHr": "Nakon tehničkog zahvata usluga je ponovno u pogonu."
+        },
+        {
+          "lemma": "intervento",
+          "italian": "l'intervento",
+          "meaningHr": "zahvat, intervencija",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U tehnici označava popravak, a na sastanku izlaganje govornika.",
+          "exampleItalian": "L'intervento del tecnico è stato rapido ed efficace.",
+          "exampleHr": "Zahvat tehničara bio je brz i učinkovit."
+        },
+        {
+          "lemma": "chiarimento",
+          "italian": "il chiarimento",
+          "meaningHr": "pojašnjenje, razjašnjenje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Standardna riječ u završnim formulama poslovnih razgovora.",
+          "exampleItalian": "Mi chiami se ha bisogno di un ulteriore chiarimento.",
+          "exampleHr": "Nazovite me ako trebate dodatno pojašnjenje."
+        },
+        {
+          "lemma": "disposizione",
+          "italian": "a disposizione",
+          "meaningHr": "na raspolaganju",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Najčešći izraz u talijanskoj poslovnoj kulturi za spremnost na pomoć.",
+          "exampleItalian": "Il nostro ufficio è a disposizione dalle nove alle diciotto.",
+          "exampleHr": "Naš ured stoji na raspolaganju od devet do osamnaest sati."
+        },
+        {
+          "lemma": "segnalazione",
+          "italian": "la segnalazione",
+          "meaningHr": "prijava (kvara), dojava",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se kad korisnik prijavi pogrešku ili problem.",
+          "exampleItalian": "La ringrazio per la segnalazione tempestiva.",
+          "exampleHr": "Zahvaljujem Vam na pravovremenoj prijavi."
+        },
+        {
+          "lemma": "tempestivo",
+          "italian": "tempestivo",
+          "meaningHr": "pravovremen, brz",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Elegantan poslovni pridjev za nešto što je učinjeno baš na vrijeme.",
+          "exampleItalian": "Grazie al vostro aiuto tempestivo abbiamo evitato ritardi.",
+          "exampleHr": "Zahvaljujući vašoj pravovremenoj pomoći izbjegli smo kašnjenja."
+        },
+        {
+          "lemma": "efficace",
+          "italian": "efficace",
+          "meaningHr": "učinkovit, djelotvoran",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Isti oblik u jednini za oba roda; množina 'efficaci'.",
+          "exampleItalian": "Questa soluzione si è dimostrata molto efficace.",
+          "exampleHr": "Ovo se rješenje pokazalo vrlo učinkovitim."
+        },
+        {
+          "lemma": "pazienza",
+          "italian": "la pazienza",
+          "meaningHr": "strpljenje",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nepromjenjiva u upotrebi kao apstraktna imenica.",
+          "exampleItalian": "La ringrazio molto per la pazienza e la collaborazione.",
+          "exampleHr": "Puno Vam zahvaljujem na strpljenju i suradnji."
+        },
+        {
+          "lemma": "cortesia",
+          "italian": "la cortesia",
+          "meaningHr": "ljubaznost",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "'Per cortesia' znači 'molim Vas' i zvuči vrlo kulturno.",
+          "exampleItalian": "Mi passi il responsabile della sicurezza, per cortesia.",
+          "exampleHr": "Spojite me s voditeljem sigurnosti, molim Vas."
+        },
+        {
+          "lemma": "necessità",
+          "italian": "la necessità",
+          "meaningHr": "potreba, nužda",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nepromjenjiva imenica: 'in caso di necessità' (u slučaju potrebe).",
+          "exampleItalian": "In caso di necessità può contattare il numero interno.",
+          "exampleHr": "U slučaju potrebe možete kontaktirati interni broj."
+        },
+        {
+          "lemma": "controllo",
+          "italian": "il controllo",
+          "meaningHr": "provjera, nadzor",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu 'fare un controllo' (obaviti provjeru).",
+          "exampleItalian": "Facciamo un ultimo controllo prima di inviare i dati.",
+          "exampleHr": "Obavimo još jednu provjeru prije slanja podataka."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Tijekom jutarnje koordinacije u Milanu, voditelj tehničkog tima razgovara s klijentom gospodinom Cattaneom o pristupu novoj platformi.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Signor Cattaneo",
+            "italian": "Pronto, buongiorno. La disturbo perché da dieci minuti la piattaforma non ci permette di scaricare le fatture.",
+            "translationHr": "Halo, dobar dan. Smetam Vam jer nam platforma već deset minuta ne dopušta preuzimanje računa.",
+            "noteHr": "'La disturbo' je uobičajena formalna zamjenica za muški ili ženski rod kad želimo biti osobito uljudni."
+          },
+          {
+            "speaker": "Responsabile (Sara)",
+            "italian": "Buongiorno, signor Cattaneo, non disturba affatto! La ringrazio anzi per la segnalazione tempestiva.",
+            "translationHr": "Dobar dan, gospodine Cattaneo, nimalo ne smetate! Dapače, zahvaljujem Vam na pravovremenoj prijavi.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Cattaneo",
+            "italian": "Sa, siccome oggi dobbiamo chiudere la contabilità del mese, questo blocco ci crea un serio ritardo.",
+            "translationHr": "Znate, budući da danas moramo zaključiti mjesečno računovodstvo, ovaj zastoj nam stvara ozbiljno kašnjenje.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Responsabile (Sara)",
+            "italian": "Capisco perfettamente la sua urgenza. Facciamo così: provi a ricaricare la pagina e mi dica quale messaggio appare.",
+            "translationHr": "Potpuno razumijem Vašu hitnost. Učinimo ovako: pokušajte osvježiti stranicu i recite mi koja se poruka pojavljuje.",
+            "noteHr": "'Provi a ricaricare' ublažava uputu u formalnom razgovoru."
+          },
+          {
+            "speaker": "Signor Cattaneo",
+            "italian": "Ho appena provato, ma mi dice ancora che la sessione è scaduta.",
+            "translationHr": "Upravo sam pokušao, ali mi i dalje javlja da je sesija istekla.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Responsabile (Sara)",
+            "italian": "Ecco spiegato il motivo! A causa di un controllo di sicurezza, abbiamo rinnovato tutti gli accessi. Esca dal profilo e rientri con il nuovo codice.",
+            "translationHr": "Evo objašnjenja razloga! Zbog sigurnosne provjere obnovili smo sve pristupe. Odjavite se s profila i ponovno uđite s novim kôdom.",
+            "noteHr": "'Esca' je nepravilni formalni imperativ glagola 'uscire'."
+          },
+          {
+            "speaker": "Signor Cattaneo",
+            "italian": "Un secondo... Sì, adesso funziona tutto e vedo i file! Grazie davvero per l'intervento efficace.",
+            "translationHr": "Samo sekundu... Da, sada sve radi i vidim datoteke! Doista hvala na učinkovitom zahvatu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Responsabile (Sara)",
+            "italian": "Grazie a lei per la pazienza, signor Cattaneo. Ora il servizio è pienamente operativo, ma resto a disposizione per ogni chiarimento.",
+            "translationHr": "Hvala Vama na strpljenju, gospodine Cattaneo. Sada je usluga u potpunosti u pogonu, no stojim na raspolaganju za svako pojašnjenje.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Provi ___ chiudere tutte le finestre e a riaprire il programma.",
+          "answer": "a",
+          "distractors": [
+            "di",
+            "per",
+            "da"
+          ],
+          "translationHr": "Pokušajte zatvoriti sve prozore i ponovno otvoriti program.",
+          "grammarTag": "comunicazione_professionale",
+          "explanationHr": "Glagol 'provare' ispred infinitiva uvijek traži prijedlog 'a'.",
+          "whyExplanationHr": "Za razliku od glagola poput 'cercare di', talijanski 'provare' povezuje se s infinitivom putem prijedloga 'a'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La ringrazio molto ___ per la segnalazione di questo errore.",
+          "answer": "per la pazienza e",
+          "distractors": [
+            "per pazienza e",
+            "di pazienza e",
+            "con la pazienza e"
+          ],
+          "translationHr": "Puno Vam zahvaljujem na strpljenju i na prijavi ove pogreške.",
+          "grammarTag": "comunicazione_professionale",
+          "explanationHr": "U izrazu 'ringraziare per...' imenica 'pazienza' zahtijeva određeni član 'la'.",
+          "whyExplanationHr": "Talijanski koristi određeni član uz apstraktne imenice u zahvalama ('grazie per la pazienza')."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ dal profilo attuale e acceda di nuovo con le nuove credenziali.",
+          "answer": "Esca",
+          "distractors": [
+            "Esce",
+            "Esci",
+            "Uscire"
+          ],
+          "translationHr": "Odjavite se s trenutačnog profila i ponovno pristupite s novim podacima.",
+          "grammarTag": "imperativo_formale",
+          "explanationHr": "Formalni imperativ nepravilnog glagola 'uscire' glasi 'Esca'.",
+          "whyExplanationHr": "Oblik 'Esci' je za 'tu', a 'Esce' je prezent; za uputu na Vi jedino je točno 'Esca'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Abbiamo risolto il guasto, ___ il portale è di nuovo completamente operativo.",
+          "answer": "quindi",
+          "distractors": [
+            "perché",
+            "siccome",
+            "a causa di"
+          ],
+          "translationHr": "Riješili smo kvar, pa je portal ponovno u potpunosti u pogonu.",
+          "grammarTag": "connettivi_conseguenziali",
+          "explanationHr": "Posljedica prethodne radnje najprirodnije se uvodi veznikom 'quindi'.",
+          "whyExplanationHr": "'Quindi' povezuje rješenje problema s njegovim izravnim pozitivnim ishodom."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Resto a sua ___ per qualsiasi ulteriore chiarimento tecnico.",
+          "answer": "disposizione",
+          "distractors": [
+            "disponibile",
+            "cortesia",
+            "segnalazione"
+          ],
+          "translationHr": "Stojim Vam na raspolaganju za svako daljnje tehničko pojašnjenje.",
+          "grammarTag": "comunicazione_professionale",
+          "explanationHr": "Stalna poslovna fraza glasi 'restare a disposizione' (stajati na raspolaganju).",
+          "whyExplanationHr": "Pridjev 'disponibile' ne može stajati iza posvojnog pridjeva 'sua' na mjestu imenice."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "uscire",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ pure dal sistema e provi a rientrare tra un minuto.",
+          "conjugatedAnswer": "Esca",
+          "distractors": [
+            "Esci",
+            "Esce",
+            "Uscirà"
+          ],
+          "translationHr": "Slobodno izađite iz sustava i pokušajte ponovno ući za minutu.",
+          "explanationHr": "Nepravilni glagol 'uscire' u formalnom imperativu glasi 'Esca'.",
+          "whyExplanationHr": "Konjunktiv prezenta i formalni imperativ za 'uscire' mijenjaju početno 'u' u 'e'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "risolvere",
+          "tense": "passato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Abbiamo ___ il problema grazie alla sua segnalazione.",
+          "conjugatedAnswer": "risolto",
+          "distractors": [
+            "risolvuto",
+            "risolvato",
+            "risolvevo"
+          ],
+          "translationHr": "Riješili smo problem zahvaljujući Vašoj prijavi.",
+          "explanationHr": "Glagol 'risolvere' ima nepravilan particip prošli 'risolto'.",
+          "whyExplanationHr": "Pravilni nastavci '-uto' ili '-ato' ne vrijede za 'risolvere'; ispravan je samo oblik 'risolto'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "provare",
+          "tense": "imperativo formale",
+          "person": "Lei",
+          "contextSentenceWithBlank": "___ a scollegare il cavo e a ricollegarlo subito dopo.",
+          "conjugatedAnswer": "Provi",
+          "distractors": [
+            "Prova",
+            "Prove",
+            "Provato"
+          ],
+          "translationHr": "Pokušajte odspojiti kabel i ponovno ga spojiti odmah zatim.",
+          "explanationHr": "Glagol 'provare' (-are) u formalnom imperativu dobiva nastavak '-i'.",
+          "whyExplanationHr": "Za obraćanje s 'Lei' ne koristi se 'Prova' (koje je za 'tu'), nego 'Provi'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "restare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "___ a disposizione se dovesse avere altre domande.",
+          "conjugatedAnswer": "Resto",
+          "distractors": [
+            "Resti",
+            "Resta",
+            "Restato"
+          ],
+          "translationHr": "Ostajem na raspolaganju ako budete imali još pitanja.",
+          "explanationHr": "Govornik govori u svoje ime (1. lice jednine: 'Resto').",
+          "whyExplanationHr": "Završna poslovna formula koristi prezent u 1. licu jednine ('Resto a disposizione')."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Pokušajte osvježiti stranicu i recite mi što vidite.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Provi a ricaricare la pagina e mi dica che cosa vede.",
+          "acceptableVariants": [
+            "Provi a ricaricare la pagina e mi dica cosa vede."
+          ],
+          "keyGrammarPointHr": "'Provi a' + infinitiv i formalni imperativ 'mi dica'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Učinimo ovako: poslat ću Vam nove podatke za prijavu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Facciamo così: le invio le nuove credenziali di accesso.",
+          "acceptableVariants": [
+            "Facciamo così: le mando i nuovi dati di accesso."
+          ],
+          "keyGrammarPointHr": "Prijelazna fraza 'Facciamo così' i neizravna zamjenica 'le' (Vam)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Zahvaljujem Vam na strpljenju i pravovremenoj prijavi.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La ringrazio per la pazienza e per la segnalazione tempestiva.",
+          "acceptableVariants": [
+            "La ringrazio molto per la pazienza e la segnalazione."
+          ],
+          "keyGrammarPointHr": "Formalno 'La' (Vas) i određeni član 'la' uz 'pazienza'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Sustav je ponovno aktivan, no stojim na raspolaganju za svako pojašnjenje.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il sistema è di nuovo operativo, ma resto a disposizione per ogni chiarimento.",
+          "acceptableVariants": [
+            "Il servizio è nuovamente operativo, ma resto a sua disposizione per qualsiasi chiarimento."
+          ],
+          "keyGrammarPointHr": "Poslovna formula za zaključak razgovora."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Umirite klijenta, zahvalite mu na prijavi kvara i recite da ćete odmah provjeriti sustav.",
+          "targetItalian": "Non si preoccupi, la ringrazio per la segnalazione e verifico subito il sistema.",
+          "acceptableVariants": [
+            "Non si preoccupi, grazie per l'avviso, controlliamo subito tutto."
+          ],
+          "whyExplanationHr": "Kombinacija umirenja i zahvale gradi povjerenje na početku poziva.",
+          "sampleAnswerHr": "Ne brinite, zahvaljujem Vam na prijavi i odmah provjeravam sustav."
+        },
+        {
+          "cueHr": "Predložite sugovorniku da odspoji uređaj i ponovno se prijavi zbog sigurnosne provjere.",
+          "targetItalian": "A causa di un controllo di sicurezza, provi a scollegare il dispositivo e a rientrare.",
+          "acceptableVariants": [
+            "Per un controllo di sicurezza, scolleghi il dispositivo e acceda di nuovo."
+          ],
+          "whyExplanationHr": "Pazi da nakon 'provi' uvijek kažeš 'a' ispred infinitiva.",
+          "sampleAnswerHr": "Zbog sigurnosne provjere, pokušajte odspojiti uređaj i ponovno ući."
+        },
+        {
+          "cueHr": "Pristojno završite poziv govoreći da je sve riješeno i da ostajete na raspolaganju.",
+          "targetItalian": "Abbiamo risolto tutto, quindi resto a sua disposizione per qualsiasi chiarimento.",
+          "acceptableVariants": [
+            "Il problema è risolto; resto a disposizione se ha altre necessità."
+          ],
+          "whyExplanationHr": "Veznik 'quindi' prirodno zatvara radnju i prelazi na ljubaznu završnicu.",
+          "sampleAnswerHr": "Sve smo riješili, stoga Vam ostajem na raspolaganju za bilo kakvo pojašnjenje."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Zamislite da ste voditelj tehničke podrške u Milanu i pišete kratak odgovor klijentu koji se ne može prijaviti na portal: umirite ga, objasnite uzrok (održavanje ili ažuriranje), dajte mu dvije jasne upute na Vi sa zamjenicama i ljubazno završite poruku.",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "formalni imperativ sa zamjenicom ispred glagola",
+          "uzročni ili posljedični veznik (siccome, a causa di, quindi)",
+          "izraz 'provi a + infinitiv' ili 'resto a disposizione'"
+        ],
+        "modelResponseItalian": "Gentile signor Cattaneo, non si preoccupi per il blocco del portale. A causa di un aggiornamento di sicurezza, il sistema richiede una nuova verifica delle credenziali. Provi a ricaricare la pagina, inserisca il codice che le ho inviato e mi faccia sapere se riesce ad accedere. Resto a sua completa disposizione per ogni chiarimento.",
+        "modelResponseHr": "Poštovani gospodine Cattaneo, ne brinite zbog blokade portala. Zbog sigurnosnog ažuriranja sustav zahtijeva novu provjeru podataka za prijavu. Pokušajte osvježiti stranicu, unesite kôd koji sam Vam poslao i javite mi uspijevate li se prijaviti. Stojim Vam na potpunom raspolaganju za svako pojašnjenje."
+      }
+    }
+  ]
+}

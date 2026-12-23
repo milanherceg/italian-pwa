@@ -1,0 +1,2096 @@
+{
+  "moduleId": "B1.04",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.04.L1",
+        "moduleId": "B1.04",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Sastavljene zamjenice (me lo, te la, glielo)",
+        "objectiveHr": "Naučit ćeš spajati neizravnu i izravnu objektnu zamjenicu (`mi + lo → me lo`, `gli/le + lo → glielo`) kako bi izbjegao ponavljanje imenica u prirodnom talijanskom.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "combined_pronouns",
+          "glielo_forms",
+          "pronoun_placement"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Prvo KOME, pa ŠTO: `mi, ti, ci, vi` mijenjaju `-i` u `-e`",
+        "conciseRuleHr": "Kad u istoj rečenici imaš i osobu (kome) i stvar (što), talijanski ih spaja u par zamjenica ispred spregnutog glagola. Neizravna zamjenica uvijek ide prva i njezino `-i` prelazi u `-e`: `mi → me`, `ti → te`, `ci → ce`, `vi → ve`. Za 3. lice jednine i množine te formalno `Lei` postoji jedan univerzalni spoj s `glie-` koji se piše kao jedna riječ: `glielo`, `gliela`, `glieli`, `gliele` i `gliene`.",
+        "quickHookHr": "U hrvatskom kažeš 'Šaljem ti ga' (glagol + kome + što). U talijanskom je redoslijed isti — prvo KOME, pa ŠTO — ali sve ide ispred glagola i `-i` se otvara u `-e`: `Te lo mando`.",
+        "patternFormula": "prvo KOME (me / te / glie / ce / ve) + onda ŠTO (lo / la / li / le / ne) + glagol",
+        "patternTable": [
+          {
+            "cue": "mi + lo / la / li / le / ne",
+            "form": "me lo, me la, me li, me le, me ne",
+            "example": "Me lo mandi via e-mail?"
+          },
+          {
+            "cue": "ti + lo / la / li / le / ne",
+            "form": "te lo, te la, te li, te le, te ne",
+            "example": "Te la presto volentieri."
+          },
+          {
+            "cue": "gli / le / Le + lo / la / li / le / ne",
+            "form": "glielo, gliela, glieli, gliele, gliene",
+            "example": "Glielo spiego subito, signora."
+          },
+          {
+            "cue": "ci + lo / la / li / le / ne",
+            "form": "ce lo, ce la, ce li, ce le, ce ne",
+            "example": "Ce li hanno consegnati stamattina."
+          },
+          {
+            "cue": "vi + lo / la / li / le / ne",
+            "form": "ve lo, ve la, ve li, ve le, ve ne",
+            "example": "Ve ne porto due copie."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Redoslijed zamjenica (kome + što)",
+            "croatianLogicHr": "Hrvatski niže enklitike iza prve riječi u poretku: dativ pa akuzativ ('dajem ti ga', 'šaljem mu je').",
+            "italianLogicHr": "Talijanski ima identičan poredak (neizravna pa izravna), ali par stoji neposredno ispred spregnutog glagola.",
+            "takeawayHr": "Poredak 'kome pa što' već poznaješ iz hrvatskog — samo ga pomakni ispred glagola i promijeni `-i` u `-e`."
+          },
+          {
+            "aspectHr": "Treće lice: muški, ženski i formalni rod",
+            "croatianLogicHr": "Hrvatski strogo razlikuje 'mu' (m. r.), 'joj' (ž. r.) i 'im' (mn.): 'dajem mu ga' naspram 'dajem joj ga'.",
+            "italianLogicHr": "Talijanski za sva tri slučaja (muškarac, žena, formalno `Lei`, pa čak i množina 'njima') koristi jedan jedini oblik `glie-`, spojen u jednu riječ s `lo/la/li/le/ne`.",
+            "takeawayHr": "`Gliela do` može značiti 'dajem mu je', 'dajem joj je', 'dajem Vam je' ili 'dajem im je' — rod na kraju označava stvar, a ne osobu!"
+          },
+          {
+            "aspectHr": "Pisanje odvojeno ili spojeno",
+            "croatianLogicHr": "U hrvatskom se zamjenice uvijek pišu odvojeno ('ti ga', 'joj ih').",
+            "italianLogicHr": "U talijanskom se `me lo`, `te la`, `ce li`, `ve ne` pišu odvojeno, a jedino oblici s `glie-` (`glielo`, `gliela`...) uvijek se pišu kao jedna riječ.",
+            "takeawayHr": "Zapamti: `me lo` su dvije riječi, a `glielo` uvijek jedna."
+          }
+        ],
+        "commonTrapsHr": [
+          "Zaboravljena promjena samoglasnika `-i` u `-e`: govori se `me lo`, `te la`, `ce li`, a nikada `mi lo` ili `ti la`.",
+          "Pokušaj tvorbe nepostojećih oblika za ženski rod u 3. licu poput `le lo` ili `la lo` umjesto jedinstvenog `glielo`.",
+          "Pogrešno slaganje `glielo`/`gliela` s osobom umjesto sa stvari: ako Mariju (ž. r.) šalješ ugovor (`il contratto`, m. r.), kažeš `glielo mando`, a ne `gliela mando`."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mi lo presti per favore?",
+            "right": "Me lo presti per favore?",
+            "explanationHr": "Ispred `lo` zamjenica `mi` uvijek mijenja `-i` u `-e` i postaje `me lo`."
+          },
+          {
+            "wrong": "Ho parlato con Giulia e le lo mando subito.",
+            "right": "Ho parlato con Giulia e glielo mando subito.",
+            "explanationHr": "U sastavljenim zamjenicama `le` i `gli` spajaju se u `glie-` bez obzira na spol osobe."
+          },
+          {
+            "wrong": "Il documento? A Chiara gliela invio adesso.",
+            "right": "Il documento? A Chiara glielo invio adesso.",
+            "explanationHr": "Završetak `-o` u `glielo` slaže se s dokumentom (`il documento`), a ne s Chiarom."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Il caricabatterie? Te lo presto subito, è sulla scrivania.",
+            "translationHr": "Punjač? Odmah ti ga posuđujem, na stolu je.",
+            "highlight": "Te lo presto"
+          },
+          {
+            "italian": "La presentazione è pronta: gliela mando appena finisco la chiamata.",
+            "translationHr": "Prezentacija je spremna: šaljem joj je čim završim poziv.",
+            "highlight": "gliela mando"
+          },
+          {
+            "italian": "I moduli firmati? Ce li ha chiesti il direttore stamattina.",
+            "translationHr": "Potpisani obrasci? Direktor ih je tražio od nas jutros.",
+            "highlight": "Ce li ha chiesti"
+          },
+          {
+            "italian": "Hai bisogno di penne? Te ne porto tre dalla cancelleria.",
+            "translationHr": "Trebaju li ti kemijske? Donijet ću ti ih tri iz ureda za pribor.",
+            "highlight": "Te ne porto"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "allegato",
+          "italian": "l'allegato",
+          "meaningHr": "privitak (u e-pošti)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U poslovnoj e-pošti često stoji u izrazu `in allegato` ('u privitku').",
+          "exampleItalian": "Non trovo l'allegato, me lo rimandi per favore?",
+          "exampleHr": "Ne nalazim privitak, možeš li mi ga ponovno poslati?"
+        },
+        {
+          "lemma": "cartella",
+          "italian": "la cartella",
+          "meaningHr": "mapa, fascikl (na računalu i u uredu)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se i za digitalnu mapu (`cartella condivisa`) i za fizički fascikl.",
+          "exampleItalian": "Ho salvato la cartella sul server e te la condivido subito.",
+          "exampleHr": "Spremio sam mapu na poslužitelj i odmah ti je dijelim."
+        },
+        {
+          "lemma": "stampante",
+          "italian": "la stampante",
+          "meaningHr": "pisač",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Imenica ženskog roda na `-e`; glagol je `stampare` ('ispisati').",
+          "exampleItalian": "La stampante del terzo piano è rotta, te la sistemo dopo.",
+          "exampleHr": "Pisač na trećem katu je pokvaren, popravit ću ti ga poslije."
+        },
+        {
+          "lemma": "badge",
+          "italian": "il badge",
+          "meaningHr": "ulazna kartica, propusnica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U milanskim uredima u Porta Nuovi svi koriste ovu riječ za elektroničku karticu za ulaz.",
+          "exampleItalian": "Hai dimenticato il badge? Te lo apre la reception.",
+          "exampleHr": "Zaboravio si ulaznu karticu? Otvorit će ti vrata na recepciji."
+        },
+        {
+          "lemma": "scrivania",
+          "italian": "la scrivania",
+          "meaningHr": "radni stol",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Uredski radni stol, za razliku od kuhinjskog ili restoranskog stola (`il tavolo`).",
+          "exampleItalian": "La pratica è sulla mia scrivania, te la porto tra un minuto.",
+          "exampleHr": "Predmet je na mom radnom stolu, donijet ću ti ga za minutu."
+        },
+        {
+          "lemma": "modulo",
+          "italian": "il modulo",
+          "meaningHr": "obrazac, formular",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za ispunjavanje obrasca koristi se glagol `compilare`.",
+          "exampleItalian": "Ecco il modulo per i rimborsi: glielo compilo io adesso.",
+          "exampleHr": "Evo obrasca za povrat troškova: ja ću Vam ga sada ispuniti."
+        },
+        {
+          "lemma": "prestare",
+          "italian": "prestare",
+          "meaningHr": "posuditi (nekome nešto)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pazi na smjer: `prestare` znači dati na posudbu, a `prendere in prestito` uzeti na posudbu.",
+          "exampleItalian": "Se ti serve l'adattatore, te lo presto fino a venerdì.",
+          "exampleHr": "Ako ti treba adapter, posudit ću ti ga do petka."
+        },
+        {
+          "lemma": "inoltrare",
+          "italian": "inoltrare",
+          "meaningHr": "proslijediti (poruku, zahtjev)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Standardni uredski glagol za prosljeđivanje e-pošte ili dokumenata.",
+          "exampleItalian": "Appena arriva la fattura, gliela inoltro alla contabilità.",
+          "exampleHr": "Čim stigne račun, proslijedit ću ga računovodstvu."
+        },
+        {
+          "lemma": "condividere",
+          "italian": "condividere",
+          "meaningHr": "podijeliti (datoteku, mišljenje)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nepravilni particip je `condiviso`.",
+          "exampleItalian": "I file del progetto? Ce li ha condivisi Laura stamattina.",
+          "exampleHr": "Datoteke projekta? Laura nam ih je podijelila jutros."
+        },
+        {
+          "lemma": "spiegare",
+          "italian": "spiegare",
+          "meaningHr": "objasniti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uzima neizravnu zamjenicu za osobu i izravnu za stvar: `te lo spiego`.",
+          "exampleItalian": "Non hai capito la procedura? Te la spiego in due minuti.",
+          "exampleHr": "Nisi razumio postupak? Objasnit ću ti ga u dvije minute."
+        },
+        {
+          "lemma": "consegnare",
+          "italian": "consegnare",
+          "meaningHr": "predati, uručiti, dostaviti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Za pošiljke i dokumente koji se predaju iz ruke u ruku ili kurirskom službom.",
+          "exampleItalian": "I documenti originali? Glieli consegno personalmente domani.",
+          "exampleHr": "Originalne dokumente? Osobno ću Vam ih predati sutra."
+        },
+        {
+          "lemma": "ricordare",
+          "italian": "ricordare",
+          "meaningHr": "podsjetiti, sjetiti se",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "`Ricordare qualcosa a qualcuno` znači nekoga na nešto podsjetiti (`te lo ricordo`).",
+          "exampleItalian": "Se dimentichi la riunione, te la ricordo io alle dieci.",
+          "exampleHr": "Ako zaboraviš sastanak, podsjetit ću te na njega u deset."
+        },
+        {
+          "lemma": "copia",
+          "italian": "la copia",
+          "meaningHr": "primjerak, kopija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Ne brkaj s `la coppia` ('par', dva duga slova `p`).",
+          "exampleItalian": "Quante copie ti servono? Te ne stampo subito cinque.",
+          "exampleHr": "Koliko ti primjeraka treba? Odmah ću ti ih ispisati pet."
+        },
+        {
+          "lemma": "chiavetta",
+          "italian": "la chiavetta",
+          "meaningHr": "USB memorijski štapić",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U govoru se često kaže samo `la chiavetta` umjesto punog `chiavetta USB`.",
+          "exampleItalian": "Ho salvato il video sulla chiavetta e te la lascio qui.",
+          "exampleHr": "Spremio sam videozapis na USB štapić i ostavljam ti ga ovdje."
+        },
+        {
+          "lemma": "riunione",
+          "italian": "la riunione",
+          "meaningHr": "sastanak (poslovni)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Za poslovni sastanak koristi se `riunione`, dok je `appuntamento` dogovor s jednom osobom ili kod liječnika.",
+          "exampleItalian": "L'ordine del giorno della riunione? Ce lo manda il responsabile.",
+          "exampleHr": "Dnevni red sastanka? Šalje nam ga voditelj."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Jutro u modernom uredu u milanskoj četvrti Porta Nuova. Marko i kolegica Elena pripremaju materijale za sastanak s direktoricom, gospođom Conti.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Buongiorno Marko! Hai già i dati delle vendite di marzo? La signora Conti li aspetta.",
+            "translationHr": "Dobro jutro, Marko! Imaš li već podatke o prodaji za ožujak? Gospođa Conti ih čeka.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, li ho appena controllati. Glieli mando per e-mail tra cinque minuti.",
+            "translationHr": "Da, upravo sam ih provjerio. Poslat ću joj ih e-poštom za pet minuta.",
+            "noteHr": "`Glieli` spaja `le` (gospođi Conti) + `li` (podatke)."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Perfetto. E il contratto nuovo per il cliente di Torino? Ce l'hai già?",
+            "translationHr": "Savršeno. A novi ugovor za klijenta iz Torina? Imaš li ga već?",
+            "noteHr": "`Ce l'hai` je u govoru uobičajeno za posjedovanje s izravnom zamjenicom."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Purtroppo no, me lo deve ancora approvare l'ufficio legale.",
+            "translationHr": "Nažalost ne, pravna služba mi ga još mora odobriti.",
+            "noteHr": "`Me lo` stoji ispred modalnog glagola `deve`."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Va bene, allora intanto prepariamo i moduli per la riunione. Quante copie ne stampiamo?",
+            "translationHr": "U redu, onda u međuvremenu pripremimo obrasce za sastanak. Koliko primjeraka ispisujemo?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ce ne servono almeno dieci. Anzi, te ne stampo cinque io e tu prepari le cartelle.",
+            "translationHr": "Treba nam ih barem deset. Zapravo, ispisat ću ih pet ja, a ti pripremi mape.",
+            "noteHr": "`Ce ne` (`ci + ne`) znači 'nama ih'."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "D'accordo! A proposito, hai visto il mio caricabatterie? Ho il portatile quasi scarico.",
+            "translationHr": "Dogovoreno! Usput, jesi li vidio moj punjač? Prijenosnik mi je gotovo prazan.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Non l'ho visto, ma se vuoi te ne presto uno mio di riserva.",
+            "translationHr": "Nisam ga vidio, ali ako želiš, posudit ću ti jedan svoj rezervni.",
+            "noteHr": "`Te ne` znači 'ti jedan (od mojih)'."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Grazie mille! E questa chiavetta sulla scrivania è tua? Me la lasci per i grafici?",
+            "translationHr": "Puno hvala! A ovaj USB štapić na radnom stolu je tvoj? Ostavljaš li mi ga za grafikone?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Certo, te la lascio volentieri. Se la signora Conti chiede della presentazione, dille che gliela consegniamo prima di pranzo.",
+            "translationHr": "Naravno, rado ti ga ostavljam. Ako gospođa Conti pita za prezentaciju, reci joj da ćemo joj je predati prije ručka.",
+            "noteHr": "`Gliela` = `le` (gospođi Conti) + `la` (prezentaciju)."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Hai dimenticato la penna? ___ presto subito io.",
+          "answer": "Te la",
+          "distractors": [
+            "Ti la",
+            "Te lo",
+            "La ti"
+          ],
+          "translationHr": "Zaboravio si kemijsku? Odmah ću ti je posuditi.",
+          "grammarTag": "combined_pronouns",
+          "explanationHr": "`Ti` se ispred `la` mijenja u `te`, a `la` zamjenjuje imenicu ženskog roda `penna`.",
+          "whyExplanationHr": "Prvo ide osoba (`te`), pa stvar (`la`), a oblik `ti la` u talijanskom ne postoji."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La direttrice vuole il rapporto oggi: ___ mando prima delle dodici.",
+          "answer": "glielo",
+          "distractors": [
+            "gliela",
+            "le lo",
+            "lo gli"
+          ],
+          "translationHr": "Direktorica želi izvješće danas: poslat ću joj ga prije dvanaest sati.",
+          "grammarTag": "glielo_forms",
+          "explanationHr": "Spoj `le` (direktorici) i `lo` (`il rapporto`) uvijek daje jednu riječ `glielo`.",
+          "whyExplanationHr": "Završetak `-o` prati muški rod imenice `rapporto`, a ne spol direktorice."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "I biglietti del treno? ___ ha già comprati Luca stamattina.",
+          "answer": "Ce li",
+          "distractors": [
+            "Ci li",
+            "Ce le",
+            "Li ci"
+          ],
+          "translationHr": "Karte za vlak? Luca nam ih je već kupio jutros.",
+          "grammarTag": "combined_pronouns",
+          "explanationHr": "Neizravna zamjenica `ci` ('nama') ispred `li` (`i biglietti`) prelazi u `ce`.",
+          "whyExplanationHr": "U složenom vremenu particip `comprati` slaže se u rodu i broju s izravnom zamjenicom `li`."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Quante copie del contratto ti servono? ___ stampo tre.",
+          "answer": "Te ne",
+          "distractors": [
+            "Ti ne",
+            "Te le",
+            "Ne te"
+          ],
+          "translationHr": "Koliko ti primjeraka ugovora treba? Ispisat ću ti ih tri.",
+          "grammarTag": "combined_pronouns",
+          "explanationHr": "Uz broj ili količinu (`tre`) koristi se partitivno `ne`, pa `ti + ne` postaje `te ne`.",
+          "whyExplanationHr": "Kad navodiš točan broj komada ('tri'), talijanski ne koristi `le`, nego `ne`."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Le chiavi dell'ufficio? ___ consegno domani alla segretaria.",
+          "answer": "Gliele",
+          "distractors": [
+            "Glieli",
+            "Le le",
+            "Glielo"
+          ],
+          "translationHr": "Ključeve ureda? Predat ću joj ih sutra tajnici.",
+          "grammarTag": "glielo_forms",
+          "explanationHr": "Imenica `le chiavi` je ženskog roda množine, pa se s `glie-` spaja zamjenica `le` → `gliele`.",
+          "whyExplanationHr": "Završetak `-le` određuje rod i broj ključeva, dok `glie-` pokriva neizravnu zamjenicu `le` ('njoj')."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "mandare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "L'allegato non si apre? Te lo ___ di nuovo.",
+          "conjugatedAnswer": "mando",
+          "distractors": [
+            "mandi",
+            "manda",
+            "mandiamo"
+          ],
+          "translationHr": "Privitak se ne otvara? Šaljem ti ga ponovno.",
+          "explanationHr": "Govornik u 1. licu jednine nudi ponovno slanje privitka.",
+          "whyExplanationHr": "Sastavljena zamjenica `te lo` stoji ispred spregnutog glagola `mando`, bez utjecaja na nastavak."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "spiegare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Signor Rossi, se la procedura non è chiara, gliela ___ subito.",
+          "conjugatedAnswer": "spiego",
+          "distractors": [
+            "spieghi",
+            "spiega",
+            "spiegato"
+          ],
+          "translationHr": "Gospodine Rossi, ako postupak nije jasan, odmah ću Vam ga objasniti.",
+          "explanationHr": "1. lice jednine glagola `spiegare` glasi `spiego`.",
+          "whyExplanationHr": "`Gliela` ovdje spaja formalno `Le` ('Vama') i `la` (`la procedura`)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "prestare",
+          "tense": "passato prossimo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Avevo bisogno della calcolatrice e Marco me l'___.",
+          "conjugatedAnswer": "ha prestata",
+          "distractors": [
+            "ha prestato",
+            "è prestata",
+            "ha prestati"
+          ],
+          "translationHr": "Trebao mi je kalkulator i Marko mi ga je posudio.",
+          "explanationHr": "U prošlom vremenu particip se slaže sa skrivenom ženskom zamjenicom `l'` (`la calcolatrice`).",
+          "whyExplanationHr": "Iako je `la` skraćeno u `l'` ispred `ha`, ženski rod se i dalje vidi na završetku participa `-a`."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "consegnare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "I moduli? Glieli ___ oggi pomeriggio prima delle cinque.",
+          "conjugatedAnswer": "consegniamo",
+          "distractors": [
+            "consegnamo",
+            "consegnate",
+            "consegnano"
+          ],
+          "translationHr": "Obrasci? Predajemo joj ih danas poslijepodne prije pet sati.",
+          "explanationHr": "1. lice množine glagola na `-gnare` zadržava `i` u pisanju: `consegniamo`.",
+          "whyExplanationHr": "U prezentu nastavak `-iamo` čuva slovo `i` čak i nakon `gn`."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Odmah ti je šaljem e-poštom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Te la mando subito per e-mail.",
+          "acceptableVariants": [
+            "Te la invio subito via e-mail."
+          ],
+          "keyGrammarPointHr": "`Ti + la` postaje `te la` i stoji ispred glagola."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Objašnjavam joj to sada.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Glielo spiego adesso.",
+          "acceptableVariants": [
+            "Glielo spiego ora."
+          ],
+          "keyGrammarPointHr": "`Le + lo` uvijek se spaja u jednu riječ `glielo`."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Posudit ću ti ih do sutra.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Te li presto fino a domani.",
+          "acceptableVariants": [
+            "Te le presto fino a domani."
+          ],
+          "keyGrammarPointHr": "`Ti + li/le` daje `te li` ili `te le` ispred glagola."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Donijet ću vam ih tri.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ve ne porto tre.",
+          "acceptableVariants": [
+            "Ve ne porto tre copie."
+          ],
+          "keyGrammarPointHr": "Kad je u rečenici broj komada, koristi se `ne`, pa `vi + ne → ve ne`."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci kolegi da ćeš mu odmah proslijediti dokument (`il documento`).",
+          "targetItalian": "Te lo inoltro subito.",
+          "acceptableVariants": [
+            "Te lo mando subito."
+          ],
+          "whyExplanationHr": "Imenica `documento` je muškog roda, pa biraš `te lo` ispred glagola.",
+          "sampleAnswerHr": "Proslijedit ću ti to odmah."
+        },
+        {
+          "cueHr": "Reci direktorici da ćeš joj prezentaciju predati prije ručka.",
+          "targetItalian": "Gliela consegno prima di pranzo.",
+          "acceptableVariants": [
+            "Gliela mando prima di pranzo."
+          ],
+          "whyExplanationHr": "Prezentacija je ženskog roda, a formalno `Le` spaja se u `gliela`.",
+          "sampleAnswerHr": "Predat ću joj je prije ručka."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.04.L2",
+        "moduleId": "B1.04",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Položaj zamjenica uz infinitiv i imperativ",
+        "objectiveHr": "Naučit ćeš kad se sastavljene zamjenice lijepe na kraj infinitiva i imperativa (`dartelo`, `mandaglielo`, `dammelo`), a kad idu ispred modalnog glagola.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "pronoun_placement",
+          "modal_verbs_pronouns",
+          "imperative_pronouns"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Dvije opcije uz modalne glagole i obvezno spajanje na imperativu",
+        "conciseRuleHr": "Uz modalne glagole (`potere`, `dovere`, `volere`) imaš izbor: par zamjenica može stajati ispred modalnog glagola (`Te lo posso dire`) ili se spojiti na kraj infinitiva bez krajnjeg `-e` (`Posso dirtelo`). Kod imperativa za `tu`, `noi` i `voi` spajanje na kraj je obvezno i piše se kao jedna riječ (`Mandamelo!`, `Dateglielo!`). Jednosložni imperativi `da'`, `di'`, `fa'`, `va'` udvostručuju početno slovo zamjenice (`dammelo`, `dimmelo`, `fammelo`).",
+        "quickHookHr": "Zapamti jednostavno: ispred spregnutog glagola `me lo` su dvije riječi, ali kad ih zalijepiš na kraj infinitiva ili imperativa, sve se stapa u jednu dugu riječ bez razmaka — `dartelo`, `mandamelo`, `dimmelo`!",
+        "patternFormula": "Te lo posso mandare = Posso mandartelo | Mandamelo! | Dimmelo!",
+        "patternTable": [
+          {
+            "cue": "ispred modalnog glagola",
+            "form": "Te lo + modalni + inf.",
+            "example": "Te lo posso spiegare dopo."
+          },
+          {
+            "cue": "na kraju infinitiva",
+            "form": "modalni + inf. (bez -e) + telo",
+            "example": "Posso spiegartelo dopo."
+          },
+          {
+            "cue": "imperativ (tu)",
+            "form": "glagol + melo / glielo",
+            "example": "Mandamelo entro le tre!"
+          },
+          {
+            "cue": "jednosložni imperativ + m/t/c/l",
+            "form": "da' → dammelo, di' → dimmelo",
+            "example": "Dammelo subito, per favore!"
+          },
+          {
+            "cue": "niječni imperativ (tu)",
+            "form": "non + inf. + melo / non me lo + inf.",
+            "example": "Non dimenticartelo! / Non te lo dimenticare!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Spajanje u jednu riječ s glagolom",
+            "croatianLogicHr": "Hrvatski zamjenicu uvijek piše odvojeno od glagola ('mogu ti ga dati', 'daj mi ga').",
+            "italianLogicHr": "Talijanski na kraju infinitiva, gerunda i imperativa za `tu/noi/voi` zamjenicu lijepi izravno za glagol kao jednu riječ: `dartelo`, `dammelo`.",
+            "takeawayHr": "Čim zamjenica stoji iza infinitiva ili imperativa, izbriši razmake."
+          },
+          {
+            "aspectHr": "Udvostručavanje suglasnika u `dammelo`, `dimmelo`",
+            "croatianLogicHr": "U hrvatskom nema ovakvog udvostručavanja suglasnika pri spajanju.",
+            "italianLogicHr": "Kratki imperativi `da'`, `di'`, `fa'`, `va'` pojačavaju idući suglasnik (`m`, `t`, `l`, `c`), osim kad počinje s `gl-`: `dammelo`, `dimmelo`, ali `daglielo`.",
+            "takeawayHr": "Izgovori čvrsto duplo `m` u `dammelo` i `dimmelo`, ali samo jedno `g` u `daglielo`."
+          },
+          {
+            "aspectHr": "Izbor položaja uz modalne glagole",
+            "croatianLogicHr": "U hrvatskom se enklitike guraju prema početku rečenice ('mogu ti ga poslati').",
+            "italianLogicHr": "U talijanskom su `Te lo posso mandare` i `Posso mandartelo` potpuno ravnopravni i oba se svakodnevno koriste.",
+            "takeawayHr": "Možeš slobodno birati lakši oblik, a u govoru najčešće čuješ zamjenicu na kraju infinitiva kad želiš naglasiti radnju."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ostavljanje krajnjeg `-e` na infinitivu kad se lijepi zamjenica: govori se `dartelo`, a ne `darete lo`.",
+          "Pisanje razmaka unutar zalijepljene zamjenice na imperativu: mora biti `mandamelo`, a nikako `manda me lo`.",
+          "Zaboravljeno udvostručavanje u `dimmelo` i `dammelo` (česta pogreška je `dimelo` s jednim `m`)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Posso dare te lo domani.",
+            "right": "Posso dartelo domani.",
+            "explanationHr": "Infinitiv gubi krajnje `-e` i spaja se sa zamjenicama u jednu riječ `dartelo`."
+          },
+          {
+            "wrong": "Dimelo appena sai qualcosa!",
+            "right": "Dimmelo appena sai qualcosa!",
+            "explanationHr": "Imperativ `di'` udvostručuje slovo `m`, pa je ispravno `dimmelo`."
+          },
+          {
+            "wrong": "Manda me lo prima della pausa!",
+            "right": "Mandamelo prima della pausa!",
+            "explanationHr": "Na potvrdnom imperativu za `tu` zamjenice se uvijek pišu spojeno s glagolom."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Se vuoi, posso spiegartelo con calma dopo la riunione.",
+            "translationHr": "Ako želiš, mogu ti to mirno objasniti nakon sastanka.",
+            "highlight": "spiegartelo"
+          },
+          {
+            "italian": "Non appena hai il codice, mandamelo su WhatsApp!",
+            "translationHr": "Čim dobiješ kod, pošalji mi ga na WhatsApp!",
+            "highlight": "mandamelo"
+          },
+          {
+            "italian": "Hai bisogno dei guanti? Ecco, prenditeli pure.",
+            "translationHr": "Trebaju li ti rukavice? Evo, slobodno ih uzmi.",
+            "highlight": "prenditeli"
+          },
+          {
+            "italian": "Se ti chiede la password, non dargliela per telefono.",
+            "translationHr": "Ako te pita za lozinku, nemoj mu je dati telefonom.",
+            "highlight": "non dargliela"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "scontrino",
+          "italian": "lo scontrino",
+          "meaningHr": "račun iz trgovine, blagajnički račun",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za račun iz trgovine ili kafića kaže se `scontrino`, a za poslovni račun ili fakturu `fattura`.",
+          "exampleItalian": "Hai conservato lo scontrino? Devo portarglielo in amministrazione.",
+          "exampleHr": "Jesi li sačuvao račun? Moram im ga odnijeti u upravu."
+        },
+        {
+          "lemma": "fattura",
+          "italian": "la fattura",
+          "meaningHr": "faktura, R1 račun",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U poslovnom okruženju traži se izrazom `fare la fattura` ili `emettere fattura`.",
+          "exampleItalian": "La fattura è pronta, posso inviargliela subito?",
+          "exampleHr": "Faktura je spremna, mogu li Vam je odmah poslati?"
+        },
+        {
+          "lemma": "preventivo",
+          "italian": "il preventivo",
+          "meaningHr": "ponuda, predračun",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Prije narudžbe usluge traži se `chiedere un preventivo`.",
+          "exampleItalian": "Il cliente aspetta il preventivo: dobbiamo mandarglielo oggi.",
+          "exampleHr": "Klijent čeka ponudu: moramo mu je poslati danas."
+        },
+        {
+          "lemma": "rimborso",
+          "italian": "il rimborso",
+          "meaningHr": "povrat novca, naknada troškova",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu `rimborso spese` za službena putovanja.",
+          "exampleItalian": "Se compili la richiesta, ti facciamo il rimborso entro venerdì.",
+          "exampleHr": "Ako ispuniš zahtjev, vratit ćemo ti novac do petka."
+        },
+        {
+          "lemma": "ricevuta",
+          "italian": "la ricevuta",
+          "meaningHr": "potvrda o uplati, priznanica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Dobiva se pri plaćanju u banci, pošti ili kod najma.",
+          "exampleItalian": "Mi serve la ricevuta del bonifico: mandamela appena puoi.",
+          "exampleHr": "Treba mi potvrda o uplati: pošalji mi je čim budeš mogao."
+        },
+        {
+          "lemma": "firma",
+          "italian": "la firma",
+          "meaningHr": "potpis",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nije 'tvrtka' (lažni prijatelj!) — tvrtka je `l'azienda` ili `la ditta`.",
+          "exampleItalian": "Manca solo la firma sul foglio: vado a chiedergliela adesso.",
+          "exampleHr": "Nedostaje samo potpis na papiru: idem ga sada zatražiti od nje."
+        },
+        {
+          "lemma": "timbro",
+          "italian": "il timbro",
+          "meaningHr": "pečat, žig",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Italiji se u mnogim ustanovama još uvijek traži `timbro e firma`.",
+          "exampleItalian": "Senza il timbro il documento non vale: fattelo mettere allo sportello.",
+          "exampleHr": "Bez pečata dokument ne vrijedi: daj da ti ga stave na šalteru."
+        },
+        {
+          "lemma": "sportello",
+          "italian": "lo sportello",
+          "meaningHr": "šalter",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Koristi se za šaltere u banci, pošti i gradskim uredima.",
+          "exampleItalian": "Allo sportello tre ti danno il modulo e te lo spiegano.",
+          "exampleHr": "Na trećem šalteru dat će ti obrazac i objasniti ti ga."
+        },
+        {
+          "lemma": "corriere",
+          "italian": "il corriere",
+          "meaningHr": "dostavljač, kurir",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Osoba ili služba koja donosi pakete u ured ili stan.",
+          "exampleItalian": "È passato il corriere con il pacco e ce l'ha lasciato in portineria.",
+          "exampleHr": "Prošao je dostavljač s paketom i ostavio nam ga na porti."
+        },
+        {
+          "lemma": "portineria",
+          "italian": "la portineria",
+          "meaningHr": "porta, vratarnica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U milanskim zgradama i uredima vrlo je česta stalna porta.",
+          "exampleItalian": "Ho lasciato le chiavi in portineria: puoi ritirartele quando torni.",
+          "exampleHr": "Ostavio sam ključeve na porti: možeš si ih podići kad se vratiš."
+        },
+        {
+          "lemma": "scansione",
+          "italian": "la scansione",
+          "meaningHr": "skenirani dokument, sken",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Glagol je `scansionare` ili razgovorno `scannerizzare`.",
+          "exampleItalian": "Ho fatto la scansione della carta d'identità e te la invio subito.",
+          "exampleHr": "Skenirao sam osobnu iskaznicu i odmah ti je šaljem."
+        },
+        {
+          "lemma": "password",
+          "italian": "la password",
+          "meaningHr": "lozinka",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U talijanskom je ova posuđenica uvijek ženskog roda i nepromjenjiva u množini.",
+          "exampleItalian": "Non ricordo la password della rete: me la scrivi su un foglio?",
+          "exampleHr": "Ne sjećam se lozinke za mrežu: možeš li mi je napisati na papir?"
+        },
+        {
+          "lemma": "rimborsare",
+          "italian": "rimborsare",
+          "meaningHr": "vratiti novac, nadoknaditi trošak",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Često u rečenici `te lo rimborsano a fine mese`.",
+          "exampleItalian": "Se tieni i biglietti del taxi, l'azienda te li rimborsa.",
+          "exampleHr": "Ako sačuvaš račune za taksi, tvrtka će ti ih nadoknaditi."
+        },
+        {
+          "lemma": "confermare",
+          "italian": "confermare",
+          "meaningHr": "potvrditi",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za termine, narudžbe i dogovore.",
+          "exampleItalian": "Appena sai l'orario esatto, confermamelo per messaggio.",
+          "exampleHr": "Čim saznaš točno vrijeme, potvrdi mi ga porukom."
+        },
+        {
+          "lemma": "ritirare",
+          "italian": "ritirare",
+          "meaningHr": "podići, preuzeti (paket, dokument)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Ne brkaj s `ritirarsi` ('povući se').",
+          "exampleItalian": "Il passaporto è pronto, puoi andartelo a ritirare domani.",
+          "exampleHr": "Putovnica je spremna, možeš je otići podići sutra."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Marko je u uredu u Porta Nuovi s kolegom Matteom. Matteo je bio na službenom putu u Bologni i sada mora predati račune za povrat troškova.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Senti Marko, devo chiedere il rimborso per la trasferta di Bologna, ma non trovo il modulo.",
+            "translationHr": "Čuj Marko, moram zatražiti povrat troškova za službeni put u Bolognu, ali ne nalazim obrazac.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ce l'ho io nella cartella condivisa. Te lo posso mandare subito o vieni qui?",
+            "translationHr": "Imam ga ja u dijeljenoj mapi. Mogu ti ga odmah poslati ili ćeš doći ovamo?",
+            "noteHr": "Ovdje `te lo` stoji ispred modalnog glagola `posso`."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Mandamelo per e-mail, così lo compilo subito. Ma devo allegare anche gli scontrini originali?",
+            "translationHr": "Pošalji mi ga e-poštom, pa ću ga odmah ispuniti. Ali moram li priložiti i originalne račune?",
+            "noteHr": "Imperativ `manda` + `me` + `lo` → `mandamelo`."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, prima però fai la scansione di tutto e tienila sul computer.",
+            "translationHr": "Da, ali najprije sve skeniraj i zadrži kopiju na računalu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Va bene. E la ricevuta del treno? Devo darla a te o alla signora Bianchi?",
+            "translationHr": "U redu. A potvrda od vlaka? Moram li je dati tebi ili gospođi Bianchi?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Portala pure a me, poi gliela consegno io con la firma del responsabile.",
+            "translationHr": "Slobodno je donesi meni, a onda ću joj je ja predati s potpisom voditelja.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Perfetto! Anzi, se hai bisogno della chiavetta con il preventivo per il cliente, posso portartela adesso.",
+            "translationHr": "Savršeno! Dapače, ako ti treba USB štapić s ponudom za klijenta, mogu ti ga sada donijeti.",
+            "noteHr": "Ovdje je par zamjenica zalijepljen na infinitiv: `portartela`."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, portamela! E dimmelo anche se ti serve una copia delle fatture di febbraio.",
+            "translationHr": "Da, donesi mi ga! I reci mi ako ti treba primjerak faktura za veljaču.",
+            "noteHr": "`Dimmelo` ima udvostručeno `m` jer je `di'` jednosložni imperativ."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "No, quelle le ho già scaricate. Senti, il pacco del corriere è arrivato?",
+            "translationHr": "Ne, njih sam već preuzeo. Čuj, je li stigao paket od dostavljača?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, è in portineria: puoi andartelo a ritirare prima di uscire.",
+            "translationHr": "Da, na porti je: možeš ga otići podići prije nego što izađeš.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Non capisci la regola? Posso ___ in cinque minuti.",
+          "answer": "spiegartela",
+          "distractors": [
+            "spiegare te la",
+            "spiegartelo",
+            "spiegatela"
+          ],
+          "translationHr": "Ne razumiješ pravilo? Mogu ti ga objasniti za pet minuta.",
+          "grammarTag": "pronoun_placement",
+          "explanationHr": "Infinitiv `spiegare` gubi `-e` i spaja se s `te la` (`la regola`) u `spiegartela`.",
+          "whyExplanationHr": "Ne zaboravi izbaciti krajnje `-e` iz infinitiva prije spajanja zamjenica."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Appena trovi lo scontrino, ___ sulla scrivania.",
+          "answer": "lasciamelo",
+          "distractors": [
+            "lascia me lo",
+            "lasciamela",
+            "lasciammelo"
+          ],
+          "translationHr": "Čim nađeš račun, ostavi mi ga na radnom stolu.",
+          "grammarTag": "imperative_pronouns",
+          "explanationHr": "Imperativ `lascia` spaja se s `me lo` (`lo scontrino`) bez udvostručavanja `m`.",
+          "whyExplanationHr": "`Lascia` nije jednosložni imperativ poput `da'` ili `di'`, pa ostaje samo jedno `m`."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Se sai il codice della porta, ___ subito per favore.",
+          "answer": "dimmelo",
+          "distractors": [
+            "dimelo",
+            "di' me lo",
+            "dammelo"
+          ],
+          "translationHr": "Ako znaš šifru za vrata, odmah mi je reci, molim te.",
+          "grammarTag": "imperative_pronouns",
+          "explanationHr": "Imperativ `di'` ('reci') udvostručuje `m` i s `lo` (`il codice`) tvori `dimmelo`.",
+          "whyExplanationHr": "Jednosložni imperativi `da'`, `di'`, `fa'`, `va'` uvijek udvostručuju sljedeći suglasnik (`dammelo`, `dimmelo`)."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La direttrice vuole vedere la fattura: dobbiamo ___ entro stasera.",
+          "answer": "inviargliela",
+          "distractors": [
+            "inviare gliela",
+            "inviarglielo",
+            "inviarlela"
+          ],
+          "translationHr": "Direktorica želi vidjeti fakturu: moramo joj je poslati do večeras.",
+          "grammarTag": "pronoun_placement",
+          "explanationHr": "Infinitiv `inviare` gubi `-e` i spaja se s `gliela` (`le` + `la fattura`).",
+          "whyExplanationHr": "Kombinacija na infinitivu uvijek se piše kao jedna riječ bez razmaka."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Quei moduli sono riservati: non ___ a nessuno!",
+          "answer": "darli",
+          "distractors": [
+            "dali",
+            "dammi",
+            "dargli"
+          ],
+          "translationHr": "Ti su obrasci povjerljivi: nemoj ih nikome dati!",
+          "grammarTag": "imperative_pronouns",
+          "explanationHr": "Niječni imperativ za `tu` tvori se od `non` + infinitiv (`dare`), a uz zamjenicu gubi `-e`: `non darli`.",
+          "whyExplanationHr": "U niječnom imperativu za `tu` ne koristiš oblik za 2. lice, nego krnji infinitiv."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "mandare",
+          "tense": "imperativo (tu)",
+          "person": "tu",
+          "contextSentenceWithBlank": "Hai già preparato il preventivo? ___ appena puoi.",
+          "conjugatedAnswer": "Mandamelo",
+          "distractors": [
+            "Mandammelo",
+            "Mandi me lo",
+            "Mandatelo"
+          ],
+          "translationHr": "Jesi li već pripremio ponudu? Pošalji mi je čim budeš mogao.",
+          "explanationHr": "Imperativ `manda` spaja se s `me lo` (`il preventivo`) u `mandamelo`.",
+          "whyExplanationHr": "Kod glagola na `-are` imperativ za `tu` završava na `-a`, pa se na njega izravno lijepi `melo`."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "dare",
+          "tense": "imperativo (tu)",
+          "person": "tu",
+          "contextSentenceWithBlank": "Se hai finito con il badge, ___ che lo rimetto a posto.",
+          "conjugatedAnswer": "dammelo",
+          "distractors": [
+            "damelo",
+            "daglielo",
+            "dammela"
+          ],
+          "translationHr": "Ako si gotov s ulaznom karticom, daj mi je da je vratim na mjesto.",
+          "explanationHr": "Jednosložni imperativ `da'` udvostručuje `m`, a `badge` je muškog roda (`lo`).",
+          "whyExplanationHr": "Pazi na duplo `m` u `dammelo`, jer je `da'` skraćeni oblik."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "portare",
+          "tense": "infinitivo (uz modalni)",
+          "person": "io",
+          "contextSentenceWithBlank": "La scansione è sulla mia scrivania, posso ___ domani mattina.",
+          "conjugatedAnswer": "portartela",
+          "distractors": [
+            "portare te la",
+            "portartelo",
+            "portatela"
+          ],
+          "translationHr": "Skenirani dokument je na mom stolu, mogu ti ga donijeti sutra ujutro.",
+          "explanationHr": "Infinitiv `portare` gubi `-e` i spaja se s `te la` (`la scansione`).",
+          "whyExplanationHr": "Isto bi značilo i `te la posso portare`, ali ovdje rupa stoji iza modalnog glagola."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "consegnare",
+          "tense": "imperativo (voi)",
+          "person": "voi",
+          "contextSentenceWithBlank": "Ragazzi, quando arriva il corriere, ___ subito il pacco!",
+          "conjugatedAnswer": "consegnateglielo",
+          "distractors": [
+            "consegnagli",
+            "consegnate glielo",
+            "consegnategliela"
+          ],
+          "translationHr": "Ekipa, kad stigne dostavljač, odmah mu predajte paket!",
+          "explanationHr": "Imperativ za `voi` (`consegnate`) spaja se bez promjene s `glielo` (`gli` + `il pacco`).",
+          "whyExplanationHr": "Kod `voi` oblici su najlakši jer samo dodaš sastavljenu zamjenicu na kraj."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Mogu ti ga poslati odmah.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Posso mandartelo subito.",
+          "acceptableVariants": [
+            "Te lo posso mandare subito."
+          ],
+          "keyGrammarPointHr": "Uz modalni glagol zamjenice mogu na kraj infinitiva (`mandartelo`) ili ispred (`te lo posso`)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Reci mi to prije sastanka!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Dimmelo prima della riunione!",
+          "acceptableVariants": [
+            "Dimmelo prima dell'incontro!"
+          ],
+          "keyGrammarPointHr": "`Di'` + `me lo` spaja se s duplim `m` u `dimmelo`."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Pošalji mi je čim budeš mogao.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mandamela appena puoi.",
+          "acceptableVariants": [
+            "Inviamela appena puoi."
+          ],
+          "keyGrammarPointHr": "Imperativ `manda` + `me la` → `mandamela`."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Moram joj ga predati danas.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Devo consegnarglielo oggi.",
+          "acceptableVariants": [
+            "Glielo devo consegnare oggi."
+          ],
+          "keyGrammarPointHr": "Infinitiv gubi `-e`, a `glie-` i `lo` pišu se spojeno."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Zamoli kolegu da ti pošalje ponudu (`il preventivo`) na e-mail.",
+          "targetItalian": "Mandamelo per e-mail, per favore.",
+          "acceptableVariants": [
+            "Me lo mandi per e-mail, per favore?"
+          ],
+          "whyExplanationHr": "Imperativ `mandamelo` zvuči prijateljski među kolegama, a `me lo mandi?` je malo blaži.",
+          "sampleAnswerHr": "Pošalji mi to e-poštom, molim te."
+        },
+        {
+          "cueHr": "Ponudi kolegici da joj možeš donijeti potvrdu (`la ricevuta`) sutra.",
+          "targetItalian": "Posso portartela domani.",
+          "acceptableVariants": [
+            "Te la posso portare domani."
+          ],
+          "whyExplanationHr": "Oba položaja su potpuno ispravna i jednako česta u govoru.",
+          "sampleAnswerHr": "Mogu ti je donijeti sutra."
+        },
+        {
+          "cueHr": "Reci prijatelju da ti odmah da lozinku (`la password`).",
+          "targetItalian": "Dammela subito!",
+          "acceptableVariants": [
+            "Me la dai subito?"
+          ],
+          "whyExplanationHr": "Zapamti da `da'` traži duplo `m` i da je `password` ženskog roda (`-la`).",
+          "sampleAnswerHr": "Daj mi je odmah!"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.04.L3",
+        "moduleId": "B1.04",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Sastavljene zamjenice u prošlim vremenima i s formalnim Lei",
+        "objectiveHr": "Uvježbat ćeš obavezno slaganje participa sa sastavljenim zamjenicama u `passato prossimo` te uljudno poslovno obraćanje s `glielo/gliela` i formalnim imperativom.",
+        "estimatedMinutes": 19,
+        "grammarTags": [
+          "combined_pronouns",
+          "participle_agreement",
+          "formal_imperative"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "U prošlom vremenu particip gleda ŠTO (`lo/la/li/le`), a ne KOME",
+        "conciseRuleHr": "Kad sastavljena zamjenica stoji ispred glagola u `passato prossimo` ili `trapassato`, particip prošli obavezno se slaže u rodu i broju s izravnom zamjenicom (`lo`, `la`, `li`, `le`), nikada s neizravnom (`me`, `te`, `glie`, `ce`, `ve`). Jednako vrijedi za `ne`: ako zamjenjuje množinu (`quante copie?`), particip dobiva množinu (`ce ne ha mandate tre`). Kod formalnog obraćanja (`Lei`), zamjenice stoje ispred glagola čak i u imperativu: `Me lo mandi`, `Glielo spedisca`.",
+        "quickHookHr": "Pazi na dvije zamke: prvo, u `me l'ha data` particip završava na `-a` zbog stvari (npr. fakture), čak i ako je rekao muškarac. Drugo, u formalnom `Lei` imperativu zamjenica se ne lijepi na kraj, nego ostaje naprijed — `Me lo firmi qui`, nikako `Firmamelo`!",
+        "patternFormula": "me/te/glie/ce/ve + l'ha / li ha / le ha + particip (o/a/i/e) | Lei: Me lo firmi!",
+        "patternTable": [
+          {
+            "cue": "stvar m. r. jd.",
+            "form": "me l'ha mandato",
+            "example": "Il contratto? Me l'ha mandato ieri."
+          },
+          {
+            "cue": "stvar ž. r. jd.",
+            "form": "me l'ha mandata",
+            "example": "La fattura? Me l'ha mandata ieri."
+          },
+          {
+            "cue": "stvari m. r. mn.",
+            "form": "ce li ha mandati",
+            "example": "I dati? Ce li ha mandati stamattina."
+          },
+          {
+            "cue": "stvari ž. r. mn.",
+            "form": "gliele ho mandate",
+            "example": "Le ricevute? Gliele ho mandate via PEC."
+          },
+          {
+            "cue": "formalni imperativ (Lei)",
+            "form": "Me lo / Glielo + konjunktiv",
+            "example": "Me lo invii entro venerdì, per cortesia."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Slaganje participa u prošlom vremenu",
+            "croatianLogicHr": "U hrvatskom se glagol slaže s onim tko vrši radnju: 'on mi ju je poslao' (poslao = muški rod).",
+            "italianLogicHr": "U talijanskom se particip slaže s izravnom zamjenicom ispred glagola: `me l'ha mandata` (mandata = ženski rod jer se odnosi na fakturu).",
+            "takeawayHr": "Uvijek pitaj 'što je poslano?', a ne 'tko je poslao?'."
+          },
+          {
+            "aspectHr": "Položaj zamjenice u formalnom `Lei` imperativu",
+            "croatianLogicHr": "Hrvatski za 'vi' koristi isti redoslijed kao za 'ti': 'pošaljite mi ga'.",
+            "italianLogicHr": "Talijanski kod neformalnog `tu` lijepi zamjenicu na kraj (`mandamelo`), ali kod formalnog `Lei` vraća je ispred glagola (`me lo mandi`).",
+            "takeawayHr": "S `Lei` uvijek stavi zamjenicu ispred glagola — tako zvučiš uljudno i poslovno."
+          },
+          {
+            "aspectHr": "Skraćivanje `lo` i `la` u `l'`",
+            "croatianLogicHr": "U hrvatskom nema elizije samoglasnika ispred pomoćnog glagola.",
+            "italianLogicHr": "Ispred `ho`, `hai`, `ha`, `hanno` zamjenice `lo` i `la` skraćuju se u `l'`: `me l'ha detto`, `te l'ho data`. Množine `li` i `le` nikada se ne skraćuju (`ce li ha`, `te le ho`).",
+            "takeawayHr": "Skraćuje se samo jednina (`me l'ha`), množina se uvijek piše cijela (`me li ha`, `me le ha`)."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ostavljanje participa u muškom rodu jednine (`me l'ha mandato`) kad se zamjenica odnosi na imenicu ženskog roda ili množinu.",
+          "Lijepljenje zamjenice na formalni imperativ (`mandimelo` ili `inviimelo` ne postoje) umjesto `me lo mandi` / `me lo invii`.",
+          "Skraćivanje množinskih zamjenica `li` i `le` u `l'` (pogrešno je `me l'ha mandati` umjesto `me li ha mandati`)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "La pratica? Gliel'ho già consegnato.",
+            "right": "La pratica? Gliel'ho già consegnata.",
+            "explanationHr": "Imenica `pratica` je ženskog roda, pa particip mora biti `consegnata`."
+          },
+          {
+            "wrong": "Signor Ferri, mandimelo appena può.",
+            "right": "Signor Ferri, me lo mandi appena può.",
+            "explanationHr": "Kod formalnog imperativa (`Lei`) zamjenice uvijek idu ispred glagola."
+          },
+          {
+            "wrong": "I biglietti? Te l'ho già comprati.",
+            "right": "I biglietti? Te li ho già comprati.",
+            "explanationHr": "Množina `li` nikada se ne skraćuje u `l'`, pa se piše `te li ho`."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "La delega? Gliel'ho già fatta firmare dal direttore.",
+            "translationHr": "Punomoć? Već sam je dao direktoru na potpis.",
+            "highlight": "Gliel'ho già fatta"
+          },
+          {
+            "italian": "I codici d'accesso? Ce li hanno cambiati stamattina.",
+            "translationHr": "Pristupne šifre? Jutros su nam ih promijenili.",
+            "highlight": "Ce li hanno cambiati"
+          },
+          {
+            "italian": "Dottore, me lo controlli con calma e poi me lo rispedisca.",
+            "translationHr": "Gospodine, provjerite mi to polako, a zatim mi ga vratite.",
+            "highlight": "me lo controlli"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "pratica",
+          "italian": "la pratica",
+          "meaningHr": "predmet, spis, postupak (u administraciji)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U uredima i upravi znači konkretan slučaj ili dokumentaciju u obradi.",
+          "exampleItalian": "La pratica è completa: gliel'ho già inviata ieri.",
+          "exampleHr": "Predmet je potpun: već sam Vam ga poslao jučer."
+        },
+        {
+          "lemma": "delega",
+          "italian": "la delega",
+          "meaningHr": "punomoć, ovlaštenje",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Dokument kojim nekoga ovlašćuješ da u tvoje ime nešto preuzme ili potpiše.",
+          "exampleItalian": "Senza delega non posso ritirarlo: me la prepara per domani?",
+          "exampleHr": "Bez punomoći ga ne mogu podići: hoćete li mi je pripremiti za sutra?"
+        },
+        {
+          "lemma": "raccomandata",
+          "italian": "la raccomandata",
+          "meaningHr": "preporučeno pismo",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U Italiji se preporučena pošiljka i dalje često koristi za službene raskide ugovora.",
+          "exampleItalian": "È arrivata una raccomandata, gliel'ho lasciata sulla scrivania.",
+          "exampleHr": "Stiglo je preporučeno pismo, ostavio sam Vam ga na radnom stolu."
+        },
+        {
+          "lemma": "PEC",
+          "italian": "la PEC",
+          "meaningHr": "službena ovjerena e-pošta (u Italiji)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Kratica za `posta elettronica certificata`; u Italiji ima pravnu snagu preporučenog pisma.",
+          "exampleItalian": "Se ha la PEC, gliela spediamo direttamente lì.",
+          "exampleHr": "Ako imate ovjerenu e-poštu, poslat ćemo Vam je izravno tamo."
+        },
+        {
+          "lemma": "scadenza",
+          "italian": "la scadenza",
+          "meaningHr": "rok, datum dospijeća",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Vrijedi i za rokove plaćanja/predaje i za rok trajanja hrane (`data di scadenza`).",
+          "exampleItalian": "La scadenza è venerdì: ce la ricorda l'ufficio?",
+          "exampleHr": "Rok je u petak: hoće li nas ured podsjetiti na njega?"
+        },
+        {
+          "lemma": "rinnovare",
+          "italian": "rinnovare",
+          "meaningHr": "obnoviti, produžiti (ugovor, dokument)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za najam, pretplate, putovnice i licence.",
+          "exampleItalian": "Il contratto scade a maggio, ma ce lo rinnovano per un altro anno.",
+          "exampleHr": "Ugovor istječe u svibnju, ali produžuju nam ga za još jednu godinu."
+        },
+        {
+          "lemma": "firmare",
+          "italian": "firmare",
+          "meaningHr": "potpisati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pravilni glagol na `-are`; nikako `firmati` kao 'raditi u tvrtki'.",
+          "exampleItalian": "I fogli? Glieli ho già fatti firmare tutti.",
+          "exampleHr": "Papire? Već sam mu dao da ih sve potpiše."
+        },
+        {
+          "lemma": "rispedire",
+          "italian": "rispedire",
+          "meaningHr": "poslati natrag, ponovno poslati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Glagol na `-ire` s umetkom `-isc-` u prezentu (`rispedisco`).",
+          "exampleItalian": "Appena lo firma, me lo rispedisca per favore.",
+          "exampleHr": "Čim ga potpišete, molim Vas da mi ga pošaljete natrag."
+        },
+        {
+          "lemma": "contabilità",
+          "italian": "la contabilità",
+          "meaningHr": "računovodstvo",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nepromjenjiva imenica s naglaskom na zadnjem slogu.",
+          "exampleItalian": "Le note spese le abbiamo già mandate alla contabilità.",
+          "exampleHr": "Putne račune već smo poslali računovodstvu."
+        },
+        {
+          "lemma": "nota spese",
+          "italian": "la nota spese",
+          "meaningHr": "obračun putnih troškova",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Množina je `le note spese` (druga riječ ostaje ista).",
+          "exampleItalian": "La nota spese di marzo? Ce l'hanno approvata stamattina.",
+          "exampleHr": "Obračun troškova za ožujak? Odobrili su nam ga jutros."
+        },
+        {
+          "lemma": "approvare",
+          "italian": "approvare",
+          "meaningHr": "odobriti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Čest glagol za budžete, projekte i godišnje odmore.",
+          "exampleItalian": "Le ferie? Me le ha approvate il responsabile ieri.",
+          "exampleHr": "Godišnji odmor? Voditelj mi ga je odobrio jučer."
+        },
+        {
+          "lemma": "richiesta",
+          "italian": "la richiesta",
+          "meaningHr": "zahtjev, zamolba",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Dolazi od glagola `richiedere`; u uredu se često kaže `fare una richiesta`.",
+          "exampleItalian": "La richiesta di rimborso? Gliel'ho inoltrata stamattina.",
+          "exampleHr": "Zahtjev za povrat troškova? Proslijedio sam Vam ga jutros."
+        },
+        {
+          "lemma": "per cortesia",
+          "italian": "per cortesia",
+          "meaningHr": "ljubazno Vas molim, molim Vas",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Nešto uglađenija i poslovnija varijanta od `per favore`.",
+          "exampleItalian": "Me lo conferma per iscritto, per cortesia?",
+          "exampleHr": "Možete li mi to ljubazno potvrditi napismeno?"
+        },
+        {
+          "lemma": "entro",
+          "italian": "entro",
+          "meaningHr": "do (najkasnije do nekog roka)",
+          "partOfSpeechHr": "prijedlog",
+          "usageNoteHr": "Odnosi se na rokove (`entro venerdì`, `entro le cinque`), nikako na prostor (`dentro`).",
+          "exampleItalian": "Ce li consegni entro lunedì mattina, per favore.",
+          "exampleHr": "Molim Vas da nam ih dostavite najkasnije do ponedjeljka ujutro."
+        },
+        {
+          "lemma": "avvisare",
+          "italian": "avvisare",
+          "meaningHr": "obavijestiti, javiti unaprijed",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Uvijek ide s izravnim objektom osobe: `mi avvisa`, nikako `mi dice` bez objekta.",
+          "exampleItalian": "Appena è pronto, me lo avvisa con un messaggio?",
+          "exampleHr": "Čim bude spremno, hoćete li mi javiti porukom?"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Sastanak u uredu za administraciju. Marko razgovara s gospođom Ferrari, voditeljicom računovodstva, koristeći formalno `Lei` i provjeravajući status dokumenata.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Signora Ferrari",
+            "italian": "Buongiorno Marko, entri pure. Ha portato i moduli per il rinnovo dell'affitto dell'ufficio?",
+            "translationHr": "Dobar dan, Marko, slobodno uđite. Jeste li donijeli obrasce za produženje najma ureda?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, signora Ferrari, ce li ho qui. Anzi, glieli ho già fatti firmare dal direttore stamattina.",
+            "translationHr": "Da, gospođo Ferrari, imam ih ovdje. Dapače, jutros sam ih već dao direktoru na potpis.",
+            "noteHr": "`Glieli ho già fatti`: particip `fatti` slaže se s `li` (`i moduli`)."
+          },
+          {
+            "speaker": "Signora Ferrari",
+            "italian": "Ottimo lavoro! E la delega per la banca? Me l'ha preparata?",
+            "translationHr": "Odličan posao! A punomoć za banku? Jeste li mi je pripremili?",
+            "noteHr": "`Me l'ha preparata` — `-a` na kraju zbog ženskog roda imenice `delega`."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Certo, gliel'ho mandata anche sulla PEC per sicurezza. Se vuole, me la controlli pure adesso.",
+            "translationHr": "Naravno, poslao sam Vam je i na ovjerenu e-poštu za svaki slučaj. Ako želite, provjerite mi je slobodno sada.",
+            "noteHr": "Formalni imperativ `me la controlli` drži zamjenice ispred glagola."
+          },
+          {
+            "speaker": "Signora Ferrari",
+            "italian": "Tutto perfetto, manca solo il timbro dell'azienda. Me lo lasci sulla scrivania, lo metto io dopo.",
+            "translationHr": "Sve je savršeno, nedostaje samo pečat tvrtke. Ostavite mi ga na stolu, stavit ću ga ja poslije.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Va bene. Mi scusi, le note spese di febbraio? Ce le hanno già approvate?",
+            "translationHr": "U redu. Oprostite, a putni računi za veljaču? Jesu li nam ih već odobrili?",
+            "noteHr": "`Ce le hanno approvate` — `le` zamjenjuje `le note spese` (ž. r. mn.)."
+          },
+          {
+            "speaker": "Signora Ferrari",
+            "italian": "Sì, la direzione ce le ha approvate ieri sera. Il rimborso arriverà entro venerdì.",
+            "translationHr": "Da, uprava nam ih je odobrila sinoć. Povrat novca stići će do petka.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Perfetto, grazie mille. E per la raccomandata del fornitore, gliela porto oggi pomeriggio?",
+            "translationHr": "Savršeno, puno hvala. A preporučeno pismo dobavljača, da Vam ga donesem danas poslijepodne?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signora Ferrari",
+            "italian": "Sì, per cortesia, me la consegni entro le quattro prima che chiuda l'archivio.",
+            "translationHr": "Da, ljubazno Vas molim, predajte mi ga najkasnije do četiri sata prije nego što se zatvori arhiv.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "La pratica è pronta: gliel'ho già ___ stamattina.",
+          "answer": "inviata",
+          "distractors": [
+            "inviato",
+            "inviati",
+            "inviate"
+          ],
+          "translationHr": "Predmet je spreman: već sam Vam ga poslao jutros.",
+          "grammarTag": "participle_agreement",
+          "explanationHr": "Zamjenica `la` (`l'`) odnosi se na `la pratica`, pa particip mora biti ženskog roda jednine.",
+          "whyExplanationHr": "Ne gledaj tko šalje, nego što se šalje — a šalje se `la pratica`."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "I moduli? ___ ho già consegnati in contabilità.",
+          "answer": "Glieli",
+          "distractors": [
+            "Gliel'",
+            "Gliela",
+            "Gliele"
+          ],
+          "translationHr": "Obrasci? Već sam joj ih predao u računovodstvu.",
+          "grammarTag": "glielo_forms",
+          "explanationHr": "Množinska zamjenica `li` (`i moduli`) ne skraćuje se ispred `ho`, pa ostaje `glieli`.",
+          "whyExplanationHr": "Skraćuje se samo jednina (`gliel'ho`), dok množina `glieli` i `gliele` uvijek čuva puni oblik."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Signora Conti, ___ controlli per cortesia e poi mi dica.",
+          "answer": "me lo",
+          "distractors": [
+            "controllamelo",
+            "mi lo",
+            "controllimelo"
+          ],
+          "translationHr": "Gospođo Conti, ljubazno Vas molim da mi to provjerite i onda mi javite.",
+          "grammarTag": "formal_imperative",
+          "explanationHr": "U formalnom imperativu (`Lei`) sastavljena zamjenica obavezno stoji ispred glagola.",
+          "whyExplanationHr": "Lijepljenje zamjenice na kraj u `Lei` obliku je gramatička pogreška."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Le note spese? Il direttore ce le ha ___ ieri.",
+          "answer": "approvate",
+          "distractors": [
+            "approvato",
+            "approvati",
+            "approvata"
+          ],
+          "translationHr": "Putni računi? Direktor nam ih je odobrio jučer.",
+          "grammarTag": "participle_agreement",
+          "explanationHr": "`Le note spese` je ženski rod množine, pa particip dobiva završetak `-e`.",
+          "whyExplanationHr": "Imenica `nota` mijenja se u množinu `note`, dok `spese` ostaje isto, a particip prati žensku množinu."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Quante deleghe servono? Il notaio ___ ha preparate due.",
+          "answer": "ce ne",
+          "distractors": [
+            "ci ne",
+            "ce le",
+            "ce li"
+          ],
+          "translationHr": "Koliko punomoći treba? Bilježnik nam ih je pripremio dvije.",
+          "grammarTag": "combined_pronouns",
+          "explanationHr": "Uz broj `due` koristi se `ne`, a `ci + ne` prelazi u `ce ne`, dok se particip slaže s `due deleghe`.",
+          "whyExplanationHr": "Čak i s `ne`, particip u prošlom vremenu prati rod i broj imenice na koju se `ne` odnosi."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "preparare",
+          "tense": "passato prossimo",
+          "person": "tu",
+          "contextSentenceWithBlank": "La delega? Me l'___ già per l'appuntamento di oggi?",
+          "conjugatedAnswer": "hai preparata",
+          "distractors": [
+            "hai preparato",
+            "sei preparata",
+            "hai preparati"
+          ],
+          "translationHr": "Punomoć? Jesi li mi je već pripremio za današnji sastanak?",
+          "explanationHr": "Prijelazni glagol ide s `avere`, a particip se slaže s `l'` (`la delega`).",
+          "whyExplanationHr": "Ne miješaj podmet s objektom: ženski završetak `-a` dolazi od punomoći, a ne od osobe."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "firmare",
+          "tense": "imperativo formale (Lei)",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Dottore, ecco il contratto: me lo ___ qui in basso, per favore.",
+          "conjugatedAnswer": "firmi",
+          "distractors": [
+            "firma",
+            "firmamelo",
+            "firmate"
+          ],
+          "translationHr": "Gospodine, evo ugovora: potpišite mi ga ovdje dolje, molim Vas.",
+          "explanationHr": "Formalni imperativ glagola na `-are` završava na `-i` (`firmi`), a zamjenica stoji ispred.",
+          "whyExplanationHr": "Za `tu` bi rekao `firmamelo`, ali za `Lei` zamjenice ostaju naprijed."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "rispedire",
+          "tense": "imperativo formale (Lei)",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Signora, quando ha finito, glielo ___ in archivio.",
+          "conjugatedAnswer": "rispedisca",
+          "distractors": [
+            "rispedisce",
+            "rispedisci",
+            "rispediscimelo"
+          ],
+          "translationHr": "Gospođo, kad završite, pošaljite im ga natrag u arhiv.",
+          "explanationHr": "Glagoli na `-ire` s `-isc-` u formalnom imperativu imaju završetak `-isca`.",
+          "whyExplanationHr": "Formalni imperativ koristi oblike konjunktiva prezenta, pa `rispedisco` daje `rispedisca`."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "consegnare",
+          "tense": "passato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "I documenti? Glieli ___ ieri pomeriggio alla reception.",
+          "conjugatedAnswer": "abbiamo consegnati",
+          "distractors": [
+            "abbiamo consegnato",
+            "siamo consegnati",
+            "abbiamo consegnate"
+          ],
+          "translationHr": "Dokumenti? Predali smo joj ih jučer poslijepodne na recepciji.",
+          "explanationHr": "Particip se slaže s `li` (`i documenti`) u muškom rodu množine.",
+          "whyExplanationHr": "Množina `glieli` obvezno povlači `-i` na kraju participa."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Već sam Vam je poslao jutros.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Gliel'ho già mandata stamattina.",
+          "acceptableVariants": [
+            "Gliel'ho già inviata stamattina."
+          ],
+          "keyGrammarPointHr": "`Glie + la` ispred `ho` postaje `gliel'`, a particip je `mandata`."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Molim Vas, potpišite mi ga ovdje.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Me lo firmi qui, per favore.",
+          "acceptableVariants": [
+            "Per favore, me lo firmi qui."
+          ],
+          "keyGrammarPointHr": "Formalno `Lei` drži `me lo` ispred glagola `firmi`."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Poslali su nam ih jučer.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ce li hanno mandati ieri.",
+          "acceptableVariants": [
+            "Ce li hanno inviati ieri."
+          ],
+          "keyGrammarPointHr": "`Li` se ne skraćuje, a particip završava na `-i`."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Provjerite mi je, ljubazno Vas molim.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Me la controlli, per cortesia.",
+          "acceptableVariants": [
+            "Per cortesia, me la controlli."
+          ],
+          "keyGrammarPointHr": "Formalni imperativ od `controllare` za `Lei` glasi `controlli`."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Potvrdi šefici da si joj već predao punomoć (`la delega`).",
+          "targetItalian": "Gliel'ho già consegnata.",
+          "acceptableVariants": [
+            "Gliel'ho già data."
+          ],
+          "whyExplanationHr": "Ne zaboravi `-a` na kraju participa jer je `delega` ženskog roda.",
+          "sampleAnswerHr": "Već sam mu je predao."
+        },
+        {
+          "cueHr": "Zatraži od klijenta da ti pošalje fakturu (`la fattura`) najkasnije do petka.",
+          "targetItalian": "Me la mandi entro venerdì, per cortesia.",
+          "acceptableVariants": [
+            "Me la invii entro venerdì, per favore."
+          ],
+          "whyExplanationHr": "S klijentom koristiš `Lei`, pa zamjenice idu ispred glagola.",
+          "sampleAnswerHr": "Pošaljite mi je do petka, molim Vas."
+        },
+        {
+          "cueHr": "Reci kolegici da su vam troškove (`le note spese`) odobrili jutros.",
+          "targetItalian": "Ce le hanno approvate stamattina.",
+          "acceptableVariants": [
+            "Ce le hanno approvate questa mattina."
+          ],
+          "whyExplanationHr": "`Le` zamjenjuje `note spese`, pa particip dobiva `-e`.",
+          "sampleAnswerHr": "Odobrili su nam ih jutros."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.04.L4",
+        "moduleId": "B1.04",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Dogovaranje usluga i posudba bez ponavljanja",
+        "objectiveHr": "Naučit ćeš voditi tečan, prirodan razgovor o posuđivanju opreme i razmjeni usluga koristeći sastavljene zamjenice i svakodnevne pragmatične izraze poput `ci penso io`, `fai pure` i `te ne intendi?`.",
+        "estimatedMinutes": 20,
+        "grammarTags": [
+          "combined_pronouns",
+          "pronoun_placement",
+          "natural_conversation"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Zvuči kao izvorni govornik: kratke rečenice i prirodne poštapalice",
+        "conciseRuleHr": "Izvorni govornici rijetko ponavljaju imenicu nakon što je jednom spomenuta: umjesto toga oslanjaju se na parove zamjenica (`te lo porto`, `fammelo sapere`) i kratke komunikacijske formule. Kad nudiš pomoć, kažeš `ci penso io` ('ja ću se za to pobrinuti'). Kad nekome nešto dopuštaš, kažeš `fai pure` ('samo naprijed'). A kad pitaš je li sve u redu ili kad želiš da ti jave, prirodno je završiti s `fammi sapere` ili `fammelo sapere`.",
+        "quickHookHr": "Zamislite koliko je brže reći `Te lo presto ma ridammelo lunedì` nego ponavljati riječ 'punjač' tri puta. U talijanskom razgovor teče upravo zbog tih malih zamjeničkih kratica.",
+        "patternFormula": "Imenica jednom → zamjenica stalno (te lo, gliela, fammelo) + formule (ci penso io, fai pure)",
+        "patternTable": [
+          {
+            "cue": "ja ću to srediti",
+            "form": "Ci penso io.",
+            "example": "Non preoccuparti per la consegna, ci penso io."
+          },
+          {
+            "cue": "slobodno",
+            "form": "Fai pure. / Faccia pure.",
+            "example": "Posso usare la tua scrivania? — Certo, fai pure!"
+          },
+          {
+            "cue": "javi mi to",
+            "form": "Fammelo sapere.",
+            "example": "Se cambi orario, fammelo sapere entro domani."
+          },
+          {
+            "cue": "vrati mi ga",
+            "form": "Ridammelo.",
+            "example": "Prendilo pure, ma ridammelo entro venerdì."
+          },
+          {
+            "cue": "razumiješ li se u to?",
+            "form": "Te ne intendi?",
+            "example": "Non funziona la stampante, tu te ne intendi?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izbjegavanje ponavljanja imenice",
+            "croatianLogicHr": "U hrvatskom ponekad izostavimo zamjenicu kad se objekt podrazumijeva ('Pošalji kasnije!', 'Ne brini, donijet ću!').",
+            "italianLogicHr": "U talijanskom se zamjenica gotovo nikad ne izostavlja: ako govoriš o dokumentu, moraš reći `mandamelo`, a ne samo `manda!`.",
+            "takeawayHr": "U talijanskom nemoj progutati objekt — zamijeni ga zamjenicom (`lo`, `la`, `li`, `le`, `ne`)."
+          },
+          {
+            "aspectHr": "Izraz `fammelo sapere`",
+            "croatianLogicHr": "Hrvatski jednostavno kaže 'javi mi' bez dodatnog objekta.",
+            "italianLogicHr": "Talijanski koristi uzročni `fare` + `sapere` uz obje zamjenice: doslovno 'učini da to znam' (`fammelo sapere`).",
+            "takeawayHr": "`Fammelo sapere` je zlatna fraza za svaki dogovor na talijanskom."
+          },
+          {
+            "aspectHr": "`Ci penso io` naspram `penso a...`",
+            "croatianLogicHr": "Hrvatski koristi 'pobrinut ću se za to' ili 'ja ću to riješiti'.",
+            "italianLogicHr": "Talijanski za preuzimanje brige koristi `pensarci` (`ci penso io`), što ne znači 'razmišljam o tome', nego 'ja preuzimam taj zadatak'.",
+            "takeawayHr": "Kad želiš olakšati posao kolegi ili prijatelju, samo reci `ci penso io`."
+          }
+        ],
+        "commonTrapsHr": [
+          "Izostavljanje zamjenice u rečenicama poput `Sì, porto domani` umjesto prirodnog `Sì, te lo porto domani`.",
+          "Doslovan prijevod 'javi mi' kao `dimmi` u situacijama kad je puno prirodnije reći `fammelo sapere`.",
+          "Zaboravljanje udvostručenog `m` u složenim imperativima s `ri-` poput `ridammelo` ('vrati mi ga')."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Vuoi il caricabatterie? Porto domani.",
+            "right": "Vuoi il caricabatterie? Te lo porto domani.",
+            "explanationHr": "Talijanski traži izravnu i neizravnu zamjenicu kad se objekt već zna iz konteksta."
+          },
+          {
+            "wrong": "Se vieni alla festa, fai me lo sapere.",
+            "right": "Se vieni alla festa, fammelo sapere.",
+            "explanationHr": "Imperativ od `fare` je `fa'`, koji se s `me lo` spaja u `fammelo`."
+          },
+          {
+            "wrong": "Ridamelo prima del fine settimana!",
+            "right": "Ridammelo prima del fine settimana!",
+            "explanationHr": "Kao i `dammelo`, složenica `ridammelo` udvostručuje suglasnik `m`."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Se ti serve il proiettore per la riunione, te lo presto ma ridammelo stasera.",
+            "translationHr": "Ako ti treba projektor za sastanak, posudit ću ti ga, ali vrati mi ga večeras.",
+            "highlight": "ridammelo"
+          },
+          {
+            "italian": "Non preoccuparti per la consegna dei pacchi, ci penso io prima di uscire.",
+            "translationHr": "Ne brini se za dostavu paketa, ja ću se za to pobrinuti prije izlaska.",
+            "highlight": "ci penso io"
+          },
+          {
+            "italian": "Appena sai a che ora atterri a Malpensa, fammelo sapere!",
+            "translationHr": "Čim saznaš u koliko sati slijećeš na Malpensu, javi mi!",
+            "highlight": "fammelo sapere"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "fammelo sapere",
+          "italian": "fammelo sapere",
+          "meaningHr": "javi mi (to)",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Najprirodniji način za završetak dogovora; formalna inačica je `me lo faccia sapere`.",
+          "exampleItalian": "Se cambi idea sulla cena, fammelo sapere entro le cinque.",
+          "exampleHr": "Ako se predomisliš za večeru, javi mi do pet sati."
+        },
+        {
+          "lemma": "ci penso io",
+          "italian": "ci penso io",
+          "meaningHr": "ja ću se za to pobrinuti, ja ću to riješiti",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Pokazuje spremnost na pomoć i preuzimanje odgovornosti.",
+          "exampleItalian": "Lascia stare le fotocopie, ci penso io appena finisco qui.",
+          "exampleHr": "Pusti fotokopije, ja ću to riješiti čim završim ovdje."
+        },
+        {
+          "lemma": "fai pure",
+          "italian": "fai pure",
+          "meaningHr": "samo naprijed, slobodno",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Ljubazno dopuštenje; za `Lei` glasi `faccia pure`.",
+          "exampleItalian": "Posso prendere una sedia dal tuo ufficio? — Certo, fai pure!",
+          "exampleHr": "Mogu li uzeti stolicu iz tvog ureda? — Naravno, samo naprijed!"
+        },
+        {
+          "lemma": "ridare",
+          "italian": "ridare",
+          "meaningHr": "vratiti (posuđenu stvar)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U imperativu za `tu` glasi `rida'`, pa sa zamjenicama postaje `ridammelo`, `ridammela`.",
+          "exampleItalian": "Te lo presto volentieri, ma ridammelo lunedì mattina.",
+          "exampleHr": "Rado ti ga posuđujem, ali vrati mi ga u ponedjeljak ujutro."
+        },
+        {
+          "lemma": "intendersene",
+          "italian": "intendersene (di)",
+          "meaningHr": "razumjeti se u (nešto)",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Uvijek uključuje `ne`: `me ne intendo`, `te ne intendi?`.",
+          "exampleItalian": "Il computer fa uno strano rumore: tu te ne intendi un po'?",
+          "exampleHr": "Računalo ispušta čudan zvuk: razumiješ li se ti malo u to?"
+        },
+        {
+          "lemma": "adattatore",
+          "italian": "l'adattatore",
+          "meaningHr": "adapter, pretvarač",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Vrlo koristan za projektore, prijenosnike i utičnice u Italiji.",
+          "exampleItalian": "Non ho l'adattatore giusto per il monitor: me ne presti uno?",
+          "exampleHr": "Nemam pravi adapter za monitor: možeš li mi posuditi jedan?"
+        },
+        {
+          "lemma": "proiettore",
+          "italian": "il proiettore",
+          "meaningHr": "projektor",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Koristi se za prezentacije u dvorani za sastanke.",
+          "exampleItalian": "Il proiettore della sala grande non si accende, ce lo controlli?",
+          "exampleHr": "Projektor u velikoj dvorani se ne pali, hoćeš li nam ga provjeriti?"
+        },
+        {
+          "lemma": "cavo",
+          "italian": "il cavo",
+          "meaningHr": "kabel, žica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Može biti `cavo HDMI`, `cavo di rete` ili `cavo del caricabatterie`.",
+          "exampleItalian": "Il cavo è troppo corto: me ne porti uno più lungo?",
+          "exampleHr": "Kabel je prekratak: možeš li mi donijeti jedan duži?"
+        },
+        {
+          "lemma": "fotocopia",
+          "italian": "la fotocopia",
+          "meaningHr": "fotokopija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Glagol je `fotocopiare`, a kaže se i `fare una fotocopia`.",
+          "exampleItalian": "Quante fotocopie ti servono? Te ne faccio subito dieci.",
+          "exampleHr": "Koliko ti fotokopija treba? Odmah ću ti ih napraviti deset."
+        },
+        {
+          "lemma": "di riserva",
+          "italian": "di riserva",
+          "meaningHr": "rezervni, u pričuvi",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Nepromjenjivo stoji iza imenice: `un cavo di riserva`, `una chiave di riserva`.",
+          "exampleItalian": "Ho sempre un caricabatterie di riserva nello zaino.",
+          "exampleHr": "Uvijek imam rezervni punjač u ruksaku."
+        },
+        {
+          "lemma": "in prestito",
+          "italian": "in prestito",
+          "meaningHr": "na posudbu",
+          "partOfSpeechHr": "prijedložni izraz",
+          "usageNoteHr": "Kombinira se s `dare`, `chiedere` i `prendere`.",
+          "exampleItalian": "Posso chiederti il tablet in prestito per la presentazione?",
+          "exampleHr": "Mogu li te zamoliti tablet na posudbu za prezentaciju?"
+        },
+        {
+          "lemma": "a portata di mano",
+          "italian": "a portata di mano",
+          "meaningHr": "pri ruci, nadohvat ruke",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Koristi se i za predmete i za datoteke koje je lako pronaći.",
+          "exampleItalian": "Tieni i biglietti a portata di mano perché li controllano subito.",
+          "exampleHr": "Drži karte pri ruci jer ih odmah pregledavaju."
+        },
+        {
+          "lemma": "figurati",
+          "italian": "figurati",
+          "meaningHr": "ma nema na čemu, ma naravno",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Srdačan odgovor na zahvalu ili ispriku; formalno `si figuri`.",
+          "exampleItalian": "Grazie dell'aiuto! — Figurati, per così poco!",
+          "exampleHr": "Hvala na pomoći! — Ma nema na čemu, za tako sitnu stvar!"
+        },
+        {
+          "lemma": "senz'altro",
+          "italian": "senz'altro",
+          "meaningHr": "svakako, bez sumnje",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Vrlo prirodan potvrdan odgovor i u prijateljskom i u poslovnom razgovoru.",
+          "exampleItalian": "Me lo mandi prima di pranzo? — Sì, senz'altro!",
+          "exampleHr": "Hoćeš li mi ga poslati prije ručka? — Da, svakako!"
+        },
+        {
+          "lemma": "per così poco",
+          "italian": "per così poco",
+          "meaningHr": "za tako sitnu stvar, nema problema",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Koristi se nakon `grazie` ili `scusa` da umanjiš nečiju brigu.",
+          "exampleItalian": "Mi dispiace disturbarti. — Ma figurati, per così poco!",
+          "exampleHr": "Žao mi je što ti smetam. — Ma daj, nema problema za takvu sitnicu!"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Pauza za kavu u kuhinji ureda u Porta Nuovi. Marko i Giulia pripremaju prostoriju za radionicu s novim klijentom i brzo dogovaraju opremu.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Giulia",
+            "italian": "Marko, tra mezz'ora arriva il cliente e il proiettore della sala riunioni non funziona.",
+            "translationHr": "Marko, za pola sata stiže klijent, a projektor u dvorani za sastanke ne radi.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Strano, stamattina andava bene. Forse manca solo l'adattatore giusto: tu te ne intendi?",
+            "translationHr": "Čudno, jutros je radio dobro. Možda nedostaje samo pravi adapter: razumiješ li se ti u to?",
+            "noteHr": "`Te ne intendi?` — čest idiomatski glagol s `ne`."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Poco! Il cavo HDMI ce l'ha Matteo, ma è uscito a pranzo.",
+            "translationHr": "Malo! HDMI kabel ima Matteo, ali izašao je na ručak.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Non preoccuparti, ci penso io: ne ho sempre uno di riserva nello zaino.",
+            "translationHr": "Ne brini se, ja ću to riješiti: uvijek imam jedan rezervni u ruksaku.",
+            "noteHr": "`Ci penso io` znači 'ja preuzimam brigu za to'."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Meno male! E posso chiederti anche il tuo tablet in prestito per mostrare i grafici?",
+            "translationHr": "Još dobro! A mogu li te zamoliti i tvoj tablet na posudbu da pokažem grafikone?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Fai pure, ce l'ho a portata di mano. Te lo porto subito, ma ridammelo stasera perché domani parto.",
+            "translationHr": "Samo naprijed, pri ruci mi je. Odmah ti ga donosim, ali vrati mi ga večeras jer sutra putujem.",
+            "noteHr": "`Ridammelo` spaja `rida'` + `me` + `lo` s duplim `m`."
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Senz'altro, te lo lascio sulla scrivania alle sei. Mi servirebbero anche dieci fotocopie del programma.",
+            "translationHr": "Svakako, ostavit ću ti ga na stolu u šest. Trebale bi mi i deset fotokopija programa.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Te ne faccio dodici per sicurezza e te le porto in sala tra dieci minuti.",
+            "translationHr": "Napravit ću ti ih dvanaest za svaki slučaj i donijeti ti ih u dvoranu za deset minuta.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Giulia",
+            "italian": "Grazie mille, sei un salvatore!",
+            "translationHr": "Puno hvala, spasitelj si!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Figurati, per così poco! Se il cliente arriva in anticipo, fammelo sapere con un messaggio.",
+            "translationHr": "Ma nema na čemu, za tako sitnu stvar! Ako klijent stigne ranije, javi mi porukom.",
+            "noteHr": "`Fammelo sapere` je najprirodniji završetak dogovora."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Non preoccuparti per i biglietti, ___ io prima di sera.",
+          "answer": "ci penso",
+          "distractors": [
+            "ne penso",
+            "me lo penso",
+            "penso ci"
+          ],
+          "translationHr": "Ne brini se za karte, ja ću se pobrinuti za to prije večeri.",
+          "grammarTag": "natural_conversation",
+          "explanationHr": "Izraz `ci penso io` znači 'ja ću to riješiti / pobrinuti se za to'.",
+          "whyExplanationHr": "Čestica `ci` ovdje mijenja prijedložni izraz (`a questa cosa`), pa `pensarci` dobiva sasvim drugo značenje od običnog `pensare`."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Appena sai quando arriva il pacco, ___ subito!",
+          "answer": "fammelo sapere",
+          "distractors": [
+            "famelo sapere",
+            "fa me lo sapere",
+            "dimmi lo sapere"
+          ],
+          "translationHr": "Čim saznaš kad stiže paket, odmah mi javi!",
+          "grammarTag": "imperative_pronouns",
+          "explanationHr": "Imperativ `fa'` udvostručuje `m` i s `me lo` tvori frazu `fammelo sapere`.",
+          "whyExplanationHr": "To je ustaljeni izraz za 'javi mi (to)' i koristi se u gotovo svakom dogovoru."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Posso prendere in prestito la tua penna? — Certo, ___ pure!",
+          "answer": "fai",
+          "distractors": [
+            "fa'",
+            "faccia",
+            "fate"
+          ],
+          "translationHr": "Mogu li posuditi tvoju kemijsku? — Naravno, samo naprijed!",
+          "grammarTag": "natural_conversation",
+          "explanationHr": "U neformalnom govoru ljubazno dopuštenje glasi `fai pure`.",
+          "whyExplanationHr": "Iako je standardni imperativ za `tu` i `fa'`, u fiksnoj frazi s `pure` Talijani redovito govore `fai pure`."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La stampante dà errore: tu ___ un po' di questi modelli?",
+          "answer": "te ne intendi",
+          "distractors": [
+            "ti intendi",
+            "te lo intendi",
+            "ne intendi"
+          ],
+          "translationHr": "Pisač javlja pogrešku: razumiješ li se ti malo u ove modele?",
+          "grammarTag": "natural_conversation",
+          "explanationHr": "Glagol `intendersene` uvijek traži povratnu zamjenicu i česticu `ne`, pa `ti + ne` postaje `te ne`.",
+          "whyExplanationHr": "Bez `ne` glagol `intendersi` znači nešto drugo ('slagati se s nekim'), a s `ne` znači 'biti stručan u nečemu'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Prendilo pure fino a venerdì, ma poi ___ perché mi serve.",
+          "answer": "ridammelo",
+          "distractors": [
+            "ridamelo",
+            "ridaglielo",
+            "rida me lo"
+          ],
+          "translationHr": "Slobodno ga uzmi do petka, ali onda mi ga vrati jer mi treba.",
+          "grammarTag": "imperative_pronouns",
+          "explanationHr": "Glagol `ridare` u imperativu za `tu` udvostručuje `m`: `ridammelo`.",
+          "whyExplanationHr": "Ponaša se jednako kao osnovni glagol `dare` (`dammelo`), pa nikad ne gubi drugo `m`."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "fare",
+          "tense": "imperativo (tu)",
+          "person": "tu",
+          "contextSentenceWithBlank": "Se non riesci a venire alla riunione, ___ sapere entro le dieci.",
+          "conjugatedAnswer": "fammelo",
+          "distractors": [
+            "famelo",
+            "fattelo",
+            "faglielo"
+          ],
+          "translationHr": "Ako ne možeš doći na sastanak, javi mi do deset sati.",
+          "explanationHr": "Imperativ `fa'` spaja se s `me lo` i udvostručuje `m`: `fammelo`.",
+          "whyExplanationHr": "Pripazi na razliku: `fammelo` znači 'učini to meni', dok `fattelo` znači 'učini to sebi'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "prestare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Se ti serve un cavo di riserva, te ne ___ uno mio.",
+          "conjugatedAnswer": "presto",
+          "distractors": [
+            "presti",
+            "presta",
+            "prestiamo"
+          ],
+          "translationHr": "Ako ti treba rezervni kabel, posudit ću ti jedan svoj.",
+          "explanationHr": "1. lice jednine glagola `prestare` uz `te ne` ('ti jedan').",
+          "whyExplanationHr": "Kad se radi o jednom od više komada ('jedan moj'), koristiš `te ne`, a ne `te lo`."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "ridare",
+          "tense": "imperativo (tu)",
+          "person": "tu",
+          "contextSentenceWithBlank": "Questa chiave è di Giulia: usala pure, ma poi ___ subito.",
+          "conjugatedAnswer": "ridagliela",
+          "distractors": [
+            "ridammela",
+            "ridagliele",
+            "ridaglielo"
+          ],
+          "translationHr": "Ovaj ključ je od Giulije: slobodno ga koristi, ali onda joj ga odmah vrati.",
+          "explanationHr": "`Rida'` + `gliela` (`le` Giuliji + `la chiave`) piše se kao jedna riječ bez udvostručavanja `g`.",
+          "whyExplanationHr": "S `glie-` suglasnik se nikad ne udvostručuje (uvijek `daglielo`, `ridagliela`), a `-a` prati imenicu `chiave`."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "pensarci",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Non preoccupatevi per l'allestimento della sala, ___ noi.",
+          "conjugatedAnswer": "ci pensiamo",
+          "distractors": [
+            "ne pensiamo",
+            "ce lo pensiamo",
+            "pensiamoci"
+          ],
+          "translationHr": "Ne brinite se za uređenje dvorane, mi ćemo se za to pobrinuti.",
+          "explanationHr": "1. lice množine glagola `pensarci` s naglaskom na `noi` na kraju.",
+          "whyExplanationHr": "Ako naglašavaš tko će nešto učiniti (`noi`), `ci` ostaje ispred glagola."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Ako ne možeš doći, javi mi to.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Se non puoi venire, fammelo sapere.",
+          "acceptableVariants": [
+            "Se non riesci a venire, fammelo sapere."
+          ],
+          "keyGrammarPointHr": "`Fammelo sapere` je ustaljeni oblik s duplim `m`."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ne brini se, ja ću se pobrinuti za to.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non preoccuparti, ci penso io.",
+          "acceptableVariants": [
+            "Non ti preoccupare, ci penso io."
+          ],
+          "keyGrammarPointHr": "`Ci penso io` izražava preuzimanje brige za zadatak."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Posuđujem ti ga, ali vrati mi ga sutra.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Te lo presto, ma ridammelo domani.",
+          "acceptableVariants": [
+            "Te lo presto ma ridammelo domani."
+          ],
+          "keyGrammarPointHr": "Ponavljanje imenice izbjegava se s `te lo` i `ridammelo`."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Slobodno, pri ruci mi je.",
+          "spokenPauseSeconds": 4,
+          "targetItalian": "Fai pure, ce l'ho a portata di mano.",
+          "acceptableVariants": [
+            "Fai pure, è a portata di mano."
+          ],
+          "keyGrammarPointHr": "`Fai pure` i `a portata di mano` za prirodan pristanak."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci prijatelju da mu posuđuješ adapter, ali neka ti ga vrati u petak.",
+          "targetItalian": "Te lo presto, ma ridammelo venerdì.",
+          "acceptableVariants": [
+            "Te lo presto volentieri, ma ridammelo venerdì."
+          ],
+          "whyExplanationHr": "`Ridammelo` je kraće i prirodnije nego opisivati vraćanje na drugi način.",
+          "sampleAnswerHr": "Posudit ću ti ga, ali vrati mi ga u petak."
+        },
+        {
+          "cueHr": "Ponudi kolegici da ćeš ti srediti fotokopije.",
+          "targetItalian": "Ci penso io alle fotocopie.",
+          "acceptableVariants": [
+            "Lascia stare, ci penso io."
+          ],
+          "whyExplanationHr": "`Ci penso io` odmah smiruje situaciju i zvuči kolegijalno.",
+          "sampleAnswerHr": "Ja ću se pobrinuti za fotokopije."
+        },
+        {
+          "cueHr": "Završi dogovor rečenicom: Javi mi porukom.",
+          "targetItalian": "Fammelo sapere con un messaggio.",
+          "acceptableVariants": [
+            "Fammelo sapere per messaggio."
+          ],
+          "whyExplanationHr": "Spoj `fammelo sapere` čini da zvučiš kao da svakodnevno komuniciraš na talijanskom.",
+          "sampleAnswerHr": "Javi mi to porukom."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratku poruku od pet rečenica kolegi koji te pitao za projektor i prezentaciju. Upotrijebi barem tri različite sastavljene zamjenice (`te lo`, `gliela`, `mandamelo` ili slično) te izraze `ci penso io` i `fammelo sapere`.",
+        "targetSentencesCount": 5,
+        "targetStructures": [
+          "te lo",
+          "gliela",
+          "ci penso io",
+          "fammelo sapere"
+        ],
+        "modelResponseItalian": "Ciao Matteo, ho visto il tuo messaggio sul proiettore. Non preoccuparti per l'adattatore, ci penso io e te lo porto domattina alle nove. La presentazione aggiornata invece è già pronta, ma devo ancora mandargliela alla signora Conti. Se ti serve anche una copia del programma, dimmelo pure così te ne stampo una. Appena confermi l'orario della sala, fammelo sapere!",
+        "modelResponseHr": "Bok Matteo, vidio sam tvoju poruku o projektoru. Ne brini se za adapter, ja ću se pobrinuti za to i donijet ću ti ga sutra ujutro u devet. Ažurirana prezentacija već je spremna, ali još je moram poslati gospođi Conti. Ako ti treba i primjerak programa, samo mi reci pa ću ti ispisati jedan. Čim potvrdiš termin dvorane, javi mi!"
+      }
+    }
+  ]
+}

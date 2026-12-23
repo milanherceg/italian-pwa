@@ -99,7 +99,7 @@ export function Drawer({
       aria-labelledby={titleId}
       {...({ closedby: "any" } as Record<string, string>)}
       className={cn(
-        "fixed inset-x-0 bottom-0 top-auto m-0 mx-auto max-h-[85dvh] w-full max-w-lg rounded-t-2xl border-t border-border bg-card p-5 text-card-foreground shadow-2xl focus:outline-none",
+        "fixed inset-x-0 bottom-0 top-auto m-0 mx-auto max-h-[85dvh] w-full max-w-lg rounded-t-3xl border-t-[1.5px] border-x-[1.5px] border-parla-ink bg-card p-5 text-card-foreground shadow-[0_-4px_24px_rgba(20,18,16,0.18)] focus:outline-none",
         className
       )}
       style={{

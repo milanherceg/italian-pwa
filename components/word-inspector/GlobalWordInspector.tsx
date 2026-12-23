@@ -243,7 +243,7 @@ export function WordInspectorProvider({
               {/* Bottom Sheet */}
               <div
                 className={cn(
-                  "relative z-10 flex max-h-[82dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-3xl border border-border/80 bg-card text-card-foreground shadow-2xl sm:rounded-3xl",
+                  "parla-card relative z-10 flex max-h-[82dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-3xl border-t-[1.5px] border-parla-ink bg-card text-card-foreground sm:rounded-3xl",
                   "animate-in slide-in-from-bottom-6 duration-200 ease-out"
                 )}
                 onClick={(e) => e.stopPropagation()}
@@ -397,18 +397,18 @@ export function WordInspectorProvider({
 
                       {/* Morphology Badges Row — strictly non-null fields */}
                       <div className="flex flex-wrap items-center gap-1.5">
-                        <span className="inline-flex items-center rounded-full bg-emerald-500/12 px-2.5 py-1 text-xs font-semibold text-emerald-800 ring-1 ring-emerald-500/25 dark:bg-emerald-500/15 dark:text-emerald-300">
+                        <span className="inline-flex items-center rounded-full border border-parla-ink bg-poster-sage-tint px-2.5 py-0.5 text-xs font-bold text-[#1B4332] dark:text-[#FAF5EB]">
                           {result.partOfSpeech}
                         </span>
 
                         {personTenseBadge && (
-                          <span className="inline-flex items-center rounded-full bg-sky-500/12 px-2.5 py-1 text-xs font-medium text-sky-800 ring-1 ring-sky-500/25 dark:bg-sky-500/15 dark:text-sky-300">
+                          <span className="inline-flex items-center rounded-full border border-parla-ink bg-poster-ochre-tint px-2.5 py-0.5 text-xs font-semibold text-[#1C1917] dark:text-[#FAF5EB]">
                             {personTenseBadge}
                           </span>
                         )}
 
                         {genderNumberBadge && (
-                          <span className="inline-flex items-center rounded-full bg-amber-500/12 px-2.5 py-1 text-xs font-medium text-amber-800 ring-1 ring-amber-500/25 dark:bg-amber-500/15 dark:text-amber-300">
+                          <span className="inline-flex items-center rounded-full border border-parla-ink bg-poster-terracotta-tint px-2.5 py-0.5 text-xs font-semibold text-[#9E3B1B] dark:text-[#FAF5EB]">
                             {genderNumberBadge}
                           </span>
                         )}

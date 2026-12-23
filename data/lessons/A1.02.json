@@ -1,0 +1,1626 @@
+{
+  "moduleId": "A1.02",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.02.L1",
+        "moduleId": "A1.02",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Određeni i neodređeni članovi, rod i množina imenica te vorrei",
+        "objectiveHr": "Naučiti pravilno birati određene i neodređene članove, tvoriti množinu imenica te pristojno naručivati pomoću oblika vorrei.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "definite_articles",
+          "indefinite_articles",
+          "noun_gender_plural",
+          "vorrei"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Članovi, rod i množina imenica te uljudno vorrei",
+        "conciseRuleHr": "U talijanskom gotovo svaka imenica dolazi sa članom koji pokazuje njezin rod i broj. Imenice muškog roda najčešće završavaju na -o (množina -i), a ženskog roda na -a (množina -e), dok imenice na -e u množini prelaze na -i. Za pristojno naručivanje u kafiću koristi se uljudni oblik vorrei (želio/željela bih).",
+        "quickHookHr": "U čemu je fora? Hrvatski uopće nema članove, pa ih je lako zaboraviti. U talijanskom oblik člana ovisi o prvom slovu sljedeće riječi: ispred 'scontrino' ide lo/uno, a ispred 'caffè' ide il/un.",
+        "patternFormula": "un / una / il / la / lo / l' + imenica | Vorrei + un/una + imenica",
+        "patternTable": [
+          {
+            "cue": "m. r. suglasnik (il / un)",
+            "form": "il caffè / un caffè",
+            "example": "Vorrei un caffè, per favore."
+          },
+          {
+            "cue": "m. r. s+sugl., z, gn, ps (lo / uno)",
+            "form": "lo scontrino / uno scontrino",
+            "example": "Ecco lo scontrino per la cassa."
+          },
+          {
+            "cue": "ž. r. suglasnik (la / una)",
+            "form": "la pizza / una pizza",
+            "example": "La pizza è molto buona."
+          },
+          {
+            "cue": "samoglasnik (l' / un / un')",
+            "form": "l'acqua / un'acqua",
+            "example": "Vorrei un'acqua naturale."
+          },
+          {
+            "cue": "množina m. r. (i / gli)",
+            "form": "i cornetti / gli scontrini",
+            "example": "Prendiamo due cornetti."
+          },
+          {
+            "cue": "množina ž. r. (le)",
+            "form": "le pizze / le acque",
+            "example": "Le pizze arrivano subito."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Članovi ispred imenice",
+            "croatianLogicHr": "Hrvatski nema članove i kaže samo 'kava' ili 'račun'.",
+            "italianLogicHr": "Talijanski razlikuje neodređeni član za prvu spomenutu stvar (un caffè) i određeni za poznatu stvar (il caffè).",
+            "takeawayHr": "Kad naručuješ nešto prvi put, obično koristiš neodređeni član un, uno, una ili un'."
+          },
+          {
+            "aspectHr": "Uljudno naručivanje",
+            "croatianLogicHr": "U hrvatskom kažemo 'Htio bih kavu' ili 'Molim jednu kavu'.",
+            "italianLogicHr": "Talijanski najčešće koristi kondicional vorrei (želio bih) ili prezent prendo (uzimam).",
+            "takeawayHr": "S izrazom 'Vorrei...' uvijek zvučiš ljubazno i prirodno u svakom baru."
+          }
+        ],
+        "commonTrapsHr": [
+          "Imenice koje počinju na s + suglasnik (scontrino, zucchero, spritz) u muškom rodu traže lo i uno, a u množini gli.",
+          "Kod ženskog roda ispred samoglasnika neodređeni član un' uvijek ima apostrof (un'aranciata), dok muški rod nema apostrof (un espresso).",
+          "Imenica il caffè u množini ostaje nepromijenjena (i caffè) jer završava naglašenim samoglasnikom."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Vorrei un scontrino.",
+            "right": "Vorrei uno scontrino.",
+            "explanationHr": "Ispred s + suglasnik (scontrino) u muškom rodu obavezno ide član uno ili lo."
+          },
+          {
+            "wrong": "Prendo un acqua.",
+            "right": "Prendo un'acqua.",
+            "explanationHr": "Acqua je imenica ženskog roda i počinje samoglasnikom, pa neodređeni član dobiva apostrof: un'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Vorrei un caffè e un cornetto alla crema.",
+            "translationHr": "Želio bih kavu i kroasan s kremom.",
+            "highlight": "Vorrei un"
+          },
+          {
+            "italian": "Lo scontrino è sul tavolo vicino al bancone.",
+            "translationHr": "Račun je na stolu pokraj šanka.",
+            "highlight": "Lo scontrino"
+          },
+          {
+            "italian": "Le brioche fresche sono molto buone stamattina.",
+            "translationHr": "Svježa peciva jutros su jako ukusna.",
+            "highlight": "Le brioche"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il caffè",
+          "italian": "il caffè",
+          "meaningHr": "kava (espresso)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Italiji 'un caffè' bez dodataka uvijek znači kratki espresso; množina je i caffè.",
+          "exampleItalian": "Prendo un caffè al banco.",
+          "exampleHr": "Uzimam kavu za šankom."
+        },
+        {
+          "lemma": "il cornetto",
+          "italian": "il cornetto",
+          "meaningHr": "kroasan, slatko pecivo",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Rimu i na jugu kaže se cornetto, a na sjeveru često brioche.",
+          "exampleItalian": "Vorrei un cornetto vuoto.",
+          "exampleHr": "Želio bih prazni kroasan."
+        },
+        {
+          "lemma": "l'acqua",
+          "italian": "l'acqua",
+          "meaningHr": "voda",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Ispred samoglasnika određeni član je l', a neodređeni un'acqua.",
+          "exampleItalian": "Vorrei una bottiglia d'acqua naturale.",
+          "exampleHr": "Želio bih bocu negazirane vode."
+        },
+        {
+          "lemma": "lo scontrino",
+          "italian": "lo scontrino",
+          "meaningHr": "račun (blagajnički ispis)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U tradicionalnim rimskim barovima prvo platiš na blagajni i pokažeš scontrino konobaru.",
+          "exampleItalian": "Ecco lo scontrino per il caffè.",
+          "exampleHr": "Evo računa za kavu."
+        },
+        {
+          "lemma": "il tavolo",
+          "italian": "il tavolo",
+          "meaningHr": "stol (komad namještaja, stol u kafiću)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za stol u restoranu ili kafiću koristi se muški rod il tavolo.",
+          "exampleItalian": "Abbiamo un tavolo libero vicino alla finestra.",
+          "exampleHr": "Imamo slobodan stol pokraj prozora."
+        },
+        {
+          "lemma": "il cameriere",
+          "italian": "il cameriere",
+          "meaningHr": "konobar",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ženski oblik je la cameriera, a množina muškog roda i camerieri.",
+          "exampleItalian": "Il cameriere porta subito i caffè.",
+          "exampleHr": "Konobar odmah donosi kave."
+        },
+        {
+          "lemma": "vorrei",
+          "italian": "vorrei",
+          "meaningHr": "želio bih / željela bih",
+          "partOfSpeechHr": "glagol (kondicional)",
+          "usageNoteHr": "Najpristojniji oblik glagola volere za naručivanje hrane i pića.",
+          "exampleItalian": "Vorrei un cappuccino caldo, per favore.",
+          "exampleHr": "Želio bih topli kapučino, molim."
+        },
+        {
+          "lemma": "il conto",
+          "italian": "il conto",
+          "meaningHr": "račun (u restoranu)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Za razliku od blagajničkog isječka (lo scontrino), il conto se traži na kraju obroka za stolom.",
+          "exampleItalian": "Scusi, vorrei il conto, per favore.",
+          "exampleHr": "Oprostite, molio bih račun."
+        },
+        {
+          "lemma": "il bar",
+          "italian": "il bar",
+          "meaningHr": "kafić, bar",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Strane imenice koje završavaju na suglasnik u množini ne mijenjaju oblik (i bar).",
+          "exampleItalian": "Questo bar vicino al Pantheon è famoso.",
+          "exampleHr": "Ovaj kafić pokraj Panteona je poznat."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Jutro u poznatom rimskom baru Sant'Eustachio. Marko naručuje doručak za šankom.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Cassiera",
+            "italian": "Buongiorno! Desidera ordinare qui alla cassa?",
+            "translationHr": "Dobro jutro! Želite li naručiti ovdje na blagajni?",
+            "noteHr": "U mnogim rimskim barovima prvo se plaća na blagajni (alla cassa)."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Sì, buongiorno! Vorrei un caffè, un cornetto e un'acqua naturale.",
+            "translationHr": "Da, dobro jutro! Želio bih kavu, kroasan i negaziranu vodu.",
+            "noteHr": "Primijeti un caffè (m. r.) i un'acqua (ž. r. s apostrofom)."
+          },
+          {
+            "speaker": "Cassiera",
+            "italian": "Certo. Ecco lo scontrino. Il bancone è subito a destra.",
+            "translationHr": "Naravno. Evo računa. Šank je odmah desno.",
+            "noteHr": "Scontrino počinje na s+suglasnik, pa dobiva član lo."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Grazie mille! Buongiorno al barista, ecco lo scontrino.",
+            "translationHr": "Puno hvala! Dobar dan barmenu, evo računa.",
+            "noteHr": "Scontrino se predaje barmenu na šanku."
+          },
+          {
+            "speaker": "Barista",
+            "italian": "Grazie! Il caffè è subito pronto. I cornetti sono ancora caldi.",
+            "translationHr": "Hvala! Kava je odmah gotova. Kroasani su još topli.",
+            "noteHr": "Množina od il cornetto je i cornetti."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Perfetto, grazie! Posso sedermi al tavolo fuori?",
+            "translationHr": "Savršeno, hvala! Mogu li sjesti za stol vani?",
+            "noteHr": "Za stol u kafiću koristi se muški rod il tavolo."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Buongiorno, vorrei ___ caffè e un cornetto, per favore.",
+          "answer": "un",
+          "distractors": [
+            "uno",
+            "una",
+            "un'"
+          ],
+          "translationHr": "Dobro jutro, želio bih kavu i kroasan, molim.",
+          "grammarTag": "indefinite_articles",
+          "explanationHr": "Imenica caffè je muškog roda i počinje običnim suglasnikom, pa traži član un.",
+          "whyExplanationHr": "Za razliku od uno (ispred s+suglasnik ili z), ispred slova c uvijek stoji kratki oblik un."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Ecco ___ scontrino per il cappuccino.",
+          "answer": "lo",
+          "distractors": [
+            "il",
+            "la",
+            "l'"
+          ],
+          "translationHr": "Evo računa za kapučino.",
+          "grammarTag": "definite_articles",
+          "explanationHr": "Imenica scontrino je muškog roda i počinje skupinom sc, pa zahtijeva član lo.",
+          "whyExplanationHr": "Skupina s + suglasnik u talijanskom ne dopušta il; koristi se lo radi lakšeg izgovora."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Prendiamo due ___ naturali per il tavolo.",
+          "answer": "acque",
+          "distractors": [
+            "acqua",
+            "acqui",
+            "acco"
+          ],
+          "translationHr": "Uzimamo dvije negazirane vode za stol.",
+          "grammarTag": "noun_gender_plural",
+          "explanationHr": "Ženska imenica acqua u množini završava na -e i glasi acque.",
+          "whyExplanationHr": "Imenice ženskog roda na -a redovito tvore množinu nastavkom -e (acqua -> acque)."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Scusi, ___ una bottiglia d'acqua frizzante.",
+          "answer": "vorrei",
+          "distractors": [
+            "voglio",
+            "vuoi",
+            "vuole"
+          ],
+          "translationHr": "Oprostite, želio bih bocu gazirane vode.",
+          "grammarTag": "vorrei",
+          "explanationHr": "Za pristojno naručivanje koristi se kondicional vorrei, a ne izravni prezent voglio.",
+          "whyExplanationHr": "Voglio (hoću) zvuči previše zapovjedno u kafiću; vorrei je standard uljudne komunikacije."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "volere",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Buongiorno, ___ un tavolo per due persone.",
+          "conjugatedAnswer": "vorrei",
+          "distractors": [
+            "voglio",
+            "vuole",
+            "volete"
+          ],
+          "translationHr": "Dobro jutro, želio bih stol za dvije osobe.",
+          "explanationHr": "Uljudni kondicional za 1. lice jednine glagola volere glasi vorrei.",
+          "whyExplanationHr": "U ugostiteljstvu se zahtjevi ublažavaju oblikom vorrei umjesto izravnog voglio."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "prendere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Stamattina io ___ solo un caffè macchiato.",
+          "conjugatedAnswer": "prendo",
+          "distractors": [
+            "prendi",
+            "prende",
+            "prendiamo"
+          ],
+          "translationHr": "Jutros uzimam samo kavu s malo mlijeka.",
+          "explanationHr": "Pravilni glagol na -ere u 1. licu jednine dobiva nastavak -o: prendo.",
+          "whyExplanationHr": "Glagol prendere često se koristi u značenju 'naručiti/uzeti' u kafiću."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I cornetti al cioccolato ___ già finiti.",
+          "conjugatedAnswer": "sono",
+          "distractors": [
+            "è",
+            "siamo",
+            "hanno"
+          ],
+          "translationHr": "Čokoladni kroasani su već nestali.",
+          "explanationHr": "Subjekt i cornetti je u množini (3. lice množine), pa koristimo sono.",
+          "whyExplanationHr": "Množina imenice traži i glagol u množini (sono), a ne jednini (è)."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Scusate, ___ anche il caffè decaffeinato?",
+          "conjugatedAnswer": "avete",
+          "distractors": [
+            "abbiamo",
+            "hanno",
+            "ha"
+          ],
+          "translationHr": "Oprostite, imate li i bezkofeinsku kavu?",
+          "explanationHr": "Obraćanje osoblju u množini (voi) traži oblik avete.",
+          "whyExplanationHr": "Kad se obraćaš cijelom lokalu ili više konobara, 2. lice množine je avete."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Želio bih jednu kavu i jedan kroasan.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vorrei un caffè e un cornetto.",
+          "acceptableVariants": [
+            "Vorrei un caffè e un cornetto, per favore.",
+            "Prendo un caffè e un cornetto."
+          ],
+          "keyGrammarPointHr": "Uljudno vorrei + neodređeni član un."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Evo računa za stol.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ecco lo scontrino per il tavolo.",
+          "acceptableVariants": [
+            "Ecco il conto per il tavolo.",
+            "Ecco lo scontrino del tavolo."
+          ],
+          "keyGrammarPointHr": "Član lo ispred scontrino i il ispred tavolo."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Oprostite, imate li negaziranu vodu?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, avete l'acqua naturale?",
+          "acceptableVariants": [
+            "Scusi, ha l'acqua naturale?",
+            "Scusi, c'è dell'acqua naturale?"
+          ],
+          "keyGrammarPointHr": "Ženski rod l'acqua ispred samoglasnika."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Naruči kavu i bocu vode na blagajni u rimskom baru.",
+          "targetItalian": "Buongiorno, vorrei un caffè e una bottiglia d'acqua.",
+          "acceptableVariants": [
+            "Buongiorno, vorrei un caffè e un'acqua, per favore."
+          ],
+          "whyExplanationHr": "Spoji pozdrav s vorrei i pravilnim neodređenim članovima un i una/un'.",
+          "sampleAnswerHr": "Dobar dan, želio bih kavu i bocu vode."
+        },
+        {
+          "cueHr": "Pitaj konobara gdje je slobodan stol.",
+          "targetItalian": "Scusi, dov'è un tavolo libero?",
+          "acceptableVariants": [
+            "Scusi, c'è un tavolo libero?"
+          ],
+          "whyExplanationHr": "Koristi formalno scusi i muški rod un tavolo.",
+          "sampleAnswerHr": "Oprostite, gdje je slobodan stol?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.02.L2",
+        "moduleId": "A1.02",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: U kafiću, slastičarnici i restoranu",
+        "objectiveHr": "Usvojiti ključni rječnik i kolokacije za naručivanje napitaka, sendviča i slastica za šankom ili stolom.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "cafe_vocabulary",
+          "collocations",
+          "ordering_food"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kolokacije i običaji u talijanskom baru",
+        "conciseRuleHr": "Talijanski bar mijenja ponudu tijekom dana: ujutro se pije cappuccino i jede cornetto, a poslijepodne prevladava espresso ili čaša soka. Cijene su često niže ako piješ za šankom (al banco) nego ako sjediš za stolom (al tavolo). Korisne kolokacije uključuju un caffè macchiato, una spremuta d'arancia i senza zucchero.",
+        "quickHookHr": "U čemu je fora? Ako u Italiji nakon ručka naručiš cappuccino, konobar će odmah znati da si turist jer ga Talijani piju gotovo isključivo ujutro.",
+        "patternFormula": "al banco / al tavolo | un/una + piće + aggettivo (caldo, freddo, naturale)",
+        "patternTable": [
+          {
+            "cue": "za šankom",
+            "form": "al banco",
+            "example": "Prendo il caffè al banco."
+          },
+          {
+            "cue": "za stolom",
+            "form": "al tavolo",
+            "example": "Preferiamo sederci al tavolo."
+          },
+          {
+            "cue": "bez šećera",
+            "form": "senza zucchero",
+            "example": "Bevo il tè senza zucchero."
+          },
+          {
+            "cue": "s mlijekom",
+            "form": "macchiato / con latte",
+            "example": "Vorrei un caffè macchiato caldo."
+          },
+          {
+            "cue": "svježe cijeđeni sok",
+            "form": "una spremuta d'arancia",
+            "example": "La spremuta è fatta al momento."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Naručivanje 'kave s mlijekom'",
+            "croatianLogicHr": "U Hrvatskoj kažemo 'velika kava s mlijekom' ili 'kava s hladnim mlijekom'.",
+            "italianLogicHr": "U Italiji biraš između caffè macchiato (espresso s kapljicom mlijeka) i caffellatte (puno mlijeka, obično za doručak).",
+            "takeawayHr": "Za našu 'kavu s malo mlijeka' u Italiji traži un caffè macchiato."
+          },
+          {
+            "aspectHr": "Prijedlog za šank i stol",
+            "croatianLogicHr": "Kažemo 'za šankom' ili 'za stolom'.",
+            "italianLogicHr": "Talijanski spaja prijedlog a i član il u oblik al (al banco, al tavolo).",
+            "takeawayHr": "Zapamti gotove izraze al banco i al tavolo bez razmišljanja."
+          }
+        ],
+        "commonTrapsHr": [
+          "Riječ 'latte' sama po sebi znači obično mlijeko, a ne kava s mlijekom.",
+          "Imenica il menu (ili il menù) muškog je roda i ne mijenja se u množini.",
+          "Pridjev caldo slaže se s imenicom: un panino caldo, una spremuta fresca."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Vorrei un latte, per favore (kad želiš kavu s mlijekom).",
+            "right": "Vorrei un caffè macchiato, per favore.",
+            "explanationHr": "Ako naručiš samo 'un latte', dobit ćeš čašu običnog mlijeka bez kave."
+          },
+          {
+            "wrong": "Due cappuccini, per favore, in banco.",
+            "right": "Due cappuccini al banco, per favore.",
+            "explanationHr": "Lokacija u baru izražava se spojenim prijedlogom al (al banco, al tavolo)."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Prendiamo due cappuccini al banco o al tavolo?",
+            "translationHr": "Hoćemo li uzeti dva kapučina za šankom ili za stolom?",
+            "highlight": "al banco o al tavolo"
+          },
+          {
+            "italian": "Vorrei un panino caldo con prosciutto e formaggio.",
+            "translationHr": "Želio bih topli sendvič sa šunkom i sirom.",
+            "highlight": "panino caldo"
+          },
+          {
+            "italian": "Scusi, può portare il menu, per favore?",
+            "translationHr": "Oprostite, možete li donijeti jelovnik, molim?",
+            "highlight": "il menu"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il cappuccino",
+          "italian": "il cappuccino",
+          "meaningHr": "kapučino (kava s toplim mlijekom i pjenom)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Tradicionalno jutarnje piće s toplim mlijekom i pjenom; množina i cappuccini.",
+          "exampleItalian": "La mattina bevo sempre un cappuccino.",
+          "exampleHr": "Ujutro uvijek pijem kapučino."
+        },
+        {
+          "lemma": "la spremuta",
+          "italian": "la spremuta",
+          "meaningHr": "svježe cijeđeni sok",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Najčešće spremuta d'arancia (od naranče); množina le spremute.",
+          "exampleItalian": "Vorrei una spremuta d'arancia fresca.",
+          "exampleHr": "Želio bih svježe cijeđeni sok od naranče."
+        },
+        {
+          "lemma": "il panino",
+          "italian": "il panino",
+          "meaningHr": "sendvič",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Jednina je il panino, a množina i panini.",
+          "exampleItalian": "Prendo un panino con mozzarella e pomodoro.",
+          "exampleHr": "Uzimam sendvič s mozzarellom i rajčicom."
+        },
+        {
+          "lemma": "il menu",
+          "italian": "il menu",
+          "meaningHr": "jelovnik",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Može se pisati i il menù; ne mijenja oblik u množini.",
+          "exampleItalian": "Ecco il menu del pranzo.",
+          "exampleHr": "Evo jelovnika za ručak."
+        },
+        {
+          "lemma": "il bicchiere",
+          "italian": "il bicchiere",
+          "meaningHr": "čaša",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Imenica muškog roda na -e; množina glasi i bicchieri.",
+          "exampleItalian": "Mi porta un bicchiere d'acqua, per favore?",
+          "exampleHr": "Možete li mi donijeti čašu vode, molim?"
+        },
+        {
+          "lemma": "la bottiglia",
+          "italian": "la bottiglia",
+          "meaningHr": "boca",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Imenica ženskog roda; množina le bottiglie.",
+          "exampleItalian": "Prendiamo una bottiglia di acqua frizzante.",
+          "exampleHr": "Uzimamo bocu gazirane vode."
+        },
+        {
+          "lemma": "il piatto",
+          "italian": "il piatto",
+          "meaningHr": "tanjur, jelo",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Označava i posudu (tanjur) i jelo na jelovniku (il piatto del giorno).",
+          "exampleItalian": "Qual è il piatto del giorno?",
+          "exampleHr": "Koje je jelo dana?"
+        },
+        {
+          "lemma": "caldo",
+          "italian": "caldo",
+          "meaningHr": "topao, vruć",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Slaže se u rodu i broju (calda, caldi, calde); ne brkati s 'vruće mi je' (ho caldo).",
+          "exampleItalian": "Il panino è ancora caldo.",
+          "exampleHr": "Sendvič je još topao."
+        },
+        {
+          "lemma": "lo zucchero",
+          "italian": "lo zucchero",
+          "meaningHr": "šećer",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ispred z u muškom rodu stoji član lo.",
+          "exampleItalian": "Bevo il caffè amaro, senza zucchero.",
+          "exampleHr": "Pijem gorku kavu, bez šećera."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Ana i Luka ulaze u bar blizu trga Piazza Navona i biraju hoće li sjesti ili popiti kavu na brzinu.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Luka",
+            "italian": "Ana, prendiamo il caffè al banco o ci sediamo al tavolo?",
+            "translationHr": "Ana, hoćemo li popiti kavu za šankom ili ćemo sjesti za stol?",
+            "noteHr": "Al banco je brže i jeftinije u Italiji."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Oggi abbiamo tempo, preferisco un tavolo fuori al sole.",
+            "translationHr": "Danas imamo vremena, radije bih stol vani na suncu.",
+            "noteHr": "Al sole znači na suncu."
+          },
+          {
+            "speaker": "Cameriere",
+            "italian": "Buongiorno ragazzi! Ecco il menu. Cosa desiderate?",
+            "translationHr": "Dobro jutro, društvo! Evo jelovnika. Što želite?",
+            "noteHr": "Cameriere se obraća s voi (desiderate) jer su dvoje."
+          },
+          {
+            "speaker": "Ana",
+            "italian": "Io vorrei un cappuccino senza zucchero e una spremuta d'arancia.",
+            "translationHr": "Ja bih kapučino bez šećera i svježe cijeđeni sok od naranče.",
+            "noteHr": "Senza zucchero = bez šećera."
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Per me un caffè macchiato caldo e un panino con prosciutto.",
+            "translationHr": "Za mene topla kava s malo mlijeka i sendvič sa šunkom.",
+            "noteHr": "Per me = za mene (vrlo prirodan način naručivanja)."
+          },
+          {
+            "speaker": "Cameriere",
+            "italian": "Perfetto! Porto subito anche due bicchieri d'acqua naturale.",
+            "translationHr": "Savršeno! Odmah donosim i dvije čaše negazirane vode.",
+            "noteHr": "Bicchieri je množina od il bicchiere."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Al bar di solito bevo il caffè ___ banco.",
+          "answer": "al",
+          "distractors": [
+            "in",
+            "su",
+            "da"
+          ],
+          "translationHr": "U baru obično pijem kavu za šankom.",
+          "grammarTag": "collocations",
+          "explanationHr": "Izraz 'za šankom' na talijanskom glasi al banco.",
+          "whyExplanationHr": "Prijedlog a spaja se s članom il u al kad označava mjesto u baru."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non uso mai ___ zucchero nel tè.",
+          "answer": "lo",
+          "distractors": [
+            "il",
+            "la",
+            "l'"
+          ],
+          "translationHr": "Nikad ne stavljam šećer u čaj.",
+          "grammarTag": "definite_articles",
+          "explanationHr": "Imenica zucchero počinje slovom z, pa u muškom rodu dobiva član lo.",
+          "whyExplanationHr": "Ispred z, x, y, gn, ps i s+suglasnik muški rod uvijek uzima lo."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Vorrei due ___ d'acqua fresca, per favore.",
+          "answer": "bicchieri",
+          "distractors": [
+            "bicchiere",
+            "bicchiera",
+            "bicchiero"
+          ],
+          "translationHr": "Želio bih dvije čaše svježe vode, molim.",
+          "grammarTag": "noun_gender_plural",
+          "explanationHr": "Imenice na -e u množini prelaze na -i, pa je množina od bicchiere oblik bicchieri.",
+          "whyExplanationHr": "Broj due traži množinu imenice, a -e prelazi u -i neovisno o rodu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La mattina bevo sempre una ___ d'arancia.",
+          "answer": "spremuta",
+          "distractors": [
+            "spremuto",
+            "spremute",
+            "spremuti"
+          ],
+          "translationHr": "Ujutro uvijek pijem svježe cijeđeni sok od naranče.",
+          "grammarTag": "cafe_vocabulary",
+          "explanationHr": "Član una pokazuje da je imenica u jednini ženskog roda (spremuta).",
+          "whyExplanationHr": "Svježe cijeđeni sok u talijanskom je imenica ženskog roda la spremuta."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "bere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ sempre il caffè senza zucchero.",
+          "conjugatedAnswer": "bevo",
+          "distractors": [
+            "bevi",
+            "beve",
+            "bere"
+          ],
+          "translationHr": "Ja uvijek pijem kavu bez šećera.",
+          "explanationHr": "Glagol bere (piti) ima osnovu bev-, pa je 1. lice jednine bevo.",
+          "whyExplanationHr": "Iako je infinitiv skraćen na bere, svi oblici prezenta grade se od osnove bev-."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "portare",
+          "tense": "presente indicativo",
+          "person": "lui/lei",
+          "contextSentenceWithBlank": "Il cameriere ___ subito il menu.",
+          "conjugatedAnswer": "porta",
+          "distractors": [
+            "porto",
+            "porti",
+            "portano"
+          ],
+          "translationHr": "Konobar odmah donosi jelovnik.",
+          "explanationHr": "Pravilni glagol na -are (portare) u 3. licu jednine završava na -a: porta.",
+          "whyExplanationHr": "Subjekt il cameriere je u jednini, pa glagol dobiva nastavak -a."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "preferire",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ un tavolo tranquillo dentro il bar.",
+          "conjugatedAnswer": "preferisco",
+          "distractors": [
+            "prefero",
+            "preferisci",
+            "preferiamo"
+          ],
+          "translationHr": "Ja više volim miran stol unutar bara.",
+          "explanationHr": "Glagol preferire u jednini dobiva umetak -isc-, pa 1. lice glasi preferisco.",
+          "whyExplanationHr": "Mnogi glagoli na -ire (preferire, capire, finire) u 1., 2., 3. licu jd. i 3. mn. imaju -isc-."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "prendere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ due panini caldi e una bottiglia d'acqua.",
+          "conjugatedAnswer": "prendiamo",
+          "distractors": [
+            "prendo",
+            "prendete",
+            "prendono"
+          ],
+          "translationHr": "Mi uzimamo dva topla sendviča i bocu vode.",
+          "explanationHr": "U 1. licu množine svi pravilni glagoli završavaju na -iamo: prendiamo.",
+          "whyExplanationHr": "Nastavak -iamo zajednički je za sve tri glagolske skupine (-are, -ere, -ire)."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Želio bih kavu s malo mlijeka za šankom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Vorrei un caffè macchiato al banco.",
+          "acceptableVariants": [
+            "Vorrei un caffè macchiato al banco, per favore.",
+            "Prendo un caffè macchiato al banco."
+          ],
+          "keyGrammarPointHr": "Kolokacije caffè macchiato i al banco."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Pijem kavu bez šećera.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Bevo il caffè senza zucchero.",
+          "acceptableVariants": [
+            "Io bevo il caffè senza zucchero.",
+            "Prendo il caffè senza zucchero."
+          ],
+          "keyGrammarPointHr": "Glagol bere u 1. licu jednine (bevo)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Oprostite, možete li donijeti jelovnik?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, può portare il menu?",
+          "acceptableVariants": [
+            "Scusi, può portare il menu, per favore?",
+            "Scusi, ci porta il menu?"
+          ],
+          "keyGrammarPointHr": "Formalno obraćanje uz il menu."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Naruči kapučino i svježi sok od naranče za stolom.",
+          "targetItalian": "Vorrei un cappuccino e una spremuta d'arancia al tavolo.",
+          "acceptableVariants": [
+            "Prendiamo un cappuccino e una spremuta d'arancia al tavolo."
+          ],
+          "whyExplanationHr": "Pazi na ženski rod una spremuta i spojeni prijedlog al tavolo.",
+          "sampleAnswerHr": "Želio bih kapučino i svježi sok od naranče za stolom."
+        },
+        {
+          "cueHr": "Reci konobaru da želiš topli sendvič sa šunkom.",
+          "targetItalian": "Vorrei un panino caldo con prosciutto.",
+          "acceptableVariants": [
+            "Prendo un panino caldo con il prosciutto."
+          ],
+          "whyExplanationHr": "Pridjev caldo stoji iza imenice panino i slaže se u rodu.",
+          "sampleAnswerHr": "Želio bih topli sendvič sa šunkom."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.02.L3",
+        "moduleId": "A1.02",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Naručivanje u restoranu, članovi i množina u praksi",
+        "objectiveHr": "Povezati određene i neodređene članove, množinu imenica i strukturu obroka pri naručivanju u talijanskom restoranu.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "definite_articles",
+          "noun_gender_plural",
+          "italian_meal_structure",
+          "vorrei"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Sljedovi jela, množina i članovi u restoranu",
+        "conciseRuleHr": "Talijanski ručak ili večera tradicionalno se sastoje od predjela (antipasto), prvog jela s tjesteninom ili rižom (primo), glavnog jela s mesom ili ribom (secondo), priloga (contorno) i deserta (dolce). Kod naručivanja za više osoba važno je točno tvoriti množinu imenica i paziti na članove ispred samoglasnika i skupine sp/st.",
+        "quickHookHr": "U čemu je fora? U Italiji 'primo' nije glavno jelo, nego tjestenina ili rižoto, a prilog (contorno) gotovo se uvijek naručuje odvojeno od mesa ili ribe.",
+        "patternFormula": "Come antipasto / primo / secondo + prendo / vorrei + imenica",
+        "patternTable": [
+          {
+            "cue": "predjelo",
+            "form": "l'antipasto (gli antipasti)",
+            "example": "Come antipasto prendiamo le bruschette."
+          },
+          {
+            "cue": "prvo jelo",
+            "form": "il primo (i primi)",
+            "example": "Come primo vorrei gli spaghetti."
+          },
+          {
+            "cue": "glavno jelo",
+            "form": "il secondo (i secondi)",
+            "example": "Come secondo prendo il pesce."
+          },
+          {
+            "cue": "prilog",
+            "form": "il contorno (i contorni)",
+            "example": "Di contorno vorrei l'insalata mista."
+          },
+          {
+            "cue": "desert",
+            "form": "il dolce (i dolci)",
+            "example": "I dolci della casa sono ottimi."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Raspored jela",
+            "croatianLogicHr": "U hrvatskim restoranima glavno jelo najčešće već uključuje prilog.",
+            "italianLogicHr": "U Italiji su primo (tjestenina) i secondo (meso/riba) odvojeni sljedovi, a contorno (prilog) se naručuje posebno.",
+            "takeawayHr": "Ne moraš naručiti sve sljedove — sasvim je normalno uzeti samo primo i contorno."
+          },
+          {
+            "aspectHr": "Množina tjestenine",
+            "croatianLogicHr": "U hrvatskom kažemo 'špageti' kao množinu, a 'tjestenina' kao jedninu.",
+            "italianLogicHr": "U talijanskom su nazivi tjestenine uglavnom u množini s članom gli ili i/le (gli spaghetti, le tagliatelle).",
+            "takeawayHr": "Ispred spaghetti u muškom rodu množine uvijek stoji član gli (gli spaghetti)."
+          }
+        ],
+        "commonTrapsHr": [
+          "Riječ spaghetti počinje s sp-, pa u množini ima član gli (gli spaghetti), a ne i.",
+          "Za vino i vodu koristi se muški rod il vino i ženski rod l'acqua, a ne obrnuto.",
+          "Imenica il dolce u množini prelazi u i dolci (meko c ostaje u izgovoru)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Vorrei i spaghetti alla carbonara.",
+            "right": "Vorrei gli spaghetti alla carbonara.",
+            "explanationHr": "Imenica spaghetti počinje na s + suglasnik, pa u množini muškog roda traži član gli."
+          },
+          {
+            "wrong": "Prendo una vino rosso.",
+            "right": "Prendo un vino rosso.",
+            "explanationHr": "Vino je u talijanskom muškog roda (il vino), pa traži muški član un."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Come primo prendo gli spaghetti al pomodoro.",
+            "translationHr": "Kao prvo jelo uzimam špagete s rajčicom.",
+            "highlight": "gli spaghetti"
+          },
+          {
+            "italian": "Per secondo vorrei il pollo con le patate.",
+            "translationHr": "Za glavno jelo želio bih piletinu s krumpirom.",
+            "highlight": "le patate"
+          },
+          {
+            "italian": "Prendiamo una birra piccola e due bicchieri di vino.",
+            "translationHr": "Uzimamo malo pivo i dvije čaše vina.",
+            "highlight": "una birra"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "l'antipasto",
+          "italian": "l'antipasto",
+          "meaningHr": "predjelo",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je gli antipasti jer počinje samoglasnikom.",
+          "exampleItalian": "Dividiamo un antipasto misto.",
+          "exampleHr": "Podijelit ćemo miješano predjelo."
+        },
+        {
+          "lemma": "il primo",
+          "italian": "il primo",
+          "meaningHr": "prvo jelo (tjestenina, rižoto, juha)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Skraćeno od il primo piatto.",
+          "exampleItalian": "Come primo vorrei le tagliatelle.",
+          "exampleHr": "Kao prvo jelo želio bih tagliatelle."
+        },
+        {
+          "lemma": "il secondo",
+          "italian": "il secondo",
+          "meaningHr": "glavno jelo (meso ili riba)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Skraćeno od il secondo piatto.",
+          "exampleItalian": "Come secondo prendo il pesce alla griglia.",
+          "exampleHr": "Kao glavno jelo uzimam ribu na žaru."
+        },
+        {
+          "lemma": "il contorno",
+          "italian": "il contorno",
+          "meaningHr": "prilog",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Npr. insalata (salata) ili patate al forno (pečeni krumpir).",
+          "exampleItalian": "Di contorno prendo l'insalata verde.",
+          "exampleHr": "Kao prilog uzimam zelenu salatu."
+        },
+        {
+          "lemma": "il dolce",
+          "italian": "il dolce",
+          "meaningHr": "desert, kolač",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi i dolci.",
+          "exampleItalian": "Che dolci avete oggi?",
+          "exampleHr": "Koje deserte imate danas?"
+        },
+        {
+          "lemma": "il vino",
+          "italian": "il vino",
+          "meaningHr": "vino",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U talijanskom je muškog roda: vino rosso (crno) ili vino bianco (bijelo).",
+          "exampleItalian": "Vorrei un calice di vino rosso.",
+          "exampleHr": "Želio bih čašu crnog vina."
+        },
+        {
+          "lemma": "la birra",
+          "italian": "la birra",
+          "meaningHr": "pivo",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U talijanskom je ženskog roda (la birra); može biti alla spina (točeno) ili in bottiglia.",
+          "exampleItalian": "Prendo una birra media alla spina.",
+          "exampleHr": "Uzimam srednje točeno pivo."
+        },
+        {
+          "lemma": "l'olio",
+          "italian": "l'olio",
+          "meaningHr": "ulje",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Muškog je roda; za stolom se često traži l'olio d'oliva (maslinovo ulje).",
+          "exampleItalian": "Può portare l'olio d'oliva?",
+          "exampleHr": "Možete li donijeti maslinovo ulje?"
+        },
+        {
+          "lemma": "il sale",
+          "italian": "il sale",
+          "meaningHr": "sol",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U talijanskom je muškog roda (il sale), dok je u hrvatskom ženskog roda.",
+          "exampleItalian": "Scusi, mi passa il sale?",
+          "exampleHr": "Oprostite, možete li mi dodati sol?"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Večera u maloj rimskoj trattoriji blizu bara Sant'Eustachio. Elena i Ivan naručuju večeru.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Cameriere",
+            "italian": "Buonasera! Siete pronti per ordinare?",
+            "translationHr": "Dobra večer! Jeste li spremni za narudžbu?",
+            "noteHr": "Siete pronti = jeste li spremni (2. lice množine)."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Sì, grazie. Come antipasto dividiamo una bruschetta al pomodoro.",
+            "translationHr": "Da, hvala. Kao predjelo dijelimo bruschettu s rajčicom.",
+            "noteHr": "Dividiamo = dijelimo."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "E come primo io vorrei gli spaghetti cacio e pepe.",
+            "translationHr": "A kao prvo jelo ja bih špagete sa sirom i paprom.",
+            "noteHr": "Cacio e pepe je klasično rimsko jelo."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Per me invece una pasta all'amatriciana e un'insalata come contorno.",
+            "translationHr": "Za mene pak tjesteninu all'amatriciana i salatu kao prilog.",
+            "noteHr": "Invece ističe suprotnost ili izbor druge osobe."
+          },
+          {
+            "speaker": "Cameriere",
+            "italian": "Ottima scelta! E da bere cosa portiamo?",
+            "translationHr": "Odličan izbor! A što donosimo za piće?",
+            "noteHr": "Da bere = za piće."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Una bottiglia d'acqua naturale, una birra piccola e due bicchieri di vino rosso.",
+            "translationHr": "Bocu negazirane vode, malo pivo i dvije čaše crnog vina.",
+            "noteHr": "Obrati pozornost na rodove: una birra (ž. r.) i vino rosso (m. r.)."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Come primo piatto prendo ___ spaghetti al pomodoro.",
+          "answer": "gli",
+          "distractors": [
+            "i",
+            "le",
+            "lo"
+          ],
+          "translationHr": "Kao prvo jelo uzimam špagete s rajčicom.",
+          "grammarTag": "definite_articles",
+          "explanationHr": "Spaghetti je množina muškog roda na s + suglasnik, pa zahtijeva član gli.",
+          "whyExplanationHr": "Član gli odgovara množini od lo (lo -> gli)."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Vorrei una ___ fredda e un calice di vino bianco.",
+          "answer": "birra",
+          "distractors": [
+            "birro",
+            "birre",
+            "birri"
+          ],
+          "translationHr": "Želio bih hladno pivo i čašu bijelog vina.",
+          "grammarTag": "noun_gender_plural",
+          "explanationHr": "Član una i pridjev fredda traže imenicu ženskog roda u jednini: birra.",
+          "whyExplanationHr": "Za razliku od hrvatskog srednjeg roda, pivo je u talijanskom ženskog roda."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Scusi, può portare ___ olio e il sale?",
+          "answer": "l'",
+          "distractors": [
+            "il",
+            "lo",
+            "la"
+          ],
+          "translationHr": "Oprostite, možete li donijeti ulje i sol?",
+          "grammarTag": "definite_articles",
+          "explanationHr": "Olio počinje samoglasnikom, pa određeni član glasi l'.",
+          "whyExplanationHr": "Ispred svih imenica u jednini koje počinju samoglasnikom ide l'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Che ___ buoni abbiamo nel menu stasera?",
+          "answer": "dolci",
+          "distractors": [
+            "dolce",
+            "dolca",
+            "dolco"
+          ],
+          "translationHr": "Koje fine deserte imamo večeras na jelovniku?",
+          "grammarTag": "noun_gender_plural",
+          "explanationHr": "Pridjev buoni u množini traži i imenicu u množini: il dolce -> i dolci.",
+          "whyExplanationHr": "Imenice na -e u množini prelaze na -i."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "mangiare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Stasera io ___ solo un secondo con contorno.",
+          "conjugatedAnswer": "mangio",
+          "distractors": [
+            "mangi",
+            "mangia",
+            "mangiamo"
+          ],
+          "translationHr": "Večeras jedem samo glavno jelo s prilogom.",
+          "explanationHr": "Glagol mangiare u 1. licu jednine glasi mangio.",
+          "whyExplanationHr": "Slovo i iz osnove mangi- ostaje u 1. licu jednine ispred -o."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "ordinare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ subito perché abbiamo molta fame.",
+          "conjugatedAnswer": "ordiniamo",
+          "distractors": [
+            "ordino",
+            "ordinate",
+            "ordinano"
+          ],
+          "translationHr": "Mi naručujemo odmah jer smo jako gladni.",
+          "explanationHr": "Za 1. lice množine (noi) glagol ordinare dobiva nastavak -iamo: ordiniamo.",
+          "whyExplanationHr": "U 1. licu množine svi pravilni glagoli završavaju na -iamo."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "volere",
+          "tense": "condizionale presente",
+          "person": "io",
+          "contextSentenceWithBlank": "Come antipasto io ___ due bruschette.",
+          "conjugatedAnswer": "vorrei",
+          "distractors": [
+            "voglio",
+            "vuoi",
+            "vorrebbe"
+          ],
+          "translationHr": "Kao predjelo želio bih dvije bruschette.",
+          "explanationHr": "Uljudno naručivanje u 1. licu jednine traži oblik vorrei.",
+          "whyExplanationHr": "Vorrei je najčešći i najpristojniji oblik pri naručivanju jela."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "bere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I nostri amici ___ una bottiglia di vino rosso.",
+          "conjugatedAnswer": "bevono",
+          "distractors": [
+            "bevo",
+            "beviamo",
+            "bevete"
+          ],
+          "translationHr": "Naši prijatelji piju bocu crnog vina.",
+          "explanationHr": "Treće lice množine glagola bere glasi bevono.",
+          "whyExplanationHr": "Subjekt i nostri amici je u 3. licu množine, pa ide nastavak -ono na osnovu bev-."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Kao prvo jelo uzimam špagete.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Come primo prendo gli spaghetti.",
+          "acceptableVariants": [
+            "Come primo piatto prendo gli spaghetti.",
+            "Per primo vorrei gli spaghetti."
+          ],
+          "keyGrammarPointHr": "Izraz come primo i član gli ispred spaghetti."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Uzimamo bocu crnog vina i salatu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Prendiamo una bottiglia di vino rosso e un'insalata.",
+          "acceptableVariants": [
+            "Vorremmo una bottiglia di vino rosso e un'insalata.",
+            "Prendiamo una bottiglia di vino rosso e l'insalata."
+          ],
+          "keyGrammarPointHr": "Muški rod vino rosso i ženski rod un'insalata."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Oprostite, možete li donijeti sol i ulje?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, può portare il sale e l'olio?",
+          "acceptableVariants": [
+            "Scusi, ci porta il sale e l'olio?",
+            "Scusi, posso avere il sale e l'olio?"
+          ],
+          "keyGrammarPointHr": "Obje su imenice u talijanskom muškog roda: il sale, l'olio."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Naruči predjelo i glavno jelo konobaru u restoranu.",
+          "targetItalian": "Come antipasto vorrei una bruschetta e come secondo prendo il pesce.",
+          "acceptableVariants": [
+            "Per antipasto prendo una bruschetta e per secondo vorrei il pesce."
+          ],
+          "whyExplanationHr": "Koristi come antipasto / come secondo i izmjenjuj vorrei i prendo.",
+          "sampleAnswerHr": "Kao predjelo želio bih bruskete, a kao glavno jelo uzimam ribu."
+        },
+        {
+          "cueHr": "Naruči jedno pivo i jedno bijelo vino za stol.",
+          "targetItalian": "Vorrei una birra e un vino bianco, per favore.",
+          "acceptableVariants": [
+            "Prendiamo una birra e un bicchiere di vino bianco."
+          ],
+          "whyExplanationHr": "Pazi na različit rod: una birra (ž. r.) i un vino (m. r.).",
+          "sampleAnswerHr": "Želio bih jedno pivo i jedno bijelo vino, molim."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.02.L4",
+        "moduleId": "A1.02",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Za stolom, posebne želje i plaćanje računa",
+        "objectiveHr": "Prirodno komunicirati s konobarom tijekom obroka, zatražiti račun te platiti karticom ili gotovinom uz poštapalice.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "restaurant_pragmatics",
+          "asking_for_bill",
+          "polite_requests"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Pragmatika u restoranu: od sitnih molbi do računa",
+        "conciseRuleHr": "Za prirodan razgovor s konobarom važni su kratki pozivi (Scusi, Senta), brze potvrde (Certo, Subito, Ecco a Lei) i ljubazno traženje računa (Il conto, per favore). U Italiji se na računu često nalazi stavka coperto (naknada za stol, kruh i pribor), a plaćanje se obavlja karticom (con la carta) ili gotovinom (in contanti).",
+        "quickHookHr": "U čemu je fora? Kad ti konobar nešto donese i kaže 'Ecco a Lei' (Izvolite), najprirodniji odgovor nije duga rečenica, nego kratko i toplo 'Grazie mille!'.",
+        "patternFormula": "Scusi / Senta, + posso avere... / mi porta... | Il conto, per favore.",
+        "patternTable": [
+          {
+            "cue": "privlačenje pažnje",
+            "form": "Scusi! / Senta!",
+            "example": "Scusi, mi porta un tovagliolo?"
+          },
+          {
+            "cue": "traženje računa",
+            "form": "Il conto, per favore.",
+            "example": "Scusi, possiamo avere il conto?"
+          },
+          {
+            "cue": "način plaćanja",
+            "form": "con la carta / in contanti",
+            "example": "Posso pagare con la carta?"
+          },
+          {
+            "cue": "pohvala jelu",
+            "form": "È tutto buonissimo!",
+            "example": "Complimenti, è tutto buonissimo!"
+          },
+          {
+            "cue": "odgovor konobara",
+            "form": "Subito! / Ecco a Lei.",
+            "example": "Subito, signora, ecco a Lei il conto."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Plaćanje karticom ili gotovinom",
+            "croatianLogicHr": "U hrvatskom kažemo 'karticom' (instrumental) ili 'u gotovini'.",
+            "italianLogicHr": "Talijanski koristi prijedloge: con la carta (s karticom) i in contanti (u gotovini).",
+            "takeawayHr": "Zapamti parove: pagare con la carta i pagare in contanti."
+          },
+          {
+            "aspectHr": "Stavka 'coperto'",
+            "croatianLogicHr": "U Hrvatskoj se pribor i postavljanje stola obično ne naplaćuju posebno.",
+            "italianLogicHr": "U talijanskim restoranima il coperto je uobičajena naknada po osobi za postavljeni stol i kruh.",
+            "takeawayHr": "Ako vidiš il coperto na računu, to je normalna praksa, a ne pogreška."
+          }
+        ],
+        "commonTrapsHr": [
+          "Imenica i contanti (gotovina) gotovo se uvijek koristi u množini: in contanti.",
+          "Ne govori 'Scusa' nepoznatom konobaru ako ste na Vi — koristi formalni oblik 'Scusi'.",
+          "Izraz 'Il conto' koristi se za račun u restoranu, a 'lo scontrino' za račun na blagajni u baru."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Posso pagare con contante?",
+            "right": "Posso pagare in contanti?",
+            "explanationHr": "Izraz za plaćanje gotovinom u talijanskom glasi in contanti (uvijek u množini)."
+          },
+          {
+            "wrong": "Scusa, il conto per favore (nepoznatom konobaru).",
+            "right": "Scusi, il conto per favore.",
+            "explanationHr": "Osoblju u restoranu obraćamo se s formalnim Scusi, a ne neformalnim Scusa."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Scusi, posso avere un altro tovagliolo?",
+            "translationHr": "Oprostite, mogu li dobiti još jedan ubrus?",
+            "highlight": "posso avere"
+          },
+          {
+            "italian": "Era tutto buonissimo, grazie mille!",
+            "translationHr": "Sve je bilo izvrsno, puno hvala!",
+            "highlight": "buonissimo"
+          },
+          {
+            "italian": "Paghiamo con la carta o in contanti?",
+            "translationHr": "Plaćamo li karticom ili gotovinom?",
+            "highlight": "con la carta"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il resto",
+          "italian": "il resto",
+          "meaningHr": "ostatak novca",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Izraz 'Tenga il resto' znači 'Zadržite ostatak'.",
+          "exampleItalian": "Grazie, tenga pure il resto.",
+          "exampleHr": "Hvala, slobodno zadržite ostatak."
+        },
+        {
+          "lemma": "la carta",
+          "italian": "la carta",
+          "meaningHr": "kartica (bankovna)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U kontekstu plaćanja znači la carta di credito / bancomat.",
+          "exampleItalian": "Posso pagare con la carta?",
+          "exampleHr": "Mogu li platiti karticom?"
+        },
+        {
+          "lemma": "i contanti",
+          "italian": "i contanti",
+          "meaningHr": "gotovina",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Najčešće se koristi u izrazu pagare in contanti.",
+          "exampleItalian": "Oggi preferisco pagare in contanti.",
+          "exampleHr": "Danas radije plaćam gotovinom."
+        },
+        {
+          "lemma": "la forchetta",
+          "italian": "la forchetta",
+          "meaningHr": "vilica",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Množina glasi le forchette (čuva se tvrdi izgovor k).",
+          "exampleItalian": "Mi scusi, manca una forchetta.",
+          "exampleHr": "Oprostite, nedostaje jedna vilica."
+        },
+        {
+          "lemma": "il coltello",
+          "italian": "il coltello",
+          "meaningHr": "nož",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi i coltelli.",
+          "exampleItalian": "Questo coltello è sul tavolo.",
+          "exampleHr": "Ovaj nož je na stolu."
+        },
+        {
+          "lemma": "il tovagliolo",
+          "italian": "il tovagliolo",
+          "meaningHr": "ubrus, salveta",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina glasi i tovaglioli.",
+          "exampleItalian": "Vorrei un altro tovagliolo, per favore.",
+          "exampleHr": "Želio bih još jedan ubrus, molim."
+        },
+        {
+          "lemma": "senta",
+          "italian": "senta",
+          "meaningHr": "oprostite / čujte (formalno)",
+          "partOfSpeechHr": "glagol (imperativ)",
+          "usageNoteHr": "Pristojan način za dozivanje konobara ili prodavača na Vi.",
+          "exampleItalian": "Senta, possiamo avere il conto?",
+          "exampleHr": "Oprostite, možemo li dobiti račun?"
+        },
+        {
+          "lemma": "subito",
+          "italian": "subito",
+          "meaningHr": "odmah",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Najčešći odgovor konobara kad potvrđuje narudžbu.",
+          "exampleItalian": "Arrivo subito con i caffè.",
+          "exampleHr": "Odmah dolazim s kavama."
+        },
+        {
+          "lemma": "buonissimo",
+          "italian": "buonissimo",
+          "meaningHr": "izvrstan, preukusan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Apsolutni superlativ od buono; slaže se u rodu i broju.",
+          "exampleItalian": "Questo tiramisù è buonissimo!",
+          "exampleHr": "Ovaj tiramisu je preukusan!"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Kraj večere u rimskoj trattoriji. Marko traži dodatni ubrus, hvali večeru i plaća račun.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Marko",
+            "italian": "Scusi, senta, posso avere un altro tovagliolo e una forchetta?",
+            "translationHr": "Oprostite, mogu li dobiti još jedan ubrus i vilicu?",
+            "noteHr": "Scusi i senta su pristojni načini za privlačenje pažnje."
+          },
+          {
+            "speaker": "Cameriere",
+            "italian": "Certamente, arrivo subito! Ecco a Lei.",
+            "translationHr": "Svakako, odmah dolazim! Izvolite.",
+            "noteHr": "Ecco a Lei je formalni izraz za 'Izvolite'."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Grazie mille! La pasta era davvero buonissima.",
+            "translationHr": "Puno hvala! Tjestenina je bila stvarno izvrsna.",
+            "noteHr": "Davvero = stvarno, zaista."
+          },
+          {
+            "speaker": "Cameriere",
+            "italian": "Mi fa molto piacere! Desidera un caffè o un dolce?",
+            "translationHr": "Jako mi je drago! Želite li kavu ili desert?",
+            "noteHr": "Mi fa piacere = drago mi je."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "No, grazie, va bene così. Possiamo avere il conto, per favore?",
+            "translationHr": "Ne, hvala, u redu je tako. Možemo li dobiti račun, molim?",
+            "noteHr": "Va bene così = u redu je tako (pristojno odbijanje)."
+          },
+          {
+            "speaker": "Cameriere",
+            "italian": "Subito! Ecco il conto. Paga con la carta o in contanti?",
+            "translationHr": "Odmah! Evo računa. Plaćate li karticom ili gotovinom?",
+            "noteHr": "Paga je 3. lice jednine za formalno Lei."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Pago con la carta, grazie. Buona serata!",
+            "translationHr": "Plaćam karticom, hvala. Ugodnu večer!",
+            "noteHr": "Buona serata se kaže pri odlasku navečer."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Scusi, posso pagare ___ la carta di credito?",
+          "answer": "con",
+          "distractors": [
+            "in",
+            "per",
+            "di"
+          ],
+          "translationHr": "Oprostite, mogu li platiti kreditnom karticom?",
+          "grammarTag": "asking_for_bill",
+          "explanationHr": "Uz karticu u talijanskom se koristi prijedlog con (pagare con la carta).",
+          "whyExplanationHr": "Za razliku od gotovine (in contanti), sredstvo poput kartice traži prijedlog con."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non ho la carta oggi, pago ___ contanti.",
+          "answer": "in",
+          "distractors": [
+            "con",
+            "a",
+            "su"
+          ],
+          "translationHr": "Danas nemam karticu, plaćam gotovinom.",
+          "grammarTag": "asking_for_bill",
+          "explanationHr": "Gotovina uvijek ide s prijedlogom in: pagare in contanti.",
+          "whyExplanationHr": "In contanti je ustaljeni izraz za plaćanje novčanicama."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___, mi porta un coltello pulito, per favore?",
+          "answer": "Senta",
+          "distractors": [
+            "Senti",
+            "Sento",
+            "Sentono"
+          ],
+          "translationHr": "Oprostite, možete li mi donijeti čist nož, molim?",
+          "grammarTag": "polite_requests",
+          "explanationHr": "Konobaru na Vi obraćamo se formalnim imperativom Senta.",
+          "whyExplanationHr": "Senti je za ti, dok je Senta formalni oblik za Lei."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Complimenti, il tiramisù è ___!",
+          "answer": "buonissimo",
+          "distractors": [
+            "buonissima",
+            "buonissimi",
+            "buono male"
+          ],
+          "translationHr": "Pohvale, tiramisu je preukusan!",
+          "grammarTag": "restaurant_pragmatics",
+          "explanationHr": "Imenica tiramisù je muškog roda u jednini, pa se pridjev slaže u obliku buonissimo.",
+          "whyExplanationHr": "Pridjevi na -issimo mijenjaju nastavak prema rodu i broju imenice."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "pagare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Oggi ___ io il conto con la carta.",
+          "conjugatedAnswer": "pago",
+          "distractors": [
+            "paghi",
+            "paga",
+            "paghiamo"
+          ],
+          "translationHr": "Danas ja plaćam račun karticom.",
+          "explanationHr": "Prvo lice jednine glagola pagare glasi pago.",
+          "whyExplanationHr": "Slovo h se kod pagare dodaje samo ispred -i i -e (paghi, paghiamo), ne ispred -o."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "potere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Scusi, ___ avere il conto, per favore?",
+          "conjugatedAnswer": "possiamo",
+          "distractors": [
+            "posso",
+            "può",
+            "potete"
+          ],
+          "translationHr": "Oprostite, možemo li dobiti račun, molim?",
+          "explanationHr": "Nepravilni glagol potere u 1. licu množine glasi possiamo.",
+          "whyExplanationHr": "Kad smo u društvu, uobičajeno je pitati u množini: possiamo avere...?"
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Scusi, posso ___ un bicchiere d'acqua naturale?",
+          "conjugatedAnswer": "avere",
+          "distractors": [
+            "ho",
+            "ha",
+            "abbiamo"
+          ],
+          "translationHr": "Oprostite, mogu li dobiti čašu negazirane vode?",
+          "explanationHr": "Iza modalnog glagola posso dolazi infinitiv avere.",
+          "whyExplanationHr": "Nakon glagola potere drugi glagol uvijek ostaje u infinitivu."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "lui/lei",
+          "contextSentenceWithBlank": "Questo caffè ___ davvero buonissimo!",
+          "conjugatedAnswer": "è",
+          "distractors": [
+            "sono",
+            "sei",
+            "siamo"
+          ],
+          "translationHr": "Ova kava je stvarno izvrsna!",
+          "explanationHr": "Za 3. lice jednine (questo caffè) koristi se oblik è.",
+          "whyExplanationHr": "Jednina predmeta ili jela uvijek traži 3. lice jednine è."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Oprostite, možemo li dobiti račun?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, possiamo avere il conto?",
+          "acceptableVariants": [
+            "Scusi, possiamo avere il conto, per favore?",
+            "Scusi, il conto, per favore."
+          ],
+          "keyGrammarPointHr": "Formalno Scusi + possiamo avere il conto."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Mogu li platiti karticom?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Posso pagare con la carta?",
+          "acceptableVariants": [
+            "Posso pagare con la carta di credito?",
+            "Si può pagare con la carta?"
+          ],
+          "keyGrammarPointHr": "Prijedlog con uz la carta."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Oprostite, nedostaje jedna vilica.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, manca una forchetta.",
+          "acceptableVariants": [
+            "Mi scusi, manca una forchetta.",
+            "Scusi, posso avere una forchetta?"
+          ],
+          "keyGrammarPointHr": "Glagol mancare u 3. licu jednine (manca)."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pohvali jelo konobaru i zatraži račun.",
+          "targetItalian": "È tutto buonissimo, possiamo avere il conto, per favore?",
+          "acceptableVariants": [
+            "Era tutto buonissimo, il conto, per favore."
+          ],
+          "whyExplanationHr": "Spoji kratku pohvalu s ljubaznim zahtjevom za račun.",
+          "sampleAnswerHr": "Sve je jako ukusno, možemo li dobiti račun, molim?"
+        },
+        {
+          "cueHr": "Reci konobaru da plaćaš gotovinom i zaželi mu ugodnu večer.",
+          "targetItalian": "Pago in contanti, grazie e buona serata!",
+          "acceptableVariants": [
+            "Pago in contanti, arrivederci e buona serata!"
+          ],
+          "whyExplanationHr": "Koristi in contanti i pozdrav buona serata.",
+          "sampleAnswerHr": "Plaćam gotovinom, hvala i ugodna večer!"
+        }
+      ]
+    }
+  ]
+}

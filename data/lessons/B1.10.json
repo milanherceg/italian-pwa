@@ -1,0 +1,1997 @@
+{
+  "moduleId": "B1.10",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "B1.10.L1",
+        "moduleId": "B1.10",
+        "cefrLevel": "B1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Neupravni govor u prezentu",
+        "objectiveHr": "Naučiti pravilno prenositi tuđe izjave, pitanja i upute kada je uvodni glagol u prezentu ('dice che', 'chiede se', 'consiglia di'), uključujući promjene zamjenica i posvojnih pridjeva.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "discorso_indiretto",
+          "trasformazione_pronomi",
+          "chiedere_se"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Neupravni govor u prezentu: izjave, pitanja i upute",
+        "conciseRuleHr": "Kada je uvodni glagol u prezentu ('dice', 'racconta', 'spiega', 'chiede'), glagolska vremena u prenesenoj rečenici ne mijenjaju se, ali se prilagođavaju lica glagola, osobne zamjenice i posvojni pridjevi prema novom govorniku. Izjavne rečenice uvode se s 'che' ('Marco dice che parte domani'), zatvorena da/ne pitanja sa 'se' ('Chiede se siamo d'accordo'), otvorena pitanja ostaju s upitnom riječju ('Chiede dove abitiamo'), a imperativ prelazi u 'di + infinitiv' ('Ci chiede di aspettare').",
+        "quickHookHr": "U čemu je fora? Dok u hrvatskom možemo prenijeti pitanje s 'Pita jesmo li spremni' (čestica 'li'), u talijanskom za da/ne pitanja u neupravnom govoru uvijek koristimo 'se' ('Chiede se siamo pronti')! A kad prenosiš nečiju uputu ili zamolbu, zaboravi imperativ i samo reci 'dice di + infinitiv'.",
+        "patternFormula": "Glagol (prezent) + che + izjava | chiede + se / upitna riječ + glagol | dice/chiede + di + infinitiv",
+        "patternTable": [
+          {
+            "cue": "izjavna rečenica",
+            "form": "dice / spiega + che + glagol",
+            "example": "Laura dice che il progetto le sembra molto utile."
+          },
+          {
+            "cue": "da/ne pitanje",
+            "form": "chiede + se + glagol",
+            "example": "Il moderatore chiede se tutti hanno capito la proposta."
+          },
+          {
+            "cue": "otvoreno pitanje (chi, che cosa, dove, come...)",
+            "form": "chiede + upitna riječ + glagol",
+            "example": "La giornalista chiede quando inizieranno i lavori."
+          },
+          {
+            "cue": "imperativ (naredba / savjet / molba)",
+            "form": "dice / consiglia / chiede + di + infinitiv",
+            "example": "L'assessora ci chiede di leggere il documento con calma."
+          },
+          {
+            "cue": "niječni imperativ",
+            "form": "dice / raccomanda + di non + infinitiv",
+            "example": "Il presidente raccomanda di non interrompere chi parla."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Prenesena da/ne pitanja ('li' vs. 'se')",
+            "croatianLogicHr": "Hrvatski za prijenos pitanja bez upitne riječi koristi česticu 'li' ('Pita dolaziš li sutra').",
+            "italianLogicHr": "Talijanski koristi veznik 'se' ('Chiede se vieni domani') i ne koristi upitnik na kraju rečenice.",
+            "takeawayHr": "Čim prenosiš pitanje na koje je odgovor 'da' ili 'ne', stavi 'se' nakon glagola 'chiede'."
+          },
+          {
+            "aspectHr": "Prijenos imperativa u infinitiv",
+            "croatianLogicHr": "Hrvatski često koristi 'da + prezent' ('Kaže da pričekamo', 'Savjetuje da ne žurimo').",
+            "italianLogicHr": "Talijanski gotovo uvijek koristi jednostavniji prijedlog 'di + infinitiv' ('Dice di aspettare', 'Consiglia di non avere fretta').",
+            "takeawayHr": "Za prijenos upute ili molbe ne treba ti konjunktiv — 'di + infinitiv' je najprirodnije rješenje."
+          }
+        ],
+        "commonTrapsHr": [
+          "Česta je pogreška ostaviti 'che' ispred upitne riječi ('chiede che dove vai') — u standardnom talijanskom ide izravno 'chiede dove vai'.",
+          "Kod niječnog imperativa u neupravnom govoru pazi na redoslijed: 'di non + infinitiv' ('dice di non parlare'), a ne 'non di parlare'.",
+          "Ne zaboravi promijeniti osobnu zamjenicu i posvojni pridjev (npr. 'Il mio quartiere' postaje 'il suo quartiere' kad prepričavaš tuđu rečenicu)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Il cittadino chiede che quando aprirà il nuovo parco.",
+            "right": "Il cittadino chiede quando aprirà il nuovo parco.",
+            "explanationHr": "Ispred upitne riječi ('quando, dove, come, perché') u neupravnom govoru ne stavlja se 'che'."
+          },
+          {
+            "wrong": "La relatrice ci dice non di avere paura di intervenire.",
+            "right": "La relatrice ci dice di non avere paura di intervenire.",
+            "explanationHr": "Negacija 'non' dolazi iza prijedloga 'di', neposredno ispred infinitiva."
+          },
+          {
+            "wrong": "Marco chiede se tu puoi aiutare lui domani.",
+            "right": "Marco chiede se lo puoi aiutare domani.",
+            "explanationHr": "U neupravnom govoru 'mi' iz izravnog govora ('Puoi aiutarmi?') postaje nenaglašena zamjenica 'lo' ispred glagola."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "La sindaca afferma che la città investirà di più nei trasporti pubblici.",
+            "translationHr": "Gradonačelnica tvrdi da će grad više ulagati u javni prijevoz.",
+            "highlight": "afferma che"
+          },
+          {
+            "italian": "Il pubblico chiede se il progetto sarà finanziato quest'anno.",
+            "translationHr": "Publika pita hoće li projekt biti financiran ove godine.",
+            "highlight": "chiede se"
+          },
+          {
+            "italian": "Il moderatore spiega perché il dibattito è così importante per il quartiere.",
+            "translationHr": "Moderator objašnjava zašto je rasprava toliko važna za četvrt.",
+            "highlight": "spiega perché"
+          },
+          {
+            "italian": "L'organizzatore ci chiede di rispettare i tempi di ogni intervento.",
+            "translationHr": "Organizator nas moli da poštujemo vrijeme svakog izlaganja.",
+            "highlight": "chiede di rispettare"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "dibattito",
+          "italian": "il dibattito",
+          "meaningHr": "rasprava, debata",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Koristi se za javne tribine, televizijske rasprave i stručne razgovore.",
+          "exampleItalian": "Il dibattito sul traffico cittadino è durato due ore.",
+          "exampleHr": "Rasprava o gradskom prometu trajala je dva sata."
+        },
+        {
+          "lemma": "affermare",
+          "italian": "affermare",
+          "meaningHr": "tvrditi, izjaviti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Formalniji uvodni glagol u novinarstvu i javnim raspravama od 'dire'.",
+          "exampleItalian": "L'esperto afferma che la qualità dell'aria sta migliorando.",
+          "exampleHr": "Stručnjak tvrdi da se kvaliteta zraka poboljšava."
+        },
+        {
+          "lemma": "sostenere",
+          "italian": "sostenere",
+          "meaningHr": "zagovarati, tvrditi; podržati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nepravilni glagol kao 'tenere'; u raspravi znači braniti određeni stav.",
+          "exampleItalian": "Molti residenti sostengono che servono più aree verdi.",
+          "exampleHr": "Mnogi stanari zagovaraju stav da je potrebno više zelenih površina."
+        },
+        {
+          "lemma": "proposta",
+          "italian": "la proposta",
+          "meaningHr": "prijedlog",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često u izrazu 'fare una proposta' ili 'approvare una proposta'.",
+          "exampleItalian": "La sua proposta ha convinto quasi tutta la sala.",
+          "exampleHr": "Njezin je prijedlog uvjerio gotovo cijelu dvoranu."
+        },
+        {
+          "lemma": "cittadino",
+          "italian": "il cittadino / la cittadina",
+          "meaningHr": "građanin / građanka",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "U množini 'i cittadini' označava građane ili stanovnike grada.",
+          "exampleItalian": "I cittadini chiedono strade più sicure per i ciclisti.",
+          "exampleHr": "Građani traže sigurnije ulice za bicikliste."
+        },
+        {
+          "lemma": "quartiere",
+          "italian": "il quartiere",
+          "meaningHr": "gradska četvrt, kvart",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Jedna od najčešćih riječi u raspravama o gradskom životu u Italiji.",
+          "exampleItalian": "Nel nostro quartiere manca una biblioteca aperta la sera.",
+          "exampleHr": "U našoj četvrti nedostaje knjižnica otvorena navečer."
+        },
+        {
+          "lemma": "moderatore",
+          "italian": "il moderatore / la moderatrice",
+          "meaningHr": "moderator / moderatorica",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "Osoba koja vodi javnu tribinu i daje riječ sudionicima.",
+          "exampleItalian": "Il moderatore chiede al pubblico di fare domande brevi.",
+          "exampleHr": "Moderator moli publiku da postavlja kratka pitanja."
+        },
+        {
+          "lemma": "pubblico",
+          "italian": "il pubblico",
+          "meaningHr": "publika, javnost",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Gramatički je uvijek u jednini ('il pubblico applaude').",
+          "exampleItalian": "Il pubblico ascolta con grande attenzione gli interventi.",
+          "exampleHr": "Publika s velikom pažnjom sluša izlaganja."
+        },
+        {
+          "lemma": "raccomandare",
+          "italian": "raccomandare",
+          "meaningHr": "preporučiti, napomenuti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U neupravnom govoru često se veže s 'di + infinitiv'.",
+          "exampleItalian": "La direttrice raccomanda di leggere il bando fino in fondo.",
+          "exampleHr": "Ravnateljica preporučuje da se natječaj pročita do kraja."
+        },
+        {
+          "lemma": "interrompere",
+          "italian": "interrompere",
+          "meaningHr": "prekinuti (nekoga u govoru)",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip prošli je nepravilan: 'interrotto'.",
+          "exampleItalian": "Il regolamento chiede di non interrompere chi sta parlando.",
+          "exampleHr": "Pravilnik traži da se ne prekida osoba koja govori."
+        },
+        {
+          "lemma": "opinione",
+          "italian": "l'opinione",
+          "meaningHr": "mišljenje, stav",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Uvijek ženskog roda ('un'opinione diversa').",
+          "exampleItalian": "Ognuno ha il diritto di esprimere la propria opinione.",
+          "exampleHr": "Svatko ima pravo izraziti vlastito mišljenje."
+        },
+        {
+          "lemma": "migliorare",
+          "italian": "migliorare",
+          "meaningHr": "poboljšati, unaprijediti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Može biti prijelazan ('migliorare il servizio') ili neprijelazan ('la situazione migliora').",
+          "exampleItalian": "Tutti sperano che i collegamenti notturni possano migliorare.",
+          "exampleHr": "Svi se nadaju da se noćne veze mogu poboljšati."
+        },
+        {
+          "lemma": "investire",
+          "italian": "investire",
+          "meaningHr": "uložiti, investirati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Ulaže se 'in qualcosa' ('investire nei trasporti', 'nell'istruzione').",
+          "exampleItalian": "Il comune vuole investire nelle energie rinnovabili.",
+          "exampleHr": "Općina želi ulagati u obnovljive izvore energije."
+        },
+        {
+          "lemma": "progetto",
+          "italian": "il progetto",
+          "meaningHr": "projekt, nacrt",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu 'avere in progetto di...' (planirati nešto).",
+          "exampleItalian": "L'architetto presenta il nuovo progetto per la piazza.",
+          "exampleHr": "Arhitekt predstavlja novi projekt za trg."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Nakon gradske tribine u Milanu, novinarka Chiara prenosi kolegi Matteu što su rekli govornici i publika.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Chiara, com'è andato il dibattito di stasera sul futuro del quartiere? C'era molta gente?",
+            "translationHr": "Chiara, kako je prošla večerašnja rasprava o budućnosti četvrti? Je li bilo mnogo ljudi?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Sì, la sala era piena! Il moderatore dice che non vedeva così tanti cittadini da mesi.",
+            "translationHr": "Da, dvorana je bila puna! Moderator kaže da mjesecima nije vidio toliko građana.",
+            "noteHr": "'Dice che non vedeva...' — uvodni glagol u prezentu ne mijenja vrijeme izvorne rečenice."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Interessante. E che cosa ha detto l'assessora ai trasporti a proposito della nuova pista ciclabile?",
+            "translationHr": "Zanimljivo. A što je rekla pročelnica za promet u vezi s novom biciklističkom stazom?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Afferma che il progetto è già approvato e spiega che il comune vuole investire anche nei bus elettrici.",
+            "translationHr": "Tvrdi da je projekt već odobren i objašnjava da općina želi ulagati i u električne autobuse.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "E il pubblico come ha reagito? Sono tutti d'accordo con questa proposta?",
+            "translationHr": "A kako je publika reagirala? Slažu li se svi s tim prijedlogom?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Non proprio. Alcuni residenti sostengono che i lavori creeranno traffico e chiedono quando finiranno esattamente.",
+            "translationHr": "Ne baš. Neki stanari tvrde da će radovi stvoriti gužvu i pitaju kada će točno završiti.",
+            "noteHr": "'Chiedono quando finiranno' — otvoreno pitanje bez umetanja 'che'."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Capisco. E qualcuno ha chiesto se ci saranno incontri più piccoli nei prossimi giorni?",
+            "translationHr": "Razumijem. Je li netko pitao hoće li biti manjih sastanaka idućih dana?",
+            "noteHr": "'Ha chiesto se...' — primjer da/ne pitanja u neupravnom govoru."
+          },
+          {
+            "speaker": "Chiara",
+            "italian": "Sì, una signora lo ha chiesto alla fine. L'assessora ci raccomanda di consultare il sito del comune e chiede di inviare altre idee entro venerdì.",
+            "translationHr": "Da, jedna gospođa je to pitala na kraju. Pročelnica nam preporučuje da provjerimo mrežnu stranicu općine i moli da pošaljemo dodatne ideje do petka.",
+            "noteHr": "'Raccomanda di consultare' i 'chiede di inviare' — prijenos uputa pomoću 'di + infinitiv'."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Il moderatore chiede ___ tutti hanno già ricevuto il programma della serata.",
+          "answer": "se",
+          "distractors": [
+            "che",
+            "quando",
+            "come"
+          ],
+          "translationHr": "Moderator pita jesu li svi već primili program večeri.",
+          "grammarTag": "chiedere_se",
+          "explanationHr": "Zatvoreno pitanje (odgovor da/ne) u neupravnom govoru uvodi se veznikom 'se'.",
+          "whyExplanationHr": "Talijanski nikad ne koristi 'che' za da/ne pitanja; 'se' odgovara hrvatskoj čestici 'li'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "La direttrice ci raccomanda ___ parlare uno alla volta durante la riunione.",
+          "answer": "di",
+          "distractors": [
+            "che",
+            "a",
+            "per"
+          ],
+          "translationHr": "Ravnateljica nam preporučuje da govorimo jedan po jedan tijekom sastanka.",
+          "grammarTag": "discorso_indiretto",
+          "explanationHr": "Prenesena uputa ili preporuka s infinitivom uvodi se prijedlogom 'di'.",
+          "whyExplanationHr": "Glagoli poput 'dire', 'chiedere', 'raccomandare' i 'consigliare' prenose imperativ konstrukcijom 'di + infinitiv'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Il giornalista chiede ___ cominceranno i lavori nella piazza centrale.",
+          "answer": "quando",
+          "distractors": [
+            "che quando",
+            "se quando",
+            "il quando"
+          ],
+          "translationHr": "Novinar pita kada će početi radovi na središnjem trgu.",
+          "grammarTag": "discorso_indiretto",
+          "explanationHr": "Ispred upitne riječi 'quando' ne dodaje se ni 'che' ni 'se'.",
+          "whyExplanationHr": "Otvorena pitanja u neupravnom govoru čuvaju samo svoju upitnu riječ bez ikakvih dodatnih veznika."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "L'organizzatore ci chiede ___ fare domande troppo lunghe per dare spazio a tutti.",
+          "answer": "di non",
+          "distractors": [
+            "non di",
+            "che non",
+            "a non"
+          ],
+          "translationHr": "Organizator nas moli da ne postavljamo preduga pitanja kako bismo svima dali prostora.",
+          "grammarTag": "discorso_indiretto",
+          "explanationHr": "Preneseni niječni imperativ ima stalan redoslijed 'di non + infinitiv'.",
+          "whyExplanationHr": "Negacija 'non' uvijek stoji između prijedloga 'di' i infinitiva."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Giulia dice che ___ fratello parteciperà al dibattito di domani.",
+          "answer": "suo",
+          "distractors": [
+            "mio",
+            "il mio",
+            "tuo"
+          ],
+          "translationHr": "Giulia kaže da će njezin brat sudjelovati na sutrašnjoj raspravi.",
+          "grammarTag": "trasformazione_pronomi",
+          "explanationHr": "U neupravnom govoru 'mio fratello' (iz Giuliinih usta) postaje 'suo fratello', bez člana uz jedninu uže obitelji.",
+          "whyExplanationHr": "Uz promjenu lica s 1. na 3. ('mio' -> 'suo'), imenica 'fratello' u jednini ne prima određeni član."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "sostenere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Molti cittadini ___ che la nuova legge favorisce solo le grandi aziende.",
+          "conjugatedAnswer": "sostengono",
+          "distractors": [
+            "sostengano",
+            "sostenevano",
+            "sostenete"
+          ],
+          "translationHr": "Mnogi građani tvrde da novi zakon pogoduje samo velikim tvrtkama.",
+          "explanationHr": "Nepravilni glagol 'sostenere' u 3. licu množine prezenta glasi 'sostengono'.",
+          "whyExplanationHr": "Složenica glagola 'tenere' slijedi isti obrazac: 'tengo, tieni, tiene, teniamo, tenete, tengono'."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "interrompere",
+          "tense": "passato prossimo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Un partecipante ha ___ il relatore mentre stava presentando i dati.",
+          "conjugatedAnswer": "interrotto",
+          "distractors": [
+            "interromputo",
+            "interrompato",
+            "interrompeva"
+          ],
+          "translationHr": "Jedan je sudionik prekinuo izlagača dok je predstavljao podatke.",
+          "explanationHr": "Glagol 'interrompere' ima nepravilan particip prošli 'interrotto' (kao 'rompere' -> 'rotto').",
+          "whyExplanationHr": "Složenice od 'rompere' uvijek tvore particip na '-rotto'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "migliorare",
+          "tense": "futuro semplice",
+          "person": "loro",
+          "contextSentenceWithBlank": "L'assessora afferma che i servizi ___ entro la fine dell'anno.",
+          "conjugatedAnswer": "miglioreranno",
+          "distractors": [
+            "migliorano",
+            "miglioravano",
+            "migliorerebbero"
+          ],
+          "translationHr": "Pročelnica tvrdi da će se usluge poboljšati do kraja godine.",
+          "explanationHr": "Za budući ishod u prezentu uvodnog glagola koristi se futur ('miglioreranno').",
+          "whyExplanationHr": "U izravnoj izjavi stoji futur ('I servizi miglioreranno'), pa tako ostaje i u neupravnom govoru uz 'afferma che'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "investire",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Il sindaco spiega che quest'anno ___ di più nelle scuole pubbliche.",
+          "conjugatedAnswer": "investiamo",
+          "distractors": [
+            "investiscono",
+            "investisciamo",
+            "investivate"
+          ],
+          "translationHr": "Gradonačelnik objašnjava da ove godine više ulažemo u javne škole.",
+          "explanationHr": "Glagol 'investire' u 1. licu množine prezenta ima pravilan oblik 'investiamo'.",
+          "whyExplanationHr": "Čak i glagoli s umetkom '-isc-' nemaju taj umetak u oblicima za 'noi' i 'voi'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Moderator pita jesu li svi spremni za raspravu.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il moderatore chiede se tutti sono pronti per il dibattito.",
+          "acceptableVariants": [
+            "Il moderatore chiede se siamo tutti pronti per il dibattito."
+          ],
+          "keyGrammarPointHr": "Da/ne pitanje u neupravnom govoru s veznikom 'se'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Novinarka pita kada će početi novi projekt.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La giornalista chiede quando inizierà il nuovo progetto.",
+          "acceptableVariants": [
+            "La giornalista chiede quando comincerà il nuovo progetto."
+          ],
+          "keyGrammarPointHr": "Otvoreno pitanje bez dodavanja 'che' ispred upitne riječi."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Ravnateljica nam preporučuje da ne prekidamo govornike.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La direttrice ci raccomanda di non interrompere chi parla.",
+          "acceptableVariants": [
+            "La direttrice ci consiglia di non interrompere i relatori."
+          ],
+          "keyGrammarPointHr": "Prijenos niječnog imperativa s 'di non + infinitiv'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Mnogi stanari tvrde da četvrt treba više zelenih površina.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Molti residenti sostengono che il quartiere ha bisogno di più aree verdi.",
+          "acceptableVariants": [
+            "Molti residenti affermano che nel quartiere servono più aree verdi."
+          ],
+          "keyGrammarPointHr": "Izjavni neupravni govor s 'sostengono che'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prenesite izjavu gradonačelnice da će grad uložiti više novca u javni prijevoz.",
+          "targetItalian": "La sindaca afferma che la città investirà di più nei trasporti pubblici.",
+          "acceptableVariants": [
+            "La sindaca dice che il comune investirà più risorse nei trasporti pubblici."
+          ],
+          "whyExplanationHr": "Glagol 'affermare' zvuči novinarski i zrelo na B1 razini.",
+          "sampleAnswerHr": "Gradonačelnica tvrdi da će grad više ulagati u javni prijevoz."
+        },
+        {
+          "cueHr": "Recite da je publika pitala hoće li projekt poboljšati život u četvrti.",
+          "targetItalian": "Il pubblico chiede se il progetto migliorerà la vita nel quartiere.",
+          "acceptableVariants": [
+            "La gente ha chiesto se il progetto migliorerà la situazione del quartiere."
+          ],
+          "whyExplanationHr": "Ne zaboravi: 'chiede se', nikada 'chiede che se'.",
+          "sampleAnswerHr": "Publika pita hoće li projekt poboljšati život u kvartu."
+        },
+        {
+          "cueHr": "Prenesite savjet moderatora da poštujemo tuđa mišljenja i ne prekidamo nikoga.",
+          "targetItalian": "Il moderatore ci chiede di rispettare le opinioni degli altri e di non interrompere nessuno.",
+          "acceptableVariants": [
+            "Il moderatore raccomanda di rispettare ogni opinione e di non interrompere."
+          ],
+          "whyExplanationHr": "Kod dvaju infinitiva u nizu prirodno je ponoviti prijedlog 'di' ispred drugoga.",
+          "sampleAnswerHr": "Moderator nas moli da poštujemo mišljenja drugih i da nikoga ne prekidamo."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.10.L2",
+        "moduleId": "B1.10",
+        "cefrLevel": "B1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Talijansko društvo i diskursne oznake",
+        "objectiveHr": "Ovladati vokabularom društvenih tema i naučiti strukturirati argumente pomoću diskursnih oznaka 'da un lato... dall'altro', 'tuttavia', 'inoltre' i 'in sintesi'.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "marcatori_discorsivi",
+          "lessico_societa",
+          "argomentazione"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Diskursne oznake za vaganje argumenata i suprotstavljanje",
+        "conciseRuleHr": "Za zrelu raspravu na talijanskom ključne su diskursne oznake koje slušatelju pokazuju smjer tvoje misli. Kada iznosiš dvije strane problema, koristi par 'da un lato... dall'altro' ('s jedne strane... s druge strane'). Za dodavanje novog argumenta služe 'inoltre' ('štoviše', 'osim toga') i 'per di più', a za uvođenje suprotnosti ili ograde koriste se 'tuttavia', 'però' i 'eppure' ('ipak', 'međutim'). Za zaključak su idealni 'in sintesi' i 'in conclusione'.",
+        "quickHookHr": "U čemu je fora? Na razini A2 sve spajamo s 'ma' i 'e'. Na razini B1 diskursne oznake poput 'Da un lato... dall'altro' i 'Tuttavia' odmah podižu tvoj govor na razinu artikuliranog sugovornika koji zna vagati prednosti i nedostatke.",
+        "patternFormula": "Da un lato + [prednost], dall'altro + [nedostatak] | [tvrdnja]. Tuttavia / Inoltre, + [nastavak]",
+        "patternTable": [
+          {
+            "cue": "vaganje dviju strana",
+            "form": "Da un lato... dall'altro (lato)...",
+            "example": "Da un lato il turismo porta lavoro, dall'altro aumenta i prezzi degli affitti."
+          },
+          {
+            "cue": "dodavanje argumenta",
+            "form": "Inoltre / Per di più",
+            "example": "Il centro è più pulito; inoltre, ci sono meno auto."
+          },
+          {
+            "cue": "suprotnost / ograda",
+            "form": "Tuttavia / Eppure / Ciò nonostante",
+            "example": "Il piano è ambizioso; tuttavia, mancano ancora i fondi."
+          },
+          {
+            "cue": "sažimanje / zaključak",
+            "form": "In sintesi / In definitiva",
+            "example": "In sintesi, serve un equilibrio tra crescita e qualità della vita."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Par 's jedne strane... s druge strane'",
+            "croatianLogicHr": "Hrvatski koristi 's jedne strane... s druge strane'.",
+            "italianLogicHr": "Talijanski koristi prijedlog 'da' s članom ili bez njega: 'da un lato... dall'altro' (ili 'da una parte... dall'altra').",
+            "takeawayHr": "Pazi na apostrof u 'dall'altro': 'da + il + altro' uvijek se stapa u 'dall'altro'."
+          },
+          {
+            "aspectHr": "Položaj veznika 'tuttavia' i 'però'",
+            "croatianLogicHr": "Hrvatsko 'međutim' može stajati na početku ili u sredini rečenice.",
+            "italianLogicHr": "Talijansko 'tuttavia' najčešće stoji na početku nove rečenice (iza točke ili točke sa zarezom) sa zarezom iza sebe, dok je 'però' fleksibilnije u govoru.",
+            "takeawayHr": "U raspravama započni protuargument s 'Tuttavia,' — zvuči jasno, odmjereno i kulturno."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj miješati 'da un lato' (s jedne strane) s 'da una parte' unutar istog para — drži se jednog para ('da un lato... dall'altro' ili 'da una parte... dall'altra').",
+          "Veznik 'inoltre' znači 'osim toga / dodatno', a ne 'unutra' (za 'unutra' se kaže 'dentro').",
+          "Pazi da 'eppure' ne brkaš s 'oppure': 'eppure' znači 'pa ipak', dok 'oppure' znači 'ili'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Da un lato costa molto, dall'altra parte è utile.",
+            "right": "Da un lato costa molto, dall'altro è utile.",
+            "explanationHr": "Najprirodnije je zadržati istu imenicu u paru: 'da un lato... dall'altro'."
+          },
+          {
+            "wrong": "È un buon progetto, oppure non abbiamo i soldi.",
+            "right": "È un buon progetto, tuttavia non abbiamo i soldi.",
+            "explanationHr": "'Oppure' znači 'ili', a za suprotnost ('međutim / ipak') koristi se 'tuttavia' ili 'però'."
+          },
+          {
+            "wrong": "In più, vorrei ringraziare tutti gli ospiti. Inoltre dentro c'è freddo.",
+            "right": "Inoltre, vorrei ringraziare tutti gli ospiti.",
+            "explanationHr": "'Inoltre' je isključivo diskursna oznaka ('osim toga'), nikada prostorni prilog."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Da un lato il lavoro agile offre flessibilità, dall'altro può isolare i colleghi.",
+            "translationHr": "S jedne strane rad na daljinu nudi fleksibilnost, s druge strane može izolirati kolege.",
+            "highlight": "Da un lato ... dall'altro"
+          },
+          {
+            "italian": "I costi dell'energia sono saliti; tuttavia, l'azienda non ha tagliato i posti di lavoro.",
+            "translationHr": "Troškovi energije su porasli; međutim, tvrtka nije ukinula radna mjesta.",
+            "highlight": "tuttavia"
+          },
+          {
+            "italian": "Il nuovo parco migliora l'aria; inoltre, offre uno spazio sicuro per i bambini.",
+            "translationHr": "Novi park poboljšava zrak; osim toga, nudi siguran prostor za djecu.",
+            "highlight": "inoltre"
+          },
+          {
+            "italian": "In sintesi, la riforma richiede tempo ma porta benefici duraturi.",
+            "translationHr": "Ukratko, reforma zahtijeva vrijeme, ali donosi trajne koristi.",
+            "highlight": "In sintesi"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "da un lato... dall'altro",
+          "italian": "da un lato... dall'altro",
+          "meaningHr": "s jedne strane... s druge strane",
+          "partOfSpeechHr": "diskursna oznaka",
+          "usageNoteHr": "Osnovna struktura za uravnoteženo iznošenje dviju strana teme.",
+          "exampleItalian": "Da un lato risparmio tempo, dall'altro mi manca il contatto umano.",
+          "exampleHr": "S jedne strane štedim vrijeme, s druge strane nedostaje mi ljudski kontakt."
+        },
+        {
+          "lemma": "tuttavia",
+          "italian": "tuttavia",
+          "meaningHr": "međutim, ipak",
+          "partOfSpeechHr": "veznik",
+          "usageNoteHr": "Elegantniji i nešto formalniji sinonim za 'ma' i 'però'.",
+          "exampleItalian": "La legge è chiara; tuttavia, la sua applicazione resta difficile.",
+          "exampleHr": "Zakon je jasan; međutim, njegova primjena ostaje teška."
+        },
+        {
+          "lemma": "inoltre",
+          "italian": "inoltre",
+          "meaningHr": "osim toga, štoviše",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Služi za nadogradnju prethodnog argumenta novom činjenicom.",
+          "exampleItalian": "Il servizio è gratuito; inoltre, è attivo ventiquattro ore su ventiquattro.",
+          "exampleHr": "Usluga je besplatna; osim toga, aktivna je dvadeset četiri sata dnevno."
+        },
+        {
+          "lemma": "in sintesi",
+          "italian": "in sintesi",
+          "meaningHr": "ukratko, sažeto rečeno",
+          "partOfSpeechHr": "diskursna oznaka",
+          "usageNoteHr": "Idealna oznaka za sažimanje glavne poruke na kraju izlaganja.",
+          "exampleItalian": "In sintesi, dobbiamo investire di più nella formazione dei giovani.",
+          "exampleHr": "Ukratko, moramo više ulagati u obrazovanje mladih."
+        },
+        {
+          "lemma": "equilibrio",
+          "italian": "l'equilibrio",
+          "meaningHr": "ravnoteža",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često u izrazu 'trovare un equilibrio tra...' (pronaći ravnotežu između...).",
+          "exampleItalian": "Non è facile trovare un equilibrio tra vita privata e lavoro.",
+          "exampleHr": "Nije lako pronaći ravnotežu između privatnog života i posla."
+        },
+        {
+          "lemma": "disoccupazione",
+          "italian": "la disoccupazione",
+          "meaningHr": "nezaposlenost",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Suprotno od 'l'occupazione' (zaposlenost).",
+          "exampleItalian": "La disoccupazione giovanile resta una sfida importante per il Paese.",
+          "exampleHr": "Nezaposlenost mladih ostaje važan izazov za zemlju."
+        },
+        {
+          "lemma": "istruzione",
+          "italian": "l'istruzione",
+          "meaningHr": "obrazovanje, školstvo",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Odnosi se na sustav obrazovanja općenito, za razliku od 'educazione' (odgoj).",
+          "exampleItalian": "L'istruzione pubblica garantisce pari opportunità a tutti.",
+          "exampleHr": "Javno obrazovanje jamči jednake mogućnosti svima."
+        },
+        {
+          "lemma": "sanità",
+          "italian": "la sanità",
+          "meaningHr": "zdravstvo, zdravstveni sustav",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nepromjenjiva imenica; u Italiji se često raspravlja o 'sanità pubblica'.",
+          "exampleItalian": "I medici chiedono maggiori risorse per la sanità pubblica.",
+          "exampleHr": "Liječnici traže veća sredstva za javno zdravstvo."
+        },
+        {
+          "lemma": "disuguaglianza",
+          "italian": "la disuguaglianza",
+          "meaningHr": "nejednakost",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Česta riječ u društvenim i ekonomskim analizama.",
+          "exampleItalian": "Le politiche sociali mirano a ridurre le disuguaglianze.",
+          "exampleHr": "Socijalne politike teže smanjenju nejednakosti."
+        },
+        {
+          "lemma": "integrazione",
+          "italian": "l'integrazione",
+          "meaningHr": "integracija, uključivanje",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Koristi se u kontekstu društva, tržišta rada i kulture.",
+          "exampleItalian": "La scuola svolge un ruolo centrale nell'integrazione sociale.",
+          "exampleHr": "Škola ima središnju ulogu u društvenoj integraciji."
+        },
+        {
+          "lemma": "sfida",
+          "italian": "la sfida",
+          "meaningHr": "izazov",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često u izrazu 'affrontare una sfida' (suočiti se s izazovom).",
+          "exampleItalian": "La transizione ecologica è la grande sfida di questo decennio.",
+          "exampleHr": "Ekološka tranzicija velik je izazov ovog desetljeća."
+        },
+        {
+          "lemma": "diritto",
+          "italian": "il diritto",
+          "meaningHr": "pravo (građansko, ljudsko)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Par 'i diritti e i doveri' označava prava i obveze.",
+          "exampleItalian": "L'accesso all'acqua pulita è un diritto fondamentale.",
+          "exampleHr": "Pristup čistoj vodi temeljno je pravo."
+        },
+        {
+          "lemma": "sviluppo",
+          "italian": "lo sviluppo",
+          "meaningHr": "razvoj",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Prima član 'lo' zbog početnog 'sv-'; čest spoj je 'sviluppo sostenibile'.",
+          "exampleItalian": "Lo sviluppo sostenibile richiede scelte coraggiose.",
+          "exampleHr": "Održivi razvoj zahtijeva hrabre odluke."
+        },
+        {
+          "lemma": "affitto",
+          "italian": "l'affitto",
+          "meaningHr": "najam, stanarina",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Jedna od glavnih tema u velikim talijanskim gradovima poput Milana.",
+          "exampleItalian": "Il costo dell'affitto a Milano è aumentato molto negli ultimi anni.",
+          "exampleHr": "Cijena najma u Milanu znatno je porasla posljednjih godina."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Dvoje prijatelja, Lorenzo i Elena, u kafiću nakon tribine komentiraju život u velikom gradu i temu rada na daljinu.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Lorenzo, hai letto il sondaggio sui giovani che lavorano a Milano? Gli affitti sono diventati quasi impossibili.",
+            "translationHr": "Lorenzo, jesi li pročitao anketu o mladima koji rade u Milanu? Stanarine su postale gotovo nemoguće.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Sì, l'ho visto stamattina. È una vera sfida trovare un equilibrio tra lo stipendio e il costo della vita.",
+            "translationHr": "Da, vidio sam jutros. Pravi je izazov pronaći ravnotežu između plaće i troškova života.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Esatto. Da un lato Milano offre tante opportunità di lavoro e sviluppo, dall'altro allontana chi non può permettersi una casa.",
+            "translationHr": "Točno. S jedne strane Milano nudi puno prilika za posao i razvoj, s druge strane udaljava one koji si ne mogu priuštiti stan.",
+            "noteHr": "'Da un lato... dall'altro' jasno suprotstavlja dvije strane iste pojave."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "È vero. Inoltre, molte aziende stanno riducendo i giorni di lavoro da casa.",
+            "translationHr": "Istina je. Osim toga, mnoge tvrtke smanjuju broj dana rada od kuće.",
+            "noteHr": "'Inoltre' dodaje novu činjenicu koja pojačava argument."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Questo aumenta le disuguaglianze! Tuttavia, alcuni imprenditori dicono che in ufficio si collabora meglio.",
+            "translationHr": "To povećava nejednakosti! Međutim, neki poduzetnici kažu da se u uredu bolje surađuje.",
+            "noteHr": "'Tuttavia' uvodi suprotno gledište s poštovanjem prema sugovorniku."
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Può darsi, eppure basterebbero collegamenti ferroviari più economici dai paesi vicini.",
+            "translationHr": "Možda, pa ipak bi bile dovoljne jeftinije željezničke veze iz obližnjih mjesta.",
+            "noteHr": "'Eppure' je snažna govorna oznaka za 'pa ipak'."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Sono d'accordo. Bisogna anche investire nella sanità e nell'istruzione fuori dai grandi centri.",
+            "translationHr": "Slažem se. Treba ulagati i u zdravstvo i u obrazovanje izvan velikih središta.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "In sintesi, non basta costruire nuovi uffici: serve una politica abitativa seria per i cittadini.",
+            "translationHr": "Ukratko, nije dovoljno graditi nove urede: potrebna je ozbiljna stambena politika za građane.",
+            "noteHr": "'In sintesi' lijepo zaokružuje misao."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ il centro storico è molto bello, dall'altro lato è diventato troppo caro per le famiglie.",
+          "answer": "Da un lato",
+          "distractors": [
+            "Dall'altro",
+            "Inoltre",
+            "In sintesi"
+          ],
+          "translationHr": "S jedne strane povijesna jezgra je vrlo lijepa, s druge strane postala je preskupa za obitelji.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "Prvi dio para 'da un lato... dall'altro' uvodi prvu perspektivu.",
+          "whyExplanationHr": "Drugi dio rečenice već sadrži 'dall'altro lato', pa prvi dio mora započeti s 'Da un lato'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "I fondi per il progetto sono limitati; ___, il comune vuole completare i lavori entro giugno.",
+          "answer": "tuttavia",
+          "distractors": [
+            "inoltre",
+            "oppure",
+            "quindi"
+          ],
+          "translationHr": "Sredstva za projekt su ograničena; međutim, općina želi dovršiti radove do lipnja.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "'Tuttavia' uvodi suprotnost između ograničenih sredstava i ambicioznog plana.",
+          "whyExplanationHr": "'Inoltre' bi dodao sličan argument, 'oppure' bi dao izbor, a ovdje je potreban kontrast."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "La nuova legge riduce l'inquinamento; ___, crea nuovi posti di lavoro nel settore verde.",
+          "answer": "inoltre",
+          "distractors": [
+            "tuttavia",
+            "eppure",
+            "in sintesi"
+          ],
+          "translationHr": "Novi zakon smanjuje onečišćenje; osim toga, stvara nova radna mjesta u zelenom sektoru.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "'Inoltre' dodaje drugi pozitivan učinak istog zakona.",
+          "whyExplanationHr": "Oba dijela rečenice idu u istom smjeru (prednosti zakona), pa je 'inoltre' najprikladniji."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___, dobbiamo trovare un equilibrio tra la crescita economica e i diritti dei lavoratori.",
+          "answer": "In sintesi",
+          "distractors": [
+            "Da un lato",
+            "Eppure",
+            "Per di più"
+          ],
+          "translationHr": "Ukratko, moramo pronaći ravnotežu između gospodarskog rasta i prava radnika.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "Rečenica sažima glavni zaključak rasprave, pa je 'In sintesi' najprirodniji uvod.",
+          "whyExplanationHr": "'In sintesi' najavljuje završni sažetak argumenta."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "Il quartiere ha molti servizi; ___ gli affitti continuano a salire ogni anno.",
+          "answer": "eppure",
+          "distractors": [
+            "inoltre",
+            "oppure",
+            "in sintesi"
+          ],
+          "translationHr": "Četvrt ima mnogo sadržaja; pa ipak stanarine nastavljaju rasti svake godine.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "'Eppure' izražava iznenađujuću činjenicu ili napetost u odnosu na prethodni dio.",
+          "whyExplanationHr": "Nasuprot 'oppure' (ili), 'eppure' donosi kontrast s dozom iznenađenja ('pa ipak')."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "ridurre",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Le nuove misure ___ le disuguaglianze tra il centro e la periferia.",
+          "conjugatedAnswer": "riducono",
+          "distractors": [
+            "ridono",
+            "riducevano",
+            "ridurranno"
+          ],
+          "translationHr": "Nove mjere smanjuju nejednakosti između središta i periferije.",
+          "explanationHr": "Nepravilni glagol 'ridurre' u 3. licu množine prezenta ima osnovu 'riduc-' ('riducono').",
+          "whyExplanationHr": "Glagoli na '-urre' (kao 'produrre', 'tradurre', 'ridurre') vraćaju latinsko 'c' u prezentu."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "permettersi",
+          "tense": "presente indicativo",
+          "person": "molti giovani",
+          "contextSentenceWithBlank": "Purtroppo molti giovani non ___ di pagare un affitto da soli.",
+          "conjugatedAnswer": "si permettono",
+          "distractors": [
+            "permettono",
+            "si permettano",
+            "si permettevano"
+          ],
+          "translationHr": "Nažalost, mnogi mladi ne mogu si priuštiti plaćanje stanarine sami.",
+          "explanationHr": "Povratni glagol 'permettersi' (priuštiti si) zahtijeva zamjenicu 'si' ispred glagola.",
+          "whyExplanationHr": "Bez zamjenice 'si', 'permettere' znači 'dopustiti', a s 'si' znači 'priuštiti si'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "affrontare",
+          "tense": "passato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Nell'ultimo anno abbiamo ___ molte sfide legate alla sanità pubblica.",
+          "conjugatedAnswer": "affrontato",
+          "distractors": [
+            "affrontati",
+            "affrontando",
+            "affrontammo"
+          ],
+          "translationHr": "U posljednjoj godini suočili smo se s mnogim izazovima vezanima uz javno zdravstvo.",
+          "explanationHr": "Prijelazni glagol 'affrontare' koristi pomoćni glagol 'avere' i nepromjenjivi particip 'affrontato'.",
+          "whyExplanationHr": "Uz 'avere' particip se ne slaže u rodu ni broju sa subjektom."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "garantire",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Una buona istruzione ___ più opportunità per il futuro dei ragazzi.",
+          "conjugatedAnswer": "garantisce",
+          "distractors": [
+            "garante",
+            "garantisca",
+            "garantì"
+          ],
+          "translationHr": "Dobro obrazovanje jamči više prilika za budućnost mladih.",
+          "explanationHr": "Glagol 'garantire' spada u skupinu s umetkom '-isc-' pa u 3. licu jednine glasi 'garantisce'.",
+          "whyExplanationHr": "Umetak '-isc-' obavezan je u jednini i u 3. licu množine prezenta indikativa."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "S jedne strane rad na daljinu štedi vrijeme, s druge strane izolira ljude.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Da un lato il lavoro da casa fa risparmiare tempo, dall'altro isola le persone.",
+          "acceptableVariants": [
+            "Da un lato lavorare da casa fa risparmiare tempo, dall'altro isola i colleghi."
+          ],
+          "keyGrammarPointHr": "Urnoteženi par diskursnih oznaka 'da un lato... dall'altro'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Troškovi stanarine su visoki; međutim, grad nudi mnogo prilika.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "I costi dell'affitto sono alti; tuttavia, la città offre molte opportunità.",
+          "acceptableVariants": [
+            "Gli affitti sono cari; tuttavia, la città offre tante opportunità."
+          ],
+          "keyGrammarPointHr": "Uvođenje suprotnosti pomoću 'tuttavia'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Osim toga, javno obrazovanje jamči jednaka prava svima.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Inoltre, l'istruzione pubblica garantisce uguali diritti a tutti.",
+          "acceptableVariants": [
+            "Inoltre, l'istruzione pubblica garantisce gli stessi diritti a tutti."
+          ],
+          "keyGrammarPointHr": "Dodavanje argumenta s 'inoltre' i glagol s '-isc-' ('garantisce')."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Ukratko, moramo pronaći ravnotežu između razvoja i kvalitete života.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "In sintesi, dobbiamo trovare un equilibrio tra lo sviluppo e la qualità della vita.",
+          "acceptableVariants": [
+            "In sintesi, bisogna trovare un equilibrio tra sviluppo e qualità della vita."
+          ],
+          "keyGrammarPointHr": "Sažimanje misli oznakom 'In sintesi'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Usporedite život u velikom gradu koristeći 's jedne strane... s druge strane'.",
+          "targetItalian": "Da un lato la grande città offre lavoro e cultura, dall'altro gli affitti sono troppo cari.",
+          "acceptableVariants": [
+            "Da un lato in città ci sono più servizi, dall'altro c'è meno tranquillità."
+          ],
+          "whyExplanationHr": "Ova struktura odmah daje jasnoću i ritam tvom argumentu.",
+          "sampleAnswerHr": "S jedne strane veliki grad nudi posao i kulturu, a s druge strane najamnine su preskupe."
+        },
+        {
+          "cueHr": "Dodajte još jedan razlog zašto je važno ulagati u javno zdravstvo pomoću 'osim toga'.",
+          "targetItalian": "La sanità pubblica protegge tutti i cittadini; inoltre, riduce le disuguaglianze sociali.",
+          "acceptableVariants": [
+            "Investire nella sanità migliora la vita; inoltre, aiuta le persone più fragili."
+          ],
+          "whyExplanationHr": "'Inoltre' je najpouzdaniji način da nadogradiš misao bez ponavljanja 'e'.",
+          "sampleAnswerHr": "Javno zdravstvo štiti sve građane; osim toga, smanjuje društvene nejednakosti."
+        },
+        {
+          "cueHr": "Sažmite svoje mišljenje o nekoj društvenoj temi koristeći 'Ukratko...'.",
+          "targetItalian": "In sintesi, l'istruzione e il lavoro sono le chiavi per il futuro dei giovani.",
+          "acceptableVariants": [
+            "In sintesi, dobbiamo affrontare insieme le sfide dello sviluppo sostenibile."
+          ],
+          "whyExplanationHr": "'In sintesi' jasno najavljuje kraj tvog izlaganja.",
+          "sampleAnswerHr": "Ukratko, obrazovanje i posao su ključevi za budućnost mladih."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.10.L3",
+        "moduleId": "B1.10",
+        "cefrLevel": "B1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Prenošenje stavova i sučeljavanje argumenata",
+        "objectiveHr": "Povezati neupravni govor u prezentu s diskursnim oznakama kako bismo jasno prenijeli tuđe argumente, suprotstavili ih i iznijeli vlastiti zaključak.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "discorso_indiretto",
+          "marcatori_discorsivi",
+          "confronto_opinioni"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kombiniranje prenesenih stavova i diskursnih oznaka",
+        "conciseRuleHr": "Kada prepričavamo raspravu više sudionika, neupravni govor i diskursne oznake rade zajedno: 'Il primo relatore sostiene che...; tuttavia, la seconda ospite osserva che...'. Da izbjegnemo stalno ponavljanje glagola 'dire', koristimo nijansirane uvodne glagole poput 'osservare' (primijetiti), 'sottolineare' (istaknuti), 'riconoscere' (priznati) i 'obiettare' (prigovoriti).",
+        "quickHookHr": "U čemu je fora? Kad u sažetku debate zamijeniš 'dice che... dice che...' s 'sottolinea che...', 'tuttavia obietta che...' i 'in sintesi propone di...', zvučiš kao pravi komentator ili voditelj sastanka!",
+        "patternFormula": "[Govornik A] + sostiene che...; tuttavia, [Govornik B] + osserva / obietta che...; in sintesi, + [zaključak]",
+        "patternTable": [
+          {
+            "cue": "isticanje važne točke",
+            "form": "sottolinea che / mette in evidenza che",
+            "example": "La relatrice sottolinea che il tempo a disposizione è poco."
+          },
+          {
+            "cue": "prigovor / suprotan stav",
+            "form": "tuttavia + obietta che / fa notare che",
+            "example": "Tuttavia, l'opposizione obietta che i costi sono troppo alti."
+          },
+          {
+            "cue": "djelomično slaganje",
+            "form": "riconosce che... ma...",
+            "example": "Il sindaco riconosce che ci sono ritardi, ma promette soluzioni rapide."
+          },
+          {
+            "cue": "prijedlog rješenja",
+            "form": "propone di + infinitiv",
+            "example": "Il comitato propone di aprire un tavolo di confronto."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Raznolikost uvodnih glagola",
+            "croatianLogicHr": "Hrvatski ima bogate glagole poput 'naglašava da', 'primjećuje da', 'prigovara da'.",
+            "italianLogicHr": "Talijanski koristi vrlo slične glagole s istom konstrukcijom '+ che': 'sottolinea che', 'osserva che', 'obietta che'.",
+            "takeawayHr": "Zamijeni barem polovicu 'dice che' glagolima 'sottolinea che' i 'osserva che' za puno prirodniji stil."
+          },
+          {
+            "aspectHr": "'Proporre di' vs. 'Proporre che'",
+            "croatianLogicHr": "Hrvatski kaže 'Predlaže da organiziramo sastanak'.",
+            "italianLogicHr": "Talijanski najradije skraćuje uz 'proporre di + infinitiv' ('Propone di organizzare una riunione') kad je jasno tko provodi radnju.",
+            "takeawayHr": "Za općenite prijedloge uvijek biraj 'proporre di + infinitiv'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Glagol 'riconoscere' (priznati) u 1. licu jednine glasi 'riconosco', a u 3. licu jednine 'riconosce' (pazi na izgovor glasa 'c').",
+          "Iza 'obiettare' (prigovoriti) dolazi 'che + izjava', a ne 'di + infinitiv' ('Obietta che il piano è caro').",
+          "Ne stavljaj zarez između uvodnog glagola i 'che' ('Sottolinea che...', nikad 'Sottolinea, che...')."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "L'esperto sottolinea, che la ricerca è ancora in corso.",
+            "right": "L'esperto sottolinea che la ricerca è ancora in corso.",
+            "explanationHr": "U talijanskom se između uvodnog glagola i veznika 'che' nikada ne stavlja zarez."
+          },
+          {
+            "wrong": "Il comitato propone che aprire un nuovo sportello.",
+            "right": "Il comitato propone di aprire un nuovo sportello.",
+            "explanationHr": "Ispred infinitiva nakon glagola 'proporre' stoji prijedlog 'di', a ne 'che'."
+          },
+          {
+            "wrong": "Marco obietta di il traffico è aumentato.",
+            "right": "Marco obietta che il traffico è aumentato.",
+            "explanationHr": "Zavisnu izjavnu rečenicu sa subjektom i glagolom uvijek uvodi 'che'."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "La ricercatrice sottolinea che i dati mostrano un cambiamento chiaro.",
+            "translationHr": "Istraživačica ističe da podaci pokazuju jasnu promjenu.",
+            "highlight": "sottolinea che"
+          },
+          {
+            "italian": "Tuttavia, alcuni commercianti obiettano che la zona pedonale riduce le vendite.",
+            "translationHr": "Međutim, neki trgovci prigovaraju da pješačka zona smanjuje prodaju.",
+            "highlight": "Tuttavia ... obiettano che"
+          },
+          {
+            "italian": "L'assessore riconosce che il problema esiste, ma chiede pazienza.",
+            "translationHr": "Pročelnik priznaje da problem postoji, ali traži strpljenje.",
+            "highlight": "riconosce che"
+          },
+          {
+            "italian": "In definitiva, il gruppo propone di testare la misura per tre mesi.",
+            "translationHr": "Napokon, skupina predlaže da se mjera isproba tri mjeseca.",
+            "highlight": "propone di testare"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "sottolineare",
+          "italian": "sottolineare",
+          "meaningHr": "istaknuti, naglasiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Doslovno znači 'podcrtati', a u raspravi 'posebno naglasiti'.",
+          "exampleItalian": "Il preside sottolinea l'importanza del dialogo con le famiglie.",
+          "exampleHr": "Ravnatelj ističe važnost dijaloga s obiteljima."
+        },
+        {
+          "lemma": "osservare",
+          "italian": "osservare",
+          "meaningHr": "primijetiti, opaziti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Neutralan uvodni glagol kad netko iznosi svoje zapažanje.",
+          "exampleItalian": "Una studentessa osserva che le biblioteche chiudono troppo presto.",
+          "exampleHr": "Jedna studentica primjećuje da se knjižnice zatvaraju prerano."
+        },
+        {
+          "lemma": "obiettare",
+          "italian": "obiettare",
+          "meaningHr": "prigovoriti, suprotstaviti argument",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se kad netko iznosi protuargument bez grubosti.",
+          "exampleItalian": "Nessuno può obiettare che il quartiere sia diventato più sicuro.",
+          "exampleHr": "Nitko ne može prigovoriti da je četvrt postala sigurnija."
+        },
+        {
+          "lemma": "riconoscere",
+          "italian": "riconoscere",
+          "meaningHr": "priznati; prepoznati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U raspravi pokazuje objektivnost ('priznati da druga strana ima pravo').",
+          "exampleItalian": "Riconosco che la tua osservazione è molto sensata.",
+          "exampleHr": "Priznajem da je tvoje zapažanje vrlo razumno."
+        },
+        {
+          "lemma": "proporre",
+          "italian": "proporre",
+          "meaningHr": "predložiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nepravilni glagol kao 'porre': 'propongo, proponi, propone, proponiamo...'; particip 'proposto'.",
+          "exampleItalian": "Vi propongo di valutare due alternative prima di votare.",
+          "exampleHr": "Predlažem vam da procijenite dvije mogućnosti prije glasanja."
+        },
+        {
+          "lemma": "commerciante",
+          "italian": "il / la commerciante",
+          "meaningHr": "trgovac / trgovkinja",
+          "partOfSpeechHr": "imenica m. i ž. r.",
+          "usageNoteHr": "Isti oblik u jednini za oba roda; mijenja se samo član.",
+          "exampleItalian": "I commercianti della via chiedono una migliore illuminazione.",
+          "exampleHr": "Trgovci iz ulice traže bolju rasvjetu."
+        },
+        {
+          "lemma": "comitato",
+          "italian": "il comitato",
+          "meaningHr": "odbor, građanska inicijativa",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U Italiji su vrlo česti 'comitati di quartiere' (odbori gradskih četvrti).",
+          "exampleItalian": "Il comitato dei genitori organizza un incontro venerdì.",
+          "exampleHr": "Odbor roditelja organizira sastanak u petak."
+        },
+        {
+          "lemma": "zona pedonale",
+          "italian": "la zona pedonale",
+          "meaningHr": "pješačka zona",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Česta tema gradskih rasprava diljem Italije.",
+          "exampleItalian": "La nuova zona pedonale attira molti turisti e famiglie.",
+          "exampleHr": "Nova pješačka zona privlači mnogo turista i obitelji."
+        },
+        {
+          "lemma": "sondaggio",
+          "italian": "il sondaggio",
+          "meaningHr": "anketa, ispitivanje javnog mnijenja",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je 'i sondaggi'.",
+          "exampleItalian": "Secondo un sondaggio recente, la maggioranza approva il piano.",
+          "exampleHr": "Prema nedavnoj anketi, većina odobrava plan."
+        },
+        {
+          "lemma": "maggioranza",
+          "italian": "la maggioranza",
+          "meaningHr": "većina",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Suprotno od 'la minoranza' (manjina).",
+          "exampleItalian": "La maggioranza dei presenti ha votato a favore.",
+          "exampleHr": "Većina prisutnih glasala je za."
+        },
+        {
+          "lemma": "confronto",
+          "italian": "il confronto",
+          "meaningHr": "sučeljavanje mišljenja, usporedba",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U raspravi znači konstruktivan dijalog dviju strana ('aprire un confronto').",
+          "exampleItalian": "Il confronto tra cittadini e istituzioni è stato costruttivo.",
+          "exampleHr": "Dijalog između građana i institucija bio je konstruktivan."
+        },
+        {
+          "lemma": "in definitiva",
+          "italian": "in definitiva",
+          "meaningHr": "naposljetku, u konačnici",
+          "partOfSpeechHr": "diskursna oznaka",
+          "usageNoteHr": "Učinkovit sinonim za 'in sintesi' ili 'alla fine dei conti'.",
+          "exampleItalian": "In definitiva, la decisione spetta al consiglio comunale.",
+          "exampleHr": "U konačnici, odluka pripada gradskom vijeću."
+        },
+        {
+          "lemma": "valutare",
+          "italian": "valutare",
+          "meaningHr": "procijeniti, razmotriti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Pravilni glagol na '-are' čest u analitičkom govoru.",
+          "exampleItalian": "Dobbiamo valutare con attenzione tutti i pro e i contro.",
+          "exampleHr": "Moramo pažljivo procijeniti sve prednosti i nedostatke."
+        },
+        {
+          "lemma": "sostenibile",
+          "italian": "sostenibile",
+          "meaningHr": "održiv",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Isti oblik u jednini za muški i ženski rod; množina 'sostenibili'.",
+          "exampleItalian": "Cerchiamo una soluzione sostenibile anche dal punto di vista economico.",
+          "exampleHr": "Tražimo rješenje koje je održivo i s gospodarskog gledišta."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Dvoje članova odbora četvrti, Davide i Federica, pripremaju kratki sažetak javne rasprave o pretvaranju glavne ulice u pješačku zonu.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Federica",
+            "italian": "Davide, dobbiamo preparare il verbale della riunione di ieri. Come riassumiamo le due posizioni principali?",
+            "translationHr": "Davide, moramo pripremiti zapisnik jučerašnjeg sastanka. Kako da sažmemo dva glavna stava?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Partiamo dai dati: l'architetta sottolinea che la zona pedonale ridurrà l'inquinamento del trenta per cento.",
+            "translationHr": "Krenimo od podataka: arhitektica ističe da će pješačka zona smanjiti onečišćenje za trideset posto.",
+            "noteHr": "'Sottolinea che' uvodi ključni argument prve strane."
+          },
+          {
+            "speaker": "Federica",
+            "italian": "Giusto. Però dobbiamo aggiungere la voce dei negozianti: tuttavia, i commercianti obiettano che sarà più difficile fare le consegne.",
+            "translationHr": "Točno. No moramo dodati glas trgovaca: međutim, trgovci prigovaraju da će biti teže obavljati dostave.",
+            "noteHr": "'Tuttavia... obiettano che' elegantno suprotstavlja drugi stav."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Vero, e l'assessore riconosce che questo problema esiste, ma chiede se gli orari del mattino possono bastare.",
+            "translationHr": "Istina, a pročelnik priznaje da taj problem postoji, no pita mogu li jutarnji termini biti dovoljni.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Federica",
+            "italian": "Inoltre, il comitato dei genitori osserva che i bambini potranno camminare verso la scuola senza rischi.",
+            "translationHr": "Osim toga, odbor roditelja primjećuje da će djeca moći pješačiti prema školi bez opasnosti.",
+            "noteHr": "'Inoltre... osserva che' dodaje dodatni argument."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "E cosa scriviamo sul sondaggio? La maggioranza dei residenti dice che vuole almeno una prova estiva.",
+            "translationHr": "A što ćemo napisati o anketi? Većina stanara kaže da želi barem ljetnu probu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Federica",
+            "italian": "Esatto. In definitiva, il comitato propone di valutare il progetto dopo tre mesi di prova.",
+            "translationHr": "Točno. U konačnici, odbor predlaže da se projekt procijeni nakon tri mjeseca probe.",
+            "noteHr": "'Propone di valutare' — prijenos prijedloga infinitivom."
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Perfetto, così il confronto risulta equilibrato e chiaro per tutti.",
+            "translationHr": "Savršeno, tako rasprava ispada uravnotežena i jasna svima.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "La sindaca ___ che il nuovo parco sarà inaugurato prima dell'estate.",
+          "answer": "sottolinea",
+          "distractors": [
+            "sottolinea di",
+            "chiede se",
+            "propone di"
+          ],
+          "translationHr": "Gradonačelnica ističe da će novi park biti otvoren prije ljeta.",
+          "grammarTag": "discorso_indiretto",
+          "explanationHr": "Ispred zavisne rečenice s 'che' dolazi uvodni glagol bez prijedloga ('sottolinea').",
+          "whyExplanationHr": "Opcije s 'di' i 'se' ne mogu stajati ispred veznika 'che'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Il comitato ___ di aprire un tavolo di confronto con tutti i commercianti.",
+          "answer": "propone",
+          "distractors": [
+            "obietta",
+            "afferma",
+            "riconosce"
+          ],
+          "translationHr": "Odbor predlaže da se otvori dijalog sa svim trgovcima.",
+          "grammarTag": "discorso_indiretto",
+          "explanationHr": "Glagol 'proporre' prirodno se veže s konstrukcijom 'di + infinitiv' ('propone di aprire').",
+          "whyExplanationHr": "Glagoli 'obiettare', 'affermare' i 'riconoscere' prenose tvrdnje s 'che', dok 'proporre' uvodi prijedlog radnje."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ l'idea è buona, alcuni residenti temono un aumento del rumore notturno.",
+          "answer": "Sebbene",
+          "distractors": [
+            "Tuttavia",
+            "Inoltre",
+            "In definitiva"
+          ],
+          "translationHr": "Premda je ideja dobra, neki se stanari boje povećanja noćne buke.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "Veznik 'Sebbene' stoji na početku dopusne rečenice ('Premda je ideja dobra...').",
+          "whyExplanationHr": "Ovdje su dvije rečenice povezane zarezom u jednu složenu rečenicu; 'Tuttavia' i 'Inoltre' odvajaju samostalne rečenice."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "L'assessore ___ che i lavori sono in ritardo, ma promette una soluzione rapida.",
+          "answer": "riconosce",
+          "distractors": [
+            "propone",
+            "chiede",
+            "interrompe"
+          ],
+          "translationHr": "Pročelnik priznaje da radovi kasne, ali obećava brzo rješenje.",
+          "grammarTag": "confronto_opinioni",
+          "explanationHr": "'Riconoscere che' znači objektivno priznati činjenicu prije iznošenja suprotnosti ('ma...').",
+          "whyExplanationHr": "Kontekst pokazuje prihvaćanje prigovora ('da radovi kasne'), što točno izražava 'riconosce'."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "___, la maggioranza dei cittadini chiede un trasporto pubblico più frequente ed economico.",
+          "answer": "In definitiva",
+          "distractors": [
+            "Dall'altro",
+            "Obiettando",
+            "Se"
+          ],
+          "translationHr": "U konačnici, većina građana traži češći i jeftiniji javni prijevoz.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "'In definitiva' služi kao završna oznaka za zaključak rasprave.",
+          "whyExplanationHr": "Ostatak rečenice donosi opći zaključak na temelju većine."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "proporre",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Vi ___ di provare la nuova zona pedonale solo nei fine settimana.",
+          "conjugatedAnswer": "proponiamo",
+          "distractors": [
+            "proporriamo",
+            "proponghiamo",
+            "proponete"
+          ],
+          "translationHr": "Predlažemo vam da novu pješačku zonu isprobamo samo vikendima.",
+          "explanationHr": "Glagol 'proporre' u 1. licu množine prezenta ima oblik 'proponiamo' (osnova 'propon-').",
+          "whyExplanationHr": "Svi glagoli na '-porre' vraćaju osnovu 'pon-' u konjugaciji prezenta."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "riconoscere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "___ che il tuo punto di vista è molto interessante, ma non sono convinto.",
+          "conjugatedAnswer": "Riconosco",
+          "distractors": [
+            "Riconosce",
+            "Riconosci",
+            "Riconosca"
+          ],
+          "translationHr": "Priznajem da je tvoje gledište vrlo zanimljivo, ali nisam uvjeren.",
+          "explanationHr": "U 1. licu jednine prezenta 'riconoscere' glasi 'Riconosco' (tvrdo 'k').",
+          "whyExplanationHr": "Ispred nastavka '-o' skupina 'sc' izgovara se tvrdo ('sk')."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "sottolineare",
+          "tense": "passato prossimo",
+          "person": "lei",
+          "contextSentenceWithBlank": "La direttrice ha ___ l'importanza di ascoltare tutte le opinioni.",
+          "conjugatedAnswer": "sottolineato",
+          "distractors": [
+            "sottolineata",
+            "sottolineando",
+            "sottolineo"
+          ],
+          "translationHr": "Ravnateljica je istaknula važnost slušanja svih mišljenja.",
+          "explanationHr": "Pravilni particip glagola 'sottolineare' s pomoćnim glagolom 'avere' glasi 'sottolineato'.",
+          "whyExplanationHr": "Uz 'avere' particip ostaje nepromijenjen na '-ato' neovisno o rodu subjekta."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "valutare",
+          "tense": "futuro semplice",
+          "person": "noi",
+          "contextSentenceWithBlank": "Tra tre mesi ___ i risultati del progetto insieme ai residenti.",
+          "conjugatedAnswer": "valuteremo",
+          "distractors": [
+            "valutiamo",
+            "valutavamo",
+            "valutaremo"
+          ],
+          "translationHr": "Za tri mjeseca procijenit ćemo rezultate projekta zajedno sa stanarima.",
+          "explanationHr": "U futuru glagoli na '-are' mijenjaju 'a' u 'e' prije nastavka ('valuteremo').",
+          "whyExplanationHr": "Vremenski izraz 'tra tre mesi' upućuje na budućnost, a '-are' glagoli uvijek prelaze u '-er-'."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Istraživačica ističe da se onečišćenje smanjilo.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La ricercatrice sottolinea che l'inquinamento è diminuito.",
+          "acceptableVariants": [
+            "La ricercatrice evidenzia che l'inquinamento si è ridotto."
+          ],
+          "keyGrammarPointHr": "Uvodni glagol 'sottolinea che' bez zareza."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Međutim, trgovci prigovaraju da su troškovi previsoki.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Tuttavia, i commercianti obiettano che i costi sono troppo alti.",
+          "acceptableVariants": [
+            "Però i commercianti obiettano che le spese sono troppo alte."
+          ],
+          "keyGrammarPointHr": "Suprotstavljanje oznakom 'Tuttavia' i glagolom 'obiettare che'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Odbor predlaže da se rezultati procijene nakon tri mjeseca.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Il comitato propone di valutare i risultati dopo tre mesi.",
+          "acceptableVariants": [
+            "Il comitato propone di esaminare i risultati tra tre mesi."
+          ],
+          "keyGrammarPointHr": "Prijenos prijedloga konstrukcijom 'propone di + infinitiv'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Priznajem da problem postoji, ali tražim strpljenje.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Riconosco che il problema esiste, ma chiedo pazienza.",
+          "acceptableVariants": [
+            "Ammetto che il problema c'è, ma chiedo un po' di pazienza."
+          ],
+          "keyGrammarPointHr": "Djelomično slaganje s 'Riconosco che... ma...'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Prenesite stav arhitekta da pješačka zona poboljšava zrak, a zatim dodajte prigovor trgovaca.",
+          "targetItalian": "L'architetto sottolinea che la zona pedonale migliora l'aria; tuttavia, i commercianti obiettano che complica le consegne.",
+          "acceptableVariants": [
+            "Secondo l'architetto l'aria migliora; però i negozianti dicono che hanno difficoltà."
+          ],
+          "whyExplanationHr": "Spoj 'sottolinea che' i 'tuttavia... obiettano che' pokazuje visoku razinu sažimanja.",
+          "sampleAnswerHr": "Arhitekt ističe da pješačka zona poboljšava zrak; međutim, trgovci prigovaraju da otežava dostave."
+        },
+        {
+          "cueHr": "Recite da priznajete tuđi argument, ali da u konačnici treba misliti na većinu građana.",
+          "targetItalian": "Riconosco che hai ragione su questo punto; tuttavia, in definitiva dobbiamo pensare alla maggioranza dei cittadini.",
+          "acceptableVariants": [
+            "Riconosco la tua osservazione, ma in definitiva conta il bene della maggioranza."
+          ],
+          "whyExplanationHr": "Priznanje tuđeg stava čini tvoju kritiku uvjerljivijom i pristojnijom.",
+          "sampleAnswerHr": "Priznajem da si u pravu po tom pitanju; međutim, u konačnici moramo misliti na većinu građana."
+        },
+        {
+          "cueHr": "Predložite da se najprije provede anketa među stanarima prije donošenja odluke.",
+          "targetItalian": "Propongo di fare prima un sondaggio tra i residenti per valutare la loro opinione.",
+          "acceptableVariants": [
+            "Proponiamo di lanciare un sondaggio tra i cittadini prima di decidere."
+          ],
+          "whyExplanationHr": "Ne zaboravi da iza 'propongo' ispred infinitiva ide 'di'.",
+          "sampleAnswerHr": "Predlažem da prvo napravimo anketu među stanarima kako bismo procijenili njihovo mišljenje."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "B1.10.L4",
+        "moduleId": "B1.10",
+        "cefrLevel": "B1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Gradska tribina i javna rasprava",
+        "objectiveHr": "Aktivno sudjelovati u javnoj raspravi na talijanskom jeziku: kulturno se uključiti u riječ, uvažiti sugovornika, iznijeti uravnotežen argument i sažeti zaključak.",
+        "estimatedMinutes": 18,
+        "grammarTags": [
+          "dibattito_pubblico",
+          "marcatori_discorsivi",
+          "discorso_indiretto"
+        ],
+        "register": "formal"
+      },
+      "grammarNote": {
+        "headlineHr": "Pragmatika javne rasprave: kako se uključiti i neslagati s poštovanjem",
+        "conciseRuleHr": "U talijanskim javnim raspravama i poslovnim sastancima izravno 'Hai torto!' (U krivu si!) zvuči grubo. Umjesto toga koriste se diplomatske formule za preuzimanje riječi ('Se posso intervenire...', 'Vorrei aggiungere un punto...'), djelomično slaganje ('Capisco il suo punto di vista, tuttavia...', 'È vero fino a un certo punto...') te jasno zaključivanje ('Per concludere...').",
+        "quickHookHr": "U čemu je fora? U Italiji rasprave mogu biti živahne, ali kulturni govornici uvijek najprije potvrde da su čuli drugu stranu ('Capisco quello che dice, ma...'), a tek onda iznesu svoj protuargument. To ti kupuje pažnju cijele dvorane!",
+        "patternFormula": "Uključivanje (Se posso intervenire) + Uvažavanje (Capisco il suo punto) + Ograda (tuttavia / però) + Zaključak (In sintesi)",
+        "patternTable": [
+          {
+            "cue": "traženje riječi",
+            "form": "Se posso intervenire / Vorrei fare una domanda",
+            "example": "Se posso intervenire un secondo, vorrei portare un altro dato."
+          },
+          {
+            "cue": "diplomatsko neslaganje",
+            "form": "Capisco il suo punto di vista, tuttavia...",
+            "example": "Capisco il suo punto di vista, tuttavia i dati dicono altro."
+          },
+          {
+            "cue": "djelomično prihvaćanje",
+            "form": "Ha ragione su..., però...",
+            "example": "Ha ragione sui costi, però dobbiamo guardare ai benefici futuri."
+          },
+          {
+            "cue": "vraćanje na bitno",
+            "form": "Il punto centrale è che...",
+            "example": "Il punto centrale è che il quartiere ha bisogno di servizi reali."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Ublažavanje neslaganja",
+            "croatianLogicHr": "U hrvatskom kažemo 'Razumijem što govorite, ali...'.",
+            "italianLogicHr": "Talijanski koristi istu strategiju uz formalno 'Lei': 'Capisco quello che dice, tuttavia...' ili 'Con tutto il rispetto, non sono del tutto d'accordo'.",
+            "takeawayHr": "Dodavanjem 'del tutto' ('non sono del tutto d'accordo' — ne slažem se u potpunosti) izbjegavaš oštar sukob."
+          },
+          {
+            "aspectHr": "Upad u riječ bez grubosti",
+            "croatianLogicHr": "U hrvatskom kažemo 'Oprostite što prekidam, samo bih dodao...'.",
+            "italianLogicHr": "Talijanski koristi 'Mi scusi se la interrompo, vorrei solo aggiungere che...'.",
+            "takeawayHr": "Nauči frazu 'Mi scusi se la interrompo' napamet — zlata vrijedi u svakoj raspravi na Vi."
+          }
+        ],
+        "commonTrapsHr": [
+          "Izraz 'avere ragione' (imati pravo) nikad ne prima 'la' ('Ha ragione', nikako 'Ha la ragione').",
+          "Pazi na prijedlog u izrazu 'essere d'accordo con qualcuno su qualcosa' ('Sono d'accordo con lei su questo punto').",
+          "Kod obraćanja s 'Lei' ne zaboravi da su posvojni pridjevi 'il suo / la sua' ('il suo punto di vista')."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Lei ha la ragione, ma il tempo è poco.",
+            "right": "Lei ha ragione, ma il tempo è poco.",
+            "explanationHr": "Stalna fraza 'avere ragione' uvijek se koristi bez određenog člana."
+          },
+          {
+            "wrong": "Non sono d'accordo di questa proposta.",
+            "right": "Non sono d'accordo con questa proposta.",
+            "explanationHr": "Uz 'essere d'accordo' koristi se prijedlog 'con' (ili 'su' za temu), nikada 'di'."
+          },
+          {
+            "wrong": "Mi scusi se ti interrompo, signor presidente.",
+            "right": "Mi scusi se la interrompo, signor presidente.",
+            "explanationHr": "Predsjedniku se obraća s 'Lei', pa i zamjenica mora biti formalna ('la', a ne 'ti')."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Mi scusi se la interrompo, ma vorrei chiarire un dettaglio importante.",
+            "translationHr": "Oprostite što Vas prekidam, ali želio bih razjasniti važnu pojedinost.",
+            "highlight": "Mi scusi se la interrompo"
+          },
+          {
+            "italian": "Capisco il suo punto di vista, tuttavia i residenti hanno un'altra priorità.",
+            "translationHr": "Razumijem Vaše gledište, međutim stanari imaju drugi prioritet.",
+            "highlight": "Capisco il suo punto di vista"
+          },
+          {
+            "italian": "Non sono del tutto d'accordo con lei su questo aspetto specifico.",
+            "translationHr": "Ne slažem se u potpunosti s Vama oko ovog posebnog aspekta.",
+            "highlight": "Non sono del tutto d'accordo"
+          },
+          {
+            "italian": "Per concludere, credo che il dialogo aperto sia l'unica strada efficace.",
+            "translationHr": "Za kraj, vjerujem da je otvoren dijalog jedini učinkovit put.",
+            "highlight": "Per concludere"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "intervenire",
+          "italian": "intervenire",
+          "meaningHr": "javiti se za riječ, intervenirati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "U javnoj raspravi znači uključiti se svojim komentarom ili pitanjem.",
+          "exampleItalian": "Posso intervenire brevemente su questo argomento?",
+          "exampleHr": "Mogu li se ukratko javiti za riječ o ovoj temi?"
+        },
+        {
+          "lemma": "punto di vista",
+          "italian": "il punto di vista",
+          "meaningHr": "gledište, stajalište",
+          "partOfSpeechHr": "imenički izraz m. r.",
+          "usageNoteHr": "Množina je 'i punti di vista'.",
+          "exampleItalian": "Dal mio punto di vista questa soluzione è più equa.",
+          "exampleHr": "S mog gledišta ovo je rješenje pravednije."
+        },
+        {
+          "lemma": "argomento",
+          "italian": "l'argomento",
+          "meaningHr": "tema; argument",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Češće znači 'tema razgovora', dok za dokaz u raspravi služi i 'argomentazione'.",
+          "exampleItalian": "Questo argomento merita una discussione più approfondita.",
+          "exampleHr": "Ova tema zaslužuje dublju raspravu."
+        },
+        {
+          "lemma": "chiarire",
+          "italian": "chiarire (-isc-)",
+          "meaningHr": "razjasniti, pojasniti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Glagol s umetkom '-isc-' ('chiarisco, chiarisci, chiarisce').",
+          "exampleItalian": "Vorrei chiarire che non siamo contrari al progresso.",
+          "exampleHr": "Želio bih pojasniti da nismo protiv napretka."
+        },
+        {
+          "lemma": "contrario",
+          "italian": "contrario (a)",
+          "meaningHr": "protivan, suprotan",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Veže se prijedlogom 'a': 'essere contrario a qualcosa'.",
+          "exampleItalian": "Molti cittadini non sono contrari al progetto in sé.",
+          "exampleHr": "Mnogi građani nisu protiv samog projekta."
+        },
+        {
+          "lemma": "favorevole",
+          "italian": "favorevole (a)",
+          "meaningHr": "sklon, naklonjen (za nešto)",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Suprotno od 'contrario'; također prima prijedlog 'a'.",
+          "exampleItalian": "La maggioranza è favorevole all'estensione degli orari.",
+          "exampleHr": "Većina je naklonjena produljenju radnog vremena."
+        },
+        {
+          "lemma": "risorsa",
+          "italian": "la risorsa",
+          "meaningHr": "resurs, sredstvo",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Često u množini 'le risorse economiche' ili 'le risorse umane'.",
+          "exampleItalian": "Dobbiamo gestire le risorse pubbliche con trasparenza.",
+          "exampleHr": "Moramo upravljati javnim sredstvima transparentno."
+        },
+        {
+          "lemma": "trasparenza",
+          "italian": "la trasparenza",
+          "meaningHr": "transparentnost, otvorenost",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Ključan pojam u javnom životu i upravljanju gradom.",
+          "exampleItalian": "I cittadini chiedono maggiore trasparenza sulle spese.",
+          "exampleHr": "Građani traže veću transparentnost u pogledu troškova."
+        },
+        {
+          "lemma": "prioritario",
+          "italian": "prioritario",
+          "meaningHr": "prioritetan, najvažniji",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Elegantan pridjev za isticanje onoga što dolazi na prvo mjesto.",
+          "exampleItalian": "La sicurezza stradale è un obiettivo prioritario.",
+          "exampleHr": "Sigurnost prometa prioritetan je cilj."
+        },
+        {
+          "lemma": "concreto",
+          "italian": "concreto",
+          "meaningHr": "konkretan, opipljiv",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Čest u pozivima na djela: 'proposte concrete', 'risultati concreti'.",
+          "exampleItalian": "Vogliamo risposte concrete entro la prossima settimana.",
+          "exampleHr": "Želimo konkretne odgovore do sljedećeg tjedna."
+        },
+        {
+          "lemma": "beneficio",
+          "italian": "il beneficio",
+          "meaningHr": "korist, dobrobit",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina 'i benefici' (bez udvostručenja 'i').",
+          "exampleItalian": "I benefici di questa scelta si vedranno a lungo termine.",
+          "exampleHr": "Koristi ove odluke vidjet će se dugoročno."
+        },
+        {
+          "lemma": "a lungo termine",
+          "italian": "a lungo termine",
+          "meaningHr": "dugoročno",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Suprotno je 'a breve termine' (kratkoročno).",
+          "exampleItalian": "Questo investimento conviene soprattutto a lungo termine.",
+          "exampleHr": "Ovo ulaganje isplati se ponajviše dugoročno."
+        },
+        {
+          "lemma": "del tutto",
+          "italian": "del tutto",
+          "meaningHr": "u potpunosti, sasvim",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "U niječnim rečenicama služi za ublažavanje ('non del tutto').",
+          "exampleItalian": "Non sono del tutto convinto da questa spiegazione.",
+          "exampleHr": "Nisam u potpunosti uvjeren ovim objašnjenjem."
+        },
+        {
+          "lemma": "concludere",
+          "italian": "concludere",
+          "meaningHr": "zaključiti, završiti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Particip prošli je nepravilan: 'concluso'.",
+          "exampleItalian": "Per concludere, ringrazio tutti per il contributo.",
+          "exampleHr": "Za kraj, zahvaljujem svima na doprinosu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na gradskoj tribini u Milanu građanin gospodin Ferraro i predstavnica općine gospođa Valenti raspravljaju o proračunu za kulturu i sport u četvrti.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Moderatore",
+            "italian": "Adesso apriamo le domande dal pubblico. Prego, il signore in terza fila può intervenire.",
+            "translationHr": "Sada otvaramo pitanja iz publike. Izvolite, gospodin u trećem redu može se javiti za riječ.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Ferraro",
+            "italian": "Buonasera a tutti. Capisco il punto di vista dell'assessora sulla necessità di risparmiare; tuttavia, credo che tagliare i fondi alla biblioteca sia un errore.",
+            "translationHr": "Dobra večer svima. Razumijem gledište pročelnice o potrebi štednje; međutim, smatram da je rezanje sredstava knjižnici pogreška.",
+            "noteHr": "Diplomatski uvod koji spaja uvažavanje i oznaku 'tuttavia'."
+          },
+          {
+            "speaker": "Assessora Valenti",
+            "italian": "La ringrazio per la domanda, signor Ferraro. Vorrei chiarire che non vogliamo chiudere nessun servizio, ma solo riorganizzare gli orari.",
+            "translationHr": "Zahvaljujem Vam na pitanju, gospodine Ferraro. Željela bih pojasniti da ne želimo zatvoriti nijednu uslugu, nego samo preustrojiti radno vrijeme.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Ferraro",
+            "italian": "Mi scusi se la interrompo, ma gli studenti dicono che la sera è l'unico momento libero per studiare lì.",
+            "translationHr": "Oprostite što Vas prekidam, ali studenti kažu da je večer jedino slobodno vrijeme za učenje ondje.",
+            "noteHr": "Formalna formula 'Mi scusi se la interrompo' i prijenos stava studenata."
+          },
+          {
+            "speaker": "Assessora Valenti",
+            "italian": "Ha ragione su questo aspetto. Da un lato dobbiamo rispettare il bilancio, dall'altro riconosciamo che la biblioteca è una risorsa fondamentale.",
+            "translationHr": "U pravu ste što se tiče tog aspekta. S jedne strane moramo poštovati proračun, s druge strane priznajemo da je knjižnica temeljni resurs.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Signor Ferraro",
+            "italian": "Allora propongo di cercare una soluzione concreta insieme alle associazioni del quartiere.",
+            "translationHr": "Onda predlažem da potražimo konkretno rješenje zajedno s udrugama u četvrti.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Assessora Valenti",
+            "italian": "Non sono contraria a questa idea, anzi ne sono favorevole. Chiedo ai volontari se possono collaborare con noi.",
+            "translationHr": "Nisam protivna toj ideji, dapače naklonjena sam joj. Pitam volontere mogu li surađivati s nama.",
+            "noteHr": "'Chiedo... se possono collaborare' — neupravno pitanje s 'se'."
+          },
+          {
+            "speaker": "Moderatore",
+            "italian": "Per concludere questo blocco, notiamo con piacere che c'è grande volontà di dialogo tra istituzioni e cittadini.",
+            "translationHr": "Za kraj ovog dijela sa zadovoljstvom primjećujemo da postoji velika volja za dijalogom između institucija i građana.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Mi scusi se ___ interrompo, ma vorrei aggiungere un'osservazione breve.",
+          "answer": "la",
+          "distractors": [
+            "ti",
+            "lo",
+            "vi"
+          ],
+          "translationHr": "Oprostite što Vas prekidam, ali želio bih dodati kratku primjedbu.",
+          "grammarTag": "dibattito_pubblico",
+          "explanationHr": "U formalnom obraćanju s 'Lei' zamjenica izravnog objekta glasi 'la' (Vas).",
+          "whyExplanationHr": "Glagol 'scusi' već pokazuje formalno 'Lei', pa i zamjenica mora biti 'la'."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Non sono del tutto d'accordo ___ questa proposta perché manca un piano chiaro.",
+          "answer": "con",
+          "distractors": [
+            "di",
+            "da",
+            "per"
+          ],
+          "translationHr": "Ne slažem se u potpunosti s ovim prijedlogom jer nedostaje jasan plan.",
+          "grammarTag": "dibattito_pubblico",
+          "explanationHr": "Izraz 'essere d'accordo' veže se prijedlogom 'con' ispred osobe ili prijedloga.",
+          "whyExplanationHr": "Prijedlog 'di' pogrešan je uz 'd'accordo'; koristi se 'con' ili 'su'."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Molti cittadini sono favorevoli ___ apertura di un nuovo centro culturale.",
+          "answer": "all'",
+          "distractors": [
+            "nell'",
+            "dall'",
+            "sull'"
+          ],
+          "translationHr": "Mnogi su građani naklonjeni otvaranju novog kulturnog centra.",
+          "grammarTag": "dibattito_pubblico",
+          "explanationHr": "Pridjev 'favorevole' traži prijedlog 'a', koji se s 'l'' spaja u 'all''.",
+          "whyExplanationHr": "I 'favorevole' i 'contrario' uvijek se vežu prijedlogom 'a'."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Lei ___ ragione sui costi, però questo investimento porta benefici a lungo termine.",
+          "answer": "ha",
+          "distractors": [
+            "ha la",
+            "è",
+            "fa"
+          ],
+          "translationHr": "U pravu ste što se tiče troškova, ali ovo ulaganje donosi dugoročne koristi.",
+          "grammarTag": "dibattito_pubblico",
+          "explanationHr": "Talijanski izraz glasi 'avere ragione' bez člana ispred 'ragione'.",
+          "whyExplanationHr": "Za razliku od glagola 'essere' u hrvatskom ('biti u pravu'), talijanski koristi 'avere' bez člana."
+        },
+        {
+          "id": "cloze-5",
+          "sentenceWithBlank": "___ concludere, ringrazio tutti i partecipanti per le proposte concrete.",
+          "answer": "Per",
+          "distractors": [
+            "Di",
+            "Da",
+            "A"
+          ],
+          "translationHr": "Za kraj, zahvaljujem svim sudionicima na konkretnim prijedlozima.",
+          "grammarTag": "marcatori_discorsivi",
+          "explanationHr": "Završna oznaka u govoru glasi 'Per concludere' (da zaključimo / za kraj).",
+          "whyExplanationHr": "Namjerni infinitiv na početku sažetka uvodi se prijedlogom 'Per'."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "chiarire",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Prima di rispondere alla domanda, ___ subito un malinteso.",
+          "conjugatedAnswer": "chiarisco",
+          "distractors": [
+            "chiaro",
+            "chiarisce",
+            "chiarirò"
+          ],
+          "translationHr": "Prije nego što odgovorim na pitanje, odmah ću razjasniti jedan nesporazum.",
+          "explanationHr": "Glagol 'chiarire' prima umetak '-isc-' pa u 1. licu jednine glasi 'chiarisco'.",
+          "whyExplanationHr": "Svi glagoli na '-ire' s umetkom '-isc-' imaju tvrdi nastavak '-isco' u 1. licu."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "concludere",
+          "tense": "passato prossimo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Abbiamo ___ il dibattito con un accordo tra il comune e le associazioni.",
+          "conjugatedAnswer": "concluso",
+          "distractors": [
+            "concluduto",
+            "concludato",
+            "conclusero"
+          ],
+          "translationHr": "Zaključili smo raspravu sporazumom između općine i udruga.",
+          "explanationHr": "Nepravilni glagol 'concludere' ima particip prošli 'concluso'.",
+          "whyExplanationHr": "Glagoli na '-cludere' (kao 'includere', 'escludere', 'concludere') tvore particip na '-cluso'."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "intervenire",
+          "tense": "passato prossimo",
+          "person": "molti cittadini",
+          "contextSentenceWithBlank": "Durante la serata sono ___ molti cittadini per chiedere maggiore trasparenza.",
+          "conjugatedAnswer": "intervenuti",
+          "distractors": [
+            "interveniti",
+            "intervenuto",
+            "intervenendo"
+          ],
+          "translationHr": "Tijekom večeri javili su se mnogi građani tražeći veću transparentnost.",
+          "explanationHr": "Glagol 'intervenire' (kao 'venire') koristi 'essere' i particip 'intervenuto' koji se slaže u množini ('intervenuti').",
+          "whyExplanationHr": "Uz 'essere' i subjekt u muškom rodu množine ('molti cittadini') nastavak je '-i'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "meritare",
+          "tense": "presente indicativo",
+          "person": "questo argomento",
+          "contextSentenceWithBlank": "Questo argomento ___ certamente un confronto più ampio nelle prossime settimane.",
+          "conjugatedAnswer": "merita",
+          "distractors": [
+            "meritano",
+            "meriti",
+            "meritava"
+          ],
+          "translationHr": "Ova tema svakako zaslužuje širu raspravu u idućim tjednima.",
+          "explanationHr": "Subjekt u jednini ('questo argomento') traži 3. lice jednine prezenta ('merita').",
+          "whyExplanationHr": "Pazi na naglasak pri izgovoru: 'mèrita' ima naglasak na prvom slogu."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Oprostite što Vas prekidam, ali želio bih razjasniti jednu točku.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mi scusi se la interrompo, ma vorrei chiarire un punto.",
+          "acceptableVariants": [
+            "Mi scusi se la interrompo, vorrei chiarire un dettaglio."
+          ],
+          "keyGrammarPointHr": "Formalno upadanje u riječ s 'Mi scusi se la interrompo'."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Razumijem Vaše gledište, međutim nisam u potpunosti uvjeren.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Capisco il suo punto di vista, tuttavia non sono del tutto convinto.",
+          "acceptableVariants": [
+            "Capisco il suo punto di vista, però non sono del tutto convinto."
+          ],
+          "keyGrammarPointHr": "Diplomatsko ublažavanje pomoću 'tuttavia' i 'del tutto'."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Većina stanara naklonjena je konkretnim i dugoročnim rješenjima.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "La maggioranza dei residenti è favorevole a soluzioni concrete e a lungo termine.",
+          "acceptableVariants": [
+            "La maggioranza degli abitanti è favorevole a soluzioni concrete a lungo termine."
+          ],
+          "keyGrammarPointHr": "Prijedlog 'a' uz 'favorevole' i izraz 'a lungo termine'."
+        },
+        {
+          "id": "recall-4",
+          "cueHr": "Za kraj, smatram da je transparentnost prioritetan cilj.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Per concludere, ritengo che la trasparenza sia un obiettivo prioritario.",
+          "acceptableVariants": [
+            "Per concludere, credo che la trasparenza è un obiettivo prioritario."
+          ],
+          "keyGrammarPointHr": "Zaključna oznaka 'Per concludere'."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Uključite se ljubazno u raspravu, uvažite sugovornika i recite da se ne slažete u potpunosti.",
+          "targetItalian": "Se posso intervenire, capisco il suo punto di vista, tuttavia non sono del tutto d'accordo.",
+          "acceptableVariants": [
+            "Mi scusi se la interrompo, capisco cosa dice ma non sono del tutto d'accordo."
+          ],
+          "whyExplanationHr": "Ova trodijelna struktura zvuči zrelo, smireno i uvjerljivo.",
+          "sampleAnswerHr": "Ako smijem intervenirati, razumijem Vaše gledište, međutim ne slažem se u potpunosti."
+        },
+        {
+          "cueHr": "Objasnite da je ulaganje u knjižnice važno jer donosi dugoročne koristi mladima.",
+          "targetItalian": "Investire nelle biblioteche è prioritario perché porta benefici concreti e a lungo termine ai giovani.",
+          "acceptableVariants": [
+            "Le biblioteche sono una risorsa fondamentale che offre benefici a lungo termine ai ragazzi."
+          ],
+          "whyExplanationHr": "Spoj 'benefici concreti e a lungo termine' tipičan je za argumentiranu javnu raspravu.",
+          "sampleAnswerHr": "Ulaganje u knjižnice je prioritetno jer donosi konkretne i dugoročne koristi mladima."
+        },
+        {
+          "cueHr": "Zaključite svoj govor pozivom na dijalog između građana i gradske uprave.",
+          "targetItalian": "Per concludere, propongo di mantenere un confronto aperto tra i cittadini e il comune.",
+          "acceptableVariants": [
+            "In sintesi, credo che serva un dialogo costante tra cittadini e istituzioni."
+          ],
+          "whyExplanationHr": "'Per concludere, propongo di...' ostavlja snažan i konstruktivan dojam.",
+          "sampleAnswerHr": "Za kraj, predlažem održavanje otvorenog dijaloga između građana i grada."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Zamislite da sudjelujete na gradskoj tribini u Milanu o javnom prijevozu i zelenim površinama: ukratko prenesite što je rekao jedan od sudionika, iznesite obje strane pomoću 'da un lato... dall'altro', dodajte svoje mišljenje uz 'tuttavia' i završite kratkim prijedlogom.",
+        "targetSentencesCount": 4,
+        "targetStructures": [
+          "neupravni govor u prezentu (sottolinea che / chiede se)",
+          "diskursna oznaka 'da un lato... dall'altro'",
+          "suprotstavljanje s 'tuttavia' i zaključni prijedlog s 'per concludere' ili 'propongo di'"
+        ],
+        "modelResponseItalian": "Durante il dibattito l'assessore sottolinea che i nuovi autobus elettrici ridurranno l'inquinamento. Da un lato i cittadini sono favorevoli a questa scelta sostenibile, dall'altro chiedono se il servizio sarà puntuale anche in periferia. Tuttavia, il punto centrale è garantire tariffe accessibili per tutti gli studenti. Per concludere, propongo di avviare una fase di prova di tre mesi e di valutarne insieme i benefici.",
+        "modelResponseHr": "Tijekom rasprave pročelnik ističe da će novi električni autobusi smanjiti onečišćenje. S jedne strane građani su naklonjeni tom održivom izboru, s druge strane pitaju hoće li usluga biti točna i na periferiji. Međutim, središnja je točka jamčiti pristupačne cijene za sve studente. Za kraj, predlažem da se pokrene probno razdoblje od tri mjeseca te da zajedno procijenimo njegove koristi."
+      }
+    }
+  ]
+}

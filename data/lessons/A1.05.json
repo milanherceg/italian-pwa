@@ -1,0 +1,1603 @@
+{
+  "moduleId": "A1.05",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.05.L1",
+        "moduleId": "A1.05",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Opisni pridjevi, posvojni pridjevi i član uz obitelj",
+        "objectiveHr": "Naučiti slagati opisne pridjeve u rodu i broju (-o/-a/-i/-e i -e/-i) te pravilno koristiti posvojne pridjeve s članom ili bez njega uz članove obitelji.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "adjective_agreement",
+          "possessives",
+          "family_articles"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Slaganje pridjeva i posvojni pridjevi uz obitelj",
+        "conciseRuleHr": "Talijanski opisni pridjevi slažu se s imenicom u rodu i broju: prva skupina mijenja završetke (-o/-a/-i/-e, npr. alto/alta/alti/alte), a druga ima isti oblik za muški i ženski rod (-e u jednini, -i u množini, npr. gentile/gentili). Posvojni pridjevi (mio, tuo, suo, nostro, vostro) u pravilu traže određeni član (il mio libro), ali se član izostavlja ispred člana obitelji u jednini (mio fratello, tua madre). U množini i uz posvojnu zamjenicu loro član se uvijek vraća (i miei genitori, la loro sorella).",
+        "quickHookHr": "U čemu je fora? Zapamti kratko pravilo: jedan član obitelji u jednini = bez člana (mio padre, tua sorella). Čim ih je više (i miei fratelli) ili koristiš loro (il loro nonno), član se obavezno vraća!",
+        "patternFormula": "Imenica + pridjev (-o/-a/-i/-e ili -e/-i) | mio/tuo/suo + član obitelji (jd.) | i/le + miei/tue/... + članovi obitelji (mn.)",
+        "patternTable": [
+          {
+            "cue": "pridjevi na -o (m./ž. jd. i mn.)",
+            "form": "-o / -a / -i / -e",
+            "example": "Mio fratello è alto, mia sorella è alta."
+          },
+          {
+            "cue": "pridjevi na -e (m. i ž. jd./mn.)",
+            "form": "-e / -i",
+            "example": "Mio padre è gentile; i miei amici sono gentili."
+          },
+          {
+            "cue": "član obitelji u jednini",
+            "form": "bez člana (mio, tua, suo...)",
+            "example": "Mia madre lavora a Roma."
+          },
+          {
+            "cue": "članovi obitelji u množini",
+            "form": "s članom (i miei, le tue...)",
+            "example": "I miei genitori abitano a Monti."
+          },
+          {
+            "cue": "posvojni pridjev loro",
+            "form": "uvijek s članom (il/la/i/le loro)",
+            "example": "La loro nonna ha settantacinque anni."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Posvojni pridjevi i određeni član",
+            "croatianLogicHr": "Hrvatski nema članove, pa kažemo 'moja knjiga' i 'moja sestra' po istom obrascu.",
+            "italianLogicHr": "Talijanski ispred većine imenica stavlja član (il mio libro, la mia casa), ali ga izostavlja ispred neproširenog člana obitelji u jednini (mia sorella, tuo padre).",
+            "takeawayHr": "Ispred člana obitelji u jednini (osim uz loro) nemoj stavljati član: reci mio zio, a ne il mio zio."
+          },
+          {
+            "aspectHr": "Položaj opisnog pridjeva",
+            "croatianLogicHr": "U hrvatskom opisni pridjev obično stoji ispred imenice (visok brat, drag prijatelj).",
+            "italianLogicHr": "U talijanskom opisni pridjev najčešće stoji iza imenice (un ragazzo simpatico, una casa grande).",
+            "takeawayHr": "Kod običnog opisivanja stavi pridjev iza imenice."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nikad ne izostavljaj član u množini: kaže se 'i miei nonni' i 'le mie sorelle', nikad 'miei nonni'.",
+          "Posvojni pridjev 'loro' je nepromjenjiv i uvijek traži član čak i u jednini (il loro padre, la loro madre).",
+          "Pridjevi na -e (gentile, giovane, intelligente) ne dobivaju -a u ženskom rodu: kaže se 'mia madre è gentile', a ne 'gentila'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "La mia madre è molto simpatica.",
+            "right": "Mia madre è molto simpatica.",
+            "explanationHr": "Ispred člana obitelji u jednini (madre) određeni član se izostavlja."
+          },
+          {
+            "wrong": "Tua sorella è molto gentila.",
+            "right": "Tua sorella è molto gentile.",
+            "explanationHr": "Pridjev gentile pripada skupini na -e/-i i ima isti oblik za muški i ženski rod u jednini."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Mio fratello è alto e molto simpatico.",
+            "translationHr": "Moj brat je visok i jako simpatičan.",
+            "highlight": "Mio fratello"
+          },
+          {
+            "italian": "I miei genitori sono sempre molto gentili.",
+            "translationHr": "Moji roditelji su uvijek jako ljubazni.",
+            "highlight": "I miei genitori"
+          },
+          {
+            "italian": "La loro nonna abita vicino a Piazza Navona.",
+            "translationHr": "Njihova baka stanuje blizu trga Piazza Navona.",
+            "highlight": "La loro nonna"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "la madre",
+          "italian": "la madre (la mamma)",
+          "meaningHr": "majka (mama)",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Bez člana uz posvojni pridjev u jednini: mia madre (uz mamma u govoru je moguće i la mia mamma).",
+          "exampleItalian": "Mia madre prepara sempre il pranzo della domenica.",
+          "exampleHr": "Moja majka uvijek priprema nedjeljni ručak."
+        },
+        {
+          "lemma": "il padre",
+          "italian": "il padre (il papà)",
+          "meaningHr": "otac (tata)",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "U jednini bez člana uz mio, tuo, suo: mio padre.",
+          "exampleItalian": "Mio padre legge il giornale in salotto.",
+          "exampleHr": "Moj otac čita novine u dnevnom boravku."
+        },
+        {
+          "lemma": "il fratello",
+          "italian": "il fratello",
+          "meaningHr": "brat",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Množina je i fratelli (braća ili brat i sestra zajedno).",
+          "exampleItalian": "Mio fratello studia architettura a Roma.",
+          "exampleHr": "Moj brat studira arhitekturu u Rimu."
+        },
+        {
+          "lemma": "la sorella",
+          "italian": "la sorella",
+          "meaningHr": "sestra",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "U množini s posvojnim pridjevom vraća član: le mie sorelle.",
+          "exampleItalian": "Tua sorella è molto simpatica.",
+          "exampleHr": "Tvoja sestra je jako simpatična."
+        },
+        {
+          "lemma": "i genitori",
+          "italian": "i genitori",
+          "meaningHr": "roditelji",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Budući da je u množini, uvijek traži član: i miei genitori.",
+          "exampleItalian": "I miei genitori vivono a Spalato.",
+          "exampleHr": "Moji roditelji žive u Splitu."
+        },
+        {
+          "lemma": "alto",
+          "italian": "alto / alta",
+          "meaningHr": "visok / visoka",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Pridjev prve skupine s četiri oblika za rod i broj.",
+          "exampleItalian": "Il mio amico Marco è molto alto.",
+          "exampleHr": "Moj prijatelj Marco je jako visok."
+        },
+        {
+          "lemma": "gentile",
+          "italian": "gentile",
+          "meaningHr": "ljubazan, drag",
+          "partOfSpeechHr": "pridjev (-e/-i)",
+          "usageNoteHr": "Isti oblik za muški i ženski rod u jednini; množina je gentili.",
+          "exampleItalian": "La signora Rossi è sempre molto gentile.",
+          "exampleHr": "Gospođa Rossi je uvijek jako ljubazna."
+        },
+        {
+          "lemma": "simpatico",
+          "italian": "simpatico / simpatica",
+          "meaningHr": "simpatičan, drag, ugodan",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "U množini muškog roda glasi simpatici, a ženskog simpatiche.",
+          "exampleItalian": "Le tue cugine sono davvero simpatiche!",
+          "exampleHr": "Tvoje sestrične su zbilja simpatične!"
+        },
+        {
+          "lemma": "giovane",
+          "italian": "giovane",
+          "meaningHr": "mlad, mlada",
+          "partOfSpeechHr": "pridjev (-e/-i)",
+          "usageNoteHr": "Pridjev na -e/-i; množina za oba roda je giovani.",
+          "exampleItalian": "I miei nonni sono ancora molto giovani dentro.",
+          "exampleHr": "Moji baka i djed su još uvijek jako mladi u duši."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Nedjeljni ručak u obiteljskom stanu u Rimu. Elena upoznaje svog prijatelja Ivana s roditeljima i mlađim bratom.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Ivan, benvenuto! Vieni, ti presento la mia famiglia.",
+            "translationHr": "Ivane, dobro došao! Dođi, predstavit ću ti svoju obitelj.",
+            "noteHr": "Uz riječ famiglia (obitelj) član ostaje jer nije pojedinačni član obitelji."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Grazie mille, Elena! È un piacere essere qui.",
+            "translationHr": "Hvala puno, Elena! Zadovoljstvo je biti ovdje.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Lui è mio padre Roberto, e lei è mia madre Laura.",
+            "translationHr": "Ovo je moj otac Roberto, a ovo je moja majka Laura.",
+            "noteHr": "Ispred mio padre i mia madre nema određenog člana."
+          },
+          {
+            "speaker": "Laura",
+            "italian": "Ciao Ivan! Elena parla sempre molto bene di te.",
+            "translationHr": "Bok Ivane! Elena uvijek jako lijepo govori o tebi.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Che gentili! I suoi genitori sono davvero ospitali, Elena.",
+            "translationHr": "Kako ste ljubazni! Tvoji roditelji su zbilja gostoljubivi, Elena.",
+            "noteHr": "I genitori je u množini, pa se član i vraća."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "E questo ragazzo alto è mio fratello Davide. È molto simpatico!",
+            "translationHr": "A ovaj visoki dečko je moj brat Davide. Jako je simpatičan!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Ciao Ivan! Dai, sediamoci a tavola, il pranzo è pronto!",
+            "translationHr": "Bok Ivane! Hajde, sjednimo za stol, ručak je spreman!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ sorella lavora in un ospedale a Roma.",
+          "answer": "Mia",
+          "distractors": [
+            "La mia",
+            "Mio",
+            "Il mio"
+          ],
+          "translationHr": "Moja sestra radi u bolnici u Rimu.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Ispred člana obitelji u jednini (sorella) posvojni pridjev stoji bez člana.",
+          "whyExplanationHr": "Zašto 'Mia'? Sorella je ženskog roda u jednini, pa traži ženski oblik mia, i to bez određenog člana."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___ genitori abitano in una bella casa.",
+          "answer": "I miei",
+          "distractors": [
+            "Miei",
+            "Il mio",
+            "Le mie"
+          ],
+          "translationHr": "Moji roditelji stanuju u lijepoj kući.",
+          "grammarTag": "possessives",
+          "explanationHr": "Imenica i genitori je u množini muškog roda, pa član ostaje obavezan.",
+          "whyExplanationHr": "Zašto 'I miei'? Čim je član obitelji u množini, pravilo izostavljanja člana više ne vrijedi."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ madre di Marco e Giulia è molto gentile.",
+          "answer": "La loro",
+          "distractors": [
+            "Loro",
+            "Il loro",
+            "La sua"
+          ],
+          "translationHr": "Njihova majka (majka Marca i Giulije) jako je ljubazna.",
+          "grammarTag": "possessives",
+          "explanationHr": "Uz nepromjenjivi posvojni pridjev loro član je uvijek obavezan, čak i u jednini.",
+          "whyExplanationHr": "Zašto 'La loro'? Za razliku od mio/tuo/suo, oblik loro nikad ne gubi određeni član."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Le tue amiche sono davvero ___!",
+          "answer": "simpatiche",
+          "distractors": [
+            "simpatica",
+            "simpatici",
+            "simpatico"
+          ],
+          "translationHr": "Tvoje prijateljice su zbilja simpatične!",
+          "grammarTag": "adjective_agreement",
+          "explanationHr": "Uz imenicu ženskog roda u množini (le amiche) pridjev završava na -e (-che).",
+          "whyExplanationHr": "Zašto 'simpatiche'? Ženski rod množine zahtijeva završetak -e, a h se dodaje da se očuva glas k."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei cugini ___ molto alti e sportivi.",
+          "conjugatedAnswer": "sono",
+          "distractors": [
+            "siamo",
+            "siete",
+            "è"
+          ],
+          "translationHr": "Moji bratići su jako visoki i sportski tipovi.",
+          "explanationHr": "Subjekt 'i miei cugini' je u 3. licu množine, pa glagol essere glasi sono.",
+          "whyExplanationHr": "Zašto 'sono'? Za loro glagol essere ima oblik sono."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ due sorelle più piccole.",
+          "conjugatedAnswer": "ho",
+          "distractors": [
+            "ha",
+            "hai",
+            "abbiamo"
+          ],
+          "translationHr": "Imam dvije mlađe sestre.",
+          "explanationHr": "Prvo lice jednine glagola avere je ho.",
+          "whyExplanationHr": "Zašto 'ho'? Zamjenica io s glagolom avere tvori oblik ho (s nijemim h)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "lavorare",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Mio padre ___ in centro da molti anni.",
+          "conjugatedAnswer": "lavora",
+          "distractors": [
+            "lavoro",
+            "lavori",
+            "lavorano"
+          ],
+          "translationHr": "Moj otac radi u centru već mnogo godina.",
+          "explanationHr": "Treće lice jednine (mio padre) glagola na -are završava na -a.",
+          "whyExplanationHr": "Zašto 'lavora'? Mio padre je jedna osoba (3. lice jednine), pa lavorare dobiva -a."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "abitare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ tutti nello stesso palazzo.",
+          "conjugatedAnswer": "abitiamo",
+          "distractors": [
+            "abitate",
+            "abitano",
+            "abita"
+          ],
+          "translationHr": "Mi svi stanujemo u istoj zgradi.",
+          "explanationHr": "Uz noi glagol abitare završava na -iamo.",
+          "whyExplanationHr": "Zašto 'abitiamo'? Prvo lice množine uvijek završava na -iamo."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Moja sestra je visoka i ljubazna.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mia sorella è alta e gentile.",
+          "acceptableVariants": [
+            "Mia sorella è alta ed è gentile."
+          ],
+          "keyGrammarPointHr": "Bez člana ispred mia sorella i slaganje pridjeva alta/gentile."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Moji roditelji su jako simpatični.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "I miei genitori sono molto simpatici.",
+          "acceptableVariants": [
+            "I miei genitori sono davvero simpatici."
+          ],
+          "keyGrammarPointHr": "Član i obavezan je u množini (i miei genitori)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Njihov brat je još mlad.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Il loro fratello è ancora giovane.",
+          "acceptableVariants": [
+            "Il loro fratello è giovane."
+          ],
+          "keyGrammarPointHr": "Uz loro član il ostaje i u jednini."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Predstavi svog brata, sestru ili prijatelja i opiši jednu osobinu.",
+          "targetItalian": "Mio fratello è alto e molto gentile.",
+          "acceptableVariants": [
+            "Mia sorella è giovane e simpatica."
+          ],
+          "whyExplanationHr": "Pazi da izostaviš član ispred člana obitelji u jednini i uskladiš rod pridjeva.",
+          "sampleAnswerHr": "Moj brat je visok i jako ljubazan."
+        },
+        {
+          "cueHr": "Reci gdje žive tvoji roditelji.",
+          "targetItalian": "I miei genitori abitano a Zagabria.",
+          "acceptableVariants": [
+            "I miei genitori vivono in Croazia."
+          ],
+          "whyExplanationHr": "Ne zaboravi član u množini: i miei genitori.",
+          "sampleAnswerHr": "Moji roditelji stanuju u Zagrebu."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.05.L2",
+        "moduleId": "A1.05",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Članovi obitelji, izgled i osobine ličnosti",
+        "objectiveHr": "Proširiti vokabular za užu i širu obitelj te opisivanje fizičkog izgleda i karaktera ljudi.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "family_articles",
+          "adjective_agreement",
+          "descriptions"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Obitelj, izgled i lažni prijatelj simpatico",
+        "conciseRuleHr": "Uz osnovnu obitelj (genitori, fratelli), korisno je znati i šire pojmove poput i nonni (baka i djed), lo zio / la zia (stric/ujak, teta) te il cugino / la cugina (bratić/sestrična). Za opis izgleda koristimo avere uz boju očiju i kose (ha gli occhi verdi, ha i capelli castani) te essere za građu i karakter (è basso, è allegro). Riječ simpatico znači 'drag, ugodan u društvu', a ne 'suosjećajan'.",
+        "quickHookHr": "U čemu je fora? U talijanskom su 'i nonni' zajedno baka i djed, 'i figli' djeca (sinovi i kćeri), a 'i fratelli' mogu biti braća ili brat i sestra zajedno — muška množina pokriva mješovite parove!",
+        "patternFormula": "essere + pridjev (visina, karakter) | avere + i capelli / gli occhi + pridjev boje",
+        "patternTable": [
+          {
+            "cue": "visina i dob",
+            "form": "essere alto/basso, giovane/anziano",
+            "example": "Mio nonno è anziano ma molto attivo."
+          },
+          {
+            "cue": "kosa i oči",
+            "form": "avere i capelli / gli occhi + boja",
+            "example": "Mia cugina ha i capelli lunghi e gli occhi scuri."
+          },
+          {
+            "cue": "karakter",
+            "form": "essere allegro, tranquillo, divertente",
+            "example": "Tuo zio è una persona molto divertente."
+          },
+          {
+            "cue": "mješovita množina",
+            "form": "i genitori, i nonni, i fratelli, i figli",
+            "example": "I nostri nonni abitano vicino al mare."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Kosa u množini",
+            "croatianLogicHr": "Hrvatska riječ 'kosa' je u jednini (ima dugu kosu).",
+            "italianLogicHr": "Talijanski koristi množinu 'i capelli' (ha i capelli lunghi — doslovno 'vlasi').",
+            "takeawayHr": "Uz i capelli i gli occhi uvijek stavljaj pridjev u množinu muškog roda: neri, lunghi, verdi."
+          },
+          {
+            "aspectHr": "Lažni prijatelj: simpatico",
+            "croatianLogicHr": "U hrvatskom 'simpatičan' može značiti drag, ali ponekad ga miješamo s engleskim značenjem 'suosjećajan'.",
+            "italianLogicHr": "Talijansko simpatico uvijek znači ugodan, drag, zabavan sugovornik (suprotno od antipatico).",
+            "takeawayHr": "Kad ti netko u Italiji kaže da si simpatico, to je velik kompliment za tvoj karakter."
+          }
+        ],
+        "commonTrapsHr": [
+          "Imenica 'i capelli' (kosa) je muškog roda u množini — ne miješaj je s 'il cappello' (šešir).",
+          "Pridjev 'basso' (nizak) i 'biondo' (plavokos) slažu se u rodu i broju (bionda, biondi, bionde).",
+          "Za ljude je pristojnije reći 'anziano' (stariji) nego 'vecchio' (star)."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mia sorella ha la capella lunga.",
+            "right": "Mia sorella ha i capelli lunghi.",
+            "explanationHr": "Kosa se u talijanskom uvijek kaže u množini muškog roda: i capelli."
+          },
+          {
+            "wrong": "Il mio nonno è molto vecchio.",
+            "right": "Mio nonno è anziano, ma è molto attivo.",
+            "explanationHr": "Osim što je mio nonno bez člana, za starije osobe je uljudnije koristiti anziano."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Mia zia ha i capelli corti e gli occhi azzurri.",
+            "translationHr": "Moja teta ima kratku kosu i plave oči.",
+            "highlight": "i capelli corti"
+          },
+          {
+            "italian": "I miei nonni sono anziani ma sempre allegri.",
+            "translationHr": "Moji baka i djed su stariji, ali uvijek veseli.",
+            "highlight": "allegri"
+          },
+          {
+            "italian": "Nostro cugino Marco è molto divertente.",
+            "translationHr": "Naš bratić Marco je jako zabavan.",
+            "highlight": "divertente"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il nonno",
+          "italian": "il nonno / la nonna",
+          "meaningHr": "djed / baka",
+          "partOfSpeechHr": "imenica m./ž. r.",
+          "usageNoteHr": "U množini i nonni označava i djeda i baku zajedno.",
+          "exampleItalian": "La domenica pranziamo sempre da mia nonna.",
+          "exampleHr": "Nedjeljom uvijek ručamo kod moje bake."
+        },
+        {
+          "lemma": "lo zio",
+          "italian": "lo zio / la zia",
+          "meaningHr": "stric, ujak, tetak / teta",
+          "partOfSpeechHr": "imenica m./ž. r.",
+          "usageNoteHr": "Zbog početnog z ima član lo (množina gli zii), ali s mio u jednini član otpada: mio zio.",
+          "exampleItalian": "Mio zio abita a Firenze con la sua famiglia.",
+          "exampleHr": "Moj ujak stanuje u Firenci sa svojom obitelji."
+        },
+        {
+          "lemma": "il cugino",
+          "italian": "il cugino / la cugina",
+          "meaningHr": "bratić / sestrična",
+          "partOfSpeechHr": "imenica m./ž. r.",
+          "usageNoteHr": "Bez člana uz mio/tuo/suo u jednini: mio cugino, tua cugina.",
+          "exampleItalian": "Mia cugina ha ventidue anni ed è molto allegra.",
+          "exampleHr": "Moja sestrična ima dvadeset dvije godine i jako je vesela."
+        },
+        {
+          "lemma": "i capelli",
+          "italian": "i capelli",
+          "meaningHr": "kosa",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Uvijek u množini muškog roda (capelli castani, biondi, neri).",
+          "exampleItalian": "Luca ha i capelli corti e scuri.",
+          "exampleHr": "Luca ima kratku i tamnu kosu."
+        },
+        {
+          "lemma": "gli occhi",
+          "italian": "gli occhi",
+          "meaningHr": "oči",
+          "partOfSpeechHr": "imenica m. r. mn.",
+          "usageNoteHr": "Jednina je l'occhio; u množini traži član gli.",
+          "exampleItalian": "La bambina ha gli occhi verdi come sua madre.",
+          "exampleHr": "Djevojčica ima zelene oči kao njezina majka."
+        },
+        {
+          "lemma": "basso",
+          "italian": "basso / bassa",
+          "meaningHr": "nizak / niska",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Suprotnost od alto; koristi se za ljude i predmete.",
+          "exampleItalian": "Io sono alto, ma mio fratello è basso.",
+          "exampleHr": "Ja sam visok, ali moj brat je nizak."
+        },
+        {
+          "lemma": "allegro",
+          "italian": "allegro / allegra",
+          "meaningHr": "veseo, vedar",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Opisuje vedru i optimističnu narav osobe.",
+          "exampleItalian": "La nostra famiglia è sempre molto allegra.",
+          "exampleHr": "Naša obitelj je uvijek jako vesela."
+        },
+        {
+          "lemma": "tranquillo",
+          "italian": "tranquillo / tranquilla",
+          "meaningHr": "miran, smiren",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Koristi se i za ljude i za mjesta (un quartiere tranquillo).",
+          "exampleItalian": "Mio padre è una persona calma e tranquilla.",
+          "exampleHr": "Moj otac je smirena i mirna osoba."
+        },
+        {
+          "lemma": "divertente",
+          "italian": "divertente",
+          "meaningHr": "zabavan, duhovit",
+          "partOfSpeechHr": "pridjev (-e/-i)",
+          "usageNoteHr": "Pridjev na -e/-i za opis osobe ili događaja.",
+          "exampleItalian": "I tuoi amici sono proprio divertenti!",
+          "exampleHr": "Tvoji prijatelji su baš zabavni!"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Nakon nedjeljnog ručka u Rimu Elena i Ivan gledaju stari obiteljski fotoalbum na kauču u dnevnom boravku.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Ivan",
+            "italian": "Che bella foto! Chi è questa signora con i capelli bianchi?",
+            "translationHr": "Kako lijepa fotografija! Tko je ova gospođa sa sijedom kosom?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "È mia nonna Lucia! Ha ottant'anni ma è ancora molto allegra.",
+            "translationHr": "To je moja baka Lucia! Ima osamdeset godina, ali je još uvijek jako vesela.",
+            "noteHr": "Uz mia nonna nema člana; dob se izražava s avere (ha ottant'anni)."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "E questo signore alto vicino a lei è tuo nonno?",
+            "translationHr": "A ovaj visoki gospodin pokraj nje je tvoj djed?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "No, lui è mio zio Paolo. È il fratello di mio padre.",
+            "translationHr": "Ne, on je moj stric Paolo. On je brat mog oca.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Ha gli occhi verdi proprio come te! Sembra una persona tranquilla.",
+            "translationHr": "Ima zelene oči baš kao i ti! Čini se kao mirna osoba.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Sì, è molto tranquillo e gentile. Invece mia cugina Chiara è super divertente!",
+            "translationHr": "Da, jako je miran i ljubazan. Za razliku od njega, moja sestrična Chiara je super zabavna!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Hai davvero una bella famiglia, Elena.",
+            "translationHr": "Zbilja imaš lijepu obitelj, Elena.",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Mia cugina ha i capelli ___ e gli occhi scuri.",
+          "answer": "lunghi",
+          "distractors": [
+            "lunga",
+            "lungo",
+            "lunghe"
+          ],
+          "translationHr": "Moja sestrična ima dugu kosu i tamne oči.",
+          "grammarTag": "adjective_agreement",
+          "explanationHr": "Imenica i capelli je muškog roda u množini, pa pridjev glasi lunghi.",
+          "whyExplanationHr": "Zašto 'lunghi'? Talijansko 'i capelli' je u množini muškog roda (za razliku od hrvatske jednine 'kosa')."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___ nonni abitano in un piccolo paese vicino a Roma.",
+          "answer": "I miei",
+          "distractors": [
+            "Miei",
+            "Il mio",
+            "Le mie"
+          ],
+          "translationHr": "Moji baka i djed stanuju u malom mjestu blizu Rima.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Mješovita množina (baka i djed = i nonni) je muškog roda i obavezno ima član.",
+          "whyExplanationHr": "Zašto 'I miei'? Riječ nonni je u množini, pa određeni član i mora stajati ispred posvojnog pridjeva."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ zio è una persona molto tranquilla.",
+          "answer": "Mio",
+          "distractors": [
+            "Il mio",
+            "Lo mio",
+            "Mia"
+          ],
+          "translationHr": "Moj stric je jako mirna osoba.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Zio je član obitelji u jednini muškog roda, pa uz mio nema člana.",
+          "whyExplanationHr": "Zašto 'Mio'? Iako zio inače ima član lo (lo zio), ispred mio u jednini član otpada."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "I miei fratelli sono davvero ___!",
+          "answer": "divertenti",
+          "distractors": [
+            "divertente",
+            "divertento",
+            "divertenta"
+          ],
+          "translationHr": "Moja braća su zbilja zabavna!",
+          "grammarTag": "adjective_agreement",
+          "explanationHr": "Pridjev na -e (divertente) u množini uvijek završava na -i.",
+          "whyExplanationHr": "Zašto 'divertenti'? Pridjevi druge skupine (-e/-i) u množini oba roda imaju nastavak -i."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Mia sorella ___ gli occhi azzurri e i capelli biondi.",
+          "conjugatedAnswer": "ha",
+          "distractors": [
+            "ho",
+            "hai",
+            "hanno"
+          ],
+          "translationHr": "Moja sestra ima plave oči i plavu kosu.",
+          "explanationHr": "Treće lice jednine glagola avere je ha.",
+          "whyExplanationHr": "Zašto 'ha'? Mia sorella je 3. lice jednine, pa koristimo ha."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Tu ___ molto simile a tuo padre!",
+          "conjugatedAnswer": "sei",
+          "distractors": [
+            "sono",
+            "è",
+            "siete"
+          ],
+          "translationHr": "Ti si jako sličan svom ocu!",
+          "explanationHr": "Drugo lice jednine (tu) glagola essere glasi sei.",
+          "whyExplanationHr": "Zašto 'sei'? Uz zamjenicu tu glagol essere ima nepravilan oblik sei."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "pranzare",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Tutte le domeniche ___ dai nostri nonni.",
+          "conjugatedAnswer": "pranziamo",
+          "distractors": [
+            "pranzate",
+            "pranzano",
+            "pranzo"
+          ],
+          "translationHr": "Svake nedjelje ručamo kod naših djeda i bake.",
+          "explanationHr": "Prvo lice množine (noi) glagola pranzare glasi pranziamo.",
+          "whyExplanationHr": "Zašto 'pranziamo'? Uz noi glagol dobiva nastavak -iamo."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "vivere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei zii ___ a Milano con due figli.",
+          "conjugatedAnswer": "vivono",
+          "distractors": [
+            "vivano",
+            "vive",
+            "vivete"
+          ],
+          "translationHr": "Moji teta i tetak žive u Milanu s dvoje djece.",
+          "explanationHr": "Glagol na -ere u 3. licu množine ima nastavak -ono.",
+          "whyExplanationHr": "Zašto 'vivono'? Subjekt 'i miei zii' je u množini, pa vivere u 3. licu množine glasi vivono."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Moj brat ima kratku kosu i zelene oči.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Mio fratello ha i capelli corti e gli occhi verdi.",
+          "acceptableVariants": [
+            "Mio fratello ha i capelli corti e gli occhi azzurri."
+          ],
+          "keyGrammarPointHr": "Bez člana uz mio fratello, ali s množinom za capelli i occhi."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Moja baka je jako vesela i ljubazna.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mia nonna è molto allegra e gentile.",
+          "acceptableVariants": [
+            "Mia nonna è davvero allegra e gentile."
+          ],
+          "keyGrammarPointHr": "Slaganje pridjeva allegra (-a) i gentile (-e)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Moji bratići su visoki i zabavni.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "I miei cugini sono alti e divertenti.",
+          "acceptableVariants": [
+            "I miei cugini sono molto alti e divertenti."
+          ],
+          "keyGrammarPointHr": "Član i u množini i završeci -i za obje skupine pridjeva."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Opiši boju kose i očiju jedne osobe iz svoje obitelji.",
+          "targetItalian": "Mia madre ha i capelli castani e gli occhi marroni.",
+          "acceptableVariants": [
+            "Mio fratello ha i capelli neri e gli occhi verdi."
+          ],
+          "whyExplanationHr": "Upamti da su i capelli i gli occhi u množini muškog roda.",
+          "sampleAnswerHr": "Moja majka ima smeđu kosu i smeđe oči."
+        },
+        {
+          "cueHr": "Reci kakvog su karaktera tvoji baka i djed ili roditelji.",
+          "targetItalian": "I miei genitori sono molto tranquilli e gentili.",
+          "acceptableVariants": [
+            "I miei nonni sono allegri e simpatici."
+          ],
+          "whyExplanationHr": "U množini uvijek dodaj član (i miei) i uskladi pridjeve na -i.",
+          "sampleAnswerHr": "Moji roditelji su jako mirni i ljubazni."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.05.L3",
+        "moduleId": "A1.05",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Tko je tko na nedjeljnom ručku u Rimu",
+        "objectiveHr": "Uvježbati razlikovanje posvojnih pridjeva s članom i bez njega (uključujući iznimke) te točno slaganje opisnih pridjeva u svim rodovima i brojevima.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "adjective_agreement",
+          "possessives",
+          "family_articles"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Kada se član ipak vraća uz člana obitelji?",
+        "conciseRuleHr": "Već znaš da član obitelji u jednini ide bez člana (mio fratello, tua zia). Međutim, član se obavezno vraća u četiri jasna slučaja: 1) kad je imenica u množini (i miei zii), 2) uz posvojni pridjev loro (il loro cugino), 3) kad uz člana obitelji stoji još jedan pridjev (il mio caro nonno, la mia sorella minore) i 4) kod umanjenica ili tepanja (la mia sorellina, il mio fratellino).",
+        "quickHookHr": "U čemu je fora? Pravilo bez člana vrijedi samo za 'čistu' imenicu obitelji u jednini (mio padre). Čim joj dodaš neki ukras — pridjev, umanjenicu ili množinu — talijanski odmah vraća određeni član!",
+        "patternFormula": "čista jednina: mio + imenica | s dodatkom / u množini / uz loro: član + mio/loro + imenica",
+        "patternTable": [
+          {
+            "cue": "čista jednina",
+            "form": "bez člana",
+            "example": "Mio cugino abita a Napoli."
+          },
+          {
+            "cue": "s dodatnim pridjevom",
+            "form": "član se vraća",
+            "example": "Il mio caro nonno ha ottantadue anni."
+          },
+          {
+            "cue": "umanjenica / tepanje",
+            "form": "član se vraća",
+            "example": "La mia sorellina ha sei anni."
+          },
+          {
+            "cue": "množina ili loro",
+            "form": "član se vraća",
+            "example": "Le loro sorelle sono molto intelligenti."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Dodatni pridjev uz člana obitelji",
+            "croatianLogicHr": "U hrvatskom nema razlike između 'moj brat' i 'moj mlađi brat'.",
+            "italianLogicHr": "U talijanskom se kaže 'mio fratello', ali čim dodamo pridjev, član se vraća: 'il mio fratello minore' ili 'il mio caro fratello'.",
+            "takeawayHr": "Čim vidiš još jedan pridjev uz člana obitelji, stavi član na početak."
+          },
+          {
+            "aspectHr": "Pridjevi na -co/-ca u množini",
+            "croatianLogicHr": "Hrvatski mijenja osnovu ili dodaje nastavke bez problema.",
+            "italianLogicHr": "Pridjev simpatico u množini muškog roda gubi h (simpatici), dok u ženskom rodu čuva h (simpatiche).",
+            "takeawayHr": "Zapamti par: amici simpatici (m. mn.) naspram amiche simpatiche (ž. mn.)."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne zaboravi da je 'loro' uvijek nepromjenjivo: 'il loro zio', 'la loro zia', 'i loro zii', 'le loro zie'.",
+          "Uz umanjenice poput 'sorellina' (sestrica) i 'fratellino' (braco) član se vraća.",
+          "Pridjev 'intelligente' ima samo oblike intelligente (jd.) i intelligenti (mn.), nikad 'intelligenta'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Mia cara nonna fa la pasta fresca.",
+            "right": "La mia cara nonna fa la pasta fresca.",
+            "explanationHr": "Kad se ispred ili iza člana obitelji doda pridjev (cara), određeni član se vraća."
+          },
+          {
+            "wrong": "I loro fratelli è molto simpatico.",
+            "right": "I loro fratelli sono molto simpatici.",
+            "explanationHr": "I fratelli je množina, pa i glagol (sono) i pridjev (simpatici) moraju biti u množini."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "La mia sorellina ha dieci anni ed è molto curiosa.",
+            "translationHr": "Moja sestrica ima deset godina i jako je znatiželjna.",
+            "highlight": "La mia sorellina"
+          },
+          {
+            "italian": "Il loro padre lavora come medico in ospedale.",
+            "translationHr": "Njihov otac radi kao liječnik u bolnici.",
+            "highlight": "Il loro padre"
+          },
+          {
+            "italian": "Le mie cugine sono brave e intelligenti.",
+            "translationHr": "Moje sestrične su vrijedne i pametne.",
+            "highlight": "intelligenti"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "il figlio",
+          "italian": "il figlio / la figlia",
+          "meaningHr": "sin / kći",
+          "partOfSpeechHr": "imenica m./ž. r.",
+          "usageNoteHr": "Množina 'i figli' znači sinovi ili djeca (sinovi i kćeri zajedno).",
+          "exampleItalian": "I loro figli studiano entrambi a Roma.",
+          "exampleHr": "Njihova djeca oboje studiraju u Rimu."
+        },
+        {
+          "lemma": "il marito",
+          "italian": "il marito",
+          "meaningHr": "suprug, muž",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Član obitelji u jednini: mio marito (bez člana).",
+          "exampleItalian": "Mio marito cucina sempre la domenica.",
+          "exampleHr": "Moj suprug uvijek kuha nedjeljom."
+        },
+        {
+          "lemma": "la moglie",
+          "italian": "la moglie",
+          "meaningHr": "supruga, žena",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Nepravilna množina je le mogli; u jednini ide bez člana: tua moglie.",
+          "exampleItalian": "Sua moglie è architetto e lavora a Monti.",
+          "exampleHr": "Njegova supruga je arhitektica i radi u Montiju."
+        },
+        {
+          "lemma": "la sorellina",
+          "italian": "la sorellina",
+          "meaningHr": "sestrica, mlađa sestra",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Umanjenica od sorella; s posvojnim pridjevom vraća član (la mia sorellina).",
+          "exampleItalian": "La mia sorellina ama disegnare.",
+          "exampleHr": "Moja sestrica voli crtati."
+        },
+        {
+          "lemma": "il fratellino",
+          "italian": "il fratellino",
+          "meaningHr": "braco, mlađi brat",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Umanjenica od fratello; traži član (il mio fratellino).",
+          "exampleItalian": "Il mio fratellino gioca a calcio ogni sabato.",
+          "exampleHr": "Moj braco igra nogomet svake subote."
+        },
+        {
+          "lemma": "intelligente",
+          "italian": "intelligente",
+          "meaningHr": "pametan, inteligentan",
+          "partOfSpeechHr": "pridjev (-e/-i)",
+          "usageNoteHr": "Isti oblik za oba roda u jednini; množina je intelligenti.",
+          "exampleItalian": "Tua figlia è una ragazza molto intelligente.",
+          "exampleHr": "Tvoja kći je jako pametna djevojka."
+        },
+        {
+          "lemma": "bravo",
+          "italian": "bravo / brava",
+          "meaningHr": "dobar, sposoban, vrijedan",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Čest kompliment za sposobnost ili vještinu (bravo in cucina).",
+          "exampleItalian": "Tua madre è davvero brava in cucina!",
+          "exampleHr": "Tvoja majka je zbilja vješta u kuhinji!"
+        },
+        {
+          "lemma": "curioso",
+          "italian": "curioso / curiosa",
+          "meaningHr": "znatiželjan",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Opisuje osobu koja voli učiti i postavljati pitanja.",
+          "exampleItalian": "I bambini sono sempre molto curiosi.",
+          "exampleHr": "Djeca su uvijek jako znatiželjna."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "U kuhinji nakon ručka Laura i Ivan pripremaju kavu i pričaju o ostalim članovima obitelji.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Ivan",
+            "italian": "Signora Laura, questo tiramisù è buonissimo! Lei è davvero brava.",
+            "translationHr": "Gospođo Laura, ovaj tiramisu je preukusan! Vi ste zbilja vješti.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Laura",
+            "italian": "Grazie, Ivan! È la ricetta della mia cara nonna.",
+            "translationHr": "Hvala, Ivane! To je recept moje drage bake.",
+            "noteHr": "Dodatak pridjeva cara vraća član (la mia cara nonna)."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "E suo marito cucina spesso la domenica?",
+            "translationHr": "A Vaš suprug kuha često nedjeljom?",
+            "noteHr": "Uz suo marito nema člana jer je jednina bez dodatnog pridjeva."
+          },
+          {
+            "speaker": "Laura",
+            "italian": "Sì, Roberto prepara sempre la pasta, mentre i nostri figli aiutano.",
+            "translationHr": "Da, Roberto uvijek priprema tjesteninu, dok naša djeca pomažu.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Tu hai anche una sorellina, vero Davide?",
+            "translationHr": "Ti imaš i mlađu sestru, zar ne Davide?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Davide",
+            "italian": "Sì, la mia sorellina Giulia ha dodici anni ed è molto intelligente e curiosa.",
+            "translationHr": "Da, moja sestrica Giulia ima dvanaest godina i jako je pametna i znatiželjna.",
+            "noteHr": "Umanjenica sorellina uvijek vraća određeni član (la mia sorellina)."
+          },
+          {
+            "speaker": "Laura",
+            "italian": "E tu, Ivan? Hai fratelli o sorelle in Croazia?",
+            "translationHr": "A ti, Ivane? Imaš li braće ili sestara u Hrvatskoj?",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___ sorellina studia musica e suona il pianoforte.",
+          "answer": "La mia",
+          "distractors": [
+            "Mia",
+            "Il mio",
+            "Mio"
+          ],
+          "translationHr": "Moja sestrica uči glazbu i svira klavir.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Uz umanjenicu (sorellina) određeni član se vraća ispred posvojnog pridjeva.",
+          "whyExplanationHr": "Zašto 'La mia'? Iako sorella u jednini ide bez člana, umanjenica sorellina obavezno traži član la."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "___ marito lavora in un'azienda informatica.",
+          "answer": "Suo",
+          "distractors": [
+            "Il suo",
+            "Sua",
+            "La sua"
+          ],
+          "translationHr": "Njezin suprug radi u informatičkoj tvrtki.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Imenica marito je muškog roda u jednini, pa posvojni pridjev glasi suo bez člana.",
+          "whyExplanationHr": "Zašto 'Suo'? Rod posvojnog pridjeva određuje imenica marito (m. r.), a član otpada u jednini."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ cara nonna prepara sempre dolci meravigliosi.",
+          "answer": "La mia",
+          "distractors": [
+            "Mia",
+            "Il mio",
+            "Mio"
+          ],
+          "translationHr": "Moja draga baka uvijek priprema divne kolače.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Kada uz člana obitelji stoji dodatni pridjev (cara), određeni član se vraća.",
+          "whyExplanationHr": "Zašto 'La mia'? Pridjev cara između posvojnog pridjeva i imenice nonna obavezno vraća član la."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Le sue zie sono molto ___ e gentili.",
+          "answer": "brave",
+          "distractors": [
+            "brava",
+            "bravi",
+            "bravo"
+          ],
+          "translationHr": "Njezine tete su jako vrijedne i ljubazne.",
+          "grammarTag": "adjective_agreement",
+          "explanationHr": "Uz le zie (ženski rod množine) pridjev na -o/-a/-i/-e dobiva nastavak -e.",
+          "whyExplanationHr": "Zašto 'brave'? Le zie je u množini ženskog roda, pa pridjev bravo glasi brave."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "cucinare",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Mio marito ___ sempre un ottimo risotto.",
+          "conjugatedAnswer": "cucina",
+          "distractors": [
+            "cucino",
+            "cucini",
+            "cucinano"
+          ],
+          "translationHr": "Moj suprug uvijek kuha odličan rižoto.",
+          "explanationHr": "Pravilni glagol na -are u 3. licu jednine završava na -a.",
+          "whyExplanationHr": "Zašto 'cucina'? Mio marito je 3. lice jednine, pa cucinare dobiva nastavak -a."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "aiutare",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I nostri figli ___ sempre in cucina.",
+          "conjugatedAnswer": "aiutano",
+          "distractors": [
+            "aiutono",
+            "aiuta",
+            "aiutiamo"
+          ],
+          "translationHr": "Naša djeca uvijek pomažu u kuhinji.",
+          "explanationHr": "Treće lice množine glagola na -are završava na -ano.",
+          "whyExplanationHr": "Zašto 'aiutano'? Subjekt 'i nostri figli' je u množini, a glagoli na -are za loro imaju -ano."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Voi ___ una famiglia molto unita.",
+          "conjugatedAnswer": "avete",
+          "distractors": [
+            "siete",
+            "abbiamo",
+            "hanno"
+          ],
+          "translationHr": "Vi imate jako složnu obitelj.",
+          "explanationHr": "Drugo lice množine (voi) glagola avere glasi avete.",
+          "whyExplanationHr": "Zašto 'avete'? Zamjenica voi traži oblik avete."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "preparare",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Tu ___ il caffè per tutti?",
+          "conjugatedAnswer": "prepari",
+          "distractors": [
+            "prepara",
+            "preparo",
+            "preparate"
+          ],
+          "translationHr": "Pripremaš li ti kavu za sve?",
+          "explanationHr": "Drugo lice jednine (tu) glagola na -are završava na -i.",
+          "whyExplanationHr": "Zašto 'prepari'? Uz tu odbacujemo -are i dodajemo -i."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Moja sestrica je jako znatiželjna.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "La mia sorellina è molto curiosa.",
+          "acceptableVariants": [
+            "La mia sorellina è davvero curiosa."
+          ],
+          "keyGrammarPointHr": "Umanjenica sorellina vraća određeni član la."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Njihova djeca su pametna i sposobna.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "I loro figli sono intelligenti e bravi.",
+          "acceptableVariants": [
+            "I loro figli sono bravi e intelligenti."
+          ],
+          "keyGrammarPointHr": "Uz loro i množinu član i je obavezan."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Moj suprug uvijek kuha nedjeljom.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mio marito cucina sempre la domenica.",
+          "acceptableVariants": [
+            "Mio marito cucina sempre di domenica."
+          ],
+          "keyGrammarPointHr": "Član obitelji u jednini mio marito bez člana."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci tko u tvojoj obitelji najbolje kuha.",
+          "targetItalian": "Mia madre è molto brava in cucina.",
+          "acceptableVariants": [
+            "Mio padre cucina sempre la domenica."
+          ],
+          "whyExplanationHr": "Koristi mio/mia bez člana ispred člana obitelji u jednini.",
+          "sampleAnswerHr": "Moja majka je jako dobra u kuhinji."
+        },
+        {
+          "cueHr": "Opiši mlađeg brata, sestru ili nekog člana obitelji jednim pridjevom na -e.",
+          "targetItalian": "Il mio fratellino è molto intelligente.",
+          "acceptableVariants": [
+            "Mia sorella è davvero gentile."
+          ],
+          "whyExplanationHr": "Pazi da umanjenice poput fratellino ili sorellina dobiju određeni član.",
+          "sampleAnswerHr": "Moj mlađi brat je jako pametan."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.05.L4",
+        "moduleId": "A1.05",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Pričanje o obitelji i opisivanje bliskih osoba",
+        "objectiveHr": "Samostalno voditi razgovor o obitelji, pitati za braću, sestre i dob te prirodno komentirati sličnosti i osobine.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "adjective_agreement",
+          "possessives",
+          "family_articles"
+        ],
+        "register": "informal"
+      },
+      "grammarNote": {
+        "headlineHr": "Pitanja o obitelji i prirodno komentiranje",
+        "conciseRuleHr": "Kad razgovaraš o obitelji, najčešće pitaš 'Hai fratelli o sorelle?' (Imaš li braće ili sestara?) ili 'Quanti anni ha tuo fratello?' (Koliko godina ima tvoj brat?). Za opis sličnosti koristi se glagol assomigliare a (ličiti na nekoga: Assomigli molto a tua madre!). Prirodne pohvale poput 'Che bella famiglia!' ili 'Davvero? Che bello!' drže razgovor živim.",
+        "quickHookHr": "U čemu je fora? U talijanskom se ne pita 'Sličan si ocu' samo s essere, nego jako vole glagol assomigliare a + osoba — zvuči potpuno prirodno i domaće!",
+        "patternFormula": "Hai fratelli o sorelle? | Quanti anni ha + član obitelji? | Assomigliare a + osoba",
+        "patternTable": [
+          {
+            "cue": "pitanja o obitelji",
+            "form": "Hai fratelli o sorelle?",
+            "example": "Sì, ho una sorella più grande."
+          },
+          {
+            "cue": "pitanja o dobi",
+            "form": "Quanti anni ha + mio/tuo + obitelj?",
+            "example": "Quanti anni ha tua cugina?"
+          },
+          {
+            "cue": "sličnost",
+            "form": "assomigliare a + osoba",
+            "example": "Assomigli tantissimo a tuo padre!"
+          },
+          {
+            "cue": "reakcija",
+            "form": "Che bello! / Che bella famiglia!",
+            "example": "Siete davvero una bella famiglia!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Posvojni pridjev 'suo' za oba roda vlasnika",
+            "croatianLogicHr": "Hrvatski razlikuje 'njegov' (m.) i 'njezin' (ž.).",
+            "italianLogicHr": "Talijanski koristi isti korijen 'suo/sua' i za 'njegov' i za 'njezin', a oblik se slaže s imenicom koja slijedi: suo padre (njegov/njezin otac), sua madre (njegova/njezina majka).",
+            "takeawayHr": "Rod posvojnog pridjeva suo/sua uvijek ovisi o imenici iza njega, a ne o tome je li vlasnik muškarac ili žena."
+          },
+          {
+            "aspectHr": "Jedinac / jedinica",
+            "croatianLogicHr": "U hrvatskom imamo imenicu 'jedinac' / 'jedinica'.",
+            "italianLogicHr": "Talijanski koristi izraz 'figlio unico' (jedinac) ili 'figlia unica' (jedinica).",
+            "takeawayHr": "Ako nemaš braće ni sestara, reci: Sono figlio unico / figlia unica."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne miješaj 'suo' i 'sua': 'suo fratello' znači i njegov brat i njezin brat!",
+          "Kod 'figlio unico' / 'figlia unica' ne koristi neodređeni član nakon essere — reci samo 'Sono figlio unico'.",
+          "Glagol assomigliare uvijek traži prijedlog 'a' ispred osobe na koju netko sliči."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Elena e sua fratello abitano a Roma.",
+            "right": "Elena e suo fratello abitano a Roma.",
+            "explanationHr": "Fratello je muškog roda, pa bez obzira na to što pripada Eleni, posvojni pridjev mora biti suo."
+          },
+          {
+            "wrong": "Sono un figlio unico.",
+            "right": "Sono figlio unico.",
+            "explanationHr": "Uz zanimanja i statuse poput figlio unico nakon glagola essere ne stavlja se neodređeni član."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Hai fratelli o sorelle, o sei figlio unico?",
+            "translationHr": "Imaš li braće ili sestara, ili si jedinac?",
+            "highlight": "figlio unico"
+          },
+          {
+            "italian": "Marco assomiglia molto a sua madre.",
+            "translationHr": "Marco jako sliči svojoj majci.",
+            "highlight": "assomiglia"
+          },
+          {
+            "italian": "Quanti anni ha tuo fratello minore?",
+            "translationHr": "Koliko godina ima tvoj mlađi brat?",
+            "highlight": "Quanti anni ha"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "assomigliare",
+          "italian": "assomigliare a",
+          "meaningHr": "sličiti nekome, nalikovati na",
+          "partOfSpeechHr": "glagol (-are)",
+          "usageNoteHr": "Pravilni glagol na -are; uvijek traži prijedlog a ispred osobe.",
+          "exampleItalian": "Tua sorella assomiglia molto a vostra madre.",
+          "exampleHr": "Tvoja sestra jako sliči vašoj majci."
+        },
+        {
+          "lemma": "figlio unico",
+          "italian": "figlio unico / figlia unica",
+          "meaningHr": "jedinac / jedinica",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Nakon glagola essere dolazi bez neodređenog člana.",
+          "exampleItalian": "Non ho fratelli, sono figlio unico.",
+          "exampleHr": "Nemam braće ni sestara, jedinac sam."
+        },
+        {
+          "lemma": "maggiore",
+          "italian": "maggiore",
+          "meaningHr": "stariji (od braće/sestara)",
+          "partOfSpeechHr": "pridjev (-e/-i)",
+          "usageNoteHr": "Za usporedbu dobi unutar obitelji (il fratello maggiore).",
+          "exampleItalian": "Il mio fratello maggiore vive a Milano.",
+          "exampleHr": "Moj stariji brat živi u Milanu."
+        },
+        {
+          "lemma": "minore",
+          "italian": "minore",
+          "meaningHr": "mlađi (od braće/sestara)",
+          "partOfSpeechHr": "pridjev (-e/-i)",
+          "usageNoteHr": "Suprotnost od maggiore (la sorella minore).",
+          "exampleItalian": "La mia sorella minore va ancora a scuola.",
+          "exampleHr": "Moja mlađa sestra još ide u školu."
+        },
+        {
+          "lemma": "sposato",
+          "italian": "sposato / sposata",
+          "meaningHr": "oženjen / udana",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Slaže se u rodu i broju s osobom.",
+          "exampleItalian": "Mio cugino è sposato da tre anni.",
+          "exampleHr": "Moj bratić je oženjen već tri godine."
+        },
+        {
+          "lemma": "unito",
+          "italian": "unito / unita",
+          "meaningHr": "složan, povezan",
+          "partOfSpeechHr": "pridjev (-o/-a/-i/-e)",
+          "usageNoteHr": "Često uz famiglia (una famiglia molto unita).",
+          "exampleItalian": "Siamo una famiglia piccola ma molto unita.",
+          "exampleHr": "Mi smo mala, ali jako složna obitelj."
+        },
+        {
+          "lemma": "secondo me",
+          "italian": "secondo me",
+          "meaningHr": "po mom mišljenju",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Jednostavan način za iznošenje mišljenja u razgovoru.",
+          "exampleItalian": "Secondo me, Davide è uguale a tuo padre.",
+          "exampleHr": "Po mom mišljenju, Davide je isti tvoj otac."
+        },
+        {
+          "lemma": "spesso",
+          "italian": "spesso",
+          "meaningHr": "često",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Prilog učestalosti koji stoji iza glagola.",
+          "exampleItalian": "Ci vediamo spesso la domenica a pranzo.",
+          "exampleHr": "Često se viđamo nedjeljom na ručku."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Opušteno nedjeljno poslijepodne na balkonu u Rimu. Elena i Ivan piju espresso i pričaju o Ivanovoj obitelji u Hrvatskoj.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Allora Ivan, non mi hai ancora parlato della tua famiglia! Hai fratelli o sorelle?",
+            "translationHr": "Dakle Ivane, još mi nisi pričao o svojoj obitelji! Imaš li braće ili sestara?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Sì, ho una sorella maggiore, Petra. Non sono figlio unico!",
+            "translationHr": "Da, imam stariju sestru, Petru. Nisam jedinac!",
+            "noteHr": "Figlio unico stoji bez člana nakon sono."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Che bello! Quanti anni ha Petra? Abita anche lei a Zagabria?",
+            "translationHr": "Kako lijepo! Koliko godina ima Petra? Stanuje li i ona u Zagrebu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Ha trentadue anni ed è sposata. Abita a Zara con suo marito.",
+            "translationHr": "Ima trideset dvije godine i udana je. Stanuje u Zadru sa svojim suprugom.",
+            "noteHr": "Suo marito bez člana jer je jednina."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "E vi vedete spesso? Ti assomiglia?",
+            "translationHr": "I viđate li se često? Sliči li ti?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Sì, ci vediamo spesso d'estate. Secondo me Petra assomiglia molto a nostra madre: ha gli occhi verdi ed è sempre allegra.",
+            "translationHr": "Da, viđamo se često ljeti. Po mom mišljenju Petra jako sliči našoj majci: ima zelene oči i uvijek je vesela.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Che bella famiglia unita che avete!",
+            "translationHr": "Kakvu lijepu i složnu obitelj imate!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Non ho né fratelli né sorelle: sono ___.",
+          "answer": "figlio unico",
+          "distractors": [
+            "un figlio unico",
+            "figlio solo",
+            "solo figlio"
+          ],
+          "translationHr": "Nemam ni braće ni sestara: jedinac sam.",
+          "grammarTag": "family_articles",
+          "explanationHr": "Izraz figlio unico koristi se bez neodređenog člana nakon glagola essere.",
+          "whyExplanationHr": "Zašto 'figlio unico'? U talijanskom se nakon glagola essere ispred statusa poput figlio unico ne stavlja un."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Giulia e ___ fratello abitano vicino al centro.",
+          "answer": "suo",
+          "distractors": [
+            "sua",
+            "il suo",
+            "la sua"
+          ],
+          "translationHr": "Giulia i njezin brat stanuju blizu centra.",
+          "grammarTag": "possessives",
+          "explanationHr": "Fratello je muškog roda u jednini, pa traži suo bez člana (čak i kad pripada Giuliji).",
+          "whyExplanationHr": "Zašto 'suo'? Rod posvojnog pridjeva određuje imenica fratello (m. r.), a član otpada u jednini."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Tu ___ molto a tuo padre!",
+          "answer": "assomigli",
+          "distractors": [
+            "assomiglia",
+            "assomiglio",
+            "assomigliate"
+          ],
+          "translationHr": "Ti jako sličiš svom ocu!",
+          "grammarTag": "present_regular_are",
+          "explanationHr": "Drugo lice jednine (tu) glagola assomigliare glasi assomigli.",
+          "whyExplanationHr": "Zašto 'assomigli'? Osnova završava na -i, pa u 2. licu jednine ne udvajamo slovo i."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "La mia ___ minore studia ancora all'università.",
+          "answer": "sorella",
+          "distractors": [
+            "fratello",
+            "madre",
+            "genitori"
+          ],
+          "translationHr": "Moja mlađa sestra još studira na sveučilištu.",
+          "grammarTag": "adjective_agreement",
+          "explanationHr": "Određeni član la mia traži imenicu ženskog roda u jednini, a minore znači mlađa.",
+          "whyExplanationHr": "Zašto 'sorella'? Član la mia i pridjev minore najbolje se logički i gramatički vežu uz sorella."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "assomigliare",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "Davide ___ davvero a suo nonno.",
+          "conjugatedAnswer": "assomiglia",
+          "distractors": [
+            "assomigli",
+            "assomiglio",
+            "assomigliano"
+          ],
+          "translationHr": "Davide zbilja sliči svom djedu.",
+          "explanationHr": "Treće lice jednine (Davide) glagola na -are završava na -a.",
+          "whyExplanationHr": "Zašto 'assomiglia'? Za 3. lice jednine dodajemo -a na osnovu assomigli-."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Quanti anni ___ tua sorella maggiore?",
+          "conjugatedAnswer": "ha",
+          "distractors": [
+            "è",
+            "ho",
+            "hai"
+          ],
+          "translationHr": "Koliko godina ima tvoja starija sestra?",
+          "explanationHr": "Za dob se uvijek koristi glagol avere (3. lice jednine: ha).",
+          "whyExplanationHr": "Zašto 'ha'? Pitanje o godinama u talijanskom uvijek ide s avere, nikad s essere."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Noi ___ una famiglia molto unita.",
+          "conjugatedAnswer": "siamo",
+          "distractors": [
+            "abbiamo",
+            "sono",
+            "siete"
+          ],
+          "translationHr": "Mi smo jako složna obitelj.",
+          "explanationHr": "Prvo lice množine glagola essere glasi siamo.",
+          "whyExplanationHr": "Zašto 'siamo'? Zamjenica noi uz essere uvijek daje oblik siamo."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "lavorare",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Mio zio e mia zia ___ insieme a Bologna.",
+          "conjugatedAnswer": "lavorano",
+          "distractors": [
+            "lavora",
+            "lavorono",
+            "lavorate"
+          ],
+          "translationHr": "Moj stric i moja teta rade zajedno u Bologni.",
+          "explanationHr": "Dvije osobe zajedno čine 3. lice množine (loro), pa glagol završava na -ano.",
+          "whyExplanationHr": "Zašto 'lavorano'? Mio zio e mia zia = loro, pa pravilni glagol na -are ima nastavak -ano."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Imaš li braće ili sestara?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Hai fratelli o sorelle?",
+          "acceptableVariants": [
+            "Tu hai fratelli o sorelle?"
+          ],
+          "keyGrammarPointHr": "Pitanje s avere bez dodatne upitne čestice."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Moja sestra sliči našoj majci.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Mia sorella assomiglia a nostra madre.",
+          "acceptableVariants": [
+            "Mia sorella assomiglia molto a nostra madre."
+          ],
+          "keyGrammarPointHr": "Glagol assomigliare + a i bez člana uz članove obitelji."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Nemam braće, jedinac sam.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Non ho fratelli, sono figlio unico.",
+          "acceptableVariants": [
+            "Non ho fratelli e sono figlio unico."
+          ],
+          "keyGrammarPointHr": "Negacija non ho i izraz figlio unico bez člana."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Reci imaš li braće ili sestara i koliko godina imaju.",
+          "targetItalian": "Ho una sorella maggiore e ha trent'anni.",
+          "acceptableVariants": [
+            "Sono figlio unico, non ho fratelli."
+          ],
+          "whyExplanationHr": "Kombiniraj glagol avere za posjedovanje i za godine.",
+          "sampleAnswerHr": "Imam stariju sestru i ima trideset godina."
+        },
+        {
+          "cueHr": "Reci na koga u obitelji najviše sličiš.",
+          "targetItalian": "Assomiglio molto a mio padre.",
+          "acceptableVariants": [
+            "Secondo me assomiglio a mia madre."
+          ],
+          "whyExplanationHr": "Ne zaboravi prijedlog a iza glagola assomigliare.",
+          "sampleAnswerHr": "Jako sličim na svog oca."
+        }
+      ],
+      "productionTask": {
+        "promptHr": "Napiši kratki opis svoje obitelji u 3–4 rečenice: spomeni gdje žive tvoji roditelji, imaš li braće ili sestara te opiši izgled i karakter jednog člana obitelji.",
+        "targetSentencesCount": 3,
+        "targetStructures": [
+          "adjective_agreement",
+          "possessives",
+          "family_articles"
+        ],
+        "modelResponseItalian": "I miei genitori abitano a Zagabria e sono molto gentili. Ho una sorella minore che ha ventiquattro anni. Lei ha i capelli lunghi e gli occhi verdi ed è davvero simpatica.",
+        "modelResponseHr": "Moji roditelji stanuju u Zagrebu i jako su ljubazni. Imam mlađu sestru koja ima dvadeset četiri godine. Ona ima dugu kosu i zelene oči te je zbilja simpatična."
+      }
+    }
+  ]
+}

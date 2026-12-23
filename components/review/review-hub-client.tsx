@@ -253,12 +253,12 @@ export function ReviewHubClient() {
         </Card>
       )}
 
-      {/* 1. Ponavljanje riječi (Primary Card) */}
-      <Card className="border-primary/25 bg-gradient-to-br from-emerald-500/[0.06] via-card to-card shadow-sm">
+      {/* 1. Ponavljanje riječi (Primary Card - Warm Alabaster) */}
+      <Card className="bg-card">
         <CardHeader>
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-2xl bg-primary/12 text-primary">
+              <span className="parla-pill flex size-10 shrink-0 items-center justify-center rounded-2xl bg-poster-emerald text-[#FAF5EB]">
                 {dueCount + weakSpotCount > 0 ? (
                   <Layers aria-hidden="true" className="size-5" />
                 ) : (
@@ -266,7 +266,9 @@ export function ReviewHubClient() {
                 )}
               </span>
               <div>
-                <CardTitle className="text-lg">Ponavljanje riječi</CardTitle>
+                <CardTitle className="font-brand-serif text-lg font-bold">
+                  Ponavljanje riječi
+                </CardTitle>
                 <p className="mt-0.5 text-xs font-semibold text-primary tabular-nums">
                   {loading
                     ? "Provjera riječi…"
@@ -301,49 +303,49 @@ export function ReviewHubClient() {
 
         {cards.length > 0 && (
           <CardContent className="pt-0 pb-1">
-            <div className="space-y-2 rounded-2xl border border-black/[0.05] bg-black/[0.02] p-3 dark:border-white/[0.06] dark:bg-white/[0.03]">
+            <div className="space-y-2 rounded-2xl border-[1.5px] border-parla-ink bg-secondary/45 p-3">
               <div
-                className="flex h-2 w-full overflow-hidden rounded-full bg-black/[0.06] dark:bg-white/[0.08]"
+                className="flex h-2.5 w-full overflow-hidden rounded-full border border-parla-ink bg-card"
                 role="img"
                 aria-label={`Zdravlje vokabulara: ${healthCounts.mastered} savladano, ${healthCounts.learning} učim, ${healthCounts.fresh} novih`}
               >
                 {healthCounts.mastered > 0 && (
                   <div
-                    className="h-full bg-[#1B4332] transition-all duration-300 dark:bg-emerald-400"
+                    className="h-full bg-poster-emerald transition-all duration-300 dark:bg-[#40916C]"
                     style={{ width: `${healthCounts.masteredPct}%` }}
                   />
                 )}
                 {healthCounts.learning > 0 && (
                   <div
-                    className="h-full bg-emerald-500/75 transition-all duration-300 dark:bg-emerald-500/65"
+                    className="h-full bg-poster-sage transition-all duration-300"
                     style={{ width: `${healthCounts.learningPct}%` }}
                   />
                 )}
                 {healthCounts.fresh > 0 && (
                   <div
-                    className="h-full bg-amber-500/80 transition-all duration-300 dark:bg-amber-400/80"
+                    className="h-full bg-poster-ochre transition-all duration-300"
                     style={{ width: `${healthCounts.freshPct}%` }}
                   />
                 )}
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-muted-foreground tabular-nums">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] font-medium text-muted-foreground tabular-nums">
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="size-2 rounded-full bg-[#1B4332] dark:bg-emerald-400" />
+                  <span className="size-2.5 rounded-full border border-parla-ink bg-poster-emerald dark:bg-[#40916C]" />
                   <span>
-                    Savladano <strong className="font-semibold text-foreground">{healthCounts.mastered}</strong>
+                    Savladano <strong className="font-bold text-foreground">{healthCounts.mastered}</strong>
                   </span>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="size-2 rounded-full bg-emerald-500/75 dark:bg-emerald-500/65" />
+                  <span className="size-2.5 rounded-full border border-parla-ink bg-poster-sage" />
                   <span>
-                    Učim <strong className="font-semibold text-foreground">{healthCounts.learning}</strong>
+                    Učim <strong className="font-bold text-foreground">{healthCounts.learning}</strong>
                   </span>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="size-2 rounded-full bg-amber-500/80 dark:bg-amber-400/80" />
+                  <span className="size-2.5 rounded-full border border-parla-ink bg-poster-ochre" />
                   <span>
-                    Nove <strong className="font-semibold text-foreground">{healthCounts.fresh}</strong>
+                    Nove <strong className="font-bold text-foreground">{healthCounts.fresh}</strong>
                   </span>
                 </span>
               </div>
@@ -354,7 +356,7 @@ export function ReviewHubClient() {
         <CardFooter className="flex flex-col gap-2.5">
           {dueCount > 0 || weakSpotCount > 0 ? (
             <Link href={smartReviewHref} prefetch={true} className="w-full">
-              <Button size="lg" className="min-h-12 w-full justify-between">
+              <Button variant="ochre" size="lg" className="min-h-12 w-full justify-between">
                 <span className="inline-flex items-center gap-2">
                   <Layers aria-hidden="true" className="size-4" />
                   <span>Kreni s ponavljanjem</span>
@@ -364,6 +366,7 @@ export function ReviewHubClient() {
             </Link>
           ) : cards.length === 0 ? (
             <Button
+              variant="ochre"
               onClick={() => void handleSeedStarter()}
               disabled={seeding || loading}
               size="lg"
@@ -414,56 +417,56 @@ export function ReviewHubClient() {
         </CardFooter>
       </Card>
 
-      {/* 2. Glagoli i oblici */}
+      {/* 2. Glagoli i oblici (Soft Sage Tint) */}
       <Link
         href="/review/verbs"
         prefetch={true}
-        className="group block rounded-3xl border border-black/[0.06] bg-white/92 p-5 shadow-xs transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/92"
+        className="parla-card parla-btn group block rounded-2xl bg-poster-sage-tint p-5"
       >
         <div className="flex items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-3.5">
-            <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-700 dark:text-amber-300">
+            <span className="parla-pill flex size-11 shrink-0 items-center justify-center rounded-2xl bg-poster-sage text-[#1C1917] dark:text-[#FAF5EB]">
               <Dumbbell aria-hidden="true" className="size-5" />
             </span>
             <div className="min-w-0">
-              <h2 className="text-base font-semibold text-foreground">
+              <h2 className="font-brand-serif text-base font-bold text-foreground">
                 Glagoli i oblici
               </h2>
-              <p className="mt-0.5 text-xs text-muted-foreground">
+              <p className="mt-0.5 text-xs font-medium text-foreground/80">
                 Glagoli, prijedlozi i zamjenice te dvostruki suglasnici
               </p>
             </div>
           </div>
           <ArrowRight
             aria-hidden="true"
-            className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5"
+            className="size-4 shrink-0 text-foreground transition-transform group-hover:translate-x-0.5"
           />
         </div>
       </Link>
 
-      {/* 3. U hodu (Audio) */}
+      {/* 3. U hodu (Audio) (Soft Ochre Tint) */}
       <Link
         href="/review/hands-free"
         prefetch={true}
-        className="group block rounded-3xl border border-black/[0.06] bg-white/92 p-5 shadow-xs transition-colors hover:border-primary/35 dark:border-white/[0.08] dark:bg-[#121D19]/92"
+        className="parla-card parla-btn group block rounded-2xl bg-poster-ochre-tint p-5"
       >
         <div className="flex items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-3.5">
-            <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-sky-500/15 text-sky-700 dark:text-sky-300">
+            <span className="parla-pill flex size-11 shrink-0 items-center justify-center rounded-2xl bg-poster-ochre text-[#1C1917]">
               <Headphones aria-hidden="true" className="size-5" />
             </span>
             <div className="min-w-0">
-              <h2 className="text-base font-semibold text-foreground">
+              <h2 className="font-brand-serif text-base font-bold text-foreground">
                 U hodu (Audio)
               </h2>
-              <p className="mt-0.5 text-xs text-muted-foreground">
-                Hands-free Pimsleur audio trening za šetnju ili vožnju
+              <p className="mt-0.5 text-xs font-medium text-foreground/80">
+                Hands-free audio trening za šetnju ili vožnju
               </p>
             </div>
           </div>
           <ArrowRight
             aria-hidden="true"
-            className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5"
+            className="size-4 shrink-0 text-foreground transition-transform group-hover:translate-x-0.5"
           />
         </div>
       </Link>

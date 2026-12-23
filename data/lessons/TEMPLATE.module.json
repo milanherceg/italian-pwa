@@ -1,0 +1,241 @@
+{
+  "moduleId": "A1.01",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.01.L1",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: <sažet naslov gramatičke teme na hrvatskom>",
+        "objectiveHr": "<jasan komunikacijski i gramatički cilj lekcije na hrvatskom>",
+        "estimatedMinutes": 14,
+        "grammarTags": ["tag_one", "tag_two"],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "<kratki naslov pravila na hrvatskom>",
+        "conciseRuleHr": "<2–4 rečenice jasnog objašnjenja na hrvatskom>",
+        "quickHookHr": "<2–3 kratke rečenice na hrvatskom: U čemu je fora?>",
+        "patternFormula": "<sažeta formula, npr. Soggetto + essere/avere + ...>",
+        "patternTable": [
+          { "cue": "io", "form": "sono", "example": "Io sono Marco." },
+          { "cue": "tu", "form": "sei", "example": "Tu sei di Zagabria?" },
+          { "cue": "Lei (formalno)", "form": "è", "example": "Lei è il signor Rossi?" }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "<gramatički aspekt na hrvatskom>",
+            "croatianLogicHr": "<kako hrvatski izražava taj pojam>",
+            "italianLogicHr": "<kako talijanski izražava taj pojam>",
+            "takeawayHr": "<jednorečenični praktični zaključak na hrvatskom>"
+          }
+        ],
+        "commonTrapsHr": [
+          "<česta pogreška govornika hrvatskog #1 na hrvatskom>",
+          "<česta pogreška govornika hrvatskog #2 na hrvatskom>"
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "<pogrešna talijanska fraza>",
+            "right": "<točna talijanska fraza>",
+            "explanationHr": "<jednorečenično objašnjenje na hrvatskom>"
+          }
+        ],
+        "examples": [
+          {
+            "italian": "<prirodna talijanska rečenica>",
+            "translationHr": "<prirodan prijevod na hrvatski>",
+            "highlight": "<ciljani talijanski oblik>"
+          },
+          {
+            "italian": "<druga talijanska rečenica>",
+            "translationHr": "<prijevod na hrvatski>",
+            "highlight": "<ciljani oblik>"
+          },
+          {
+            "italian": "<treća talijanska rečenica>",
+            "translationHr": "<prijevod na hrvatski>",
+            "highlight": "<ciljani oblik>"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "<osnovni oblik>",
+          "italian": "<prikazni oblik s članom ako je imenica>",
+          "meaningHr": "<značenje na hrvatskom>",
+          "partOfSpeechHr": "<vrsta riječi na hrvatskom, npr. imenica m. r.>",
+          "usageNoteHr": "<kratka napomena o registru ili upotrebi na hrvatskom>",
+          "exampleItalian": "<jedna talijanska rečenica>",
+          "exampleHr": "<jedna hrvatska rečenica>"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "<opis situacije u 1–2 rečenice na hrvatskom>",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "<Ime ili uloga>",
+            "italian": "<talijanska replika>",
+            "translationHr": "<hrvatski prijevod>",
+            "noteHr": "<kratka napomena na hrvatskom ili prazan string>"
+          },
+          {
+            "speaker": "<Ime ili uloga>",
+            "italian": "<talijanska replika>",
+            "translationHr": "<hrvatski prijevod>",
+            "noteHr": ""
+          },
+          {
+            "speaker": "<Ime ili uloga>",
+            "italian": "<talijanska replika>",
+            "translationHr": "<hrvatski prijevod>",
+            "noteHr": ""
+          },
+          {
+            "speaker": "<Ime ili uloga>",
+            "italian": "<talijanska replika>",
+            "translationHr": "<hrvatski prijevod>",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "<Talijanska rečenica s točnim mjestom ___>",
+          "answer": "<točna riječ>",
+          "distractors": ["<kriva_1>", "<kriva_2>", "<kriva_3>"],
+          "translationHr": "<potpuni hrvatski prijevod dovršene rečenice>",
+          "grammarTag": "<tag>",
+          "explanationHr": "<jednorečenično objašnjenje na hrvatskom>",
+          "whyExplanationHr": "<konkretan hrvatski 'Zašto?' razlog>"
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "<Talijanska rečenica s ___>",
+          "answer": "<točna riječ>",
+          "distractors": ["<kriva_1>", "<kriva_2>", "<kriva_3>"],
+          "translationHr": "<hrvatski prijevod>",
+          "grammarTag": "<tag>",
+          "explanationHr": "<objašnjenje na hrvatskom>",
+          "whyExplanationHr": "<Zašto? na hrvatskom>"
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "<infinitiv>",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "<Talijanska rečenica s ___>",
+          "conjugatedAnswer": "<točna konjugacija>",
+          "distractors": ["<kriva_1>", "<kriva_2>", "<kriva_3>"],
+          "translationHr": "<hrvatski prijevod>",
+          "explanationHr": "<objašnjenje na hrvatskom>",
+          "whyExplanationHr": "<Zašto? na hrvatskom>"
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "<infinitiv>",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "<Talijanska rečenica s ___>",
+          "conjugatedAnswer": "<točna konjugacija>",
+          "distractors": ["<kriva_1>", "<kriva_2>", "<kriva_3>"],
+          "translationHr": "<hrvatski prijevod>",
+          "explanationHr": "<objašnjenje na hrvatskom>",
+          "whyExplanationHr": "<Zašto? na hrvatskom>"
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "<jedna hrvatska rečenica za prijevod>",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "<jedna ciljana talijanska rečenica>",
+          "acceptableVariants": ["<alternativna točna talijanska rečenica>"],
+          "keyGrammarPointHr": "<kratki podsjetnik na hrvatskom>"
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "<jedna hrvatska rečenica za prijevod>",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "<jedna ciljana talijanska rečenica>",
+          "acceptableVariants": ["<alternativna točna talijanska rečenica>"],
+          "keyGrammarPointHr": "<kratki podsjetnik na hrvatskom>"
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "promptHr": "<komunikacijski zadatak na hrvatskom, npr. Reci u koliko sati počinješ i završavaš s poslom ili učenjem.>",
+          "sampleAnswerIt": "<jedna konkretna talijanska rečenica, npr. Inizio alle nove e finisco alle cinque.>",
+          "sampleAnswerHr": "<doslovan hrvatski prijevod sampleAnswerIt, npr. Počinjem u devet i završavam u pet.>",
+          "acceptableVariants": ["<alternativna rečenica>"],
+          "whyExplanationHr": "<jednorečenični savjet na hrvatskom>"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.01.L2",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: <tema rječnika na hrvatskom>",
+        "objectiveHr": "<cilj na hrvatskom>",
+        "estimatedMinutes": 14,
+        "grammarTags": ["tag_one", "tag_two"],
+        "register": "neutral"
+      },
+      "grammarNote": { "...": "Isti format kao L1, fokus na kolokacije, registar i lažne prijatelje." },
+      "vocabulary": [],
+      "dialogue": { "settingHr": "...", "register": "neutral", "lines": [] },
+      "clozeDrills": [],
+      "verbDrills": [],
+      "activeRecallDrills": [],
+      "speakingPrompts": []
+    },
+    {
+      "meta": {
+        "lessonId": "A1.01.L3",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: <integrirana vježba na hrvatskom>",
+        "objectiveHr": "<cilj na hrvatskom>",
+        "estimatedMinutes": 15,
+        "grammarTags": ["tag_one", "tag_two"],
+        "register": "neutral"
+      },
+      "grammarNote": { "...": "Isti format kao L1, sažetak pravila iz L1 + L2 i kontrastivne zamke." },
+      "vocabulary": [],
+      "dialogue": { "settingHr": "...", "register": "neutral", "lines": [] },
+      "clozeDrills": [],
+      "verbDrills": [],
+      "activeRecallDrills": [],
+      "speakingPrompts": []
+    },
+    {
+      "meta": {
+        "lessonId": "A1.01.L4",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: <komunikacijski scenarij na hrvatskom>",
+        "objectiveHr": "<cilj na hrvatskom>",
+        "estimatedMinutes": 16,
+        "grammarTags": ["tag_one", "tag_two"],
+        "register": "neutral"
+      },
+      "grammarNote": { "...": "Isti format kao L1, fokus na pragmatiku, poštapalice i prirodne reakcije." },
+      "vocabulary": [],
+      "dialogue": { "settingHr": "...", "register": "neutral", "lines": [] },
+      "clozeDrills": [],
+      "verbDrills": [],
+      "activeRecallDrills": [],
+      "speakingPrompts": []
+    }
+  ]
+}

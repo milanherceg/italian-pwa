@@ -17,7 +17,7 @@ function Progress({ className, value = 0, label, ...props }: ProgressProps) {
       aria-valuenow={Math.round(clamped)}
       data-slot="progress"
       className={cn(
-        "bg-secondary relative h-2 w-full overflow-hidden rounded-full",
+        "bg-secondary border-[1.5px] border-parla-ink relative h-2.5 w-full overflow-hidden rounded-full",
         className
       )}
       {...props}

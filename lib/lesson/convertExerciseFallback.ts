@@ -4,8 +4,10 @@ import type {
   ListenSelectExercise,
   ReadSelectExercise,
   SpeakMicExercise,
+  TypeOpenExercise,
   WordBankExercise,
 } from "@/lib/lesson/buildExerciseQueue";
+import { isOpenTaskInstructionHr } from "@/lib/lesson/open-prompt-detection";
 import { extractSingleSentencePair } from "@/lib/lesson/sentence-pair";
 
 export interface ExerciseFallbackOptions {
@@ -47,23 +49,55 @@ function deterministicShuffleBySeed<T>(items: readonly T[], seed: string): T[] {
   return arr;
 }
 
+function buildTypeOpenFallback(exercise: SpeakMicExercise): TypeOpenExercise {
+  return {
+    id: exercise.id,
+    type: "type_open",
+    prompt: "Napiši odgovor na talijanskom",
+    taskPromptHr: exercise.cueCroatian,
+    sampleAnswerIt: exercise.targetItalian,
+    sampleAnswerHr: exercise.sampleAnswerHr,
+    acceptableVariants: exercise.acceptableVariants,
+    whyExplanation: exercise.whyExplanation,
+  };
+}
+
 /**
- * Converts a `speak_mic` exercise into a silent single-sentence `word_bank`
- * exercise in-place. If the source prompt has 2+ sentences that cannot be
- * cleanly reduced to 1 matched sentence, converts it into a visual 4-option
- * multiple choice (`read_select`) instead of a multi-sentence word bank.
+ * Converts a `speak_mic` exercise when `noMicMode` is active:
+ * - Case A: If an exact 1:1 Croatian translation (`sampleAnswerHr`, or a literal
+ *   non-imperative `cueCroatian`) exists and aligns to a single sentence,
+ *   converts cleanly into a `word_bank` using that exact translation.
+ * - Case B: If the cue is an open-ended meta-instruction without a dedicated
+ *   `sampleAnswerHr`, NEVER builds a mismatched `word_bank`; instead converts
+ *   into a `type_open` written-response exercise.
  */
 export function convertSpeakMicToWordBank(
   exercise: SpeakMicExercise,
   distractorPool: readonly string[] = []
-): WordBankExercise | ReadSelectExercise {
+): WordBankExercise | ReadSelectExercise | TypeOpenExercise {
+  const explicitSampleHr = exercise.sampleAnswerHr?.trim();
+  const hasExplicitTranslation =
+    Boolean(explicitSampleHr) &&
+    !isOpenTaskInstructionHr(explicitSampleHr!, exercise.targetItalian);
+
+  if (!hasExplicitTranslation && isOpenTaskInstructionHr(exercise.cueCroatian, exercise.targetItalian)) {
+    return buildTypeOpenFallback(exercise);
+  }
+
+  const translationForBank = hasExplicitTranslation
+    ? explicitSampleHr!
+    : exercise.cueCroatian;
+
   const pair = extractSingleSentencePair(
     exercise.targetItalian,
-    exercise.cueCroatian
+    translationForBank
   );
 
   if (!pair) {
-    const targetHr = exercise.cueCroatian.trim();
+    if (isOpenTaskInstructionHr(exercise.cueCroatian, exercise.targetItalian)) {
+      return buildTypeOpenFallback(exercise);
+    }
+    const targetHr = translationForBank.trim();
     const seen = new Set<string>([targetHr.toLowerCase()]);
     const distractors: string[] = [];
 
@@ -82,9 +116,9 @@ export function convertSpeakMicToWordBank(
       type: "read_select",
       prompt: "Odaberi točan prijevod",
       italianText: exercise.targetItalian,
-      answerCroatian: exercise.cueCroatian,
+      answerCroatian: translationForBank,
       options: deterministicShuffleBySeed(
-        [exercise.cueCroatian, ...distractors],
+        [translationForBank, ...distractors],
         `${exercise.id}-mc`
       ),
       whyExplanation: exercise.whyExplanation,

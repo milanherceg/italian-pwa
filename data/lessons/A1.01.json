@@ -1,0 +1,1555 @@
+{
+  "moduleId": "A1.01",
+  "lessons": [
+    {
+      "meta": {
+        "lessonId": "A1.01.L1",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 1,
+        "titleHr": "Gramatika: Glagoli essere i avere te zamjenice tu i Lei",
+        "objectiveHr": "Savladati prezent glagola essere (biti) i avere (imati) te razlikovati neformalno tu od formalnog Lei pri upoznavanju.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "essere",
+          "avere",
+          "subject_pronouns",
+          "tu_vs_lei"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Glagoli essere i avere u prezentu",
+        "conciseRuleHr": "Talijanski glagoli essere (biti) i avere (imati) nepravilni su i služe za predstavljanje, opisivanje i izražavanje dobi. Osobne zamjenice (io, tu, lui, lei, noi, voi, loro) najčešće se izostavljaju jer nastavak glagola već pokazuje osobu. Za uljudno obraćanje na Vi koristi se Lei s glagolom u 3. licu jednine.",
+        "quickHookHr": "U čemu je fora? U talijanskom se za godine ne kaže 'ja sam 30 godina', nego 'ja imam 30 godina' (ho trent'anni), baš kao što i za glad ili žeđ koristiš avere.",
+        "patternFormula": "(Soggetto) + essere / avere + imenica / pridjev / godine",
+        "patternTable": [
+          {
+            "cue": "io (ja)",
+            "form": "sono / ho",
+            "example": "Sono Ana e ho ventotto anni."
+          },
+          {
+            "cue": "tu (ti)",
+            "form": "sei / hai",
+            "example": "Tu sei di Spalato?"
+          },
+          {
+            "cue": "Lei (Vi, formalno)",
+            "form": "è / ha",
+            "example": "Lei è il signor Conti?"
+          },
+          {
+            "cue": "noi (mi)",
+            "form": "siamo / abbiamo",
+            "example": "Siamo studenti di italiano."
+          },
+          {
+            "cue": "voi (vi, množina)",
+            "form": "siete / avete",
+            "example": "Avete i passaporti?"
+          },
+          {
+            "cue": "loro (oni/one)",
+            "form": "sono / hanno",
+            "example": "Loro sono di Roma."
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Izražavanje dobi",
+            "croatianLogicHr": "U hrvatskom koristimo glagol 'imati' (Imam 30 godina).",
+            "italianLogicHr": "Talijanski također koristi avere (Ho trent'anni), a nikad essere.",
+            "takeawayHr": "Za godine uvijek biraj oblike glagola avere: ho, hai, ha."
+          },
+          {
+            "aspectHr": "Uljudno obraćanje (Vi)",
+            "croatianLogicHr": "Hrvatski za Vi koristi 2. lice množine (Vi ste iz Rima).",
+            "italianLogicHr": "Talijanski za formalno Vi u jednini koristi Lei (doslovno 'Ona') i 3. lice jednine (Lei è di Roma).",
+            "takeawayHr": "Kad nekome govoriš Vi u jednini, glagol ide u 3. lice jednine: è ili ha."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj miješati 'io sono' i 'loro sono' — isti je oblik, pa kontekst ili zamjenica rješavaju dvojbu.",
+          "Slovo 'h' u oblicima ho, hai, ha, hanno potpuno je nijemo i nikad se ne izgovara.",
+          "Kod formalnog obraćanja jednoj osobi ne koristi voi, nego Lei + 3. lice jednine."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Io sono venticinque anni.",
+            "right": "Ho venticinque anni.",
+            "explanationHr": "Dob se u talijanskom uvijek izražava glagolom avere, nikada glagolom essere."
+          },
+          {
+            "wrong": "Signora, voi siete italiana?",
+            "right": "Signora, Lei è italiana?",
+            "explanationHr": "Za pristojno obraćanje jednoj odrasloj osobi koristi se Lei s glagolom u 3. licu jednine."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Buongiorno, sono Luka e sono croato.",
+            "translationHr": "Dobar dan, ja sam Luka i Hrvat sam.",
+            "highlight": "sono"
+          },
+          {
+            "italian": "Scusi, Lei è la signora Bianchi?",
+            "translationHr": "Oprostite, jeste li Vi gospođa Bianchi?",
+            "highlight": "Lei è"
+          },
+          {
+            "italian": "Abbiamo una prenotazione per oggi.",
+            "translationHr": "Imamo rezervaciju za danas.",
+            "highlight": "Abbiamo"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "essere",
+          "italian": "essere",
+          "meaningHr": "biti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Nepravilni pomoćni glagol za identitet, podrijetlo i zanimanje.",
+          "exampleItalian": "Io sono di Zagabria.",
+          "exampleHr": "Ja sam iz Zagreba."
+        },
+        {
+          "lemma": "avere",
+          "italian": "avere",
+          "meaningHr": "imati",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za posjedovanje, godine i osnovna stanja; početno h je nijemo.",
+          "exampleItalian": "Ho una valigia blu.",
+          "exampleHr": "Imam plavi kofer."
+        },
+        {
+          "lemma": "buongiorno",
+          "italian": "buongiorno",
+          "meaningHr": "dobro jutro, dobar dan",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Standardni pristojni pozdrav tijekom jutra i dana.",
+          "exampleItalian": "Buongiorno, benvenuto a Roma.",
+          "exampleHr": "Dobar dan, dobro došli u Rim."
+        },
+        {
+          "lemma": "scusi",
+          "italian": "scusi",
+          "meaningHr": "oprostite",
+          "partOfSpeechHr": "glagol (formalno)",
+          "usageNoteHr": "Koristi se kad se nepoznatoj osobi obraćaš s Lei.",
+          "exampleItalian": "Scusi, dove è l'uscita?",
+          "exampleHr": "Oprostite, gdje je izlaz?"
+        },
+        {
+          "lemma": "piacere",
+          "italian": "piacere",
+          "meaningHr": "drago mi je",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Izgovara se pri prvom upoznavanju i rukovanju.",
+          "exampleItalian": "Piacere, mi chiamo Marco.",
+          "exampleHr": "Drago mi je, zovem se Marco."
+        },
+        {
+          "lemma": "il passaporto",
+          "italian": "il passaporto",
+          "meaningHr": "putovnica",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Muškog je roda u talijanskom, iako je u hrvatskom ženskog roda.",
+          "exampleItalian": "Ecco il mio passaporto.",
+          "exampleHr": "Evo moje putovnice."
+        },
+        {
+          "lemma": "la prenotazione",
+          "italian": "la prenotazione",
+          "meaningHr": "rezervacija",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Imenice na -zione uvijek su ženskog roda.",
+          "exampleItalian": "Ho una prenotazione a nome Rossi.",
+          "exampleHr": "Imam rezervaciju na ime Rossi."
+        },
+        {
+          "lemma": "benvenuto",
+          "italian": "benvenuto",
+          "meaningHr": "dobro došao",
+          "partOfSpeechHr": "pridjev / uzvik",
+          "usageNoteHr": "Slaže se u rodu i broju: benvenuta (ž. r.), benvenuti (mn.).",
+          "exampleItalian": "Benvenuta all'aeroporto di Fiumicino.",
+          "exampleHr": "Dobro došla na zračnu luku Fiumicino."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na info-pultu zračne luke Fiumicino u Rimu upoznaješ domaćina koji te dočekuje.",
+        "register": "formal",
+        "lines": [
+          {
+            "speaker": "Elena",
+            "italian": "Buongiorno! Scusi, Lei è il signor Kovač?",
+            "translationHr": "Dobar dan! Oprostite, jeste li Vi gospodin Kovač?",
+            "noteHr": "Formalno pitanje s Lei i 3. licem jednine."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Sì, buongiorno! Sono Ivan Kovač, sono di Zagabria.",
+            "translationHr": "Da, dobar dan! Ja sam Ivan Kovač, iz Zagreba sam.",
+            "noteHr": "Zamjenica io se prirodno izostavlja ispred sono."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Piacere, io sono Elena. Benvenuto a Roma!",
+            "translationHr": "Drago mi je, ja sam Elena. Dobro došli u Rim!",
+            "noteHr": "Ovdje se io koristi za naglašavanje pri predstavljanju."
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Grazie mille, piacere mio! Ha già la prenotazione dell'albergo?",
+            "translationHr": "Puno hvala, meni je drago! Imate li već rezervaciju hotela?",
+            "noteHr": "Ha je 3. lice jednine glagola avere za formalno Lei."
+          },
+          {
+            "speaker": "Elena",
+            "italian": "Sì, ho tutto qui. E Lei, ha il passaporto?",
+            "translationHr": "Da, imam sve ovdje. A Vi, imate li putovnicu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Ivan",
+            "italian": "Sì, ecco il passaporto. Siamo pronti per andare!",
+            "translationHr": "Da, evo putovnice. Spremni smo za polazak!",
+            "noteHr": "Siamo je 1. lice množine glagola essere."
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Buongiorno, io ___ Marco e sono di Roma.",
+          "answer": "sono",
+          "distractors": [
+            "sei",
+            "siamo",
+            "ho"
+          ],
+          "translationHr": "Dobar dan, ja sam Marco i iz Rima sam.",
+          "grammarTag": "essere",
+          "explanationHr": "Uz zamjenicu io glagol essere ima oblik sono.",
+          "whyExplanationHr": "Za predstavljanje imena i podrijetla u 1. licu jednine uvijek koristimo io sono."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Signora, Lei ___ la prenotazione per oggi?",
+          "answer": "ha",
+          "distractors": [
+            "hai",
+            "ho",
+            "è"
+          ],
+          "translationHr": "Gospođo, imate li rezervaciju za danas?",
+          "grammarTag": "avere",
+          "explanationHr": "Formalno Lei zahtijeva 3. lice jednine glagola avere, što je ha.",
+          "whyExplanationHr": "Iako se obraćaš jednoj osobi s Vi, talijanski uz Lei traži oblik 3. lica jednine (ha), a ne 2. lica."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Scusi, ___ è il signor Conti?",
+          "answer": "Lei",
+          "distractors": [
+            "tu",
+            "noi",
+            "voi"
+          ],
+          "translationHr": "Oprostite, jeste li Vi gospodin Conti?",
+          "grammarTag": "tu_vs_lei",
+          "explanationHr": "Uz formalni izraz scusi i glagol è ide zamjenica Lei.",
+          "whyExplanationHr": "Kontekst s 'scusi' i 'signor' označava formalni odnos, pa koristimo Lei umjesto tu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Noi ___ una valigia grande e due zaini.",
+          "answer": "abbiamo",
+          "distractors": [
+            "avete",
+            "hanno",
+            "siamo"
+          ],
+          "translationHr": "Mi imamo jedan veliki kofer i dva ruksaka.",
+          "grammarTag": "avere",
+          "explanationHr": "Za 1. lice množine (noi) glagol avere glasi abbiamo.",
+          "whyExplanationHr": "Posjedovanje predmeta izražava se glagolom avere, a nastavak -iamo označava noi."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Ciao, tu ___ di Milano o di Torino?",
+          "conjugatedAnswer": "sei",
+          "distractors": [
+            "sono",
+            "è",
+            "siete"
+          ],
+          "translationHr": "Bok, jesi li ti iz Milana ili iz Torina?",
+          "explanationHr": "Drugo lice jednine (tu) glagola essere glasi sei.",
+          "whyExplanationHr": "Neformalni pozdrav ciao i zamjenica tu traže oblik sei."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ ventinove anni e lavoro a Fiume.",
+          "conjugatedAnswer": "ho",
+          "distractors": [
+            "sono",
+            "hai",
+            "ha"
+          ],
+          "translationHr": "Imam dvadeset devet godina i radim u Rijeci.",
+          "explanationHr": "Za dob se u 1. licu jednine koristi oblik ho glagola avere.",
+          "whyExplanationHr": "Nikad ne prevodimo 'imam godina' s essere; talijanski traži avere (ho)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "noi",
+          "contextSentenceWithBlank": "Io e Ana ___ studenti di italiano.",
+          "conjugatedAnswer": "siamo",
+          "distractors": [
+            "siete",
+            "sono",
+            "abbiamo"
+          ],
+          "translationHr": "Ana i ja smo studenti talijanskog.",
+          "explanationHr": "Subjekt 'Io e Ana' odgovara zamjenici noi, pa je oblik siamo.",
+          "whyExplanationHr": "Kad smo u skupini s nekim (Ana i ja = mi), glagol ide u 1. lice množine (siamo)."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Ragazzi, ___ i biglietti del treno?",
+          "conjugatedAnswer": "avete",
+          "distractors": [
+            "abbiamo",
+            "hanno",
+            "siete"
+          ],
+          "translationHr": "Dečki, imate li karte za vlak?",
+          "explanationHr": "Obraćanje skupini (ragazzi = voi) traži oblik avete.",
+          "whyExplanationHr": "Kada se izravno obraćamo većem broju ljudi (vi), koristimo 2. lice množine avete."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Dobar dan, ja sam iz Hrvatske.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Buongiorno, sono della Croazia.",
+          "acceptableVariants": [
+            "Buongiorno, io sono croato.",
+            "Buongiorno, sono croata."
+          ],
+          "keyGrammarPointHr": "Prezent glagola essere u 1. licu jednine (sono)."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Oprostite, imate li rezervaciju?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Scusi, Lei ha una prenotazione?",
+          "acceptableVariants": [
+            "Scusi, ha una prenotazione?",
+            "Scusi, ha la prenotazione?"
+          ],
+          "keyGrammarPointHr": "Formalno Lei + 3. lice jednine glagola avere (ha)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Imam dvadeset pet godina.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ho venticinque anni.",
+          "acceptableVariants": [
+            "Io ho venticinque anni."
+          ],
+          "keyGrammarPointHr": "Dob se izražava glagolom avere (ho)."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Predstavi se na recepciji u Rimu i reci svoje ime.",
+          "targetItalian": "Buongiorno, sono Ivan e ho una prenotazione.",
+          "acceptableVariants": [
+            "Buongiorno, mi chiamo Ivan e ho una prenotazione."
+          ],
+          "whyExplanationHr": "Spoji pristojni pozdrav buongiorno s oblicima sono i ho.",
+          "sampleAnswerHr": "Dobar dan, ja sam Ivan i imam rezervaciju."
+        },
+        {
+          "cueHr": "Ljubazno pitaj domaćina na Vi je li iz Rima.",
+          "targetItalian": "Scusi, Lei è di Roma?",
+          "acceptableVariants": [
+            "Scusi, è di Roma?"
+          ],
+          "whyExplanationHr": "Kod formalnog Lei izostavljanje zamjenice također je prirodno.",
+          "sampleAnswerHr": "Oprostite, jeste li Vi iz Rima?"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.01.L2",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 2,
+        "titleHr": "Rječnik: Pozdravi, nacionalnosti i zanimanja",
+        "objectiveHr": "Usvojiti ključne pozdrave prema dobu dana te osnovne riječi za nacionalnosti, zanimanja i uljudne fraze.",
+        "estimatedMinutes": 14,
+        "grammarTags": [
+          "nationality_adjectives",
+          "greetings",
+          "professions"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Pozdravi prema dobu dana i rod pridjeva nacionalnosti",
+        "conciseRuleHr": "Talijanski pozdravi ovise o dobu dana i odnosu među sugovornicima: buongiorno se koristi do ranog poslijepodneva, buonasera od poslijepodneva nadalje, a ciao isključivo s prijateljima i vršnjacima. Pridjevi nacionalnosti mijenjaju nastavak prema rodu osobe (-o za muški, -a za ženski rod; oni na -e ostaju isti za oba roda).",
+        "quickHookHr": "U čemu je fora? U hrvatskom kažemo 'Ja sam Hrvat' (imenica), a u talijanskom se češće kaže 'Sono croato' ili 'Sono croata' (pridjev malim početnim slovom!).",
+        "patternFormula": "essere + pridjev nacionalnosti (-o / -a / -e) ili zanimanje",
+        "patternTable": [
+          {
+            "cue": "muški rod (-o)",
+            "form": "croato / italiano",
+            "example": "Marco è italiano, Luka è croato."
+          },
+          {
+            "cue": "ženski rod (-a)",
+            "form": "croata / italiana",
+            "example": "Giulia è italiana, Ana è croata."
+          },
+          {
+            "cue": "oba roda (-e)",
+            "form": "inglese / francese",
+            "example": "Lui è inglese, lei è inglese."
+          },
+          {
+            "cue": "neformalni pozdrav",
+            "form": "ciao / a dopo",
+            "example": "Ciao Giulia, a dopo!"
+          },
+          {
+            "cue": "formalni odlazak",
+            "form": "arrivederci",
+            "example": "Grazie e arrivederci!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Veliko i malo slovo kod nacionalnosti",
+            "croatianLogicHr": "U hrvatskom se Hrvat, Talijan pišu velikim početnim slovom.",
+            "italianLogicHr": "U talijanskom se croato, italiano, tedesco pišu malim početnim slovom.",
+            "takeawayHr": "Pridjeve nacionalnosti u talijanskom uvijek piši malim slovom."
+          }
+        ],
+        "commonTrapsHr": [
+          "Ne govori 'buonanotte' pri dolasku navečer — to znači 'laku noć' i koristi se samo prije spavanja ili na samom rastanku kasno noću.",
+          "Pridjev 'croato/croata' piše se malim slovom kad označava nacionalnost."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Buonanotte, vorrei una camera.",
+            "right": "Buonasera, vorrei una camera.",
+            "explanationHr": "Pri dolasku u hotel navečer kaže se buonasera (dobra večer), a ne buonanotte."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Buonasera, sono la signorina Novak e sono croata.",
+            "translationHr": "Dobra večer, ja sam gospođica Novak i Hrvatica sam.",
+            "highlight": "croata"
+          },
+          {
+            "italian": "Lavoro come architetto a Milano.",
+            "translationHr": "Radim kao arhitekt u Milanu.",
+            "highlight": "architetto"
+          },
+          {
+            "italian": "Grazie dell'aiuto, arrivederci!",
+            "translationHr": "Hvala na pomoći, doviđenja!",
+            "highlight": "arrivederci"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "buonasera",
+          "italian": "buonasera",
+          "meaningHr": "dobra večer",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Koristi se od kasnog poslijepodneva pri dolasku i pozdravljanju.",
+          "exampleItalian": "Buonasera, come sta?",
+          "exampleHr": "Dobra večer, kako ste?"
+        },
+        {
+          "lemma": "arrivederci",
+          "italian": "arrivederci",
+          "meaningHr": "doviđenja",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Standardni pristojni pozdrav na odlasku.",
+          "exampleItalian": "Arrivederci e buona giornata!",
+          "exampleHr": "Doviđenja i ugodan dan!"
+        },
+        {
+          "lemma": "ciao",
+          "italian": "ciao",
+          "meaningHr": "bok",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Neformalni pozdrav i pri dolasku i pri odlasku.",
+          "exampleItalian": "Ciao Marco, come stai?",
+          "exampleHr": "Bok Marco, kako si?"
+        },
+        {
+          "lemma": "grazie",
+          "italian": "grazie",
+          "meaningHr": "hvala",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Može se pojačati s mille: grazie mille (puno hvala).",
+          "exampleItalian": "Grazie mille per l'informazione.",
+          "exampleHr": "Puno hvala na informaciji."
+        },
+        {
+          "lemma": "prego",
+          "italian": "prego",
+          "meaningHr": "molim, izvolite",
+          "partOfSpeechHr": "uzvik",
+          "usageNoteHr": "Odgovor na grazie ili uljudan poziv da netko uđe/prođe.",
+          "exampleItalian": "Prego, si accomodi pure.",
+          "exampleHr": "Izvolite, slobodno sjednite."
+        },
+        {
+          "lemma": "croato",
+          "italian": "croato / croata",
+          "meaningHr": "hrvatski, Hrvat / Hrvatica",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Piše se malim slovom; mijenja završetak u -o/-a.",
+          "exampleItalian": "Mia sorella è croata.",
+          "exampleHr": "Moja sestra je Hrvatica."
+        },
+        {
+          "lemma": "italiano",
+          "italian": "italiano / italiana",
+          "meaningHr": "talijanski, Talijan / Talijanka",
+          "partOfSpeechHr": "pridjev",
+          "usageNoteHr": "Piše se malim slovom kad označava osobu ili jezik.",
+          "exampleItalian": "Il mio collega è italiano.",
+          "exampleHr": "Moj kolega je Talijan."
+        },
+        {
+          "lemma": "lo studente",
+          "italian": "lo studente",
+          "meaningHr": "student",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Ženski oblik je la studentessa.",
+          "exampleItalian": "Sono uno studente di architettura.",
+          "exampleHr": "Ja sam student arhitekture."
+        },
+        {
+          "lemma": "l'ingegnere",
+          "italian": "l'ingegnere",
+          "meaningHr": "inženjer",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Često zanimanje na -e, isto ili s l'ingegnera za žene.",
+          "exampleItalian": "Mio fratello è ingegnere a Roma.",
+          "exampleHr": "Moj brat je inženjer u Rimu."
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na recepciji malog hotela u centru Rima navečer upoznaješ recepcionara i kolegu.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Receptionist",
+            "italian": "Buonasera! Benvenuti a Roma. Come si chiama?",
+            "translationHr": "Dobra večer! Dobro došli u Rim. Kako se zovete?",
+            "noteHr": "Come si chiama je formalno pitanje za ime."
+          },
+          {
+            "speaker": "Petra",
+            "italian": "Buonasera! Mi chiamo Petra Horvat, sono croata.",
+            "translationHr": "Dobra večer! Zovem se Petra Horvat, Hrvatica sam.",
+            "noteHr": "Pridjev croata u ženskom rodu završava na -a."
+          },
+          {
+            "speaker": "Receptionist",
+            "italian": "Piacere, signorina Petra! Io sono Matteo, sono italiano.",
+            "translationHr": "Drago mi je, gospođice Petra! Ja sam Matteo, Talijan sam.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Petra",
+            "italian": "Grazie mille! Sono un'ingegnere e lavoro qui per tre giorni.",
+            "translationHr": "Puno hvala! Inženjerka sam i radim ovdje tri dana.",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Receptionist",
+            "italian": "Prego, ecco la chiave della camera. Buona serata!",
+            "translationHr": "Izvolite, evo ključa od sobe. Ugodnu večer!",
+            "noteHr": "Buona serata se koristi na rastanku navečer."
+          },
+          {
+            "speaker": "Petra",
+            "italian": "Grazie, arrivederci a domani!",
+            "translationHr": "Hvala, doviđenja do sutra!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "___, signora! Ecco la Sua chiave.",
+          "answer": "Prego",
+          "distractors": [
+            "Ciao",
+            "Arrivederci",
+            "Scusa"
+          ],
+          "translationHr": "Izvolite, gospođo! Evo Vašeg ključa.",
+          "grammarTag": "greetings",
+          "explanationHr": "Kad nekome nešto pružamo, pristojno kažemo prego (izvolite).",
+          "whyExplanationHr": "Prego služi i kao odgovor na grazie i kao uljudno 'izvolite' pri predaji predmeta."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Maria è di Roma, quindi è ___.",
+          "answer": "italiana",
+          "distractors": [
+            "italiano",
+            "croato",
+            "italiane"
+          ],
+          "translationHr": "Maria je iz Rima, dakle Talijanka je.",
+          "grammarTag": "nationality_adjectives",
+          "explanationHr": "Pridjev nacionalnosti slaže se sa ženskim subjektom Maria u -a.",
+          "whyExplanationHr": "Maria je žensko ime u jednini, pa pridjev završava na -a (italiana)."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Sono le otto di sera: dico ___.",
+          "answer": "buonasera",
+          "distractors": [
+            "buongiorno",
+            "buonanotte",
+            "arrivederci"
+          ],
+          "translationHr": "Osam je sati navečer: kažem dobra večer.",
+          "grammarTag": "greetings",
+          "explanationHr": "Navečer se pri susretu koristi pozdrav buonasera.",
+          "whyExplanationHr": "Buonanotte se govori samo pred spavanje, a buongiorno pripada jutru i danu."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Grazie ___ per il Suo aiuto!",
+          "answer": "mille",
+          "distractors": [
+            "molto",
+            "prego",
+            "bene"
+          ],
+          "translationHr": "Puno hvala na Vašoj pomoći!",
+          "grammarTag": "greetings",
+          "explanationHr": "Stalni izraz za 'puno hvala' u talijanskom je grazie mille.",
+          "whyExplanationHr": "Uz grazie se kao pojačanje najčešće veže mille (doslovno 'tisuću'), a ne molto."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "lei",
+          "contextSentenceWithBlank": "Ana ___ di Spalato ed è studentessa.",
+          "conjugatedAnswer": "è",
+          "distractors": [
+            "sono",
+            "sei",
+            "ha"
+          ],
+          "translationHr": "Ana je iz Splita i studentica je.",
+          "explanationHr": "Treće lice jednine (lei) glagola essere glasi è.",
+          "whyExplanationHr": "U pisanju obavezno stavi naglasak na è kako bi se razlikovalo od veznika e ('i')."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "chiamarsi",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Piacere, mi ___ Luka.",
+          "conjugatedAnswer": "chiamo",
+          "distractors": [
+            "chiami",
+            "chiama",
+            "sono"
+          ],
+          "translationHr": "Drago mi je, zovem se Luka.",
+          "explanationHr": "Prvo lice jednine glagola chiamarsi glasi mi chiamo.",
+          "whyExplanationHr": "Za predstavljanje imena uz mi ide nastavak -o (chiamo)."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "lavorare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "Io ___ come ingegnere a Roma.",
+          "conjugatedAnswer": "lavoro",
+          "distractors": [
+            "lavori",
+            "lavora",
+            "sono"
+          ],
+          "translationHr": "Radim kao inženjer u Rimu.",
+          "explanationHr": "Pravilni glagol lavorare u 1. licu jednine ima nastavak -o (lavoro).",
+          "whyExplanationHr": "Svi pravilni glagoli u 1. licu jednine prezenta završavaju na -o."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "Marco e Giulia ___ italiani.",
+          "conjugatedAnswer": "sono",
+          "distractors": [
+            "siamo",
+            "siete",
+            "è"
+          ],
+          "translationHr": "Marco i Giulia su Talijani.",
+          "explanationHr": "Treće lice množine (loro) glagola essere glasi sono.",
+          "whyExplanationHr": "Dvoje ljudi (Marco e Giulia = oni) traže oblik 3. lica množine sono."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Dobra večer, zovem se Petra.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Buonasera, mi chiamo Petra.",
+          "acceptableVariants": [
+            "Buonasera, sono Petra."
+          ],
+          "keyGrammarPointHr": "Večernji pozdrav buonasera i predstavljanje."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Ja sam studentica i Hrvatica sam.",
+          "spokenPauseSeconds": 6,
+          "targetItalian": "Sono una studentessa e sono croata.",
+          "acceptableVariants": [
+            "Io sono studentessa e sono croata."
+          ],
+          "keyGrammarPointHr": "Ženski rod za zanimanje i nacionalnost (studentessa, croata)."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Puno hvala i doviđenja!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Grazie mille e arrivederci!",
+          "acceptableVariants": [
+            "Molte grazie e arrivederci!"
+          ],
+          "keyGrammarPointHr": "Izrazi zahvalnosti i formalnog opraštanja."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pozdravi prijatelja neformalno i pitaj kako je.",
+          "targetItalian": "Ciao, come stai?",
+          "acceptableVariants": [
+            "Ciao! Come stai?"
+          ],
+          "whyExplanationHr": "U neformalnom razgovoru koristi ciao i stai (2. lice jednine).",
+          "sampleAnswerHr": "Bok, kako si?"
+        },
+        {
+          "cueHr": "Reci recepcionaru svoju nacionalnost i zanimanje.",
+          "targetItalian": "Sono croato e lavoro come ingegnere.",
+          "acceptableVariants": [
+            "Sono croata e lavoro come ingegnere."
+          ],
+          "whyExplanationHr": "Pridjev nacionalnosti uvijek prilagodi svom rodu.",
+          "sampleAnswerHr": "Hrvat sam i radim kao inženjer."
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.01.L3",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 3,
+        "titleHr": "Vježba: Tu ili Lei u stvarnim situacijama",
+        "objectiveHr": "Uvježbati prebacivanje između neformalnog i formalnog registra te pravilno slagati essere, avere i zamjenice u dijalogu.",
+        "estimatedMinutes": 15,
+        "grammarTags": [
+          "tu_vs_lei",
+          "essere",
+          "avere",
+          "subject_pronouns"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Brzi podsjetnik: tu vs. Lei i kako si?",
+        "conciseRuleHr": "Izbor između tu i Lei mijenja i pozdrav i oblik glagola: prijatelju kažeš 'Ciao, come stai?' (2. lice), dok nepoznatoj odrasloj osobi kažeš 'Buongiorno, come sta?' (3. lice). Isto vrijedi za ime: 'Come ti chiami?' (tu) naspram 'Come si chiama?' (Lei).",
+        "quickHookHr": "U čemu je fora? U talijanskom se pristojnost čuje već u prvoj riječi: ako kreneš sa 'scusi' ili 'buongiorno', nastavljaš u 3. licu (è, ha, sta, si chiama).",
+        "patternFormula": "tu (scusa / stai / sei / hai) ↔ Lei (scusi / sta / è / ha)",
+        "patternTable": [
+          {
+            "cue": "Pozdrav (tu)",
+            "form": "Ciao! Come stai?",
+            "example": "Ciao Marco, come stai oggi?"
+          },
+          {
+            "cue": "Pozdrav (Lei)",
+            "form": "Buongiorno! Come sta?",
+            "example": "Buongiorno dottore, come sta?"
+          },
+          {
+            "cue": "Ime (tu)",
+            "form": "Come ti chiami?",
+            "example": "Ciao, come ti chiami?"
+          },
+          {
+            "cue": "Ime (Lei)",
+            "form": "Come si chiama?",
+            "example": "Scusi, come si chiama?"
+          },
+          {
+            "cue": "Podrijetlo (tu / Lei)",
+            "form": "Di dove sei? / Di dov'è?",
+            "example": "Di dov'è Lei, signora?"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Pitanje za podrijetlo",
+            "croatianLogicHr": "U hrvatskom pitamo 'Odakle si / ste?' pomoću priloga odakle.",
+            "italianLogicHr": "Talijanski doslovno spaja prijedlog di + dove + glagol essere: 'Di dove sei?' ili 'Di dov'è?'.",
+            "takeawayHr": "Pitanje za grad ili državu uvijek počinje s 'Di dove...'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj miješati 'scusa' (tu) s formalnim obraćanjem 'Lei' — uz Lei uvijek ide 'scusi'.",
+          "U 'Di dov'è?' slovo e iz dove ispada ispred è i zamjenjuje se apostrofom."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Scusa, Lei come sta?",
+            "right": "Scusi, Lei come sta?",
+            "explanationHr": "Uz formalno Lei mora ići i formalni oblik scusi, a ne neformalni scusa."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Ciao Luca, di dove sei?",
+            "translationHr": "Bok Luca, odakle si?",
+            "highlight": "sei"
+          },
+          {
+            "italian": "Signor Rossi, di dov'è?",
+            "translationHr": "Gospodine Rossi, odakle ste?",
+            "highlight": "è"
+          },
+          {
+            "italian": "Sto molto bene, grazie, e Lei?",
+            "translationHr": "Jako sam dobro, hvala, a Vi?",
+            "highlight": "e Lei"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "stare",
+          "italian": "stare",
+          "meaningHr": "biti (osjećati se), boraviti",
+          "partOfSpeechHr": "glagol",
+          "usageNoteHr": "Koristi se za pitanje o zdravlju i raspoloženju: Come stai / sta?",
+          "exampleItalian": "Oggi sto molto bene.",
+          "exampleHr": "Danas sam jako dobro."
+        },
+        {
+          "lemma": "bene",
+          "italian": "bene",
+          "meaningHr": "dobro",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Nepromjenjiv prilog uz glagol stare.",
+          "exampleItalian": "Grazie, sto bene.",
+          "exampleHr": "Hvala, dobro sam."
+        },
+        {
+          "lemma": "di dove",
+          "italian": "di dove",
+          "meaningHr": "odakle",
+          "partOfSpeechHr": "upitni izraz",
+          "usageNoteHr": "Ispred è skraćuje se u di dov'è.",
+          "exampleItalian": "Di dove sei esattamente?",
+          "exampleHr": "Odakle si točno?"
+        },
+        {
+          "lemma": "scusa",
+          "italian": "scusa",
+          "meaningHr": "oprosti",
+          "partOfSpeechHr": "glagol (neformalno)",
+          "usageNoteHr": "Samo za obraćanje na ti (tu).",
+          "exampleItalian": "Scusa, hai un minuto?",
+          "exampleHr": "Oprosti, imaš li minutu?"
+        },
+        {
+          "lemma": "chiamarsi",
+          "italian": "chiamarsi",
+          "meaningHr": "zvati se",
+          "partOfSpeechHr": "povratni glagol",
+          "usageNoteHr": "Osnovni glagol za upoznavanje.",
+          "exampleItalian": "Come ti chiami?",
+          "exampleHr": "Kako se zoveš?"
+        },
+        {
+          "lemma": "molto",
+          "italian": "molto",
+          "meaningHr": "jako, puno",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Pojačava prilog bene ili pridjeve.",
+          "exampleItalian": "Roma è molto bella.",
+          "exampleHr": "Rim je jako lijep."
+        },
+        {
+          "lemma": "così così",
+          "italian": "così così",
+          "meaningHr": "onako, tako-tako",
+          "partOfSpeechHr": "priložni izraz",
+          "usageNoteHr": "Prirodan odgovor kad nisi ni sjajno ni loše.",
+          "exampleItalian": "Oggi sto così così.",
+          "exampleHr": "Danas sam onako."
+        },
+        {
+          "lemma": "piacere di conoscerti",
+          "italian": "piacere di conoscerti",
+          "meaningHr": "drago mi je što te upoznajem",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Neformalni izraz; formalno glasi piacere di conoscerLa.",
+          "exampleItalian": "Piacere di conoscerti, Marco!",
+          "exampleHr": "Drago mi je što te upoznajem, Marco!"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Na terminalu zračne luke razgovaraš s vršnjakom iz Italije i s vozačem taksija u istoj situaciji.",
+        "register": "neutral",
+        "lines": [
+          {
+            "speaker": "Lorenzo",
+            "italian": "Ciao! Scusa, sei anche tu sul volo per Roma?",
+            "translationHr": "Bok! Oprosti, jesi li i ti na letu za Rim?",
+            "noteHr": "Vršnjaci odmah koriste ciao, scusa i tu."
+          },
+          {
+            "speaker": "Nina",
+            "italian": "Sì, ciao! Mi chiamo Nina, sono di Fiume. E tu come ti chiami?",
+            "translationHr": "Da, bok! Zovem se Nina, iz Rijeke sam. A kako se ti zoveš?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Lorenzo",
+            "italian": "Io sono Lorenzo, piacere di conoscerti! Come stai?",
+            "translationHr": "Ja sam Lorenzo, drago mi je što te upoznajem! Kako si?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Nina",
+            "italian": "Bene, grazie, ma sono un po' stanca. Scusi, signore, è questo il taxi?",
+            "translationHr": "Dobro, hvala, ali malo sam umorna. Oprostite, gospodine, je li ovo taksi?",
+            "noteHr": "Obraćanje vozaču prelazi na formalno scusi i è."
+          },
+          {
+            "speaker": "Tassista",
+            "italian": "Buongiorno! Sì, prego. Di dov'è Lei, signorina?",
+            "translationHr": "Dobar dan! Da, izvolite. Odakle ste Vi, gospođice?",
+            "noteHr": "Vozač uzvraća formalnim buongiorno i Di dov'è Lei."
+          },
+          {
+            "speaker": "Nina",
+            "italian": "Sono della Croazia, grazie mille!",
+            "translationHr": "Iz Hrvatske sam, puno hvala!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Ciao Giulia, come ___ oggi?",
+          "answer": "stai",
+          "distractors": [
+            "sta",
+            "sei",
+            "sto"
+          ],
+          "translationHr": "Bok Giulia, kako si danas?",
+          "grammarTag": "tu_vs_lei",
+          "explanationHr": "Uz neformalno ciao koristi se 2. lice jednine stai.",
+          "whyExplanationHr": "Giulia je prijateljica (ciao), pa pitamo come stai, a ne come sta."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Buongiorno professore, come ___?",
+          "answer": "sta",
+          "distractors": [
+            "stai",
+            "sei",
+            "stiamo"
+          ],
+          "translationHr": "Dobar dan profesore, kako ste?",
+          "grammarTag": "tu_vs_lei",
+          "explanationHr": "Formalno obraćanje profesoru traži 3. lice jednine sta.",
+          "whyExplanationHr": "Uz titulu professore i buongiorno koristimo formalni oblik za Lei."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "___ dove sei, Marco?",
+          "answer": "Di",
+          "distractors": [
+            "Da",
+            "In",
+            "A"
+          ],
+          "translationHr": "Odakle si, Marco?",
+          "grammarTag": "essere",
+          "explanationHr": "Pitanje za podrijetlo u talijanskom uvijek koristi prijedlog di (Di dove sei?).",
+          "whyExplanationHr": "Talijanski koristi 'di dove' (doslovno 'od kuda') za grad ili zemlju rođenja."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "___, signora, ha un minuto?",
+          "answer": "Scusi",
+          "distractors": [
+            "Scusa",
+            "Ciao",
+            "Prego"
+          ],
+          "translationHr": "Oprostite, gospođo, imate li minutu?",
+          "grammarTag": "tu_vs_lei",
+          "explanationHr": "Uz signora i ha ide formalni oblik scusi.",
+          "whyExplanationHr": "Scusa je samo za prijatelje (tu), dok je scusi za formalno Vi (Lei)."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "stare",
+          "tense": "presente indicativo",
+          "person": "io",
+          "contextSentenceWithBlank": "___ molto bene, grazie mille!",
+          "conjugatedAnswer": "Sto",
+          "distractors": [
+            "Stai",
+            "Sta",
+            "Sono"
+          ],
+          "translationHr": "Jako sam dobro, puno hvala!",
+          "explanationHr": "Prvo lice jednine glagola stare glasi sto.",
+          "whyExplanationHr": "Na pitanje come stai/sta uvijek odgovaramo s glagolom stare: sto bene."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "chiamarsi",
+          "tense": "presente indicativo",
+          "person": "Lei",
+          "contextSentenceWithBlank": "Signore, come si ___?",
+          "conjugatedAnswer": "chiama",
+          "distractors": [
+            "chiami",
+            "chiamo",
+            "chiamate"
+          ],
+          "translationHr": "Gospodine, kako se zovete?",
+          "explanationHr": "Formalno Lei uzima 3. lice jednine: si chiama.",
+          "whyExplanationHr": "Obraćanje s 'Signore' zahtijeva 3. lice jednine (si chiama), a ne ti chiami."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Scusa, ___ tu la sorella di Marco?",
+          "conjugatedAnswer": "sei",
+          "distractors": [
+            "è",
+            "sono",
+            "hai"
+          ],
+          "translationHr": "Oprosti, jesi li ti Marcova sestra?",
+          "explanationHr": "Uz scusa i tu koristimo oblik sei glagola essere.",
+          "whyExplanationHr": "Neformalni pokazatelji scusa i tu određuju 2. lice jednine sei."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "loro",
+          "contextSentenceWithBlank": "I miei amici ___ una casa vicino a Roma.",
+          "conjugatedAnswer": "hanno",
+          "distractors": [
+            "ha",
+            "abbiamo",
+            "sono"
+          ],
+          "translationHr": "Moji prijatelji imaju kuću blizu Rima.",
+          "explanationHr": "Množina 'i miei amici' (oni) traži oblik hanno.",
+          "whyExplanationHr": "Treće lice množine glagola avere je hanno s nijemim h."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Bok, odakle si?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ciao, di dove sei?",
+          "acceptableVariants": [
+            "Ciao! Di dove sei?"
+          ],
+          "keyGrammarPointHr": "Neformalno pitanje za podrijetlo s tu."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Dobar dan, kako ste?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Buongiorno, come sta?",
+          "acceptableVariants": [
+            "Buongiorno, Lei come sta?"
+          ],
+          "keyGrammarPointHr": "Formalno pitanje s glagolom stare u 3. licu jednine."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Drago mi je što te upoznajem!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Piacere di conoscerti!",
+          "acceptableVariants": [
+            "Molto piacere!"
+          ],
+          "keyGrammarPointHr": "Neformalni izraz pri upoznavanju."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Pitaj nepoznatu osobu kako se zove koristeći formalni registar.",
+          "targetItalian": "Scusi, come si chiama?",
+          "acceptableVariants": [
+            "Buongiorno, come si chiama?"
+          ],
+          "whyExplanationHr": "Spoji scusi s 3. licem jednine si chiama.",
+          "sampleAnswerHr": "Oprostite, kako se zovete?"
+        },
+        {
+          "cueHr": "Odgovori da si jako dobro i zahvali.",
+          "targetItalian": "Sto molto bene, grazie!",
+          "acceptableVariants": [
+            "Molto bene, grazie!"
+          ],
+          "whyExplanationHr": "Glagol stare u 1. licu je sto.",
+          "sampleAnswerHr": "Jako sam dobro, hvala!"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "lessonId": "A1.01.L4",
+        "moduleId": "A1.01",
+        "cefrLevel": "A1",
+        "orderIndex": 4,
+        "titleHr": "Razgovor: Prvi susret na zračnoj luci Fiumicino",
+        "objectiveHr": "Prirodno voditi prvi razgovor na talijanskom uz pozdrave, predstavljanje, razmjenu osnovnih podataka i pristojne poštapalice.",
+        "estimatedMinutes": 16,
+        "grammarTags": [
+          "tu_vs_lei",
+          "greetings",
+          "essere",
+          "avere"
+        ],
+        "register": "neutral"
+      },
+      "grammarNote": {
+        "headlineHr": "Pragmatika prvog razgovora: prirodan tijek i ljubaznost",
+        "conciseRuleHr": "U stvarnom talijanskom razgovoru rijetko se odgovara samo jednom riječju. Uz 'Sì' ili 'Bene' gotovo uvijek dodajemo 'grazie', 'e Lei?' ili 'e tu?'. Kad netko kaže 'Piacere', najprirodniji odgovor je 'Piacere mio!' ili 'Molto piacere!'.",
+        "quickHookHr": "U čemu je fora? Talijani cijene toplinu u glasu i kratke povratne fraze poput 'e Lei?', 'molto volentieri' ili 'nessun problema' — one odmah probijaju led.",
+        "patternFormula": "Pozdrav + Pitanje / Odgovor + 'grazie, e tu / e Lei?'",
+        "patternTable": [
+          {
+            "cue": "Odgovor na piacere",
+            "form": "Piacere mio! / Altrettanto!",
+            "example": "Piacere mio, benvenuto!"
+          },
+          {
+            "cue": "Uzvraćanje pitanja (tu)",
+            "form": "Bene, grazie, e tu?",
+            "example": "Sto bene, grazie, e tu?"
+          },
+          {
+            "cue": "Uzvraćanje pitanja (Lei)",
+            "form": "Bene, grazie, e Lei?",
+            "example": "Molto bene, grazie, e Lei?"
+          },
+          {
+            "cue": "Ljubazno prihvaćanje",
+            "form": "Volentieri! / Certo!",
+            "example": "Prendiamo un caffè? — Volentieri!"
+          }
+        ],
+        "croatianComparison": [
+          {
+            "aspectHr": "Odgovor na 'Drago mi je'",
+            "croatianLogicHr": "U hrvatskom kažemo 'I meni također' ili ponovimo 'Drago mi je'.",
+            "italianLogicHr": "Talijanski koristi 'Piacere mio!' ili 'Altrettanto!' (Također).",
+            "takeawayHr": "Na tuđe 'Piacere!' odgovori s 'Piacere mio!' ili 'Altrettanto!'."
+          }
+        ],
+        "commonTrapsHr": [
+          "Nemoj reći samo 'Bene.' bez 'grazie' — zvuči previše hladno i odsječeno.",
+          "Ne prevodi doslovno 'Nema na čemu' s 'Non c'è su cosa' — točan izraz je 'Prego' ili 'Di niente'."
+        ],
+        "commonTrapCards": [
+          {
+            "wrong": "Grazie! — Non c'è di che cosa.",
+            "right": "Grazie! — Di niente! / Prego!",
+            "explanationHr": "Prirodni odgovori na zahvalnost su prego, di niente ili figurati (neformalno)."
+          }
+        ],
+        "examples": [
+          {
+            "italian": "Piacere di conoscerLa! — Piacere mio!",
+            "translationHr": "Drago mi je što Vas upoznajem! — Meni je drago!",
+            "highlight": "Piacere mio"
+          },
+          {
+            "italian": "Grazie dell'aiuto! — Di niente, figurati!",
+            "translationHr": "Hvala na pomoći! — Nema na čemu, ma ništa!",
+            "highlight": "Di niente"
+          },
+          {
+            "italian": "Andiamo a prendere un caffè? — Volentieri!",
+            "translationHr": "Idemo popiti kavu? — Rado!",
+            "highlight": "Volentieri"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "lemma": "altrettanto",
+          "italian": "altrettanto",
+          "meaningHr": "također, jednako tako",
+          "partOfSpeechHr": "prilog / uzvik",
+          "usageNoteHr": "Odličan odgovor na tuđe dobre želje ili 'piacere'.",
+          "exampleItalian": "Buona giornata! — Grazie, altrettanto!",
+          "exampleHr": "Ugodan dan! — Hvala, također!"
+        },
+        {
+          "lemma": "di niente",
+          "italian": "di niente",
+          "meaningHr": "nema na čemu, ništa",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Opušteniji, svakodnevni odgovor na grazie.",
+          "exampleItalian": "Grazie per la mappa! — Di niente!",
+          "exampleHr": "Hvala na karti! — Nema na čemu!"
+        },
+        {
+          "lemma": "volentieri",
+          "italian": "volentieri",
+          "meaningHr": "rado, drage volje",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Prirodan način za prihvaćanje prijedloga.",
+          "exampleItalian": "Vengo molto volentieri con voi.",
+          "exampleHr": "Vrlo rado idem s vama."
+        },
+        {
+          "lemma": "certo",
+          "italian": "certo",
+          "meaningHr": "naravno, svakako",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Potvrdan i prijateljski odgovor.",
+          "exampleItalian": "Certo, ti aiuto subito.",
+          "exampleHr": "Naravno, odmah ti pomognem."
+        },
+        {
+          "lemma": "ecco",
+          "italian": "ecco",
+          "meaningHr": "evo",
+          "partOfSpeechHr": "prilog",
+          "usageNoteHr": "Pokazuje na nešto što je stiglo ili što pružamo.",
+          "exampleItalian": "Ecco l'autobus per il centro.",
+          "exampleHr": "Evo autobusa za centar."
+        },
+        {
+          "lemma": "il volo",
+          "italian": "il volo",
+          "meaningHr": "let",
+          "partOfSpeechHr": "imenica m. r.",
+          "usageNoteHr": "Česta riječ na zračnoj luci.",
+          "exampleItalian": "Il volo da Zagabria è puntuale.",
+          "exampleHr": "Let iz Zagreba je točan."
+        },
+        {
+          "lemma": "l'uscita",
+          "italian": "l'uscita",
+          "meaningHr": "izlaz",
+          "partOfSpeechHr": "imenica ž. r.",
+          "usageNoteHr": "Piše se s l' jer počinje samoglasnikom.",
+          "exampleItalian": "L'uscita è proprio qui davanti.",
+          "exampleHr": "Izlaz je upravo ovdje ispred."
+        },
+        {
+          "lemma": "a presto",
+          "italian": "a presto",
+          "meaningHr": "vidimo se uskoro",
+          "partOfSpeechHr": "izraz",
+          "usageNoteHr": "Topli pozdrav na rastanku kad se uskoro ponovno vidite.",
+          "exampleItalian": "Ciao Sofia, a presto!",
+          "exampleHr": "Bok Sofia, vidimo se uskoro!"
+        }
+      ],
+      "dialogue": {
+        "settingHr": "Izlaziš iz zone za prtljagu na Fiumicinu i nalaziš se s talijanskim prijateljem Matteom koji te čeka.",
+        "register": "informal",
+        "lines": [
+          {
+            "speaker": "Matteo",
+            "italian": "Ciao! Finalmente sei qui! Com'è andato il volo?",
+            "translationHr": "Bok! Napokon si ovdje! Kako je prošao let?",
+            "noteHr": "Prirodan prijateljski doček."
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ciao Matteo! Tutto bene, grazie, il volo è stato perfetto. Tu come stai?",
+            "translationHr": "Bok Matteo! Sve je dobro, hvala, let je bio savršen. Kako si ti?",
+            "noteHr": "Uzvraćanje pitanja s 'Tu come stai?'."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Sto benissimo! Hai solo questa valigia o hai anche uno zaino?",
+            "translationHr": "Odlično sam! Imaš li samo ovaj kofer ili imaš i ruksak?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Ho solo questa valigia blu. Ecco anche il mio amico Luka!",
+            "translationHr": "Imam samo ovaj plavi kofer. Evo i mog prijatelja Luke!",
+            "noteHr": "Ecco se koristi kad nekoga ili nešto pokazuješ."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Ciao Luka, piacere di conoscerti! Benvenuti a Roma!",
+            "translationHr": "Bok Luka, drago mi je što te upoznajem! Dobro došli u Rim!",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Luka",
+            "italian": "Piacere mio, Matteo! Grazie mille per l'ospitalità.",
+            "translationHr": "Meni je drago, Matteo! Puno hvala na gostoprimstvu.",
+            "noteHr": "Piacere mio je najprirodniji odgovor na tuđe piacere."
+          },
+          {
+            "speaker": "Matteo",
+            "italian": "Di niente! L'uscita è lì: andiamo a prendere un caffè?",
+            "translationHr": "Nema na čemu! Izlaz je tamo: idemo popiti kavu?",
+            "noteHr": ""
+          },
+          {
+            "speaker": "Marko",
+            "italian": "Certo, molto volentieri!",
+            "translationHr": "Naravno, vrlo rado!",
+            "noteHr": ""
+          }
+        ]
+      },
+      "clozeDrills": [
+        {
+          "id": "cloze-1",
+          "sentenceWithBlank": "Piacere di conoscerti! — ___ mio!",
+          "answer": "Piacere",
+          "distractors": [
+            "Grazie",
+            "Prego",
+            "Bene"
+          ],
+          "translationHr": "Drago mi je što te upoznajem! — Meni je drago!",
+          "grammarTag": "greetings",
+          "explanationHr": "Na 'piacere' se uzvraća frazom 'Piacere mio!'.",
+          "whyExplanationHr": "Ovo je ustaljeni talijanski par pri upoznavanju."
+        },
+        {
+          "id": "cloze-2",
+          "sentenceWithBlank": "Buona giornata! — Grazie, ___!",
+          "answer": "altrettanto",
+          "distractors": [
+            "volentieri",
+            "scusi",
+            "ecco"
+          ],
+          "translationHr": "Ugodan dan! — Hvala, također!",
+          "grammarTag": "greetings",
+          "explanationHr": "Kad nekome uzvraćamo lijepu želju, kažemo altrettanto.",
+          "whyExplanationHr": "Altrettanto znači 'jednako tako / također' u odgovorima na želje."
+        },
+        {
+          "id": "cloze-3",
+          "sentenceWithBlank": "Prendiamo un caffè insieme? — Sì, ___!",
+          "answer": "volentieri",
+          "distractors": [
+            "di niente",
+            "arrivederci",
+            "scusa"
+          ],
+          "translationHr": "Idemo zajedno na kavu? — Da, rado!",
+          "grammarTag": "greetings",
+          "explanationHr": "Prilog volentieri izražava da nešto prihvaćamo s radošću.",
+          "whyExplanationHr": "Volentieri je najprirodnija riječ za 'rado' kad te netko pozove."
+        },
+        {
+          "id": "cloze-4",
+          "sentenceWithBlank": "Grazie per l'aiuto! — ___ niente!",
+          "answer": "Di",
+          "distractors": [
+            "Da",
+            "In",
+            "Per"
+          ],
+          "translationHr": "Hvala na pomoći! — Nema na čemu!",
+          "grammarTag": "greetings",
+          "explanationHr": "Izraz za 'nema na čemu' glasi 'Di niente'.",
+          "whyExplanationHr": "Uz niente u ovom odgovoru uvijek ide prijedlog di."
+        }
+      ],
+      "verbDrills": [
+        {
+          "id": "verb-1",
+          "infinitive": "stare",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "Ciao Marco, come ___?",
+          "conjugatedAnswer": "stai",
+          "distractors": [
+            "sta",
+            "sto",
+            "sei"
+          ],
+          "translationHr": "Bok Marco, kako si?",
+          "explanationHr": "Za prijateljsko 'kako si?' koristi se stai.",
+          "whyExplanationHr": "Drugo lice jednine glagola stare je stai."
+        },
+        {
+          "id": "verb-2",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "voi",
+          "contextSentenceWithBlank": "Ragazzi, ___ pronti per uscire?",
+          "conjugatedAnswer": "siete",
+          "distractors": [
+            "siamo",
+            "sono",
+            "avete"
+          ],
+          "translationHr": "Dečki, jeste li spremni za izlazak?",
+          "explanationHr": "Za 2. lice množine (voi) glagol essere glasi siete.",
+          "whyExplanationHr": "Pitanje upućeno dvojici ili više prijatelja koristi oblik siete."
+        },
+        {
+          "id": "verb-3",
+          "infinitive": "avere",
+          "tense": "presente indicativo",
+          "person": "tu",
+          "contextSentenceWithBlank": "___ solo una valigia o anche uno zaino?",
+          "conjugatedAnswer": "Hai",
+          "distractors": [
+            "Ho",
+            "Ha",
+            "Sei"
+          ],
+          "translationHr": "Imaš li samo jedan kofer ili i ruksak?",
+          "explanationHr": "Drugo lice jednine glagola avere glasi hai.",
+          "whyExplanationHr": "U neformalnom razgovoru s prijateljem pitaš 'Hai...?'."
+        },
+        {
+          "id": "verb-4",
+          "infinitive": "essere",
+          "tense": "presente indicativo",
+          "person": "lui",
+          "contextSentenceWithBlank": "L'uscita ___ proprio qui davanti.",
+          "conjugatedAnswer": "è",
+          "distractors": [
+            "sono",
+            "sei",
+            "ha"
+          ],
+          "translationHr": "Izlaz je upravo ovdje ispred.",
+          "explanationHr": "Subjekt u jednini (l'uscita) traži 3. lice jednine è.",
+          "whyExplanationHr": "Lokacija predmeta ili mjesta izražava se s è (3. lice jednine glagola essere)."
+        }
+      ],
+      "activeRecallDrills": [
+        {
+          "id": "recall-1",
+          "cueHr": "Dobro sam, hvala, a Vi?",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Sto bene, grazie, e Lei?",
+          "acceptableVariants": [
+            "Bene, grazie, e Lei?"
+          ],
+          "keyGrammarPointHr": "Ljubazan odgovor i uzvraćanje pitanja formalno s Lei."
+        },
+        {
+          "id": "recall-2",
+          "cueHr": "Naravno, vrlo rado!",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Certo, molto volentieri!",
+          "acceptableVariants": [
+            "Sì, molto volentieri!"
+          ],
+          "keyGrammarPointHr": "Prirodno prihvaćanje poziva."
+        },
+        {
+          "id": "recall-3",
+          "cueHr": "Evo moje putovnice.",
+          "spokenPauseSeconds": 5,
+          "targetItalian": "Ecco il mio passaporto.",
+          "acceptableVariants": [
+            "Ecco il passaporto."
+          ],
+          "keyGrammarPointHr": "Pokazna riječ ecco + imenica."
+        }
+      ],
+      "speakingPrompts": [
+        {
+          "cueHr": "Odgovori na tuđe 'Drago mi je' i zahvali na gostoprimstvu.",
+          "targetItalian": "Piacere mio, grazie mille!",
+          "acceptableVariants": [
+            "Altrettanto, grazie mille!"
+          ],
+          "whyExplanationHr": "Kratka i topla fraza za prirodan početak razgovora.",
+          "sampleAnswerHr": "Meni je drago, puno hvala!"
+        },
+        {
+          "cueHr": "Pozdravi prijatelja na odlasku i reci da se vidite uskoro.",
+          "targetItalian": "Ciao, a presto!",
+          "acceptableVariants": [
+            "A presto, ciao!"
+          ],
+          "whyExplanationHr": "A presto je najčešći topli pozdrav za skori susret.",
+          "sampleAnswerHr": "Bok, vidimo se uskoro!"
+        }
+      ]
+    }
+  ]
+}

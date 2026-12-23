@@ -33,10 +33,10 @@ export default function PathPage() {
           <Link
             href="/passport"
             prefetch={false}
-            className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs font-semibold text-amber-800 transition-colors hover:bg-amber-500/15 dark:text-amber-300"
+            className="parla-pill parla-btn inline-flex min-h-9 items-center gap-1.5 rounded-full bg-poster-ochre-tint px-3 py-1 text-xs font-bold text-[#1C1917] dark:text-[#FAF5EB]"
           >
             <Stamp aria-hidden="true" className="size-3.5" />
-            <span>Putovnica i Karta</span>
+            <span>Putovnica</span>
           </Link>
         }
       />

@@ -42,16 +42,45 @@ export function ParlaMarkSvg({ className }: { className?: string }) {
       className={className}
     >
       <rect width="512" height="512" fill="#1B4332" />
+      <circle cx="388" cy="120" r="88" fill="#F6C945" opacity="0.16" />
       <path
-        d="M178 96C188 86 204 88 212 100L250 148C254 153 249 160 243 157L180 122C170 115 169 104 178 96Z"
-        fill="#D45B32"
+        d="M152 98 H380 C418 98 446 126 446 164 V308 C446 346 418 374 380 374 H212 L114 436 L142 374 C106 370 84 344 84 308 V164 C84 126 114 98 152 98 Z"
+        fill="#0C2118"
       />
       <path
-        fillRule="evenodd"
-        clipRule="evenodd"
-        d="M164 178V166H276C332 166 366 198 366 244C366 292 330 322 272 322H234V378C234 392 240 396 258 396H264V408H164V396H170C188 396 194 392 194 378V196C194 182 188 178 170 178H164ZM234 184V304H268C304 304 322 280 322 244C322 208 304 184 268 184H234Z"
+        d="M142 86 H370 C408 86 436 114 436 152 V296 C436 334 408 362 370 362 H202 L104 424 L132 362 C96 358 74 332 74 296 V152 C74 114 104 86 142 86 Z"
         fill="#FDF8EE"
+        stroke="#1C1917"
+        strokeWidth="12"
+        strokeLinejoin="round"
       />
+      <rect x="176" y="114" width="50" height="22" rx="6" fill="#1B4332" stroke="#1C1917" strokeWidth="5" />
+      <rect x="230" y="114" width="50" height="22" rx="6" fill="#FAF5EB" stroke="#1C1917" strokeWidth="5" />
+      <rect x="284" y="114" width="50" height="22" rx="6" fill="#D45B32" stroke="#1C1917" strokeWidth="5" />
+      <path
+        d="M168 258 V204 C168 164 206 152 255 152 C304 152 342 164 342 204 V258 Z"
+        fill="#D45B32"
+        stroke="#1C1917"
+        strokeWidth="10"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M214 258 V212 C214 189 232 178 255 178 C278 178 296 189 296 212 V258 Z"
+        fill="#F6C945"
+        stroke="#1C1917"
+        strokeWidth="8"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M138 264 C180 250 226 254 255 272 C284 254 330 250 372 264 V324 C330 310 284 314 255 332 C226 314 180 310 138 324 Z"
+        fill="#FAF5EB"
+        stroke="#1C1917"
+        strokeWidth="10"
+        strokeLinejoin="round"
+      />
+      <line x1="255" y1="272" x2="255" y2="332" stroke="#1C1917" strokeWidth="8" strokeLinecap="round" />
+      <line x1="168" y1="286" x2="226" y2="288" stroke="#1C1917" strokeWidth="7" strokeLinecap="round" />
+      <line x1="284" y1="288" x2="342" y2="286" stroke="#1C1917" strokeWidth="7" strokeLinecap="round" />
     </svg>
   );
 }
